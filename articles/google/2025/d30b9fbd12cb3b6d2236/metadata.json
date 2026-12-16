@@ -19,8 +19,8 @@
   "date_source": "official_report",
   "path": "articles/google/2025/d30b9fbd12cb3b6d2236",
   "content_hash": "6bcf6d042a5953209a0d3c9361266e9ac35fd80f5b6bf23619ccf0381544889d",
-  "file_hash": "c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7",
-  "file_path": "files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf",
+  "file_hash": "f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410",
+  "file_path": "files/f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410.pdf",
   "pages": 125,
   "extraction_quality": {
     "pages": 125,
@@ -32,6 +32,12 @@
       "content_hash": "6bcf6d042a5953209a0d3c9361266e9ac35fd80f5b6bf23619ccf0381544889d",
       "path": "files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf",
       "archived_at": "2026-11-16T15:23:30+00:00"
+    },
+    {
+      "file_hash": "f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410",
+      "content_hash": "6bcf6d042a5953209a0d3c9361266e9ac35fd80f5b6bf23619ccf0381544889d",
+      "path": "files/f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410.pdf",
+      "archived_at": "2026-12-16T04:37:34+00:00"
     }
   ],
   "word_count": 50963,
@@ -39,7 +45,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:23:30+00:00",
-  "last_checked_at": "2026-12-09T01:02:35+00:00",
+  "last_checked_at": "2026-12-16T04:37:34+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/blog/advancing-geminis-security-safeguards"
@@ -49,21 +55,21 @@
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:23:30+00:00",
+  "file_updated_at": "2026-12-16T04:37:34+00:00",
   "tag_evidence": {
     "llm": "LLM agents are vulnerable to prompt injection attacks when handling untrusted data. In this paper we propose CaMeL, a robust defense that creates a protective system layer around the LLM"
   },
   "classification_input_hash": "0ec6864d8ec388e7ad64b08f3aa837d9cfee568fc0d496c20e4508debeccb2ed",
   "ownership": {
     "version": 1,
-    "file_hash": "c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7",
+    "file_hash": "f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "1 Google, 2 Google DeepMind, 3 ETH Zurich",
-    "reason": "The authors are affiliated with Google, Google DeepMind, and ETH Zurich; Google is the represented listed company.",
+    "reason": "Affiliations list Google and Google DeepMind; ETH Zurich is a university, not a valid company ID.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:57+00:00"
+    "checked_at": "2026-12-16T04:37:34+00:00"
   }
 }

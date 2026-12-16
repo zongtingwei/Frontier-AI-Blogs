@@ -1,0 +1,71 @@
+{
+  "id": "f506c3c46b014b52c222",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Elucidating the Design Space of Multimodal Protein Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2504.11454",
+  "canonical_url": "https://arxiv.org/pdf/2504.11454",
+  "final_url": "https://arxiv.org/pdf/2504.11454",
+  "aliases": [
+    "https://arxiv.org/pdf/2504.11454"
+  ],
+  "published_at": "2025-06-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/f506c3c46b014b52c222",
+  "content_hash": "274e27c61a2ce549ea2d889b73d1b1f9504eb98be99e685b8583bc8f15f8a967",
+  "file_hash": "a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139",
+  "file_path": "files/a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139",
+      "content_hash": "274e27c61a2ce549ea2d889b73d1b1f9504eb98be99e685b8583bc8f15f8a967",
+      "path": "files/a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139.pdf",
+      "archived_at": "2026-12-16T04:38:56+00:00"
+    }
+  ],
+  "word_count": 13290,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:38:56+00:00",
+  "last_checked_at": "2026-12-16T04:38:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "♡ ByteDance Seed",
+    "reason": "The affiliation footnote identifies ByteDance Seed as an author affiliation and states that the interns' work was done there.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:04:35+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:38:56+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Here we extend this technique to protein modeling by aligning representations from protein language models with",
+    "life-sciences": "Multimodal protein language models. Proteins are defined by amino acid sequences and three-dimensional structures,"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:38:56+00:00",
+  "classification_input_hash": "467b7f1dd16d3c15816326d9da85013c209312b405c0dc57433e79d07892972c"
+}

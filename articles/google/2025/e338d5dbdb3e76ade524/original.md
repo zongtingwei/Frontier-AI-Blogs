@@ -9,7 +9,7 @@ How to factor 2048 bit RSA integers with less than a
                                             Craig Gidney
 
                                             Google Quantum AI, Santa Barbara, California 93117, USA
-                                            June 9, 2025
+                                            July 26, 2025
 
 
 

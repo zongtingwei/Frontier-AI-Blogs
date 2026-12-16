@@ -1,0 +1,69 @@
+{
+  "id": "7e8f22d4b77904705739",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2211.01335",
+  "canonical_url": "https://arxiv.org/pdf/2211.01335",
+  "final_url": "https://arxiv.org/pdf/2211.01335",
+  "aliases": [
+    "https://arxiv.org/pdf/2211.01335"
+  ],
+  "published_at": "2023-05-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2023/7e8f22d4b77904705739",
+  "content_hash": "8f54c23c6e070b213d6037bf7beaa28ee85483f9d7c65acb9e2874b4c861f05e",
+  "file_hash": "ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264",
+  "file_path": "files/ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264",
+      "content_hash": "8f54c23c6e070b213d6037bf7beaa28ee85483f9d7c65acb9e2874b4c861f05e",
+      "path": "files/ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264.pdf",
+      "archived_at": "2026-12-16T04:38:53+00:00"
+    }
+  ],
+  "word_count": 10663,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:38:53+00:00",
+  "last_checked_at": "2026-12-16T04:38:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwenlm.github.io/blog/chinese-clip"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "DAMO Academy, Alibaba Group",
+    "reason": "Technical research on Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese. The author affiliations identify Alibaba as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:38:53+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In this work, we propose Chinese CLIP"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:38:53+00:00",
+  "classification_input_hash": "491eb15803b2e34c776d2d6b184ae3e9bea98e5e9eb2cef72095c84338197a61"
+}

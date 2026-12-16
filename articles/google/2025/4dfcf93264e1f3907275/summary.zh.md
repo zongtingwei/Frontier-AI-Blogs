@@ -1,28 +1,28 @@
 ---
 article_id: 4dfcf93264e1f3907275
-source_content_hash: 743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8
-generated_at: '2026-11-16T15:42:59+00:00'
+source_content_hash: 249eff2ab1381a85650bcb470c44b26e1112a82d0ce0b22f6d820ac1c479549c
+generated_at: '2026-12-16T04:06:54+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 743dc7b018034d7b40c7
-source_anchor: FGN generates ensembles via learned model-perturbations with an ensemble
-  of appropriately constrained models
+batch_id: 249eff2ab1381a85650b
+source_anchor: "trained directly to minimize the continuous rank probability\n   \
+  \                                      score (CRPS) of per-location forecasts"
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:42:59+00:00'
-  source_content_hash: 743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8
+  checked_at: '2026-12-16T04:06:54+00:00'
+  source_content_hash: 249eff2ab1381a85650bcb470c44b26e1112a82d0ce0b22f6d820ac1c479549c
   reading_scope: full_text
 ---
 
-# FGN：基于边际分布训练的联合概率天气预报技术报告
+# FGN 技术报告：基于边际分布训练的联合概率天气预报模型
 
-本报告介绍 Google DeepMind 的 FGN（functional generative networks）概率集合天气预报方法。FGN 用 4 个独立训练的模型构成模型集成以刻画认知不确定性，每个模型通过 32 维噪声向量经条件归一化层注入参数扰动以刻画偶然不确定性；模型仅以各位置变量的 CRPS（fair 估计）边际损失训练，却在 0.25° 分辨率、6 小时步长、15 天预报中捕捉到空间与跨变量联合结构。训练数据为 ERA5 预训练加 HRES-fc0 微调（训练至 2022 年，2023 年测试），在 CRPS、RMSE、集合校准、空间池化 CRPS、衍生量和热带气旋路径等指标上全面优于 GenCast（CRPS 平均改进 6.5%，RMSE 平均改进 5.8%，气旋路径在 3-5.5 天领先期平均约领先 24 小时，均 p<0.05）；与 ENS 相比 CRPS 平均改进 10.8%。单条 15 天轨迹推理约 1 分钟，比 GenCast 快 8 倍。报告还指出蜂窝状高频伪影、个别训练种子不稳定等缺陷。
+这是 Google DeepMind 的技术报告，介绍功能生成网络 FGN（Functional Generative Networks）用于全球中期集合概率天气预报。方法上，FGN 用 4 个独立训练的模型（deep ensembles）刻画认知不确定性，每个模型通过低维（32 维）噪声向量注入条件归一化层、等价于在参数空间采样扰动，来刻画偶然不确定性；训练仅以各位置边际分布的 fair CRPS 为损失，先在 ERA5 上分阶段预训练，再用 HRES-fc0 做最多 8 步自回归微调。模型采用类似 GenCast 的 GNN 编码器加图 Transformer 处理器，但更大（约 180m 参数，latent 维度 768、24 层），6 小时步长生成 15 天预报。在 2023 年 HRES-fc0 测试年上，FGN 的 CRPS 在 99.9% 目标上优于 GenCast（平均改善 6.5%），集合均值 RMSE 全面更优（平均 5.8%），空间池化 CRPS 平均改善 8.7%/7.5%，热带气旋路径误差在 3-5.5 天提前期约相当于提前 24 小时（p<0.05），对 ENS 的 CRPS 平均改善超 10%。生成单条 15 天轨迹在单块 TPU v5p 上不到 1 分钟，比 GenCast 快约 8 倍。报告还讨论了'蜂窝状'网格伪影、个别坏训练种子导致的不稳定 rollout 等局限。
 
-**阅读价值：**可用于了解一种仅用边际 CRPS 损失即可学到联合分布结构的集合预报建模思路，以及其与扩散模型 GenCast 的架构、训练阶段、评测指标（CRPS、spread-skill、REV、谱分析、气旋跟踪）对比细节，为概率天气预报模型设计提供参考。
+**阅读价值：**可了解仅用边际 CRPS 损失训练却在参数空间注入低维噪声从而捕获联合空间结构的建模思路，以及其与 GenCast/ENS 在确定性、概率性、极端天气 REV 和气旋路径上的对比结果与消融（模型大小、集成、自回归训练的贡献），对概率集合预报模型设计和评测方法有直接参考价值。
 
-**证据与限制：**结果基于报告自设的 2023 年 HRES-fc0 测试集和官方自报指标，与 ENS 对比时集合成员数不同且独立性假设不严格成立；降水因地面真值质量存疑被移出主图；热带气旋路径部分改进来自 6 小时步长与 TempestExtremes 跟踪器配合；直接预测气旋的扩展仅为内部初步评估，未含完整验证。
+**证据与限制：**结果基于 ERA5/HRES-fc0 数据和 2023 年测试年、IBTrACS 气旋真值及 TempestExtremes 跟踪器，属模型自报评测而非业务独立验证；部分路径改善源于 6 小时步长（报告用 12h 版本做了消融）；存在蜂窝状伪影、坏种子不稳定 rollout、个别 REV 场景无显著优势；FGN 比 ENS 对比时 CRPS 估计量的独立性假设不完全满足； precipitation 因真值质量存疑仅放附录。
 
 [原文](https://arxiv.org/pdf/2506.10772)

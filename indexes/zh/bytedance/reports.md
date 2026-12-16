@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/bytedance/reports.md)
 
-**19 份报告** · PDF、原文与中英文摘要
+**42 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://seed.bytedance.com/)
 
@@ -23,10 +23,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 3 份报告</summary>
+<summary><strong>2026</strong> · 4 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-10-14 | [Video Depth Anything：面向超长视频的时间一致深度估计技术报告](../../../articles/bytedance/2026/f068c7cd563b03fe9177/README.md) | 其他 | [PDF](../../../articles/bytedance/2026/f068c7cd563b03fe9177/files/188e1aa3bc19506fa2069df3f3b30161b9aab9f67a4d020b3a8855d36642a5fb.pdf?raw=1) |
 | 2026-07-02 | [EdgeBench技术报告：测量智能体从真实环境学习的扩展律](../../../articles/bytedance/2026/b58bdbd9fa117bbf1423/README.md) | 大模型 | [PDF](../../../articles/bytedance/2026/b58bdbd9fa117bbf1423/files/b1089ca94b391dda45a7bbcdc6a7a024161107043828aded5c72c10e5a39172b.pdf?raw=1) |
 | 2026-02-28 | [VINCIE：从视频学习上下文图像编辑的技术报告](../../../articles/bytedance/2026/17c46316335ba6d3166a/README.md) | 大模型 | [PDF](../../../articles/bytedance/2026/17c46316335ba6d3166a/files/ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39.pdf?raw=1) |
 | 2026-01-23 | [Stable-DiffCoder：块扩散代码大语言模型技术报告](../../../articles/bytedance/2026/b5d73f91c4757f622996/README.md) | 大模型 | [PDF](../../../articles/bytedance/2026/b5d73f91c4757f622996/files/bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770.pdf?raw=1) |
@@ -34,19 +35,41 @@
 </details>
 
 <details>
-<summary><strong>2025</strong> · 9 份报告</summary>
+<summary><strong>2025</strong> · 31 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2025-12-08 | [DiTAR报告：扩散Transformer与自回归建模结合的语音生成方法](../../../articles/bytedance/2025/32f847e23db69322d590/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/32f847e23db69322d590/files/05fc0b6f3d79b9f21b5a7af6e9c7d6b3b7e607cf03557f2d03b6f0608e5df117.pdf?raw=1) |
+| 2025-10-09 | [BFS-Prover 技术报告：面向 LLM 自动定理证明的可扩展 Best-First 树搜索](../../../articles/bytedance/2025/929cfec874d5162d13bc/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/929cfec874d5162d13bc/files/9c2a3c5d38a4157f9905baa9ea784d274ae5e8fc1f483f4222ef5563f3342a4a.pdf?raw=1) |
+| 2025-10-09 | [液态电解液配方统一预测与生成框架技术报告](../../../articles/bytedance/2025/87a94bee88335bca7cda/README.md) | 其他 | [PDF](../../../articles/bytedance/2025/87a94bee88335bca7cda/files/d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a.pdf?raw=1) |
+| 2025-10-01 | [APT：扩散模型对抗后训练实现一步生成视频与图像（ByteDance Seed 技术报告）](../../../articles/bytedance/2025/901ca71193318b520555/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/901ca71193318b520555/files/0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46.pdf?raw=1) |
+| 2025-09-23 | [GR-3 技术报告：面向双臂移动机器人的视觉-语言-动作模型](../../../articles/bytedance/2025/c3b6e210e9fc47330a5d/README.md) | 其他 | [PDF](../../../articles/bytedance/2025/c3b6e210e9fc47330a5d/files/fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536.pdf?raw=1) |
+| 2025-09-23 | [Seed1.5-VL 技术报告：多模态理解与推理基础模型](../../../articles/bytedance/2025/773d192eaa4994363ae3/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/773d192eaa4994363ae3/files/6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105.pdf?raw=1) |
+| 2025-09-13 | [Seed LiveInterpret 2.0：端到端同声传译语音到语音翻译与声音克隆技术报告](../../../articles/bytedance/2025/ce84536d93238d10df41/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/ce84536d93238d10df41/files/15c941e9ef12127dcabe1d7995fcae95b097262c4ec45af64027999524694e38.pdf?raw=1) |
+| 2025-09-06 | [Seed Diffusion Preview 技术报告：高速推理的离散扩散代码大模型](../../../articles/bytedance/2025/f7fe3c5021f7fcbc66e6/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/f7fe3c5021f7fcbc66e6/files/05f89e9351579152a37bafdbf53c4921c027d8ddaa9276420eaf99f8d386fc56.pdf?raw=1) |
 | 2025-09-05 | [UI-TARS-2 技术报告：多轮强化学习驱动的 GUI 智能体](../../../articles/bytedance/2025/df3a2fb63c3e425bcc87/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/df3a2fb63c3e425bcc87/files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf?raw=1) |
 | 2025-08-22 | [Seed-X：7B参数多语言翻译大模型技术报告](../../../articles/bytedance/2025/cbf3bc00ed3069198ff6/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/cbf3bc00ed3069198ff6/files/d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181.pdf?raw=1) |
-| 2025-08-04 | [VeOmni 技术报告：面向任意模态大模型训练的模型中心分布式训练框架](../../../articles/bytedance/2025/079822711d24a163087f/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/079822711d24a163087f/files/0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6.pdf?raw=1) |
+| 2025-08-04 | [VeOmni 技术报告：面向任意模态大模型训练的模型中心分布式训练框架](../../../articles/bytedance/2025/079822711d24a163087f/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/079822711d24a163087f/files/e64a31f6e52edd156dd8f966e6b5b0dc044e70441bd71667f747c24bbc9150bc.pdf?raw=1) |
 | 2025-07-29 | [BAGEL 技术报告：统一多模态理解与生成的开源基础模型及涌现能力分析](../../../articles/bytedance/2025/09b3ce89e03799a27daf/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/09b3ce89e03799a27daf/files/f3bfc2f750c5426b2f50fdef42d39794d54a466daa2f21af657140e1605c6733.pdf?raw=1) |
-| 2025-07-23 | [GR-3 技术报告：基于视觉-语言-动作模型的通用机器人操作策略](../../../articles/bytedance/2025/c3b6e210e9fc47330a5d/README.md) | 其他 | [PDF](../../../articles/bytedance/2025/c3b6e210e9fc47330a5d/files/9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f.pdf?raw=1) |
-| 2025-06-13 | [Seed1.5-VL 技术报告：字节跳动视觉语言基础模型](../../../articles/bytedance/2025/773d192eaa4994363ae3/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/773d192eaa4994363ae3/files/31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4.pdf?raw=1) |
-| 2025-06-06 | [SeedEdit 3.0 技术报告：快速高质量的生成式图像编辑](../../../articles/bytedance/2025/aaac32a4b9dd1695c623/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/aaac32a4b9dd1695c623/files/1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c.pdf?raw=1) |
+| 2025-06-28 | [Seedream 3.0 技术报告：中英双语图像生成基础模型](../../../articles/bytedance/2025/4aee792b1068f8b1dc4c/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/4aee792b1068f8b1dc4c/files/b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497.pdf?raw=1) |
+| 2025-06-22 | [视频生成距离世界模型有多远：物理定律视角的系统性评测报告](../../../articles/bytedance/2025/7cd1da82e7d1c3541012/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/7cd1da82e7d1c3541012/files/93012d8b69deb6143b4e8c56e1051ce6403db80bc43c6e764cdfa465722e5f00.pdf?raw=1) |
+| 2025-06-12 | [多模态蛋白质语言模型设计空间的系统研究（DPLM-2 改进技术报告）](../../../articles/bytedance/2025/f506c3c46b014b52c222/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/bytedance/2025/f506c3c46b014b52c222/files/a3974636fc707922c15dbd6225ffd5e806e877f6ebbee179f99f460396bd6139.pdf?raw=1) |
+| 2025-06-06 | [SeedEdit 3.0 技术报告：快速高质量的生成式图像编辑](../../../articles/bytedance/2025/aaac32a4b9dd1695c623/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/aaac32a4b9dd1695c623/files/fa16969e542a61ca18d81961727718b154637d18257420593627ab91a03106f6.pdf?raw=1) |
+| 2025-04-25 | [ShadowKV：面向高吞吐长上下文 LLM 推理的低秩键缓存与稀疏注意力系统报告](../../../articles/bytedance/2025/d07575a73f837a184fcc/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/d07575a73f837a184fcc/files/586ed08568342cc595f1899fb916526383758b9ef11fc0239054d7ef2c620970.pdf?raw=1) |
 | 2025-04-10 | [Seed1.5-Thinking 技术报告：基于强化学习的推理模型](../../../articles/bytedance/2025/27e9c2e640bd6d1e8314/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/27e9c2e640bd6d1e8314/files/45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd.pdf?raw=1) |
 | 2025-04-03 | [Multi-SWE-bench：面向多语言 issue 解决任务的技术报告](../../../articles/bytedance/2025/13dfc58a917cd0543351/README.md) | 大模型 · 生产力 | [PDF](../../../articles/bytedance/2025/13dfc58a917cd0543351/files/4de921d8d88a016762ad1680ec8f5b24381c8c69442e96a4265a50f1bce31d92.pdf?raw=1) |
+| 2025-04-03 | [PAR：并行化自回归视觉生成技术报告](../../../articles/bytedance/2025/0218819dfdaddd6a85ef/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/0218819dfdaddd6a85ef/files/8f24615ecd3070095274daf17b20c411745feaf4cd3ec3aeb294b5544bc600a7.pdf?raw=1) |
+| 2025-03-28 | [SuperGPQA 技术报告：覆盖285个研究生学科的大语言模型评测基准](../../../articles/bytedance/2025/320e2d020fad198dfb97/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/320e2d020fad198dfb97/files/088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682.pdf?raw=1) |
+| 2025-03-24 | [Dora：面向3D形状VAE的锐边采样与评测基准技术报告](../../../articles/bytedance/2025/b23d25212a65143bbcdb/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/b23d25212a65143bbcdb/files/be98ebfb30ea3ee07ee4a7e8ba94a2bb6c87608f283b8737505221a4c8579dbd.pdf?raw=1) |
+| 2025-03-22 | [SeedVR：基于扩散Transformer的通用视频修复技术报告](../../../articles/bytedance/2025/2ac043729bf734ad6a4d/README.md) | 其他 | [PDF](../../../articles/bytedance/2025/2ac043729bf734ad6a4d/files/2c7af7b4f86e5ce561f0c0fa5452b7ac6fae082d3285c616222b79bc03730caf.pdf?raw=1) |
+| 2025-03-10 | [Seedream 2.0：原生中英双语图像生成基础模型技术报告](../../../articles/bytedance/2025/e04900f4f3c13a6961d4/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/e04900f4f3c13a6961d4/files/95f8f877d5dc4ea5c870b3dded31dc3c18e4f61ce6f51ef2bf82626e9a5c1968.pdf?raw=1) |
+| 2025-03-05 | [VideoWorld：从无标注视频学习知识的自回归视频生成模型技术报告](../../../articles/bytedance/2025/63b47b5a2ac101fd786d/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/63b47b5a2ac101fd786d/files/74aadabe364d6b57eb3eb8b589d13465d8bf25ccebf9589977f85d5bda3b5604.pdf?raw=1) |
+| 2025-03-04 | [Comet：面向 MoE 的细粒度计算-通信重叠系统技术报告](../../../articles/bytedance/2025/80ca6493133c4f56a8ae/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/80ca6493133c4f56a8ae/files/7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957.pdf?raw=1) |
+| 2025-02-28 | [FlexPrefill：面向长序列推理的上下文感知动态稀疏注意力机制报告](../../../articles/bytedance/2025/93115b27cb252aa5b5e2/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/93115b27cb252aa5b5e2/files/d2240298d13ad238d6a0f8c9332dc65321cbcd269f9cca2ebb32d1858063ffe2.pdf?raw=1) |
+| 2025-02-06 | [UltraMem 超稀疏记忆网络技术报告](../../../articles/bytedance/2025/1179a89f61e001e12c9c/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/1179a89f61e001e12c9c/files/e1f1689dc92c57cebf2df8a6abe62373777b8fe8feca6d4fdd3e37c8a08e5ef8.pdf?raw=1) |
+| 2025-02-05 | [Shot2Story：多镜头视频综合理解基准报告](../../../articles/bytedance/2025/fb5151ed26aacda66e97/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/fb5151ed26aacda66e97/files/deb13689a1f113a3d365a7fea08861051e6470d5cd7320574c1cdac75e196acd.pdf?raw=1) |
+| 2025-01-21 | [UI-TARS技术报告：原生GUI自动交互Agent模型](../../../articles/bytedance/2025/765b3af087dbe7cd7a38/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/765b3af087dbe7cd7a38/files/999d01bdd86eb39df1c322d7ab2a48f9f10d8f8a6cb2af913591612712b3964e.pdf?raw=1) |
+| 2025-01-20 | [X-Dyna：面向动态细节的单图人体动画技术报告](../../../articles/bytedance/2025/a0fc2dc8120f49415e6c/README.md) | 大模型 | [PDF](../../../articles/bytedance/2025/a0fc2dc8120f49415e6c/files/5b02d4b0d9ac1a976bb69d71074f4a4c10839c256956e390ed5aaaddf3d4ee01.pdf?raw=1) |
 
 </details>
 

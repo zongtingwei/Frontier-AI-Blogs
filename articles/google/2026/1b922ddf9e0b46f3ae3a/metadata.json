@@ -1,0 +1,66 @@
+{
+  "id": "1b922ddf9e0b46f3ae3a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.07304",
+  "canonical_url": "https://arxiv.org/pdf/2610.07304",
+  "final_url": "https://arxiv.org/pdf/2610.07304",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.07304"
+  ],
+  "published_at": "2026-12-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/1b922ddf9e0b46f3ae3a",
+  "content_hash": "cc83e9a951be9620436b99569be2c87b9e8f5f8ac098caa2d89965e67f41ba17",
+  "file_hash": "8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63",
+  "file_path": "files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63",
+      "content_hash": "cc83e9a951be9620436b99569be2c87b9e8f5f8ac098caa2d89965e67f41ba17",
+      "path": "files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf",
+      "archived_at": "2026-12-16T04:38:58+00:00"
+    }
+  ],
+  "word_count": 6904,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:38:58+00:00",
+  "last_checked_at": "2026-12-16T04:38:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google DeepMind, London, UK",
+    "reason": "Author affiliation explicitly lists Google DeepMind; other authors are university-affiliated.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:04:32+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:38:58+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:38:58+00:00",
+  "classification_input_hash": "9a1b4a5aedb8db9119b6b87822031e1f4e279336a212dd9ed1494b64cc59c4fc"
+}

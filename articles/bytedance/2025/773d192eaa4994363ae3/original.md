@@ -29,7 +29,7 @@ arXiv:2505.07062v1 [cs.CV] 11 May 2025
                                          data construction, and training at various stages, hoping that this report can inspire further
                                          research. Seed1.5-VL is now accessible on Volcano Enginea .
 
-                                         Date: June 13, 2025
+                                         Date: September 23, 2025
                                          Correspondence: shiguang.sg@bytedance.com
                                            a Model ID: doubao-1-5-thinking-vision-pro-250428
 
@@ -1204,8 +1204,8 @@ efficient checkpoint saving and resuming.
 This section is structured as follows. Quantitative results on public benchmarks are presented in section 6.1,
 followed by an assessment of performance on agentic tasks in section 6.2. The design of our internal benchmark
 and a comparison of our model against industry-leading models are subsequently detailed in section 6.3. Model
-limitations are discussed in section 6.4. Qualitative examples are provided in appendix A, and comprehensive
-evaluation settings are described in appendix B.
+limitations are discussed in section 6.4. Qualitative examples are provided in section A, and comprehensive
+evaluation settings are described in section B.
 
 6.1     Public Benchmarks
 6.1.1    Vision Encoder as a Zero-shot Classifier
@@ -1296,64 +1296,64 @@ the three tasks to evaluate Seed1.5-VL’s capability on 3D spatial understandin
 
 ## Page 24
 
-Capability      Benchmark              Seed       Seed             Gemini     OpenAI     Claude       OpenAI         Qwen
-                                        1.5-VL     1.5-VL           2.5 Pro    o1         3.7 Sonnet   GPT-4o         2.5-VL 72B
-                                        thinking   non-thinking     thinking   thinking   thinking     non-thinking   non-thinking
-                                                                                              ∗            ∗
-                 MMMU                   77.9       73.6             81.7       77.6       75.2         70.7           70.2
-                 MMMU-Pro               67.6       59.9             68.8∗      66.4∗      50.1∗        54.5∗          51.1
-                 MathVision             68.7       65.5             73.3∗      63.2∗      58.6∗        31.2∗          38.1
-                 OlympiadBench          65.0       60.4             69.8∗      48.5∗      54.2∗        25.9∗          35.9
- Multimodal      MathVista              85.6       83.0             82.7∗      71.8       74.5∗        63.8∗          74.8
+Capability       Benchmark              Seed       Seed             Gemini     OpenAI     Claude       OpenAI         Qwen
+                                         1.5-VL     1.5-VL           2.5 Pro    o1         3.7 Sonnet   GPT-4o         2.5-VL 72B
+                                         thinking   non-thinking     thinking   thinking   thinking     non-thinking   non-thinking
+                                                                                               ∗            ∗
+                  MMMU                   77.9       73.6             81.7       77.6       75.2         70.7           70.2
+                  MMMU-Pro               67.6       59.9             68.8∗      66.4∗      50.1∗        54.5∗          51.1
+                  MathVision             68.7       65.5             73.3∗      63.2∗      58.6∗        31.2∗          38.1
+                  OlympiadBench          65.0       60.4             69.8∗      48.5∗      54.2∗        25.9∗          35.9
+ Multimodal       MathVista              85.6       83.0             82.7∗      71.8       74.5∗        63.8∗          74.8
  reasoning
-                 V*                     89.0       89.5             79.1∗      69.7∗      86.4∗        73.9∗          86.4
-                 VLM are Blind          92.1       90.8             84.3∗      57.0∗      69.0∗        50.4∗          69
-                 ZeroBench (main)       2          0                3∗         0∗         3∗           0∗             0
-                 ZeroBench (sub)        30.8       29.0             26.0∗      20.2∗      20.4∗        19.6∗          13.0
-                 VisuLogic              35.0       33.0             31.0∗      29.0∗      24.8∗        26.3∗          28.0
-                 RealWorldQA            78.4       77.0             78.0∗      77.1∗      67.8∗        76.2∗          75.7
-                 SimpleVQA              63.4       63.1             62.0∗      58.8∗      50.1∗        52.4∗          52.4
- General         MMStar                 77.8       76.2             77.5∗      67.5∗      68.8∗        65.1∗          70.8
+                  V*                     89.0       89.5             79.1∗      69.7∗      86.4∗        73.9∗          86.4
+                  VLM are Blind          92.1       90.8             84.3∗      57.0∗      69.0∗        50.4∗          69
+                  ZeroBench (main)       2          0                3∗         0∗         3∗           0∗             0
+                  ZeroBench (sub)        30.8       29.0             26.0∗      20.2∗      20.4∗        19.6∗          13.0
+                  VisuLogic              35.0       33.0             31.0∗      29.0∗      24.8∗        26.3∗          28.0
+                  RealWorldQA            78.4       77.0             78.0∗      77.1∗      67.8∗        76.2∗          75.7
+                  SimpleVQA              63.4       63.1             62.0∗      58.8∗      50.1∗        52.4∗          52.4
+ General          MMStar                 77.8       76.2             77.5∗      67.5∗      68.8∗        65.1∗          70.8
  visual
- question        MMBench-en             89.9       88.0             90.1∗      83.8∗      82.0∗        84.3∗          88.6
- answering       MMBench-cn             89.1       88.1             89.7∗      81.3∗      82.7∗        82.0∗          87.9
-                 MMVP                   69.3       70.7             70.7∗      −†         −†           70.7∗          66.7
-                 HallusionBench         60.3       60.0             63.7∗      55.6∗      58.3∗        56.2∗          55.2
-                 TextVQA                81.8       84.2             76.8∗      66.2∗      62.4∗        81.4∗          83.5
-                 AI2D                   87.3       88.5             88.4∗      79.5∗      82.1∗        84.9∗          88.7
-                 ChartQA                89.1       87.4             83.3∗      83.1∗      56.5∗        86.7∗          89.5
+ question         MMBench-en             89.9       88.0             90.1∗      83.8∗      82.0∗        84.3∗          88.6
+ answering        MMBench-cn             89.1       88.1             89.7∗      81.3∗      82.7∗        82.0∗          87.9
+                  MMVP                   69.3       70.7             70.7∗      −†         −†           70.7∗          66.7
+                  HallusionBench         60.3       60.0             63.7∗      55.6∗      58.3∗        56.2∗          55.2
+                  TextVQA                81.8       84.2             76.8∗      66.2∗      62.4∗        81.4∗          83.5
+                  AI2D                   87.3       88.5             88.4∗      79.5∗      82.1∗        84.9∗          88.7
+                  ChartQA                89.1       87.4             83.3∗      83.1∗      56.5∗        86.7∗          89.5
  Document
  and chart
-                 InfographicVQA         91.2       89.3             84.3∗      65.4∗      66.5∗        79.2∗          87.3
- understanding   DocVQA                 96.9       96.7             94.0∗      81.6∗      87.4∗        66.2∗          96.4
-                 OCRBench               861        881              866∗       750∗       793∗         806∗           885
-                 CharXiv (RQ)           60.2       59.8             69.9∗      55.1∗      68.9∗        52.0∗          49.7∗
-                 CharXiv (DQ)           92.6       92.6             94.4∗      88.9∗      92.0∗        86.5∗          87.4∗
-                 BLINK                  72.1       70.2             70.6∗      66.1∗      62.5∗        65.9∗          64.4
-                 LVIS-MG                72.5       73.8             63.8∗      −†         −†           −†             −†
- Grounding       VisualWebBench         87.3       88.0             87.3∗      80.9∗      85.9∗        80.2∗          82.3∗
- & counting      RefCOCO-avg            91.3       91.6             74.6∗      −†         −†           −†             90.3
-                 CountBench             93.7       93.5             91.0∗      86.6∗      86.1∗        85.7∗          93.6
-                 FSC-147 ↓              17.9       18.6             24.5∗      34.3∗      33.4∗        46.8∗          28.6∗
-                 DA-2K                  91.7       91.9             73.0∗      72.3∗      40.1∗        66.9∗          69.6∗
+                  InfographicVQA         91.2       89.3             84.3∗      65.4∗      66.5∗        79.2∗          87.3
+ understanding    DocVQA                 96.9       96.7             94.0∗      81.6∗      87.4∗        66.2∗          96.4
+                  OCRBench               861        881              866∗       750∗       793∗         806∗           885
+                  CharXiv (RQ)           60.2       59.8             69.9∗      55.1∗      68.9∗        52.0∗          49.7∗
+                  CharXiv (DQ)           92.6       92.6             94.4∗      88.9∗      92.0∗        86.5∗          87.4∗
+                  BLINK                  72.1       70.2             70.6∗      66.1∗      62.5∗        65.9∗          64.4
+                  LVIS-MG                72.5       73.8             63.8∗      −†         −†           −†             −†
+ Grounding        VisualWebBench         87.3       88.0             87.3∗      80.9∗      85.9∗        80.2∗          82.3∗
+ & counting       RefCOCO-avg            91.3       91.6             74.6∗      −†         −†           −†             90.3
+                  CountBench             93.7       93.5             91.0∗      86.6∗      86.1∗        85.7∗          93.6
+                  FSC-147 ↓              17.9       18.6             24.5∗      34.3∗      33.4∗        46.8∗          28.6∗
+                  DA-2K                  91.7       91.9             73.0∗      72.3∗      40.1∗        66.9∗          69.6∗
  3D Spatial
- understanding   NYU-Depth V2 ↓         13.6       11.6             27.5∗      82.1∗      92.4∗        73.8∗          35.5∗
-                 All-Angles Bench       58.6       59.0             53.4∗      54.0∗      50.0         49.1∗          55.7
- * Results self-collected via API in April 2025.
- † Invalid results due to failures in following format requirements.
+ understanding    NYU-Depth V2 ↓         13.6       11.6             27.5∗      82.1∗      92.4∗        73.8∗          35.5∗
+                  All-Angles Bench       58.6       59.0             53.4∗      54.0∗      50.0         49.1∗          55.7
+  * Results self-collected via API in April 2025.
+  † Invalid results due to failures in following format requirements.
 
 
-Table 6 Performance of Seed1.5-VL on public visual-language benchmarks (appendix B.3) compared to previous
-models. All benchmarks are evaluated with greedy decoding except for Claude-3.7 Sonnet where a default sampling
-mode is recommended. We report Pass@1 in these benchmarks. For FSC-147 and NYU-Depth V2, Mean Absolute
-Error (MAE) and Absolute Relative Error (AbsRel) are used as the metrics, respectively, so lower numbers are better.
-For all other benchmarks, higher numbers are better. The highest score in each benchmark is marked in bold, and the
+Table 6 Performance of Seed1.5-VL on public visual-language benchmarks (section B.3) compared to previous models.
+All benchmarks are evaluated with greedy decoding except for Claude-3.7 Sonnet where a default sampling mode
+is recommended. We report Pass@1 in these benchmarks. For FSC-147 and NYU-Depth V2, Mean Absolute Error
+(MAE) and Absolute Relative Error (AbsRel) are used as the metrics, respectively, so lower numbers are better. For
+all other benchmarks, higher numbers are better. The highest score in each benchmark is marked in bold, and the
 second is underlined.
 
 
 
 
-                                                               24
+                                                                24
 
 ## Page 25
 
@@ -1621,7 +1621,7 @@ Consequently, we developed our in-house benchmarks guided by several core princi
    beyond traditional rule-based metrics. The prompts and reference answers utilized by these “evaluator”
    models undergo continuous refinement to ensure high evaluation fidelity. Current evaluator accuracy
    averages above 95% for multiple-choice or simple-answer questions (e.g., single word/number responses)
-   and exceeds 90% for open-ended questions (further details in appendix B.1).
+   and exceeds 90% for open-ended questions (further details in section B.1).
  • Mitigation of Benchmark Overfitting: To prevent inflated performance scores resulting from model
    overfitting to the benchmark data, we implement a rigorous data deduplication pipeline. Furthermore,
    task types and data sources within the benchmarks are periodically refreshed.
@@ -1630,7 +1630,7 @@ Consequently, we developed our in-house benchmarks guided by several core princi
    feasible. We structure the benchmarks across numerous distinct dimensions, resulting in over 100 tasks and
    more than 12,000 samples from varied sources and domains. This includes a dedicated Out-of-Distribution
    (OOD) category featuring unconventional tasks designed to probe model generalization capabilities. A
-   detailed taxonomy of targeted capabilities is provided in appendix B.1.
+   detailed taxonomy of targeted capabilities is provided in section B.1.
 
 6.3.2      Comparison with State-of-the-arts
 
@@ -1670,7 +1670,7 @@ We compare Seed1.5-VL with leading industry models (Gemini 2.5 Pro, OpenAI o1, O
 ## Page 30
 
 for improvement on this benchmark, unlike many public benchmarks nearing saturation above 80 in table 6.
-A more comprehensive comparison including non-thinking models can be found in appendix B.2.
+A more comprehensive comparison including non-thinking models can be found in section B.2.
 Seed1.5-VL achieves the second-highest overall score. It achieves state-of-the-art performance in OOD, Agent,
 Atomic Instruction Following categories, and shows strong capabilities in STEM and Document & Diagram
 Understanding. Its primary weaknesses relative to the top performer are observed in knowledge, reasoning,
@@ -1692,7 +1692,7 @@ Complementary to standardized evaluations, an internal Chatbot platform was deve
 ability to integrate multiple atomic capabilities in complex real-world scenarios. Three representative examples
 are highlighted. First, the model successfully solves a Rebus puzzle shown in figure 7, leveraging its OCR,
 knowledge retrieval, and reasoning abilities. Additional examples, some of which may be challenging for
-humans, are provided in appendix A.3. In the second example (figure 8), it processes code captured from a
+humans, are provided in section A.3. In the second example (figure 8), it processes code captured from a
 challenging visual input (a shiny whiteboard), analyzes and corrects errors, and validates the corrected code
 using user-provided examples. In the third example (figure 23), the model parses a diagram of an unseen
 format, performing “inverse graphics” to generate the underlying Mermaid code while adhering to a specific
@@ -1783,14 +1783,13 @@ illustrating such failure cases are provided in figure 25. A potential direction
 incorporation of image generation capabilities into the foundation model, which could further enable visual
 chain-of-thought mechanisms. This approach remains a subject for future research.
 Additionally, VLMs sometimes still produce incorrect inferences, particularly in tasks such as visual puzzles.
-
+These reasoning errors may stem from underlying perceptual mistakes (misinterpreting shapes or conditions)
 
 
                                                        31
 
 ## Page 32
 
-These reasoning errors may stem from underlying perceptual mistakes (misinterpreting shapes or conditions)
 or from limitations in the logical deduction process itself. In tasks requiring planning or adherence to complex
 instructions, Seed1.5-VL may overlook specific conditions or introduce unfounded assumptions, which can
 lead to incomplete or invalid responses.
@@ -2625,7 +2624,7 @@ A.1   Reasoning Cases: Visual Reasoning
 
 A.2   Reasoning Cases: Geolocation Prediction
 
-                                                         Input image
+                                                       Input image
 
 
 
@@ -2667,7 +2666,7 @@ during LongCoT RL.
 
 
 
-                                                               49
+                                                            49
 
 ## Page 50
 
@@ -3142,8 +3141,6 @@ A.14   Multilingual OCR Parsing
                                              | Beef Tripe (牛百叶) | 2 | $15.96 |
                                              | House Beef Throat (牛黄喉) | 1 | $11.98 |
 
-
-
 Figure 22 An example of extracting multilingual texts from a long receipt.
 Source: photo taken by an author from the ByteDance Seed team.
 
@@ -3195,8 +3192,6 @@ A.15     Generate Code for a Diagram of Novel Format
 
        S3rd1 --> SWinner[South Winner\nWinner 3rd1 vs 3rd2]
        S3rd2 --> SWinner
-
-
 
 
 Figure 23 An example of model’s several capabilities, such as OCR, coding, instruction following, working together to
@@ -3778,21 +3773,21 @@ max_relative_change.
 <image>
 {question}
 Answer the question using a single word or phrase.
-InfographicVQA.     We collect scores by uploading prediction to the official leaderboard.
+InfographicVQA. We collect scores by uploading prediction to the official leaderboard.
 <image>
 {question}
 Answer the question using a single word or phrase.
-DocVQA.     We collect scores by uploading prediction to the official leaderboard.
+DocVQA.  We collect scores by uploading prediction to the official leaderboard.
 <image>
 {question}
 Answer the question using a single word or phrase.
 OCRBench.     We use the official metric of OCRBench, including lowercase the answers and space removal.
 <image>
 {question}
-CharXiv. We use the official metric of Charxiv.
+CharXiv.    We use the official metric of Charxiv.
 <image>
 {question}
-RealWorldQA.      We use the same metric suggested by OpenCompass.
+RealWorldQA.  We use the same metric suggested by OpenCompass.
 <image>
 Question: {question}
 Options:
@@ -3804,10 +3799,11 @@ Question: {question}
 Options:
 {options}
 Please select the correct answer from the options above.
-MMBench-en.  We use the same metric suggested by OpenCompass.
+MMBench-en.      We use the same metric suggested by OpenCompass.
 <image>
 Question: {question}
 Options:
+
 
 
                                                      72
@@ -3915,6 +3911,7 @@ refers to the person wearing the camera. You will be provided frames from the vi
 sampled evenly across the video. {question} Possible answer choices:{options}
 
 
+
                                            74
 
 ## Page 75
@@ -3968,6 +3965,7 @@ MMVU.      Open-ended:
 Question: {question}
 
 
+
                                            75
 
 ## Page 76
@@ -4018,14 +4016,13 @@ TVBench.
 <video>
 Select the best answer to the following multiple-choice question based on the video.
 Respond with only the letter (A, B, C, D...) of the correct option.
-
+{question} Possible answer choices:
 
 
                                            76
 
 ## Page 77
 
-{question} Possible answer choices:
 {options}
 The best answer is:
 DREAM-1K.

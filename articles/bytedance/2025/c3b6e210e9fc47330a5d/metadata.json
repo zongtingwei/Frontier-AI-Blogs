@@ -14,13 +14,13 @@
   "aliases": [
     "https://arxiv.org/pdf/2507.15493"
   ],
-  "published_at": "2025-07-23",
+  "published_at": "2025-09-23",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/bytedance/2025/c3b6e210e9fc47330a5d",
-  "content_hash": "f1bf696f7428016fd3f7901297cd39561c4e5c6f8cdb92928042d26787ec5227",
-  "file_hash": "9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f",
-  "file_path": "files/9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f.pdf",
+  "content_hash": "7ca3f84acc8e34573bb853d51be2b66ce9dd5e738e392371bb3cab4bf2b8a40e",
+  "file_hash": "fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536",
+  "file_path": "files/fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536.pdf",
   "pages": 20,
   "extraction_quality": {
     "pages": 20,
@@ -32,6 +32,12 @@
       "content_hash": "f1bf696f7428016fd3f7901297cd39561c4e5c6f8cdb92928042d26787ec5227",
       "path": "files/9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f.pdf",
       "archived_at": "2026-11-16T15:22:08+00:00"
+    },
+    {
+      "file_hash": "fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536",
+      "content_hash": "7ca3f84acc8e34573bb853d51be2b66ce9dd5e738e392371bb3cab4bf2b8a40e",
+      "path": "files/fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536.pdf",
+      "archived_at": "2026-12-16T04:37:34+00:00"
     }
   ],
   "word_count": 8913,
@@ -39,27 +45,27 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:22:08+00:00",
-  "last_checked_at": "2026-12-09T01:02:11+00:00",
+  "last_checked_at": "2026-12-16T04:37:34+00:00",
   "resources": [],
   "discovered_via": [
     "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation"
   ],
-  "content_updated_at": "2026-11-16T15:22:08+00:00",
+  "content_updated_at": "2026-12-16T04:37:34+00:00",
   "tags": [],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:22:08+00:00",
+  "file_updated_at": "2026-12-16T04:37:34+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "8b8f0a936f9c442d13571def6e8bf6347336c06e3643fe51e0a06a967dacb65a",
   "ownership": {
     "version": 1,
-    "file_hash": "9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f",
+    "file_hash": "fc42137b00da4b3bd839a51b01fb5b4219c624ebcc4d10375285f6b4bc16d536",
     "publisher": "bytedance",
     "authors": [
       "bytedance"
     ],
-    "evidence": "GR-3 Technical Report\n\n                                                                                     ByteDance Seed",
-    "reason": "ByteDance Seed is listed as the corporate author of the report.",
+    "evidence": "GR-3 Technical Report\n\nByteDance Seed",
+    "reason": "Institutional author is ByteDance Seed; correspondence email at bytedance.com",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:59+00:00"
-  }
+    "checked_at": "2026-12-16T04:37:34+00:00"
+  },
+  "classification_input_hash": "0f4dfe6065ee31b1d671d993b7a15e5385bb44cf673bb25b97873e52ec0844e6"
 }

@@ -1,6 +1,6 @@
 # VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo
 
-[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/e64a31f6e52edd156dd8f966e6b5b0dc044e70441bd71667f747c24bbc9150bc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-08-04
 

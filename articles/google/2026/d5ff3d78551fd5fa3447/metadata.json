@@ -1,0 +1,69 @@
+{
+  "id": "d5ff3d78551fd5fa3447",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Lyria 4 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/lyria-4",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-4-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-4-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/lyria-4",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-4-Model-Card.pdf"
+  ],
+  "published_at": "2026-02-18",
+  "publication_label": "Updated 15 December 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/d5ff3d78551fd5fa3447",
+  "content_hash": "eaa7a214388a9fe5c8878089c877d446bd36484b6fd9009d5eb70304a999eb0f",
+  "file_hash": "f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8",
+  "file_path": "files/f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8",
+      "content_hash": "eaa7a214388a9fe5c8878089c877d446bd36484b6fd9009d5eb70304a999eb0f",
+      "path": "files/f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8.pdf",
+      "archived_at": "2026-12-16T04:39:37+00:00"
+    }
+  ],
+  "word_count": 1136,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T04:35:36+00:00",
+  "first_archived_at": "2026-12-16T04:39:37+00:00",
+  "last_checked_at": "2026-12-16T04:39:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-4-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-16T04:04:49+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Lyria 4 utilizes latent diffusion, applied to temporal audio latents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:37+00:00",
+  "classification_input_hash": "621cab5c92d204dec72ccfee825c0392c6a78bf255e2b940bdcdffd5df8c272d"
+}

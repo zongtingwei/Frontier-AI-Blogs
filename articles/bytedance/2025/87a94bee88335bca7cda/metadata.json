@@ -1,0 +1,65 @@
+{
+  "id": "87a94bee88335bca7cda",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Unified Predictive and Generative Solution for Liquid Electrolyte Formulation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2504.18728",
+  "canonical_url": "https://arxiv.org/pdf/2504.18728",
+  "final_url": "https://arxiv.org/pdf/2504.18728",
+  "aliases": [
+    "https://arxiv.org/pdf/2504.18728"
+  ],
+  "published_at": "2025-10-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/87a94bee88335bca7cda",
+  "content_hash": "2448da4a31370013b8dafc3636dab2afafb5b3134fe24a7e44a9bc93f522a1e1",
+  "file_hash": "d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a",
+  "file_path": "files/d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a.pdf",
+  "pages": 61,
+  "extraction_quality": {
+    "pages": 61,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a",
+      "content_hash": "2448da4a31370013b8dafc3636dab2afafb5b3134fe24a7e44a9bc93f522a1e1",
+      "path": "files/d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a.pdf",
+      "archived_at": "2026-12-16T04:39:14+00:00"
+    }
+  ],
+  "word_count": 21170,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:39:14+00:00",
+  "last_checked_at": "2026-12-16T04:39:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "d3ddc0d3c66aba81ed02c8ede47a7cd1e10a95ceaab485188997dc7982ca3c9a",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed.",
+    "reason": "Technical research on A Unified Predictive and Generative Solution for Liquid Electrolyte Formulation. The author affiliations identify ByteDance as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:14+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:14+00:00",
+  "classification_input_hash": "78f984b3330992214eb3d357523842a45f9a487cd85d0f90485082c265026e1d"
+}

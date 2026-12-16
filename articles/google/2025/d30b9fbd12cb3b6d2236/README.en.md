@@ -1,6 +1,6 @@
 # Defeating Prompt Injections by Design
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-06-24
 

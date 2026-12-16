@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**316 份报告** · PDF、原文与中英文摘要
+**319 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -31,7 +31,7 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 27 份报告</summary>
+<summary><strong>2026</strong> · 28 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -60,6 +60,7 @@
 | 2026-03-03 | [Gemini 3.1 Flash-Lite 模型卡：轻量多模态推理模型的技术报告](../../../articles/google/2026/860b9e6fd6c347264e95/README.md) | 大模型 | [PDF](../../../articles/google/2026/860b9e6fd6c347264e95/files/72730fbcf1b1864afa8245f53644173da025a6f192a77cd6f9fcb33353982d56.pdf?raw=1) |
 | 2026-02-26 | [Gemini 3.1 Flash Image 模型卡：多模态图像生成与编辑技术报告](../../../articles/google/2026/3f879c37e56a4ee18e67/README.md) | 大模型 | [PDF](../../../articles/google/2026/3f879c37e56a4ee18e67/files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf?raw=1) |
 | 2026-02-19 | [Gemini 3.1 Pro 模型卡：模型信息、评测与前沿安全评估](../../../articles/google/2026/225ab70506e7a4df5bae/README.md) | 大模型 | [PDF](../../../articles/google/2026/225ab70506e7a4df5bae/files/70bcda79a248255d2c858600cb1fecae9ea30278c942684754df0bca71ca8315.pdf?raw=1) |
+| 2026-02-18 | [Lyria 4 模型卡：文本与音频驱动的音乐生成与编辑系统技术报告](../../../articles/google/2026/d5ff3d78551fd5fa3447/README.md) | 大模型 | [PDF](../../../articles/google/2026/d5ff3d78551fd5fa3447/files/f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8.pdf?raw=1) |
 | 2026-02-18 | [Lyria 3 模型卡：文本生成音乐系统技术报告](../../../articles/google/2026/5e9b350b2711ddcb612c/README.md) | 大模型 | [PDF](../../../articles/google/2026/5e9b350b2711ddcb612c/files/aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8.pdf?raw=1) |
 | 2026-02-18 | [Lyria 3.5 音乐生成模型技术报告](../../../articles/google/2026/29ac29efd16b67a2e303/README.md) | 大模型 | [PDF](../../../articles/google/2026/29ac29efd16b67a2e303/files/f384089931616399b100493943d436413af7d24013ec1ac40ecccec7d2d8565a.pdf?raw=1) |
 
@@ -131,15 +132,18 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 29 份报告</summary>
+<summary><strong>2026</strong> · 31 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-16 | [WeatherNext 3 技术报告：利用原始观测数据提升全球天气预报的分辨率与性能](../../../articles/google/2026/52447a2c498a8f79bc11/README.md) | 其他 | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/7479547d24ff3f804165eaa1411c4540309da69698b445b1dc452090c59fb4c3.pdf?raw=1) |
+| 2026-12-14 | [打破stellarator对称性的解析三维MHD平衡解技术报告](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/README.md) | 其他 | [PDF](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf?raw=1) |
 | 2026-12-01 | [Gemini科学数据集自动整理技术报告：dataset-curator技能与跨学科基准评测](../../../articles/google/2026/e9a4516e037d30eae17e/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
 | 2026-12-01 | [CellGemma技术报告：用自回归语言模型预测细胞对多样扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
 | 2026-11-30 | [Antigravity 科学引用核查技能技术报告](../../../articles/google/2026/1b65fa1cddb4024b0069/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/1b65fa1cddb4024b0069/files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf?raw=1) |
 | 2026-11-24 | [Humanity's First Exam（HFE）：衡量 LLM 可靠性下限的技术报告](../../../articles/google/2026/7128c20c4d4366153056/README.md) | 大模型 | [PDF](../../../articles/google/2026/7128c20c4d4366153056/files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf?raw=1) |
 | 2026-11-17 | [用AI自动发现经形式化验证的量子程序（技术报告）](../../../articles/google/2026/47e5e195e412074182a9/README.md) | 大模型 | [PDF](../../../articles/google/2026/47e5e195e412074182a9/files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf?raw=1) |
+| 2026-11-16 | [三维鲁棒被动量子存储器 Part I：热稳定性与零温微扰稳定性技术报告](../../../articles/google/2026/f7f2780be8836389c165/README.md) | 其他 | [PDF](../../../articles/google/2026/f7f2780be8836389c165/files/23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572.pdf?raw=1) |
 | 2026-11-11 | [PARDIG技术报告：基于稀疏星载雷达观测的全球降水估计](../../../articles/google/2026/04c9079e2b5a2592bddb/README.md) | 大模型 | [PDF](../../../articles/google/2026/04c9079e2b5a2592bddb/files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf?raw=1) |
 | 2026-11-10 | [AlphaProof Code 技术报告：在机器码层面形式化验证 Signal 协议 libsignal 实现](../../../articles/google/2026/42f70febe1cfe6f7f45f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/42f70febe1cfe6f7f45f/files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf?raw=1) |
 | 2026-11-10 | [MKA 基准：评测多模态知识代理在端到端专业任务上的表现（Google DeepMind 技术报告）](../../../articles/google/2026/0defc3437ed86f220fab/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/0defc3437ed86f220fab/files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf?raw=1) |
@@ -147,7 +151,6 @@
 | 2026-10-20 | [报告：行星尺度地理空间基础模型 PDFM 用于全球公共卫生监测的五项案例评估](../../../articles/google/2026/398173dd9112703c6703/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/398173dd9112703c6703/files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf?raw=1) |
 | 2026-10-16 | [ERA：基于LLM树搜索的自主多病原体疾病预测技术报告](../../../articles/google/2026/527d12684a34af5d5cf4/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/527d12684a34af5d5cf4/files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf?raw=1) |
 | 2026-10-15 | [CANOS-PST：用图神经网络快速优化移相变压器档位缓解电网拥塞](../../../articles/google/2026/f77cad6a746f54dd9578/README.md) | 其他 | [PDF](../../../articles/google/2026/f77cad6a746f54dd9578/files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf?raw=1) |
-| 2026-09-04 | [WeatherNext 3 技术报告：基于原始观测提升全球天气模型分辨率与性能](../../../articles/google/2026/52447a2c498a8f79bc11/README.md) | 大模型 | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89.pdf?raw=1) |
 | 2026-07-29 | [Gemini Robotics 2 安全评估报告：ASIMOV-Agentic 基准与具身安全评测](../../../articles/google/2026/5fb0d5296b93f6fe5c68/README.md) | 大模型 | [PDF](../../../articles/google/2026/5fb0d5296b93f6fe5c68/files/0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d.pdf?raw=1) |
 | 2026-07-09 | [TORAX：基于 JAX 的快速可微托卡马克输运模拟器技术报告](../../../articles/google/2026/a5712b59fc8b143e0103/README.md) | 其他 | [PDF](../../../articles/google/2026/a5712b59fc8b143e0103/files/ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88.pdf?raw=1) |
 | 2026-06-22 | [Google DeepMind AI Control 路线图报告（v0.1）解读](../../../articles/google/2026/be87295df74ed2b2bbf2/README.md) | 大模型 | [PDF](../../../articles/google/2026/be87295df74ed2b2bbf2/files/34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746.pdf?raw=1) |
@@ -180,15 +183,15 @@
 | 2025-11-11 | [LearnLM 技术报告：英国课堂 AI 辅导的探索性随机对照试验](../../../articles/google/2025/494ba069c9de876f5c88/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2025/494ba069c9de876f5c88/files/64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c.pdf?raw=1) |
 | 2025-11-04 | [IMO-Bench技术报告：面向IMO级别的数学推理评测基准套件](../../../articles/google/2025/fdd70d11dc4f880341b4/README.md) | 大模型 | [PDF](../../../articles/google/2025/fdd70d11dc4f880341b4/files/2fec8ddd80a48ed8bc840cf6114ecf8f45500d92d56ebee0a3150a8be023eb67.pdf?raw=1) |
 | 2025-10-07 | [Gemini 2.5 Computer Use 评测方法补充说明报告](../../../articles/google/2025/e78d0451518948107fd6/README.md) | 大模型 | [PDF](../../../articles/google/2025/e78d0451518948107fd6/files/32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0.pdf?raw=1) |
+| 2025-09-25 | [Google DeepMind技术报告：当思维链成为必要条件时，语言模型难以躲避监视器](../../../articles/google/2025/b106bd4aff37e8c2f658/README.md) | 大模型 | [PDF](../../../articles/google/2025/b106bd4aff37e8c2f658/files/60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d.pdf?raw=1) |
 | 2025-09-17 | [技术报告：用物理信息神经网络系统发现不稳定奇点（CCF、IPM、Boussinesq 方程）](../../../articles/google/2025/b49d5f67af33d2c133ea/README.md) | 其他 | [PDF](../../../articles/google/2025/b49d5f67af33d2c133ea/files/ade2c449cbbc9314504fcf715f91f33d706960c93dea5cb2c6133cf8a5772613.pdf?raw=1) |
 | 2025-09-16 | [Gemma Scope 2 技术报告：Gemma 3 全系列开源稀疏自编码器与转码器套件](../../../articles/google/2025/fb0d039544656da9a6c3/README.md) | 大模型 | [PDF](../../../articles/google/2025/fb0d039544656da9a6c3/files/016cfde402faa58702b7cc47cfd606ec05253bd6f4c281e6a6c087a4d28cdccd.pdf?raw=1) |
 | 2025-09-10 | [AlphaEarth Foundations：稀疏标签下全球制图嵌入场模型技术报告](../../../articles/google/2025/885384fec139fcf9c04b/README.md) | 大模型 | [PDF](../../../articles/google/2025/885384fec139fcf9c04b/files/2a12ed725ea74157d0da12c5ef86689e713f486189998bb1cfa0cd7121b93c8a.pdf?raw=1) |
-| 2025-07-08 | [Google DeepMind技术报告：当思维链是必需时，语言模型难以躲避监控器](../../../articles/google/2025/b106bd4aff37e8c2f658/README.md) | 大模型 | [PDF](../../../articles/google/2025/b106bd4aff37e8c2f658/files/bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825.pdf?raw=1) |
-| 2025-06-24 | [CaMeL：通过系统设计防御提示注入攻击的技术报告](../../../articles/google/2025/d30b9fbd12cb3b6d2236/README.md) | 大模型 | [PDF](../../../articles/google/2025/d30b9fbd12cb3b6d2236/files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf?raw=1) |
-| 2025-06-13 | [FGN：基于边际分布训练的联合概率天气预报技术报告](../../../articles/google/2025/4dfcf93264e1f3907275/README.md) | 其他 | [PDF](../../../articles/google/2025/4dfcf93264e1f3907275/files/2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e.pdf?raw=1) |
+| 2025-09-04 | [Agile Modeling 生物声学敏捷建模技术报告：快速构建动物声音识别器](../../../articles/google/2025/6cb4e633396d6f049c66/README.md) | 生命科学 | [PDF](../../../articles/google/2025/6cb4e633396d6f049c66/files/e3ab07aa3ff85947b92b89af4a707c229c306347df8466b03b0a4f84dab63638.pdf?raw=1) |
+| 2025-07-26 | [用不到一百万个含噪量子比特分解2048位RSA整数的资源估算报告](../../../articles/google/2025/e338d5dbdb3e76ade524/README.md) | 其他 | [PDF](../../../articles/google/2025/e338d5dbdb3e76ade524/files/3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189.pdf?raw=1) |
+| 2025-06-24 | [CaMeL：通过系统设计防御提示注入攻击的技术报告](../../../articles/google/2025/d30b9fbd12cb3b6d2236/README.md) | 大模型 | [PDF](../../../articles/google/2025/d30b9fbd12cb3b6d2236/files/f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410.pdf?raw=1) |
 | 2025-06-12 | [FGN：基于边缘分布训练的联合概率天气预报技术报告](../../../articles/google/2025/edd489e813d04df6ce79/README.md) | 其他 | [PDF](../../../articles/google/2025/edd489e813d04df6ce79/files/18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7.pdf?raw=1) |
-| 2025-06-12 | [Agile Modeling：基于预训练嵌入的快速生物声学分类器构建报告](../../../articles/google/2025/6cb4e633396d6f049c66/README.md) | 生命科学 | [PDF](../../../articles/google/2025/6cb4e633396d6f049c66/files/9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46.pdf?raw=1) |
-| 2025-06-09 | [Gidney 技术报告：用不到一百万噪声量子比特分解 2048 位 RSA 整数](../../../articles/google/2025/e338d5dbdb3e76ade524/README.md) | 其他 | [PDF](../../../articles/google/2025/e338d5dbdb3e76ade524/files/6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9.pdf?raw=1) |
+| 2025-06-12 | [FGN 技术报告：基于边际分布训练的联合概率天气预报模型](../../../articles/google/2025/4dfcf93264e1f3907275/README.md) | 其他 | [PDF](../../../articles/google/2025/4dfcf93264e1f3907275/files/96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4.pdf?raw=1) |
 | 2025-05-19 | [LearnLM 团队技术报告：在教学竞技场中评测 Gemini 2.5 Pro](../../../articles/google/2025/28e34c5c81d12e818fec/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2025/28e34c5c81d12e818fec/files/80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766.pdf?raw=1) |
 | 2025-05-18 | [Gemini防御间接提示注入的经验：Google DeepMind安全评估技术报告](../../../articles/google/2025/56094703ec5d4f379f4e/README.md) | 大模型 | [PDF](../../../articles/google/2025/56094703ec5d4f379f4e/files/983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772.pdf?raw=1) |
 | 2025-05-14 | [Open X-Embodiment：机器人学习数据集与 RT-X 模型技术报告](../../../articles/google/2025/cbcff57a2c67df9ce7aa/README.md) | 其他 | [PDF](../../../articles/google/2025/cbcff57a2c67df9ce7aa/files/13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246.pdf?raw=1) |

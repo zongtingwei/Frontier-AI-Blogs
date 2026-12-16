@@ -1,0 +1,69 @@
+{
+  "id": "4aee792b1068f8b1dc4c",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Seedream 3.0 Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2504.11346",
+  "canonical_url": "https://arxiv.org/pdf/2504.11346",
+  "final_url": "https://arxiv.org/pdf/2504.11346",
+  "aliases": [
+    "https://arxiv.org/pdf/2504.11346"
+  ],
+  "published_at": "2025-06-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/4aee792b1068f8b1dc4c",
+  "content_hash": "5ff17df79809c2c0a00d3faa968dee2a2dd03b7df56cea71b8d36242689e4646",
+  "file_hash": "b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497",
+  "file_path": "files/b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497",
+      "content_hash": "5ff17df79809c2c0a00d3faa968dee2a2dd03b7df56cea71b8d36242689e4646",
+      "path": "files/b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497.pdf",
+      "archived_at": "2026-12-16T04:39:17+00:00"
+    }
+  ],
+  "word_count": 7303,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:39:17+00:00",
+  "last_checked_at": "2026-12-16T04:39:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "b03c96043dcdb51eea75520ac432ab89925c6653f6f9f44cbc102e25cf81e497",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed",
+    "reason": "Technical research on Seedream 3.0 Technical Report. The author affiliations identify ByteDance as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:17+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Specifically, the advancements of\nSeedream 3.0 stem from improvements across the entire pipeline, from data construction to model\ndeployment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:17+00:00",
+  "classification_input_hash": "12f36d5e2fa4094e1cc0d045be93350e7daf52d2978aa9878839b5203f1c48dd"
+}

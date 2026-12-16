@@ -1,30 +1,30 @@
 ---
 article_id: e338d5dbdb3e76ade524
-source_content_hash: 51667ad8e43cf48a405ae1d6167bb29a1dc580ca2bf8088cf3045ae6f9bdc843
-source_summary_hash: 172406acd89e2359409f8ccb5a6b2474dcd3222e54982cd831fab84eeea2e43d
-generated_at: '2026-11-16T15:49:56+00:00'
+source_content_hash: 7172a8329872591e96b5be6f87125023ee9f90cacbe51061eeffcfac02e58a6a
+source_summary_hash: 4daa1654f145da78007f3df4b4bf5e87284bc04c3d5a30ae736c7dc4505db123
+generated_at: '2026-12-16T04:07:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: be factored in less than a week by a quantum computer with less than
-  a million noisy
+source_anchor: "I estimate that a 2048 bit RSA integer could\n                   \
+  \                               be factored in less than a week"
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:51+00:00'
-  input_hash: f1f722172e136d8634403e1292e28b1cc317d08b43f4c7585fba1b76cc0b1dd0
+  checked_at: '2026-12-16T04:08:50+00:00'
+  input_hash: 514a91fccdd1848af69b8d61b460d092ea73da4b3291e0b9f6951ade2feb4fd9
 ---
 
-# How to factor 2048-bit RSA integers with less than a million noisy qubits
+# How to factor 2048 bit RSA integers with less than a million noisy qubits
 
-A technical report by Craig Gidney of Google Quantum AI updates the estimated cost of factoring RSA-2048 with a quantum computer: the 2019 estimate with Ekerå (20 million noisy qubits, 8 hours) is reduced to about 900,000 physical qubits (reported as under a million), at the cost of a runtime of roughly a week. The approach combines approximate residue number arithmetic (CFS 2024), Ekerå-Håstad period finding, superposition masking, windowed lookup tables, yoked surface code cold storage, and magic state cultivation. For n=2048 this requires about 6.5 billion Toffoli gates, about 1409 logical qubits (1537 including idle hot patches), about 12 hours per shot, an expected 9.2 shots, for a total of about 4.96 days, under the same assumptions as prior work (0.1% uniform gate error, 1 microsecond surface code cycle, 10 microsecond control response, nearest-neighbor square grid, uniform depolarizing noise). The author argues another order-of-magnitude reduction is unlikely under these assumptions, and cites NIST's migration report recommending deprecation by 2030 and disallowing vulnerable systems by 2035.
+A report (arXiv:2505.15917) by Craig Gidney of Google Quantum AI updates the author's 2019 estimate with Ekerå for quantum factoring of RSA-2048, cutting required physical qubits from 20 million to about 900,000 (reported publicly as 1 million for margin) and runtime from 8 hours to under a week. It combines approximate residue number arithmetic from Chevignard-Fouque-Schrottenloher 2024 (reducing modular multiplication to modular addition via small-prime sets and discrete-log precomputation), Ekerå-Håstad style period finding with about (0.5+ε)n input logical qubits, superposition masking to suppress approximation errors, and optimizations like windowing and deferred phase corrections. For a 2048-bit integer the logical cost is s=8, ℓ=21, ~6.5 billion Toffoli gates, and 1409 peak logical qubits; physically, assuming 0.1% uniform gate error, 1 μs surface code cycles, and 10 μs control response, it uses a hot surface code storage layout (1352 physical qubits per logical), yoked surface codes for cold storage (430 qubits), and magic state cultivation plus 8T-to-CCZ distillation across six factories, estimating ~12 hours per shot, 9.2 expected shots, and ~4.96 days total. The report claims a >100x reduction in Toffoli count versus CFS24.
 
 ## Practical use
 
-Useful for understanding the current lowest published cost estimate for quantum factoring of RSA-2048 and its technical underpinnings (approximate residue arithmetic, yoked surface codes, magic state cultivation), informing post-quantum crypto migration planning. Appendices provide a reference Python implementation and Zenodo code assets for reproducing the logical cost accounting.
+Useful for understanding the latest resource estimates for the quantum threat to RSA-2048 and for planning post-quantum cryptography migration timelines. The report includes a runnable Python reference implementation and Zenodo data (Gid25); its approximate modular exponentiation algorithm, arithmetic optimizations, and surface code layout mock-up are directly useful for quantum algorithm resource estimation and fault-tolerant architecture research.
 
 ## Evidence and limitations
 
-The results are theoretical cost estimates and circuit layouts, not experimental implementations; some steps rest on not fully proven assumptions (e.g., random search finding low-modulus-bias prime sets, masking failure rates estimated as 1/(1-S)), and some success-rate conclusions are extrapolated from Monte Carlo experiments on small N. Costs are sensitive to physical assumptions and not directly comparable to studies using different cost models (e.g., active volume architectures), and the author notes detailed analysis of cold storage under high load is left to future work.
+All results are theoretical cost estimates with simulation validation, not run on real quantum hardware. Costs depend on specific assumptions (nearest-neighbor square grid, 0.1% gate error, 1 μs surface code cycle, uniform depolarizing noise), and the success-rate analysis of approximate period finding partly relies on randomized assumptions (Assumptions 1 and 2) and numerical experiments; the author states the sub-week figure already includes conservative margin, and the report does not imply such a quantum computer exists today.
 
 [Source](https://arxiv.org/pdf/2505.15917)

@@ -4,61 +4,61 @@ Source: https://arxiv.org/pdf/2609.03582
 
 ## Page 1
 
-2026-9-4
+2026-12-16
 
 
 
-                                        WeatherNext 3: Increasing resolution and
-                                        performance of global weather models with
-                                        raw observations
-                                        Stephan Rasp1* , Boris Babenko2* , Dominic Masters1* , Andrew El-Kadi1* , Samier Merchant2* , Guy Shalev1* ,
-                                        Ilan Price1* , Fred Zyda2 , Remi Lam1 , Sasha Shysheya1 , Matthew Willson1 , Stratis Markou1 , Shreya Agrawal1 ,
-                                        Suhani Vora1 , Mohammed Alewi Hassen1 , Sunny Mak1 , Tom R. Andersson1 , Megan Bela3 , Akib Uddin2 , Nofar
-                                        Peled Levi1 , Ben Gaiarin1 , Ferran Alet1* , Aaron Bell2 , Peter Battaglia1 and Alvaro Sanchez-Gonzalez1*
-                                        * Equal contribution, 1 Google DeepMind, 2 Google Research, 3 Google
+                                         WeatherNext 3: Increasing resolution and
+                                         performance of global weather models with
+                                         raw observations
+                                         Stephan Rasp1* , Boris Babenko2* , Dominic Masters1* , Andrew El-Kadi1* , Samier Merchant2* , Guy Shalev1* ,
+                                         Ilan Price1* , Fred Zyda2 , Remi Lam1 , Sasha Shysheya1 , Matthew Willson1 , Stratis Markou1 , Shreya Agrawal1 ,
+                                         Suhani Vora1 , Mohammed Alewi Hassen1 , Sunny Mak1 , Tom R. Andersson1 , Megan Bela3 , Akib Uddin2 , Nofar
+                                         Peled Levi1 , Ben Gaiarin1 , Ferran Alet1* , Aaron Bell2 , Peter Battaglia1 and Alvaro Sanchez-Gonzalez1*
+                                         * Equal contribution, 1 Google DeepMind, 2 Google Research, 3 Google
 
 
 
 
-arXiv:2609.03582v1 [cs.LG] 3 Sep 2026
-                                        State-of-the-art AI weather models have shown impressive medium-range forecast skill and computational
-                                        efficiency, but suffer two key shortcomings: their forecasts have lower spatial and temporal resolution
-                                        than the best physics-based models and they are exclusively initialized with and trained on analysis data.
-                                        As a result, they cannot directly make use of observations, and any biases in the analysis are inherited
-                                        by the forecast. WeatherNext 3 addresses these shortcomings and establishes a new state-of-the-art
-                                        for probabilistic medium-range forecasting skill. First, WeatherNext 3 generates new forecasts every
-                                        hour (rather than every 6 hours like traditional global models) by ingesting low-latency geostationary
-                                        satellite data. Second, WeatherNext 3’s temporal and spatial resolution are on par with physics-based
-                                        global models, with hourly time steps and 0.1◦ resolution for single-level variables, including solar
-                                        radiation and cloud cover. Third, WeatherNext 3 moves beyond traditional analysis variables by learning
-                                        to predict satellite-derived precipitation estimates, as well as tropical cyclone and station observations.
-                                        Modelling sparse station data allows WeatherNext 3 to make 2m temperature and dewpoint predictions
-                                        at any location and time, conditioned on local geographical features, with substantially lower error
-                                        than competing global models, even when evaluated against unseen stations. Together, WeatherNext 3’s
-                                        capabilities move operational AI-based weather forecasting beyond emulating the traditionally distinct
-                                        stages of data assimilation, forecasting and post-processing, which helps to further push the frontier of
-                                        performance and granularity for global weather prediction.
+arXiv:2609.03582v2 [cs.LG] 15 Dec 2026
+                                         State-of-the-art AI weather models have shown impressive medium-range forecast skill and computational
+                                         efficiency, but suffer two key shortcomings: their forecasts have lower spatial and temporal resolution
+                                         than the best physics-based models and they are exclusively initialized with and trained on analysis data.
+                                         As a result, they cannot directly make use of observations, and any biases in the analysis are inherited
+                                         by the forecast. WeatherNext 3 addresses these shortcomings and establishes a new state-of-the-art
+                                         for probabilistic medium-range forecasting skill. First, WeatherNext 3 generates new forecasts every
+                                         hour (rather than every 6 hours like traditional global models) by ingesting low-latency geostationary
+                                         satellite data. Second, WeatherNext 3’s temporal and spatial resolution are on par with physics-based
+                                         global models, with hourly time steps and 0.1◦ resolution for single-level variables, including solar
+                                         radiation and cloud cover. Third, WeatherNext 3 moves beyond traditional analysis variables by learning
+                                         to predict satellite-derived precipitation estimates, as well as tropical cyclone and station observations.
+                                         Modelling sparse station data allows WeatherNext 3 to make 2m temperature and dewpoint predictions
+                                         at any location and time, conditioned on local geographical features, with substantially lower error
+                                         than competing global models, even when evaluated against unseen stations. Together, WeatherNext 3’s
+                                         capabilities move operational AI-based weather forecasting beyond emulating the traditionally distinct
+                                         stages of data assimilation, forecasting and post-processing, which helps to further push the frontier of
+                                         performance and granularity for global weather prediction.
 
 
-                                        1. Introduction
-                                        AI weather models are revolutionizing weather forecasting, surpassing traditional models on many
-                                        measures of skill, while also being faster and cheaper to run (Lam et al., 2023; Bi et al., 2023; Rasp
-                                        et al., 2024; Price et al., 2025; Kossaifi et al., 2026). Several AI models now run operationally and
-                                        are gaining widespread adoption (Alet et al., 2026; Lang et al., 2026). So far, most state-of-the-art
-                                        global AI models have been initialized with and trained against (re-)analysis data, which are gridded
-                                        estimates of the state of the atmosphere produced by assimilating a wide range of observations using
-                                        a traditional numerical weather prediction (NWP) model (Hersbach et al., 2020; Soci et al., 2024).
-                                            Analyses have proven very effective for training AI models, but have shortcomings that are inherited
-                                        by models trained exclusively on this data. First, analyses have known biases, particularly for key
-                                        variables like precipitation or surface temperature (Lavers et al., 2022; Liu et al., 2024). Second,
-                                        global operational analyses are only produced every 6 hours, assimilating observations up to 3 hours
-                                        past the analysis date. Combined with a 3 hour latency in producing and publishing the analysis, this
-                                        means that the most recent analysis state is always between 6 and 12 hours stale (ECMWF, 2026b).
-                                        Third, some observations, such as those coming from geostationary satellites, are only indirectly
-                                        assimilated (Lean and Bormann, 2023), resulting in a loss of information.
+                                         1. Introduction
+                                         AI weather models are revolutionizing weather forecasting, surpassing traditional models on many
+                                         measures of skill, while also being faster and cheaper to run (Lam et al., 2023; Bi et al., 2023; Rasp
+                                         et al., 2024; Price et al., 2025; Kossaifi et al., 2026). Several AI models now run operationally and
+                                         are gaining widespread adoption (Alet et al., 2026; Lang et al., 2026). So far, most state-of-the-art
+                                         global AI models have been initialized with and trained against (re-)analysis data, which are gridded
+                                         estimates of the state of the atmosphere produced by assimilating a wide range of observations using
+                                         a traditional numerical weather prediction (NWP) model (Hersbach et al., 2020; Soci et al., 2024).
+                                             Analyses have proven very effective for training AI models, but have shortcomings that are inherited
+                                         by models trained exclusively on this data. First, analyses have known biases, particularly for key
+                                         variables like precipitation or surface temperature (Lavers et al., 2022; Liu et al., 2024). Second,
+                                         global operational analyses are only produced every 6 hours, assimilating observations up to 3 hours
+                                         past the analysis date. Combined with a 3 hour latency in producing and publishing the analysis, this
+                                         means that the most recent analysis state is always between 6 and 12 hours stale (ECMWF, 2026b).
+                                         Third, some observations, such as those coming from geostationary satellites, are only indirectly
+                                         assimilated (Lean and Bormann, 2023), resulting in a loss of information.
 
-                                        Corresponding author(s): {srasp, bbabenko, dominicmasters, aelkadi, alvarosg}@google.com
-                                        © 2026 Google LLC. All rights reserved
+                                         Corresponding author(s): {srasp, bbabenko, dominicmasters, aelkadi, alvarosg}@google.com
+                                         © 2026 Google LLC. All rights reserved
 
 ## Page 2
 
@@ -128,8 +128,7 @@ conditional on analysis and recent observations. The atmosphere at time 𝑡 and
 represented by a set of 𝑁 spatio-temporal fields (indexed by 𝑖),
 
                                          W𝑡 = 𝑓𝑖 ( 𝑠, 𝑡 ) : S𝑖 × T𝑖 → V𝑖 𝑖=1 ,                                    (1)
-                                                                        𝑁
-
+                                             {︁                         }︁ 𝑁
 
 
 where each field 𝑓𝑖 denotes a physical variable over a continuous or discrete spatial domain S𝑖 ⊆ 𝕊2 ,
@@ -140,8 +139,8 @@ spatial grid and temporal cadence (Table 1).
    We seek to learn the conditional distribution
 
                                                                                                                   (2)
-                                                                      
-                                                   𝑝 W (0, 𝑇 ] W ≤0
+                                           (︁              )︁
+                                          𝑝 W (0, 𝑇 ] W ≤0
 
 
 
@@ -156,11 +155,11 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 over weather trajectories from the present to lead time 𝑇 , where subscripts denote continuous-time
 intervals. We discretise the forecast into 𝑇 /Δ outer steps of width Δ = 6 h. Modelling the atmosphere
 as a 2nd-order Markov process, the trajectory distribution factorises as
-                                         /Δ −1
-                                        𝑇Ö
-                                                                                                                           (3)
-                                                                                                                    
-                𝑝 W (0, 𝑇 ] W ≤0 =               𝑝 W ( 𝑡Δ, ( 𝑡+1) Δ ] W ( ( 𝑡 −2) Δ, ( 𝑡 −1) Δ ] , W ( ( 𝑡 −1) Δ, 𝑡Δ ] .
+                                          /Δ −1
+                                        𝑇 ∏︂
+                                                                                                                            (3)
+                  (︁               )︁              (︁                                                                 )︁
+                𝑝 W (0, 𝑇 ] W ≤0 =                𝑝 W ( 𝑡Δ, ( 𝑡+1) Δ ] W ( ( 𝑡 −2) Δ, ( 𝑡 −1) Δ ] , W ( ( 𝑡 −1) Δ, 𝑡Δ ] .
                                          𝑡 =0
 
 Each factor predicts the weather over a Δ-wide window given the two preceding windows. Because
@@ -211,7 +210,7 @@ data sources, such as in-situ surface observations, we decode predictions as a c
 
 
 
-                                                                                                                            4
+                                                                                                                             4
 
 ## Page 5
 
@@ -230,6 +229,7 @@ HRES-fc0-5         Same as ERA5                                  2016-2023/26*  
                                                                                   variables)
 Geostationary      11 channels                                   2016-2023/26*    0.1◦                1h
 satellite mosaic
+(SatWeave)
 Sparse decoder     Elevation, land/sea mask                      static           sparse training /   static
 metadata                                                                          0.05◦ inference
 Forcings           Elapsed year progress, local time of day,     deterministic    global + 0.25◦ +    6h + 1h (tisr)
@@ -245,6 +245,7 @@ HRES-fc0-5         Same as ERA5                                  2016-2023/26*  
                                                                                   variables)          1000hPa u/v)
 Geostationary      11 channels                                   2016-2023/26*    0.1◦                1h
 satellite mosaic
+(SatWeave)
 PARDIG             1h precipitation accumulation                 1999-2023/26*    0 . 1◦              1h
 IMERG              1h precipitation accumulation                 2000-2023/25*    0 . 1◦              1h
 Surface            2t, 2d                                        2016-2023/26*    sparse training /   1h
@@ -273,8 +274,6 @@ predictions at precise station locations, however, in practice this only made a 
 our evaluations.
 
 
-Scaling model size and multi-stage training curriculum. WN3 increases the latent size from 768
-to 1024 and the mesh transformer depth from 24 to 32 layers with respect to WN2. To fit this larger
 
 
                                                                                                                                 5
@@ -285,6 +284,8 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+Scaling model size and multi-stage training curriculum. WN3 increases the latent size from 768
+to 1024 and the mesh transformer depth from 24 to 32 layers with respect to WN2. To fit this larger
 model on available accelerators, we introduce spatial sharding of the processor mesh and grid-to-mesh
 and mesh-to-grid gather/scatter operations (Section A.1). Further, we modify the training curriculum
 by progressively increasing resolution from 1◦ to 0.25◦ to 0.1◦ , followed by a frozen finetuning stage
@@ -329,11 +330,6 @@ level 0.25◦ variables (300/500 hPa t/z; 1000hPa u/v) are also predicted at hou
 2023. For the production model, we train until June 30 2026. ECMWF released a new model cycle
 (50r1) on May 12 20262 . To provide WN3 with as much data of the new cycle as possible, we also
 use the experimental 50r1 data available from January 20 to May 11 2026.
-
-
-Geostationary satellite mosaics. WN3 uses an 11-channel 0.1◦ hourly mosaic of geostationary
-satellite imagery produced by combining data streams of several satellites (Section A.3). Geostationary
-satellites cover the infrared and visible spectrum, providing important information on water vapor,
   2 https://www.ecmwf.int/en/newsletter/185/earth-system-science/upgrade-ifs-cycle-50r1
 
 
@@ -347,19 +343,23 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
-temperature and the location of clouds. Our mosaic has an operational latency of roughly 1 hour,
-giving us data which is at least 5 hours more recent than the most recent analysis. To exploit this we
-feed geostationary satellite data with time offsets {0, 1, 2, 3, 4, 5} h with respect to the analysis state
-to the model. In order for the model to be able to propagate this information over many rollout steps,
-we predict the geostationary channels autoregressively.
+Geostationary satellite mosaic (SatWeave). WN3 uses an 11-channel 0.1◦ hourly mosaic of geo-
+stationary satellite imagery, released as SatWeave (Google DeepMind and Google Research, 2026),
+produced by combining data streams of several satellites (Section A.3). Geostationary satellites cover
+the infrared and visible spectrum, providing important information on water vapor, temperature and
+the location of clouds. Our mosaic has an operational latency of roughly 1 hour, giving us data which
+is at least 5 hours more recent than the most recent analysis. To exploit this we feed geostationary
+satellite data with time offsets {0, 1, 2, 3, 4, 5} h with respect to the analysis state to the model. In
+order for the model to be able to propagate this information over many rollout steps, we predict the
+geostationary channels autoregressively.
    As an example of how these time offsets play out in practice, at 14 UTC, the latest geostationary
 mosaic is from 13 UTC, so the model input contains data from {08, 09, 10, 11, 12, 13} UTC. The latest
 available HRES analysis at this point is from 06 UTC, so we input the 2h HRES forecast, valid at 08 UTC.
 
 
 Precipitation estimates. In addition to analysis precipitation, which was the sole precipitation
-product predicted by WN2, we added two additional, more specialized precipitation products to
-WN3: a novel experimental precipitation estimate, called PARDIG, that is based on a separate AI
+product predicted by WN2, we added two additional, more specialized precipitation products to WN3:
+a novel precipitation estimate, called PARDIG (Shalev et al., 2026), that is based on a separate AI
 model trained to predict sparse space-borne radar data from the GPM core observatory3 ; and the
 ’Final’ version of NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG), a widely used global
 precipitation product (Huffman et al., 2023). Our internal analysis shows that PARDIG matches
@@ -390,10 +390,6 @@ degradation of the predictions when evaluated against hold-out stations but grea
 
 Tropical cyclones. Our model directly learns to predict the existence, position and attributes of
 tropical cyclones, as done in Alet et al. (2026). We similarly convert centre positions, maximum
-sustained wind speeds 𝑉max , and 34/50/64-knot wind radii from the International Best Track Archive
-(IBTrACS, Knapp et al., 2010) into discrete gridded targets. We make only very minor modifications
-to this process, documented in Appendix A.3.8. Additionally, we interpolate IBTrACS to hourly
-resolution before griddification to obtain cyclone targets for training with hourly initializations.
   3 https://gpm.nasa.gov/missions/GPM/core-observatory
   4 https://madis.ncep.noaa.gov/
 
@@ -406,6 +402,12 @@ resolution before griddification to obtain cyclone targets for training with hou
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
+
+
+sustained wind speeds 𝑉max , and 34/50/64-knot wind radii from the International Best Track Archive
+(IBTrACS, Knapp et al., 2010) into discrete gridded targets. We make only very minor modifications
+to this process, documented in Appendix A.3.8. Additionally, we interpolate IBTrACS to hourly
+resolution before griddification to obtain cyclone targets for training with hourly initializations.
 
 
 3. Evaluation methodology
@@ -453,11 +455,6 @@ rain gauges. Evaluating against a range of independent precipitation products is
 single product is perfect and they disagree a fair amount (Moazami and Najafi, 2021). By choosing
 three datasets with different trade-offs, we aim to provide a representative picture of precipitation
 forecast performance.
-    IMERG provides a precipitation estimate based on data from the GPM satellite constellation. It has
-the benefit of being available globally at 0.1◦ resolution. However, for WN3 it is not an independent
-ground truth since IMERG is used as a model target. This naturally applies to the IMERG output head
-but could also indirectly influence the PARDIG head since both are co-trained end-to-end. Note that
-IMERG Final is unavailable for the real-time evaluation.
 
                                                                                                                   8
 
@@ -467,6 +464,11 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+    IMERG provides a precipitation estimate based on data from the GPM satellite constellation. It has
+the benefit of being available globally at 0.1◦ resolution. However, for WN3 it is not an independent
+ground truth since IMERG is used as a model target. This naturally applies to the IMERG output head
+but could also indirectly influence the PARDIG head since both are co-trained end-to-end. Note that
+IMERG Final is unavailable for the real-time evaluation.
     MRMS is primarily based on ground radar in the contiguous United States. The Pass 2 precipitation
 product is additionally calibrated against rain gauge measurements. MRMS is considered a high-
 quality dataset, more accurate than e.g. IMERG, with the obvious downside of limited geographic
@@ -475,7 +477,10 @@ for evaluation.
     Rain gauges are yet another independent data source. We obtain quality controlled rain gauge
 data from Synoptic’s derived precipitation service5 . Rain gauges provide reliable observations, yet
 suffer, just like weather stations, from an unequal global distribution (Figure A.1). For all evaluations
-against rain gauges the predictions were interpolated bilinearly to the station locations.
+against rain gauges the predictions were interpolated bilinearly to the station locations. Different rain
+gauges report accumulations at different intervals. For evaluation we align the forecasts to the exact
+gauge accumulation period and then aggregate the results into daily bin in the lead time dimension
+(Figure 4(a)).
 
 
 3.2. Baselines
@@ -484,17 +489,14 @@ WeatherNext 2. For analysis evaluation, our key baseline is WeatherNext 2 (WN2, 
 which represents the previous state-of-the-art in probabilistic medium-range forecasting. For the 2024
 evaluations, we use a model version that has been trained until the end of 2023. For the real-time
 evaluation we use the publicly available WeatherNext 2 forecasts, which are based on a model trained
-until the end of 2025.
+until the end of 2024.
 
 
 ECMWF ENS. ENS has long been the gold standard in physics-based, ensemble medium-range
-prediction. Here we use ENS primarily as a baseline for variables not available in WN2. ENS has a
-resolution of 0.1◦ . We downloaded different subsets of ENS forecasts from different sources, and
-have noticed some discrepancies in performance depending on the source (see Section A.3.1 for
-details). This slightly penalizes ENS in some evaluations. However, since the gap between ENS and
-the AI-based models is generally quite large, we do not expect this to affect the key conclusions of our
-evaluations. For the real-time evaluations we use data from the ECMWF open-bucket available at
-0.25◦ . This is clearly denoted in the legends and captions.
+prediction. Here we use ENS primarily as a baseline for variables not available in WN2. ENS has
+a resolution of 0.1◦ . For our 2024 single-level evaluations, all 0.1◦ ENS forecasts are downloaded
+directly from MARS (see Section A.3.1 for details). For the real-time evaluations we use data from
+the ECMWF open-bucket available at 0.25◦ . This is clearly denoted in the legends and captions.
 
 
 ECMWF AIFS ENS v2. AIFS ENS (Lang et al., 2026) is another strong global AI-weather model.
@@ -510,13 +512,6 @@ grid to 0.25◦ . Note that an hourly interpolation model was recently released 
 
 We use the continuous ranked probability score (CRPS, Ferro et al., 2008) as our main evaluation
 metric. Lower CRPS values indicate better forecasts. See Section A.2.1 for details.
-
-
-Precipitation evaluation. Precipitation evaluation is a complex topic without a single agreed-
-upon best score to determine the "best" precipitation forecasts. CRPS serves as our lead metric,
-similar to ECMWF’s headline metrics (Haiden et al., 2025). To measure probabilistic skill at different
-precipitation rates, we additionally use the Brier Score (Glenn et al., 1950). Note that we cap our
-evaluations at moderate accumulations of 4 mm/6h. For more extreme values, true positives become
   5 https://synopticdata.com/
 
 
@@ -530,6 +525,11 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+Precipitation evaluation. Precipitation evaluation is a complex topic without a single agreed-
+upon best score to determine the "best" precipitation forecasts. CRPS serves as our lead metric,
+similar to ECMWF’s headline metrics (Haiden et al., 2025). To measure probabilistic skill at different
+precipitation rates, we additionally use the Brier Score (Glenn et al., 1950). Note that we cap our
+evaluations at moderate accumulations of 4 mm/6h. For more extreme values, true positives become
 very sparse, making reliable evaluation difficult. For this reason, we leave the evaluation of extreme
 precipitation for future work. We also compute reliability diagrams (Murphy and Winkler, 1977),
 which measure how well predicted probabilities correspond, on average, with the actual occurrence
@@ -574,10 +574,6 @@ WN3 shows state-of-the-art performance across a variety of ground truths. In thi
 on evaluations spanning a full year, 2024, starting with analysis scorecards, followed by evaluations
 against observational targets: weather stations, precipitation and tropical cyclones. Then, to evaluate
 the skill of our operationally running model version against baselines such as AIFS ENS, we show
-evaluations for a 6 week period in 2026. Finally, we discuss evaluations of the spatial-joint forecast
-distribution and artifacts in the model output.
-
-
 
 
                                                                                                                   10
@@ -596,6 +592,10 @@ of variables not in WN2 against ECMWF ENS at 0.1◦ . The ground truth for (a), 
 All scores computed for 00/12 UTC initializations in 2024.
 
 
+evaluations for a 6 week period in 2026. Finally, we discuss evaluations of the spatial-joint forecast
+distribution and artifacts in the model output.
+
+
 4.1. Analysis evaluation
 
 WN3 outperforms the previous state-of-the-art global weather model WN2 on a majority of upper-level
@@ -607,9 +607,6 @@ largest improvements seen for 2m temperature (Figure 2b). WN3 still outperforms 
 evaluated on common (0.5◦ ) grid points, albeit by a smaller margin (Figure A.2). This shows that
 the improvement comes from both better general model skill and increased resolution. Comparisons
 against ENS show even larger improvements (Figure A.2). For variables that were not available
-in WN2, we use ENS as our primary baseline (Figure 2c). Here as well, WN3 shows substantial
-improvements in CRPS skill across all variables. Note that for cumulative variables (ssrd and fdir) we
-are using the 6h WN3 variables for this evaluation (Section A.1.1).
 
 
                                                                                                                   11
@@ -629,6 +626,9 @@ scores computed for 00/12 UTC initializations in 2024. For visual clarity, lines
 24 hour running average.
 
 
+in WN2, we use ENS as our primary baseline (Figure 2c). Here as well, WN3 shows substantial
+improvements in CRPS skill across all variables. Note that for cumulative variables (ssrd and fdir) we
+are using the 6h WN3 variables for this evaluation (Section A.1.1).
     The only noteworthy exceptions to WN3’s superior performance on analysis forecasting are the 6h
 (and occasionally 12h) lead times for a subset of variables. Further research and ablations are needed
 to definitively understand the causes of this phenomenon. However, we note that due to the roughly
@@ -657,10 +657,6 @@ Note that because of the noise in the wind speed observations, the base error is
 to the increase in the forecast error with lead time.
     As mentioned in Section 3.1, we apply a lapse rate-adjustment to the 0.25◦ and 0.1◦ 2m tempera-
 ture predictions. This improves the coarse forecasts the most. For our 0.05◦ station head predictions,
-however, this additional post-processing turned out to be unnecessary, which highlights the ability of
-WN3 to combine traditionally separate stages of the weather forecasting pipeline into a single model.
-
-
 
 
                                                                                                                   12
@@ -675,11 +671,15 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 Figure 4 | Precipitation results. (a) CRPS of precipitation forecasts evaluated against IMERG (6h
 accumulation), MRMS (6h) and rain gauges (24h). Computed for 00/12 UTC initializations. (b) Brier
 score scorecard for the WN3 PARDIG head with respect to WN2 for different thresholds evaluated
-against IMERG, MRMS and rain gauges for 6h accumulation. Computed for 00/06/12/18 UTC
-initializations. (c) Latency-adjusted CRPS comparing hourly with 6-hourly initializations evaluated
-against IMERG for 1h accumulations. x-axis shows operational lead time (see Section 3.3). (d)
-Reliability diagrams of the WN3 PARDIG head, WN2 and ENS for 1mm / 6h accumulation evaluated
-against IMERG. Reliability diagrams computed for 00/12 UTC initializations.
+against IMERG, MRMS and rain gauges for 6h accumulation. Computed for 00/12 UTC initializations.
+(c) Latency-adjusted CRPS comparing hourly with 6-hourly initializations evaluated against IMERG
+for 1h accumulations. x-axis shows operational lead time (see Section 3.3). (d) Reliability diagrams
+of the WN3 PARDIG head, WN2 and ENS for 1mm / 6h accumulation evaluated against IMERG.
+Reliability diagrams computed for 00/12 UTC initializations.
+
+
+however, this additional post-processing turned out to be unnecessary, which highlights the ability of
+WN3 to combine traditionally separate stages of the weather forecasting pipeline into a single model.
 
 
 4.3. Precipitation evaluation
@@ -688,11 +688,8 @@ WN3’s PARDIG head predictions greatly improve precipitation skill when evaluat
 ground truths. Evaluations against global probabilistic baselines WN2 and ENS show a reduction in
 CRPS by up to 60% for IMERG, 30% for MRMS and 10% for rain gauge measurements for early lead
 times (Figure 4a). The IMERG head naturally shows lower errors when using IMERG as a ground
-truth, but performs worse against MRMS, and similarly against 24h rain gauge measurements. More
-fine-grained analysis using the Brier Score for different precipitation rates in Figure 4b shows that
-improvements are most pronounced for low precipitation rates around the rain/no-rain threshold;
-Figure A.6 shows comparisons that include ENS and both WN3 precipitation heads. For higher rates
-absolute Brier Score values become very small and less reliable at longer lead times, highlighting the
+truth, but performs worse against MRMS, and comparably against 24h rain gauge measurements.
+More fine-grained analysis using the Brier Score for different precipitation rates in Figure 4b shows
 
 
                                                                                                                   13
@@ -712,6 +709,9 @@ all basins across the globe. We also restrict to data points classified as tropi
 in IBTrACS (Knapp et al., 2010; Gahtan et al., 2024), excluding extratropical or unclassified systems.
 
 
+that improvements are most pronounced for low precipitation rates around the rain/no-rain threshold;
+Figure A.6 shows comparisons that include ENS and both WN3 precipitation heads. For higher rates
+absolute Brier Score values become very small and less reliable at longer lead times, highlighting the
 need for more specific precipitation metrics.
     For precipitation forecasts, it is especially important that forecasts are well calibrated, meaning
 that predicted probabilities of rain, on average, match the actual occurrence frequency. Reliability
@@ -734,14 +734,13 @@ homogeneous evaluation. WN2 is a modified version of WeatherNext Cyclones (WN-C)
 et al. (2026) with the same training protocol and nearly identical training data, except it also uses
 100-metre wind as inputs and targets. Apart from this difference, the performance of WN2 and
 WN-C are extremely similar on both atmospheric and cyclone variables, and were the state-of-the-art
-in AI-based cyclone forecasting in the 2025 season. Figure 5 shows relatively small, but consistent
-improvements in mean absolute error of both the ensemble mean track and intensity forecasts.
-Extent improvements are more sizeable between 1- and 3-day lead times. At the same time, we also
-observed that WN3 tended to be generally more under-spread than WN2 on both intensity and extent
-(Figures A.8 and A.9). This under-spreading may be due to the larger size of the model which could
-induce some amount of overfitting on the cyclone variables.
-
-
+in AI-based cyclone forecasting in the 2025 season. Figure 5 shows improvements in track error
+beyond 3.5 days, particularly for the longer lead times. It also shows improvements in intensity MAE,
+particularly between 1- and 4-day lead times, and similar improvements in extent error between 1-
+and 3-day lead times. At the same time, we also observed that WN3 tended to be generally more
+under-spread than WN2 on both intensity and extent (Figures A.8 and A.9). This under-spreading
+may be due to the larger size of the model which could induce some amount of overfitting on the
+cyclone variables.
 
 
                                                                                                                   14
@@ -804,11 +803,14 @@ Despite being trained to optimize marginal skill, FGN is able to produce largely
 (Alet et al., 2025). This is evident in its ability to produce reliable forecasts of cyclones (Alet et al.,
 2026), derived (wind speed and relative humidity) and accumulated variables (6 or 24h precipitation)
 as well as realistic-looking forecast visuals (Figure A.11). Further, spatial metrics show strong
-performance across spatial scales (see Fig. 3 in Alet et al., 2025). Here, we perform a spatially pooled
-evaluation of the WN3 PARDIG head precipitation forecasts (Figure 7a) for 6h accumulations. No
-systematic degradation of forecast skill is evident for larger pooling sizes. This is important for making
-reliable probabilistic predictions of cumulative precipitation over larger areas, used for example in
-flood forecasting.
+performance across spatial scales (see Fig. 3 in Alet et al., 2025), and power spectra (Figures A.14
+to A.17) confirm that WN3 preserves reasonable spatial power down to short wavelengths across
+0.25◦ , 0.1◦ , and 0.05◦ grids out to 15-day lead times without the high-frequency blurring typical
+of deterministic models (though with noticeable deviations at small scales for precipitation and
+cloud cover). Here, we perform a spatially pooled evaluation of the WN3 PARDIG head precipitation
+forecasts (Figure 7a) for 6h accumulations. No systematic degradation of forecast skill is evident for
+larger pooling sizes. This is important for making reliable probabilistic predictions of cumulative
+precipitation over larger areas, used for example in flood forecasting.
     Nevertheless, spatial and temporal artifacts are visible in individual WN3 samples. These issues
 arise because optimizing for marginal CRPS allows the model to ‘cheat’ on the covariance structure to
 maximize point-wise skill. One manifestation of this behaviour, first noted in WN2 (Fig. 5 of Alet
@@ -820,11 +822,8 @@ to show the artifacts clearly (see Figure A.13 for station head examples). These
 visible in the ensemble mean, but less so in the ensemble median. We find that the PARDIG head
 has more pronounced artifacts than the IMERG head and believe this is due to PARDIG having a
 sharper distribution, leading to higher overall skill for the PARDIG head but making individual member
-artifacts more evident (Figure A.12).
-    Further, temporal discontinuities across the 6h outer time step boundaries are evident in the
-station output head, and to some degree the PARDIG and IMERG output heads. (Note that this does
-not apply to the hourly analysis output, which has no noticeable discontinuities.) The station output
-
+artifacts more evident (Figure A.12). The mesh artifacts are also visible as a small bump around 100
+km in the power spectra Figures A.15 to A.17.
 
                                                                                                                   16
 
@@ -855,6 +854,9 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+    Further, temporal discontinuities across the 6h outer time step boundaries are evident in the
+station output head, and to some degree the PARDIG and IMERG output heads. (Note that this does
+not apply to the hourly analysis output, which has no noticeable discontinuities.) The station output
 head also exhibits a per-ensemble-member global bias, where one sample will tend to be warmer or
 colder globally compared to the ensemble mean. This global bias changes with each 6 hour time step
 as a new noise vector is drawn. Figure 7c shows the hourly temporal difference in 2m temperature
@@ -900,8 +902,6 @@ of the atmosphere, unable to use all observation sources to their full extent an
 especially for small scale processes. Here we demonstrate that augmenting an analysis-based model
 with observations in input and output allows us to alleviate these shortcomings and combine the best
 of both worlds.
-
-
 
 
                                                                                                                   18
@@ -1008,40 +1008,33 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 C. A. Ferro, D. S. Richardson, and A. P. Weigel. On the effect of ensemble size on the discrete and
   continuous ranked probability scores. Meteorological Applications: A journal of forecasting, practical
   applications, training techniques and modelling, 15(1):19–24, 2008.
-
 E. Freeman, S. D. Woodruff, S. J. Worley, S. J. Lubker, E. C. Kent, W. E. Angel, D. I. Berry, P. Flick,
   R. Freeman, P. G. Hutchins, R. Kolper, R. W. Reynolds, and S. R. Smith. ICOADS Release 3.0: A
   major update to the historical marine climate record. International Journal of Climatology, 37(5):
   2211–2232, 2017. doi: 10.1002/joc.4775.
-
 J. Gahtan, K. R. Knapp, C. J. Schreck, H. J. Diamond, J. P. Kossin, and M. C. Kruk. International best
    track archive for climate stewardship (ibtracs) project, version 4r01. NOAA National Centers for
    Environmental Information. doi:10.25921/82ty-9e16, 2024.
-
 Y. Gal and Z. Ghahramani. Dropout as a bayesian approximation: Representing model uncertainty in
    deep learning. In international conference on machine learning, pages 1050–1059. PMLR, 2016.
-
 H. R. Glahn and D. A. Lowry. The use of model output statistics (mos) in objective weather forecasting.
   Journal of Applied Meteorology and Climatology, 11(8):1203–1211, 1972.
-
 W. B. Glenn et al. Verification of forecasts expressed in terms of probability. Monthly weather review,
  78(1):1–3, 1950.
-
 T. Gneiting, A. E. Raftery, A. H. Westveld III, and T. Goldman. Calibrated probabilistic forecasting
    using ensemble model output statistics and minimum crps estimation. Monthly weather review, 133
   (5):1098–1118, 2005.
-
+Google DeepMind and Google Research. SatWeave: Global geostationary satellite mosaic dataset.
+  https://developers.google.com/weathernext/guides/satweave, 2026. WeatherNext
+  Developer Guide.
 M. Grecu, W. S. Olson, S. J. Munchak, S. Ringerud, L. Liao, Z. Haddad, B. L. Kelley, and S. F. McLaughlin.
  The gpm combined algorithm. Journal of Atmospheric and Oceanic Technology, 33(10):2225 – 2245,
  2016. doi: 10.1175/JTECH-D-16-0019.1.
-
 A. Gupta, A. Subramaniam, M. S. Pritchard, K. Kashinath, S. Frolov, K. Lieberman, C. Miller, N. Silver-
   man, and N. D. Brenowitz. Healda: Highlighting the importance of initial errors in end-to-end ai
   weather forecasts. arXiv preprint arXiv:2601.17636, 2026.
-
 T. Haiden, M. Janousek, F. Vitart, F. Prates, M. Maier-Gerber, C. W. Y. Li, and M. Chevallier. Evaluation
    of ecmwf forecasts, 09/2025 2025.
-
 H. Hersbach, B. Bell, P. Berrisford, S. Hirahara, A. Horányi, J. Muñoz-Sabater, J. Nicolas, C. Peubey,
   R. Radu, D. Schepers, A. Simmons, C. Soci, S. Abdalla, X. Abellan, G. Balsamo, P. Bechtold, G. Biavati,
   J. Bidlot, M. Bonavita, G. De Chiara, P. Dahlgren, D. Dee, M. Diamantakis, R. Dragani, J. Flemming,
@@ -1049,16 +1042,11 @@ H. Hersbach, B. Bell, P. Berrisford, S. Hirahara, A. Horányi, J. Muñoz-Sabater
   P. Laloyaux, P. Lopez, C. Lupu, G. Radnoti, P. de Rosnay, I. Rozum, F. Vamborg, S. Villaume, and
   J.-N. Thépaut. The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society,
   146(730):1999–2049, 2020. doi: 10.1002/qj.3803.
-
 T. D. Hewson and F. M. Pillosu. A low-cost post-processing technique improves weather forecasts
    around the world. Communications Earth & Environment, 2(1):132, 2021.
-
 G. J. Huffman, D. T. Bolvin, D. Braithwaite, K. Hsu, R. Joyce, C. Kidd, E. Nelkin, and P. Xie. Nasa global
   precipitation measurement (gpm) integrated multi-satellite retrievals for gpm (imerg) version 07.
   Algorithm theoretical basis document (ATBD) version, 47, 2023.
-
-B. Ingleby. Global assimilation of air temperature, humidity, wind and pressure from surface stations.
-  Quarterly Journal of the Royal Meteorological Society, 141(687):504–517, 2015.
 
                                                                                                                   21
 
@@ -1067,6 +1055,9 @@ B. Ingleby. Global assimilation of air temperature, humidity, wind and pressure 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
 
+
+B. Ingleby. Global assimilation of air temperature, humidity, wind and pressure from surface stations.
+  Quarterly Journal of the Royal Meteorological Society, 141(687):504–517, 2015.
 
 M. S. Ingstad, M. C. Clare, O. Ersland, V. Gahlen, H. H. Haugen, O. Miralles, E. M. Nordhagen,
  T. N. Nipen, I. A. Seierstad, J. B. Bremnes, et al. Hourglass: A probabilistic data-driven temporal
@@ -1118,9 +1109,6 @@ Z. Ni, J. Weyn, H. Zhang, Y. Xiang, J. Bian, W. Jin, K. Thambiratnam, Q. Zhang, 
    Huracan: A skillful end-to-end data-driven system for ensemble data assimilation and weather
    prediction. arXiv preprint arXiv:2508.18486, 2025.
 
-NOAA National Severe Storms Laboratory and NCEP. Multi-Radar Multi-Sensor (MRMS) System
- Quantitative Precipitation Estimation (QPE). NOAA NSSL and NCEP, 2024. URL https://www.
- nssl.noaa.gov/projects/mrms/.
 
 
                                                                                                                   22
@@ -1131,6 +1119,9 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+NOAA National Severe Storms Laboratory and NCEP. Multi-Radar Multi-Sensor (MRMS) System
+ Quantitative Precipitation Estimation (QPE). NOAA NSSL and NCEP, 2024. URL https://www.
+ nssl.noaa.gov/projects/mrms/.
 E. Pinnington, P. Lean, M. Alexe, E. Boucher, S. Lang, P. Laloyaux, G. Mertes, T. Kral, P. de Rosnay,
   M. Chantry, et al. Aifs-dop: End-to-end medium-range weather prediction from observations alone
   with machine learning. arXiv preprint arXiv:2606.19093, 2026.
@@ -1151,6 +1142,11 @@ S. Ravuri, K. Lenc, M. Willson, D. Kangin, R. Lam, P. Mirowski, M. Fitzsimons, M
 Research Data Archive at NCAR and NOAA NCEI. International Comprehensive Ocean-Atmosphere
   Data Set (ICOADS) Release 3, Individual Observations. NSF National Center for Atmospheric
   Research and NOAA, 2016.
+
+G. Shalev, S. Rasp, B. Babenko, A. El-Kadi, M. A. Hassen, S. Merchant, F. Zyda, D. Masters, F. Alet,
+  S. R. Cachay, I. Price, A. Uddin, N. P. Levi, B. Gaiarin, A. Bell, P. Battaglia, and A. Sanchez-Gonzalez.
+  PARDIG: Global precipitation estimates learned from sparse satellite observations. arXiv preprint
+  arXiv:2611.13941, 2026. URL https://arxiv.org/abs/2611.13941.
 
 T. M. Smith, V. Lakshmanan, G. J. Stumpf, K. L. Ortega, K. Hondl, K. Cooper, K. M. Calhoun, D. M.
    Kingfield, K. L. Manross, R. Toomey, et al. Multi-radar multi-sensor (mrms) severe weather and
@@ -1176,14 +1172,6 @@ A. Vaughan, S. Markou, W. Tebbutt, J. Requeima, W. P. Bruinsma, T. R. Andersson,
 
 WindBorne Systems. What’s new in weathermesh-6, June 2026. URL https://windbornesystems.
  com/blog/introducing-wm-6.
-D. Zanaga, R. Van De Kerchove, D. Daems, W. De Keersmaecker, C. Brockmann, G. Kirches, J. Wevers,
-  O. Cartus, M. Santoro, S. Fritz, M. Lesiv, M. Herold, N.-E. Tsendbazar, P. Xu, F. Ramoino, and O. Arino.
-  ESA WorldCover 10 m 2021 v200, 2022. URL https://doi.org/10.5281/zenodo.7254221.
-
-P. Zhao, J. Bian, Z. Ni, W. Jin, J. Weyn, Z. Fang, S. Xiang, H. Dong, B. Zhang, H. Sun, et al. Omg-hd:
-   A high-resolution ai weather model for end-to-end forecasts from observations. arXiv preprint
-   arXiv:2412.18239, 2024.
-
 
                                                                                                                   23
 
@@ -1193,6 +1181,14 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
+D. Zanaga, R. Van De Kerchove, D. Daems, W. De Keersmaecker, C. Brockmann, G. Kirches, J. Wevers,
+  O. Cartus, M. Santoro, S. Fritz, M. Lesiv, M. Herold, N.-E. Tsendbazar, P. Xu, F. Ramoino, and O. Arino.
+  ESA WorldCover 10 m 2021 v200, 2022. URL https://doi.org/10.5281/zenodo.7254221.
+
+P. Zhao, J. Bian, Z. Ni, W. Jin, J. Weyn, Z. Fang, S. Xiang, H. Dong, B. Zhang, H. Sun, et al. Omg-hd:
+   A high-resolution ai weather model for end-to-end forecasts from observations. arXiv preprint
+   arXiv:2412.18239, 2024.
+
 P. Zhao, S. Xiang, W. Jin, Z. Ni, J. Bian, Z. Fang, H. Sun, B. Zhang, R. E. Turner, J. Weyn, et al.
    Skillful high-resolution weather forecasting independent of physical models. arXiv preprint
    arXiv:2605.28153, 2026.
@@ -1200,7 +1196,7 @@ P. Zhao, S. Xiang, W. Jin, Z. Ni, J. Bian, Z. Fang, H. Sun, B. Zhang, R. E. Turn
 
 
 
-                                                                                                                 24
+                                                                                                                  24
 
 ## Page 25
 
@@ -1218,8 +1214,7 @@ To restate our notation from Section 2, the atmosphere at timestep 𝑡 and spat
 by a set of 𝑁 spatio-temporal fields (indexed by 𝑖),
 
                                            W𝑡 = 𝑓𝑖 ( 𝑠, 𝑡 ) : S𝑖 × T𝑖 → V𝑖 𝑖=1 ,                                    (A.1)
-                                                                          𝑁
-
+                                               {︁                         }︁ 𝑁
 
 
 where each field 𝑓𝑖 denotes a physical variable over spatial domain S𝑖 ⊆ 𝕊2 , continuous or discrete
@@ -1227,7 +1222,7 @@ time subset T𝑖 ⊆ ℝ, and value space V𝑖 .
     We parameterise the single-step conditional with a learnable operator Φ𝜃 :
 
                                W ( ( 𝑡 ) Δ, ( 𝑡+1) Δ ] = Φ𝜃 W ( ( 𝑡 −2) Δ, 𝑡Δ ] , 𝝃𝑡 ,                              (A.2)
-                                                                                    
+                                                           (︁                       )︁
 
 
 where 𝝃𝑡 is a single noise vector that parameterises aleatoric forecast uncertainty via conditional
@@ -1242,7 +1237,7 @@ latent grid 𝑋 𝑗,𝑡 ∈ ℝ𝑎 𝑗 × 𝑏 𝑗 ×1024 , and then encod
 refined icosahedral mesh latent 𝑍 𝑗,𝑡 ∈ ℝ40962×1024 , an operation which also produces an updated grid
           skip
 latent 𝑋 𝑗,𝑡 ∈ ℝ𝑎 𝑗 × 𝑏 𝑗 ×1024 . A unified latent mesh Z𝑡 = 𝑗 𝑍 𝑗,𝑡 is then processed by an 𝐿-layer graph
-                                                                       Í
+                                                                       ∑︁
                                                                                               skip
 transformer, before being decoded back to the latent grid and added to 𝑋 𝑗,𝑡 yielding 𝑋¯ 𝑗,𝑡 .
 
@@ -1253,7 +1248,7 @@ Surface station predictions are decoded as a continuous query from a 0.1◦ late
 1801, 𝑏 𝑗 = 3600): for any point ( 𝑠, 𝛿𝑡 ) ∈ S 2 × [0, Δ], the prediction is
 
                                                            skip
-                                                                                       
+                                           (︂       (︂                       )︂           )︂
                        v( 𝑠, 𝛿𝑡 ) = MLPstn Interp 𝜓 ( [ 𝑋 𝑗,𝑡 ∥ 𝑋¯ 𝑗,𝑡 ]) , 𝑠 ∥ m( 𝑠, 𝛿𝑡 ) ,         (A.3)
 
 where Interp(·, 𝑠) bilinearly interpolates a grid latent to 𝑠 after the latent is processed by a 4-layer,
@@ -1282,7 +1277,7 @@ gressive rollout steps. We use the fair Continuous Ranked Probability Score (CRP
 trajectories 𝑓 (·, 𝜉11:𝑡 ) , 𝑓 (·, 𝜉21:𝑡 ) =: 𝑓 1,2 and corresponding target 𝑓ˆ. For field 𝑖, the loss ℓ𝑖 (·, ·) averages
 over that field’s own set of spatial positions S𝑖 ⊂ S 2 and temporal samples T𝑖 , so that the per-modality
 weights 𝜆 𝑖 (see Table A.3) control relative importance independently of grid size or sampling density:
-                                          𝑁                                                             
+                                          𝑁                                 (︂                           )︂
                                                                                             1,2
                                                                           ℓ𝑖 𝑓ˆ𝑖 ( 𝑠, 𝑞) , 𝑓𝑖
                                          ∑︁
@@ -1297,7 +1292,7 @@ cyclones) are not overwhelmed by the much larger gridded fields.
    Within the atmospheric analysis fields, each variable–pressure-level pair ( 𝑣, 𝑝) carries its own
 weight 𝜆 𝑣,𝑝 :
                             𝐶 ∑︁
-                               𝑃                                                 
+                               𝑃                       (︂                         )︂
                                                                        1,2
                      atm
                                                  CRPS 𝑓ˆ𝑣,𝑝 ( 𝑠, ℎ) , 𝑓𝑣,𝑝
@@ -1555,7 +1550,195 @@ grid point, and so latitude-based weighting is applied when computing the overal
 the pooled CRPS, to account for over-counting at higher/lower latitudes.
 
 
+A.2.3. Spherical-harmonic power spectra
+
+To assess spatial sharpness across scales, we compute the spherical-harmonic power spectrum (SHPS)
+of a single ensemble member (and of the target field) for each variable and lead time over all 00/12
+UTC initializations in 2024, following Lam et al. (2023) and Alet et al. (2025). The ensemble member
+(and target field) is transformed into spherical-harmonic coefficients 𝑓ℓ𝑚 , and the power at total
+wavenumber ℓ ≥ 1 is computed as 𝑆 ( ℓ) = 41𝜋 𝑚                    2
+                                                      =− ℓ | 𝑓ℓ𝑚 | , averaged across initialization times and
+                                                  ∑︁ℓ
+plotted against approximate wavelength 40,075/ℓ km on an inverted log–log scale (large planetary
+scales on the left, short grid scales on the right). For the 0.05◦ (7200 × 3601) station-head grid, where
+standard FFT-based transforms are memory-prohibitive, we compute the exact spherical-harmonic
+power spectrum using streaming Clenshaw–Curtis quadrature in latitude with exponent-rescaled
+associated Legendre polynomials up to ℓmax = 3599.
+
+
 A.3. Additional information on datasets
+Here we provide additional details for some of the datasets already mentioned in the main text.
+
+
+A.3.1. ECMWF ENS and AIFS ENS baselines
+
+For our 2024 evaluations, we download upper-level ENS forecasts for 00/12 initializations from
+TIGGE (Bougeault et al., 2010) in the native grid and interpolate it to 0.25◦ . For single-level variables,
+we download native-grid ENS forecasts at all lead times directly from MARS and interpolate them to
+0.1◦ , ensuring full consistency with our MARS-derived HRES-fc0 ground truth.
+   Also note that, for download efficiency, we downloaded only 48 members for ENS (without the
+control forecast). We use the fair CRPS for ENS 0.1◦ in all evaluations to account for this difference.
+    For the real-time 2026 evaluations we obtain all data from the ECMWF open-data program6 . The
+ENS data there is only provided at 0.25◦ . For AIFS ENS we use the AIFS ENS control member at 𝑡 = 0
+as a ground truth. This data stems from the same raw fields as the HRES-fc0 we use but is regridded
+differently. While we directly convert from the native O1280 reduced Gaussian grid to 0.25◦ , for AIFS
+the fields are first regridded to the AIFS-native O320 grid, before being interpolated to 0.25◦ . This
+introduces differences that affect scores meaningfully.
+  6 https://www.ecmwf.int/en/forecasts/datasets/open-data
+
+
+
+
+                                                                                                                   30
+
+## Page 31
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+A.3.2. Geostationary satellite mosaic (SatWeave).
+
+We construct our own real-time mosaic of geostationary satellite imagery, released as SatWeave
+(Google DeepMind and Google Research, 2026), by combining data streams of several satellites,
+following the methodology in Agrawal et al. (2025). The composite spans 11 spectral channels
+across visible and infrared regimes (central wavelengths at 0.64, 0.863, 1.61, 3.83, 6.20, 7.33, 8.59,
+9.62, 11.20, 12.40, and 13.30 𝜇 m). While the native spatial resolution varies across instruments and
+channels, we regrid them all to 0.1◦ for training WN3. The historical dataset extends back to 2016
+and covers several generations of satellites and instruments; the real-time configuration currently
+uses the GOES-18/19, Meteosat-9/11, and Himawari-8/9 satellites.
+
+
+A.3.3. In-situ surface observations
+
+
+
+
+Figure A.1 | Distribution of in-situ observations for 1 January 2024 00 UTC. (a) METAR, Mesonet and
+ICOADS stations. Hold-out stations with outline. (b) Rain-gauge observations.
+
+    We build a combined hourly dataset of METAR, Mesonet (available from MADIS) and ICOADS
+(Research Data Archive at NCAR and NOAA NCEI, 2016) for training starting in June 2001. For
+Mesonet, which provides some sub-hourly observations, if more than one observation is available per
+hour for a given station, we pick the observation closest to the hour. For METAR and Mesonet we use
+the quality control flags provided with the data to filter out bad-quality observations. For ICOADS, no
+such flags are provided. However, we noticed clear outliers. To remove those, we first enforce rough
+physical bounds: -20 to 40◦ C for temperature and dewpoint, and 0 to 50 𝑚/𝑠 for wind speed. Second,
+we then apply a departure check from ERA5 for all three datasets, where data points that deviate
+more than 5◦ C, or 5 𝑚/𝑠 are removed. This only applies to training. For evaluation, we only remove
+data based on the provided quality control flags. We hold out 5% of METAR and Mesonet stations
+randomly from training, which we then use for independent evaluation.
+
+
+A.3.4. Elevation and land-sea mask
+
+To make predictions using the trained station head at any location in the globe, we need to provide the
+appropriate metadata: latitude, longitude, elevation and land/sea. For elevation, we create a global
+0.05◦ elevation map by reprojecting the Global Multi-resolution Terrain Elevation Data (Danielson
+and Gesch, 2011). For the land-sea mask we use the ESA WorldCover 10m v200 dataset (Zanaga
+et al., 2022). The reprojection is done by taking the mean of the high-resolution datasets, so that
+each 0.05◦ grid point represents the grid box average.
+
+
+
+
+                                                                                                                  31
+
+## Page 32
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+A.3.5. IMERG
+
+NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) product (Huffman et al., 2023) (IMERG)
+is a widely used precipitation estimate based on microwave and infrared observations from the GPM
+constellation. Specifically, we use IMERG Final, which has been additionally calibrated against gauge
+observations. IMERG is available at 0.1◦ spatial and 30 minute temporal resolution, which we sum
+to hourly accumulations for model training. Note that the 0.1◦ grid used by IMERG and WN3 are
+offset by 0.05◦ in both latitude and longitude; for 0.1◦ training we align IMERG onto the ECMWF
+grid using nearest-neighbor resampling (while 0.25◦ pretraining uses bilinear interpolation). This is
+only done for training. For evaluation we interpolate all forecasts to the native IMERG grid. We use
+IMERG starting in 2000. Due to IMERG’s transition to v08, IMERG Final is currently only available
+until September 20257 .
+
+
+A.3.6. PARDIG
+
+We developed our own global precipitation estimate, called PARDIG (Precipitation AI Reanalysis
+- Densely Inferred GPM) (Shalev et al., 2026). This is based on a separately trained model with
+architecture similar to WN3, albeit with no noise injection. The input to this model is a 4 hour
+window of geostationary satellite data, ERA5/HRES pressure level and surface variables, and a
+mosaic of microwave sounder data; the target of the model is the GPM CORRA measurements (Grecu
+et al., 2016) at the two hour window centred within the input window. The CORRA product uses
+a combination of microwave and radar measurements from the core observatory satellite in the
+GPM program. This satellite is in low Earth orbit and thereby provides sparse data points. The
+precipitation estimation model uses a similar sparse output head architecture that is used for WN3’s
+station head (targeting a binned probability distribution). After training, this enables us to make
+predictions globally. We create 0.1◦ predictions of instantaneous rain rate every 15 minutes, and then
+sum those to produce an hourly dataset starting in 1999, which then is used as a target for WN3.
+In preliminary evaluations we find this precipitation estimate to be substantially more skillful when
+evaluated against ground-based radar or rain gauges compared to IMERG Final. Further details and
+comprehensive evaluations are provided in Shalev et al. (2026). Note that after training WN3, we
+discovered a bug during 0.1◦ fine-grid alignment that caused over 98% of 0.1◦ PARDIG target grid
+points to be masked as NaN during 0.1◦ training. As a consequence we have noticed some regional
+biases. However, somewhat surprisingly, the PARDIG head still performs very well.
+
+
+A.3.7. MRMS
+
+For evaluation, we also use the Multi Radar Multi Sensor (MRMS) Quantitative Precipitation Estimate
+Pass-2 product for independent evaluation (NOAA National Severe Storms Laboratory and NCEP,
+2024). This provides hourly precipitation estimates derived mainly from radar but calibrated against
+rain gauges. We exclude areas with a low radar quality index for evaluation to ensure we are using
+the highest quality data. We further restrict the evaluation to a spatial domain spanning latitudes
+24◦ N to 50◦ N and longitudes 126◦ W to 65◦ W.
+
+
+A.3.8. IBTrACS gridded fields
+
+We follow the approach used in Alet et al. (2026) to convert IBTrACS data (Knapp et al., 2010;
+Gahtan et al., 2024) into gridded targets for WN3, with two small modifications. Alet et al. (2026)
+used an imputation approach for the wind quadrant radii: for each wind threshold (34kt, 50kt and
+  7 https://gpm.nasa.gov/data/news/imerg-v08-transition-schedule
+
+
+
+
+                                                                                                                  32
+
+## Page 33
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+64kt), if at least one quadrant radius is not NaN, the rest of the quadrant radii were imputed to
+the mean of the available quadrant radii. If all of them were NaN, they were all set to zero. We
+modified this approach, by removing the mean-imputation and only setting a NaN to a zero if the
+maximum sustained wind speed of the cyclone is below the corresponding wind threshold, i.e. if
+we can unambiguously determine that the NaN represents a zero quadrant radius. In addition, we
+perform temporal interpolation on the IBTrACS dataset, to bring it to a 1-hourly resolution, before
+gridding it. To interpolate the cyclone position, we perform the linear interpolation in 3D Euclidean
+coordinates and project back to longitude and latitude, while performing regular linear interpolation
+for the rest of the scalar variables. Finally, the interpolation may introduce unphysical combinations
+of wind speeds and quadrant radii, e.g. if at an interpolated time the wind speed drops below 34kt,
+then all 34kt radii should be set to zero. This happens relatively infrequently but we nonetheless
+account for it by enforcing physical consistency on the ground truth 1-hourly IBTrACS data, following
+the approach outlined in Alet et al. (2026).
+
+
+
+
+                                                                                                                  33
+
+## Page 34
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
 
                            Short name        Long name
                            z                 Geopotential
@@ -1584,194 +1767,6 @@ A.3. Additional information on datasets
 Table A.4 | List of variable abbreviations and full descriptions. * variables are cumulative and may be
 denoted with an accumulation period suffix (_1hr, _6hr) where relevant.
 
-   Here we provide additional details for some of the datasets already mentioned in the main text.
-
-
-A.3.1. ECMWF ENS and AIFS ENS baselines
-
-For our 2024 evaluations, we download upper-level ENS forecasts for 00/12 initializations from
-TIGGE (Bougeault et al., 2010) in the native grid and interpolate it to 0.25◦ . For single-level variables,
-we download native grid TIGGE forecasts for 2t, 2d and 10u/v for 6 hour lead time multiples. For the
-hourly lead times in-between we download native grid data from MARS. For all other single level
-
-                                                                                                                  30
-
-## Page 31
-
-WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
-
-
-
-variables, we download all lead times from MARS. We then interpolate those native grid data to 0.1◦ .
-However, we noticed that there seems to be a difference between the forecasts downloaded from
-TIGGE and MARS, stemming from the fact that TIGGE forecasts are stored at a reduced resolution6 .
-This is evident in the hourly evaluations (Figure A.3 and Figure A.4). Since our ground truth is
-entirely downloaded from MARS, these discrepancies cause small spikes in error for those variables
-at 6h lead time multiples. Without further analysis, we can only estimate the magnitude of those
-spikes from the shape of the curves. For 2m temperature, which is the most affected variable, the
-effect is roughly 0.02K in CRPS for 0.1◦ analysis evaluations (note that the 6-hourly step pattern in
-Figure A.3 is predominantly caused by another mechanism, discussed in the figure caption). Since the
-gap to WN3 is generally substantially larger than 0.02K, these discrepancies should not qualitatively
-affect the results. In Figure 2, the only impacted variable is 2m dewpoint temperature. For station
-evaluations, 10m wind speed seems to be most affected, with no big difference in 2m temperature
-and relative humidity. For wind speed the difference is on the order of 0.02 m/s CRPS, which is much
-smaller than the gap to WN3.
-   Also note that, for download efficiency, we downloaded only 48 members for ENS (without the
-control forecast). We use the fair CRPS for ENS 0.1◦ in all evaluations to account for this difference.
-    For the real-time 2026 evaluations we obtain all data from the ECMWF open-data program7 . The
-ENS data there is only provided at 0.25◦ . For AIFS ENS we use the AIFS ENS control member at 𝑡 = 0
-as a ground truth. This data stems from the same raw fields as the HRES-fc0 we use but is regridded
-differently. While we directly convert from the native O1280 reduced Gaussian grid to 0.25◦ , for AIFS
-the fields are first regridded to the AIFS-native O320 grid, before being interpolated to 0.25◦ . This
-introduces differences that affect scores meaningfully.
-
-
-A.3.2. Geostationary satellite mosaic.
-
-We construct our own real-time mosaic of geostationary satellite imagery by combining data streams
-of several satellites, following the methodology in Agrawal et al. (2025). The composite spans 11
-spectral channels across visible and infrared regimes (central wavelengths at 0.64, 0.863, 1.61, 3.83,
-6.20, 7.33, 8.59, 9.62, 11.20, 12.40, and 13.30𝜇 m). While the native spatial resolution varies across
-instruments and channels, we regrid them all to 0.1◦ for training WN3. The historical dataset extends
-back to 2016 and covers several generations of satellites and instruments; the real-time configuration
-currently uses the GOES-18/19, Meteosat-9/11, and Himawari-8/9 satellites.
-
-
-A.3.3. In-situ surface observations
-
-We build a combined hourly dataset of METAR, Mesonet (available from MADIS) and ICOADS
-(Research Data Archive at NCAR and NOAA NCEI, 2016) for training starting in June 2001. For
-Mesonet, which provides some sub-hourly observations, if more than one observation is available per
-hour for a given station, we pick the observation closest to the hour. For METAR and Mesonet we use
-the quality control flags provided with the data to filter out bad-quality observations. For ICOADS, no
-such flags are provided. However, we noticed clear outliers. To remove those, we first enforce rough
-physical bounds: -20 to 40◦ C for temperature and dewpoint, and 0 to 50 𝑚/𝑠 for wind speed. Second,
-we then apply a departure check from ERA5 for all three datasets, where data points that deviate
-more than 5◦ C, or 5 𝑚/𝑠 are removed. This only applies to training. For evaluation, we only remove
-data based on the provided quality control flags. We hold out 5% of METAR and Mesonet stations
-randomly from training, which we then use for independent evaluation.
-  6 https://confluence.ecmwf.int/spaces/TIGGE/pages/40109876/Models
-  7 https://www.ecmwf.int/en/forecasts/datasets/open-data
-
-
-
-
-                                                                                                                  31
-
-## Page 32
-
-WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
-
-
-
-
-Figure A.1 | Distribution of in-situ observations for 1 January 2024 00 UTC. (a) METAR, Mesonet and
-ICOADS stations. Hold-out stations with outline. (b) Rain-gauge observations.
-
-
-A.3.4. Elevation and land-sea mask
-
-To make predictions using the trained station head at any location in the globe, we need to provide the
-appropriate metadata: latitude, longitude, elevation and land/sea. For elevation, we create a global
-0.05◦ elevation map by reprojecting the Global Multi-resolution Terrain Elevation Data (Danielson
-and Gesch, 2011). For the land-sea mask we use the ESA WorldCover 10m v200 dataset (Zanaga
-et al., 2022). The reprojection is done by taking the mean of the high-resolution datasets, so that
-each 0.05◦ grid point represents the grid box average.
-
-
-A.3.5. IMERG
-
-NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) product (Huffman et al., 2023) (IMERG)
-is a widely used precipitation estimate based on microwave and infrared observations from the GPM
-constellation. Specifically, we use IMERG Final, which has been additionally calibrated against gauge
-observations. IMERG is available at 0.1◦ spatial and 30 minute temporal resolution, which we sum to
-hourly accumulations for model training. Note that the 0.1◦ grid used by IMERG and WN3 are offset
-by 0.05◦ longitudinally, requiring us to linearly interpolate the dataset. This is only done for training.
-For evaluation we interpolate all forecasts to the native IMERG grid. We use IMERG starting in 2000.
-Due to IMERG’s transition to v08, IMERG Final is currently only available until September 20258 .
-
-
-A.3.6. PARDIG
-
-We developed our own global precipitation estimate, called PARDIG (Precipitation AI Reanalysis -
-Densely Inferred GPM). This is based on a separately trained model with architecture similar to WN3,
-albeit with no noise injection. The input to this model is a 4 hour window of geostationary satellite
-data, ERA5/HRES pressure level and surface variables, and a mosaic of microwave sounder data; the
-target of the model is the GPM CORRA measurements (Grecu et al., 2016) at the two hour window
-centred within the input window. The CORRA product uses a combination of microwave and radar
-measurements from the core observatory satellite in the GPM program. This satellite is in low Earth
-orbit and thereby provides sparse data points. The precipitation estimation model uses a similar
-sparse output head architecture that is used for WN3’s station head (targeting a binned probability
-distribution). After training, this enables us to make predictions globally. We create 0.1◦ predictions of
-instantaneous rain rate every 15 minutes, and then sum those to produce an hourly dataset starting
-in 1999, which then is used as a target for WN3. In preliminary evaluations we find this precipitation
-estimate to be substantially more skillful when evaluated against ground-based radar or rain gauges
-  8 https://gpm.nasa.gov/data/news/imerg-v08-transition-schedule
-
-
-
-
-                                                                                                                  32
-
-## Page 33
-
-WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
-
-
-
-compared to IMERG Final. Further details will be provided in an upcoming paper.
-
-
-A.3.7. MRMS
-
-For evaluation, we also use the Multi Radar Multi Sensor (MRMS) Quantitative Precipitation Estimate
-Pass-2 product for independent evaluation (NOAA National Severe Storms Laboratory and NCEP,
-2024). This provides hourly precipitation estimates derived mainly from radar but calibrated against
-rain gauges. We exclude areas with a low radar quality index for evaluation to ensure we are using
-the highest quality data. We further restrict the evaluation to a spatial domain spanning latitudes
-24◦ N to 50◦ N and longitudes 126◦ W to 65◦ W.
-
-
-A.3.8. IBTrACS gridded fields
-
-We follow the approach used in Alet et al. (2026) to convert IBTrACS data (Knapp et al., 2010;
-Gahtan et al., 2024) into gridded targets for WN3, with two small modifications. Alet et al. (2026)
-used an imputation approach for the wind quadrant radii: for each wind threshold (34kt, 50kt and
-64kt), if at least one quadrant radius is not NaN, the rest of the quadrant radii were imputed to
-the mean of the available quadrant radii. If all of them were NaN, they were all set to zero. We
-modified this approach, by removing the mean-imputation and only setting a NaN to a zero if the
-maximum sustained wind speed of the cyclone is below the corresponding wind threshold, i.e. if
-we can unambiguously determine that the NaN represents a zero quadrant radius. In addition, we
-perform temporal interpolation on the IBTrACS dataset, to bring it to a 1-hourly resolution, before
-gridding it. To interpolate the cyclone position, we perform the linear interpolation in 3D Euclidean
-coordinates and project back to longitude and latitude, while performing regular linear interpolation
-for the rest of the scalar variables. Finally, the interpolation may introduce unphysical combinations
-of wind speeds and quadrant radii, e.g. if at an interpolated time the wind speed drops below 34kt,
-then all 34kt radii should be set to zero. This happens relatively infrequently but we nonetheless
-account for it by enforcing physical consistency on the ground truth 1-hourly IBTrACS data, following
-the approach outlined in Alet et al. (2026).
-
-
-
-
-                                                                                                                  33
-
-## Page 34
-
-WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
-
-
-
-
-Figure A.2 | Relative CRPS difference with respect to WN3. (top) Variables evaluated at 0.25◦ .
-(bottom) Variables evaluated at 0.1◦ . Additionally, WN3 and WN2 evaluated at common grid points
-(0.5◦ ; dashed lines) to separate the effect of regridding WN2 from 0.25◦ to 0.1◦ from pure model
-skill. Note that for WN3, the differences are indiscernible. For WN2 the largest differences are for 2t
-and msl at early lead hours, indicating that there is a substantial penalty from regridding. However,
-even when removing this penalty, WN3 still outperforms WN2 on those variables. Note that not all
-variables are available for WN2 and we did not download msl for ENS. 00/12 UTC initializations for
-2024.
-
 
 
 
@@ -1784,13 +1779,14 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
-Figure A.3 | Hourly CRPS for single-level variables for the first 48h lead time with HRES-fc0-5 ground
-truth. The general step shape of the plots, with a substantial step change every 6 hours, is explained
-by the fact that the ground truth goes from being a continuous HRES forecast trajectory for the first 5
-hours to a new analysis state at the next 6h multiple. For 2m temperature, 2m dewpoint, and all
-wind variables, there is an additional contribution to the spike at 6h multiples which is explained in
-Section A.3.1. We did not have ENS data available for some variables. 00/12 UTC initializations for
-2024.
+Figure A.2 | Relative CRPS difference with respect to WN3. (top) Variables evaluated at 0.25◦ .
+(bottom) Variables evaluated at 0.1◦ . Additionally, WN3 and WN2 evaluated at common grid points
+(0.5◦ ; dashed lines) to separate the effect of regridding WN2 from 0.25◦ to 0.1◦ from pure model
+skill. Note that for WN3, the differences are indiscernible. For WN2 the largest differences are for 2t
+and msl at early lead hours, indicating that there is a substantial penalty from regridding. However,
+even when removing this penalty, WN3 still outperforms WN2 on those variables. Note that not all
+variables are available for WN2 and we did not download msl for ENS (the red curve shows ENS
+0.25◦ in the top two rows and ENS 0.1◦ in the bottom two rows). 00/12 UTC initializations for 2024.
 
 
 
@@ -1804,11 +1800,28 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 
 
 
-Figure A.4 | Hourly station evaluations against held-out METAR stations. ENS exhibits some spikes
-in CRPS at 6 hour intervals as discussed in Section A.3.1. WN3 0.1◦ analysis predictions show an
-initially large CRPS which is likely due to a mismatch between the initial conditions and the station
-observations. As ensemble spread is introduced, CRPS sharply improves. 00/12 UTC initializations
-for 2024.
+Figure A.3 | Hourly CRPS for single-level variables for the first 48h lead time with HRES-fc0-5 ground
+truth. The general step shape of the plots, with a substantial step change every 6 hours, is explained
+by the fact that the ground truth goes from being a continuous HRES forecast trajectory for the first 5
+hours to a new analysis state at the next 6h multiple. We did not have ENS data available for some
+variables. 00/12 UTC initializations for 2024.
+
+
+
+
+                                                                                                                  36
+
+## Page 37
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+
+Figure A.4 | Hourly station evaluations against held-out METAR stations. WN3 0.1◦ analysis predictions
+show an initially large CRPS which is likely due to a mismatch between the initial conditions and
+the station observations. As ensemble spread is introduced, CRPS sharply improves. 00/12 UTC
+initializations for 2024.
 
 
 
@@ -1823,9 +1836,9 @@ does, in fact, overfit to the training set.
 
 
 
-                                                                                                                  36
+                                                                                                                  37
 
-## Page 37
+## Page 38
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1842,9 +1855,9 @@ achieves the highest skill against independent MRMS radar and rain gauge observa
 
 
 
-                                                                                                                 37
+                                                                                                                 38
 
-## Page 38
+## Page 39
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1861,17 +1874,18 @@ retrieving a 05 UTC run at 12 UTC versus the 00 UTC run required by the 6 hourly
 
 
 
-Figure A.8 | Comparison of WN3 and WN2 on global paired homogeneous evaluation, showing spread-
-skill scores for position and intensity. A perfectly calibrated model should have a spread-skill ratio of 1
-(dashed line). In terms of position, spread skill is slightly worse at early lead times and slightly better
-at longer lead times, compared to WN2. For intensity, we generally observe under-spreading in WN3.
+Figure A.8 | Comparison of WN3 and WN2 on global paired homogeneous evaluation, showing
+spread-skill scores for position and intensity. A perfectly calibrated model should have a spread-skill
+ratio of 1 (dashed line). In terms of position, spread skill is slightly worse at early lead times, closely
+tracks 1.0 through day 4.5, and becomes slightly over-spread at days 5–6.5 (whereas WN2 becomes
+under-spread). For intensity, we generally observe under-spreading in WN3.
 
 
 
 
-                                                                                                                  38
+                                                                                                                  39
 
-## Page 39
+## Page 40
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1881,17 +1895,17 @@ WeatherNext 3: Increasing resolution and performance of global weather models wi
 Figure A.9 | Comparison of WN3 and WN2 on global paired homogeneous cyclone forecasting
 evaluation, showing skill (MAE) and spread-skill scores for quadrant radii. A perfectly calibrated
 model should have a spread-skill ratio of 1 (dashed line). We average metrics across all four quadrants
-for a given threshold. WN3 shows modest improvements in terms of quadrant radius MAE across all
-three thresholds. However, it is also generally more under-spread for 34kt and 50kt quadrant radii
-predictions compared to WN2. For 64kt quadrant radii, WN3 is slightly more (less) under-spread at
-the earlier (later) lead times.
+for a given threshold. WN3 shows modest improvements in terms of quadrant radius MAE across
+all three thresholds. However, it is also generally more under-spread for 34kt and early-lead 50kt
+quadrant radii predictions compared to WN2. For 64kt quadrant radii, WN3 is slightly more (less)
+under-spread at the earlier (later) lead times.
 
 
 
 
-                                                                                                                  39
+                                                                                                                  40
 
-## Page 40
+## Page 41
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1909,9 +1923,9 @@ ENS for ssrd.
 
 
 
-                                                                                                                  40
+                                                                                                                  41
 
-## Page 41
+## Page 42
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1924,9 +1938,9 @@ variables. 24h forecast initialized at July 1 2026 00 UTC.
 
 
 
-                                                                                                                  41
+                                                                                                                  42
 
-## Page 42
+## Page 43
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1940,9 +1954,9 @@ initialized at July 1 2026 00 UTC.
 
 
 
-                                                                                                                 42
+                                                                                                                 43
 
-## Page 43
+## Page 44
 
 WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
 
@@ -1956,4 +1970,63 @@ shows the ensemble mean. 24h forecast initialized at July 1 2026 00 UTC.
 
 
 
-                                                                                                                  43
+                                                                                                                  44
+
+## Page 45
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+
+Figure A.14 | Spherical-harmonic power spectra at 0.25◦ for six headline analysis variables (Z500,
+T850, Q700, U850, 2m temperature, and 10m wind speed) at 12-hour, 5-day, and 15-day lead times
+against HRES-fc0 ground truth (dotted black). Spectra are computed for a single ensemble member
+and averaged over all 00/12 UTC initializations in 2024.
+
+
+
+
+                                                                                                                 45
+
+## Page 46
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+
+Figure A.15 | Spherical-harmonic power spectra at 0.1◦ for six single-level surface variables (2m
+temperature, 2m dewpoint, 10m wind speed, 100m wind speed, total cloud cover, and 6h surface
+solar radiation downwards) at 12-hour, 5-day, and 15-day lead times against HRES-fc0 0.1◦ ground
+truth (dotted black). Spectra are computed for a single ensemble member and averaged over all
+00/12 UTC initializations in 2024.
+
+
+
+
+                                                                                                                 46
+
+## Page 47
+
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+
+
+
+
+Figure A.16 | Spherical-harmonic power spectra of 6h precipitation at 0.1◦ evaluated against PARDIG
+ground truth (dotted black) at 12-hour, 5-day, and 15-day lead times for 00/12 UTC initializations in
+2024. The spike at around 100 km for the WN3 heads is a marker for the mesh artifacts.
+
+
+
+
+Figure A.17 | Spherical-harmonic power spectra of the WN3 0.05◦ station head for 2m temperature
+and 2m dewpoint at 12-hour, 5-day, and 15-day lead times (00/12 UTC initializations in 2024),
+compared against the WN3 0.1◦ analysis head, ENS 0.1◦ , and HRES-fc0 0.1◦ ground truth (dotted
+black).
+
+
+
+
+                                                                                                                  47

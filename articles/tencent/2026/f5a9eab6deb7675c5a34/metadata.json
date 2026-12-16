@@ -1,0 +1,69 @@
+{
+  "id": "f5a9eab6deb7675c5a34",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "CL-bench: A Benchmark for Context Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.03587",
+  "canonical_url": "https://arxiv.org/pdf/2602.03587",
+  "final_url": "https://arxiv.org/pdf/2602.03587",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.03587"
+  ],
+  "published_at": "2026-02-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2026/f5a9eab6deb7675c5a34",
+  "content_hash": "a1c3ba73ed4f9365cecaa397eb849d316a72bb08ee82baf5a8af6cb665c5a64f",
+  "file_hash": "467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881",
+  "file_path": "files/467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881.pdf",
+  "pages": 78,
+  "extraction_quality": {
+    "pages": 78,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881",
+      "content_hash": "a1c3ba73ed4f9365cecaa397eb849d316a72bb08ee82baf5a8af6cb665c5a64f",
+      "path": "files/467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881.pdf",
+      "archived_at": "2026-12-16T04:37:04+00:00"
+    }
+  ],
+  "word_count": 43091,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-12-16T04:37:04+00:00",
+  "last_checked_at": "2026-12-16T04:37:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://hunyuan.tencent.com/blog/100025"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "Hunyuan Team, Tencent Fudan University",
+    "reason": "Technical research on CL-bench: A Benchmark for Context Learning. The author affiliations identify Tencent Hunyuan as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:37:04+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate ten state-of-the-art LMs on CL-bench, find that models solve only 17.2% of tasks on average, and even the best-performing model, GPT-5.1, solves only 23.7%."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:37:04+00:00",
+  "classification_input_hash": "9c2eb057574b4435d06dcc2a90f46773fbb1d261cc88927d691949fe6bc9a57a"
+}

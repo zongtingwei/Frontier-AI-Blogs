@@ -4,7 +4,7 @@ Source: https://arxiv.org/pdf/2506.10772
 
 ## Page 1
 
-2025-6-13
+2025-9-19
 
 
 
@@ -248,8 +248,9 @@ Skillful joint probabilistic weather forecasting from marginals
 
 
    In practice during training we use 𝑁 = 2, and average over all locations, variables, and levels,
+
                                                1 ∑︁ 1 ∑︁             1:2
-                                     L :=                𝑎𝑖 fCRPS( 𝑥 𝑖,𝑑 , 𝑦𝑖,𝑑 )                       (5)
+                                     L :=                𝑎𝑖 fCRPS( 𝑥 𝑖,𝑑 , 𝑦𝑖,𝑑 )                        (5)
                                              | 𝐷| 𝑑 𝐺 𝑖
 
 where 𝑑 indexes into the dataset batch 𝐷, 𝑖 indexes into the 𝐺 variable-level-location tuples and 𝑎𝑖
@@ -294,11 +295,12 @@ variability despite being trained on a marginals-only loss. This is discussed in
 coherent functional modulation, for example in diffusion to condition on noise levels, as noted above,
 or in generative models of images and audio to condition on style or voice (Chen et al., 2021; Karras
 et al., 2019). Lang et al. (2024) also use conditional normalization to inject stochasticity into their
-  1A number of other very minor differences in the encoder architecture are outlined in Appendix A.3.
+  1 A number of other very minor differences in the encoder architecture are outlined in Appendix A.3.
 
 
 
-                                                                                                         5
+
+                                                                                                          5
 
 ## Page 6
 
@@ -354,13 +356,14 @@ family of operational models where it is called WeatherNext Gen. Here we focus o
 the operational setting, and thus compare performance to the WeatherNext Gen forecasts, though
 we refer to the model as GenCast throughout this paper2 . These forecasts are publicly available via
    2 Price et al. (2025) evaluated GenCast against ERA5 as ground truth, while ENS was evaluated against HRES-fc0.
-Appendix A.5.1 compares the WeatherNext Gen forecasts which we use as the baseline in this paper, against ENS for the
-full year of 2023, evaluating both models against HRES-fc0. The figures show that the results presented in Price et al.
-(2025) carry over to the operational setting.
+
+Appendix A.5.1 compares the WeatherNext Gen forecasts which we use as the baseline in this paper, against ENS for the full
+year of 2023, evaluating both models against HRES-fc0. The figures show that the results presented in Price et al. (2025)
+carry over to the operational setting.
 
 
 
-                                                                                                                     6
+                                                                                                                        6
 
 ## Page 7
 
@@ -371,6 +374,7 @@ Skillful joint probabilistic weather forecasting from marginals
 Earth Engine and BigQuery3 where each year of data has been generated with a model finetuned
 on HRES-fc0 from 2016 up to the start of that year. As such, we make use of the 2022 and 2023
 forecasts for validation and test years respectively.
+
 
 3.3. Training and inference efficiency
 
@@ -394,6 +398,7 @@ size 56 for both models (in the case of FGN, each model seed generates 14 member
 reader to the appendix of Price et al. (2025) for a detailed description and motivation of the various
 metrics and their computation, including statistical significance testing.
 
+
 4.1. Evaluating marginal forecast distribution
 
 We first evaluate the predictive skill of marginal forecast distributions. Marginal distributions are
@@ -412,9 +417,11 @@ weather scenarios using the Relative Economic Value (REV) (Richardson, 2000, 200
 We use REV to quantify the benefit of using forecast distributions from a given model to decide whether
 to prepare (or not) for the event that a variable will exceed a given threshold. We evaluate REV for
    3 Note that another small difference between WeatherNext Gen and the one in Price et al. (2025) is that this version
+
 also predicts 100m wind. However, this has minimal effect on its skill on other variables and thus does not matter for the
 comparisons in this paper.
    4 Specifically, when we enforce that FGN generates an equal number of forecasts per model seed, this violates the
+
 independence assumption underlying the unbiased estimators.
 
 
@@ -518,10 +525,10 @@ variables and thresholds are shown in Figures A.14 to A.17.
 FGN achieves average improvements of 8.7% and 7.5% over GenCast on average-pooled CRPS and
 max-pooled CRPS respectively across different spatial scales. Scorecards for 1 and 7 day lead times
 are shown in Figure 3a and b. The observed general trend of these results are maintained across
-other lead times, with the average improvement decreasing as lead time increases towards 15 days.
-In total, across all level, variable, and pool-size combinations across all lead times, FGN achieves
-better average-pooled and max-pooled CRPS in 99.9% and 99% of cases respectively. These results
-show that FGN succeeds in capturing certain spatial dependencies in the joint distribution.
+other lead times, with the average improvement decreasing as lead time increases towards 15 days. In
+total, across all level, variable, and pool-size combinations across all lead times, FGN achieves better
+average-pooled and max-pooled CRPS in 99.9% and 99% of cases respectively. These results show
+that FGN succeeds in capturing certain spatial dependencies in the joint distribution.
     Figure 3c and d shows that FGN is also on average 4.8% more skillful than GenCast when evaluating
 10m wind speed predictions derived from its raw ‘10u’ and ‘10v’ predictions, and 7.8% better on
 forecasts of z300 − z500, derived from its z300 and z500 predicted fields. Improvements range from
@@ -530,9 +537,12 @@ FGN succeeds in modeling these inter-variable dependencies.
    From the spherical harmonic power spectra shown in Figure 3, FGN’s predictions generally
 match well with the ground truth. In particular, FGN avoids the loss of power at high frequencies
    5 Note, due to our lack of confidence in the quality of ground-truth precipitation data, we exclude precipitation results
+
 from our main figures, and refer readers to Figures A.12 and A.13.
    6We note that the calibration of this operational GenCast model, while still good overall, is slightly worse than that of
+
 the ERA5 version of the model presented in Price et al. (2025).
+
 
 
                                                                                                                           9
@@ -700,7 +710,7 @@ average-pooled (respectively max-pooled) fields, for different pool sizes, at 1 
 FGN achieves better CRPS in average-pooled evaluations in 99.9% (respectively 99%) of all pool-size,
 variable, leadtime, level combinations, evidencing that FGN skillfully models spatial correlations in
 the forecast distribution. (c, d) Evaluations of skill on two quantities of interest derived from predicted
-fields. FGN obtains 10.4% and 15.6% better CRPS on 10m wind speed and 𝑧300 − 𝑧500 at short lead
+fields. FGN obtains 10.4% and 15.6% better CRPS on 10m wind speed and 𝑧300 − 𝑧 500 at short lead
 times respectively, with this improvement decreasing as lead time increases. This shows FGN is able
 to capture across-variable dependencies despite not being directly trained on them. (e - j) Spectra of
 FGN compared to GenCast, and the ground truth. In some variables (e.g. z500), FGN has a spike at
@@ -1200,6 +1210,7 @@ all locations with a NaN in the original ERA5 dataset, we imputed the correspond
 HRES-fc0 with the minimum sea surface temperature as well.
    7 See ERA5 documentation: https://confluence.ecmwf.int/display/CKB/ERA5.
    8We follow common practice of using pressure as our vertical coordinate, instead of altitude. A “pressure level” is a field
+
 of altitudes with equal pressure. E.g., “pressure level 500 hPa” corresponds to the field of altitudes for which the pressure is
 500 hPa. The relationship between pressure and altitude is determined by the geopotential variable.
 
@@ -1644,8 +1655,8 @@ regridded to 0.25◦ using MetView (Russell and Kertész, 2017) defaults (conser
 Figures A.6 and A.7 present evaluations on dates in 2023 before and after this cycle change respectively,
 showing that while ENS improves in some variables after the upgrade, GenCast still outperforms ENS
 on 95% of targets.
-    For completeness, Figure A.8 compares FGN to ENS, showing very large improvements (note the
-30% colorbar vlim), averaging more than 10% across all lead times, ranging up to close to 30%.
+    For completeness, Figure A.8 compares FGN to ENS, showing very large improvements (note
+the 30% colorbar vlim), averaging more than 10% across all lead times, ranging up to close to 30%.
 Similarly, we report performance before and after the cycle change in Figures A.9 and A.10, where
 FGN outperforms ENS on more than 99% of targets in both cases. In this comparison, technically
 neither the fair nor biased CRPS estimators or exactly appropriate - the FGN ensemble being evaluated

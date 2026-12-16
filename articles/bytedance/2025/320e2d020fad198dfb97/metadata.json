@@ -1,0 +1,69 @@
+{
+  "id": "320e2d020fad198dfb97",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2502.14739",
+  "canonical_url": "https://arxiv.org/pdf/2502.14739",
+  "final_url": "https://arxiv.org/pdf/2502.14739",
+  "aliases": [
+    "https://arxiv.org/pdf/2502.14739"
+  ],
+  "published_at": "2025-03-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/320e2d020fad198dfb97",
+  "content_hash": "255c89ac3b059954e4e5bedadd6fac87765d272f54b9a7591987978cce395125",
+  "file_hash": "088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682",
+  "file_path": "files/088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682.pdf",
+  "pages": 249,
+  "extraction_quality": {
+    "pages": 249,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682",
+      "content_hash": "255c89ac3b059954e4e5bedadd6fac87765d272f54b9a7591987978cce395125",
+      "path": "files/088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682.pdf",
+      "archived_at": "2026-12-16T04:37:16+00:00"
+    }
+  ],
+  "word_count": 118182,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-12-16T04:37:16+00:00",
+  "last_checked_at": "2026-12-16T04:37:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "088f8e27153b364eabbea1ffc60d2e56d84d25c22af1a408fb54a03a393d7682",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed, 2077.AI",
+    "reason": "Technical research on SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines. The author affiliations identify ByteDance as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:37:16+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we present SuperGPQA, a comprehensive benchmark that evaluates graduate-level knowledge and reasoning capabilities across 285 disciplines"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:37:16+00:00",
+  "classification_input_hash": "5253ce0c616df78e8c1cd7dd59d661d484cfd13e48fdb3fbb5af63379d53069f"
+}

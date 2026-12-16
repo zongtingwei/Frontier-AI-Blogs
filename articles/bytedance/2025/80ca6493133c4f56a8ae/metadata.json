@@ -1,0 +1,69 @@
+{
+  "id": "80ca6493133c4f56a8ae",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2502.19811",
+  "canonical_url": "https://arxiv.org/pdf/2502.19811",
+  "final_url": "https://arxiv.org/pdf/2502.19811",
+  "aliases": [
+    "https://arxiv.org/pdf/2502.19811"
+  ],
+  "published_at": "2025-03-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/80ca6493133c4f56a8ae",
+  "content_hash": "7573138874a7f1068f1a32665aff7bc18be007053a76907918dcff94c20df1a7",
+  "file_hash": "7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957",
+  "file_path": "files/7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957",
+      "content_hash": "7573138874a7f1068f1a32665aff7bc18be007053a76907918dcff94c20df1a7",
+      "path": "files/7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957.pdf",
+      "archived_at": "2026-12-16T04:39:06+00:00"
+    }
+  ],
+  "word_count": 7993,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:39:06+00:00",
+  "last_checked_at": "2026-12-16T04:39:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "7658333b15614270d63af72d3aceb81b86e628a8962e956cdaac9c03b434c957",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed, 2 Shanghai Jiao Tong University",
+    "reason": "Technical research on Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts. The author affiliations identify ByteDance as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:06+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Mixture-of-experts (MoE) has been extensively employed to scale large language models to trillion-\nplus parameters while maintaining a fixed computational cost."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:06+00:00",
+  "classification_input_hash": "c14e6d52ee5434ffc6fa22beac41befa2208bb95f0a6a9cdbae0f85b5bf5c271"
+}

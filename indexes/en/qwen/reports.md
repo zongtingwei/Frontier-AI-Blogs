@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/qwen/reports.md)
 
-**18 reports** · PDFs, original text and bilingual summaries
+**24 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://qwen.ai/)
 
@@ -23,7 +23,7 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 9 reports</summary>
+<summary><strong>2026</strong> · 10 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -31,6 +31,7 @@
 | 2026-08-26 | [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](../../../articles/qwen/2026/c46c6229b0082d5d9c83/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/c46c6229b0082d5d9c83/files/04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d.pdf?raw=1) |
 | 2026-06-24 | [Qwen-AgentWorld: Language World Models for General Agents](../../../articles/qwen/2026/0b6bcf230e75c7172c55/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/0b6bcf230e75c7172c55/files/1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe.pdf?raw=1) |
 | 2026-06-16 | [Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation](../../../articles/qwen/2026/81d0c85c06049176cc9f/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/81d0c85c06049176cc9f/files/d82168b10443bc29d72fc546dc1bc5f1b08be6c9e3fa8c06d1685ef0aa00f2b1.pdf?raw=1) |
+| 2026-05-21 | [Unified Data Selection for LLM Reasoning](../../../articles/qwen/2026/dc5450c2dba06b9aa61f/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/dc5450c2dba06b9aa61f/files/3d3bea645402c7bfb058f2f9b9f7403604ed197348bc2d6dad8f976dbc5952d1.pdf?raw=1) |
 | 2026-05-13 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](../../../articles/qwen/2026/a2451e72f1568538d88c/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/a2451e72f1568538d88c/files/0dc04335f4d2c8a742d4672307986d7cdba488f57754163f423ec1167692f6ba.pdf?raw=1) |
 | 2026-04-30 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](../../../articles/qwen/2026/6e2ed369e6496bb05919/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/6e2ed369e6496bb05919/files/7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad.pdf?raw=1) |
 | 2026-02-03 | [Qwen3-Coder-Next Technical Report](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/files/a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252.pdf?raw=1) |
@@ -40,7 +41,7 @@
 </details>
 
 <details>
-<summary><strong>2025</strong> · 6 reports</summary>
+<summary><strong>2025</strong> · 8 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -48,8 +49,37 @@
 | 2025-10-17 | [Qwen3Guard Technical Report: Three-Tier Classification and Streaming Real-Time Content Safety Moderation Models](../../../articles/qwen/2025/9756910ded9dd7ae5aa5/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/9756910ded9dd7ae5aa5/files/902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3.pdf?raw=1) |
 | 2025-09-23 | [Qwen3-Omni Technical Report](../../../articles/qwen/2025/4f8ac050c532aeab7fda/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/4f8ac050c532aeab7fda/files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf?raw=1) |
 | 2025-08-05 | [Qwen-Image Technical Report](../../../articles/qwen/2025/7aca3d600e3a8bd1e6e2/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/7aca3d600e3a8bd1e6e2/files/16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf.pdf?raw=1) |
+| 2025-05-15 | [Qwen3 Technical Report](../../../articles/qwen/2025/c08fa7046aa3f4744a1a/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/c08fa7046aa3f4744a1a/files/84a5e2b1fa04bb774bf12ae606d1e6d9dd2147ed2ebe78a4cfeb91ba380ffdd5.pdf?raw=1) |
 | 2025-03-26 | [Qwen2.5-Omni Technical Report: End-to-End Multimodal Model with Thinker-Talker Architecture](../../../articles/qwen/2025/296a6f0f5f6046f208ac/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/296a6f0f5f6046f208ac/files/e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f.pdf?raw=1) |
 | 2025-03-05 | [Qwen2.5-VL Technical Report](../../../articles/qwen/2025/7a171ab94f95cbf96657/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2025/7a171ab94f95cbf96657/files/399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5.pdf?raw=1) |
+| 2025-01-26 | [Qwen2.5-1M Technical Report](../../../articles/qwen/2025/869bc2deb973a2f90d07/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/869bc2deb973a2f90d07/files/9fe4f46a6f9a945499aa702edb26c64daa6da7192f05cb995dc4e03eff6cee83.pdf?raw=1) |
+
+</details>
+
+<details>
+<summary><strong>2024</strong> · 1 reports</summary>
+
+| Date | Report & summary | Topics | Archive |
+| :--- | :--- | :--- | :---: |
+| 2024-07-15 | [Qwen2-Audio Technical Report: Training and Evaluation of a Large Audio-Language Model](../../../articles/qwen/2024/3e2809a57a9e20b44b24/README.en.md) | LLMs | [PDF](../../../articles/qwen/2024/3e2809a57a9e20b44b24/files/4ddac6d6b779f567efffb06144a4a9030e8524168ca54e504e26c81767758826.pdf?raw=1) |
+
+</details>
+
+<details>
+<summary><strong>2023</strong> · 1 reports</summary>
+
+| Date | Report & summary | Topics | Archive |
+| :--- | :--- | :--- | :---: |
+| 2023-05-23 | [Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese](../../../articles/qwen/2023/7e8f22d4b77904705739/README.en.md) | LLMs | [PDF](../../../articles/qwen/2023/7e8f22d4b77904705739/files/ab842b489d164dd72e270e6efce2e32c0244126d53beefc189d808f222a96264.pdf?raw=1) |
+
+</details>
+
+<details>
+<summary><strong>2022</strong> · 1 reports</summary>
+
+| Date | Report & summary | Topics | Archive |
+| :--- | :--- | :--- | :---: |
+| 2022-12-08 | [OFASys Technical Report: A Multi-Modal Multi-Task Learning System and the OFA+ Generalist Models](../../../articles/qwen/2022/d5f3cd61361febf3e690/README.en.md) | LLMs | [PDF](../../../articles/qwen/2022/d5f3cd61361febf3e690/files/ef633bd961e5fc28b81a324847d28d7ba5e47df19622362dabaa022eb6ac17f6.pdf?raw=1) |
 
 </details>
 

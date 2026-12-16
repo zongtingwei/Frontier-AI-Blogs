@@ -1,6 +1,6 @@
 # SeedEdit 3.0: Fast and High-Quality Generative Image Editing
 
-[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/fa16969e542a61ca18d81961727718b154637d18257420593627ab91a03106f6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-06-06
 

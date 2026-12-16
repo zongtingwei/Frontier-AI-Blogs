@@ -1,0 +1,69 @@
+{
+  "id": "901ca71193318b520555",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Diffusion Adversarial Post-Training for One-Step Video Generation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2501.08316",
+  "canonical_url": "https://arxiv.org/pdf/2501.08316",
+  "final_url": "https://arxiv.org/pdf/2501.08316",
+  "aliases": [
+    "https://arxiv.org/pdf/2501.08316"
+  ],
+  "published_at": "2025-10-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/901ca71193318b520555",
+  "content_hash": "08fe4ad9bbbba0b5a00ed1b80d9fe506feb8e816aaecd230334cbedd621960b2",
+  "file_hash": "0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46",
+  "file_path": "files/0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46",
+      "content_hash": "08fe4ad9bbbba0b5a00ed1b80d9fe506feb8e816aaecd230334cbedd621960b2",
+      "path": "files/0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46.pdf",
+      "archived_at": "2026-12-16T04:38:59+00:00"
+    }
+  ],
+  "word_count": 10024,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:38:59+00:00",
+  "last_checked_at": "2026-12-16T04:38:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "0f466f153647f4c9bb27a5bf88e79c83f3f0ebca5456d6edb1a1e1b7813f3b46",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed. Correspondence to: Shanchuan Lin <peter- term this method Adversarial Post-Training or APT, as it",
+    "reason": "Technical research on Diffusion Adversarial Post-Training for One-Step Video Generation. The author affiliations identify ByteDance as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:38:59+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our objective is to convert a text-to-video diffusion model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:38:59+00:00",
+  "classification_input_hash": "de214a88827509da3d087546e4050372506f5070238fedd84c3edd3aedb0e1cb"
+}

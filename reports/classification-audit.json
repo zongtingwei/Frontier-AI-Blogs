@@ -1,207 +1,155 @@
 {
-  "checked_at": "2026-12-16T03:54:38+00:00",
-  "scope": "blogs",
-  "total": 10337,
-  "reviewed": 10337,
+  "checked_at": "2026-12-16T04:43:24+00:00",
+  "scope": "all",
+  "total": 11150,
+  "reviewed": 11150,
   "pending": 0,
-  "changed": 97,
+  "changed": 35,
   "topics": {
-    "llm": 2993,
-    "productivity": 6383,
-    "life-sciences": 477
+    "llm": 3596,
+    "productivity": 6487,
+    "life-sciences": 541
   },
   "changes": [
     {
-      "article_id": "55ff14dc4213127df72a",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "39842fa0b34b37cbe3f7",
-      "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "616c68177b707eae60eb",
-      "title": "Australian universities are creating AI-native graduates",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "db9d0913513df69e6eee",
-      "title": "How AI is expanding what people do at work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "192794312f979cbd50ee",
-      "title": "Introducing Astra for Law",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4a36ea7ba6bb268a569b",
-      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "dec620cb7225d2434a9b",
-      "title": "Introducing dots",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f3fc54cd1d78c100d666",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0f0020abcf733229d29f",
-      "title": "Helping caregivers use AI in everyday life",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "47da73cdc4f72b4cf63e",
-      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "df8f12302a5b421ac186",
-      "title": "Offering Zero Data Retention for frontier models",
+      "article_id": "773d192eaa4994363ae3",
+      "title": "Seed1.5-VL Technical Report",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e063daae6225e1569539",
-      "title": "From assistance to execution: How enterprises put AI to work",
+      "article_id": "6cb4e633396d6f049c66",
+      "title": "The Search for Squawk: Agile Modeling in Bioacoustics",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "life-sciences"
       ]
     },
     {
-      "article_id": "5c8d75ef9c12c0596113",
-      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3d99cf87d464b7af5461",
-      "title": "How agents are transforming work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e205ffac9d9f156d0028",
-      "title": "Unlocking the Codex harness: how we built the App Server",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7d2872733a614740ea67",
-      "title": "How workers are unlocking new ways of working",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1667df8c425045fb8a67",
-      "title": "AI is becoming a first hire for small businesses",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "742d30efdc4090c11a97",
-      "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "661f64ddb5f472a2675e",
-      "title": "Helping teens learn, plan, and shape the future of AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2015b07b78a1afecfd58",
-      "title": "ChatGPT is now a partner for your most ambitious work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a097ef0d441a7216b7cd",
-      "title": "GPT‑6 and Intelligent UI for everyone",
+      "article_id": "b106bd4aff37e8c2f658",
+      "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e19fbb75eb44457e4dbe",
-      "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
+      "article_id": "16bf66f0deec3129fae3",
+      "title": "When Do Larger Batches Help Scale LLM Reinforcement Learning?",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "5f721228af3682c2417b",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
+      "article_id": "c08fa7046aa3f4744a1a",
+      "title": "Qwen3 Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "dc5450c2dba06b9aa61f",
+      "title": "Unified Data Selection for LLM Reasoning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f5a9eab6deb7675c5a34",
+      "title": "CL-bench: A Benchmark for Context Learning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f7fe3c5021f7fcbc66e6",
+      "title": "Seed Diffusion: A Large-Scale Diffusion Language Model with High-Speed Inference",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ce84536d93238d10df41",
+      "title": "Seed LiveInterpret 2.0: End-to-end Simultaneous Speech-to-speech Translation with Your Voice",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "929cfec874d5162d13bc",
+      "title": "BFS-Prover: Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "320e2d020fad198dfb97",
+      "title": "SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "765b3af087dbe7cd7a38",
+      "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3e2809a57a9e20b44b24",
+      "title": "Qwen2-Audio Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d5f3cd61361febf3e690",
+      "title": "OFASys: A Multi-Modal Multi-Task Learning System for Building Generalist Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "869bc2deb973a2f90d07",
+      "title": "Qwen2.5-1M Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "364d5c1179362a13dd66",
+      "title": "HY-MT1.5 Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7e8f22d4b77904705739",
+      "title": "Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f506c3c46b014b52c222",
+      "title": "Elucidating the Design Space of Multimodal Protein Language Models",
       "before": [],
       "after": [
         "llm",
@@ -209,431 +157,127 @@
       ]
     },
     {
-      "article_id": "fbaa86a829ad59fd10c5",
-      "title": "A thousand fewer paths to root",
+      "article_id": "d07575a73f837a184fcc",
+      "title": "ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f57eff9c23a4454b476b",
-      "title": "Advancing computer use with Ironclad",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e9167e656930e3f1b732",
-      "title": "Separating signal from noise in coding evaluations",
+      "article_id": "7cd1da82e7d1c3541012",
+      "title": "How Far is Video Generation from World Model: A Physical Law Perspective",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2c827cba158d2f26e6e9",
-      "title": "On the Navier–Stokes Millennium Prize Problem",
+      "article_id": "32f847e23db69322d590",
+      "title": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e299630b866e2d7ebb7f",
-      "title": "Ten advances in mathematics and theoretical computer science",
+      "article_id": "901ca71193318b520555",
+      "title": "Diffusion Adversarial Post-Training for One-Step Video Generation",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e0f75446731d598ce3aa",
-      "title": "An Alien Mind",
+      "article_id": "a0fc2dc8120f49415e6c",
+      "title": "X-Dyna: Expressive Dynamic Human Image Animation",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f3899afd4d6a0a2de479",
-      "title": "Our framework for reporting model misalignment",
+      "article_id": "93115b27cb252aa5b5e2",
+      "title": "FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "661b1216b480a70cab7f",
-      "title": "Disrupting malicious uses of AI",
+      "article_id": "fb5151ed26aacda66e97",
+      "title": "Shot2Story: A New Benchmark for Comprehensive Understanding of Multi-Shot Videos",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "d2b5b29b4c8155256199",
-      "title": "Our approach to EU text provenance rules",
+      "article_id": "80ca6493133c4f56a8ae",
+      "title": "Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "a5ab872c216c2f944ec7",
-      "title": "Safety and alignment in an era of long-horizon models",
+      "article_id": "0218819dfdaddd6a85ef",
+      "title": "Parallelized Autoregressive Visual Generation",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "90249c2a3882c6d31b88",
-      "title": "Disrupting a coordinated model-distillation campaign",
+      "article_id": "1179a89f61e001e12c9c",
+      "title": "Ultra-Sparse Memory Network",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "d78a27ea5811605b88b5",
-      "title": "Our response to the Axios developer tool compromise",
+      "article_id": "63b47b5a2ac101fd786d",
+      "title": "VideoWorld: Exploring Knowledge Learning from Unlabeled Videos",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "0c77ff5e2b269a81b0d4",
-      "title": "Testing Claude on real-world electronics design",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6d32c6450e41928930d3",
-      "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "329d2b046e0b85f79ce8",
-      "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
+      "article_id": "4aee792b1068f8b1dc4c",
+      "title": "Seedream 3.0 Technical Report",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "0e82d8998833621ad9c9",
-      "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7d4d71d056da02862d0b",
-      "title": "Introducing ChatGPT Wallet",
+      "article_id": "1a0a75b5b53873a3c2b2",
+      "title": "Erasing Conceptual Knowledge from Language Models",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2e8f421d2ee2a3dfd36b",
-      "title": "A step toward defining the Standard Model on a lattice",
+      "article_id": "e04900f4f3c13a6961d4",
+      "title": "Seedream 2.0: A Native Chinese-English Bilingual Image Generation Foundation Model",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "21b4758ab52123ac78ff",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "21e886491b30cfff0403",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "2d7a5d6b20fff3cd431e",
-      "title": "Broadening access to AI for scientists",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d91fd06de7b8771ee8ad",
-      "title": "Science at the frontier",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9fe6d2ae73e55f52b807",
-      "title": "Our first phase of embedded assessments",
+      "article_id": "b23d25212a65143bbcdb",
+      "title": "Dora: Sampling and Benchmarking for 3D Shape Variational Auto-Encoders",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "b43ef08ac3ed4f7af6f4",
-      "title": "Astra for Law leads in legal intelligence",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3047d7657748ea760feb",
-      "title": "Introducing ChatGPT for Sales",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "67952d9a918d2536a7bf",
-      "title": "Inside the Codex sandbox",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "68ddb817fe4001c0fc7b",
-      "title": "Advancing chip design with OpenAI models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "99be0c0a7e074380d1a5",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9342dbf934e428aa00c1",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c1a2af93db54bfcf7c21",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b0689cf87ab570a441c8",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "ac2f786b30f6d45772c4",
-      "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "7758c04a629331bf9638",
-      "title": "Searching for distant planets with Astra",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "02aec8b53abe4b2322f6",
-      "title": "Bringing dots to more people in ChatGPT",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7ea5836a532571bd4db4",
-      "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ed1489c8631c87b39cf4",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8e6b1c07d0ac437b5810",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d07834eb3d561c9210d3",
-      "title": "How much water and electricity does AI use?",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9aaa3714ce73d7126d38",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "c8d864f0a976d2229823",
-      "title": "Pretraining data can play a large role in misalignment",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "cf030aa2cfc262793e89",
-      "title": "Honoring human rights defenders",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4009cd96dd7293702503",
-      "title": "Reconstructing molecular structures with AI",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "e81222d1930030d56abf",
-      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c530ccf1893932c2fbed",
-      "title": "GPT-6.3 Astra",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "be7dd943d58146611d41",
-      "title": "How teams across MIXI build software with Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "062ab09e0119b326dbd6",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "07658956d3a447949aaa",
-      "title": "Is insurance the answer?",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "db0dc8bb8f4891559202",
-      "title": "Meet Skydive",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "297804c941d40c1c012f",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0bd92d5ec1998d78363c",
+      "article_id": "ccb1dd7c618fa94c55c7",
       "title": "Evidence from scaling agents at Anthropic",
       "before": [],
       "after": [
@@ -643,183 +287,11 @@
       ]
     },
     {
-      "article_id": "d45b7e372b6c2dbeff67",
-      "title": "Anthropic Economic Index data release: December 2026",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "aa3f083048a4981c1b18",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c5517b9cf0c38e4fa09b",
-      "title": "Driving Growth in Private Markets with Claude and Amazon Bedrock",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b0ddd4a0b8bbb833b466",
-      "title": "3 things we learned from 60 million AI interactions",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8ab900543df3dcc01ff4",
-      "title": "How scientists really use AI, according to new data",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4e8d7ac29fe69b03c9dc",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e86aae62215a24bc76a7",
-      "title": "Dynamic Weird Machine Programming",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8613b98d30c20058ed6a",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "article_id": "d5ff3d78551fd5fa3447",
+      "title": "Lyria 4 Model Card",
       "before": [],
       "after": [
         "llm"
-      ]
-    },
-    {
-      "article_id": "2bda5af3cc6b4e0846a7",
-      "title": "Memory controls for Claude Desktop on third-party (3P)",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d6e451f57e7caa4321f3",
-      "title": "MCP events are now in beta in Claude Code",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "bba960a024933db9d0fc",
-      "title": "Salesforce in Claude is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e51626a89019671c6737",
-      "title": "SSH sessions in Claude Desktop are now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "40246fadd0184db6970b",
-      "title": "Voice conversations in Claude Code",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "aea05961fdb42ef7c513",
-      "title": "Making Claude Science easier to use and share",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "c876e3b0ceac1fe4b518",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7a6dc645d37c2de9317c",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a1bd67d3452098ef5127",
-      "title": "A more helpful creative agent in Google Flow",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a97f5886210b87424268",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "4301242bde4fbe093399",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "902824ab64e6f77ce08d",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "4e3b3cc6d206aed2616f",
-      "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "347d354c39c8f707d739",
-      "title": "Make and receive 1:1 calls across Google Meet in Gmail",
-      "before": [],
-      "after": [
-        "productivity"
       ]
     }
   ]

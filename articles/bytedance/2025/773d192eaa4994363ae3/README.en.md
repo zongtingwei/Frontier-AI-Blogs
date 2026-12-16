@@ -1,17 +1,17 @@
-# Seed1.5-VL Technical Report: ByteDance's Vision-Language Foundation Model
+# Seed1.5-VL Technical Report
 
-[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[ByteDance Seed reports](../../../../indexes/en/bytedance/reports.md) · [Archived PDF](files/6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  2025-06-13
+Report date:  2025-09-23
 
-ByteDance's Seed team introduces Seed1.5-VL, composed of a 532M-parameter Seed-ViT vision encoder, an MLP adapter, and a 20B-activation-parameter MoE language model. Pretraining ran on ~3 trillion multimodal tokens in three stages (frozen backbone training of the MLP adapter, full-parameter training, then sequence-length extension to 131,072), with large-scale data synthesis pipelines for OCR, grounding, counting, 3D spatial understanding, video, and GUI; post-training combined SFT with mixed RLHF and RLVR via four rounds of rejection sampling. The model reportedly achieves SOTA on 38 of 60 public benchmarks (DocVQA 96.9, MathVista 85.6 in thinking mode, MMMU 77.9), outperforms OpenAI CUA and Claude 3.7 Sonnet on GUI agent tasks (ScreenSpot-Pro 60.9, OSWorld 36.7%) and 14 Poki games, and shows power-law scaling of OCR/grounding subcategory training losses; pretraining cost ~1.3M H800 GPU hours, and the model was available via the Volcano Engine API.
+ByteDance's Seed team introduces Seed1.5-VL, a vision-language foundation model combining a 532M-parameter Seed-ViT vision encoder, an MLP adapter, and an MoE language model with ~20B activated parameters. Pretraining used 3 trillion multimodal tokens across OCR, grounding and counting, 3D spatial understanding, video, STEM, and GUI data, with reported power-law/log-linear scaling relationships between training loss and downstream metrics; post-training combines SFT, RLHF, reinforcement learning with verifiable rewards (RLVR), and rejection-sampling fine-tuning in an iterative mixture. Evaluation reports state-of-the-art results on 38 of 60 public benchmarks (e.g., MMMU 77.9, MathVista 85.6, DocVQA 96.9), and the model surpasses OpenAI CUA and Claude 3.7 Sonnet on GUI agent tasks (ScreenSpot Pro 60.9, OSWorld 36.7%) and games. The report also covers training infrastructure (hybrid parallelism, load balancing) and limitations in long video and reasoning.
 
 ## Practical use
 
-Offers a reusable reference for building multimodal models: the three-stage pretraining scheme with native-resolution vision encoding, dynamic frame-resolution video sampling with timestamp tokens, data rebalancing for rare visual concepts, the mixed RLHF/RLVR recipe, and hybrid parallelism and load-balancing infrastructure for asymmetric encoder-LLM architectures—useful for designing VLM data pipelines and evaluation frameworks.
+Provides a referenceable end-to-end engineering recipe for building vision-language models: three-stage vision encoder pretraining, native-resolution and dynamic-frame-rate video encoding, data rebalancing for rare visual concepts, scaling-law analysis, hybrid RLHF/RLVR reward design, and training system optimization, useful for multimodal model development and evaluation design.
 
 ## Evidence and limitations
 
-Results are self-reported; some competitor scores were collected via API or cited from public reports in April 2025, and internal benchmarks include proprietary data, so independent verification is not possible. The model still has notable failure cases in fine-grained counting, 3D spatial imagination, combinatorial search reasoning, and hallucination suppression (which the report honestly lists), and scaling extrapolations and metric predictions hold only within a local range.
+Conclusions rest on the report's own claims: most comparison scores were self-collected via APIs in April 2025 and some benchmarks are not comparable; many public benchmarks are near saturation, and on an internal benchmark Seed1.5-VL's total score (59.3) still trails Gemini 2.5 Pro (61.6). The report acknowledges clear weaknesses in irregular object counting, 3D spatial reasoning, combinatorial search, multi-image reasoning, and hallucination, and benchmark scores do not reflect real-world application performance.
 
 [Source](https://arxiv.org/pdf/2505.07062)

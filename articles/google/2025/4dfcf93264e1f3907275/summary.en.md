@@ -1,30 +1,30 @@
 ---
 article_id: 4dfcf93264e1f3907275
-source_content_hash: 743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8
-source_summary_hash: 62e7c111ba638637ed9ec978052bd47d14ca07948ddfc2df56be7c6e8b6a715a
-generated_at: '2026-11-16T15:49:53+00:00'
+source_content_hash: 249eff2ab1381a85650bcb470c44b26e1112a82d0ce0b22f6d820ac1c479549c
+source_summary_hash: d12ade97e14bd04f1df67905aa769270fb881fcbecbcc9f1d3d152f999bd45ce
+generated_at: '2026-12-16T04:08:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: FGN generates ensembles via learned model-perturbations with an ensemble
-  of appropriately constrained models
+source_anchor: "trained directly to minimize the continuous rank probability\n   \
+  \                                      score (CRPS) of per-location forecasts"
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:47+00:00'
-  input_hash: b00c350c4aef0d65acb95b36ead3dfbf579868f9429f014d64e8cea7fe15373e
+  checked_at: '2026-12-16T04:08:50+00:00'
+  input_hash: 6e9d3478808b21e7f7176bfadce0ed5cfa26dd943e5b52693fb95348a535a8ae
 ---
 
-# FGN: Joint Probabilistic Weather Forecasting Trained on Marginal Distributions
+# Skillful joint probabilistic weather forecasting from marginals
 
-Google DeepMind's technical report introduces FGN (functional generative networks), a probabilistic ensemble weather forecasting method. It uses an ensemble of 4 independently trained models to capture epistemic uncertainty, with aleatoric uncertainty represented by 32-dimensional noise vectors injected through conditional normalization layers; models are trained only with a marginal CRPS (fair estimator) loss per location, yet capture spatial and cross-variable joint structure in 15-day forecasts at 0.25° resolution and 6-hour steps. Training uses ERA5 pretraining plus HRES-fc0 fine-tuning (trained through 2022, tested on 2023), outperforming GenCast across CRPS, RMSE, ensemble calibration, spatially pooled CRPS, derived quantities, and tropical cyclone tracks (average CRPS improvement 6.5%, RMSE improvement 5.8%, cyclone tracks roughly 24 hours ahead at 3-5.5 day lead times, all p<0.05), with a 10.8% average CRPS improvement over ENS. A single 15-day trajectory takes about 1 minute of inference, 8x faster than GenCast; the report also notes defects such as honeycomb-like high-frequency artifacts and instability for some training seeds.
+A Google DeepMind technical report introduces Functional Generative Networks (FGN) for global medium-range ensemble probabilistic forecasting. FGN uses four independently trained models (deep ensembles) for epistemic uncertainty, while aleatoric uncertainty is captured by injecting low-dimensional (32-d) noise into conditional normalization layers—equivalent to sampling perturbations in parameter space. Training uses only per-location marginal fair CRPS loss, with staged ERA5 pretraining followed by autoregressive fine-tuning (up to 8 steps) on HRES-fc0. The architecture is a GenCast-like GNN encoder plus graph transformer processor but larger (~180M parameters, latent dim 768, 24 layers), generating 15-day forecasts at 6-hour steps. On the 2023 HRES-fc0 test year, FGN beats GenCast on 99.9% of CRPS targets (average 6.5% better), with ensemble-mean RMSE better across the board (5.8% on average), spatially pooled CRPS improvements of 8.7%/7.5%, tropical cyclone track errors at 3–5.5 day lead times roughly equivalent to a 24-hour head start (p<0.05), and over 10% average CRPS improvement over ENS. Generating one 15-day trajectory takes under 1 minute on a single TPU v5p, about 8x faster than GenCast. The report also discusses limitations such as honeycomb grid artifacts and unstable rollouts from occasional bad training seeds.
 
 ## Practical use
 
-Useful for learning an ensemble forecasting modeling approach that acquires joint distribution structure using only marginal CRPS losses, and for its detailed comparison with the diffusion model GenCast on architecture, training stages, and evaluation metrics (CRPS, spread-skill, REV, spectral analysis, cyclone tracking), informing probabilistic weather model design.
+Useful for understanding how joint spatial structure can be captured via low-dimensional parameter-space noise despite training only on marginal CRPS loss, and for comparing against GenCast and ENS on deterministic, probabilistic, extreme-weather REV, and cyclone track metrics, including ablations of model size, ensembling, and autoregressive training—directly relevant to ensemble forecast model design and evaluation.
 
 ## Evidence and limitations
 
-Results rely on the report's own 2023 HRES-fc0 test set and self-reported metrics; the ENS comparison involves different ensemble member counts and independence assumptions that do not strictly hold. Precipitation was removed from main figures due to questionable ground-truth quality; some cyclone track improvements come from the 6-hour step size combined with the TempestExtremes tracker; and a direct cyclone prediction extension is only an internal preliminary evaluation without full validation.
+Results are self-reported evaluations on ERA5/HRES-fc0 with a 2023 test year, IBTrACS cyclone ground truth, and the TempestExtremes tracker, not independent operational validation; some track improvement stems from the 6-hour timestep (a 12h ablation is included). Other caveats include honeycomb artifacts, unstable rollouts from bad seeds, no significant advantage in some REV scenarios, imperfect independence assumptions in the FGN-vs-ENS CRPS estimator, and precipitation relegated to the appendix due to questionable ground truth.
 
 [Source](https://arxiv.org/pdf/2506.10772)

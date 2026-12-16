@@ -1,6 +1,6 @@
 # SeedEdit 3.0 技术报告：快速高质量的生成式图像编辑
 
-[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/fa16969e542a61ca18d81961727718b154637d18257420593627ab91a03106f6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-06-06
 

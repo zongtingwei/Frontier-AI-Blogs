@@ -14,13 +14,13 @@
   "aliases": [
     "https://arxiv.org/pdf/2506.10772"
   ],
-  "published_at": "2025-06-13",
+  "published_at": "2025-06-12",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/google/2025/4dfcf93264e1f3907275",
-  "content_hash": "743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8",
-  "file_hash": "2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e",
-  "file_path": "files/2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e.pdf",
+  "content_hash": "249eff2ab1381a85650bcb470c44b26e1112a82d0ce0b22f6d820ac1c479549c",
+  "file_hash": "96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4",
+  "file_path": "files/96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4.pdf",
   "pages": 53,
   "extraction_quality": {
     "pages": 53,
@@ -32,35 +32,41 @@
       "content_hash": "743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8",
       "path": "files/2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e.pdf",
       "archived_at": "2026-11-16T15:32:08+00:00"
+    },
+    {
+      "file_hash": "96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4",
+      "content_hash": "249eff2ab1381a85650bcb470c44b26e1112a82d0ce0b22f6d820ac1c479549c",
+      "path": "files/96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4.pdf",
+      "archived_at": "2026-12-16T04:38:35+00:00"
     }
   ],
-  "word_count": 16547,
+  "word_count": 16549,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:32:08+00:00",
-  "last_checked_at": "2026-12-09T01:04:18+00:00",
+  "last_checked_at": "2026-12-16T04:38:35+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2",
     "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones"
   ],
-  "content_updated_at": "2026-11-16T15:32:08+00:00",
+  "content_updated_at": "2026-12-16T04:38:35+00:00",
   "tags": [],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:32:08+00:00",
+  "file_updated_at": "2026-12-16T04:38:35+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "bcf6d976de571e7e9d1e83cacd95e5e74fdff1faa8fa06db241072f637128269",
   "ownership": {
     "version": 1,
-    "file_hash": "2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e",
+    "file_hash": "96d4df3e8696f59686869a017a84f031a558a09d4c8f974dcc34ef872ccb6ac4",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "* Equal contributions, 1 Google DeepMind",
-    "reason": "All listed authors are affiliated with Google DeepMind.",
+    "reason": "All authors affiliated with Google DeepMind; copyright © 2025 Google DeepMind.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:51:15+00:00"
-  }
+    "checked_at": "2026-12-16T04:38:35+00:00"
+  },
+  "classification_input_hash": "cf40964ea1e10e48e70a437561e72fb1be053a1e55287b9d037a3bff75a67529"
 }

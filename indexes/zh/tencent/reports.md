@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/tencent/reports.md)
 
-**13 份报告** · PDF、原文与中英文摘要
+**16 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://hunyuan.tencent.com/)
 
@@ -32,14 +32,17 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 4 份报告</summary>
+<summary><strong>2026</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-08 | [Hy-Embodied-Apexio-1.0：常开感知分层具身智能体技术报告](../../../articles/tencent/2026/a9b0164f5709f7e7a846/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/a9b0164f5709f7e7a846/files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf?raw=1) |
 | 2026-10-15 | [Hy-Memory-30B-A3B 技术报告：跨记忆框架的长时记忆写入模型与归因强化学习](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/files/ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23.pdf?raw=1) |
+| 2026-09-01 | [Tencent Hunyuan报告：LLM强化学习中大批量何时有益](../../../articles/tencent/2026/16bf66f0deec3129fae3/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/16bf66f0deec3129fae3/files/4b9e1bce794a3f883c9e21115d002e557c4a0b4555fbca1fe914ec16c3f425be.pdf?raw=1) |
 | 2026-06-26 | [HunyuanImage 3.0 技术报告：统一多模态理解与生成的开源图像生成模型](../../../articles/tencent/2026/69e1497843e097065ce7/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/69e1497843e097065ce7/files/76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8.pdf?raw=1) |
 | 2026-04-29 | [CL-bench Life：评测语言模型从真实生活情境中学习能力的基准报告](../../../articles/tencent/2026/0c723efc21d3921d5de1/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/0c723efc21d3921d5de1/files/4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52.pdf?raw=1) |
+| 2026-02-03 | [CL-bench：评估语言模型“情境学习”能力的基准技术报告](../../../articles/tencent/2026/f5a9eab6deb7675c5a34/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/f5a9eab6deb7675c5a34/files/467e03c67c97e1f8ba7a330d5ff0f90d1a8ad63a51f03e65a051cb36bf020881.pdf?raw=1) |
+| 2026-01-01 | [HY-MT1.5 技术报告：腾讯混元 1.8B/7B 机器翻译模型](../../../articles/tencent/2026/364d5c1179362a13dd66/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/364d5c1179362a13dd66/files/c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c.pdf?raw=1) |
 
 </details>
 

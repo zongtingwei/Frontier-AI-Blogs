@@ -14,13 +14,13 @@
   "aliases": [
     "https://arxiv.org/pdf/2505.15917"
   ],
-  "published_at": "2025-06-09",
+  "published_at": "2025-07-26",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/google/2025/e338d5dbdb3e76ade524",
-  "content_hash": "51667ad8e43cf48a405ae1d6167bb29a1dc580ca2bf8088cf3045ae6f9bdc843",
-  "file_hash": "6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9",
-  "file_path": "files/6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9.pdf",
+  "content_hash": "7172a8329872591e96b5be6f87125023ee9f90cacbe51061eeffcfac02e58a6a",
+  "file_hash": "3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189",
+  "file_path": "files/3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189.pdf",
   "pages": 40,
   "extraction_quality": {
     "pages": 40,
@@ -32,6 +32,12 @@
       "content_hash": "51667ad8e43cf48a405ae1d6167bb29a1dc580ca2bf8088cf3045ae6f9bdc843",
       "path": "files/6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9.pdf",
       "archived_at": "2026-11-16T15:33:58+00:00"
+    },
+    {
+      "file_hash": "3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189",
+      "content_hash": "7172a8329872591e96b5be6f87125023ee9f90cacbe51061eeffcfac02e58a6a",
+      "path": "files/3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189.pdf",
+      "archived_at": "2026-12-16T04:38:38+00:00"
     }
   ],
   "word_count": 22362,
@@ -39,27 +45,27 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:33:58+00:00",
-  "last_checked_at": "2026-12-09T01:04:00+00:00",
+  "last_checked_at": "2026-12-16T04:38:38+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/technology/research/useful-quantum-computing-applications"
   ],
-  "content_updated_at": "2026-11-16T15:33:58+00:00",
+  "content_updated_at": "2026-12-16T04:38:38+00:00",
   "tags": [],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:33:58+00:00",
+  "file_updated_at": "2026-12-16T04:38:38+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "8326528d69840ad87aa5dbb43e2d2d0b08cdb874fedf66251e832811f68e039e",
   "ownership": {
     "version": 1,
-    "file_hash": "6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9",
+    "file_hash": "3c42eedf9aa4a060d3ffb587dbcebb926e015a20113672c025b6cd32fbc8f189",
     "publisher": "google",
     "authors": [
       "google"
     ],
-    "evidence": "Craig Gidney\nGoogle Quantum AI, Santa Barbara, California 93117, USA",
-    "reason": "Sole author affiliated with Google Quantum AI.",
+    "evidence": "Craig Gidney\n\nGoogle Quantum AI, Santa Barbara, California 93117, USA",
+    "reason": "Sole author Craig Gidney is affiliated with Google Quantum AI.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:17+00:00"
-  }
+    "checked_at": "2026-12-16T04:38:38+00:00"
+  },
+  "classification_input_hash": "5e0916e72c1643126c2d85b9b42bd2776b906482b75363599bf19dc37fe7804f"
 }

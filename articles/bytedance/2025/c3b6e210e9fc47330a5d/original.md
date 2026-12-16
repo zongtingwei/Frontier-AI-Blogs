@@ -8,7 +8,7 @@ GR-3 Technical Report
 
                                                                                      ByteDance Seed
 
-                                                                    Full Author List in Contributions and Acknowledgements
+                                                                   Full Author List in Contributions and Acknowledgements
 
 
 
@@ -30,7 +30,7 @@ arXiv:2507.15493v2 [cs.RO] 22 Jul 2025
                                               the state-of-the-art baseline method, π0 , on a wide variety of challenging tasks. We hope GR-3
                                               can serve as a step towards building generalist robots capable of assisting humans in daily life.
 
-                                              Date: July 23, 2025
+                                              Date: September 23, 2025
                                               Correspondence: wuhongtao.123@bytedance.com
                                               Project Page: https://seed.bytedance.com/GR3
 

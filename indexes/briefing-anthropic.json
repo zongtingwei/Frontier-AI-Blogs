@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:56:23+00:00",
+  "generated_at": "2026-12-16T04:45:13+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-16T03:37:18+00:00",
@@ -149,6 +149,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/d45b7e372b6c2dbeff67/README.md",
       "summary_en_path": "articles/anthropic/2026/d45b7e372b6c2dbeff67/README.en.md"
+    },
+    {
+      "id": "ccb1dd7c618fa94c55c7",
+      "source": "model-reports",
+      "title": "Evidence from scaling agents at Anthropic",
+      "description": null,
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-15T16:56:00+00:00",
+      "content_updated_at": "2026-12-16T04:39:37+00:00",
+      "canonical_url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "content_hash": "0f6b6350c6a00d41becc92538265b9bb85ca2055dded501979db4e3e17a92d11",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7",
+      "word_count": 5821,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.md",
+      "summary_en_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.en.md"
     },
     {
       "id": "bba960a024933db9d0fc",
@@ -1067,33 +1095,37 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.md",
       "summary_en_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.en.md"
-    },
-    {
-      "id": "6a3eaecacc623739442c",
-      "source": "claude",
-      "title": "Claude profiles now available on Max plans",
-      "description": "Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:27+00:00",
-      "content_updated_at": "2026-12-16T03:40:26+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-profiles-on-max-plans",
-      "content_hash": "469901fe5952cf075f16c5b13161bd0a56bd8630a48c149f9cf82c46b6ce9f63",
-      "tags": [],
-      "path": "articles/anthropic/2026/6a3eaecacc623739442c",
-      "word_count": 70,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6a3eaecacc623739442c/README.md",
-      "summary_en_path": "articles/anthropic/2026/6a3eaecacc623739442c/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "ccb1dd7c618fa94c55c7",
+      "source": "model-reports",
+      "title": "Evidence from scaling agents at Anthropic",
+      "description": null,
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-15T16:56:00+00:00",
+      "content_updated_at": "2026-12-16T04:39:37+00:00",
+      "canonical_url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "content_hash": "0f6b6350c6a00d41becc92538265b9bb85ca2055dded501979db4e3e17a92d11",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7",
+      "word_count": 5821,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.md",
+      "summary_en_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.en.md"
+    },
     {
       "id": "4d622cb154adb8e25203",
       "source": "model-reports",
@@ -2150,32 +2182,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.md",
       "summary_en_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.en.md"
-    },
-    {
-      "id": "d8518e1959f54324352b",
-      "source": "model-reports",
-      "title": "Model Spec Midtraining: Improving How Alignment Training Generalizes",
-      "description": null,
-      "published_at": "2026-05-22",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2605.02087",
-      "content_hash": "3d42982cf324b62379e6735081d9f7c5b58e474ae735b693bc02732c3b66a801",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/d8518e1959f54324352b",
-      "word_count": 34291,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/msm"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d8518e1959f54324352b/README.md",
-      "summary_en_path": "articles/anthropic/2026/d8518e1959f54324352b/README.en.md"
     }
   ]
 }

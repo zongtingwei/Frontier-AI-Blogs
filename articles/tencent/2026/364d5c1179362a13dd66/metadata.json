@@ -1,0 +1,69 @@
+{
+  "id": "364d5c1179362a13dd66",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "HY-MT1.5 Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.24092",
+  "canonical_url": "https://arxiv.org/pdf/2512.24092",
+  "final_url": "https://arxiv.org/pdf/2512.24092",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.24092"
+  ],
+  "published_at": "2026-01-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2026/364d5c1179362a13dd66",
+  "content_hash": "74679e6868ab6b43cfbf4e050d0ed6db596f6f9f6ff0708f67ecdcd1b75ae681",
+  "file_hash": "c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c",
+  "file_path": "files/c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c",
+      "content_hash": "74679e6868ab6b43cfbf4e050d0ed6db596f6f9f6ff0708f67ecdcd1b75ae681",
+      "path": "files/c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c.pdf",
+      "archived_at": "2026-12-16T04:38:51+00:00"
+    }
+  ],
+  "word_count": 6361,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-12-16T04:38:51+00:00",
+  "last_checked_at": "2026-12-16T04:38:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://hunyuan.tencent.com/blog/100041"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "c6a1fe7c3cf8ce11760fc05e633b5744be8fa085d7bdec4f6b8b97676610426c",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "Tencent Hunyuan Team",
+    "reason": "Technical research on HY-MT1.5 Technical Report. The author affiliations identify Tencent Hunyuan as a contributor within the six-publisher scope.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:08:04+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:38:51+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a multi-stage pipeline that integrates general and MT-oriented pre-training, supervised fine-tuning, on-policy distillation, and reinforcement learning"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:38:51+00:00",
+  "classification_input_hash": "58bb861cbd1a9926feffc132799521f60f8f37928ab4167e981b68b5e0ae0e43"
+}

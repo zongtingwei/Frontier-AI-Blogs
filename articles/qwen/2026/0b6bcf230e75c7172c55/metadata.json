@@ -39,9 +39,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:21:58+00:00",
-  "last_checked_at": "2026-12-09T01:02:06+00:00",
+  "last_checked_at": "2026-12-16T04:37:09+00:00",
   "resources": [],
   "discovered_via": [
+    "https://github.com/QwenLM/Qwen-AgentWorld/blob/main/README.md",
     "https://qwen.ai/blog?id=qwen-agentworld"
   ],
   "content_updated_at": "2026-11-16T15:21:58+00:00",

@@ -1,0 +1,72 @@
+{
+  "id": "ccb1dd7c618fa94c55c7",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evidence from scaling agents at Anthropic",
+  "description": null,
+  "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+  "canonical_url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+  "final_url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+  "aliases": [
+    "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+  ],
+  "published_at": "2026-12-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7",
+  "content_hash": "0f6b6350c6a00d41becc92538265b9bb85ca2055dded501979db4e3e17a92d11",
+  "file_hash": "30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88",
+  "file_path": "files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88",
+      "content_hash": "0f6b6350c6a00d41becc92538265b9bb85ca2055dded501979db4e3e17a92d11",
+      "path": "files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf",
+      "archived_at": "2026-12-16T04:39:37+00:00"
+    }
+  ],
+  "word_count": 5821,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-15T16:56:00+00:00",
+  "first_archived_at": "2026-12-16T04:39:37+00:00",
+  "last_checked_at": "2026-12-16T04:39:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/institute/scaling-agents"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-16T04:05:14+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:37+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "scaling up agent teams offers a predictable way of improving AI capabilities, which we measure with a “team scaling factor.”",
+    "productivity": "a team of over 150 agents took two weeks to make the core user experience of claude.ai three times faster",
+    "life-sciences": "Agent teams were asked to design antibodies for a set of drug targets; structure prediction models scored each team’s designs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:37+00:00",
+  "classification_input_hash": "d1f0a8c7a2a64e7dfc25876958346a9739abfaab7c2b34bb9f29e6c7f0c74d20"
+}

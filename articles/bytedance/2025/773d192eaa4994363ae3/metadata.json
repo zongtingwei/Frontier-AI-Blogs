@@ -16,13 +16,13 @@
     "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
     "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf"
   ],
-  "published_at": "2025-06-13",
+  "published_at": "2025-09-23",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/bytedance/2025/773d192eaa4994363ae3",
-  "content_hash": "19562d47957f44f4a1f6684a2eae016a93ddca5b4f1b96e32585c9fcb4efe8be",
-  "file_hash": "31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4",
-  "file_path": "files/31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4.pdf",
+  "content_hash": "115d63e03cbb2f788b0a872649ccd6339941fe0f704ea079164dbac3bca60b2e",
+  "file_hash": "6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105",
+  "file_path": "files/6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105.pdf",
   "pages": 77,
   "extraction_quality": {
     "pages": 77,
@@ -53,6 +53,12 @@
         "method": "official_publication_url",
         "checked_at": "2026-12-11T03:16:48+00:00"
       }
+    },
+    {
+      "file_hash": "6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105",
+      "content_hash": "115d63e03cbb2f788b0a872649ccd6339941fe0f704ea079164dbac3bca60b2e",
+      "path": "files/6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105.pdf",
+      "archived_at": "2026-12-16T04:37:32+00:00"
     }
   ],
   "word_count": 33969,
@@ -60,32 +66,32 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:22:04+00:00",
-  "last_checked_at": "2026-12-09T01:02:46+00:00",
+  "last_checked_at": "2026-12-16T04:37:32+00:00",
   "resources": [],
   "discovered_via": [
     "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/README.md",
     "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game"
   ],
-  "content_updated_at": "2026-11-16T15:22:04+00:00",
+  "content_updated_at": "2026-12-16T04:37:32+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:22:04+00:00",
+  "file_updated_at": "2026-12-16T04:37:32+00:00",
   "tag_evidence": {
-    "llm": "We present Seed1.5-VL, a vision-language foundation model designed to advance general-purpose multimodal understanding and reasoning."
+    "llm": "Seed1.5-VL, a vision-language foundation model designed to advance general-purpose multimodal understanding and reasoning"
   },
-  "classification_input_hash": "679a6e9f16ae744395d576d10c092fae4f90a5eea3d0dc9d75d6fdf3727a05de",
   "ownership": {
     "version": 1,
-    "file_hash": "31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4",
+    "file_hash": "6fb508fd7e56b8c010b760216ea976f7b7a2051279a5d7fc5e4cd6fcf0e29105",
     "publisher": "bytedance",
     "authors": [
       "bytedance"
     ],
-    "evidence": "Seed1.5-VL Technical Report\n\n                                                                                  ByteDance Seed",
-    "reason": "ByteDance Seed is listed as the corporate author of the report.",
+    "evidence": "Seed1.5-VL Technical Report\n                                                                                  ByteDance Seed",
+    "reason": "Institutional author ByteDance Seed, with ByteDance correspondence email.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:59+00:00"
-  }
+    "checked_at": "2026-12-16T04:37:32+00:00"
+  },
+  "classification_input_hash": "6985cee8d241cf3e399c15552ffd19292e5ccde5328730e24a2804a2c6cb68ae"
 }

@@ -1,0 +1,65 @@
+{
+  "id": "f7f2780be8836389c165",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.21749",
+  "canonical_url": "https://arxiv.org/pdf/2611.21749",
+  "final_url": "https://arxiv.org/pdf/2611.21749",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.21749"
+  ],
+  "published_at": "2026-11-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/f7f2780be8836389c165",
+  "content_hash": "68a1820c4c494a625e79fee1383e72baea4c932bdc754d63e9d11cfab02f86c3",
+  "file_hash": "23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572",
+  "file_path": "files/23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572.pdf",
+  "pages": 84,
+  "extraction_quality": {
+    "pages": 84,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572",
+      "content_hash": "68a1820c4c494a625e79fee1383e72baea4c932bdc754d63e9d11cfab02f86c3",
+      "path": "files/23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572.pdf",
+      "archived_at": "2026-12-16T04:39:38+00:00"
+    }
+  ],
+  "word_count": 52744,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T04:35:38+00:00",
+  "first_archived_at": "2026-12-16T04:39:38+00:00",
+  "last_checked_at": "2026-12-16T04:39:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "23ea4d25ca7cc0130f7d5a405e50a6986f7e8eb9f24b521333bd226d66045572",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google DeepMind, Mountain View, CA 94043",
+    "reason": "Patrick Hayden lists Google DeepMind as an author affiliation alongside Stanford University.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T04:05:39+00:00"
+  },
+  "content_updated_at": "2026-12-16T04:39:38+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-16T04:39:38+00:00",
+  "classification_input_hash": "32850195e3a57f52f20af0816739e8c02ae5b61d6c52ea3c20e9b9e83da0dbb8"
+}

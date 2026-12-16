@@ -14,13 +14,13 @@
   "aliases": [
     "https://arxiv.org/pdf/2507.05246"
   ],
-  "published_at": "2025-07-08",
+  "published_at": "2025-09-25",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/google/2025/b106bd4aff37e8c2f658",
-  "content_hash": "052c2774b6a5ba9539f0a26c69dfea9048a4abc35e596301c9a7454a334094ef",
-  "file_hash": "bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825",
-  "file_path": "files/bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825.pdf",
+  "content_hash": "aa68ed7f439593e44172a11c589caff3dfa4372fffb6fa0ca1895f18cfd179f7",
+  "file_hash": "60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d",
+  "file_path": "files/60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d.pdf",
   "pages": 70,
   "extraction_quality": {
     "pages": 70,
@@ -32,6 +32,12 @@
       "content_hash": "052c2774b6a5ba9539f0a26c69dfea9048a4abc35e596301c9a7454a334094ef",
       "path": "files/bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825.pdf",
       "archived_at": "2026-11-16T15:31:37+00:00"
+    },
+    {
+      "file_hash": "60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d",
+      "content_hash": "aa68ed7f439593e44172a11c589caff3dfa4372fffb6fa0ca1895f18cfd179f7",
+      "path": "files/60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d.pdf",
+      "archived_at": "2026-12-16T04:38:17+00:00"
     }
   ],
   "word_count": 32809,
@@ -39,24 +45,23 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:31:37+00:00",
-  "last_checked_at": "2026-12-09T01:03:34+00:00",
+  "last_checked_at": "2026-12-16T04:38:17+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute"
   ],
-  "content_updated_at": "2026-11-16T15:31:37+00:00",
+  "content_updated_at": "2026-12-16T04:38:17+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:31:37+00:00",
+  "file_updated_at": "2026-12-16T04:38:17+00:00",
   "tag_evidence": {
-    "llm": "We conclude that, while not infallible, CoT monitoring offers a substantial layer of defense that requires active protection and continued stress-testing."
+    "llm": "while not infallible, CoT monitoring offers a substantial layer of defense that requires active protection and continued stress-testing."
   },
-  "classification_input_hash": "bc376124a2e0a9c537874f5138de260a05bfd50f4ac49fc9b06d28f1ac8fd1a5",
   "ownership": {
     "version": 1,
-    "file_hash": "bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825",
+    "file_hash": "60717ed597586ef449042c8ce5d212af3de2664e2417178201238458321fdd8d",
     "publisher": "google",
     "authors": [
       "google"
@@ -64,6 +69,7 @@
     "evidence": "1 Google DeepMind, 2 Google, Paradigms of Intelligence Team",
     "reason": "Author affiliations are Google DeepMind and Google.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:17+00:00"
-  }
+    "checked_at": "2026-12-16T04:38:17+00:00"
+  },
+  "classification_input_hash": "2ef5f3b3f678903e3e7cff6e4f58684c8b5addc0dfb1f8d17b66dd4f9bb81d56"
 }

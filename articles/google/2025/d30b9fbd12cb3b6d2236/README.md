@@ -1,6 +1,6 @@
 # CaMeL：通过系统设计防御提示注入攻击的技术报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-06-24
 

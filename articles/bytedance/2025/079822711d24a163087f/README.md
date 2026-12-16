@@ -1,6 +1,6 @@
 # VeOmni 技术报告：面向任意模态大模型训练的模型中心分布式训练框架
 
-[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/e64a31f6e52edd156dd8f966e6b5b0dc044e70441bd71667f747c24bbc9150bc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-08-04
 
