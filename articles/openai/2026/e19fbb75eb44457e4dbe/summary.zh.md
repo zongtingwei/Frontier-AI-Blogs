@@ -1,28 +1,28 @@
 ---
 article_id: e19fbb75eb44457e4dbe
-source_content_hash: 3fd58bb2412b1899208fc04f3cfaefc66af718de3e8b296254ed3db3acd4c530
-generated_at: '2026-12-12T02:42:12+00:00'
+source_content_hash: deb1ad2958dd2076ba3b32ce00b1c327cbf14d782265d9bf41e5cc7a14fb1986
+generated_at: '2026-12-16T03:46:25+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 3fd58bb2412b1899208f
-source_anchor: achieving state-of-the-art results across coding, knowledge work, cybersecurity,
-  and science while outperforming previous and competing frontier models
+batch_id: deb1ad2958dd2076ba3b
+source_anchor: GPT‑5.6 Terra and GPT‑5.6 Luna outperform Fable 5 at around one-sixteenth
+  the cost.
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:42:12+00:00'
-  source_content_hash: 3fd58bb2412b1899208fc04f3cfaefc66af718de3e8b296254ed3db3acd4c530
+  checked_at: '2026-12-16T03:46:25+00:00'
+  source_content_hash: deb1ad2958dd2076ba3b32ce00b1c327cbf14d782265d9bf41e5cc7a14fb1986
   reading_scope: full_text
 ---
 
-# GPT‑5.6 系列正式发布：Sol/Terra/Luna 三档模型介绍
+# GPT-5.6 模型家族正式发布：Sol、Terra、Luna 三档及定价
 
-博客介绍 OpenAI 2026 年发布的 GPT‑5.6 家族：旗舰 Sol、均衡型 Terra 和低成本 Luna，引入 max 与 ultra（默认并行四智能体）推理设置、Responses API 的 Programmatic Tool Calling 与多智能体 beta。官方报告 Sol 在 Agents' Last Exam 得 53.6、BrowseComp 92.2%、OSWorld 2.0 62.6%、ExploitBench 73.5%，并以更少 token 和更低估算成本超越此前模型。API 定价为每百万 token Sol $5/$30、Terra $2.50/$15、Luna $1/$6，并说明分层安全防护与 Trusted Access 网络访问机制。
+OpenAI 于 2026 年正式发布 GPT-5.6 家族：旗舰 Sol、均衡型 Terra 和低价型 Luna，并在 ChatGPT、Codex 和 API 中提供。博客介绍 Sol 在 Agents' Last Exam 得分 53.6，在 ExploitBench 得 73.5%（GPT-5.5 为 47.9%），官方报告称以更少 token 和更低估算成本超越此前及竞品模型。新增 max 与 ultra 设置（ultra 默认协调四个并行 agent）、Responses API 的 Programmatic Tool Calling 与多 agent beta，并附各领域评测成绩表、定价（Sol 为每百万 token 输入 5 美元/输出 30 美元）和安全评估说明。
 
-**阅读价值：**了解 GPT‑5.6 各档模型的能力差异、评测分数、定价与 API 新功能，可用于选型与成本估算参考；表格汇总了编码、网络安全、科学、长上下文等评测数据。
+**阅读价值：**可据此了解 GPT-5.6 各档模型在编码、知识工作、网络安全和科学评测上的具体分数与成本对比，以及 ultra/max 模式、工具调用功能和各订阅计划的可用范围，便于选型和评估迁移。
 
-**证据与限制：**数据为 OpenAI 自报的模型评测结果与估算成本，非第三方复现；效率与成本比较基于估算；安全能力评估为官方内部测试结论，不构成实际攻防效果保证。
+**证据与限制：**成绩与成本对比均来自 OpenAI 自报或官方选择的基准，成本为模拟估算，实际结果可能有差异；网络安全评测在降低防护条件下运行；博客介绍的是 2026 年当时的产品与定价，不代表后续状态；多次降价等更新以官方后续公告为准。
 
 [原文](https://openai.com/index/gpt-5-6)

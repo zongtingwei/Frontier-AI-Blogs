@@ -1,30 +1,30 @@
 ---
 article_id: e063daae6225e1569539
-source_content_hash: ea62f4d7576691100947eac04347f05048dcd403c437c14ade039ae17047c101
-source_summary_hash: 3a371abfe56d27efe66a16be66f0a25bf961a66e55f90926912e52bdbfb01722
-generated_at: '2026-11-21T03:17:14+00:00'
+source_content_hash: 8370461d4ffafdc31668a51c25619399b5e317c55c35b07756e446e12b3261a0
+source_summary_hash: 0999317c6120bc08904bc50099ff19eef7353d143704e28f186d76c99c8a8119
+generated_at: '2026-12-16T03:47:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: frontier firms—those in the top 10% of AI usage each month—now generate
-  8.3× as many output tokens per active user as typical firms
+  8.3×
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-21T03:18:07+00:00'
-  input_hash: c2f70ee82aa5ded1c398dc14d10616988eb71277e18de48cc658db9dd2a6d74e
+  checked_at: '2026-12-16T03:48:09+00:00'
+  input_hash: 88edbce92d3fbe0302c418ddf02663ab7d7fb30e8a3e74b66589e3c5f9e463a4
 ---
 
-# OpenAI releases research on enterprise AI use: from assistance to execution
+# From assistance to execution: How enterprises put AI to work
 
-OpenAI published the 'Enterprise Signals' report and the working paper 'How Organizations Use AI: Evidence from ChatGPT', based on enterprise customer data and over 10 million messages, examining the shift of enterprise AI from assistance to execution. As of June, Codex generated 64% of the combined output tokens from Codex and ChatGPT for enterprise customers; frontier firms (top 10% by monthly usage) produced 8.3× as many output tokens per active user as typical firms, up from 2.6× in January. Since February, weekly active Codex enterprise users grew 108× in legal, 41× each in sales and recruiting, 26× in marketing, and 5× in engineering.
+OpenAI released two reports—Enterprise Signals and the working paper "How Organizations Use AI: Evidence from ChatGPT"—on the shift from AI as an assistant to AI as an executor. Frontier firms (top 10% of monthly usage) generate 8.3× output tokens per person versus typical firms, up from 2.6× in January; in June, Codex accounted for 64% of combined output tokens among enterprise customers. Since February, Codex weekly active users grew 108× in legal, 41× each in sales and recruiting, and 26× in marketing versus only 5× in engineering; early-career employees send 13 more messages per week than executives after six months of adoption.
 
 ## Practical use
 
-Helps enterprise managers understand how quickly agentic AI spreads across functions, the usage gap between frontier and typical firms, and adoption differences for advanced capabilities like plugins and skills, informing AI rollout and governance strategies.
+Useful for understanding gaps in usage depth of enterprise agentic AI, adoption speeds across business functions, and management's concrete agenda for organization-wide adoption (connecting context and tools, permission governance, shared workflows).
 
 ## Evidence and limitations
 
-Data come from OpenAI enterprise customers and ChatGPT usage records, mainly reflecting the OpenAI product ecosystem; 'frontier gap' uses output tokens as a proxy and does not directly equal business value. Correlations showing adopters outperform non-adopters on financial metrics cannot establish causation, and the Virgin Atlantic case is company self-reported.
+Data come from OpenAI's enterprise customers and ChatGPT usage records; output tokens are only a proxy for usage depth, and correlations with self-reported or financial outcomes are not causal. The reports are published by OpenAI itself, and the sample is limited to its customer base.
 
 [Source](https://openai.com/index/how-enterprises-put-ai-to-work)

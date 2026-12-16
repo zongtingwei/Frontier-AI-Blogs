@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T16:54:17+00:00",
+  "last_attempt_at": "2026-12-16T03:40:33+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
   "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
@@ -36,12 +36,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-10",
-  "content_hash": "c03ec66eb71616d548233c84c0c1a0e86a13acc9defd66c88c46408e86801e9b",
-  "word_count": 995,
+  "content_hash": "12800d92e76ef8b4a09d1d4c9bcb5ace9693a2fa4a0363de563606b55adf5e20",
+  "word_count": 981,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/honoring-human-rights-defenders",
-  "last_checked_at": "2026-12-15T16:54:19+00:00",
+  "last_checked_at": "2026-12-16T03:40:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,11 +49,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable"
+    "productivity": "AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:39+00:00",
-  "content_updated_at": "2026-12-15T06:05:05+00:00",
+  "content_updated_at": "2026-12-16T03:40:34+00:00",
   "path": "articles/openai/2026/cf030aa2cfc262793e89",
-  "classification_input_hash": "d68d42eaeab1e1fade8af0869b3279435caeac78a7bea138ff0fefccb7806a6b"
+  "classification_input_hash": "57ebaf34140181e48953cf33b87de489bffe5a0576d0233cb4322885d55e28ef"
 }

@@ -8,10 +8,10 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](#llm) | 10 |
+| [🧠 LLM research & capabilities](#llm) | 11 |
 | [💼 Work & productivity](#productivity) | 31 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
-| [📁 Other blog posts](#other) | 8 |
+| [📁 Other blog posts](#other) | 7 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -20,7 +20,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 🧠 LLM research & capabilities
 
 <details>
-<summary><strong>Undated</strong> · 10 blog posts</summary>
+<summary><strong>Undated</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -29,6 +29,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [GPT-4o System Card External Testers Acknowledgements](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) | [Chinese](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) |
 | — | [DALL·E 3](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.en.md) | [↗](https://openai.com/index/dall-e-3) | [Chinese](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) |
 | — | [Agent security in the enterprise](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.en.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) | [Chinese](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) |
+| — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
 | — | [DALL·E 2](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.en.md) | [↗](https://openai.com/index/dall-e-2) | [Chinese](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) |
 | — | [Creating video from text](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.en.md) | [↗](https://openai.com/index/sora) | [Chinese](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) |
 | — | [Building with GPT-Live-1 and Cognition](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.en.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) | [Chinese](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) |
@@ -119,7 +120,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 8 blog posts</summary>
+<summary><strong>Undated</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -127,7 +128,6 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [The Deployment Gap](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.en.md) | [↗](https://openai.com/business/learn/the-deployment-gap) | [Chinese](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) |
 | — | [OpenAI Named a Leader in the 2026 Gartner Magic Quadrant for Enterprise AI Assistants](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) | [Chinese](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) |
 | — | [Get access to OpenAI on AWS](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) | [Chinese](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) |
-| — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
 | — | [Download the board guide to cybersecurity and AI](../../../../articles/openai/undated/4b7e171af05715ebe699/README.en.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) | [Chinese](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) |
 | — | [Breaking world records with ChatGPT](../../../../articles/openai/undated/45bf868029df54c3191c/README.en.md) | [↗](https://openai.com/index/transforming-athlete-training) | [Chinese](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) |
 | — | [Announcing OpenAI DevDay 2026](../../../../articles/openai/undated/310a679aab34e351a6d5/README.en.md) | [↗](https://openai.com/index/devday-2026) | [Chinese](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) |

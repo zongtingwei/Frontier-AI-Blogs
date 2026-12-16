@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This page collects OpenAI's entry points for case studies and reports on identifying and disrupting malicious uses of AI. It describes a workflow combining automated detection with human investigation: spotting abuse signals, correlating and reviewing activity, removing violating accounts and networks, and disclosing findings when appropriate.
+This is OpenAI's overview page summarizing cases where it detected and disrupted malicious uses of AI. The described process is: automated systems flag potential violation signals, human reviewers investigate cases and assess behavior, the company takes action against accounts and networks that violate its terms, and publishes reports where appropriate. The page lists links to disruption reports from February 2024 to June 2026, including cases such as Russian fake war recruitment.
 
 ## Practical use
 
-Serves as a navigation page for finding investigations of scams, malicious cyber activity, and covert influence operations, and for understanding the platform's described human review process.
+Offers a quick way to understand OpenAI's official process framework for countering scams, malicious cyber activity, and covert influence operations, with a chronological index to the detailed original reports.
 
 ## Evidence and limitations
 
-It is a report index and process description without evidence from specific investigations, detection accuracy figures, or enforcement outcomes; report contents cannot be inferred from link titles alone.
+The page itself is only a brief introduction and link index; case details require reading the underlying reports. The content reflects OpenAI's own account, and the effectiveness of its detection and enforcement is not independently verified.
 
 [Source](https://openai.com/index/disrupting-malicious-uses-of-ai)

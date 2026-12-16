@@ -43,7 +43,8 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:08+00:00",
-  "content_updated_at": "2026-12-15T16:54:32+00:00"
+  "content_updated_at": "2026-12-15T16:54:32+00:00",
+  "classification_input_hash": "6570ad433d6684c15da29c4a56ba58692d31c842df85c1878f31c2bfcef12dd1"
 }

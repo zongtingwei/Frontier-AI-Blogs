@@ -1,17 +1,17 @@
-# OpenAI 模型在芯片设计中的应用：Jalapeño 与 AMD 合作及 RISC-V 评测
+# OpenAI 模型辅助芯片设计：Jalapeño 优化与 AMD 合作结果
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-18
 
-博客介绍 OpenAI 用前沿模型改进芯片设计：从 2025 年初的 GPT-o3 mini 起协助设计自研推理芯片 Jalapeño，模型提出的改动估计使向量单元标准单元面积减少约 13%、矩阵单元减少约 10%，并在硅片调试中验证。与 AMD 合作在旗舰 GPU IP 上相对高度优化的基线取得最高 14% 的 PPA 提升，AMD 还在其下一代旗舰 CPU 关键模块验证了个位数百分比的 PPA 提升。此外，官方在两个开源 32 位 RISC-V 核（PicoRV32 与 Ibex）上对多代模型做 RTL 优化和从规格设计两个任务的评测，GPT-6.2 Astra 在约 112,000 token 预算下平均得分最高，全部评测共 9,881 次计分运行。
+博客介绍 OpenAI 用其模型改进芯片的功耗、性能与面积（PPA）。在自研推理芯片 Jalapeño 中，模型提出的改动使向量单元标准单元面积约减少 13%、矩阵单元约减少 10%，并经流片验证；与 AMD 合作中，官方报告称在旗舰 GPU IP 上相对深度优化基线最多提升 14%，部分改动已进入 AMD 送厂设计和生产文件。评测还测试了两个开源 RISC-V 核（PicoRV32、Ibex），博客称从规范从头设计核心的得分高于优化现有设计，GPT-6.2 Astra 得分最高。
 
 ### 用途
 
-了解大模型在 RTL 重写、PPA 优化和处理器架构探索上的具体能力与评测方法，包括吞吐量计分方式和与 Synopsys 合作训练 GPT-Synopsys 使用 EDA 工具的方向，可用于评估 AI 辅助芯片设计的实际进展和基准设计。
+了解大模型在 RTL 重写、流水线划分和处理器架构探索上的具体能力证据，以及官方评测方法（隐藏负载、面积上限、每秒指令数评分）和与 Synopsys 合作训练 GPT-Synopsys 的方向，可用于评估 AI 辅助 EDA 的实际水平。
 
 ### 证据与限制
 
-面积与 PPA 提升数据为 OpenAI 团队自报或与 AMD 联合报告，Jalapeño 优化经硅片验证，AMD GPU/CPU 数据来自厂商报告；RISC-V 评测未要求实现全部原有特性、面积限制较宽松且未做物理综合后时序检查，官方自己也指出测试对生产级芯片设计的代表性有限，结果属参考价值。
+所有数据为 OpenAI 与 AMD 的自报结果，Jalapeño 数字经流片验证，AMD 收益为官方报告但未经独立验证；RISC-V 评测允许模型省略性能计数器等特性、面积限制较宽松且未做物理综合后时序检查，作者承认测试不能完全代表生产级芯片设计。
 
 [原文](https://openai.com/index/advancing-chip-design-with-our-models)

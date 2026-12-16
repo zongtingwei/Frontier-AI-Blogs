@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:32.472Z",
+  "sitemap_lastmod": "2026-12-15T23:32:19.549Z",
   "title": "Intuit and OpenAI join forces on new AI-powered experiences",
   "published_at": "2025-11-18",
-  "last_attempt_at": "2026-11-16T08:41:15+00:00",
+  "last_attempt_at": "2026-12-16T03:41:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/intuit-partnership",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "190e83237b78538c55c2ffd84cd6ac5c47b573a615ff337cb905c80ffac32120",
-  "word_count": 501,
+  "word_count": 558,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/intuit-partnership",
-  "last_checked_at": "2026-11-16T08:41:18+00:00",
+  "last_checked_at": "2026-12-16T03:42:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -24,8 +24,8 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;20 | [Can AI help scientists identify promising drug candidates?](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/original.md) | [↗](https://openai.com/index/introducing-medchembench) | — |
-| 2026&#8209;11&#8209;16 | [Science at the frontier](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/original.md) | [↗](https://openai.com/index/science-at-the-frontier) | — |
+| 2026&#8209;11&#8209;20 | [Introducing MedChemBench: a benchmark testing AI on medicinal chemistry reasoning](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
+| 2026&#8209;11&#8209;16 | [Science at the Frontier: Official Report on How 1,819 Scientists Use ChatGPT](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md) | [↗](https://openai.com/index/science-at-the-frontier) | [Chinese](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) |
 
 </details>
 

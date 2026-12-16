@@ -1,29 +1,30 @@
 ---
 article_id: fbaa86a829ad59fd10c5
-source_content_hash: c62364777c86246e26c03605561330bd5975cc6930b2363cc0b41919b778e984
-source_summary_hash: c8c254120257061122e03bf55484ab1499eb66aa21d40f8c942f008368b2ac07
-generated_at: '2026-11-13T10:41:53+00:00'
+source_content_hash: d06c82a5cd4d8764a71d73cc446279f09d5526d72b3c847d1747c5f798026809
+source_summary_hash: 21b35b2582e63911a0c01319cb65638501f1ea942db95fae26f38b8e28f3efec
+generated_at: '2026-12-16T03:47:06+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A candidate finding is not the same as a validated vulnerability.
+source_anchor: it validated and generated patches for 948 local privilege escalation
+  vulnerabilities in Linux at an API cost of $1.2 million.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: 8de91e178cfbe2690c17462741d1981327c7845c78b9e70e2a57685c9e633d2c
+  checked_at: '2026-12-16T03:48:12+00:00'
+  input_hash: 5bcaad43449a9bcde630e13b71db5a05b34430034095858a0d30109e106fd7a1
 ---
 
-# A thousand fewer paths to root
+# A Thousand Fewer Paths to Root
 
-The article describes a pipeline for Linux kernel vulnerability discovery, dynamic validation, exploit assessment, and patch generation, with human researchers reviewing and reporting the final results. The company reports that one run analyzed 2,308 candidate findings, reproduced 1,724 vulnerabilities, and deduplicated across different patches to yield 948 local privilege escalation vulnerabilities, at an API cost of about $1.21 million. It emphasizes validating actual exploit paths, re-checking against the latest code, and iterating on patch generation rather than treating gaining root or blocking a single PoC as task completion.
+OpenAI's cyber team built a five-stage automated pipeline covering vulnerability discovery, dynamic validation, exploitability assessment, patch generation, and human review. In one run in mid-October 2026, it reproduced 1,724 vulnerabilities in the Linux kernel, producing 291 information-leak PoCs and 948 local privilege escalation (LPE) exploits at an API cost of about $1.21 million; under the kernelCTF environment it obtained 21 LPEs at a cost of about $33,000. The agents used at least 10 reportedly novel kernel exploitation techniques in the samples, and the vulnerability reports and patches have been submitted per Linux community guidance.
 
 ## Practical use
 
-Provides a full methodology from candidate findings to reproducible evidence, severity ranking, and human review, and discloses stage-by-stage costs, useful for defense teams planning automated auditing and validation resources.
+Details the pipeline's design, per-stage cost breakdowns (e.g., $316,000 for analyst stage, $776,000 for exploit development), and lessons learned, including reducing orchestration scaffolding as model capability improves, independently verifying exploits use the designated vulnerability, and rescanning previously audited code with each model generation.
 
 ## Evidence and limitations
 
-The results are limited to the models, kernel versions, and test configurations used, and candidate patches are not the same as full upstream merges. The bounty valuations are hypothetical calculations rather than actual earnings, and the adapted kernelCTF environment removed one incompatible mitigation.
+All figures are OpenAI's self-reported experimental results on virtual machines in controlled research environments, with costs officially stated as upper bounds rather than optimized values; the hypothetical bounty valuation ($18.9M–$66.3M) is extrapolated from historical competition bounties, not actual income; patches still require maintainer review, and the pipeline produced false positives where agents obtained root via unintended vulnerabilities.
 
 [Source](https://openai.com/index/a-thousand-fewer-paths-to-root)

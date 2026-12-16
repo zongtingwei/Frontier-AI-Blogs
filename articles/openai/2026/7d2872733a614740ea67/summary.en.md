@@ -1,30 +1,30 @@
 ---
 article_id: 7d2872733a614740ea67
-source_content_hash: b4d6b62a7ed119419b66fd6b8062b7107887dde5245026b161b4f70a5198ac36
-source_summary_hash: c9401ba424cbd693d69f6b945ea8a3636e620294154d98c368da42bd87babe18
-generated_at: '2026-11-13T10:45:29+00:00'
+source_content_hash: f522a2b4be841756a6a90e475a34bea61f0a03c590480f0bc6cea508f3320913
+source_summary_hash: 78ea22e4277be0c9cf35f7ad9595298053ba0fbc3a87a19b3e71f877f47c0b4e
+generated_at: '2026-12-16T03:47:09+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Workers return to tasks outside their occupational boundaries, and
-  these activities become a larger part
+source_anchor: Analyzing more than 1.5 million work-related ChatGPT messages from
+  April through July 2026
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:55+00:00'
-  input_hash: 995e9818b9e5911fe2027c8b3532bcb462a2f0bde1c1eeb181cf6552fde08e2a
+  checked_at: '2026-12-16T03:48:09+00:00'
+  input_hash: 04ba7953d5971167abb07179b563705fd42a2247809bbf45f7ef69262df750d7
 ---
 
 # How workers are unlocking new ways of working
 
-Analyzing over 1.5 million work-related ChatGPT messages from April to July 2026, the study finds some workers sustainably use AI for tasks outside traditional occupational boundaries. Among roughly 6,200 continuously observed users, the share of occupation-specific AI activity devoted to tasks they had previously done in other occupations rose from 13.1% to 25.9%; cross-occupational prompts were also more likely to provide context and request verification, leading the authors to propose that job tasks may expand ahead of job titles.
+OpenAI's economic research analyzed over 1.5 million work-related ChatGPT messages from April through July 2026 to study how workers incorporate cross-occupation tasks into their routines. Among roughly 6,200 continuously observed workers, cross-occupation tasks rose from 13.1% of occupation-related AI activity in April to 25.9% in July. Workers tend to provide more context and ask AI to verify work on out-of-occupation tasks, with tasks like client communications showing a 54% reuse rate the following month.
 
 ## Practical use
 
-Informs enterprise design of cross-functional workflows and training, encouraging attention to which new tasks recur rather than just counting tool access.
+Helps businesses understand that AI adoption depends not only on tool access but also on job design; the task-level reuse rate data can be used to assess which cross-occupation tasks are most likely to become part of routine workflows.
 
 ## Evidence and limitations
 
-This is an observational study of ChatGPT usage over four months and cannot directly prove formal changes to job responsibilities or productivity gains. Reuse rates differ markedly across tasks, and motivational explanations remain speculative.
+Data comes from a ChatGPT Business user sample, with occupations judged from role or department information provided at signup, over a four-month observation period. Differences in reuse rates may reflect workplace norms or perceived error risk, and the findings do not establish causal conclusions about productivity or employment changes.
 
 [Source](https://openai.com/index/unlocking-new-ways-of-working)

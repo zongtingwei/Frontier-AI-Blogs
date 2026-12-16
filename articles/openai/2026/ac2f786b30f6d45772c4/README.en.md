@@ -4,14 +4,14 @@
 
 Published: 2026-11-24
 
-The blog describes how the GPT-6 family can design protein structures and sequences using only reasoning and code, without dedicated biological models. In computational benchmarks, the latest internal model matched or beat specialized models on most of 14 protein tasks. In wet-lab work, minibinders designed from GPT-6.2 structures showed binding evidence on all 5 targets (35 of 322 designs, 10.9% positive), redesigned minibinder sequences and antibody loops retained binding, and structural features like binding sites and helix/fold counts were controllable via prompts.
+OpenAI's GPT-6 series models can design protein structures, sequences, and predict molecular docking using only reasoning and general code, without calling specialized biology models. In computational evaluations, the latest models matched or beat specialized models on most of 14 protein tasks, but full protein structure prediction still lagged clearly (internal models averaged TM-score 0.38 vs ESMFold2's 0.93). In wet-lab experiments with Onava, 35 of 322 minibinders (10.9%) showed binding positivity; sequence-redesigned minibinders reached 85% (75/88) on MDM2, 62% on VEGF-A, and 14% on PD-1; antibody binding-loop redesign showed binding in 128 of 182 cases (70%).
 
 ## Practical use
 
-Provides quantitative comparisons of general-purpose language models on protein tasks: backbone generation, sequence redesign, small-molecule docking (GPT-6.2 93% vs DiffDock-L 50% on PoseBusters), motif scaffolding (43.7% vs RFdiffusion 27.8%), plus a framework noting uneven capability boundaries (full structure prediction still far behind ESMFold2's 0.93), useful for deciding between general and specialized biological models.
+Readers get concrete performance data for a general-purpose model on backbone generation, sequence redesign, motif scaffolding, docking prediction, and mutation-effect ranking, plus details of the wet-lab pipeline (candidate screening aided by specialized models like SolubleMPNN and ProteinMPNN) for translating designs into verifiable lab results.
 
 ## Evidence and limitations
 
-Wet-lab binding is only early evidence; specificity, stability, bioactivity, and therapeutic safety/efficacy remain unverified, and the full pipeline still relies on specialized models like Boltz-2 and ESMFold2 for candidate filtering, so results don't show zero-shot end-to-end de novo minibinder generation. High benchmark scores may partly reflect memorization, hit-rate comparisons with RFdiffusion depend on screening stringency and binding definitions, and the blog is a company self-reported result with details in its preprint.
+The design pipeline still relied on specialized models like Boltz-2 and ESMFold2 for candidate screening, and does not demonstrate end-to-end zero-shot minibinder generation; high scores on sequence-inference benchmarks may partly reflect memorization. Binding evidence is limited to binding positivity—specificity, stability, bioactivity, and therapeutic effect were not verified; some public benchmark data may have appeared in training, and company-reported results and preprint conclusions are for reference only.
 
 [Source](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)

@@ -1,0 +1,63 @@
+{
+  "id": "e86aae62215a24bc76a7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:11+00:00",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-12-16T01:35:47.456Z",
+  "title": "Dynamic Weird Machine Programming",
+  "published_at": "2026-12-15",
+  "aliases": [],
+  "feed_published_at": "2026-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.coresecurity.com/sites/default/files/private-files/publications/2016/05/2002.gera_.About_Exploits_Writing.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.coresecurity.com/sites/default/files/private-files/publications/2016/05/2002.gera_.About_Exploits_Writing.pdf",
+      "label": "About Exploits Writing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-15",
+  "content_hash": "7480587ed577233a8ebdc81b2181500b8d7e371d8b7f5a9b237c987b4da6464f",
+  "word_count": 2344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "last_checked_at": "2026-12-16T03:40:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed",
+    "productivity": "We recommend that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where the evidence indicates higher exploitability."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:23+00:00",
+  "content_updated_at": "2026-12-16T03:40:23+00:00",
+  "path": "articles/openai/2026/e86aae62215a24bc76a7",
+  "classification_input_hash": "9e1e66ad827955e39fa09912262fae5d4cb36c84883229fc9adbbe1449a4cb05"
+}

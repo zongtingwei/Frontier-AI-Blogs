@@ -1,4 +1,4 @@
-# Pretraining Data Can Play a Large Role in Misalignment
+# Pretraining data can play a large role in misalignment
 
 Source: https://alignment.anthropic.com/2026/pretraining-misalignment
 

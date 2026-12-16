@@ -12,8 +12,6 @@ Since we introduced [<u>ChatGPT for Teens</u>](https://openai.com/index/chatgpt-
 
 ChatGPT’s 1.2 billion users span many countries, communities and backgrounds. That reach makes it especially important to build tools that help young people with different resources and opportunities learn and prepare for their futures.
 
-## What we’re seeing so far
-
 ChatGPT for Teens is designed to help young people learn, think critically and deepen their understanding. As ChatGPT for Teens became available to more teens globally, those with access sent about 2.7 million more learning-related messages on average than those who didn’t have it yet.
 
 Once enrolled, teens use ChatGPT for Teens’ learning tools at scale. The most selected conversation starter prompts are “ask questions to develop my ideas,” “give feedback on my draft,” and “help me check my evidence.” In one week, nearly 1.2 million teens used Learning Visualizations to better understand math and science concepts, and more than 180,000 used Study Mode for step-by-step learning support.
@@ -23,8 +21,6 @@ ChatGPT for Teens includes [<u>built-in reminders</u>](https://openai.com/index/
 These early signs are encouraging and we’ll continue to evaluate the experience and learn from teens, families and educators to improve ChatGPT for Teens.
 
 ![ChatGPT displays a “Ready for a break?” reminder during a conversation.](https://images.ctfassets.net/kftzwdyauwt9/1nJi2Z1eseLnsKP1UQNvDr/7c3ccf6338d842a3ebe52589de596fa5/teens-learn-and-plan-break-reminder.png?w=3840&q=90&fm=webp)
-
-## Introducing College Planner to help teens prepare for what’s next
 
 Hundreds of thousands of US teens use ChatGPT each week to plan for college. They’re using it to plan applications, track deadlines, research schools and understand financial aid.
 
@@ -40,15 +36,11 @@ College Planner also helps students figure out how to pay for college. They can 
 
 Keeping track of an application is only one part of preparing for college. Many students also need someone to help them make sense of their options. Alongside College Planner, we’re supporting [<u>College Advising Corps</u>(opens in a new window)](https://collegeadvisingcorps.org/), a nonprofit that places recent college graduates as advisers in under-resourced high schools to help students navigate the path to higher education. OpenAI’s contribution will help the organization expand into new states and create an AI fellowship program. Through the fellowship, advisers across participating states will test and share practical ways to use AI to help more students navigate the path to college. AI can help students manage application and enrollment tasks. Advisers can help them consider their options and decide what to do next.
 
-## Supporting Boston Children’s Hospital to engage teens
-
 When we [<u>introduced ChatGPT for Teens</u>](https://openai.com/index/chatgpt-for-teens/), we committed to keep improving the experience. We’re supporting [<u>Boston Children’s Hospital’s Digital Wellness Lab</u>(opens in a new window)](https://digitalwellnesslab.org/) and its independent [<u>Student Advisory Council</u>(opens in a new window)](https://digitalwellnesslab.org/student-advisory-council/) over the next three years to learn directly from young people about how AI fits into their lives and to give teenagers a meaningful stake at the table as AI is being designed.
 
 For the 2026–27 school year, the Lab will bring together \~22 students across two tracks: \~12 students ages 14–18 working on digital wellbeing projects in their communities and \~10 students ages 16–20, focused on building AI chatbots and emerging technology. These students will work alongside researchers and clinicians on digital wellbeing and AI projects. Students in the AI track will test tools and recommend changes based on how they use AI in learning and their personal lives. We expect to seek feedback on teen safety defaults, parental controls and notifications and AI literacy.
 
 Teens should play a central role in developing the tools that will shape their future. Teens will test tools and develop recommendations for the people building them. Our aim is to bring those recommendations into product and model decisions early and to report back to students on what we change and why. This advisory board will give them a direct voice in that work and share their insights and recommendations to help the wider industry build better tools for young people.
-
-## More ways for teens to study with flashcards and quizzes
 
 We heard from students that photographing and uploading their notes to ChatGPT can take hours. We’re making it easier for students to turn their notes into study materials like flashcards and quizzes.
 

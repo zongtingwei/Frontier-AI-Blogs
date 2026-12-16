@@ -6,15 +6,13 @@ Source: https://openai.com/index/enterprise-ai-in-2027
 
 Frontier firms preview how enterprise AI will evolve in 2027.
 
-AI usage grew rapidly across enterprises in 2026, with typical firms<sup>[1](https://openai.com#citation-bottom-1)</sup> (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.
+AI usage grew rapidly across enterprises in 2026, with typical firms <sup>(those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.</sup>
 
 Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue.
 
 Engineers at [Asana](https://openai.com/index/asana/), a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks.
 
-For the first time, enterprise customers can now [**Sign in with ChatGPT**](https://openai.com/sign-in/?returnTo=/signals/enterprise-data/) to see how their organization compares with frontier firms across several benchmarks.[2](https://openai.com#citation-bottom-2)
-
-## In 2026, agents became mainstream across all industries and occupations
+For the first time, enterprise customers can now [**Sign in with ChatGPT**](https://openai.com/sign-in/?returnTo=/signals/enterprise-data/) to see how their organization compares with frontier firms across several benchmarks.
 
 By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex.
 
@@ -23,8 +21,6 @@ Agentic adoption spread beyond the technology sector. In November 2026, agentic 
 Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively.
 
 We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT. We exclude other products, which accounted for 3.5% of measured output tokens in November 2026.
-
-## Frontier firms offer a glimpse into the future of enterprise AI
 
 AI usage grew rapidly at both frontier and typical firms. However, the frontier gap widened by almost two-thirds in the past six months, a trend that holds across industries, geographies, and different firm sizes.
 
@@ -60,8 +56,6 @@ Each month, we rank eligible firms by output tokens per active user (1× = typic
 
 Sign in with your ChatGPT Enterprise account to compare your organization’s AI use with industry benchmarks.
 
-## Frontier firms can go further with AI
-
 Even frontier firms are only scratching the surface of what’s possible with AI.
 
 While OpenAI operates under different constraints than most companies, our experience offers a glimpse of what’s possible in the future when employees push the boundaries of what today's AI can do. One notable difference is how widely employees use existing capabilities that make AI more useful at work.
@@ -73,8 +67,6 @@ Almost 90% of employees at OpenAI regularly used plugins, which connect agents t
 These gaps suggest that even leading firms have considerable room to deepen their adoption of existing capabilities. At OpenAI, these capabilities are already changing how teams work across the business. [Finance teams have built forecasting tools](https://openai.com/index/building-an-ai-native-finance-function/), [customer support teams have improved how they resolve issues](https://openai.com/index/openai-support-model/), and [product teams have uncovered insights buried in customer feedback](https://openai.com/index/openai-research-assistant/). What teams at OpenAI are doing today could become commonplace in 2027 as organizations extend agents across their business.
 
 1× is the average daily number of output tokens per active user at typical firms in November 2026. See [Enterprise Signals](https://openai.com/signals/enterprise-data/) for more information.
-
-## Preparing for agentic enterprises in 2027
 
 We believe that 2027 will be the year of agentic enterprises, where organizations redesign how work gets done around people and AI agents working together.
 
@@ -95,8 +87,6 @@ Want to get started? Here are five steps enterprise leaders can take today to pr
 - **Build in governance and security from the start**. Define what agents can do independently, which actions require human approval, and who is accountable for outcomes. Give each agent a distinct identity, limit its access to what it needs, and ensure teams can monitor its activity and intervene when necessary.
 
 Frontier firms and OpenAI’s own experience offer a glimpse of what is possible with AI agents today. As agents become more capable and more widely used in 2027, we expect to see new ways of working and entirely new products and services made possible by AI.
-
-## Author
 
 ## Keep reading
 

@@ -1,0 +1,47 @@
+{
+  "id": "4301242bde4fbe093399",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:42+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+  "description": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "The Lyria Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fa4e1251001bbc154787a8c5412ade6bccb8691f6b6ab0dfbe5ae18e6389fd99",
+  "word_count": 1463,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+  "last_checked_at": "2026-12-16T03:40:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Lyria 4 makes editing native to the model itself, tying generation to a timestamped outline so you can rework specific moments instead of regenerating from scratch."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:25+00:00",
+  "content_updated_at": "2026-12-16T03:40:25+00:00",
+  "path": "articles/google/2026/4301242bde4fbe093399",
+  "classification_input_hash": "fe7fe311785023913a1059678be29bacb3717edd4d7b63a8a5c755a6e2c3e6a2"
+}

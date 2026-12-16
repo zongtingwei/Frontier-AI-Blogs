@@ -1,30 +1,30 @@
 ---
 article_id: d91fd06de7b8771ee8ad
-source_content_hash: 59783e5cc197dd0ad54d94982e9c8a18d9c60f618f01b26868c1461e57342403
-source_summary_hash: 75a72633ae0143c3528279a366ed8d8fee4415e5f25bd465dd18b4b421edd645
-generated_at: '2026-12-01T04:38:48+00:00'
+source_content_hash: ad8e178ac1ef4c04bf75d72a3e0591b3ad7b3a358959b1bb82a0ddd49a471cfe
+source_summary_hash: 35272a3759a9f1908c294424609452b711606b9bd4ab240a8ddd3fba9de6db8f
+generated_at: '2026-12-16T03:47:00+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Economic Research team studied more than 580,000 scientific messages
-  from 1,819 scientists
+source_anchor: OpenAI’s Economic Research team studied more than 580,000 scientific
+  messages from 1,819 scientists
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-01T04:39:31+00:00'
-  input_hash: 4ed3dc39af807f4455f5ccb46ae7ee7e9d90de78db55a8619cecdaf9557a49f6
+  checked_at: '2026-12-16T03:48:15+00:00'
+  input_hash: e4b436cfda3582e9abe4bd8cbebb0a0a729c1375b541ce03586fe63539c49296
 ---
 
-# Science at the frontier
+# Science at the Frontier: Official Report on How 1,819 Scientists Use ChatGPT
 
-OpenAI's Economic Research team analyzed over 580,000 messages from 1,819 scientists in an academic researcher pilot program and surveyed 251 participants. Scientists used ChatGPT for literature review, data analysis, coding, and ideation; respondents estimated that equivalent-quality work without AI would take 1.9x as long, and 98% expected AI to accelerate discovery in their field. In ideation scenarios, 36% involved scientists and ChatGPT jointly developing ideas, and 23% had ChatGPT suggesting research questions.
+OpenAI's Economic Research team analyzed over 580,000 messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot and surveyed 251 participants. 68% of scientists used ChatGPT to develop research ideas; in ideation, 35% of scenarios started with a scientist's specific question, 36% involved joint refinement, and 23% began with ChatGPT suggesting questions. Respondents estimated that producing equivalent-quality work without AI would take 1.9 times as long, and 98% believed AI will accelerate discovery in their field; on privacy, participant data was not used to train models by default, messages were categorized by an automatic classifier, and the team did not read message contents.
 
 ## Practical use
 
-Helps research managers and scientists understand how AI is actually used across research tasks (e.g., shares of ideation modes, frequency of clarification follow-ups) and why scientists expect accelerated discovery, useful for deciding whether to adopt AI in research workflows.
+The report shows how scientists actually distribute AI use across literature review, code writing, and data analysis, plus follow-up question frequency, providing a reference for introducing AI assistants into research and for designing related surveys or training.
 
 ## Evidence and limitations
 
-Efficiency estimates are participants' self-reported subjective expectations, not measured; the claim that AI accelerates discovery comes from survey responses, and the authors note that whether this translates into real acceleration requires further study. Under privacy protections, the research team only saw message categories and did not read raw content.
+The data come from a self-selected sample of an academic pilot program, and the time savings and discovery-acceleration figures are scientists' self-reported subjective judgments, making this an observational study. The authors note that whether these expectations translate into actually faster scientific discovery requires further research, and progress also depends on funding, personnel, and experimental conditions.
 
 [Source](https://openai.com/index/science-at-the-frontier)

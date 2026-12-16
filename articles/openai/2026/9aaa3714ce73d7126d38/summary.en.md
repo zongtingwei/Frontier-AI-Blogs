@@ -1,30 +1,29 @@
 ---
 article_id: 9aaa3714ce73d7126d38
-source_content_hash: be5661ec4f70ba3aa5bf596b005c01d8f3211b4b3dfc540903d6f427bf574c4c
-source_summary_hash: fd718f46bfc9ef1aaaddb475264ce7dce190d38ba700fd526593b46d4c7a195f
-generated_at: '2026-12-15T03:54:22+00:00'
+source_content_hash: 70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8
+source_summary_hash: a4d45b80967cf68a6fe7b10ae2a6ae4d086baf0ff865bc6d3d5ddae7247fbc4a
+generated_at: '2026-12-16T03:46:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: accounts with the protections enabled sent 43% fewer messages indicating
-  a potential risk of harm to others
+source_anchor: The new protections can also help reduce requests for help with violence
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:55:28+00:00'
-  input_hash: 02167dd5aace157376f4717d34be1c449c3b7fa763f17be09008648b2be608e6
+  checked_at: '2026-12-16T03:48:18+00:00'
+  input_hash: f98b6991f4fe8344d41b209bd14f6dccb25a05ce8659493803eaa2029c2dc89c
 ---
 
-# OpenAI partners with Moonshot to introduce earlier interventions to help prevent violence-related harm in ChatGPT
+# OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
 
-OpenAI, in partnership with violence prevention organization Moonshot, is rolling out three ChatGPT interventions: automatic warnings in conversations suggesting obsessive violent intent; ending conversations and directing users to crisis support when others' safety is a concern (teens are advised to contact a trusted adult); and a 24-hour account access pause for persistently concerning use. OpenAI reports that about 60% of accounts requiring safety expert review would previously have triggered an intervention, and that accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others.
+OpenAI partnered with violence prevention organization Moonshot to add early interventions in ChatGPT for potential violence-related risks. These include in-chat warnings for users showing persistent, concerning fixation on violence, ending conversations when safety concerns arise, suspending account access for 24 hours if concerns persist, and permanent deactivation; when teen accounts trigger a conversation closure or suspension, a linked parent or guardian may receive a safety notification. OpenAI estimates about 60% of accounts requiring expert review would previously have received an intervention first, and comparison testing during rollout showed an average 43% reduction in messages involving violence risk after the protections were enabled; the interventions target persistent, concerning focus on violence rather than general discussion of it.
 
 ## Practical use
 
-Shows how AI products can layer violence-prevention mechanisms (model refusals, conversation warnings, ending conversations, account suspension, law enforcement referral) plus a parental notification flow for teens; useful reference for designing conversational safety interventions and evaluation schemes.
+Explains the concrete mechanisms and boundaries of AI platforms' tiered responses to violence risk at the conversation and account level (warnings, conversation termination, 24-hour suspension, permanent deactivation), useful for understanding AI product safety design and how intervention thresholds are drawn.
 
 ## Evidence and limitations
 
-The 60% and 43% figures are OpenAI's self-reported preliminary estimates and during-rollout comparison results, with evaluation methods and sample details undisclosed. The measures are in a gradual rollout stage, and actual and long-term effectiveness awaits the community safety report OpenAI plans to publish in early 2027.
+The 60% and 43% figures are OpenAI's self-reported internal assessments and rollout-period comparison data, with applicability and long-term effects not independently verified. The blog explicitly states that no single technique can reliably predict who will commit violence, the interventions are still being evaluated, and their effects should not be extrapolated into general conclusions about violence prevention.
 
 [Source](https://openai.com/index/violence-interventions-in-chatgpt)

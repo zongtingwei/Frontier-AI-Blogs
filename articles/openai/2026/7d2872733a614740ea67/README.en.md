@@ -4,14 +4,14 @@
 
 Published: 2026-09-16
 
-Analyzing over 1.5 million work-related ChatGPT messages from April to July 2026, the study finds some workers sustainably use AI for tasks outside traditional occupational boundaries. Among roughly 6,200 continuously observed users, the share of occupation-specific AI activity devoted to tasks they had previously done in other occupations rose from 13.1% to 25.9%; cross-occupational prompts were also more likely to provide context and request verification, leading the authors to propose that job tasks may expand ahead of job titles.
+OpenAI's economic research analyzed over 1.5 million work-related ChatGPT messages from April through July 2026 to study how workers incorporate cross-occupation tasks into their routines. Among roughly 6,200 continuously observed workers, cross-occupation tasks rose from 13.1% of occupation-related AI activity in April to 25.9% in July. Workers tend to provide more context and ask AI to verify work on out-of-occupation tasks, with tasks like client communications showing a 54% reuse rate the following month.
 
 ## Practical use
 
-Informs enterprise design of cross-functional workflows and training, encouraging attention to which new tasks recur rather than just counting tool access.
+Helps businesses understand that AI adoption depends not only on tool access but also on job design; the task-level reuse rate data can be used to assess which cross-occupation tasks are most likely to become part of routine workflows.
 
 ## Evidence and limitations
 
-This is an observational study of ChatGPT usage over four months and cannot directly prove formal changes to job responsibilities or productivity gains. Reuse rates differ markedly across tasks, and motivational explanations remain speculative.
+Data comes from a ChatGPT Business user sample, with occupations judged from role or department information provided at signup, over a four-month observation period. Differences in reuse rates may reflect workplace norms or perceived error risk, and the findings do not establish causal conclusions about productivity or employment changes.
 
 [Source](https://openai.com/index/unlocking-new-ways-of-working)

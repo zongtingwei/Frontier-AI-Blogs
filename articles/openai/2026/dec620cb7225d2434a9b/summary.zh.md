@@ -1,28 +1,28 @@
 ---
 article_id: dec620cb7225d2434a9b
-source_content_hash: 63c2e598573f5db0a9c32c1c7ac706ff43beb29a490f4c6deef492b91e3e66f5
-generated_at: '2026-12-15T03:53:21+00:00'
+source_content_hash: 5eab819ca5114a7e15961d9dea12ae19a18c2dbb67ea4c2daf5398ec7342dbe6
+generated_at: '2026-12-16T03:46:03+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 63c2e598573f5db0a9c3
+batch_id: 5eab819ca5114a7e1596
 source_anchor: Powered by GPT‑6 Astra, they have their own cloud computer, learn from
   feedback over time
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:53:20+00:00'
-  source_content_hash: 63c2e598573f5db0a9c32c1c7ac706ff43beb29a490f4c6deef492b91e3e66f5
+  checked_at: '2026-12-16T03:46:03+00:00'
+  source_content_hash: 5eab819ca5114a7e15961d9dea12ae19a18c2dbb67ea4c2daf5398ec7342dbe6
   reading_scope: full_text
 ---
 
-# OpenAI 介绍 dots：常驻云端智能体
+# OpenAI 介绍 Dots：由 GPT-6 Astra 驱动的常驻智能代理
 
-官方博客介绍 dots——由 GPT‑6 Astra（随后加入 GPT‑6.1 Terra）驱动的常驻智能体，拥有独立云电脑、浏览器和 4000+ 应用连接，可在聊天间隙持续处理任务，如跟进差价退款、找房源、准备发票、整理客户反馈为 PR 等。产品首发面向 Pro、Business Premium 和 Enterprise 计划的合格市场，用户可随时查看其云电脑上的工作进度。安全方面采用只读后台研究、自动审查、自定义规则和敏感操作人工确认等机制。
+博客介绍 Dots，一种常驻运行的智能代理，由 GPT-6 Astra 驱动（后扩展至 GPT-6.1 Terra），配备独立云电脑、浏览器和超过 4,000 个应用连接，可 24/7 持续推进用户目标。用户可在 ChatGPT、Slack 或 Teams 中与其对话或语音通话，博客给出开发者修复 PR、产品发布修订、科研分析更新、企业提案和内容生产等示例。产品于 2026 年 12 月面向 ChatGPT Plus、Pro 和 Business 计划全球开放，Enterprise 默认启用。
 
-**阅读价值：**了解当时 dots 的功能范围、可用计划与安全控制设计，可用于评估此类常驻智能体的能力边界和权限管理方式。
+**阅读价值：**了解 Dots 的工作模式、访问渠道、套餐覆盖范围，以及其安全设计（Custom Rules、auto-review、proactive research 只读限制、Activity View）和数据使用政策，便于评估是否使用该代理及如何设置权限。
 
-**证据与限制：**博客为官方产品介绍，功能描述以当时发布计划为准；能力示例多为官方或早期测试者描述，缺乏独立验证；部分功能（如 specialist dots、Microsoft Agent 365 集成）当时处于试点或预览阶段。
+**证据与限制：**本文为官方产品介绍，示例场景为说明性描述而非用户实测结果；早期测试者案例由官方自述，无法独立验证；Dots 仍可能出错，官方建议对重要工作保持审查；各计划可用性随时间和市场而变化。
 
 [原文](https://openai.com/index/introducing-dots)

@@ -65,9 +65,14 @@
   "last_checked_at": "2026-12-15T16:54:34+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:11+00:00",
-  "content_updated_at": "2026-12-15T16:54:34+00:00"
+  "content_updated_at": "2026-12-15T16:54:34+00:00",
+  "classification_input_hash": "3671db10ba9668ab096d94fad5793ed296ccc6f79e8b3878b919f301b4872fe1"
 }

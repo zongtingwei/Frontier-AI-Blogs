@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:12.561Z",
+  "sitemap_lastmod": "2026-12-15T21:05:04.022Z",
   "title": "Introducing dots",
   "published_at": "2026-09-29",
-  "last_attempt_at": "2026-12-15T16:54:42+00:00",
+  "last_attempt_at": "2026-12-16T03:41:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-dots",
@@ -23,24 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "63c2e598573f5db0a9c32c1c7ac706ff43beb29a490f4c6deef492b91e3e66f5",
-  "word_count": 2261,
+  "content_hash": "5eab819ca5114a7e15961d9dea12ae19a18c2dbb67ea4c2daf5398ec7342dbe6",
+  "word_count": 2213,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Powered by GPT‑6 Astra, they have their own cloud computer, learn from feedback over time, and can work towards your goals 24/7.",
-    "productivity": "Your dot watches customer feedback for recurring requests, scopes smaller improvements and bugfixes, builds and tests them, and brings you complete PRs"
+    "llm": "We’re expanding the family of frontier models that power dots to include GPT‑6.1 Terra",
+    "productivity": "Your dot watches customer feedback for recurring requests, scopes smaller improvements and bugfixes, builds and tests them, and brings you complete PRs to review"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-dots",
-  "last_checked_at": "2026-12-15T16:54:44+00:00",
+  "last_checked_at": "2026-12-16T03:41:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:33+00:00",
-  "content_updated_at": "2026-12-15T06:05:21+00:00",
+  "content_updated_at": "2026-12-16T03:41:12+00:00",
   "path": "articles/openai/2026/dec620cb7225d2434a9b",
   "feed_published_at": "2026-09-29",
   "resource_links": [
@@ -53,5 +53,5 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "classification_input_hash": "23a2e354cb6354086e8e7b82d0606aed8278b5d8828b3baf3a271a108acc88dd"
+  "classification_input_hash": "9598f8b5160be46cf3ac1a926d185490b3c3e9e1bc425790b4c41c724b8bb579"
 }

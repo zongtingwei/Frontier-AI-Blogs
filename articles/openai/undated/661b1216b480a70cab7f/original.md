@@ -6,13 +6,13 @@ OpenAI
 
 # Disrupting malicious uses of AI
 
-Explore OpenAI’s latest case studies and reports on how we detect and disrupt malicious uses of AI.
+Explore OpenAI’s latest case studies and reports on how we detect and disrupt malicious uses of AI. The carousel features a selection of highlighted case studies.
 
-![Yellow grid-patterned card with purple text reading “Scam Spotting with ChatGPT.”](https://images.ctfassets.net/kftzwdyauwt9/aaWsNPiJ1nA66eeLqvaIj/8f88ac02d4c1aaffb1f9709409dfc623/1x1___SCAM__Criminal_scam_operation__2_.png?w=3840&q=90&fm=webp)
+![Deception & spyware](https://images.ctfassets.net/kftzwdyauwt9/1LN7kTe1wUyP4wTuxb4Br0/1d0eacef5edbbc8548ada0424d8a20bb/deception-and-spyware-cover.png?w=3840&q=90&fm=webp)
 
-## Scam Spotting with ChatGPT: A second opinion when something feels off
+## Disrupting & warning of Russian deceptive war recruitment across the internet
 
-[Learn more(opens in a new window)](https://scam-spotting-with-chatgpt.openai.chatgpt.site/)
+[Read more(opens in a new window)](https://oai.link/disrupting-deceptive-war-recruitment-russia)
 
 ## How human review works
 

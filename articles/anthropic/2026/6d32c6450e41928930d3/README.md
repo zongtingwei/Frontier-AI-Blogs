@@ -1,17 +1,17 @@
-# Claude 模型选型：如何搭配 Fable、Opus、Sonnet 与 Haiku
+# 如何选择构建所用的 Claude 模型：Fable、Opus、Sonnet 还是 Haiku
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-09
 
-博客建议多数编程与知识任务从 Opus 5.5 的 medium 努力级别起步，范围明确的任务选 Sonnet 5.5，简单高频任务选 Haiku 5.5，困难技术项目再评估 Fable 5.2。文章强调先提供自动验证，再调整努力级别或升级模型，并结合缓存、上下文和子代理分工计算每项完成任务的成本。官方报告在 FrontierCode 2.0 上，Fable 5.2 的 high 与 Opus 5.5 的 max 得分接近，前者每任务成本约为后者一半。
+博客介绍当前 Claude 模型 lineup（Haiku 5.5、Sonnet 5.5、Opus 5.5、Fable 5.2，另有经验证计划提供的 Mythos 5.2），给出按任务选型和 effort 级别调整的建议：多数编码与知识工作从 Opus 5.5 的 medium effort 开始，范围明确任务用 Sonnet 5.5，高量分类抽取用 Haiku 5.5，最难技术项目用 Fable 5.2。文章列出 API 定价（如 Opus 5.5 为输入 $4/输出 $20 每百万 token）、四款模型均为 1M token 上下文、128K 最大输出，并讨论子代理分工、缓存成本、多代理编排、advisor 工具以及切换模型时的 API 差异（thinking 块、forced tool use、安全回退等），还附上在自己的任务上测试候选模型的四步流程。
 
 ### 用途
 
-可据此设计模型路由和选型实验：抽取真实任务、设定结果检查、比较多个努力级别的完成成本，并在切换前检查缓存重建、推理块兼容及 API 参数限制。
+帮助开发者在 Claude Platform 和 Claude Code 上按任务类型、成本和延迟选择模型与 effort 级别；表格化的任务-模型对照和定价表可直接用于成本估算，子代理配置示例（如 model: haiku 的 log-reader）可复制使用。
 
 ### 证据与限制
 
-价格、模型可用性和接口行为均为博客当时的介绍。成本与得分来自官方特定基准或内部测试，不能直接推广到实际业务；顾问模型及多代理组合也未必优于单模型，需按自身任务验证。
+定价为 Claude API 当时的 list prices，功能与行为以博客发布时为准；SWE-bench Pro、Terminal-Bench 3.0、FrontierCode 2.0 等数字来自 Anthropic 自报的基准测试，部分为内部基准，实际效果需在自己的任务上验证；advisor 工具为 beta，博客指出其配对组合多数未能明显优于单独使用执行模型。
 
 [原文](https://claude.dev/blog/which-claude-model-should-you-build-with)

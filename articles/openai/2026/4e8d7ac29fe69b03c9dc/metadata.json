@@ -1,0 +1,56 @@
+{
+  "id": "4e8d7ac29fe69b03c9dc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:11+00:00",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-12-16T02:01:47.752Z",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "published_at": "2026-12-15",
+  "aliases": [],
+  "feed_published_at": "2026-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-15",
+  "content_hash": "20b92cd1eee27db9242ea5a25442ec517e2add5c4d48acd0dbaa0f71f30d6920",
+  "word_count": 625,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "last_checked_at": "2026-12-16T03:40:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Meesho built mReview with GPT‑6.1 Sol and the Codex SDK to catch those problems while developers are still working on a change.",
+    "productivity": "mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:23+00:00",
+  "content_updated_at": "2026-12-16T03:40:23+00:00",
+  "path": "articles/openai/2026/4e8d7ac29fe69b03c9dc",
+  "classification_input_hash": "6a9ef1067c3ea6ca8419073401780cae22d0834535303f40ac12893096a121aa"
+}

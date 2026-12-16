@@ -1,30 +1,30 @@
 ---
 article_id: 2015b07b78a1afecfd58
-source_content_hash: 788ab0aa6802833e6d9cd1c3d5fcd0847fb693c98456d019de278fc7ad5db05b
-source_summary_hash: 06a5e653550ce40ab38e6f9f18de6632e038bf0a9f1377a30c1ab8d1eb63f845
-generated_at: '2026-12-15T03:54:30+00:00'
+source_content_hash: cc8d9b0074fb082531072700af1f7f3f90798a9bfa29cfbf1f9be3908d77f125
+source_summary_hash: daa2c5fcac1aa853831eabd1079f67660d81f198f2641bf2bce03e3b7e9167a9
+generated_at: '2026-12-16T03:47:12+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: ChatGPT Work is an agent that can take action across your apps and
-  files
+source_anchor: an agent that can take action across your apps and files, stay with
+  a project for hours
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:55:22+00:00'
-  input_hash: 6bfaf027065c16cdfa346c564db1a26a3efadd42d693a3a6d46f1643010038d8
+  checked_at: '2026-12-16T03:48:12+00:00'
+  input_hash: df6ff1293cf17d982553710010855e66b6d691a6103e4c57cee48b7f56dcdf65
 ---
 
-# ChatGPT is now a partner for your most ambitious work
+# ChatGPT Work Launch: An Agent That Executes Tasks Across Apps
 
-OpenAI announced ChatGPT Work, an agent that takes actions across apps and files, breaks goals into steps, works over long periods, and produces spreadsheets, slides, documents, and web apps. It is powered by a new model, GPT-5.6, with Codex technology built in, and ships alongside Scheduled Tasks, Sites (public beta), a desktop app with a built-in browser and Computer Use. The Chat and Work tabs will be merged, the Codex app folded into the ChatGPT desktop app, and the standalone Atlas browser gradually retired. Availability: Work launches first for Pro, Enterprise, and Edu, then Plus and Business; the desktop app includes a free plan.
+OpenAI introduces ChatGPT Work, an agent powered by the new GPT-5.6 model that can take actions across apps and files, carry projects forward over long periods, generate spreadsheets, slides, documents, and web apps, and run on a schedule via Scheduled Tasks. The launch also unifies the Chat and Work tabs, merges Codex into the ChatGPT desktop app, and adds a built-in browser, Computer Use, a plugin directory, and a public beta of Sites. OpenAI reports that nearly 100% of its internal teams use it, with sales proofs-of-concept generated within 24 hours and financial month-end close reduced from days to hours.
 
 ## Practical use
 
-Details the agent's capability boundaries, availability and usage rules per plan (reusing Codex's usage structure), and enterprise governance features such as permission management, the Compliance API, and Auto-review, useful for deciding whether to adopt it in workflows.
+Readers can understand the agent's feature scope, plugin connectivity, desktop capabilities, enterprise controls (Compliance API, Auto-review, spend controls), and rollout timing across subscription plans to assess whether and how to adopt it in a team.
 
 ## Evidence and limitations
 
-Efficiency examples (a sales proof of concept completed within 24 hours; financial month-end close reduced from days to hours) come from OpenAI's self-reported early tests and internal team use, with no independent verification; the GPT-5.6 capability claims are official marketing statements. Sites is in public beta, so actual performance depends on the current product version.
+The efficiency figures are self-reported cases from OpenAI's internal teams and lack independent verification. The feature and plan details reflect official statements at launch (December 2026) and may change later.
 
 [Source](https://openai.com/index/chatgpt-for-your-most-ambitious-work)

@@ -1,8 +1,8 @@
 ---
 article_id: 2d7a5d6b20fff3cd431e
-source_content_hash: dabda174003ad190d1442267ed53ca780346184ef23d384c667289bb65003b24
-source_summary_hash: 9c2fa774157327e6da532833159ebc18a0795b6c4536391919b5a1222eeca734
-generated_at: '2026-12-15T03:54:22+00:00'
+source_content_hash: 2793c20642361101e1624eb1f6f80742a38fb447bcf5e12fa665c015cbc53915
+source_summary_hash: 9aa183f6615cc6b47928805227a411ffdad8040c9dfe87c9d83149df622148a7
+generated_at: '2026-12-16T03:46:59+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -10,20 +10,20 @@ source_anchor: give up to 200,000 researchers worldwide free access to ChatGPT
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:55:26+00:00'
-  input_hash: bcd1520942ee41bc5a111906e0f6bf45522a55af12207b8e00f6c13fd281b2dd
+  checked_at: '2026-12-16T03:48:15+00:00'
+  input_hash: c209a8d85a8ccc8aac36b54cc65d56a8a119396a42d93142abb975ac2ed4be6e
 ---
 
 # Broadening access to AI for scientists
 
-OpenAI is expanding its ChatGPT for Academic Researchers program to up to 200,000 researchers worldwide, opening 50,000 new spots; each grant covers free ChatGPT Plus for the recipient and up to two collaborators. A summer pilot with 20,000 researchers across 33 countries was accompanied by a survey in which participating researchers estimated similar work would take nearly twice as long without AI. The post also mentions related support, including a $5 million donation to the Simons Foundation's math program, ChatGPT Edu, and GPT-Rosalind, an academic offering for biological research.
+OpenAI is expanding its ChatGPT for Academic Researchers program with a goal of reaching 200,000 researchers worldwide; the new round offers 50,000 spots, each covering the applicant plus up to two collaborators with free ChatGPT Plus. Since the pilot launched in July, 20,000 researchers from 33 countries have joined. Per an Economic Research team survey of over 1,800 pilot participants, researchers estimated that without AI, work of the same quality would take nearly twice as long.
 
 ## Practical use
 
-Useful for understanding the grant program's application mechanics (first come, first served, eligibility requirements), its scale, the policy that data is not used for model training by default, and OpenAI's various product entry points for the research community.
+Explains how to apply for free research-use ChatGPT licenses, eligibility and selection rules (first-come-first-served replacing the lottery), and other official research channels such as ChatGPT Edu and the GPT-Rosalind academic program.
 
 ## Evidence and limitations
 
-The content is official OpenAI publication, i.e., product promotion and self-reported information. The "nearly half the time" finding comes from participants' self-estimates rather than objective measurement, and pilot examples are individual cases that do not constitute independent validation of research impact.
+The time-savings figures are self-reported by participants, not independently verified efficiency measurements. Data non-use for model training is only per official statements, and terms and availability may change as the program evolves.
 
 [Source](https://openai.com/index/expanding-chatgpt-for-academic-researchers)

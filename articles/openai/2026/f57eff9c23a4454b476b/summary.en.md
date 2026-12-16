@@ -1,30 +1,29 @@
 ---
 article_id: f57eff9c23a4454b476b
-source_content_hash: a0284e5022cd28a43912c5f3f468a14a9a858b5341a0058044b17d177a6a1e57
-source_summary_hash: eeb3bff06db43fdf0c4fc9133edfbb248b27fe453a4d39e43e484cf8c90fcbb1
-generated_at: '2026-11-13T10:45:39+00:00'
+source_content_hash: 14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7
+source_summary_hash: 899958fc921e281c425a02727fb807ecef5d545d24907928b10166a29f21f5de
+generated_at: '2026-12-16T03:47:06+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Across the 11 research tasks, Astra’s average score was 55.0%, compared
-  with 41.6% for GPT‑5.6 Sol
+source_anchor: Astra’s average score was 55.0%, compared with 41.6% for GPT‑5.6 Sol
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: 4937a5f50cb13576ac3ead7f0971cc2bc91f90e73a18b6410a5730dbbca8c637
+  checked_at: '2026-12-16T03:48:11+00:00'
+  input_hash: 30a0bec1312001b6c64f2ffdb0c81f764933bb5f736a24914ee219c20900142e
 ---
 
 # Advancing computer use with Ironclad
 
-OpenAI and Ironclad converted professional workflows such as contract setup, procurement approvals, and legal clause maintenance into training and evaluation tasks, using hosted environments and synthetic tasks for reinforcement learning. Across 11 research tasks, GPT-6 Astra scored 55.0% on average versus 41.6% for GPT-5.6 Sol, with estimated mean times per attempt of 19.2 and 37.0 minutes respectively. The article stresses that agents must check whether entire workflows satisfy business rules and that complex contract work still needs human oversight.
+OpenAI partnered with contract software company Ironclad to train GPT-6 Astra on contract workflows. Employees from both companies selected 11 real tasks across legal, business, and procurement, defined 8–50 scoring criteria per task, and built a hosted practice environment for reinforcement learning of multi-step workflows. In official evaluations, GPT-6 Astra (Max reasoning) averaged 55.0% versus 41.6% for GPT-5.6 Sol (High reasoning), with estimated time per task dropping from 37.0 to 19.2 minutes; an internal development model reached 63.7%.
 
 ## Practical use
 
-Offers a reference for evaluating professional software agents: have domain experts select tasks, break acceptance criteria into sub-checks, and test whether thresholds, exceptions, and cross-step rules are preserved.
+Shows how complex workflows in professional software can be turned into model training and evaluation tasks, and quantifies computer-use agent gains in enterprise settings—useful for designing domain-partnership evaluations.
 
 ## Evidence and limitations
 
-Results cover only 11 research tasks, and the two models used different reasoning settings; times are estimates or simulated values, and the scores are not full success rates nor measures of real business efficiency or legal correctness.
+Results come from OpenAI's self-reported research evaluations and estimated times in a simulated environment, limited to Ironclad's 11 contract-related workflows and not generalizable to other software or real customers; the post stresses agents still require human oversight.
 
 [Source](https://openai.com/index/advancing-computer-use-with-ironclad)

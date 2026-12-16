@@ -22,13 +22,9 @@ At CodeRabbit, Isabella takes her designs all the way to customers with [Codex](
 
 “Now I get to think of the idea, I get to make it, and then I get to implement it all the way through.”
 
-## Shipping designs with Codex from day one
-
 On Isabella’s first day at CodeRabbit, her assignment was to put something into production. Coming from a design workflow built around engineering handoffs, she was nervous. She opened Codex and asked, “Hi, how do I make a PR?” By the end of the day, she had made her first pull request (PR) and shipped it.
 
 That experience became a daily practice. Isabella starts with a design in Figma, brings it into Codex to create a live preview she can interact with, and adds annotations and edits. Then she uses Codex to help turn the result into a PR and take it into production.
-
-## Bringing a rabbit to life in an afternoon
 
 CodeRabbit was redesigning its review comments to make them shorter and easier to act on. The team added custom icons, interactive elements, and links that surfaced relevant information. Isabella also began experimenting with a loading animation to give the experience more personality.
 
@@ -44,8 +40,6 @@ Isabella estimates that exploring the art directions and creating the animation 
 
 “Being able to do it in a single afternoon with Codex is still mind-blowing to me. I can’t believe it actually worked, and it’s still to this day my favorite project ever.”
 
-## Delighting customers around the world
-
 Isabella’s rabbit animation also had to work in GitHub, where developers see CodeRabbit’s reviews. It shipped as a GIF within GitHub Markdown, whose limits on colors, text styles, and dropdowns shaped the broader redesign.
 
 Isabella describes checking how the animation rendered, whether it played at different speeds, and how it looked on small screens. The team also paid attention to the surrounding text and styling so the loading experience reassured users.
@@ -53,8 +47,6 @@ Isabella describes checking how the animation rendered, whether it played at dif
 Isabella says the team uses CodeRabbit’s own review tools on every pull request, and she relies on its Autofix feature to help address issues as a PR moves toward merge. Codex helped her create and implement the animation, and CodeRabbit helped review the changes.
 
 After the rabbit animation reached users, she saw enthusiastic responses on social media, including comments from people in Japan. For Isabella, those reactions showed that the personality she wanted to bring to the CodeRabbit product had come through.
-
-## Owning ideas from start to finish with Codex
 
 Now when a design needs an adjustment after it reaches the codebase, Isabella can make the edit herself instead of asking an engineer to move an element. CodeRabbit’s culture gives her room to pursue ideas, and Codex helps her launch them.
 

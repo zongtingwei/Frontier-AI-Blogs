@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:30.271Z",
+  "sitemap_lastmod": "2026-12-15T23:32:33.592Z",
   "title": "ServiceNow powers actionable enterprise AI with OpenAI",
   "published_at": "2026-01-20",
-  "last_attempt_at": "2026-11-16T08:41:03+00:00",
+  "last_attempt_at": "2026-12-16T03:41:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d56d6dfe12d20a2067cf652baeb5b2a5a197585efa4fbdbbb4b5bd790b31bb66",
-  "word_count": 722,
+  "word_count": 856,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
-  "last_checked_at": "2026-11-16T08:41:06+00:00",
+  "last_checked_at": "2026-12-16T03:41:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

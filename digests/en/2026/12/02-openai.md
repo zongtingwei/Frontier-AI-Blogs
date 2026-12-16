@@ -22,7 +22,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;07 | [Helping teens learn, plan, and shape the future of AI](../../../../articles/openai/2026/661f64ddb5f472a2675e/original.md) | [↗](https://openai.com/index/teens-learn-and-plan) | — |
+| 2026&#8209;10&#8209;07 | [Helping Teens Learn, Plan, and Shape the Future of AI](../../../../articles/openai/2026/661f64ddb5f472a2675e/README.en.md) | [↗](https://openai.com/index/teens-learn-and-plan) | [Chinese](../../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) |
 
 </details>
 

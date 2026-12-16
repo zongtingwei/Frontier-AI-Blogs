@@ -1,17 +1,17 @@
-# Ollive AI Keeps Agents in Check with the Decisions API and Codex
+# Ollive AI keeps agents in check with the Decisions API and Codex
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-14
 
-Ollive AI builds an 'AI accountability insurance layer' for US healthcare and legal industries. Its Decisions API converts contract terms and regulatory requirements into rules and checks agent conversations line by line for overreach; in a healthcare demo, an agent read out a member ID without verifying the caller's identity. Developers can use Codex to locate the violating conversation turns, add identity-verification fixes, and run three simulated call tests before deployment. In one pilot, a system based on the Decisions API was 8% more accurate than the customer's internal evaluations and flagged potential regulatory violations.
+Ollive AI is building an insurance layer for AI accountability, using OpenAI's Decisions API to audit agent sessions line by line against industry rules, customer contract terms, and agent restrictions—for example, a healthcare customer-service demo where the agent read out a member ID without verifying the caller's identity. Developers can use Codex to locate violations, add identity checks, and validate the fix through three simulated calls. The team says an internal pilot showed the system scored 8% higher accuracy than customers' self-assessments, and Mohit Goyal says his coding work has shifted to Codex.
 
 ## Practical use
 
-Shows how to turn compliance requirements into rule-based, item-by-item checks, plus a workflow using Codex to trace violations and run simulated-call regression testing, offering a reference for designing AI agent compliance monitoring.
+Shows how to use the Decisions API for rule-by-rule auditing of agent sessions and how to use Codex to pinpoint violations, fix them, and run simulated regression tests; readers can also reference its approach of logging agent behavior via Langfuse and Braintrust.
 
 ## Evidence and limitations
 
-The accuracy comparison comes from a single-customer pilot, is company-reported, and lacks published evaluation details; the healthcare scenario is a demo, not real clinical or regulatory results; product capabilities reflect official reports as of the blog's publication.
+Accuracy and cost assessments are Ollive's own claims; the 8% accuracy improvement comes from a single-customer pilot comparison, and the healthcare scenario was a demo environment, with no wet-lab or clinical validation provided.
 
 [Source](https://openai.com/business/customer-stories/ollive-ai-decisions-api)

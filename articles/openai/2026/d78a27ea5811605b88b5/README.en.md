@@ -1,17 +1,17 @@
-# Our response to the Axios developer tool compromise
+# OpenAI's response to the Axios developer tool compromise
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-10
 
-OpenAI disclosed that on March 31, 2026, its macOS signing workflow downloaded and executed the malicious Axios 1.14.1; the workflow had access to code-signing certificates and notarization material. The company judged that certificates were likely not exfiltrated but treated them as compromised and rotated them, requiring users to update affected apps by May 8. The investigation found no evidence that user data, products, or released software were compromised, attributing the root cause to the workflow using a floating tag without a minimum publish-age setting for new packages.
+On March 31, 2026, the third-party developer library Axios was compromised in a software supply chain attack, and a GitHub Actions workflow OpenAI uses for macOS app signing downloaded and executed the malicious version (1.14.1). Analysis suggests the signing certificate was likely not stolen, but OpenAI treated it as compromised and rotated it; it confirmed no misuse of the signing material and found no evidence that products or user data were affected. macOS users are asked to update ChatGPT Desktop, Codex App, Codex CLI, and Atlas to versions signed with the new certificate by May 8, 2026.
 
 ## Practical use
 
-A concrete case of assessing signing-credential risk, certificate rotation, notarization verification, and client update arrangements in a software supply chain incident, useful for reviewing build and release pipelines.
+Helps macOS users decide whether to update OpenAI desktop apps, covering affected versions, the update deadline, the conclusion that passwords and API keys were unaffected, and how to avoid fake installers from email or third-party sites. For developers, the root cause was workflow misconfiguration (floating tags instead of pinned commit hashes, no minimumReleaseAge), a useful CI/CD security lesson.
 
 ## Evidence and limitations
 
-'No evidence found' and 'likely not stolen' are not absolute exclusion; conclusions rest on the investigation at the time, the scope covers the affected macOS apps, and the update deadline and versions are historical remediation requirements.
+This is OpenAI's official statement and self-assessment of the incident at the time; timelines, version numbers, and follow-up actions should be verified against the official page. The attack was a third-party-reported supply chain compromise, so the actual impact depends on official forensic analysis, and 'no evidence of impact' does not fully rule out risk.
 
 [Source](https://openai.com/index/axios-developer-tool-compromise)

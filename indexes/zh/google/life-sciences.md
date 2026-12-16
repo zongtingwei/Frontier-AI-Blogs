@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/life-sciences.md)
 
-共 322 篇中文摘要。
+共 324 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 63 |
+| [2026](#2026) | 65 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,13 +23,15 @@
 ## 2026
 
 <details>
-<summary>查看 63 篇博客</summary>
+<summary>查看 65 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 8 篇</summary>
+<summary><strong>2026-12</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;15 | [Gemini 4 在科研代理工作流中的案例与证据](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
+| 2026&#8209;12&#8209;15 | [REPLIQA 公布首批生命科学与量子 AI 研究项目](../../../articles/google/2026/902824ab64e6f77ce08d/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa) |
 | 2026&#8209;12&#8209;11 | [Google回顾健康与AI研究的十年公开证据](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) |
 | 2026&#8209;12&#8209;10 | [AlphaFold Kinome预测激酶信号网络](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.md) | [↗](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) |
 | 2026&#8209;12&#8209;10 | [16支团队用AI处理气候、农业与自然保护问题](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) |

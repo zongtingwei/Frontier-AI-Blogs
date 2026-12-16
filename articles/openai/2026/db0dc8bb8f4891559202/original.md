@@ -18,8 +18,6 @@ We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pr
 
 Learn more about Skydive in our livestream
 
-## How Skydive works
-
 To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.
 
 ![The ChatGPT sidebar showing the Skydive icon and its Open Skydive tooltip.](https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp)
@@ -46,25 +44,19 @@ For more details, visit the [Help Center(opens in a new window)](https://help.op
 
 You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.
 
-## A new era of computing
-
 Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is **17× faster** on our Default tier, or **26× faster** on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).
 
 To understand how well Skydive performs at getting real work done, we evaluated it on [OSWorld 2.1(opens in a new window)](https://osworld-v2.xlang.ai/), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.
 
 While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster**.** For context, the reported median human time is 1.6 hours per task.
 
-## How we built this
-
 To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.
 
 In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.
 
-![Previous models request a screenshot, receive it, act, then get a new screenshot. Skydive streams live video and audio continuously across three model actions.](https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp)
+![Previous models request a screenshot, receive it, act, then get a new screenshot. Skydive streams live video and audio continuously across three model actions.](https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp)
 
 These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.
-
-## A faster safety stack, built for Skydive
 
 Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.
 
@@ -74,17 +66,11 @@ Skydive is made to work alongside you. You can adjust the speed of its cursor or
 
 You can find more details in the Skydive appendix of the [GPT‑6.1 Terra system card(opens in a new window)](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive).
 
-## Limitations
-
 Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.
-
-## Availability
 
 We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally.
 
 To try Skydive, update your [ChatGPT desktop app(opens in a new window)](https://learn.chatgpt.com/docs/app) for Mac to the latest version.
-
-## Looking ahead
 
 For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use. Skydive makes it easier for anyone to navigate a computer and use any software. It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried, and giving you the agency to take control exactly when you want.
 

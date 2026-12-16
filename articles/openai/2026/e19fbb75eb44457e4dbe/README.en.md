@@ -4,14 +4,14 @@
 
 Published: 2026-07-09
 
-OpenAI's 2026 GPT-5.6 family includes flagship Sol, balanced Terra, and low-cost Luna, with new max and ultra reasoning settings (ultra runs four agents in parallel by default), plus Programmatic Tool Calling and a multi-agent beta in the Responses API. OpenAI reports Sol scoring 53.6 on Agents' Last Exam, 92.2% on BrowseComp, 62.6% on OSWorld 2.0, and 73.5% on ExploitBench, surpassing prior models with fewer tokens and lower estimated cost. API pricing is $5/$30 per million tokens for Sol, $2.50/$15 for Terra, and $1/$6 for Luna, alongside tiered safety measures and a Trusted Access mechanism for web access.
+OpenAI announced the GPT-5.6 family in 2026: flagship Sol, balanced Terra, and low-cost Luna, available in ChatGPT, Codex, and the API. Sol scored 53.6 on Agents' Last Exam and 73.5% on ExploitBench (vs. 47.9% for GPT-5.5), with official claims that it surpasses prior and competitor models using fewer tokens at lower estimated cost. New max and ultra settings (ultra coordinating four parallel agents by default), Programmatic Tool Calling and a multi-agent beta in the Responses API, benchmark tables, pricing (Sol: $5 input / $30 output per million tokens), and safety evaluations are included.
 
 ## Practical use
 
-Useful for model selection and cost planning: it lays out capability differences across tiers, benchmark scores (coding, cybersecurity, science, long context), pricing, and new API features in tabular form.
+Readers can compare the specific benchmark scores and costs of the GPT-5.6 tiers across coding, knowledge work, cybersecurity, and science, plus the ultra/max modes, tool-calling features, and availability per subscription plan for selection and migration planning.
 
 ## Evidence and limitations
 
-All figures are OpenAI self-reported benchmark results and estimated costs, not third-party reproduced; efficiency and cost comparisons rest on estimates, and safety evaluations are internal tests that do not guarantee real-world attack-defense performance.
+Scores and cost comparisons come from OpenAI's own reports or officially chosen benchmarks, with costs as simulated estimates that may differ in practice; cybersecurity evaluations ran under reduced safeguards. The post describes products and pricing as of 2026 and does not reflect later changes, including subsequent price cuts announced separately.
 
 [Source](https://openai.com/index/gpt-5-6)

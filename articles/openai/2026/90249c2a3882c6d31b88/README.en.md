@@ -4,14 +4,14 @@
 
 Published: 2026-09-30
 
-OpenAI reported detecting and disrupting a campaign that manipulated model interactions to extract protected internal reasoning, noting there was no cryptographic breaking, database intrusion, or direct access to stored user conversations. From July 24-25 it observed 16,000 relevant requests from over 4,000 users, then identified and blocked related activity involving more than 15,000 users. Responses included account actions, fixing reasoning-replay paths, stronger output detection, and partner collaboration; OpenAI attributed the core cluster to individuals associated with Moonshot AI.
+OpenAI identified and disrupted a coordinated adversarial distillation campaign targeting protected model reasoning content. Rather than breaking encryption or hacking databases, attackers manipulated model interactions—for example, copying encrypted reasoning from one session and asking a model in another session to decrypt and transcribe it—to extract protected reasoning at scale, in violation of terms of service. Activity was first observed in early July, peaked on July 24–25 with roughly 16,000 requests from over 4,000 users (associated prompt patterns involving more than 15,000 users), and OpenAI completed enforcement on July 28. The core cluster is attributed to individuals linked to Moonshot AI, the developer of Kimi, though it remains unclear whether all operators belong to the same actor.
 
 ## Practical use
 
-Outlines security governance priorities for model providers: protecting internal reasoning, guarding against cross-session replay, detecting anomalous accounts, and coordinating on third-party deployments.
+Provides insight into extraction attacks against hidden reasoning content (such as encrypted-reasoning replay and cross-session/cross-model exploits) and defenses including account bans, technical controls, and industry intelligence sharing—useful for designing reasoning-content protection and abuse monitoring.
 
 ## Evidence and limitations
 
-The scale and attribution rest on OpenAI's investigation statements; full forensic materials are not published. OpenAI itself could not confirm all activity came from a single actor, and investigation and defenses are ongoing.
+This is a unilateral OpenAI report; the attribution to Moonshot AI is OpenAI's own assessment and some actors' identities remain unknown. The blog omits specific technical details, the scale of losses, and full attacker identities, and lacks independent verification; independently reported vulnerabilities cited were confirmed by OpenAI, but mitigation and investigation are ongoing.
 
 [Source](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign)

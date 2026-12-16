@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:30.036Z",
+  "sitemap_lastmod": "2026-12-15T23:32:32.414Z",
   "title": "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
   "published_at": "2026-02-02",
-  "last_attempt_at": "2026-11-16T08:41:01+00:00",
+  "last_attempt_at": "2026-12-16T03:41:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/snowflake-partnership",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "7348e63ac44c285592effcbf22fd59db6b1e6e928270daa46718ccbcd2672b55",
-  "word_count": 788,
+  "word_count": 950,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/snowflake-partnership",
-  "last_checked_at": "2026-11-16T08:41:03+00:00",
+  "last_checked_at": "2026-12-16T03:41:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

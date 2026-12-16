@@ -42,7 +42,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](../../../../articles/openai/2026/d2b5b29b4c8155256199/original.md) | [↗](https://openai.com/index/eu-text-provenance) | — |
+| 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](../../../../articles/openai/2026/d2b5b29b4c8155256199/README.en.md) | [↗](https://openai.com/index/eu-text-provenance) | [Chinese](../../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) |
 
 </details>
 

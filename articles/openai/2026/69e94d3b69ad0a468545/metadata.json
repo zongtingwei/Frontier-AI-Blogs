@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Building a retro handheld game with Codex and ModRetro Chromatic",
-  "last_attempt_at": "2026-11-16T02:54:32+00:00",
+  "last_attempt_at": "2026-12-16T03:40:53+00:00",
   "published_at": "2026-11-09",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "fad36f884b37f71fb41ffef3ed7a9a886403f29c1c75516f6b0fabb10d0e0ce8",
-  "word_count": 1155,
+  "word_count": 1328,
   "tags": [
     "llm",
     "productivity"
@@ -33,10 +33,10 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic",
-  "last_checked_at": "2026-11-16T02:54:33+00:00",
+  "last_checked_at": "2026-12-16T03:40:54+00:00",
   "last_error": null,
-  "etag": "W/\"e679750165764b070c0c7fd73e2830b0\"",
-  "http_last_modified": "Sun, 15 Nov 2026 22:33:50 GMT",
+  "etag": "W/\"230fcf53dfdd384db1ee2ae642d37113\"",
+  "http_last_modified": "Wed, 16 Dec 2026 02:03:14 GMT",
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
   "path": "articles/openai/2026/69e94d3b69ad0a468545",

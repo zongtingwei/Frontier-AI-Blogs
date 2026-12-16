@@ -1,0 +1,47 @@
+{
+  "id": "a1bd67d3452098ef5127",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:42+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "title": "A more helpful creative agent in Google Flow",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+  "description": "Create 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Anika Ahluwalia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aee2d0879ce7a0a5664754a0cfbc0a58272c1023830b13fa81471f0384939133",
+  "word_count": 375,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+  "last_checked_at": "2026-12-16T03:40:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:23+00:00",
+  "content_updated_at": "2026-12-16T03:40:23+00:00",
+  "path": "articles/google/2026/a1bd67d3452098ef5127",
+  "classification_input_hash": "7aef4ce6e540a97a0b6f1a396d86817a2f6a6c171c1d695ec5cd946676666870"
+}

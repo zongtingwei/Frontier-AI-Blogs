@@ -12,9 +12,9 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;10 | [OpenAI为人权捍卫者介绍AI用途与安全资源](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) |
+| 2026&#8209;12&#8209;10 | [OpenAI面向人权捍卫者介绍AI用途与安全资源](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) |
 | 2026&#8209;12&#8209;10 | [OpenAI 宣布最多 1 亿美元贷款支持旧金山住房建设](../../../articles/openai/2026/41662e5aecd5b067d63c/README.md) | [↗](https://openai.com/index/investing-in-san-francisco-housing) |
-| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构并发布 CryoAnalysisBench](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
+| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重构分子结构：CryoAnalysisBench 冷冻电镜基准介绍](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
 
 </details>
 

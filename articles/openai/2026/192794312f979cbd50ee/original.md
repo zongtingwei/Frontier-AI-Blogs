@@ -16,11 +16,7 @@ API customers including Harvey and Legora will be able to build on Astra for Law
 
 We are also expanding our work on privacy and governance to give law firms specific controls for confidential client work. Firms can also customize Astra for Law using our 26 new ecosystem plugins that connect ChatGPT to the specialist tools firms already use, like Relativity and Clio.
 
-## Frontier intelligence for law
-
 Astra for Law combines GPT‑6 Astra with a powerful legal search index and instructions for legal analysis and writing. Together, they amplify Astra’s capabilities across the legal practice, while giving firms and legal technology companies the freedom to build their own applications and workflows.
-
-### Legal research: from facts to a supported answer
 
 Our new legal search index is one of the tools Astra for Law can use. Legal research often begins with finding the exact right authority, locating the relevant passages, and understanding how relevant and binding they are to the situation at hand. The index helps Astra for Law do that work, and complements the licensed content and specialist products firms rely on from providers such as Thomson Reuters.
 
@@ -36,8 +32,6 @@ The result is a stronger research foundation for advising on a deal, assessing a
 
 Astra for Law and GPT‑6 Astra’s performance on the Vals AI Legal Research Bench validation set, across reasoning effort settings.
 
-### Improving performance on end-to-end legal workflows
-
 Legal research is only the first step. Custom instructions for legal analysis and writing guide Astra for Law in applying that research to the client’s facts, developing arguments or deal terms, and identifying weaknesses and uncertainty. That can mean distinguishing a court’s holding from its other observations, addressing cases that weaken an argument, or explaining how a contract exception shifts risk between the parties.
 
 For example, when prompted to identify good law with similar fact patterns, Astra for Law could both pinpoint relevant precedent and match fact patterns better than other frontier models:
@@ -50,13 +44,9 @@ Astra for Law will be initially offered to selected law firms through Trusted Ac
 
 “In our early testing, Astra for Law showed strength across key aspects of legal research: grounding answers in on-point authorities, citing with precision, and offering practical, advisory guidance.”
 
-## Legal-grade trust and controls
-
 Law firms need to protect client confidences and control how AI is used in their practice. We’ve created a special Trusted Access Program for eligible law firms to give lawyers and people working under their supervision access to Astra for Law for professional legal work. For eligible firms, the offering includes Zero Data Retention (ZDR) on our API, and usage of ChatGPT Enterprise is excluded from human review by default.
 
 We are also working with **Latham & Watkins**, a leader in AI governance, to design for information permissions, ethical walls, client instructions, and firm oversight.
-
-## Build ChatGPT around your firm’s expertise
 
 With frontier intelligence and the right controls, firms can turn their own precedents, methods, and judgment into AI tools and workflows built to their standards.
 
@@ -68,15 +58,11 @@ Working with selected firms, our forward-deployed engineers have been adapting C
 
 Firms can build with their own teams and partner products, with permitted sources and review processes defined for the work.
 
-## Frontier intelligence, connected to the most trusted tools in legal
-
 We’re proud to work with the specialist companies who are advancing legal AI. Today, we’re launching [<u>26 partner-built plugins</u>](https://openai.com/business/plugins/?tab=plugins-legal) that help firms go deeper with the tools and knowledge they already use. These plugins cover the practice and business of law. With iManage, a lawyer can draft a negotiation brief in ChatGPT and save it to the matter file; Intapp can surface activities that may need a time entry for review; DeepJudge can bring prior deals into a comparison. Thomson Reuters is bringing HighQ matter context into ChatGPT and previewing a forthcoming CoCounsel Legal connector.
 
 The launch includes 9 community plugins from lawyers and legal engineers at LegalQuants, LECG, and Skills.law, with 47 custom skills that practitioners can adapt, extend, or draw inspiration from to do their work in ChatGPT. Community plugins give the people closest to the work a way to keep setting the standard for what these skills can do. We’re also making ChatGPT for Word generally available today, so lawyers can proofread, get suggested edits, and flag formatting issues in the tool they already rely on for drafting.
 
 Our approach is open and composable: firms can use specialist products, bring their own tools and knowledge, and adapt community-built skills to their practice. Partners can keep developing their own applications and workflows, while firms choose how those capabilities fit together. Building on OpenAI should mean getting more from the ecosystem, not replacing it.
-
-## Build with us
 
 OpenAI is investing in law for the long term. We’ll keep advancing Astra for Law’s model, settings, tools, and instructions together, guided by rigorous evaluations and feedback from lawyers and legal technology partners. We’ll also keep improving ChatGPT so firms can build around their expertise and connect the tools they use.
 

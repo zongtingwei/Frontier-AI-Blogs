@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/llm.md)
 
-**1,002 blog posts** · English summaries and archived originals
+**1,004 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 481 |
+| [2026](#2026) | 483 |
 | [2025](#2025) | 144 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,13 +19,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 481 blog posts</summary>
+<summary>View 483 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 33)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 35)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [Disrupting the use of Claude in a deceptive recruitment operation for Russia&#x27;s war in Ukraine](../../../articles/anthropic/2026/8613b98d30c20058ed6a/README.en.md) | [↗](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | [Chinese](../../../articles/anthropic/2026/8613b98d30c20058ed6a/README.md) |
+| 2026&#8209;12&#8209;15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.en.md) | [↗](https://www.anthropic.com/institute/scaling-agents) | [Chinese](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) |
 | 2026&#8209;12&#8209;14 | [Introducing a model router for Claude Enterprise](../../../articles/anthropic/2026/e9c6b6d4486520e1df40/README.en.md) | [↗](https://claude.com/resources/articles/auto-model-router) | [Chinese](../../../articles/anthropic/2026/e9c6b6d4486520e1df40/README.md) |
 | 2026&#8209;12&#8209;14 | [Claude Enterprise Model Router Beta](../../../articles/anthropic/2026/27f90290421d1703d58b/README.en.md) | [↗](https://claude.com/changelog/auto-model-router-beta) | [Chinese](../../../articles/anthropic/2026/27f90290421d1703d58b/README.md) |
 | 2026&#8209;12&#8209;14 | [Don&#x27;t let infrastructure slow down your agent build](../../../articles/anthropic/2026/253cb125cc36537cdb94/README.en.md) | [↗](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build) | [Chinese](../../../articles/anthropic/2026/253cb125cc36537cdb94/README.md) |
@@ -49,16 +51,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;07 | [How Anthropic&#x27;s engineers turn ideas into AI agents: a five-phase, 13-step methodology](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) | [Chinese](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) |
 | 2026&#8209;12&#8209;07 | [Can Coding Agents Accelerate Social Science? A Randomized Controlled Trial](../../../articles/anthropic/2026/a394222af432e9a5baec/README.en.md) | [↗](https://www.anthropic.com/research/social-science-rct) | [Chinese](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) |
 | 2026&#8209;12&#8209;05 | [Anthropic and OpenAI joint statement: Cryptographic weaknesses and post-quantum migration plans](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md) | [↗](https://www.anthropic.com/news/joint-statement-cryptography) | [Chinese](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md) |
-| 2026&#8209;12&#8209;04 | [Combining capability and safety metrics to pace frontier AI development](../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
-| 2026&#8209;12&#8209;04 | [Computer use in Claude Code entered beta on Team and Enterprise](../../../articles/anthropic/2026/75406caf792c0c632f21/README.en.md) | [↗](https://claude.com/changelog/computer-use-in-claude-code-team-enterprise) | [Chinese](../../../articles/anthropic/2026/75406caf792c0c632f21/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–33 / 33)</strong> · 8 blog posts</summary>
+<summary><strong>2026-12 (26–35 / 35)</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Combining capability and safety metrics to pace frontier AI development](../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
+| 2026&#8209;12&#8209;04 | [Computer use in Claude Code entered beta on Team and Enterprise](../../../articles/anthropic/2026/75406caf792c0c632f21/README.en.md) | [↗](https://claude.com/changelog/computer-use-in-claude-code-team-enterprise) | [Chinese](../../../articles/anthropic/2026/75406caf792c0c632f21/README.md) |
 | 2026&#8209;12&#8209;04 | [Inference hooks can now check uploaded files](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md) | [↗](https://claude.com/changelog/inference-hooks-check-uploaded-files) | [Chinese](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md) |
 | 2026&#8209;12&#8209;03 | [Add Remote MCP Connectors from the Terminal](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.en.md) | [↗](https://claude.com/changelog/add-connectors-from-your-terminal) | [Chinese](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.md) |
 | 2026&#8209;12&#8209;03 | [Looking back on the 2026 midterms](../../../articles/anthropic/2026/e54294d7c674b628d992/README.en.md) | [↗](https://www.anthropic.com/research/2026-midterms) | [Chinese](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) |
@@ -124,8 +126,8 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;10 | [Your apps can now open in Claude, and Claude can work in them](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.en.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) |
 | 2026&#8209;11&#8209;10 | [Interactive Connectors Can Open Full Tools in Claude](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.en.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) |
 | 2026&#8209;11&#8209;09 | [Claude Fable 5.2 and Claude Mythos 5.2 Release Notes](../../../articles/anthropic/2026/d88172f68122de3449fa/README.en.md) | [↗](https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2) | [Chinese](../../../articles/anthropic/2026/d88172f68122de3449fa/README.md) |
-| 2026&#8209;11&#8209;09 | [Choosing Claude models: Combining Fable, Opus, Sonnet, and Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.en.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) | [Chinese](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) |
-| 2026&#8209;11&#8209;09 | [Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
+| 2026&#8209;11&#8209;09 | [Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.en.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) | [Chinese](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) |
+| 2026&#8209;11&#8209;09 | [Safely scaling multi-agent teams with Claude Fable 5.2](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
 | 2026&#8209;11&#8209;09 | [Fast mode is now available for Claude Fable 5.2](../../../articles/anthropic/2026/2418ad9753f74fb88b46/README.en.md) | [↗](https://claude.com/changelog/fast-mode-fable-5-2) | [Chinese](../../../articles/anthropic/2026/2418ad9753f74fb88b46/README.md) |
 | 2026&#8209;11&#8209;09 | [Testing Claude on real-world electronics design](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) | [Chinese](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) |
 | 2026&#8209;11&#8209;06 | [The Components of Agent Memory: Memory Notes, Wikis, and a Dreaming Mechanism](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) | [Chinese](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) |

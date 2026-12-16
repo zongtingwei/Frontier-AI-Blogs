@@ -4,14 +4,14 @@
 
 Published: 2026-07-27
 
-OpenAI's economic research team analyzed over 800,000 work-related messages from US ChatGPT users and introduced the concept of "task crossover": 16.8% of work-related messages and 43.5% of occupation-specific messages involved tasks outside the user's own job. Excluding generic tasks, crossover rates were highest in customer service (77%), design (75%), and HR (69%); financial calculations and technical troubleshooting were the most common crossover tasks across all seven other occupational groups. Crossover was higher in smaller organizations (18.9% vs 16.3%), and the report distinguishes input-side (e.g., design) from output-side (e.g., engineering, marketing) crossover directions.
+OpenAI's economics research team, in the first report of its Work at the Frontier series, analyzed over 800,000 work-related messages from US ChatGPT users and introduced the concept of 'task crossover': 43.5% of occupation-specific messages involved tasks outside the user's own occupation. Customer service (77%), designers (75%), and HR (69%) had the highest shares of out-of-occupation tasks, while marketing and engineering tasks flowed across occupations most broadly. Users in small workspaces (2–5 seats) had an 18.9% external-task share, higher than 16.3% in workspaces with 100+ seats.
 
 ## Practical use
 
-Shows how AI usage data can serve as an early signal of changing occupational structures, useful for job redesign, policy research, and analyzing the shift of task division from hand-offs to handling nearby.
+Shows how AI usage data can foreshadow occupational task reorganization, such as designers borrowing many external tasks (35.2%) while design work rarely flows out (1.7%), and how company size shapes AI use patterns—useful for studying labor market change or shaping enterprise AI strategy.
 
 ## Evidence and limitations
 
-Data comes from ChatGPT messages and reflects usage behavior, not actual work output or job changes; the analysis uses a US-only sample with occupations inferred from messages, introducing classification error; findings are correlational observations, not causal claims.
+Data come only from US ChatGPT user messages and reflect usage behavior, not formal job changes, with task classification depending on the researchers' occupational matching method. The small-business effect shows no monotonic pattern among high-frequency users, and the blog acknowledges traditional labor statistics will take longer to validate these early signals.
 
 [Source](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work)

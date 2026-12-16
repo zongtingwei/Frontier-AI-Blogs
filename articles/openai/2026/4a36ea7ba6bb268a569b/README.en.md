@@ -4,14 +4,14 @@
 
 Published: 2026-09-08
 
-OpenAI is expanding journalism education and newsroom support, offering more than 400 ChatGPT Edu subscriptions to interested graduate students and faculty at the City University of New York's Newmark journalism school and Northwestern's Medill school. The program combines tools, training, and hands-on practice, exploring public records analysis, archive retrieval, and new narrative forms while stressing verification, ethics, and human judgment. The article also reviews existing collaborations with news organizations that support local and nonprofit media through engineering talent, API credits, and shared experience.
+OpenAI announces that in the 2026–2027 academic year it will partner with the Tow-Knight Center at CUNY Newmark J-School and the Knight Lab at Northwestern's Medill to provide ChatGPT Edu subscriptions to over 400 interested graduate students and faculty, helping them learn AI use in practice. The post also covers existing collaborations with the American Journalism Project, Lenfest Institute, WAN-IFRA, and INMA, covering nonprofit newsrooms, local news organizations, and training plus API credits for more than 165 newsrooms worldwide.
 
 ## Practical use
 
-Serves as a reference for journalism schools and newsrooms planning AI training, combining tool adoption with responsibility processes, data analysis exercises, and cross-institutional experience sharing.
+Useful for mapping the ecosystem of OpenAI's journalism-focused programs, including partner organizations and support types such as subscriptions, API credits, and training.
 
 ## Evidence and limitations
 
-The piece mainly describes resource commitments, partnership scope, and intended uses, without controlled evidence on news accuracy, educational outcomes, or media revenue improvement. The subscription support also does not cover all journalism schools.
+This is a one-sided OpenAI announcement with no independent evaluation of outcomes; subscriptions target 'interested' students and faculty with no data on actual usage, and some details are partner-reported.
 
 [Source](https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms)

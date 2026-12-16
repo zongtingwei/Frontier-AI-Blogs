@@ -12,13 +12,13 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;14 | [Skydive：ChatGPT 桌面端实时电脑操作界面介绍](../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) | [↗](https://openai.com/index/meet-skydive) |
-| 2026&#8209;12&#8209;14 | [Ollive AI 用 Decisions API 和 Codex 监控 AI 代理合规](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) |
-| 2026&#8209;12&#8209;14 | [MIXI 用 Codex 做游戏测试与机器人原型开发](../../../articles/openai/2026/be7dd943d58146611d41/README.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) |
+| 2026&#8209;12&#8209;14 | [Skydive：ChatGPT macOS 桌面端实时电脑操作界面](../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) | [↗](https://openai.com/index/meet-skydive) |
+| 2026&#8209;12&#8209;14 | [Ollive AI 用 Decisions API 与 Codex 监控 AI 代理合规](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) |
+| 2026&#8209;12&#8209;14 | [MIXI 多团队使用 Codex 的官方客户案例](../../../articles/openai/2026/be7dd943d58146611d41/README.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) |
 | 2026&#8209;12&#8209;14 | [OpenAI 与 NORAD 合作在 ChatGPT 推出圣诞节日活动体验](../../../articles/openai/2026/974ad9b2839a5e5f6e74/README.md) | [↗](https://openai.com/index/norad-tracks-santa-2026) |
-| 2026&#8209;12&#8209;14 | [CodeRabbit 设计师用 Codex 将设计直接上线](../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) |
-| 2026&#8209;12&#8209;14 | [Is insurance the answer：用保险机制治理前沿AI内部部署风险](../../../articles/openai/2026/07658956d3a447949aaa/README.md) | [↗](https://openai.com/index/is-insurance-the-answer) |
-| 2026&#8209;12&#8209;14 | [OpenAI：在超级智能时代保持人类理解力的立场文章](../../../articles/openai/2026/062ab09e0119b326dbd6/README.md) | [↗](https://openai.com/index/preserving-human-understanding) |
+| 2026&#8209;12&#8209;14 | [CodeRabbit 设计师用 Codex 将设计直接送入生产环境](../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) |
+| 2026&#8209;12&#8209;14 | [保险能否成为前沿AI治理的中间路线](../../../articles/openai/2026/07658956d3a447949aaa/README.md) | [↗](https://openai.com/index/is-insurance-the-answer) |
+| 2026&#8209;12&#8209;14 | [OpenAI提出在超智能时代保留人类理解能力的研究方向](../../../articles/openai/2026/062ab09e0119b326dbd6/README.md) | [↗](https://openai.com/index/preserving-human-understanding) |
 | 2026&#8209;12&#8209;13 | [用 GPT-6.3 Astra 从零构建浏览器照片级真实感游戏 Afterlight](../../../articles/openai/2026/b7baee2645b4c7251106/README.md) | [↗](https://developers.openai.com/blog/building-afterlight-with-astra) |
 
 </details>
@@ -33,16 +33,16 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;11 | [Mozilla 用 GPT-6 Cyber 三周发现 146 个 Firefox 漏洞](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
-| 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：音视频理解、持久模式与工程能力](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
-| 2026&#8209;12&#8209;10 | [OpenAI为人权捍卫者介绍AI用途与安全资源](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) |
-| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构并发布 CryoAnalysisBench](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
-| 2026&#8209;12&#8209;09 | [OpenAI官方报告：AI查询的水与电力消耗估算](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
-| 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作在 ChatGPT 中引入更早的暴力风险干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
-| 2026&#8209;12&#8209;09 | [Mazda 与 OpenAI 用 Astra 探索汽车气动与碰撞安全设计优化](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
-| 2026&#8209;12&#8209;08 | [OpenAI 用 Codex 协调响应严重漏洞](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) |
+| 2026&#8209;12&#8209;11 | [Mozilla 使用 GPT-6 Cyber 三周发现 146 个 Firefox 漏洞的客户案例](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
+| 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：多模态理解、编程与专业工作能力提升](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
+| 2026&#8209;12&#8209;10 | [OpenAI面向人权捍卫者介绍AI用途与安全资源](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) |
+| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重构分子结构：CryoAnalysisBench 冷冻电镜基准介绍](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
+| 2026&#8209;12&#8209;09 | [OpenAI 报告：ChatGPT 与 Codex 单次查询的用水与用电估算](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
+| 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 暴力风险早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
+| 2026&#8209;12&#8209;09 | [Mazda 与 OpenAI 用 Astra 探索 AI 汽车工程设计](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
+| 2026&#8209;12&#8209;08 | [OpenAI 博客介绍用 Codex 协调应对严重软件漏洞](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) |
 | 2026&#8209;12&#8209;08 | [Perplexity 客户案例：用 Codex 和 Daybreak 构建与保障 AI 搜索](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
-| 2026&#8209;12&#8209;02 | [ChatGPT Dots 全球扩展：主动式个人助理面向更多用户开放](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
+| 2026&#8209;12&#8209;02 | [ChatGPT Dots 全面上线：主动式个人助手扩展至全球更多计划](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 
 </details>
 
@@ -51,9 +51,9 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;17 | [Astra for Law 更新：法律智能基准测试领先表现](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
-| 2026&#8209;11&#8209;16 | [OpenAI 扩大 ChatGPT for Academic Researchers 计划：向20万研究者免费提供](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
-| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare：计算机使用代理、医疗模型配置与插件生态更新](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;17 | [Astra for Law 更新：在法律基准上取得领先成绩](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Academic Researchers 计划扩展至20万科研人员](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新功能：计算机使用代理、临床搜索与医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 
 </details>
 
@@ -62,7 +62,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;09&#8209;29 | [OpenAI 介绍 dots：常驻云端智能体](../../../articles/openai/2026/dec620cb7225d2434a9b/README.md) | [↗](https://openai.com/index/introducing-dots) |
+| 2026&#8209;09&#8209;29 | [OpenAI 介绍 Dots：由 GPT-6 Astra 驱动的常驻智能代理](../../../articles/openai/2026/dec620cb7225d2434a9b/README.md) | [↗](https://openai.com/index/introducing-dots) |
 | 2026&#8209;09&#8209;02 | [ATV Big Air Tour 用 ChatGPT Work 将三天工作压缩为三小时](../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.md) | [↗](https://openai.com/index/atv-big-air-tour) |
 
 </details>
@@ -72,7 +72,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;10 | [维珍航空用 ChatGPT Work 优化客户旅程分析](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) |
+| 2026&#8209;08&#8209;10 | [Virgin Atlantic 用 ChatGPT Work 优化客户旅程分析](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) |
 
 </details>
 
@@ -83,7 +83,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;14 | [数据科学团队如何用 ChatGPT 生成分析初稿](../../../articles/openai/2026/a8fe7ab45085b1b3f26a/README.md) | [↗](https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex) |
 | 2026&#8209;07&#8209;14 | [销售团队使用 ChatGPT 的工作流程介绍页](../../../articles/openai/2026/1018915a22e8f7b1692c/README.md) | [↗](https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex) |
-| 2026&#8209;07&#8209;09 | [ChatGPT Work 发布：跨应用执行任务的智能体功能](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
+| 2026&#8209;07&#8209;09 | [ChatGPT Work 发布：跨应用执行任务的智能体功能介绍](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
 
 </details>
 

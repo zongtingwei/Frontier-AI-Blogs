@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T00:44:52.292Z",
+  "sitemap_lastmod": "2026-12-16T02:01:37.213Z",
   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "last_attempt_at": "2026-12-16T03:40:26+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
   "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "579be8a7d73a0374802ab489d755861fb7238a9eab43a0afd7d52343d105e372",
-  "word_count": 644,
+  "content_hash": "ac785da2bdb2138cb194ed28140f90d420a7960731059496d5778c20c2f8f955",
+  "word_count": 620,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-  "last_checked_at": "2026-12-15T06:04:52+00:00",
+  "last_checked_at": "2026-12-16T03:40:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,12 +45,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Ollive employs its formally verified CARE spec using OpenAI's Decisions API to check what happened in a session against those requirements.",
+    "llm": "Ollive employs its formally verified CARE spec using OpenAI's Decisions API to check what happened in a session against those requirements",
     "productivity": "The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
-  "content_updated_at": "2026-12-15T06:04:52+00:00",
+  "content_updated_at": "2026-12-16T03:40:27+00:00",
   "path": "articles/openai/2026/cf43bdf1328935a67eb6",
-  "classification_input_hash": "c177823e18432bd12a9610707b0d6cfff0901f56cfcb1df88a70453daec7a13f"
+  "classification_input_hash": "813dca20a3f3670810e1130c20a3fba4dc0662cf10497961c215219b796c7954"
 }

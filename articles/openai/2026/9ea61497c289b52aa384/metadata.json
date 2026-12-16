@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:43.941Z",
+  "sitemap_lastmod": "2026-12-15T23:32:31.244Z",
   "title": "Introducing Frontier Alliances",
   "published_at": "2026-02-23",
-  "last_attempt_at": "2026-11-16T08:40:56+00:00",
+  "last_attempt_at": "2026-12-16T03:41:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/frontier-alliance-partners",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "489c1e5e640e936d3dc6994af15571e92b7c076432672500470058aff058b084",
-  "word_count": 877,
+  "word_count": 1007,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-alliance-partners",
-  "last_checked_at": "2026-11-16T08:40:58+00:00",
+  "last_checked_at": "2026-12-16T03:41:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

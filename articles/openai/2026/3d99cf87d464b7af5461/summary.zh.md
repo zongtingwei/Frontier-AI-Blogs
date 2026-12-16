@@ -1,28 +1,28 @@
 ---
 article_id: 3d99cf87d464b7af5461
-source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
-generated_at: '2026-11-21T03:16:39+00:00'
+source_content_hash: f5b8feaa7783af6202470de04a8bd12b10b2b681982e5507af4855847fd38c62
+generated_at: '2026-12-16T03:46:12+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 1f43da2b6a4e3bae0412
-source_anchor: 80.6% of sampled individual users made at least one Codex request estimated
-  to exceed 30 minutes of human work
+batch_id: f5b8feaa7783af620247
+source_anchor: Through August 2025, the average OpenAI worker spent less than 10%
+  of their tokens on Codex
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-21T03:16:39+00:00'
-  source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
+  checked_at: '2026-12-16T03:46:12+00:00'
+  source_content_hash: f5b8feaa7783af6202470de04a8bd12b10b2b681982e5507af4855847fd38c62
   reading_scope: full_text
 ---
 
-# OpenAI 经济研究：Codex 代理式 AI 如何改变工作方式
+# OpenAI 经济研究博客介绍：Codex 如何转变知识工作方式
 
-OpenAI 发布经济研究工作论文《The Shift to Agentic AI: Evidence from Codex》，基于内部及用户数据总结 Codex 过去一年的使用趋势：用户转向超过30分钟至8小时人力时长的长任务，OpenAI 内部各部门（含法务、招聘等非技术部门）自2026年4月前后将 Codex 作为主要 AI 工具，非开发者用户自2025年8月起增长137至189倍，且超四分之一业务职能工作涉及编码或工程。
+OpenAI 经济研究博客介绍了新工作论文《The Shift to Agentic AI: Evidence from Codex》，衡量 Codex 在前沿的经济潜力。博客报告了四个趋势：用户使用 Codex 处理更长时间任务（2026 年 5 月，80.6% 的抽样个人用户发起过相当于 30 分钟以上人力工作的请求，70.2% 超过一小时，25.6% 超过八小时）；Codex 成为 OpenAI 所有部门的主要 AI 工具，平均员工超过 85% 的输出 token 来自 Codex；非开发者用户增长最快（个人用户增长 137 倍、组织用户增长 189 倍、OpenAI 内部增长 12 倍）；员工借 Codex 完成职位之外的技术任务，如自动化、数据转换和调试。
 
-**阅读价值：**帮助企业了解代理式 AI 在工作流中的实际采用路径与跨部门扩展模式，为工作流重设计、技能规划和劳动市场研究提供参考数据。
+**阅读价值：**帮助企业管理者、员工和政策研究者了解代理式 AI 工具在工作中的采用模式，如部门迁移时间线和用户任务时长分布，用于工作流重新设计或技能规划参考。
 
-**证据与限制：**数据主要来自 OpenAI 内部及 Codex 用户这一前沿样本，任务时长为估算值，企业自报使用数据不等于效率或产出提升证据，对更广泛劳动群体的适用性有限。
+**证据与限制：**数据主要来自 OpenAI 内部及其用户样本，属于前沿用户的企业自报观察，不能代表一般工作场所；任务时长为估算值；论文描述的是截至 2026 年 6 月的情况，结果为相关性观察，不构成因果结论。
 
 [原文](https://openai.com/index/how-agents-are-transforming-work)

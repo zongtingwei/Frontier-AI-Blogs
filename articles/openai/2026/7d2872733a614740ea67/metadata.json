@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "f522a2b4be841756a6a90e475a34bea61f0a03c590480f0bc6cea508f3320913",
   "word_count": 1032,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "previously used cross-occupation tasks increased from 13.1% of occupation-specific AI activity in April to 25.9% in July"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unlocking-new-ways-of-working",
   "last_checked_at": "2026-12-15T16:54:46+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2026-09-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "848dec13f8d663bf882ee49c60a638a790c792dce0446d601974f2297ecdf073"
 }

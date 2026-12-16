@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-OpenAI introduces computer-use agents that click, type, and operate across applications to help healthcare teams with repetitive workflows such as insurance prior authorization, referrals, and discharge coordination. The company reports GPT-6 Astra was rated clinically safe on 99% of 325 EHR inbox tasks and very useful in 93% of 646 evaluations; on Stanford's HealthAdminBench, GPT-6 Astra scored 94.3% and GPT-6 Luna scored 91.8% at a cost of 8.5 cents per task. The post also describes use cases at CVS Health, Abridge, Cigna Healthcare, and Ambience, along with safety controls.
+OpenAI's blog introduces a computer-use agent for healthcare that can click, type, and run multi-step workflows across EHRs, insurance portals, and other applications. Company-reported evaluations show GPT-6 Astra rated safe on 99% of 325 EHR inbox tasks and very/extremely helpful on 93% of 646 assessments, scoring 94.3% on Stanford's HealthAdminBench, while the cheaper GPT-6 Luna (98% lower cost) scored 91.8%. The blog also describes development and pilots with CVS Health, Abridge, Cigna Healthcare, and Ambience on prior authorization, referrals, and discharge planning.
 
 ## Practical use
 
-Offers concrete workflow examples, evaluation metrics, and deployment approaches for computer-use agents in healthcare settings, including HIPAA compliance, approval configurations, audit logging, and CVS Health's open-source Agent Kit.
+Readers can learn evaluation methods, cost data (e.g., 8.5 cents per task), and deployment approaches for computer-use agents in administrative and clinical workflows; developers can consult OpenAI's computer-use API guide and CVS's open-source Agent Kit, and organizations can review safety controls like HIPAA compliance, approval configurations, and audit logs.
 
 ## Evidence and limitations
 
-Evaluations were organized and self-reported by OpenAI, with clinical safety assessed on synthetic patient data and reviewer judgments rather than real clinical outcomes. Organization case studies are pilots or deployment descriptions with company-reported results, and the post is a product launch with some capabilities shown as demos.
+The evaluations are officially self-reported and use synthetic patient data in demos; HealthAdminBench is an independent benchmark, but clinical safety ratings rely on reviewer judgment. Partner case studies cover development, pilots, or specific production workflows, so results and availability vary by organization and cannot be taken as evidence of general clinical efficacy.
 
 [Source](https://openai.com/index/advancing-computer-use-for-healthcare-teams)

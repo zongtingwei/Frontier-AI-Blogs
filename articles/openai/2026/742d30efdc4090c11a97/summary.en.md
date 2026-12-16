@@ -1,30 +1,29 @@
 ---
 article_id: 742d30efdc4090c11a97
-source_content_hash: 598d1c628945c9f1b62b8702540d3489bbf8635ce6ffe343b098507e57c18cf5
-source_summary_hash: f5d7d8618b9c75327a12a31b1593ded51ceaee5b57a385aa446f59f1af352f22
-generated_at: '2026-11-13T10:42:57+00:00'
+source_content_hash: 1cf30812dfc863a507a954355f6da1044fbf210a90a7d6ae60046134a49c2150
+source_summary_hash: 9894de52d0e1809bb8bb2711cc99cf7532decd4b17d0172064dbd0fc9e8dfc1c
+generated_at: '2026-12-16T03:47:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: With Ultrafast, they can investigate multiple potential causes at once
-  and get answers without splitting their attention.
+source_anchor: investigations into security issues used to take an hour or two
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:58+00:00'
-  input_hash: 33396076e05bee1797530bf5c32188a2805068cbb9289026ae15e5f303cfdc9c
+  checked_at: '2026-12-16T03:48:11+00:00'
+  input_hash: c5a91d06c044c197c2c811408ef38d107116035736f6b66635c78ab75aed985f
 ---
 
 # How Ultrafast cut incident investigation from hours to minutes at OpenAI
 
-Drawing on interviews with OpenAI engineers, the article describes Codex's Ultrafast high-speed mode, which emphasizes investigating multiple potential causes in parallel, combining logs with Slack context, and reducing attention switching while waiting. One interviewee said that in a security investigation, work to aggregate and normalize data into decision-ready context went from one to two hours to ten to fifteen minutes. Other examples include code refactoring, daily transaction summaries, and browser form operations.
+OpenAI describes using Codex's high-speed Ultrafast mode for incident response: engineers run Codex to monitor and investigate multiple potential causes in parallel, drawing answers from logs, Slack, and other sources. Data center security architect AJ Trbojevic says security investigations that used to take one to two hours now take about 10 to 15 minutes, sometimes near real time, and Jeff Niu reports most query responses in under 30 seconds. The post also notes that Ultrafast makes engineers more willing to do large refactors, and that persistent Codex threads can be used for daily scheduling and message reminders.
 
 ## Practical use
 
-Gives incident response teams a workflow reference for multi-source investigation and rapid follow-up questions, and notes that response latency affects whether engineers are willing to delegate tasks.
+Offers concrete workflow examples of how OpenAI applies a low-latency AI agent to incident response, security investigations, and daily assistance, useful as a reference for designing low-latency AI collaboration processes.
 
 ## Evidence and limitations
 
-The evidence consists of internal examples and personal accounts, with no consistent measurement methodology, sample size, or controlled experiments disclosed. The investigation times cited do not equal incident recovery time and cannot be generalized to all teams.
+These are OpenAI's self-reported internal use cases and employees' personal impressions, with efficiency figures from the official blog and no third-party verification; the specific model, metric definitions, and applicable environments are not detailed.
 
 [Source](https://openai.com/index/openai-cut-incident-investigation)

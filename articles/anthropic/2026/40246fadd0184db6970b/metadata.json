@@ -1,0 +1,43 @@
+{
+  "id": "40246fadd0184db6970b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:27+00:00",
+  "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:23+00:00",
+  "title": "Voice conversations in Claude Code",
+  "published_at": "2026-12-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+  "description": "You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "813d797fb5c90b16959cc7d1cd2dba44cbe48c08727c5bff1ef7cbd49fc3988e",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+  "last_checked_at": "2026-12-16T03:40:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now have a voice conversation with Claude in Claude Code on web and desktop. Select **Talk to Claude** in a session to start."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:27+00:00",
+  "content_updated_at": "2026-12-16T03:40:27+00:00",
+  "path": "articles/anthropic/2026/40246fadd0184db6970b",
+  "classification_input_hash": "3193c12b29887464425aedff01f261a361acbf1fa5a19f03df5a5da6efdb3779"
+}

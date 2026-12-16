@@ -1,30 +1,29 @@
 ---
 article_id: 2c827cba158d2f26e6e9
-source_content_hash: ac85fb2c08757a0684f5083176be81d0980f270dd24f9af6dd2396986c3628e1
-source_summary_hash: 6badfd005b96db960fb408a2b58bcf53835735047c429b1d948efed33e6982d6
-generated_at: '2026-11-13T10:46:17+00:00'
+source_content_hash: 2222ce73b9f5fb6508c747994889b926967a4317ff30ad1d3c4f45472b777d92
+source_summary_hash: c2782b0556468008362297b027a196ce1fbf1ed4b10ef585cddb06a838eeda5f
+generated_at: '2026-12-16T03:47:12+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The fluid has a smooth force applied to it, and its energy remains
-  finite
+source_anchor: The solution is a vortex, a spinning swirl of fluid, that spirals inward
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: db7a819a277bf7dc7d250709bf7c04be9512ba41070e242dfbce2fb3b80dd6e9
+  checked_at: '2026-12-16T03:48:12+00:00'
+  input_hash: cc7db1f3cd4b8cc5f3d28cb88fae1fe2ace99213ac0aa4a8e39f2b47e61d57d3
 ---
 
 # On the Navier–Stokes Millennium Prize Problem
 
-OpenAI reports that an internal model-driven multi-agent system produced an analytical proof with a Lean formalization, claiming that a three-dimensional incompressible fluid initially at rest and smooth can form a singularity in finite time under a smooth external force while keeping finite energy. The result is said to correspond to formulations C and D of the official problem. The group that found the solution involved roughly 10,000 concurrent agents and took about 88 hours, followed by GPT-6 Astra completing formalization and verification in an additional 17 hours.
+The blog reports OpenAI's claim that its internal multi-agent system (about 10,000 concurrent agents, 2.7 million messages) produced, in roughly 88 hours, an analytic proof for the Navier–Stokes existence and smoothness problem, arguing that 3D incompressible fluid can develop a finite-time singularity from a smooth state at rest; the solution is a vortex, a spinning swirl of fluid that spirals inward with energy remaining finite. It says a smaller run (about 100 agents, ~50 hours) first solved the regularity problem for the unforced Euler equations. The proof was reportedly formalized and verified in Lean by GPT-6 Astra in about 17 hours; OpenAI states it will not seek the Millennium Prize and says its work is independent of Anthropic's concurrent work by Alpöge and Buckmaster on a forced Euler version.
 
 ## Practical use
 
-A case for studying large-scale multi-agent mathematical exploration, integration of staged results, and division of labor in formal verification, clarifying that the claimed result concerns the forced equations setting.
+Provides the official account of the proof idea (inward-spiraling stretched vortex solutions with bounded energy), the scale of the multi-agent solving pipeline, and the Lean verification approach—useful as a case study in AI-assisted mathematical research.
 
 ## Evidence and limitations
 
-The text is an official result announcement without the full proof, Lean code, or independent mathematical review, so the problem cannot be considered publicly verified as solved on this basis alone. The forced Navier–Stokes result must be distinguished from the unforced Euler result also described in the article.
+All results are self-reported by OpenAI; neither the proof nor the Lean formalization has been independently peer-reviewed. Claims about internal model capabilities come from official reports and cannot be used to infer the real performance of future public models.
 
 [Source](https://openai.com/index/navier-stokes-solution)

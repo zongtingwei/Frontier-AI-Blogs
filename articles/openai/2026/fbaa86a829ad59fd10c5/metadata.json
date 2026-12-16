@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "d06c82a5cd4d8764a71d73cc446279f09d5526d72b3c847d1747c5f798026809",
   "word_count": 4204,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We've developed an autonomous vulnerability discovery, exploitation, and patching pipeline. In one run with our cyber model, it validated and generated patches for 948 local privilege escalation vulnerabilities in Linux"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
   "last_checked_at": "2026-12-15T16:54:39+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2026-11-04",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d14184902491c1276371559fbb6f63192ee2f6e1ecbf85f3432969cd0788470b"
 }

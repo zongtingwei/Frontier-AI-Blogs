@@ -4,14 +4,14 @@
 
 Published: 2026-12-10
 
-Marking Human Rights Day, OpenAI described AI uses including remote document review, translation, finding patterns and leads, and organizing evidence. It cited Reclamo AI, developed by Justicia Lab and other teams to help immigrant workers understand wage theft and find legal assistance, and listed account security, data controls, Temporary Chat, nonprofit access, and the defensive cybersecurity project Daybreak. OpenAI also acknowledged that AI can be used for surveillance and harassment and said it gathered feedback through roundtables.
+On International Human Rights Day, OpenAI describes how AI can help human rights defenders review materials remotely, translate across languages, identify leads, and organize evidence. It cites Reclamo AI, developed with Justicia Lab, as an example for articulating wage-theft information and accessing legal assistance, and compiles resources on account security, temporary chats, data controls, and nonprofit access. It also introduces Daybreak for authorized defensive use only and plans thematic roundtables to gather feedback from practitioners and critics in different regions.
 
 ## Practical use
 
-The post gives resource-limited human rights organizations a guide to the safety, privacy, and appeals channels available at the time. It also offers concrete examples of using AI for wage-rights advocacy and evidence work.
+Offers public-interest organizations an initial map of where AI may fit into investigations, communication, and evidence organization. It also points to resources on data retention, account protection, issue appeals, and authorized network defense.
 
 ## Evidence and limitations
 
-This is an official OpenAI resource overview with company-reported cases and no independent effectiveness evaluation. Sensitive material still requires assessment of the limits of available protections; the dedicated feedback channel was under development at the time, and Daybreak was available only to approved users.
+This is OpenAI’s official overview and work plan, with no independent effectiveness evaluation. It cautions that safeguards have limits when handling sensitive materials, advanced defensive capabilities carry misuse risks and are available only to approved users, and a dedicated issue-feedback channel was still under development at the time.
 
 [Source](https://openai.com/index/honoring-human-rights-defenders)

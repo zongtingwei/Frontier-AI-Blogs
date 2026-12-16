@@ -28,8 +28,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;20 | [Can AI help scientists identify promising drug candidates?](https://openai.com/index/introducing-medchembench) | [↗](https://openai.com/index/introducing-medchembench) |
-| 2026&#8209;11&#8209;16 | [Science at the frontier](https://openai.com/index/science-at-the-frontier) | [↗](https://openai.com/index/science-at-the-frontier) |
+| 2026&#8209;11&#8209;20 | [MedChemBench：测试 AI 在药物化学推理上的基准介绍](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
+| 2026&#8209;11&#8209;16 | [Science at the Frontier：1819名科学家如何使用ChatGPT的官方报告](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) | [↗](https://openai.com/index/science-at-the-frontier) |
 
 </details>
 

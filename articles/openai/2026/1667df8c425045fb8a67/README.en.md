@@ -1,17 +1,17 @@
-# OpenAI report: AI is becoming a 'first hire' for small businesses
+# AI is becoming a first hire for small businesses
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-05-25
 
-An OpenAI analysis found that in March 2026 at least four million people in the United States used ChatGPT for entrepreneurship-related help, most running non-tech businesses such as consulting, retail/e-commerce, home services, beauty, and food service. Among active entrepreneurs, marketing copy accounted for 26% of usage, customer communication 11%, and legal compliance 10%; active entrepreneurs made up 78% of Plus subscribers and 81% of Pro subscribers who are entrepreneurs, versus 67% for Free users.
+An OpenAI report found that in March 2026 at least 4 million people in the US used ChatGPT to plan, start, run, or grow a business, mostly non-tech small businesses in consulting, retail e-commerce, home services, beauty, and food. Active entrepreneurs made up 71% of these users, with usage concentrated in marketing copy (26%), customer communication (11%), and legal compliance (10%); they were even more represented among paying users (78% of Plus, 81% of Pro). The report argues generative AI lowers the cost of business capabilities and may allow more small businesses to survive without immediately hiring staff.
 
 ## Practical use
 
-Shows how small business owners apply general-purpose AI to everyday tasks like quote revisions, website copy, product descriptions, and promotion planning, and how usage emphasis and paid-tier distribution differ by business stage.
+Shows how small businesses actually use ChatGPT for marketing, customer service, compliance, and other multi-role tasks, plus entrepreneur user distribution across subscription tiers and typical use cases.
 
 ## Evidence and limitations
 
-The data come from OpenAI's own platform usage analytics and reflect only ChatGPT users; the report describes usage behavior rather than business outcomes and does not show that AI improves business survival or profits.
+The findings are based on OpenAI's own ChatGPT usage data and reflect only that platform's users. Usage patterns and payment behavior do not prove business outcomes or causation, and the report does not verify any effect on startup success rates.
 
 [Source](https://openai.com/index/ai-first-hire-small-business)

@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-OpenAI is expanding its ChatGPT for Academic Researchers program to up to 200,000 researchers worldwide, opening 50,000 new spots; each grant covers free ChatGPT Plus for the recipient and up to two collaborators. A summer pilot with 20,000 researchers across 33 countries was accompanied by a survey in which participating researchers estimated similar work would take nearly twice as long without AI. The post also mentions related support, including a $5 million donation to the Simons Foundation's math program, ChatGPT Edu, and GPT-Rosalind, an academic offering for biological research.
+OpenAI is expanding its ChatGPT for Academic Researchers program with a goal of reaching 200,000 researchers worldwide; the new round offers 50,000 spots, each covering the applicant plus up to two collaborators with free ChatGPT Plus. Since the pilot launched in July, 20,000 researchers from 33 countries have joined. Per an Economic Research team survey of over 1,800 pilot participants, researchers estimated that without AI, work of the same quality would take nearly twice as long.
 
 ## Practical use
 
-Useful for understanding the grant program's application mechanics (first come, first served, eligibility requirements), its scale, the policy that data is not used for model training by default, and OpenAI's various product entry points for the research community.
+Explains how to apply for free research-use ChatGPT licenses, eligibility and selection rules (first-come-first-served replacing the lottery), and other official research channels such as ChatGPT Edu and the GPT-Rosalind academic program.
 
 ## Evidence and limitations
 
-The content is official OpenAI publication, i.e., product promotion and self-reported information. The "nearly half the time" finding comes from participants' self-estimates rather than objective measurement, and pilot examples are individual cases that do not constitute independent validation of research impact.
+The time-savings figures are self-reported by participants, not independently verified efficiency measurements. Data non-use for model training is only per official statements, and terms and availability may change as the program evolves.
 
 [Source](https://openai.com/index/expanding-chatgpt-for-academic-researchers)

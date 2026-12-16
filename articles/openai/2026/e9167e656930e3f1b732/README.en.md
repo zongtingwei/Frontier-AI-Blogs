@@ -4,14 +4,14 @@
 
 Published: 2026-07-08
 
-OpenAI audited the 731 public tasks in SWE-Bench Pro, automatically flagging 286 suspected problem tasks, then ran agent-assisted investigations and review of each flagged task by five engineers. The two review tracks respectively identified 200 and 249 tasks with issues undermining evaluation validity, including overly strict tests, missing requirements, insufficient coverage, and misleading prompts. Based on this, OpenAI estimates roughly 30% of tasks are problematic, retracts its earlier recommendation to use the benchmark, and calls for stronger task design and quality checks focused on model capabilities.
+OpenAI audited the public 731-task set of the coding benchmark SWE-Bench Pro, using an automated pipeline to flag 286 suspected-defective tasks and then having a Codex-based investigation agent review them, supplemented by human annotation from 5 senior engineers. The agent pipeline flagged 200 tasks (27.4%) as broken, while human annotation identified 249 (34.1%); OpenAI estimates about 30% of tasks are problematic. The main defect categories are overly strict tests, underspecified prompts, low-coverage tests, and misleading prompts, and OpenAI retracted its earlier recommendation to switch to SWE-Bench Pro.
 
 ## Practical use
 
-Provides a concrete audit process and problem taxonomy for coding benchmarks, helping distinguish genuine model failures from test misjudgments and cases where incomplete implementations still pass tests.
+Provides grounds for questioning model pass rates on SWE-Bench Pro and demonstrates a reusable agent-assisted audit workflow for checking benchmark data quality at scale, useful for benchmark designers for its problem taxonomy and methodology.
 
 ## Evidence and limitations
 
-The deep review focused on the automatically flagged subset, so other problems may have been missed, and human and agent judgments diverged. The ~30% figure is an estimate from this audit and should not be used directly to adjust all model scores.
+The audit covered the public 731-task set, with detailed checks focused on the subset flagged by the initial screening rather than a full item-by-item human review; it is a blog assessment of the dataset at that time. The agent and human annotations disagreed on category assignment (74% overlap), and conclusions cannot be extrapolated to other benchmarks or other points in time.
 
 [Source](https://openai.com/index/separating-signal-from-noise-coding-evaluations)

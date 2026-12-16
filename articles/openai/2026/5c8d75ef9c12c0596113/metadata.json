@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "ae73b2440d3704d1e286c68c4200133dc060ab95ed82c2f58711540c53c1ab4a",
   "word_count": 990,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "more than 1,000 first-year undergraduate students at Bocconi University worked on a real-world business case developing marketing recommendations for the university’s merchandise store"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
   "last_checked_at": "2026-12-15T16:54:50+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "page_published_at": "2026-08-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5cf2986e2fc953dac03e8184eace9a1a01fde7ca5f95132ea63be5c5e38b00a0"
 }

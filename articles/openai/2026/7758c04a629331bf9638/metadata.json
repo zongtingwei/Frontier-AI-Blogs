@@ -46,10 +46,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:42:49+00:00",
   "content_updated_at": "2026-12-15T16:54:26+00:00",
-  "path": "articles/openai/2026/7758c04a629331bf9638"
+  "path": "articles/openai/2026/7758c04a629331bf9638",
+  "classification_input_hash": "2c94c3ee06001b4c882068f84ec7e68a9350816229efa8fbccfbc05587abe013"
 }

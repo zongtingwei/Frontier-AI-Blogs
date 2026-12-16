@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:21.248Z",
+  "sitemap_lastmod": "2026-12-15T21:05:08.953Z",
   "title": "Helping caregivers use AI in everyday life",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-12-15T16:54:35+00:00",
+  "last_attempt_at": "2026-12-16T03:40:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
@@ -23,18 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "498e111e84391f12ab26dc8f432179007d3df68392fb8914092af018c224955c",
-  "word_count": 474,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "content_hash": "e6f9595a38e61f1d81f579bccb117d095702e3cf8e283faaa7688f66f87b36ce",
+  "word_count": 467,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "organize caregiver schedules and checklists",
+    "life-sciences": "caregiver support organizations, and people living with chronic or serious health conditions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-  "last_checked_at": "2026-12-15T16:54:38+00:00",
+  "last_checked_at": "2026-12-16T03:40:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
-  "content_updated_at": "2026-12-15T16:54:38+00:00",
+  "content_updated_at": "2026-12-16T03:40:56+00:00",
   "path": "articles/openai/2026/0f0020abcf733229d29f",
   "feed_published_at": "2026-11-10",
   "resource_links": [
@@ -46,5 +52,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d95fe6cf7aa97387d035ce97dbd4bae3138c19817d9ab5da72212a70589d0ad5"
 }

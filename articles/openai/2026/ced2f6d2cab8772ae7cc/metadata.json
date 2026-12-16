@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:36.481Z",
+  "sitemap_lastmod": "2026-12-15T23:32:26.203Z",
   "title": "OpenAI and Amazon announce strategic partnership",
   "published_at": "2026-02-27",
-  "last_attempt_at": "2026-11-16T08:40:54+00:00",
+  "last_attempt_at": "2026-12-16T03:41:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/amazon-partnership",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "007dbc018da5b275f71033783bd42e0b87bce9054623bab785357719f1b5e192",
-  "word_count": 595,
+  "word_count": 635,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/amazon-partnership",
-  "last_checked_at": "2026-11-16T08:40:56+00:00",
+  "last_checked_at": "2026-12-16T03:41:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

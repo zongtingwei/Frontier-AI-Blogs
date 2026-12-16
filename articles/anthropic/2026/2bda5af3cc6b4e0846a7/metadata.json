@@ -1,0 +1,43 @@
+{
+  "id": "2bda5af3cc6b4e0846a7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:27+00:00",
+  "url": "https://claude.com/changelog/desktop-turn-off-memory",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:23+00:00",
+  "title": "Memory controls for Claude Desktop on third-party (3P)",
+  "published_at": "2026-12-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-turn-off-memory",
+  "description": "If your organization sends Claude Desktop's inference through a provider it configures, admins can now turn off Claude's memory outside Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "aa53dfa5e124ea0af5af18c3bf7f3d02b72fdfb78f6d0ca35702f727140c2364",
+  "word_count": 70,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/desktop-turn-off-memory",
+  "last_checked_at": "2026-12-16T03:40:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now turn off Claude's memory outside Code by adding `mcp__memory` to `disabledBuiltinTools`."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:27+00:00",
+  "content_updated_at": "2026-12-16T03:40:27+00:00",
+  "path": "articles/anthropic/2026/2bda5af3cc6b4e0846a7",
+  "classification_input_hash": "0fc9be270a2c8c4423e1cffde5717191ae057df804cc49dc8be91f0ad57ba82c"
+}

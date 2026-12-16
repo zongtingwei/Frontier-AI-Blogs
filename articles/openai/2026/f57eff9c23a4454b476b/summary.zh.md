@@ -1,22 +1,27 @@
 ---
 article_id: f57eff9c23a4454b476b
-source_content_hash: a0284e5022cd28a43912c5f3f468a14a9a858b5341a0058044b17d177a6a1e57
-generated_at: '2026-11-13T06:24:07+00:00'
+source_content_hash: 14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7
+generated_at: '2026-12-16T03:45:59+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4658301643b44d
-source_anchor: Across the 11 research tasks, Astra’s average score was 55.0%, compared
-  with 41.6% for GPT‑5.6 Sol
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 14de986fe31863548fc5
+source_anchor: Astra’s average score was 55.0%, compared with 41.6% for GPT‑5.6 Sol
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-16T03:45:59+00:00'
+  source_content_hash: 14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7
+  reading_scope: full_text
 ---
 
-# 与 Ironclad 合作推进 AI 的计算机操作能力
+# OpenAI 与 Ironclad 合作训练 GPT-6 Astra 执行合同工作流
 
-OpenAI 与 Ironclad 将合同配置、采购审批和法律条款维护等专业流程转为训练与评测任务，并利用托管环境和合成任务开展强化学习。在 11 项研究任务中，GPT‑6 Astra 的平均评分为 55.0%，GPT‑5.6 Sol 为 41.6%；每次尝试的估计平均耗时分别为 19.2 和 37.0 分钟。文章强调，代理必须检查完整流程是否满足业务规则，复杂合同工作仍需要人工监督。
+博客介绍 OpenAI 与合同软件公司 Ironclad 合作，由双方员工选出法律、商业和采购领域的11项真实任务，制定8至50项评分标准，并搭建可练习的托管环境，用强化学习训练模型执行多步骤工作流。官方评测中，GPT-6 Astra（Max reasoning）平均得分55.0%，高于 GPT-5.6 Sol（High reasoning）的41.6%，单次估计耗时从37.0分钟降至19.2分钟；开发期内部模型达63.7%。
 
-**阅读价值：**为专业软件智能体评测提供参考：让领域人员选任务、细分验收标准，并测试阈值、例外及跨步骤规则是否得到保留。
+**阅读价值：**了解如何把专业软件中的复杂工作流转化为模型训练与评测任务，以及 computer-use 智能体在企业场景的量化提升幅度，可用于设计领域合作的评测任务。
 
-**证据与限制：**结果限于 11 项研究任务，两模型使用不同推理设置；时间为估计或模拟值，评分不是任务完全成功率，也不代表真实业务效率或法律正确性。
+**证据与限制：**结果基于 OpenAI 自报的研究评测和模拟环境中的估计时间，任务范围限于 Ironclad 的11项合同相关工作流，不代表其他软件或真实客户的整体表现；文中强调智能体仍需人工监督。
 
 [原文](https://openai.com/index/advancing-computer-use-with-ironclad)

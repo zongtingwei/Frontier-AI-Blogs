@@ -4,14 +4,14 @@
 
 Published: 2026-10-06
 
-OpenAI and Ironclad converted professional workflows such as contract setup, procurement approvals, and legal clause maintenance into training and evaluation tasks, using hosted environments and synthetic tasks for reinforcement learning. Across 11 research tasks, GPT-6 Astra scored 55.0% on average versus 41.6% for GPT-5.6 Sol, with estimated mean times per attempt of 19.2 and 37.0 minutes respectively. The article stresses that agents must check whether entire workflows satisfy business rules and that complex contract work still needs human oversight.
+OpenAI partnered with contract software company Ironclad to train GPT-6 Astra on contract workflows. Employees from both companies selected 11 real tasks across legal, business, and procurement, defined 8–50 scoring criteria per task, and built a hosted practice environment for reinforcement learning of multi-step workflows. In official evaluations, GPT-6 Astra (Max reasoning) averaged 55.0% versus 41.6% for GPT-5.6 Sol (High reasoning), with estimated time per task dropping from 37.0 to 19.2 minutes; an internal development model reached 63.7%.
 
 ## Practical use
 
-Offers a reference for evaluating professional software agents: have domain experts select tasks, break acceptance criteria into sub-checks, and test whether thresholds, exceptions, and cross-step rules are preserved.
+Shows how complex workflows in professional software can be turned into model training and evaluation tasks, and quantifies computer-use agent gains in enterprise settings—useful for designing domain-partnership evaluations.
 
 ## Evidence and limitations
 
-Results cover only 11 research tasks, and the two models used different reasoning settings; times are estimates or simulated values, and the scores are not full success rates nor measures of real business efficiency or legal correctness.
+Results come from OpenAI's self-reported research evaluations and estimated times in a simulated environment, limited to Ironclad's 11 contract-related workflows and not generalizable to other software or real customers; the post stresses agents still require human oversight.
 
 [Source](https://openai.com/index/advancing-computer-use-with-ironclad)

@@ -1,17 +1,17 @@
-# 在真实电子设计任务中测试 Claude
+# Claude Fable 5.2 真实电子硬件设计测试：从电路板到原型
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-09
 
-文章报告，Claude Fable 5.2 在少量提示下完成扬声电话、语音助手中枢和掌上虚拟宠物的电路、PCB、外壳及固件设计，由 Diode 工程师制造出无需修改电路即可运行的原型。模型展现了布线调整、几何推理和制造约束处理能力；官方报告其内部 PCB Gym 得分为69%，公开 BenchCAD 2.1 得分为83.5%。
+Anthropic 与 Diode Computers 合作，让 Claude Fable 5.2 在极少提示下完成三件设备（USB speakerphone、语音助手 hub、掌上虚拟宠物）的设计：包括原理图、PCB 元件布局与布线、3D 打印外壳、固件和物料清单，Diode 按其指令组装，三件原型均可运行，speakerphone 使用数周后仍正常。官方报告指出与早期模型相比，Fable 5.2 在几何推理和布线方面显著进步：Diode PCB Gym 得分 69%（Fable 5 为 25%），BenchCAD 2.1 得分 83.5%。Claude 还能自主修正设计，例如重新分配芯片引脚、删除重布走线，并自行运行 DFM 与元件供应检查。
 
 ### 用途
 
-为将模型用于电子原型开发提供具体案例，包括数据手册查阅、布局迭代、制造检查及机械与电气约束联动。
+了解当前 Claude 模型在 PCB 布局、布线、外壳建模、固件编写和制造约束检查等端到端电子设计流程中的实际能力边界，以及 PCB Gym、BenchCAD 2.1 等可参考的基准分数。
 
 ### 证据与限制
 
-仅验证三个早期原型，实物制造与测试由工程师完成；尚未经过电气验证、天线调谐、热测试或认证，也未按量产设计，基准得分不能替代这些工程验证。
+三件设备均为早期原型，未经电气验证、天线调校、热测试或商业认证，也未针对量产设计；Claude 未连接测试设备或制造机器，原型由 Diode 工程师实际搭建和测试；长期耐用性未知。所有结果为厂商自报的单次合作测试，样本仅三件设备。
 
 [原文](https://www.anthropic.com/research/claude-electronics-design)

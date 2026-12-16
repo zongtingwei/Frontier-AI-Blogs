@@ -1,30 +1,30 @@
 ---
 article_id: 3d99cf87d464b7af5461
-source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
-source_summary_hash: b82b30f2a7f53b1dcfaee6c6e33a9d2d56f44cd6a9b73dbc5fa104abccab5402
-generated_at: '2026-11-21T03:17:15+00:00'
+source_content_hash: f5b8feaa7783af6202470de04a8bd12b10b2b681982e5507af4855847fd38c62
+source_summary_hash: 8303498b678a23b4d01713584552ac74cd075dfbb08f46c74acb3a62eb1e1091
+generated_at: '2026-12-16T03:48:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 80.6% of sampled individual users made at least one Codex request estimated
-  to exceed 30 minutes of human work
+source_anchor: Through August 2025, the average OpenAI worker spent less than 10%
+  of their tokens on Codex
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-21T03:18:08+00:00'
-  input_hash: 16002bf504e214884b0f57ee23c3e8fb8a465f4f7cc9e2b40c7baa47cf894c06
+  checked_at: '2026-12-16T03:48:32+00:00'
+  input_hash: 31dfc425ebcf0cebec5fe5389b06a86329000a62ad16dce29a884a53544382f9
 ---
 
-# How agents are transforming work
+# How Agents Are Transforming Work
 
-OpenAI published an economic research working paper, "The Shift to Agentic AI: Evidence from Codex," summarizing usage trends over the past year based on internal and user data. Users have shifted toward long tasks corresponding to more than 30 minutes up to 8 hours of human work; OpenAI's internal departments, including non-technical ones like legal and recruiting, adopted Codex as their primary AI tool around April 2026; non-developer users grew 137 to 189 times starting August 2025; and more than a quarter of business function work involves coding or engineering.
+OpenAI's economic research blog introduces the working paper "The Shift to Agentic AI: Evidence from Codex," measuring Codex's frontier economic potential. It reports four trends: users assign Codex longer tasks (in May 2026, 80.6% of sampled individual users submitted requests equivalent to over 30 minutes of human work, 70.2% over an hour, and 25.6% over eight hours); Codex has become the primary AI tool across all OpenAI departments, with the average employee's output tokens coming from Codex exceeding 85%; non-developer users are growing fastest (137x growth among individual users, 189x among organizational users, and 12x within OpenAI); and employees use Codex for technical tasks beyond their job roles, such as automation, data transformation, and debugging.
 
 ## Practical use
 
-Helps enterprises understand the actual adoption paths of agentic AI in workflows and its cross-department expansion patterns, providing reference data for workflow redesign, skills planning, and labor market research.
+Helps business managers, employees, and policy researchers understand adoption patterns of agentic AI tools at work, such as departmental adoption timelines and the distribution of user task durations, as a reference for workflow redesign or skills planning.
 
 ## Evidence and limitations
 
-The data come mainly from OpenAI internally and Codex users, a frontier sample; task durations are estimates. Self-reported usage by enterprises is not evidence of efficiency or output gains, and applicability to the broader workforce is limited.
+Data mainly come from OpenAI internally and its user sample, i.e., company-reported observations of frontier users, and do not represent general workplaces; task durations are estimates. The paper describes the situation as of June 2026, and the findings are correlational observations, not causal conclusions.
 
 [Source](https://openai.com/index/how-agents-are-transforming-work)

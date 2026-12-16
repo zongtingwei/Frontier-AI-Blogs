@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**957 blog posts** · English summaries and archived originals
+**962 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 352 |
+| [2026](#2026) | 357 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,18 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 352 blog posts</summary>
+<summary>View 357 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 26)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 31)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [Gemini Decision 2: Multimodal Decision Modeling and Evaluation](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | [Chinese](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) |
+| 2026&#8209;12&#8209;15 | [Case Studies and Evidence for Gemini 4 in Agentic Scientific Workflows](../../../articles/google/2026/a97f5886210b87424268/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [Chinese](../../../articles/google/2026/a97f5886210b87424268/README.md) |
+| 2026&#8209;12&#8209;15 | [Google Flow&#x27;s Creative Agent Supports Multi-Shot Video Production](../../../articles/google/2026/a1bd67d3452098ef5127/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview) | [Chinese](../../../articles/google/2026/a1bd67d3452098ef5127/README.md) |
+| 2026&#8209;12&#8209;15 | [Google Flow Music Introduces Lyria 4 for Music Generation and Editing](../../../articles/google/2026/7a6dc645d37c2de9317c/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4) | [Chinese](../../../articles/google/2026/7a6dc645d37c2de9317c/README.md) |
+| 2026&#8209;12&#8209;15 | [Lyria 4 Advances Collaborative Music Generation with Song Plans and Editable Stems](../../../articles/google/2026/4301242bde4fbe093399/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4) | [Chinese](../../../articles/google/2026/4301242bde4fbe093399/README.md) |
 | 2026&#8209;12&#8209;14 | [Gemini Live expands into a voice agent for parallel tasks](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
 | 2026&#8209;12&#8209;14 | [New Gemini Agent and Agentic Capabilities in Gemini Live](../../../articles/google/2026/016b890a6914cff8a663/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | [Chinese](../../../articles/google/2026/016b890a6914cff8a663/README.md) |
 | 2026&#8209;12&#8209;11 | [Fourteen Popular Nano Banana Image-Creation Trends of 2026](../../../articles/google/2026/81712396f7219f4ef0e2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) | [Chinese](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) |
@@ -55,19 +60,19 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [The latest AI news we announced in November 2026](../../../articles/google/2026/b609acd62fea23332e1a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) | [Chinese](../../../articles/google/2026/b609acd62fea23332e1a/README.md) |
 | 2026&#8209;12&#8209;03 | [Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) | [Chinese](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-12 (26–31 / 31)</strong> · 6 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;03 | [Introducing mid-conversation instructions in the Gemini API](../../../articles/google/2026/4346a676d698d15a2edc/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) | [Chinese](../../../articles/google/2026/4346a676d698d15a2edc/README.md) |
 | 2026&#8209;12&#8209;03 | [Introducing MedGemma 2: our most advanced open model for healthcare](../../../articles/google/2026/2ea956b89775aa4a05c9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) | [Chinese](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) |
 | 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
 | 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
 | 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-12 (26–26 / 26)</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |
 
 </details>

@@ -16,23 +16,17 @@ Ollive employs its formally verified [CARE(opens in a new window)](https://olliv
 
 “The accuracy is super high and the cost is super low, which totally works for our use case.”
 
-## Turning contract terms into rules for AI conversations
-
 Ollive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself.
 
 For each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure.
 
 Mohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says.
 
-## Tracing a privacy issue and testing a fix in Codex
-
 In the healthcare demo, a developer connects Ollive to [Codex](https://openai.com/codex/) and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID.
 
 The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates.
 
 Mohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex.
-
-## Increasing accuracy with the Decisions API
 
 In a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own.
 

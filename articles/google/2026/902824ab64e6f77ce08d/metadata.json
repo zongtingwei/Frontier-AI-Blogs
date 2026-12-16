@@ -1,0 +1,47 @@
+{
+  "id": "902824ab64e6f77ce08d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:42+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "title": "Announcing the first research projects selected for REPLIQA",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+  "description": "Google announced the first REPLIQA research projects, advancing quantum biology and sensing across five universities. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "31d563829968f540e4edea5c31041ef144d8fc2bda049c346c438fe3993e6257",
+  "word_count": 861,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+  "last_checked_at": "2026-12-16T03:40:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "This project will employ novel quantum sensing techniques to study domains in reconstituted lipid bilayers and assess how membrane proteins and ligands affect them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:24+00:00",
+  "content_updated_at": "2026-12-16T03:40:24+00:00",
+  "path": "articles/google/2026/902824ab64e6f77ce08d",
+  "classification_input_hash": "66a08bbc6b31cf5b2d7ea4b214c4283a3c6312d0deb9eef51f35f3b193735ab5"
+}

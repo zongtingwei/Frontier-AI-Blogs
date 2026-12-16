@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-12-15T10:00:13.187Z",
   "title": "Anthropic Economic Index report: Undercurrents",
   "aliases": [],
-  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "last_attempt_at": "2026-12-16T03:40:24+00:00",
   "published_at": "2026-12-15",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-15",
@@ -245,14 +245,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-  "last_checked_at": "2026-12-15T16:54:16+00:00",
+  "last_checked_at": "2026-12-16T03:40:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Labor productivity is growing faster in AI-exposed industries"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T16:54:16+00:00",
   "content_updated_at": "2026-12-15T16:54:16+00:00",
-  "path": "articles/anthropic/2026/aa3f083048a4981c1b18"
+  "path": "articles/anthropic/2026/aa3f083048a4981c1b18",
+  "classification_input_hash": "794d2ce8f689fad4b652a555bc4a598a3ea31381d892c5e2a76c789e0b061715"
 }

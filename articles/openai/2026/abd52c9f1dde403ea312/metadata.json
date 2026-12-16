@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:34.164Z",
+  "sitemap_lastmod": "2026-12-15T23:32:20.286Z",
   "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
   "published_at": "2026-08-24",
-  "last_attempt_at": "2026-11-16T08:40:15+00:00",
+  "last_attempt_at": "2026-12-16T03:41:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-6-in-kiro",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "02a60fce08c0cdfe16aa13c11817f2edeeb1ef8280b3537de519f2dec55e1789",
-  "word_count": 445,
+  "word_count": 482,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6-in-kiro",
-  "last_checked_at": "2026-11-16T08:40:18+00:00",
+  "last_checked_at": "2026-12-16T03:41:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

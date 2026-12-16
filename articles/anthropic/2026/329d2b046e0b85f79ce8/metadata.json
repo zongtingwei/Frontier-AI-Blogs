@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-09",
   "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
-  "last_attempt_at": "2026-11-16T02:54:32+00:00",
+  "last_attempt_at": "2026-12-16T03:40:53+00:00",
   "published_at": "2026-11-09",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -43,24 +43,22 @@
     "https://github.com/leanprover-community/mathlib4"
   ],
   "language": "en",
-  "content_hash": "38d872a4d5f15b7f51db05172d471532e27274ed95977d70d81a5b7f6f8fae4a",
-  "word_count": 2806,
+  "content_hash": "c864207c37cc85a5f320276fba571a05b43509e44d00188d7c20bf977caf158c",
+  "word_count": 2950,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": "To make runs like this safer, we use a prompted LLM classifier that can block each tool call, including shell commands and file edits.",
-    "productivity": "For each statement, the agents had to write a proof in Lean, build and check it with Leanâs tools, and submit it to the shared main branch on Git, where a grader checked it."
+    "llm": "we combined sandboxing with real-time and offline monitoring to keep each agent in its own virtual machine with no network access and to detect any attempts to escape the sandbox or tamper with monitoring"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
-  "last_checked_at": "2026-11-16T02:54:32+00:00",
+  "last_checked_at": "2026-12-16T03:40:54+00:00",
   "last_error": null,
-  "etag": "W/\"373dcf0d5f8d139825f20905e524406e\"",
+  "etag": "W/\"39b9780de35416925761d237bb4565c1\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:45+00:00",
-  "content_updated_at": "2026-11-14T03:25:47+00:00",
+  "content_updated_at": "2026-12-16T03:40:54+00:00",
   "path": "articles/anthropic/2026/329d2b046e0b85f79ce8",
   "resource_links": [
     {
@@ -70,6 +68,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "95c37eb2aa1ad33210a0e6ec1dba1dbf98fda3d53d6036a2944221e3cba2046e",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "f004a942fa3798d98df7d843320d55fe6223d4f1ccf95e5f130f245e036aef02"
 }

@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "8370461d4ffafdc31668a51c25619399b5e317c55c35b07756e446e12b3261a0",
   "word_count": 1397,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "As of June, Codex generated 64% of combined Codex and ChatGPT output tokens among enterprise customers, suggesting that agents are enabling a shift toward more substantive, delegated work.",
+    "productivity": "weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing, compared with 5× in engineering"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
   "last_checked_at": "2026-12-15T16:54:50+00:00",
   "last_error": null,
@@ -62,5 +68,6 @@
   ],
   "page_published_at": "2026-08-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "caa72788131c36a755ddfdc47de71dd6ab4eb5b0b8b482edafd38a3f144fa7c3"
 }

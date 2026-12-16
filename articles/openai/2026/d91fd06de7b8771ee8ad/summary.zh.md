@@ -1,28 +1,28 @@
 ---
 article_id: d91fd06de7b8771ee8ad
-source_content_hash: 59783e5cc197dd0ad54d94982e9c8a18d9c60f618f01b26868c1461e57342403
-generated_at: '2026-12-01T04:38:23+00:00'
+source_content_hash: ad8e178ac1ef4c04bf75d72a3e0591b3ad7b3a358959b1bb82a0ddd49a471cfe
+generated_at: '2026-12-16T03:45:51+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 59783e5cc197dd0ad54d
-source_anchor: Economic Research team studied more than 580,000 scientific messages
-  from 1,819 scientists
+batch_id: ad8e178ac1ef4c04bf75
+source_anchor: OpenAI’s Economic Research team studied more than 580,000 scientific
+  messages from 1,819 scientists
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-01T04:38:23+00:00'
-  source_content_hash: 59783e5cc197dd0ad54d94982e9c8a18d9c60f618f01b26868c1461e57342403
+  checked_at: '2026-12-16T03:45:51+00:00'
+  source_content_hash: ad8e178ac1ef4c04bf75d72a3e0591b3ad7b3a358959b1bb82a0ddd49a471cfe
   reading_scope: full_text
 ---
 
-# OpenAI 报告：1819名科学家如何使用 ChatGPT 开展科研
+# Science at the Frontier：1819名科学家如何使用ChatGPT的官方报告
 
-OpenAI 经济研究团队分析了学术研究者试点项目中1819名科学家的逾58万条消息，并调查251名参与者。科学家在文献综述、数据分析、代码编写和构思等环节使用 ChatGPT；受调查者估计同等质量的工作若不用 AI 需1.9倍时长，98%预期 AI 能加速本领域发现。构思场景中，36%为科学家与 ChatGPT 共同发展想法，23%由 ChatGPT 建议研究问题。
+OpenAI经济研究团队分析了ChatGPT for Academic Researchers夏季试点中1819名科学家的超58万条消息，并调查251名参与者。68%的科学家用ChatGPT发展研究想法，构思场景中35%由科学家提出具体问题、36%共同打磨、23%由ChatGPT建议问题；受调查者估计同等质量工作无AI需1.9倍时间，98%认为AI会加速其领域发现。隐私方面，默认不用参与者数据训练模型，研究用自动分类器归类消息，团队未读消息原文。
 
-**阅读价值：**帮助科研管理者与研究者了解 AI 在科研各环节的实际使用分布（如构思方式占比、追问澄清频率）以及科学家对加速发现的预期原因，可用于评估是否引入 AI 辅助科研流程。
+**阅读价值：**了解科学家在文献综述、代码编写、数据分析等环节的实际使用分布和后续追问频率，可为科研中引入AI助手、设计相关调研或培训提供参考依据。
 
-**证据与限制：**效率估计为参与者自报的主观预期，并非实测；关于 AI 加速发现的判断是问卷调查结果，作者明确指出其能否转化为真实加速仍需进一步研究；隐私保护下研究团队只看消息类别，未阅读原始内容。
+**证据与限制：**数据来自ChatGPT学术试点项目的自选参与样本，时间估计和发现加速预期为科学家自报的主观判断，属调查性研究；作者也指出这些预期是否转化为实际更快的科学发现仍需进一步研究，且进展还取决于经费、人员和实验条件。
 
 [原文](https://openai.com/index/science-at-the-frontier)

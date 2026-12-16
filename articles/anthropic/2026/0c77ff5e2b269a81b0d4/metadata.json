@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-09T18:51:01.000Z",
   "title": "Testing Claude on real-world electronics design",
-  "last_attempt_at": "2026-11-16T02:54:31+00:00",
+  "last_attempt_at": "2026-12-16T03:40:53+00:00",
   "published_at": "2026-11-09",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-09",
@@ -26,26 +26,25 @@
     "https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1"
   ],
   "language": "en",
-  "content_hash": "52f02fde9cb101bd41c16ea25283f4187dc95c9863a175b5171f8a7d3d8067c1",
-  "word_count": 1911,
+  "content_hash": "532d99a87b3b3f3638517f9afe8618edab0134ffc6661018c980160ca291adad",
+  "word_count": 2137,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5",
-    "productivity": "Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board"
+    "productivity": "It revised its own work, modeled its designs in computer-aided design (CAD) software, and, finally, directed human engineers to build prototypes that worked without any fixes to their circuitry."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-electronics-design",
-  "last_checked_at": "2026-11-16T02:54:31+00:00",
+  "last_checked_at": "2026-12-16T03:40:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:11+00:00",
-  "content_updated_at": "2026-11-13T05:04:11+00:00",
+  "content_updated_at": "2026-12-16T03:40:54+00:00",
   "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4",
-  "classification_input_hash": "b76f3930d058fc170e85ae1efd7800fc315098e0314ac39c2395e20cf3da0a49",
   "resource_links": [
     {
       "url": "https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1",
@@ -54,5 +53,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "60f36c2bd369875324e0d9e339f68bca2e99af650a604620635fff587d4be65f"
 }

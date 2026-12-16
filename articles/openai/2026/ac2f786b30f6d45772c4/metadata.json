@@ -72,10 +72,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools",
+    "life-sciences": "We tested 322 minibinders against 5 targets in the lab. Of those, 35 (10.9%) tested positive for binding to their intended target."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:42:47+00:00",
   "content_updated_at": "2026-12-15T16:54:26+00:00",
-  "path": "articles/openai/2026/ac2f786b30f6d45772c4"
+  "path": "articles/openai/2026/ac2f786b30f6d45772c4",
+  "classification_input_hash": "9ac90ad299704e5c6ee771cafc5276848dd8169f30e7f3e7995d62d9c24b1e21"
 }

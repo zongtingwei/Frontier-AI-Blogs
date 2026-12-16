@@ -12,8 +12,6 @@ Today, we’re sharing advances in computer use that help AI agents carry out mu
 
 Together, these capabilities help healthcare teams find the information they need, make decisions grounded in medical evidence, and carry out next steps across the systems they already use.
 
-## Carry work forward across healthcare systems with computer-use agents
-
 Organizations often need to move information between disconnected systems to prepare documentation, coordinate care, and complete administrative tasks. Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications.
 
 Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments. We’re also sharing our work with healthcare organizations that are deploying agents, including Abridge, Ambience, Cigna Healthcare, and CVS Health, to process referrals, move documents between systems, and bring together the information care teams need. In the demo below, a clinician uses Voice in the ChatGPT app to ask for help following up on an MRI request. The agent reviews the chart and drafts an order and patient reply for review.
@@ -22,13 +20,9 @@ Healthcare organizations can start with a workflow that spans existing applicati
 
 Read more about our computer use research, customer stories, and demonstrations in [<u>Advancing computer-use agents for healthcare teams</u>](https://openai.com/index/advancing-computer-use-for-healthcare-teams/).
 
-## Stronger clinical answers, everywhere teams work
-
 We’re improving trusted clinical search in ChatGPT for Healthcare and ChatGPT for Clinicians, including how ChatGPT finds, evaluates, and cites medical evidence. These updates help clinicians connect relevant evidence to clinical questions and translate it into practical next steps, with citations they can inspect.
 
 To measure the impact of these updates, in a blind evaluation, physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations. In over 1300 reviews, physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness.
-
-## Build trusted clinical search into your applications with Healthcare model configuration
 
 Developers can now bring cited medical evidence into their applications with a healthcare configuration of select OpenAI models, including GPT‑6.2 Astra and GPT‑6.2 Sol. Available through the Responses API today, the configuration pairs the models with a harness tailored to clinical questions and trusted clinical search.
 
@@ -43,8 +37,6 @@ For developers deploying these tools at scale, cost per response matters too. In
 Customers are already seeing the value of building with the new model configuration.
 
 The healthcare configuration builds on the API’s existing privacy and data controls. Organizations can support HIPAA-compliant workflows with an applicable Business Associate Agreement with OpenAI.
-
-## Bring healthcare tools into one conversation
 
 We’re expanding our healthcare plugin ecosystem with more than 20 new healthcare plugins from leading companies across clinical care, care coordination, and business operations. All of these are available today in ChatGPT for Healthcare, including through [<u>ChartGPT, which brings ChatGPT into the EHR workflow</u>](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources/).
 
@@ -119,8 +111,6 @@ For our weekly referral review, use Assort Health to summarize referral volume, 
 The new plugins join ChatGPT’s broader ecosystem of plugins supporting work across industries, from [<u>healthcare data and research</u>](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources/) to documents, presentations, and software development.
 
 With our plugin partners, we’re making it easier for care teams to bring clinical evidence, patient information, and their everyday tools into ChatGPT. We’re continuing to invest in this ecosystem and inviting more healthcare companies to build with us.
-
-## Availability and next steps
 
 ChatGPT for Healthcare supports clinical, research, and administrative teams in a governed workspace. ChatGPT for Clinicians is free for eligible, verified clinicians in the U.S. to review medical evidence and prepare clinical documentation. Both products offer customers a Business Associate Agreement (BAA) with OpenAI to support HIPAA-compliant workflows.
 

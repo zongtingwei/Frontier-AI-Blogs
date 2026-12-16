@@ -1,17 +1,17 @@
-# GPT-6.3 Astra 发布：音视频理解、持久模式与工程能力
+# GPT-6.3 Astra 发布：多模态理解、编程与专业工作能力提升
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-11
 
-OpenAI 官方介绍 GPT-6.3 Astra，称其为面向编码、视觉设计与专业工作的旗舰模型。模型首次直接以 token 方式处理声音与视频，可感知语气、背景音与画面运动，并支持将视频帧编码压缩以更快分析。新引入的 persistent mode 允许模型对单个请求独立工作数小时甚至超过一天；官方报告在困难数学研究问题上从 max effort 的 67.3% 升至 78.5%，KernelGen 1P 从 60.8% 升至 76.5%。API 价格与 GPT-6.2 Astra 相同，ChatGPT Plus/Pro/Business 用户用量提升 3 倍，API 标准与快速模式速度提升 25%。
+博客介绍 GPT-6.3 Astra 旗舰模型，主打原生音频与视频理解、更强的编程与工程设计能力，并推出可在 Codex 和 Responses API 中长时间独立工作的 persistent mode。官方报告在 Terminal-Bench 4.1 得分 67.3%、Vals Code Migration v1.1 得分 89.6%，并给出与 Claude、Gemini 等模型的多项基准对比及每任务成本。API 价格与 GPT-6.2 Astra 保持不变，ChatGPT Plus/Pro/Business 用户用量提升 3 倍。
 
 ### 用途
 
-可用于了解该模型在 Terminal-Bench 4.1（67.3%）、Vals Code Migration（89.6%）等基准上的官方自报成绩与成本对比，以及音视频理解、persistent mode 和定价、可用范围的发布细节。
+可用于了解该模型在编程、法务、金融、视频分析等基准上的官方评测数据、persistent mode 的使用方式，以及音频视频理解在 ChatGPT、Codex 和 API 中的接入方法与定价。
 
 ### 证据与限制
 
-所有基准成绩、成本与用户偏好对比均为 OpenAI 自报或早期测试者反馈，部分对比对象为内部评估，未经独立复现；物理工程、金融与法律等能力描述为官方定性表述，缺乏可验证的第三方评测细节。
+评测数据为 OpenAI 自报结果，基准对比与内部评测（如 KernelGen 1P、数学研究问题集）的设置细节未完整公开；早期测试者反馈属厂商陈述；音频视频能力的安全性检查基于转录和抽样帧审查，覆盖程度有限。
 
 [原文](https://openai.com/index/introducing-gpt-6-3-astra)

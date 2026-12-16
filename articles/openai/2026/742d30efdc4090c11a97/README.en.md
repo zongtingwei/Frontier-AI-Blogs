@@ -4,14 +4,14 @@
 
 Published: 2026-10-26
 
-Drawing on interviews with OpenAI engineers, the article describes Codex's Ultrafast high-speed mode, which emphasizes investigating multiple potential causes in parallel, combining logs with Slack context, and reducing attention switching while waiting. One interviewee said that in a security investigation, work to aggregate and normalize data into decision-ready context went from one to two hours to ten to fifteen minutes. Other examples include code refactoring, daily transaction summaries, and browser form operations.
+OpenAI describes using Codex's high-speed Ultrafast mode for incident response: engineers run Codex to monitor and investigate multiple potential causes in parallel, drawing answers from logs, Slack, and other sources. Data center security architect AJ Trbojevic says security investigations that used to take one to two hours now take about 10 to 15 minutes, sometimes near real time, and Jeff Niu reports most query responses in under 30 seconds. The post also notes that Ultrafast makes engineers more willing to do large refactors, and that persistent Codex threads can be used for daily scheduling and message reminders.
 
 ## Practical use
 
-Gives incident response teams a workflow reference for multi-source investigation and rapid follow-up questions, and notes that response latency affects whether engineers are willing to delegate tasks.
+Offers concrete workflow examples of how OpenAI applies a low-latency AI agent to incident response, security investigations, and daily assistance, useful as a reference for designing low-latency AI collaboration processes.
 
 ## Evidence and limitations
 
-The evidence consists of internal examples and personal accounts, with no consistent measurement methodology, sample size, or controlled experiments disclosed. The investigation times cited do not equal incident recovery time and cannot be generalized to all teams.
+These are OpenAI's self-reported internal use cases and employees' personal impressions, with efficiency figures from the official blog and no third-party verification; the specific model, metric definitions, and applicable environments are not detailed.
 
 [Source](https://openai.com/index/openai-cut-incident-investigation)

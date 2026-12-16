@@ -13,7 +13,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;10 | [Honoring Human Rights Defenders](../../../../articles/openai/2026/cf030aa2cfc262793e89/README.en.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) | [Chinese](../../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) |
 | 2026&#8209;12&#8209;10 | [Investing in San Francisco](../../../../articles/openai/2026/41662e5aecd5b067d63c/README.en.md) | [↗](https://openai.com/index/investing-in-san-francisco-housing) | [Chinese](../../../../articles/openai/2026/41662e5aecd5b067d63c/README.md) |
-| 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
+| 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI: Introducing CryoAnalysisBench for cryo-EM](../../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
 
 </details>
 

@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "last_attempt_at": "2026-12-16T03:40:25+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
   "description": null,
@@ -29,14 +29,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
-  "last_checked_at": "2026-12-15T16:54:15+00:00",
+  "last_checked_at": "2026-12-16T03:40:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T16:54:15+00:00",
   "content_updated_at": "2026-12-15T16:54:15+00:00",
-  "path": "articles/google/2026/242a079b630ec9687919"
+  "path": "articles/google/2026/242a079b630ec9687919",
+  "classification_input_hash": "9cb30e171c5e9e6f895ca7bef05d54230226a96fbaaa9be84ba64036bc228b8a"
 }

@@ -1,0 +1,50 @@
+{
+  "id": "d6e451f57e7caa4321f3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:27+00:00",
+  "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:22+00:00",
+  "title": "MCP events are now in beta in Claude Code",
+  "published_at": "2026-12-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+  "description": "We’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-code/issues"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues",
+      "label": "open an issue on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1ffbaa493b1bf4833a4f46945b48ccf76abe505fbb881e8673987daa9840f809",
+  "word_count": 95,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+  "last_checked_at": "2026-12-16T03:40:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code can now subscribe to events from Model Context Protocol (MCP) servers that offer them. When an event arrives, like a build finishing, Claude can act on it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:24+00:00",
+  "content_updated_at": "2026-12-16T03:40:24+00:00",
+  "path": "articles/anthropic/2026/d6e451f57e7caa4321f3",
+  "classification_input_hash": "2d364912c7d55966049e3a72d2a4c0fa92fc86dad3d8888b356665b580cbbff5"
+}

@@ -12,8 +12,6 @@ We’re introducing ChatGPT Wallet, setting a new bar for secure payments by age
 
 To accept payment from ChatGPT Wallet, websites need to ensure agents are not inadvertently blocked, and payment and risk systems need to recognize legitimate purchases made by agents. We’re starting with limited availability to ChatGPT Pro users, so we can learn from real-world use and work with businesses, banks, and payment networks to improve compatibility and reliability.
 
-## How a purchase works
-
 ChatGPT Wallet gives agents a secure way to pay on a user’s behalf. Users add a card once, then approve each purchase without re-entering their payment details.
 
 Before each purchase, the user reviews the items, total, and selected card, then approves it with a security check such as Face ID or a fingerprint scan. Each approval creates a clear record of the purchase the user authorized the agent to make.
@@ -24,8 +22,6 @@ We’re building agent-led commerce to fit reliably into existing systems. Users
 
 Over time, we expect users to be able to delegate purchases entirely to their agent by setting clear parameters—such as spending limits, purchase categories, or time periods—and pre-approve those purchases with enhanced safeguards that build on today’s protections, including biometric checks and clear records of authorization.
 
-## Equipping businesses for agentic commerce
-
 Agentic commerce is still in its early days. As agents begin to take on more shopping and purchasing tasks, many websites and payment systems are still adapting to this modality. Some sites may unintentionally block purchases through ChatGPT Wallet or other agentic payment products, and we are focused on helping businesses make that transition.
 
 Alongside ChatGPT Wallet, we’re publishing a [<u>Commerce Partner Playbook</u>(opens in a new window)](https://developers.openai.com/commerce) with tools and practical guidance to help businesses support customers using agents through their existing websites and systems. It covers making product information available, ensuring agent access, and working with payment and risk providers to reduce unnecessary declines. Businesses can start with the areas most relevant to their customers:
@@ -34,8 +30,6 @@ Alongside ChatGPT Wallet, we’re publishing a [<u>Commerce Partner Playbook</u>
 - **Ensure ChatGPT agents can access your website.** Configure your CDN or firewall to recognize signed requests using Web Bot Auth and confirm your general site security measures are not inadvertently blocking ChatGPT agents. Browser access does not require a plugin or product feed.
 - **Work with your payments and risk providers to support agent purchases.** Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations. You can work with your providers to understand how they recognize these transactions. We’re also working with fraud prevention partners including Forter, Riskified, Sardine and Signifyd and payment service providers including Adyen, Checkout.com, and Stripe to help their systems recognize legitimate purchases made by agents.
 - **Give agents more ways to work with your business.** Build a plugin to let agents check availability, manage carts, or take other actions through your existing systems. Websites can also add WebMCP tools.
-
-## Availability
 
 ChatGPT Wallet begins rolling out today in dots, enabling users to have their dot complete purchases on their behalf. It will initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards. We’ll work with businesses, banks, and payment networks to learn from early use and expand availability, helping more customers and businesses benefit from agentic commerce.
 

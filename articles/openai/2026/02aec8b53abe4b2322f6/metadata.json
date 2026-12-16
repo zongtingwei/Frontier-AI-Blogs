@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:20.392Z",
+  "sitemap_lastmod": "2026-12-15T21:43:59.221Z",
   "title": "Bringing dots to more people in ChatGPT",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T16:54:22+00:00",
+  "last_attempt_at": "2026-12-16T03:40:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -32,24 +32,26 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-02",
-  "content_hash": "80a1a5a8fc6f1e3c650708fa2b6a8e35294c099cae2e8fa3a52122f33d498ea3",
-  "word_count": 1604,
+  "content_hash": "0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0",
+  "word_count": 1566,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "last_checked_at": "2026-12-15T16:54:25+00:00",
+  "last_checked_at": "2026-12-16T03:40:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "For finance teams, dots gather each department’s budget and flag discrepancies at month-end, leaving more time to investigate why the numbers don’t match."
+    "llm": "Since introducing dots in September, we’ve expanded the family of models that power them and made them faster and more reliable. Your dot is better at following your instructions and remembering how you like to work.",
+    "productivity": "Dots are helping engineers keep up with software maintenance. During bug bashes, dots triage reports, run tests, and update Linear tickets so engineers can start on fixes sooner."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
-  "content_updated_at": "2026-12-15T06:05:18+00:00",
+  "content_updated_at": "2026-12-16T03:40:46+00:00",
   "path": "articles/openai/2026/02aec8b53abe4b2322f6",
-  "classification_input_hash": "737fbf4841aab4415ba4c81761b59828a9b78fd6978f03cc5f4e3eb91c85a6ff"
+  "classification_input_hash": "9c5ab9f3f0d03af7cfaf5e47785bff03a26c2b30346cb8b7c5e04ed9f6b067f8"
 }

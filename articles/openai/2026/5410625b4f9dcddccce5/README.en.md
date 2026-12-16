@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-CodeRabbit product designer Isabella Wang used Codex to go from design to production: she made her first PR on her first day and now generates interactive previews from Figma designs and opens PRs herself. While redesigning review comments, she explored roughly 30 directions before building an ASCII rabbit-eating-a-carrot loading animation; she estimates exploration and creation took about 2 hours, with the final version around 20 minutes, versus more than a week by hand. The animation shipped as a GIF in GitHub Markdown and received positive social media feedback.
+CodeRabbit product designer Isabella Wang uses Codex to change her workflow: starting from Figma designs, she generates interactive previews with Codex and opens PRs herself, shipping her first production change on her first day of work. While redesigning review comments, she explored roughly 30 directions before choosing an ASCII rabbit-eating-a-carrot loading animation; she estimates the direction exploration and animation took about 2 hours total, with roughly 20 minutes on the final ASCII version, versus more than a week estimated for manual creation. The animation shipped as a GIF in GitHub Markdown and received positive feedback on social media after launch.
 
 ## Practical use
 
-Shows a concrete designer workflow using Codex to skip engineering handoff and ship changes independently, including adapting a loading animation to GitHub Markdown constraints (color, text styling, dropdowns).
+Shows a designer's end-to-end path from concept to implementation to production using Codex, serving as a reference for design-engineering collaboration transformation and AI-assisted creation of small animations.
 
 ## Evidence and limitations
 
-This is an official OpenAI customer story; figures (2 hours, 20 minutes, over a week, ~30 directions) are the interviewee's own estimates, not third-party verified. Claims like '100x faster' are subjective impressions, not generalizable conclusions.
+The content is a personal and company self-account within an OpenAI customer story; the time and efficiency figures are the author's own estimates and were not independently verified. Product feature descriptions reflect the state at the blog's publication.
 
 [Source](https://openai.com/business/customer-stories/coderabbit-design-production-codex)

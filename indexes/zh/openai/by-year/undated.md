@@ -8,10 +8,10 @@
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 10 |
+| [🧠 大模型技术与能力](#llm) | 11 |
 | [💼 办公与生产力](#productivity) | 31 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
-| [📁 其他博客](#other) | 8 |
+| [📁 其他博客](#other) | 7 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -20,7 +20,7 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期</strong> · 10 篇</summary>
+<summary><strong>未标注日期</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -29,6 +29,7 @@
 | — | [GPT‑4o 系统卡外部测试者致谢](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) |
 | — | [DALL·E 3：图像生成与创作控制](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) | [↗](https://openai.com/index/dall-e-3) |
 | — | [企业中的智能体安全](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) |
+| — | [OpenAI 打击 AI 恶意使用专题页](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [DALL·E 2：从自然语言生成图像](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
 | — | [Sora：从文本生成视频](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |
@@ -119,7 +120,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 8 篇</summary>
+<summary><strong>未标注日期</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -127,7 +128,6 @@
 | — | [OpenAI《部署鸿沟》指南介绍页](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) | [↗](https://openai.com/business/learn/the-deployment-gap) |
 | — | [OpenAI 获评 2026 Gartner 企业 AI 助手魔力象限领导者](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
-| — | [识别与阻断 AI 恶意使用](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [OpenAI DevDay 2026 活动预告](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |

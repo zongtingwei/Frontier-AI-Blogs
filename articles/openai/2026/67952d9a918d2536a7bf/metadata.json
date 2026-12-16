@@ -128,10 +128,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we built the *Codex sandbox* so Codex can work in your existing environment within filesystem and network limits you control",
+    "productivity": "For coding tasks, the most commonly used tool is a *shell tool*, which runs commands much as a user would"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:07+00:00",
   "content_updated_at": "2026-12-15T16:54:30+00:00",
-  "path": "articles/openai/2026/67952d9a918d2536a7bf"
+  "path": "articles/openai/2026/67952d9a918d2536a7bf",
+  "classification_input_hash": "0c39c9d656c0e078a7cace14dc64d8796516404ada179e7faa5e45f87ec9f91b"
 }

@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "adafdf3ced120944a19c01475c3c53cc77e4948df8ca95ab0fbdbd2d976fa488",
   "word_count": 990,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-effect-on-freelance-work",
   "last_checked_at": "2026-12-15T16:54:38+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ab48a2536c70dc8333dd85a9b89741743c7b38e2ef1c8a6a34e1a6f4a9b7372a"
 }

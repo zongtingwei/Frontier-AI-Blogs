@@ -42,10 +42,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We've observed the model reason about RTL at the level of an expert microarchitect."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:06+00:00",
   "content_updated_at": "2026-12-15T16:54:30+00:00",
-  "path": "articles/openai/2026/68ddb817fe4001c0fc7b"
+  "path": "articles/openai/2026/68ddb817fe4001c0fc7b",
+  "classification_input_hash": "29c0dbff920eb69c3e2c971fb52daf3d03dd1db0e8490128d732211215d42dfd"
 }

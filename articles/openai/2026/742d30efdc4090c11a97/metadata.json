@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "1cf30812dfc863a507a954355f6da1044fbf210a90a7d6ae60046134a49c2150",
   "word_count": 816,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ultrafast has changed how they operate during security incidents"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-cut-incident-investigation",
   "last_checked_at": "2026-12-15T16:54:41+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-10-26",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c1ef63a5a3950e1cb76a060adc219af11755404f2479bfac882dbd9b0ad92698"
 }

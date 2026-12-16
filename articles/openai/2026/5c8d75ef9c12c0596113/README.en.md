@@ -4,14 +4,14 @@
 
 Published: 2026-08-27
 
-Bocconi University researchers, working with OpenAI Economic Research, ran a randomized controlled experiment with over 1,000 first-year undergraduates writing marketing recommendations for the campus store. Students were randomly assigned to ChatGPT (GPT-4o) access, causal-reasoning training, both, or a control group. ChatGPT users scored nearly one point higher on a five-point scale, with more ideas, clearer logic, and answers closer to expert level; causal-reasoning training did not raise scores but produced more diverse and distinctive ideas and clearer explanations of why plans would succeed or fail. The effects were complementary, and students receiving both improved on the widest range of measures.
+A randomized experiment by Bocconi University with OpenAI Economic Research assigned over 1,000 first-year undergraduates, who wrote marketing recommendations for the campus store, to ChatGPT (GPT-4o) access, causal-reasoning training, both, or control. ChatGPT access raised five-point grades by nearly one point, with more ideas, clearer logic, and answers closer to expert level. Causal-reasoning training did not raise grades, but text analysis showed students produced more unique and wider-ranging ideas; students receiving both improved on the most measures.
 
 ## Practical use
 
-Provides empirical evidence for educators and education researchers that AI use and critical-thinking training are compatible, and suggests traditional grading rubrics may miss student originality, requiring adjustments to assignment and assessment design.
+Helps educators and researchers understand the differing effects of AI access versus thinking training, and that assessment should cover dimensions like originality not captured in rubrics. Random assignment provides causal evidence for discussing AI's impact on learning.
 
 ## Evidence and limitations
 
-Results come from a single university and one marketing assignment with first-year undergraduates, and scoring relied on human raters and text analysis. The causal-reasoning training itself is unrelated to AI, and its effect was mainly on idea diversity; generalization to other disciplines or age groups remains unverified.
+Results come from a single university's real marketing assignment and this experimental setup, with rubric-based human grading and idea diversity measured via automated text analysis. As research findings, extrapolation to other disciplines, education levels, or long-term learning effects requires caution.
 
 [Source](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training)

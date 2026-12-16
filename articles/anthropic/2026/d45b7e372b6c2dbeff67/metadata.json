@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-12-15T10:00:13.188Z",
   "title": "Anthropic Economic Index data release: December 2026",
   "aliases": [],
-  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "last_attempt_at": "2026-12-16T03:40:24+00:00",
   "published_at": "2026-12-15",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-15",
@@ -44,14 +44,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-  "last_checked_at": "2026-12-15T16:54:15+00:00",
+  "last_checked_at": "2026-12-16T03:40:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These tasks include editing photos, maintaining client databases, and checking source documents against data for errors"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T16:54:15+00:00",
   "content_updated_at": "2026-12-15T16:54:15+00:00",
-  "path": "articles/anthropic/2026/d45b7e372b6c2dbeff67"
+  "path": "articles/anthropic/2026/d45b7e372b6c2dbeff67",
+  "classification_input_hash": "46de253ade564fdeb5e0170f5c2925c24c6aaa904c79d85cdc372299c640a801"
 }

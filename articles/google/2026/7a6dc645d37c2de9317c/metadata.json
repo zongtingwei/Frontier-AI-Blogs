@@ -1,0 +1,47 @@
+{
+  "id": "7a6dc645d37c2de9317c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:42+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "title": "Introducing Lyria 4 in Google Flow Music",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4",
+  "description": "Google launches Lyria 4 in Flow Music, bringing audio references, stem editing, and lyric translation to musicians. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "Myriam Hamed Torres"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f87aae2b2abc5873f2bf918b4bbfaabb6cf061cfc2e00dc763f9abcc4f340127",
+  "word_count": 791,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4",
+  "last_checked_at": "2026-12-16T03:40:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Lyria 4 maps out a structured outline — setting structure, tempo, instruments, style, and lyrics for tracks up to five minutes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:24+00:00",
+  "content_updated_at": "2026-12-16T03:40:24+00:00",
+  "path": "articles/google/2026/7a6dc645d37c2de9317c",
+  "classification_input_hash": "96e39aa46c22d44afb0f57e69d00fd5dd8413dd8ef4b27026505fad4161f4bea"
+}

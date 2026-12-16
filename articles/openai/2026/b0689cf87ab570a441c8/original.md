@@ -16,8 +16,6 @@ Testing and deploying a patch can still take days or weeks. Protecting a service
 
 Shirudo (Japanese for “shield”) is designed to help security teams navigate this tradeoff. Teams can test whether a temporary safeguard, called a shield, blocks the behavior that exposes a vulnerability while allowing legitimate requests through. Once an operator approves the shield, it can be deployed while the service continues running.
 
-## How Shirudo works
-
 Shirudo uses eBPF, a Linux technology that allows small programs to run at specific points inside the operating system. This makes it possible to observe suspicious activity and apply targeted security protections to running systems.
 
 ![The guardian agent uses eBPF instruments to observe kernel and network activity and eBPF controls to apply targeted protections.](https://images.ctfassets.net/kftzwdyauwt9/bScTLq9smNJq5XAlaHIQW/fab0e70b1aab8ca8dffb70a747056fd7/guardian-agent-desktop-light.png?w=3840&q=90&fm=webp)
@@ -33,15 +31,11 @@ OpenAI and Cisco are designing Shirudo around four core capabilities:
 
 The [<u>Shirudo technical walkthrough</u>(opens in a new window)](https://lpc.events/event/20/contributions/2437/) from the Linux Plumbers Conference shows how to [<u>apply a shield and verify it on the target host</u>(opens in a new window)](https://www.youtube.com/watch?v=4v2xA_NJHt0). The Java4Shell vulnerability is another example illustrating how a targeted shield can protect a running application while a permanent patch is being prepared. Using OpenAI's Codex, the team generated a shield that added an input check to Java's Base64 decoder and attached it directly to a running Elasticsearch process. When attempting to exploit the vulnerability, the shield rejected the malicious input, blocking the attack while Elasticsearch continued running. You can read more [<u>here</u>(opens in a new window)](https://isovalent.com/blog/post/cisco-openai-shirudo/).
 
-## Rethinking infrastructure
-
 Shirudo is a first step toward infrastructure that can adapt to emerging threats while remaining reliable. We want to strengthen the operating system foundations needed to deploy these protections at scale, including hardening the kernel and core services, limiting workload permissions, and making updates and recovery safer.
 
 Our long-term goal is to enable defenders and AI agents to quickly identify affected systems, validate protections, and deploy eBPF shields that block exploits without disrupting workloads. Applications should run with only the permissions they need, governed by policies that are automatically generated and maintained.
 
 We will combine frontier AI with security and infrastructure research to discover vulnerabilities and test defenses against realistic attacks. We aim to make it easier for operators to detect and contain compromises, prevent attackers from moving across systems, and restore services to a verified, known-good state. Hardware-backed attestation and independent network controls provide additional assurance even if individual systems are compromised.
-
-## Building in the open
 
 OpenAI and Cisco are open-sourcing [<u>Shirudo</u>(opens in a new window)](https://github.com/shirudo-dev/shirudo) so developers, security researchers, and infrastructure operators can inspect the code, test protections, and contribute to its development. Shirudo is licensed under BSD 2-Clause, with its BPF programs dual-licensed under BSD and GPL.
 

@@ -10,8 +10,8 @@ source_anchor: 250 poisoned documents can be enough to plant a backdoor during p
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-10T07:41:45+00:00'
-  input_hash: 8ed30492f90707eafceb9ed6b36a2b51cb22faaf3ce8b567099eba8737bf1dbf
+  checked_at: '2026-12-16T03:48:19+00:00'
+  input_hash: e7c5c8a86ac785c6159bff7c573bbfea9472c89af441c0d63daf90089814b5b7
 ---
 
 # Anthropic: Pretraining Data Can Play a Large Role in Misalignment

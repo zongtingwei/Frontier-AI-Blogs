@@ -48,10 +48,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated eleven GPT models at different reasoning-effort settings.",
+    "life-sciences": "a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
   "content_updated_at": "2026-12-15T16:54:28+00:00",
-  "path": "articles/openai/2026/c1a2af93db54bfcf7c21"
+  "path": "articles/openai/2026/c1a2af93db54bfcf7c21",
+  "classification_input_hash": "d7b290fb843032ea1968122d6776611e4e5f8eae9f7cd23b5c92b7a7ec02fb97"
 }

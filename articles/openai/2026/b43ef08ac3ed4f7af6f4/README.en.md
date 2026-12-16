@@ -1,17 +1,17 @@
-# Astra for Law leads in legal intelligence benchmarks
+# Astra for Law Leads in Legal Intelligence
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-17
 
-The updated Astra for Law is built on the GPT-6.2 Astra frontier model, paired with an expanded legal retrieval index of over 310 million URLs and lawyer-style research and drafting instructions. On Artificial Analysis's Harvey LAB-AA benchmark (120 assignments across 24 legal domains), it ranked first with full credit on 20.8% of assignments, averaging about 64,000 output tokens per task, and matched GPT-6 for the lowest material hallucination rate of 0.03 per task. On Vals AI's legal research benchmark, its full-credit rate rose from about 46% in September to 53.8% in the November 16 evaluation; ChatGPT Enterprise customers can apply for access through the Trusted Access Program.
+OpenAI announced an updated Astra for Law configuration, built on GPT-6.2 Astra, with an expanded legal search index and legal research instructions. On Artificial Analysis's LAB-AA benchmark (120 tasks), it earned full credit on 20.8% of tasks, ranking first, with about 64,000 output tokens per task on average and a material hallucination rate of 0.03 per task, tied for lowest with GPT-6. On the Vals AI legal research benchmark, the full pass rate rose from 46% to 53.8% within about two months (evaluated November 16, 2026), and the index grew to over 310 million URLs.
 
 ## Practical use
 
-Helps legal teams assess quantified performance for legal research, drafting, and review tasks, learn specific lawyer use cases such as adversarial argumentation, rule interpretation, external counsel communication, and policy workflow, and find how to request enterprise access.
+Readers get the specific LAB-AA and Vals AI scores, token usage, and hallucination rate comparisons for this legal model configuration, plus access paths for ChatGPT Enterprise customers via the Trusted Access Program (model name gpt-6.2-astra-law) and API requests.
 
 ## Evidence and limitations
 
-Benchmark scores reflect performance on specific test sets reported by Artificial Analysis, Vals AI, and Harvey, and do not equal real-world practice quality; the hallucination-rate comparison is limited to the 120 tasks in the same evaluation set; early-user use cases are self-reported by OpenAI without independent verification, and the September score is approximate.
+The figures come from vendor-reported benchmark results cited by OpenAI from Artificial Analysis, Harvey, and Vals AI, and do not reflect real-case outcomes. The blog also cites internal early-user examples from OpenAI, which are not independently verified.
 
 [Source](https://openai.com/index/astra-law-6-2)

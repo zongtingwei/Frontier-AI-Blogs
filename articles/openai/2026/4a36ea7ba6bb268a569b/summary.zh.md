@@ -1,22 +1,27 @@
 ---
 article_id: 4a36ea7ba6bb268a569b
-source_content_hash: 84aec1288757e4137ff477f0a62dfdfc0e8e099bc79fe12ac8ac1d42f6098dbf
-generated_at: '2026-11-13T06:18:53+00:00'
+source_content_hash: 1499cd8adec2119032136770bfd6df5be876d166b79643df0ab05d9a1f1074a0
+generated_at: '2026-12-16T03:46:09+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dfe5d3fa72944f
-source_anchor: Students need opportunities to experiment, develop responsible workflows,
-  understand its limitations
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1499cd8adec211903213
+source_anchor: providing more than 400 ChatGPT Edu
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-16T03:46:09+00:00'
+  source_content_hash: 1499cd8adec2119032136770bfd6df5be876d166b79643df0ab05d9a1f1074a0
+  reading_scope: full_text
 ---
 
-# OpenAI 扩大新闻业支持计划：从课堂到编辑部
+# OpenAI 扩展新闻业支持计划：向新闻学院提供 ChatGPT Edu 订阅
 
-文章介绍 OpenAI 扩大新闻教育和编辑部支持，为纽约市立大学 Newmark 新闻学院及西北大学 Medill 学院有意参与的研究生与教师提供逾400份 ChatGPT Edu 订阅。计划结合工具、培训和实践，探索公共记录分析、档案检索及新叙事形式，并强调核验、伦理和人的判断。文章还梳理与新闻组织的既有合作，通过工程人才、API 额度及共享经验支持地方和非营利媒体。
+博客介绍 OpenAI 在 2026–2027 学年与 CUNY Newmark J-School 的 Tow-Knight Center 和西北大学 Medill 的 Knight Lab 合作，向超过 400 名感兴趣的研究生和教师提供 ChatGPT Edu 订阅，帮助学生和教员在实践中学习 AI 使用。计划还包括与 American Journalism Project、Lenfest Institute、WAN-IFRA、INMA 等既有合作，覆盖非营利新闻机构、地方新闻组织和全球 165 多个新闻编辑室的培训与 API 额度支持。
 
-**阅读价值：**为新闻院校和编辑部规划 AI 培训提供参考，可将工具接入与责任流程、数据分析练习和跨机构经验共享结合。
+**阅读价值：**了解 OpenAI 官方在新闻教育和新闻编辑室方面的合作范围、参与机构名单与支持形式（订阅、API 额度、培训），可用于梳理新闻行业 AI 采用的项目生态。
 
-**证据与限制：**主要描述资源投入、合作范围与预期用途，未给出新闻准确性、教学效果或媒体收入改善的受控证据；订阅支持也不覆盖所有新闻院校。
+**证据与限制：**内容为 OpenAI 单方发布的合作介绍，效果未附独立评估数据；订阅面向'感兴趣'的研究生和教师，实际使用情况未说明；部分合作细节引用合作方表述，属自报信息。
 
 [原文](https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms)

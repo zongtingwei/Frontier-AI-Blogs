@@ -4,14 +4,14 @@
 
 Published: 2026-11-05
 
-Several Australian universities are working with OpenAI to bring AI tools, training, and governance into teaching and campus work. In an OpenAI-commissioned survey of over 1,000 students, 81% reported using AI multiple times a week and 79% wanted more real-project practice at school. Cases include a first-aid teaching simulation, robot-assisted parent-communication practice for teacher trainees, industry projects, and cyber defense, paired with phased tool rollout and clear assessment rules that balance AI practice with demonstrating students' own knowledge.
+UNSW Sydney, the University of Sydney, La Trobe University, and the University of Adelaide are partnering with OpenAI, giving students and staff access to ChatGPT Edu and tools like Codex. An OpenAI-commissioned survey of over 1,000 students found 81% use AI several times a week, 28% have built their own AI assistants, and 79% want more chances to use AI in real projects. The universities have also introduced AI usage policies, such as UNSW's "Can, Can't, Must" assessment framework and the University of Sydney's responsible AI framework.
 
 ## Practical use
 
-It gives universities case references for designing AI education: pairing tool access, discipline-context practice, and teacher support with assessment rules that allow, prohibit, or require AI use.
+Shows how universities are rolling out ChatGPT Edu in phases, designing AI-related courses and assessment frameworks, and includes cases like La Trobe's AI simulation teaching (the social practice chatbot Fletch) and Adelaide's use of OpenAI Daybreak Blue for defensive security work—useful references for institutions designing AI-supported learning.
 
 ## Evidence and limitations
 
-The survey reflects self-reported student behavior and attitudes and does not prove learning or employment outcomes. Some full rollouts, courses, and industry projects were future plans at the time, and the clinical simulation is not evidence of clinical efficacy.
+The survey is OpenAI-commissioned self-reported data reflecting student preferences and usage, not learning outcomes. The post is published by OpenAI, efficiency gains (e.g., development cycles shrinking from months to weeks) are La Trobe's self-reported claims, and rollout plans scheduled through 2027–2028 have not been verified in practice.
 
 [Source](https://openai.com/index/australian-universities-ai-native-graduates)

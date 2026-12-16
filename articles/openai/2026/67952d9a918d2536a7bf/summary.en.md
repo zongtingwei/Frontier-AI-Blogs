@@ -1,30 +1,30 @@
 ---
 article_id: 67952d9a918d2536a7bf
-source_content_hash: aee139ba002dccce7a27d45f9ba36ebf3bf7270892996ce8f77336c2ae6293f1
-source_summary_hash: e34803ae3abfa8adb2d9b2fe633bfddbb8a753f0938c2bd6c7005625422c0716
-generated_at: '2026-11-19T03:46:04+00:00'
+source_content_hash: fc035ee9a822ce7c18e1e3220e06e4d1bf054ce0b637cb677b4d2e5c51915d3f
+source_summary_hash: 02fdbaa5262b7ebb43659b6b54ab0592ba6107f0710304c2e8e827c6cd8fa839
+generated_at: '2026-12-16T03:46:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: we built the Codex sandbox so Codex can work in your existing environment
-  within filesystem and network limits
+  within filesystem and network limits you control
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:04+00:00'
-  input_hash: f2fdf61b5e718df0b4f422191454f2899aa70bd1cfb295ecadaa7180e532a4f4
+  checked_at: '2026-12-16T03:48:17+00:00'
+  input_hash: 4d014c5c19f94b2f521d026dbd664a23fc29c6f235e356bbfcc8f32ec8ce3ba8
 ---
 
 # Inside the Codex sandbox
 
-OpenAI explains the sandbox for its Codex agent: instead of VMs or containers, it uses OS-level facilities—macOS Seatbelt, Linux bubblewrap with seccomp-bpf, and the Windows MXC library—to restrict command filesystem reads/writes and network access within the user's existing environment. Permissions are defined via configurable permission profiles, with a built-in :workspace profile allowing writes in the workspace, broad read-only access, and no network; enterprises can layer profiles and constrain choices with requirements.toml. Network restrictions are enforced by a shared network proxy applying per-domain rules, with unmatched requests forwarded to the user or to auto-review for approval.
+OpenAI's blog explains how the Codex sandbox is designed: rather than VMs or containers, it uses the OS's native sandboxing to restrict filesystem and network access of commands within the user's existing environment. Permissions are configured via permission profiles; the default :workspace profile allows writes within the workspace (.git etc. read-only), broad reads, and no network. macOS uses Seatbelt (SBPL), Linux uses bubblewrap with seccomp-bpf, Windows is migrating to Microsoft's MXC library; a shared network proxy filters requests by domain rules, and the `codex sandbox` command lets developers reuse the sandbox in their own tools.
 
 ## Practical use
 
-Helps developers understand how Codex isolates command execution and its default permission trade-offs, so they can customize permission profiles, test configurations standalone with the codex sandbox command, or reuse the sandbox mechanism in their own tools (e.g., restricting MCP servers' write paths and network).
+Readers can learn how to define permission profiles in config.toml, configure network proxy domain rules and enterprise managed requirements, and use the `codex sandbox` command to test or wrap commands such as MCP servers to limit their file writes and network access.
 
 ## Evidence and limitations
 
-The sandbox is only one layer of defense-in-depth; the post notes malicious actions can still occur (e.g., injecting code into Git-ignored node_modules), some programs ignore proxy environment variables so wide wildcard rules can still allow DNS exfiltration, macOS Seatbelt is deprecated by Apple, and the Windows MXC migration is ongoing.
+The blog notes that Apple's Sandbox Profile Language is undocumented and sandbox-exec is deprecated, yet OpenAI plans to keep using Seatbelt; some Linux distributions disable user namespaces by default, which may affect bubblewrap. Deny globs are expanded only at startup so newly matching paths are not restricted at runtime, and the sandbox cannot stop all malicious behavior (e.g., injecting code into node_modules), requiring defense-in-depth with training and alignment.
 
 [Source](https://openai.com/index/inside-the-codex-sandbox)

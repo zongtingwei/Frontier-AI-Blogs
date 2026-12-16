@@ -1,22 +1,27 @@
 ---
 article_id: 742d30efdc4090c11a97
-source_content_hash: 598d1c628945c9f1b62b8702540d3489bbf8635ce6ffe343b098507e57c18cf5
-generated_at: '2026-11-13T06:17:26+00:00'
+source_content_hash: 1cf30812dfc863a507a954355f6da1044fbf210a90a7d6ae60046134a49c2150
+generated_at: '2026-12-16T03:45:58+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 36103b017dbb44
-source_anchor: With Ultrafast, they can investigate multiple potential causes at once
-  and get answers without splitting their attention.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1cf30812dfc863a507a9
+source_anchor: investigations into security issues used to take an hour or two
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-16T03:45:57+00:00'
+  source_content_hash: 1cf30812dfc863a507a954355f6da1044fbf210a90a7d6ae60046134a49c2150
+  reading_scope: full_text
 ---
 
-# Ultrafast 如何将 OpenAI 的事件调查从数小时缩短至数分钟
+# OpenAI 介绍用 Codex Ultrafast 将事故调查从数小时缩短到数分钟
 
-文章以 OpenAI 内部工程师访谈介绍 Codex 的 Ultrafast 高速模式，重点是并行排查可能原因、结合日志与 Slack 信息，并减少等待期间的注意力切换。一位受访者称，安全调查中汇总、规范化数据并形成决策背景的工作，从一至两小时缩短至十至十五分钟；其他例子涉及代码重构、每日事务摘要和浏览器表单操作。
+博客介绍 OpenAI 内部将 Codex 的高速模式 Ultrafast 用于事故响应：工程师让 Codex 同时监控和调查多个潜在原因，从日志、Slack 等数据源获取答案。数据显示中心安全架构师 AJ Trbojevic 表示安全调查过去需一到两小时，现在约 10 到 15 分钟，有时接近实时；Jeff Niu 称多数查询响应低于 30 秒。文中还提到 Ultrafast 让工程师更愿意做大型重构，并可用常驻 Codex 线程做每日日程和消息提醒。
 
-**阅读价值：**为事件响应团队提供多源信息调查与快速追问的工作流参考，也提示响应延迟会影响工程师是否愿意委派任务。
+**阅读价值：**了解 OpenAI 内部如何将高速 AI 代理用于事故响应、安全调查和日常辅助的具体工作流示例，可为设计低延迟 AI 协作流程提供参考。
 
-**证据与限制：**属于内部示例和个人经验，未披露统一测量方法、样本量或对照实验；所述调查耗时不等于事件恢复时长，也不能外推为所有团队的收益。
+**证据与限制：**为 OpenAI 自报的内部使用案例和员工个人感受，效率数据来自官方博客，无第三方验证；具体模型、指标口径和适用环境未详述。
 
 [原文](https://openai.com/index/openai-cut-incident-investigation)

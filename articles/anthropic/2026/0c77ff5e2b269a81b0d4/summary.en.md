@@ -1,30 +1,30 @@
 ---
 article_id: 0c77ff5e2b269a81b0d4
-source_content_hash: 52f02fde9cb101bd41c16ea25283f4187dc95c9863a175b5171f8a7d3d8067c1
-source_summary_hash: 5c4de65b1a79f16381946a9c43cf1a67c3cc339fce3447d7077aa3c436dd96ff
-generated_at: '2026-11-13T10:42:02+00:00'
+source_content_hash: 532d99a87b3b3f3638517f9afe8618edab0134ffc6661018c980160ca291adad
+source_summary_hash: 34d4f6eac5933450cb3ed64c4a66c02e3ff4a4bf02b317f70d502d427534943a
+generated_at: '2026-12-16T03:47:06+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'All three of these devices are still prototypes: they haven’t been
-  through electrical validation'
+source_anchor: 'design three electronic devices: a speakerphone, a voice-assistant
+  hub, and a handheld virtual pet'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:18+00:00'
-  input_hash: 337f9c681d4e3e4b87c93dc6332a9fae8b73434d26d3032ec3e84c4358dd3782
+  checked_at: '2026-12-16T03:48:14+00:00'
+  input_hash: 781ed189d27ec670dcbdd415506ae3cd553f6ca226b32fa75f9e472af34124de
 ---
 
 # Testing Claude on real-world electronics design
 
-The article reports that Claude Fable 5.2, with only light prompting, designed circuits, PCBs, enclosures, and firmware for a speakerphone, a voice-assistant hub, and a handheld virtual pet; Diode engineers manufactured prototypes that ran without circuit modifications. The model showed capabilities in routing adjustments, geometric reasoning, and handling manufacturing constraints; official scores were 69% on the internal PCB Gym and 83.5% on the public BenchCAD 2.1.
+Anthropic partnered with Diode Computers to have Claude Fable 5.2 design three devices (a USB speakerphone, a voice-assistant hub, and a handheld virtual pet) with minimal prompting, covering schematics, PCB component placement and routing, 3D-printed enclosures, firmware, and a bill of materials. Diode assembled the devices per its instructions and all three prototypes ran, with the speakerphone still working after several weeks of use. The report claims major gains over earlier models in geometric reasoning and routing: 69% on Diode PCB Gym (vs 25% for Fable 5) and 83.5% on BenchCAD 2.1, plus self-directed design fixes such as reassigning chip pins, rerouting traces, and running DFM and component availability checks.
 
 ## Practical use
 
-It provides concrete cases for using models in electronics prototyping, including datasheet lookup, layout iteration, manufacturing checks, and coordinating mechanical and electrical constraints.
+Shows the actual capability limits of a current Claude model across end-to-end electronics design tasks—PCB layout, routing, enclosure modeling, firmware, and manufacturing constraint checks—and provides reference benchmark scores (PCB Gym, BenchCAD 2.1).
 
 ## Evidence and limitations
 
-Only three early prototypes were validated, and physical fabrication and testing were done by engineers. The devices have not been through electrical validation, antenna tuning, thermal testing, or certification, were not designed for mass production, and benchmark scores cannot substitute for those engineering validations.
+The three devices are early prototypes not validated electrically, antenna-tuned, thermally tested, or certified, and not designed for mass production; Claude had no connection to test equipment or manufacturing machines, and prototypes were built and tested by Diode engineers. Results are vendor-reported from a single collaboration with a sample of only three devices, and long-term durability is unknown.
 
 [Source](https://www.anthropic.com/research/claude-electronics-design)

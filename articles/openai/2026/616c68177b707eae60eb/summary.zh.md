@@ -1,22 +1,28 @@
 ---
 article_id: 616c68177b707eae60eb
-source_content_hash: 459554c9003e4fa00e1fc486d0f5ee6e41085e04c04e4577aebb6c40611507cf
-generated_at: '2026-11-13T06:11:58+00:00'
+source_content_hash: 73c4595698b56e165c0c41daca9c686b99e29c1ad46f6206a2b32c22d0959309
+generated_at: '2026-12-16T03:45:52+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1c6da7e66b0bd5
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 73c4595698b56e165c0c
 source_anchor: In a survey of more than 1,000 Australian university students, 81%
-  said they already use AI
+  said they already use AI several times a week
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-16T03:45:51+00:00'
+  source_content_hash: 73c4595698b56e165c0c41daca9c686b99e29c1ad46f6206a2b32c22d0959309
+  reading_scope: full_text
 ---
 
-# 澳大利亚大学正在培养 AI 原生毕业生
+# 澳大利亚多所大学与 OpenAI 合作培养 AI 原生毕业生
 
-文章介绍澳大利亚多所大学与 OpenAI 合作，将 AI 工具、培训及治理逐步纳入教学与校园工作。OpenAI 委托的千余名大学生调查中，81%自报每周多次使用 AI，79%希望学校提供更多真实项目实践机会。案例包括急救教学模拟、机器人辅助师范生练习家长沟通、产业项目及网络防御，同时以分阶段工具开放和明确的考核规则，兼顾 AI 实践与学生自身知识能力的展示。
+博客介绍 UNSW Sydney、悉尼大学、La Trobe 大学和 Adelaide 大学与 OpenAI 的合作，包括向师生开放 ChatGPT Edu、引入 Codex 等工具。OpenAI 委托的千人调查显示 81% 学生每周多次使用 AI，28% 已自建 AI 助手，79% 希望大学提供更多在真实项目中使用 AI 的机会。各校还推出 AI 使用规范，如 UNSW 的“Can, Can't, Must”评估框架和悉尼大学的负责任 AI 框架。
 
-**阅读价值：**为高校设计 AI 教育提供案例参考：将工具访问、专业情境练习、教师支持与允许、禁止或要求使用 AI 的考核规则配套实施。
+**阅读价值：**了解高校如何分阶段推广 ChatGPT Edu、设计 AI 相关课程与评估框架，以及 La Trobe 的 AI 模拟教学（如陪练社交机器人 Fletch）和 Adelaide 大学用于防御性安全工作的 OpenAI Daybreak Blue 案例，可为教育机构设计 AI 支持的学习提供参考。
 
-**证据与限制：**调查反映学生自报行为和态度，不能证明学习或就业效果；部分全员开放、课程及产业项目仍是当时的未来计划，临床模拟也不构成临床疗效证据。
+**证据与限制：**调查为 OpenAI 委托的自报数据，反映学生意愿与使用情况而非学习成效；博客由 OpenAI 发布，效率提升（如开发周期从数月缩短至数周）为 La Trobe 自报；多数推广计划按当时公布时间表（至 2027、2028 年）推进，实际落地情况未经验证。
 
 [原文](https://openai.com/index/australian-universities-ai-native-graduates)

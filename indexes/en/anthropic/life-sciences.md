@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**68 blog posts** · English summaries and archived originals
+**70 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 34 |
+| [2026](#2026) | 36 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 25 |
@@ -16,7 +16,17 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 34 blog posts</summary>
+<summary>View 36 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [Making Claude Science easier to use and share](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.en.md) | [↗](https://claude.com/resources/articles/claude-science-easier-to-use-and-share) | [Chinese](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.md) |
+| 2026&#8209;12&#8209;15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.en.md) | [↗](https://www.anthropic.com/institute/scaling-agents) | [Chinese](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 3 blog posts</summary>

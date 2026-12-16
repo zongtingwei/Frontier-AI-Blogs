@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:13.378Z",
+  "sitemap_lastmod": "2026-12-15T21:05:05.250Z",
   "title": "ChatGPT is now a partner for your most ambitious work",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-12-15T16:54:50+00:00",
+  "last_attempt_at": "2026-12-16T03:41:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
@@ -22,24 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "788ab0aa6802833e6d9cd1c3d5fcd0847fb693c98456d019de278fc7ad5db05b",
-  "word_count": 2478,
+  "content_hash": "cc8d9b0074fb082531072700af1f7f3f90798a9bfa29cfbf1f9be3908d77f125",
+  "word_count": 2422,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "GPT‑5.6 makes ChatGPT state of the art at reasoning through multi-step tasks and creating materials that follow your templates and reference files.",
-    "productivity": "In finance, ChatGPT Work reduced month-end close and forecasting from days to hours by helping teams find source data, move it into Excel or Sheets, reconcile it, create slides, and verify the results."
+    "llm": "ChatGPT Work is powered by our latest frontier model, GPT‑5.6",
+    "productivity": "ChatGPT Work reduced month-end close and forecasting from days to hours"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
-  "last_checked_at": "2026-12-15T16:54:53+00:00",
+  "last_checked_at": "2026-12-16T03:41:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:58+00:00",
-  "content_updated_at": "2026-12-15T06:05:24+00:00",
+  "content_updated_at": "2026-12-16T03:41:27+00:00",
   "path": "articles/openai/2026/2015b07b78a1afecfd58",
   "feed_published_at": "2026-07-09",
   "resource_links": [
@@ -52,5 +52,5 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "classification_input_hash": "af4424718573cbd9da31ee66947399be385e58b62138a1c48655d0c409bfd822"
+  "classification_input_hash": "49a681be50ffbc984fe75f2800c2a628990ba90ee49a304b77244e1c303a31a9"
 }

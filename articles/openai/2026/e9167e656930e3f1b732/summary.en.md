@@ -1,29 +1,29 @@
 ---
 article_id: e9167e656930e3f1b732
-source_content_hash: 7c7724cc1313d9edfb8e544612ac0f13987102c956cc8e753b77064b43834071
-source_summary_hash: 4c9b7b6f22570938b61023b57d099dec92c0958e8e29d29b927b7d1a3a3cc83b
-generated_at: '2026-11-13T10:55:49+00:00'
+source_content_hash: 98113bfb1eb4b69a2a4e0b63146fe49cd8d4d5b25da03ed9384e3ca6152da512
+source_summary_hash: b73b05383e135975d52abf03df9859fd56674831486bb592f7fae459823a9262
+generated_at: '2026-12-16T03:47:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our datapoint analysis pipeline flagged 200 (27.4%) broken tasks
+source_anchor: we estimate that ~30% of SWE-bench Pro tasks are broken
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: c65aed136cbb903fc0da46f6fba3e269b2e9e6f8f51abba8b4b18998b1a9b88b
+  checked_at: '2026-12-16T03:48:12+00:00'
+  input_hash: 77fd23549fb9c0091ee3cb0449c1eeac078a032b241a892c4515eb330d8ee8d7
 ---
 
 # Separating signal from noise in coding evaluations
 
-OpenAI audited the 731 public tasks in SWE-Bench Pro, automatically flagging 286 suspected problem tasks, then ran agent-assisted investigations and review of each flagged task by five engineers. The two review tracks respectively identified 200 and 249 tasks with issues undermining evaluation validity, including overly strict tests, missing requirements, insufficient coverage, and misleading prompts. Based on this, OpenAI estimates roughly 30% of tasks are problematic, retracts its earlier recommendation to use the benchmark, and calls for stronger task design and quality checks focused on model capabilities.
+OpenAI audited the public 731-task set of the coding benchmark SWE-Bench Pro, using an automated pipeline to flag 286 suspected-defective tasks and then having a Codex-based investigation agent review them, supplemented by human annotation from 5 senior engineers. The agent pipeline flagged 200 tasks (27.4%) as broken, while human annotation identified 249 (34.1%); OpenAI estimates about 30% of tasks are problematic. The main defect categories are overly strict tests, underspecified prompts, low-coverage tests, and misleading prompts, and OpenAI retracted its earlier recommendation to switch to SWE-Bench Pro.
 
 ## Practical use
 
-Provides a concrete audit process and problem taxonomy for coding benchmarks, helping distinguish genuine model failures from test misjudgments and cases where incomplete implementations still pass tests.
+Provides grounds for questioning model pass rates on SWE-Bench Pro and demonstrates a reusable agent-assisted audit workflow for checking benchmark data quality at scale, useful for benchmark designers for its problem taxonomy and methodology.
 
 ## Evidence and limitations
 
-The deep review focused on the automatically flagged subset, so other problems may have been missed, and human and agent judgments diverged. The ~30% figure is an estimate from this audit and should not be used directly to adjust all model scores.
+The audit covered the public 731-task set, with detailed checks focused on the subset flagged by the initial screening rather than a full item-by-item human review; it is a blog assessment of the dataset at that time. The agent and human annotations disagreed on category assignment (74% overlap), and conclusions cannot be extrapolated to other benchmarks or other points in time.
 
 [Source](https://openai.com/index/separating-signal-from-noise-coding-evaluations)

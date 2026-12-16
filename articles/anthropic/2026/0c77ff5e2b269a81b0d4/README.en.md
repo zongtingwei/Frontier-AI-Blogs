@@ -4,14 +4,14 @@
 
 Published: 2026-11-09
 
-The article reports that Claude Fable 5.2, with only light prompting, designed circuits, PCBs, enclosures, and firmware for a speakerphone, a voice-assistant hub, and a handheld virtual pet; Diode engineers manufactured prototypes that ran without circuit modifications. The model showed capabilities in routing adjustments, geometric reasoning, and handling manufacturing constraints; official scores were 69% on the internal PCB Gym and 83.5% on the public BenchCAD 2.1.
+Anthropic partnered with Diode Computers to have Claude Fable 5.2 design three devices (a USB speakerphone, a voice-assistant hub, and a handheld virtual pet) with minimal prompting, covering schematics, PCB component placement and routing, 3D-printed enclosures, firmware, and a bill of materials. Diode assembled the devices per its instructions and all three prototypes ran, with the speakerphone still working after several weeks of use. The report claims major gains over earlier models in geometric reasoning and routing: 69% on Diode PCB Gym (vs 25% for Fable 5) and 83.5% on BenchCAD 2.1, plus self-directed design fixes such as reassigning chip pins, rerouting traces, and running DFM and component availability checks.
 
 ## Practical use
 
-It provides concrete cases for using models in electronics prototyping, including datasheet lookup, layout iteration, manufacturing checks, and coordinating mechanical and electrical constraints.
+Shows the actual capability limits of a current Claude model across end-to-end electronics design tasks—PCB layout, routing, enclosure modeling, firmware, and manufacturing constraint checks—and provides reference benchmark scores (PCB Gym, BenchCAD 2.1).
 
 ## Evidence and limitations
 
-Only three early prototypes were validated, and physical fabrication and testing were done by engineers. The devices have not been through electrical validation, antenna tuning, thermal testing, or certification, were not designed for mass production, and benchmark scores cannot substitute for those engineering validations.
+The three devices are early prototypes not validated electrically, antenna-tuned, thermally tested, or certified, and not designed for mass production; Claude had no connection to test equipment or manufacturing machines, and prototypes were built and tested by Diode engineers. Results are vendor-reported from a single collaboration with a sample of only three devices, and long-term durability is unknown.
 
 [Source](https://www.anthropic.com/research/claude-electronics-design)

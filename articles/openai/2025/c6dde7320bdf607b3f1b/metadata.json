@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:49.338Z",
+  "sitemap_lastmod": "2026-12-15T23:32:24.479Z",
   "title": "OpenAI and Greek Government launch ‘OpenAI for Greece’",
   "published_at": "2025-09-05",
-  "last_attempt_at": "2026-11-16T08:41:27+00:00",
+  "last_attempt_at": "2026-12-16T03:42:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/openai-for-greece",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "acf858798484576a8d814e85765f144c61ab3c8a59a35a4af28b2d84c9d5dd7f",
-  "word_count": 789,
+  "word_count": 892,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-for-greece",
-  "last_checked_at": "2026-11-16T08:41:30+00:00",
+  "last_checked_at": "2026-12-16T03:42:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

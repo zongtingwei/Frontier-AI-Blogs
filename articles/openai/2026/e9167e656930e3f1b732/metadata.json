@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "98113bfb1eb4b69a2a4e0b63146fe49cd8d4d5b25da03ed9384e3ca6152da512",
   "word_count": 1288,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we estimate that \\~30% of SWE-bench Pro tasks are broken, and advise that model developers carefully examine results"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
   "last_checked_at": "2026-12-15T16:54:54+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   ],
   "page_published_at": "2026-07-08",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9460f593c681c5240a8f07ec101f12f8c02b41f0a5922c48422bc12e6a9f21f0"
 }

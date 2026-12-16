@@ -1,30 +1,29 @@
 ---
 article_id: d78a27ea5811605b88b5
-source_content_hash: 8d20de740442203fd35b0ac1090576cd3378c1ba703bfbc7bb590380366d74b1
-source_summary_hash: 600a0f07949b19dfc67b4dbf63f68a9d128ee594430a4cc62d7b3bd093c57d9b
-generated_at: '2026-11-13T10:45:45+00:00'
+source_content_hash: d03b87e56afc01ce9772d745e38b3ed5d7b0d2ff5d6e08d371a9442dee59a990
+source_summary_hash: fcc697636ebb4d69ea728d54bea4369d9f19f1e6e614642766cb75cbe213d198
+generated_at: '2026-12-16T03:47:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We have found no evidence that OpenAI products or user data were compromised
-  or exposed.
+source_anchor: downloaded and executed a malicious version of Axios (version 1.14.1)
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: ae3c676c5995f5f63a4072d75d2eb2cd4af83fef2d3b45bdf8cf90f696e407e3
+  checked_at: '2026-12-16T03:48:14+00:00'
+  input_hash: 96fbef271448da3f99702c980cb170b11a670201c4d143637c079d3bc699384d
 ---
 
-# Our response to the Axios developer tool compromise
+# OpenAI's response to the Axios developer tool compromise
 
-OpenAI disclosed that on March 31, 2026, its macOS signing workflow downloaded and executed the malicious Axios 1.14.1; the workflow had access to code-signing certificates and notarization material. The company judged that certificates were likely not exfiltrated but treated them as compromised and rotated them, requiring users to update affected apps by May 8. The investigation found no evidence that user data, products, or released software were compromised, attributing the root cause to the workflow using a floating tag without a minimum publish-age setting for new packages.
+On March 31, 2026, the third-party developer library Axios was compromised in a software supply chain attack, and a GitHub Actions workflow OpenAI uses for macOS app signing downloaded and executed the malicious version (1.14.1). Analysis suggests the signing certificate was likely not stolen, but OpenAI treated it as compromised and rotated it; it confirmed no misuse of the signing material and found no evidence that products or user data were affected. macOS users are asked to update ChatGPT Desktop, Codex App, Codex CLI, and Atlas to versions signed with the new certificate by May 8, 2026.
 
 ## Practical use
 
-A concrete case of assessing signing-credential risk, certificate rotation, notarization verification, and client update arrangements in a software supply chain incident, useful for reviewing build and release pipelines.
+Helps macOS users decide whether to update OpenAI desktop apps, covering affected versions, the update deadline, the conclusion that passwords and API keys were unaffected, and how to avoid fake installers from email or third-party sites. For developers, the root cause was workflow misconfiguration (floating tags instead of pinned commit hashes, no minimumReleaseAge), a useful CI/CD security lesson.
 
 ## Evidence and limitations
 
-'No evidence found' and 'likely not stolen' are not absolute exclusion; conclusions rest on the investigation at the time, the scope covers the affected macOS apps, and the update deadline and versions are historical remediation requirements.
+This is OpenAI's official statement and self-assessment of the incident at the time; timelines, version numbers, and follow-up actions should be verified against the official page. The attack was a third-party-reported supply chain compromise, so the actual impact depends on official forensic analysis, and 'no evidence of impact' does not fully rule out risk.
 
 [Source](https://openai.com/index/axios-developer-tool-compromise)

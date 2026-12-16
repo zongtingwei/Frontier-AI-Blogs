@@ -1,0 +1,120 @@
+{
+  "id": "a97f5886210b87424268",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-16T03:38:42+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-16T03:40:21+00:00",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+  "description": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.",
+  "author": {
+    "@type": "Person",
+    "name": "Google DeepMind Science team"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2611.21749",
+    "https://github.com/ESCOMP/CESM",
+    "https://github.com/Electrostatics/apbs",
+    "https://github.com/Electrostatics/pdb2pqr",
+    "https://github.com/cp2k/cp2k",
+    "https://github.com/forlilab/AutoDock-Vina",
+    "https://github.com/grimme-lab/xtb",
+    "https://github.com/iRASPA/RASPA3",
+    "https://github.com/lammps/lammps",
+    "https://github.com/pmhayden/passive-quantum-memory",
+    "https://github.com/swat-model/swatplus",
+    "https://github.com/tblite/tblite",
+    "https://github.com/wrf-model/WRF/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2611.21749",
+      "label": "preprint"
+    },
+    {
+      "url": "https://github.com/pmhayden/passive-quantum-memory",
+      "label": "passive 3D quantum memory"
+    },
+    {
+      "url": "https://github.com/cp2k/cp2k",
+      "label": "CP2K"
+    },
+    {
+      "url": "https://github.com/grimme-lab/xtb",
+      "label": "xTB"
+    },
+    {
+      "url": "https://github.com/tblite/tblite",
+      "label": "tblite"
+    },
+    {
+      "url": "https://github.com/Electrostatics/apbs",
+      "label": "APBS"
+    },
+    {
+      "url": "https://github.com/Electrostatics/pdb2pqr",
+      "label": "PDB2PQR"
+    },
+    {
+      "url": "https://github.com/forlilab/AutoDock-Vina",
+      "label": "AutoDock Vina"
+    },
+    {
+      "url": "https://github.com/lammps/lammps",
+      "label": "LAMMPS"
+    },
+    {
+      "url": "https://github.com/swat-model/swatplus",
+      "label": "SWAT+"
+    },
+    {
+      "url": "https://github.com/ESCOMP/CESM",
+      "label": "CESM®"
+    },
+    {
+      "url": "https://github.com/wrf-model/WRF/",
+      "label": "WRF®"
+    },
+    {
+      "url": "https://github.com/swat-model/swatplus",
+      "label": "SWAT+"
+    },
+    {
+      "url": "https://github.com/iRASPA/RASPA3",
+      "label": "RASPA3"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "18cf462864871e19d1e531be0173560a79efe9ebccaeb74c0b88b5e3e613f5dd",
+  "word_count": 2042,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+  "last_checked_at": "2026-12-16T03:40:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we ran an autonomous swarm of Gemini agents on challenging CASP17 targets",
+    "life-sciences": "We worked with Gemini models in Antigravity to design and experimentally test more than 800 enzymes across three increasingly complex reactions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-16T03:40:23+00:00",
+  "content_updated_at": "2026-12-16T03:40:23+00:00",
+  "path": "articles/google/2026/a97f5886210b87424268",
+  "classification_input_hash": "0c35b9a58e2982cfcf6851ce0c5caa7ee82e84aa96fc230fac70efcbbccb1c92"
+}

@@ -65,10 +65,15 @@
   "last_checked_at": "2026-12-15T16:54:35+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6 Astra was essential to turning the refinement idea into a working construction. It suggested the right way to carry a given set of force fields onto finer grids"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:48+00:00",
   "content_updated_at": "2026-12-15T16:54:35+00:00",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d68cc27a3b2801c369ea08358be121a039394f05668ee97b58731a601d3b23b1"
 }

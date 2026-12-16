@@ -1,8 +1,8 @@
 ---
 article_id: 8e6b1c07d0ac437b5810
-source_content_hash: 2a02d65f913e281c70721a787d73bfbcf6a8b08699f5677ca6d8384a04c37653
-source_summary_hash: 52c3b55fe5068b1d9ed79b2714a9ba75d40889f9a67eadbf347fb9c5579031a3
-generated_at: '2026-12-15T03:54:24+00:00'
+source_content_hash: 6ccf638f6b40f80bed963b43db2ef0438a94d7ff76b6fcfda70081540a11afb1
+source_summary_hash: 98ac49d6ac790d06154d5f061416b0177f2deb5d4be27bd033d22e11143efd1d
+generated_at: '2026-12-16T03:48:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: absorbed nearly twice as much energy as the rectangular blank whi
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:55:27+00:00'
-  input_hash: 30ee0901fa10e0fda515bdee01fb19dd14825d30e0218cd688f522d6928318c7
+  checked_at: '2026-12-16T03:48:32+00:00'
+  input_hash: bd3a0f2ffc366983308f74a42f1c492fede4a8d887bcf53eb0ef044e091bd9a0
 ---
 
 # How Mazda and OpenAI are rethinking automotive design with Astra
 
-OpenAI's Forward Deployed Engineers worked with Mazda's crash safety and aerodynamics teams, using Astra to model in Siemens NX, mesh in HyperMesh, run crash and OpenFOAM aerodynamic simulations, and iterate autonomously. In simulation, a crash can absorbed nearly twice as much energy as a rectangular blank while weighing less, with the same peak force; a face upper panel saw dozens of designs tested in about 24 hours, reducing local pressure loss by 12.8% versus the production panel, though higher-fidelity whole-vehicle simulations showed total drag actually increased. The team also ran four groups of four agents to optimize the 2017 Mazda CX-5's aerodynamics, with OpenFOAM simulations estimating 9.3% drag reduction; after training a surrogate model on the DrivAerML dataset (400 vehicles), Astra's drag prediction error dropped from 5.7% zero-shot to 0.95%, and a four-hour search over 1,200+ designs found a design predicted to cut whole-vehicle drag by 8%.
+OpenAI and Mazda used Astra to autonomously design a crash energy-absorbing box (in simulation, absorbing nearly twice as much energy as a rectangular blank with unchanged peak force) and to optimize a front fascia panel (dozens of designs tested in 24 hours; local pressure losses reduced 12.8%, though overall vehicle drag worsened). They then ran four groups of four agents in parallel to optimize a 2017 Mazda CX-5, with long OpenFOAM simulations estimating a 9.3% reduction in vehicle drag. Astra built a surrogate model on the DrivAerML dataset, cutting drag prediction error from 5.7% zero-shot to 0.95%, and used the surrogate to explore over 1,200 designs in four hours, predicting an 8% drag reduction.
 
 ## Practical use
 
-Demonstrates a concrete AI-agent workflow closing the loop on design, meshing, simulation, and optimization, including parallel multi-agent collaboration, shared message boards, and surrogate models to accelerate optimization. Useful reference for engineering simulation automation and the research challenge of 'surrogate error exploitation'.
+Shows concrete workflows for AI agents in crash-safety and aerodynamic simulation optimization (Codex skills, Siemens NX, HyperMesh, OpenFOAM), multi-agent collaboration patterns, and surrogate-model-accelerated design exploration with error figures.
 
 ## Evidence and limitations
 
-All reported performance gains (energy absorption, pressure loss, 9.3% and 8% drag reductions) are simulation or surrogate-model predictions, with no physical prototypes or wind tunnel validation reported; the crash can result is a single-component simulation. The case where component-level gains led to higher whole-vehicle drag shows component optimization cannot be directly extrapolated to vehicle-level benefits.
+Main results are simulation-based: for example, the fascia improvement increased rear drag in higher-fidelity full-vehicle STAR-CCM+ simulations; surrogate-based optimization risks exploiting model error; no physical wind-tunnel or real-world validation is reported. Crash energy absorption and internal benchmark scores are company-reported results.
 
 [Source](https://openai.com/index/mazda-openai-automotive-design-astra)

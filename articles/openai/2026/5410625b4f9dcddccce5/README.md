@@ -1,17 +1,17 @@
-# CodeRabbit 设计师用 Codex 将设计直接上线
+# CodeRabbit 设计师用 Codex 将设计直接送入生产环境
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-14
 
-博客介绍 CodeRabbit 产品设计师 Isabella Wang 用 Codex 完成从设计到上线的完整流程：入职当天完成首个 PR，日常从 Figma 设计生成可交互预览并自行开 PR。在重设计审查评论时，她探索约 30 个方向后做出 ASCII 兔子吃胡萝卜的加载动画，据其估计探索与制作约 2 小时，最终版约 20 分钟，手工绘制则需一周以上。动画以 GIF 形式在 GitHub Markdown 中上线，并在社交媒体上获得积极反馈。
+博客介绍 CodeRabbit 产品设计师 Isabella Wang 使用 Codex 改变工作流程：她从 Figma 设计出发，用 Codex 生成交互预览并自行开 PR 发布，入职当天完成首个生产改动。在重设计审查评论时，她探索约30个方向后选定 ASCII 兔子吃胡萝卜加载动画，估计方向探索和动画制作约2小时，其中最终 ASCII 版本约20分钟，手工制作估计需一周以上。动画以 GIF 形式在 GitHub Markdown 中发布，上线后在社交媒体获得积极反馈。
 
 ### 用途
 
-展示设计师借助 Codex 跳过工程交接、自行实现并上线变更的具体工作流，可参考其从设计稿到 PR 的操作方式，以及在 GitHub Markdown 限制（颜色、文字样式、下拉菜单）下做加载动画的适配经验。
+展示设计师借助 Codex 从构思到实现再到上线的完整流程，可作为设计-工程协作方式转型和 AI 辅助制作小型动画的参考案例。
 
 ### 证据与限制
 
-内容为 OpenAI 官方客户故事，数据（2 小时、20 分钟、一周以上、约 30 个方向）均来自受访者个人估计与自述，非第三方验证；效率提升表述（如“快一百倍”）属主观感受，不能作为普遍结论。
+内容为 OpenAI 客户案例中个人与公司自述，时间和效率数字为本人估计，未独立验证；产品功能描述以博客发布时为准。
 
 [原文](https://openai.com/business/customer-stories/coderabbit-design-production-codex)

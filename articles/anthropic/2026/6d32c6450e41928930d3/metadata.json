@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-09",
   "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
-  "last_attempt_at": "2026-11-16T02:54:32+00:00",
+  "last_attempt_at": "2026-12-16T03:40:52+00:00",
   "published_at": "2026-11-09",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -23,28 +23,28 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046",
-  "word_count": 3448,
+  "content_hash": "6330aae50f7be466f5fd51438be1d862cc3612cc576ce04c97286aa02d537aa1",
+  "word_count": 3850,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Higher effort helps when the model needs to think longer, call more tools, or check its own work more.",
-    "productivity": "Keep small models on work where a mistake is cheap to spot, like finding files, running tests and reading logs. Keep code edits and judgment calls on the main model."
+    "llm": "On FrontierCode 2.0, Fable 5.2 at `high` scored about level with Opus 5.5 at `max` (45.3% vs. 45.5%) for roughly half the cost per task.",
+    "productivity": "If you build on the Claude Platform or work in Claude Code, you may be wondering which model to use for your common tasks."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
-  "last_checked_at": "2026-11-16T02:54:32+00:00",
+  "last_checked_at": "2026-12-16T03:40:54+00:00",
   "last_error": null,
-  "etag": "W/\"e8bc1f96dc83ab5690b6d84b04bbe0c8\"",
+  "etag": "W/\"1fafc8c992a11a6439f2bf9a50f699ab\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
-  "content_updated_at": "2026-11-14T03:26:11+00:00",
+  "content_updated_at": "2026-12-16T03:40:54+00:00",
   "path": "articles/anthropic/2026/6d32c6450e41928930d3",
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "941be16b36b66bd3771c33bdbeca2bdaa8d638cc055e06ded718b17ccb32190f",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "9840dd5e9c53828afca9af2a30280da4f20f84bddb801a94c14c99b7f5c384f0"
 }

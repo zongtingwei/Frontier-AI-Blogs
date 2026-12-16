@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7",
   "word_count": 1108,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we've developed tasks that require agents to configure agreements, approvals, and reusable legal terms",
+    "productivity": "11 tasks across legal, commercial, and procurement work. These included tasks like setting up nondisclosure agreements, creating procurement approval processes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
   "last_checked_at": "2026-12-15T16:54:42+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-10-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bd6a11c8b4db49afdeb1ee4cc24469f869f446d152b5cc404a65edef39b6b86f"
 }

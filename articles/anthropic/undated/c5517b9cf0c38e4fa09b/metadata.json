@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Processes more than 132,345 documents a month, 74% of them with no human touch"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T16:54:16+00:00",
   "content_updated_at": "2026-12-15T16:54:16+00:00",
-  "path": "articles/anthropic/undated/c5517b9cf0c38e4fa09b"
+  "path": "articles/anthropic/undated/c5517b9cf0c38e4fa09b",
+  "classification_input_hash": "98dcd34fa389fae2310e36801750c514a1c6767f1226f25ec08f05608cb07e2c"
 }

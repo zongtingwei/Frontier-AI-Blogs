@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "5c91cc63fb6bcc460bcdd69e77d195aaa5dbc832f233782baedd481958f6ec3c",
   "word_count": 766,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Marketing and copywriting account for 26 percent of active entrepreneurs’ activity, followed by customer communication at 11 percent and legal and compliance questions at 10 percent."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-first-hire-small-business",
   "last_checked_at": "2026-12-15T16:54:56+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
   ],
   "page_published_at": "2026-05-25",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b3fcad9f67dd39fedbf04a15fc55e9b53143a349a0b06b3e71e83b9c2ae7aa6b"
 }

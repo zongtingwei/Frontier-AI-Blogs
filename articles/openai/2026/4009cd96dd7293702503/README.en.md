@@ -1,17 +1,17 @@
-# Reconstructing molecular structures with AI
+# Reconstructing molecular structures with AI: Introducing CryoAnalysisBench for cryo-EM
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-10
 
-OpenAI and Ligo Biosciences released CryoAnalysisBench, a benchmark of 100 tasks covering density map reconstruction, atomic model building, local resolution improvement, and end-to-end pipelines. GPT-6.2 Astra can autonomously reconstruct density maps from raw microscope movies and build atomic models from sequences, writing its own GPU analysis software rather than relying on RELION or Coot; on three standard samples its half-map resolutions came within 0.1 Å of deposited structures (apoferritin 1.50 Å, beta-galactosidase 1.76 Å, 20S proteasome 2.03 Å), with some tasks completed within hours. For model building, over 80% of complexes had backbones matching expert structures (C-alpha lDDT >= 0.85).
+The post introduces CryoAnalysisBench, a benchmark built by OpenAI and Ligo Biosciences with 100 tasks covering density map reconstruction, atomic model building, local resolution improvement, and full pipeline from raw movies to models. It reports that GPT-6.2 Astra can autonomously write GPU code to perform cryo-EM analysis in an isolated container without specialized software like RELION or Coot and without internet access. On three standard samples it matched published half-map resolutions within 0.1 Å (apoferritin 1.50 Å, β-galactosidase 1.76 Å, 20S proteasome 2.03 Å), completed some datasets within hours, and achieved over 80% of complex backbone Cα lDDT above 0.85 in model building.
 
 ## Practical use
 
-Useful for understanding the current capability limits of AI agents in cryo-EM analysis, benchmark task design and evaluation methods, and failure cases (where early decisions affect later analysis), as a reference for assessing automation of structural biology workflows.
+Readers learn the benchmark's task composition (50 density map reconstruction, 30 model building, 10 full pipeline, 10 local resolution), its evaluation method (comparison to expert-published structures), and Astra's specific results, useful for gauging the real capability limits of AI agents in cryo-EM data analysis.
 
 ## Evidence and limitations
 
-Results are based on the blog's officially reported benchmarks; Astra mainly reaches near-expert performance on relatively simple complexes, and the resolution and lDDT figures are self-reported, not independently peer-reviewed. Failure cases show performance is not fully reliable and it does not replace expert judgment.
+Results come from OpenAI's self-built benchmark and self-reported evaluation, with expert-level performance mainly on easier complexes; in some failure cases Astra's early decisions affected later analysis, so reliability needs improvement. The conclusions reflect benchmark performance only, not independent wet-lab or clinical validation.
 
 [Source](https://openai.com/index/reconstructing-molecular-structures-with-ai)

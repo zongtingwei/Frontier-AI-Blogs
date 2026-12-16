@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-The blog describes three updates to ChatGPT for Healthcare: computer-use agents that perform multi-step operations across existing medical software (with access controls and audit logs, and partnerships with Abridge, Cigna Healthcare, and CVS Health); improved trusted clinical retrieval, which scored higher across eight dimensions (including factual correctness and safety) in blind evaluations by over 1,300 physicians; and healthcare model configurations via the Responses API, where GPT-6.2 Astra ranked first on HealthBench Professional (525 physician-written tasks) with an adjusted score of 74.4%, averaging 23 seconds per result at $1.37 per response versus $2.90 for Claude Fable 5.2. Twenty-plus new healthcare plugins were also added, covering clinical care, care coordination, and operations.
+The post announces three updates to ChatGPT for Healthcare: a computer-using agent that performs multi-step actions across existing medical software (with access controls and audit logs), improved trusted clinical search with citations, and healthcare model configurations in the Responses API for developers (GPT-6.2 Astra and GPT-6.2 Sol). OpenAI reports that in blind evaluations physicians rated the updated clinical Q&A more highly across all eight dimensions; the GPT-6.2 Astra healthcare configuration scored 74.4% on HealthBench Professional (525 physician-written tasks), above Claude Fable 5.2, with roughly 23-second average response times and API cost of $1.37 vs $2.90. More than 20 healthcare plugins were also added (e.g., Luma Health, TriZetto, Metriport, UpToDate Expert AI), covering appointment coordination, insurance eligibility verification, and record retrieval.
 
 ## Practical use
 
-Helps healthcare organizations evaluate how AI agents can be deployed in administrative and clinical workflows like referral handling and document routing; developers can use the healthcare model configuration in the Responses API to build citation-backed clinical retrieval applications. The plugin list and five example scenarios (appointment confirmation, post-discharge follow-up, internal policy lookup, MRI price comparison, referral summary) serve as workflow design references.
+Helps care teams understand how to use the agent for administrative workflows like referrals and document routing, and how plugins can check policies, insurance, and costs within one conversation; developers can use the healthcare model configurations and benchmark scores to guide model selection.
 
 ## Evidence and limitations
 
-Benchmark scores, response times, and costs are OpenAI-reported comparisons, not independently third-party verified or clinical-outcome studies; the physician blind evaluations are internal assessments. HIPAA compliance requires BAA-covered services with properly configured security settings, and feature availability is subject to official release conditions at the time.
+All evaluation figures (blind ratings, HealthBench scores, cost comparisons) are company-reported, under conditions of enabled web search and maximum reasoning tier; vendor and customer examples are self-reported without independent verification; HIPAA compliance requires a BAA and appropriate security settings.
 
 [Source](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)
