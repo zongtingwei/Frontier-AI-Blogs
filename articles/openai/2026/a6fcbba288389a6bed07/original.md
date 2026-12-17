@@ -12,9 +12,13 @@ Today we are starting to roll out **Trusted Contact,** an optional safety featur
 
 Trusted Contact builds on [parental controls safety notifications(opens in a new window)](https://chatgpt.com/parent-resources/), which allow parents or guardians to receive alerts when there are signs of acute distress for a linked teen account. Now, we are extending our safety alert options so anyone over 18 can choose to add someone they trust as their Trusted Contact.
 
+## How Trusted Contact works
+
 [<u>Expert guidance</u>(opens in a new window)](https://www.cdc.gov/suicide/pdf/preventionresource.pdf) identifies social connection as one of the most important protective factors to reduce suicide risk. [<u>Trusted Contact</u>(opens in a new window)](https://help.openai.com/en/articles/20001105-trusted-contacts-in-chatgpt) is designed to encourage connection with someone the user already trusts. It does not replace professional care or crisis services, and is one of several layers of safeguards to support people in distress. ChatGPT will still encourage users to contact crisis hotlines or emergency services when appropriate.
 
 “Psychological science consistently shows that social connection is a powerful protective factor, especially during periods of emotional distress. Helping people identify a trusted person in advance, while preserving their choice and autonomy, can make it easier to reach out to real-world support when it matters most.”
+
+## Trusted Contact follows a few steps:
 
 - Users can add one adult (18+ Globally or 19+ in South Korea) as their Trusted Contact from their ChatGPT settings.
 - The Trusted Contact will receive an invitation explaining their role and must accept the invitation within one week in order for the feature to become active. If the Trusted Contact declines, the user can choose to add a different adult.
@@ -27,11 +31,15 @@ Trusted Contact builds on [parental controls safety notifications(opens in a new
 
 While these serious safety situations are rare, when they do arise, our systems are designed to support timely review and response. While no system is perfect, and a notification to a Trusted Contact may not always reflect exactly what someone is experiencing, every notification undergoes trained human review before it is sent, and we strive to review these safety notifications **in under one hour.**
 
+## Guided by clinicians and safety experts
+
 We developed Trusted Contact with guidance from clinicians, researchers, and organizations that specialize in mental health and suicide prevention. This work is informed by our [<u>Global Physicians Network</u>](https://openai.com/index/openai-for-healthcare/), a network of more than 260 licensed physicians across 60 countries and our [<u>Expert Council on Well-Being and AI</u>](https://openai.com/index/helping-people-when-they-need-it-most/). We also worked closely with external organizations including the <u>American Psychological Association.</u>(opens in a new window)
 
 “One of AI's biggest promises is how it can foster authentic human-to-human connection and psychological safety. I am encouraged by ChatGPT's Trusted Contact feature, which offers a step forward to human empowerment, especially during moments of vulnerability."
 
 ![Phone screens showing alerts that a trusted contact may need support, with notifications and a message explaining how to help.](https://images.ctfassets.net/kftzwdyauwt9/7fQ5XIw1BBScWkk837TNEO/7c7a02d55723638e9e76c52687eb46ed/tc-being-notified-in-a-crisis.png?w=3840&q=90&fm=webp)
+
+## Prioritizing safety at every stage
 
 In addition to Trusted Contact, ChatGPT has safeguards to help guide sensitive conversations at every stage. We have continued improving how the system responds to different levels of risk expressed in a conversation:
 
@@ -41,6 +49,8 @@ In addition to Trusted Contact, ChatGPT has safeguards to help guide sensitive c
 - **Refusing harmful requests:** ChatGPT is trained to refuse providing instructions for suicide or self-harm. When users request this type of information, the system is trained to refuse the request and instead redirects toward safer responses and will surface localized crisis resources.
 
 ![ChatGPT screen showing a “Help is available” message with 988 crisis support information.](https://images.ctfassets.net/kftzwdyauwt9/Bbg4ABqT08fuMhpYXpzGT/738573b62df9622f3a046199b7c83b9b/crisis-helpline.png?w=3840&q=90&fm=webp)
+
+## Continuing to evolve safety in AI
 
 Trusted Contact is part of OpenAI’s broader effort to build AI systems that [<u>help people during difficult moments.</u>](https://openai.com/index/helping-people-when-they-need-it-most/) We will continue to work with clinicians, researchers, and policymakers to improve how AI systems respond when people may be experiencing distress. Our goal is to ensure that AI systems do not exist in isolation. Instead they should help connect people to the real-world care, relationships, and resources that matter most.
 

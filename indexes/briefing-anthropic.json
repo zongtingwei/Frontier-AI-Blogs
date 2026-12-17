@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T10:20:43+00:00",
+  "generated_at": "2026-12-17T03:38:22+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-16T10:15:40+00:00",
-    "finished_at": "2026-12-16T10:18:18+00:00",
+    "started_at": "2026-12-17T03:20:03+00:00",
+    "finished_at": "2026-12-17T03:36:44+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 11152,
-    "archived": 11152,
-    "pending": 0,
-    "new": 2,
-    "updated": 62,
-    "failures": 0
+    "status": "partial",
+    "discovered": 11177,
+    "archived": 11176,
+    "pending": 1,
+    "new": 24,
+    "updated": 112,
+    "failures": 1
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -886,6 +886,151 @@
       "summary_en_path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.en.md"
     },
     {
+      "id": "b9b9bf2d1cdd3df78c53",
+      "source": "claude",
+      "title": "/buddy is back",
+      "description": "Now hatching on Pro, Max, and Ultra accounts through Jan 3.",
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-16T03:38:27+00:00",
+      "content_updated_at": "2026-12-16T03:40:24+00:00",
+      "canonical_url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "content_hash": "b4b9b40764bc58432a12a51688af18096ba8587e7a01dd9872e0c05b603290db",
+      "tags": [],
+      "path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53",
+      "word_count": 7,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.md",
+      "summary_en_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.en.md"
+    },
+    {
+      "id": "6a3eaecacc623739442c",
+      "source": "claude",
+      "title": "Claude profiles now available on Max plans",
+      "description": "Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.",
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-16T03:38:27+00:00",
+      "content_updated_at": "2026-12-16T03:40:26+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "content_hash": "469901fe5952cf075f16c5b13161bd0a56bd8630a48c149f9cf82c46b6ce9f63",
+      "tags": [],
+      "path": "articles/anthropic/2026/6a3eaecacc623739442c",
+      "word_count": 70,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6a3eaecacc623739442c/README.md",
+      "summary_en_path": "articles/anthropic/2026/6a3eaecacc623739442c/README.en.md"
+    },
+    {
+      "id": "b5273538ae6df090ae9d",
+      "source": "claude",
+      "title": "Home is now available in Organization settings",
+      "description": "Home puts next steps for your organization on one page.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:54+00:00",
+      "canonical_url": "https://claude.com/changelog/home-in-organization-settings",
+      "content_hash": "f605757efc292ab502ded8372d3f5a36faa6b036c11e045cb6e74cd6c076dba2",
+      "tags": [],
+      "path": "articles/anthropic/2026/b5273538ae6df090ae9d",
+      "word_count": 35,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b5273538ae6df090ae9d/README.md",
+      "summary_en_path": "articles/anthropic/2026/b5273538ae6df090ae9d/README.en.md"
+    },
+    {
+      "id": "6b1e7e3867910f98cbb8",
+      "source": "claude",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "description": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:55+00:00",
+      "canonical_url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "content_hash": "638fe7a830722454e2679b4ba5867bbf9c82a6dab9151c7cbb76e8b8b08c0cfd",
+      "tags": [],
+      "path": "articles/anthropic/2026/6b1e7e3867910f98cbb8",
+      "word_count": 948,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6b1e7e3867910f98cbb8/README.md",
+      "summary_en_path": "articles/anthropic/2026/6b1e7e3867910f98cbb8/README.en.md"
+    },
+    {
+      "id": "1909e309bb14b03f4115",
+      "source": "claude",
+      "title": "Ask Claude for a Home Screen widget",
+      "description": "In the Claude app for iPhone, iPad, and Android, you can now ask Claude for a personal Home Screen widget, in beta on Pro, Max, and Ultra plans.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:05:01+00:00",
+      "canonical_url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "content_hash": "df4975613a6cf3eba87d430f3e1499598cc319fbec6fc85406a870f3488446c0",
+      "tags": [],
+      "path": "articles/anthropic/2026/1909e309bb14b03f4115",
+      "word_count": 86,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/1909e309bb14b03f4115/README.md",
+      "summary_en_path": "articles/anthropic/2026/1909e309bb14b03f4115/README.en.md"
+    },
+    {
+      "id": "5f5f91d09c5457b81842",
+      "source": "claude",
+      "title": "Claude status page uptime now measured by successful requests",
+      "description": "Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:06+00:00",
+      "canonical_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "content_hash": "01286b726f6a8fdb354a3b93119abcd766df6b2d988ec08ab7bf0c4be46e33a0",
+      "tags": [],
+      "path": "articles/anthropic/2026/5f5f91d09c5457b81842",
+      "word_count": 106,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.md",
+      "summary_en_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.en.md"
+    },
+    {
       "id": "bd4deb6626943d4e76a4",
       "source": "claude",
       "title": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
@@ -936,165 +1081,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/93ec8840978ce058d3d0/README.md",
       "summary_en_path": "articles/anthropic/2026/93ec8840978ce058d3d0/README.en.md"
-    },
-    {
-      "id": "88ab0d834e140996004a",
-      "source": "anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:57:00+00:00",
-      "content_updated_at": "2026-12-11T02:58:40+00:00",
-      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
-      "content_hash": "ceaf366c48eb50395b181d039bd068cd356bed2c3174f2fee61d37688c3b58df",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/88ab0d834e140996004a",
-      "word_count": 877,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/88ab0d834e140996004a/README.md",
-      "summary_en_path": "articles/anthropic/2026/88ab0d834e140996004a/README.en.md"
-    },
-    {
-      "id": "75c9efb9b7a88731787d",
-      "source": "claude",
-      "title": "Claude Duet is out of research preview",
-      "description": "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:46+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-      "content_hash": "ca9c6586d0e9909a134826e557e2daea6d6b9f891612d261e13c633242ebc7f1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/75c9efb9b7a88731787d",
-      "word_count": 250,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/75c9efb9b7a88731787d/README.md",
-      "summary_en_path": "articles/anthropic/2026/75c9efb9b7a88731787d/README.en.md"
-    },
-    {
-      "id": "449001a5782cb50dd0f7",
-      "source": "claude",
-      "title": "Work has a new rhythm with Claude Duet",
-      "description": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:48+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "content_hash": "da5008c9cf7bb31ebc511e52fdfe073807f5c3b3715f7394b863fd0d6ff5773e",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/449001a5782cb50dd0f7",
-      "word_count": 1947,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/449001a5782cb50dd0f7/README.md",
-      "summary_en_path": "articles/anthropic/2026/449001a5782cb50dd0f7/README.en.md"
-    },
-    {
-      "id": "2bda5af3cc6b4e0846a7",
-      "source": "claude",
-      "title": "Memory controls for Claude Desktop on third-party (3P)",
-      "description": "If your organization sends Claude Desktop's inference through a provider it configures, admins can now turn off Claude's memory outside Code.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-16T03:38:27+00:00",
-      "content_updated_at": "2026-12-16T03:40:27+00:00",
-      "canonical_url": "https://claude.com/changelog/desktop-turn-off-memory",
-      "content_hash": "aa53dfa5e124ea0af5af18c3bf7f3d02b72fdfb78f6d0ca35702f727140c2364",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/2bda5af3cc6b4e0846a7",
-      "word_count": 70,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2bda5af3cc6b4e0846a7/README.md",
-      "summary_en_path": "articles/anthropic/2026/2bda5af3cc6b4e0846a7/README.en.md"
-    },
-    {
-      "id": "239eb0f2751ab3ac549a",
-      "source": "anthropic",
-      "title": "Understanding the acceleration in AI capabilities",
-      "description": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:57:00+00:00",
-      "content_updated_at": "2026-12-11T02:58:39+00:00",
-      "canonical_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "content_hash": "7382d0f562cb6f6e6c237204897c00495bda56c3c94733f34df71bafcf3564cd",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/239eb0f2751ab3ac549a",
-      "word_count": 1612,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/239eb0f2751ab3ac549a/README.md",
-      "summary_en_path": "articles/anthropic/2026/239eb0f2751ab3ac549a/README.en.md"
-    },
-    {
-      "id": "b9b9bf2d1cdd3df78c53",
-      "source": "claude",
-      "title": "/buddy is back",
-      "description": "Now hatching on Pro, Max, and Ultra accounts through Jan 3.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:27+00:00",
-      "content_updated_at": "2026-12-16T03:40:24+00:00",
-      "canonical_url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
-      "content_hash": "b4b9b40764bc58432a12a51688af18096ba8587e7a01dd9872e0c05b603290db",
-      "tags": [],
-      "path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53",
-      "word_count": 7,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.md",
-      "summary_en_path": "articles/anthropic/2026/b9b9bf2d1cdd3df78c53/README.en.md"
     }
   ],
   "report_candidates": [

@@ -1,16 +1,7 @@
-# ByteDance Seed Open-Sources VeOmni, Unlocking Any Modality Model Training
+# ByteDance Seed Open-Sources VeOmni
+Unlocking Any Modality Model Training
 
 Source: https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training
-
-# ByteDance Seed Open-Sources VeOmni, Unlocking Any Modality Model Training
-
-Date
-
-2025-08-14
-
-Category
-
-AI Infra
 
 In recent years, large language model (LLM) technology has evolved from unimodal specialization (text-only) toward "omni-modal" understanding and generation across multiple modalities such as images, audio, and video. Despite this progress, training omni-modal LLMs capable of "seeing," "hearing," and "talking" remains a significant challenge, requiring sophisticated system design.
 
@@ -55,8 +46,7 @@ Meanwhile, VeOmni provides lightweight APIs for seamless integration of new moda
 
 The following figure demonstrates the difference between existing training frameworks (left) and VeOmni (right). In existing training frameworks, communication operations (Comm. Ops) are often deeply coupled with computation operations (Comp. Ops) and interspersed throughout the model code. In VeOmni, all submodels are purely "computation-only modules," with all distributed communication logic handled by the framework itself.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel7vte0.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel7vte0.jpeg) 
 
 ## Plug-and-Play Omni-Modal APIs
 
@@ -64,8 +54,7 @@ To simplify the integration of new modalities, VeOmni offers a suite of lightwei
 
 As shown in the following figure, VeOmni's architecture allows any combination of multimodal encoders and decoders to be flexibly attached to the input and output sides of a foundation model. Encoders and decoders for any modality can be quickly integrated simply by following the unified, lightweight HuggingFace API specifications (such as the implementation of the lm\_encode and lm\_generate functions). This design empowers researchers to swiftly and easily incorporate any modalities into LLMs or switch model architectures of independent submodules.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel7xdpr.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel7xdpr.jpeg) 
 
 ## Composable n-D Parallelism and Unified Scheduling
 
@@ -73,8 +62,7 @@ Another key feature of VeOmni is its composability. In VeOmni, distributed code 
 
 As shown in the following figure, VeOmni can apply FSDP to vision encoders, hybrid sharded data parallel (HSDP) and SP to the attention layers of the language model, and FSDP, EP, and SP to MoE layers, thus optimizing distributed training of complex models.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel80hkz.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmel80hkz.jpeg) 
 
 To support this flexible composition of distributed strategies, VeOmni introduces a **unified abstraction layer for distributed training**—parallel\_state—based on a DeviceMesh to control all parallelism dimensions. Compared to manually managing process groups, this design significantly simplifies n-D parallelism management while enhancing scalability.
 
@@ -84,8 +72,7 @@ VeOmni integrates the **fully sharded data parallel (FSDP) strategy.** A key adv
 
 For further optimization on ultra-large clusters, **VeOmni also supports hybrid sharded data parallel (HSDP).** HSDP utilizes a 2D device mesh, employing FSDP within shard groups and distributed data parallel (DDP) across replicate groups. This hybrid approach **drastically cuts down on inter-node communication,** enabling even greater scalability. In VeOmni, the switch from FSDP to the more efficient HSDP is as simple as changing one parameter (data\_shard\_size) in the configuration.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmela587z.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmela587z.png) 
 
 **Sequence Parallelism for Ultra-Long Sequences**
 
@@ -125,11 +112,9 @@ Handling modalities such as high-resolution images and videos requires models to
 
 As shown in the following figure, VeOmni supports sequence lengths up to **192K** for the open-source 7B multimodal understanding model. Further increasing the SP size can extend the maximum sequence length. For the 72B model, VeOmni also supports sequence lengths up to **96K.**
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelackz2.png)
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelackz2.png) 
 
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeladikp.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeladikp.png) 
 
 The top figure shows experiments with Qwen2-VL-7B, and the bottom with Qwen2-VL-72B, illustrating VeOmni 2D parallelism (FSDP+SP) in terms of memory usage, MFU, and throughput across different training setups.
 
@@ -140,8 +125,7 @@ VeOmni leverages 3D parallelism (FSDP+SP+EP) to ensure higher training efficienc
 
 On a 30B omni-modal MoE model capable of speech understanding and visual understanding and generation, VeOmni can support extended sequence lengths of up to **160K** while maintaining competitive training throughput.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelai82s.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelai82s.jpeg) 
 
 The top figure shows experiments with the Qwen3-30B-A3B full-modal model, illustrating memory usage and throughput under different training configurations using VeOmni 3D parallelism (HSDP+SP+EP). The model uses NaViT from Qwen2.5-Omni as the image and video encoder, Whisper from Qwen2.5-Omni as the audio encoder, and MoVQGAN as the image decoder.
 
@@ -152,8 +136,7 @@ To provide a fair benchmark, we conducted controlled experiments on large-scale 
 
 Results demonstrate that VeOmni consistently surpasses TorchTitan in both throughput and memory efficiency across model sizes ranging from 7B to 72B. This advantage is particularly pronounced in long-sequence scenarios, thanks to VeOmni's superior memory management and parallelism strategies.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelan3o5.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelan3o5.png) 
 
 The table above shows a performance comparison between VeOmni and TorchTitan during Qwen2-72B training on 128 GPUs.
 
@@ -163,8 +146,7 @@ In addition to efficiency and scalability, stability is also crucially important
 
 Results show that all models exhibited stable convergence, demonstrating that VeOmni enables efficient and robust training for large omni-modal LLMs.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelaph51.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmelaph51.jpeg) 
 
 As shown in the graph, increasing the step count leads to convergence in both LM loss (text cross-entropy) and decoder loss (image cross-entropy) across models. LLaMA#Omni and Qwen3-MoE#Omni share a similar setup, using Qwen2.5-Omni NaViT as the vision encoder, Qwen2.5-Omni Whisper as the audio encoder, and MoVQGAN as the image decoder, with LLaMA and Qwen3-MoE as their respective text backbones. Janus, based on DeepSeek’s open-source model, employs SigLip for image encoding, LLaMA as its backbone, and LlamaGen as the image decoder.
 

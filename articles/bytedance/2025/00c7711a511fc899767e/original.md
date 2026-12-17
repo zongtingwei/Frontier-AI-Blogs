@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe
 
-# Seed Research | New ultra-sparse architecture reduces inference costs by up to 83% compared to MoE!
-
-Date
-
-2025-02-12
-
-Category
-
-AI Infra
-
 ![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7cycgez.jpeg)
 
 
@@ -29,8 +19,7 @@ To address this issue, the ByteDance Doubao Foundation Model team has proposed *
 
 The experimental results show that, under the same conditions of parameters and activations, UltraMem outperforms MoE in terms of model performance and increases the inference speed by **2-6** times. In addition, under the common batch size scale, the memory access cost of UltraMem is almost equivalent to that of the Dense model with the same computational amount.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71elr2x.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71elr2x.png) 
 
 Currently, this paper has been accepted by ICLR 2025.
 
@@ -48,8 +37,7 @@ MoE decouples computation from parameters by sparsely activating experts, but it
 
 PKM first proposed the large memory layer, which consists of a large number of sparse parameter values. In this context, a value refers to a vector. Each token is located to the values with the highest scores using a "row routing" and a "column routing". After activating these values, a weighted sum pooling is performed as the output of the memory layer. Since this approach activates only a minimal number of values per token during inference, it avoids memory access bottlenecks. However, it suffers from **poor performance**, and has limited scaling ability.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71em2is.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71em2is.png) 
 
 # 2. UltraMem has the advantages of both high memory access efficiency and performance.
 
@@ -61,20 +49,17 @@ In the design of PKM, the memory layer consists of only 1 layer and is inserted 
 
 Therefore, the research team splits into multiple small memory layers, which are distributed in the transformer layer at regular intervals. Moreover, a skip-layer operation is added, that is, the output of the memory layer in the current layer will be added to the output of a certain subsequent transformer layer. This enables the model to perform memory access of memory layer and computation of transformer layer **in parallel**.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emcc2.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emcc2.png) 
 
 ## ② Optimizing value retrieval method
 
 During retrieval, only m values with the highest score will be activated, and the score of PKM is obtained by adding the "row score" and "column score". The team further explored a more complex multiplication method, Tucker Decomposed Query-Key Retrieval(TDQKR). This method was inspired by Tucker Decomposition. Specifically, given the values with a shape of (n, n, h), where h is the hidden size, the score S\_grid of values can be decomposed as follows:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71erc9q.png)
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71erc9q.png) 
 
+where$\mathbf{S}_{row}, \mathbf{S}_{col} \in \mathbb{R}^{r\times n}$，$C\in \mathbb{R}^{r\times r}$ are learnable tucker cores. Under this structure, the score of each value is obtained by multiplying the combination of r row scores and r column scores, which has a higher level of complexity.
 
-where$\mathbf{S}_{row}, \mathbf{S}_{col} \in \mathbb{R}^{r\times n}$Srow,Scol∈Rr×n，$C\in \mathbb{R}^{r\times r}$C∈Rr×r are learnable tucker cores. Under this structure, the score of each value is obtained by multiplying the combination of r row scores and r column scores, which has a higher level of complexity.
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emi05.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emi05.png) 
 
 ## ③ Implicit Expanding Sparse Parameters
 
@@ -84,8 +69,7 @@ Take the 4x expansion as an example (as shown in the figure below), the number o
 
 Since there is no non-linear operation between the final Linear and value retrieval, each Linear can be merged with the physical memory table to generate a new memory table. In this example, the number of value is actually implicitly expanded by 4 times.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emove.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71emove.png) 
 
 # 3. Experimental results: The inference speed is increased by up to 6 times compared with MoE
 
@@ -95,8 +79,7 @@ The research team conducted extensive experiments on activation parameters of th
 
 As shown in the table below, UltraMem demonstrates significant **performance advantages** at 680M and 1.6B.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71eulbe.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71eulbe.png) 
 
 How do performance and inference speed of UltraMem change with increase of sparse parameters?
 
@@ -104,15 +87,13 @@ The graph below (b) shows the **performance trend** of UltraMem. The x-axis repr
 
 The graph below (c) shows **the variation in inference time** of UltraMem. The horizontal axis represents the ratio of sparse parameters to dense parameters. It was observed that when continuously increasing the sparse parameters, the inference time of UltraMem hardly changes, while MoE shows a significant upward trend.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71ewazo.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71ewazo.png) 
 
 ## ② Ablation experiments
 
 The research team conducted comprehensive ablation experiments on a sparse model with 151M activations and a total parameters of 1.5B. Starting from the original PKM, they progressively incorporated some tricks and the structural improvements mentioned earlier. This resulted in a significant benefit of **-0.092** in C4 validation loss, while the sparse parameters and calculation amount are almost unchanged.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71eygaz.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm71eygaz.png) 
 
 In summary, the UltraMem proposed by the research team offers extremely low memory access. As a result, it achieves a speedup of up to 6 times compared with MoE, and reduces the inference cost by up to 83%。 At the same time, in terms of performance, as the model capacity increases, UltraMem outperforms MoE with the same parameters and computational amount, indicating its stronger scalability. This research points to a promising direction for developing more efficient and scalable language models.
 

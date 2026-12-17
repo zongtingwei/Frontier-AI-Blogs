@@ -2,15 +2,15 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**960 blog posts** · English summaries and archived originals
+**957 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 355 |
-| [2025](#2025) | 298 |
-| [2024](#2024) | 119 |
+| [2026](#2026) | 354 |
+| [2025](#2025) | 297 |
+| [2024](#2024) | 118 |
 | [2023](#2023) | 61 |
 | [2022](#2022) | 33 |
 | [2021](#2021) | 15 |
@@ -28,10 +28,10 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 355 blog posts</summary>
+<summary>View 354 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 31)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 30)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -41,7 +41,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;15 | [Google Flow Music Introduces Lyria 4 for Music Generation and Editing](../../../articles/google/2026/7a6dc645d37c2de9317c/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4) | [Chinese](../../../articles/google/2026/7a6dc645d37c2de9317c/README.md) |
 | 2026&#8209;12&#8209;15 | [Lyria 4 Advances Collaborative Music Generation with Song Plans and Editable Stems](../../../articles/google/2026/4301242bde4fbe093399/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4) | [Chinese](../../../articles/google/2026/4301242bde4fbe093399/README.md) |
 | 2026&#8209;12&#8209;14 | [Gemini Live expands into a voice agent for parallel tasks](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
-| 2026&#8209;12&#8209;14 | [New Gemini Agent and Agentic Capabilities in Gemini Live](../../../articles/google/2026/016b890a6914cff8a663/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | [Chinese](../../../articles/google/2026/016b890a6914cff8a663/README.md) |
 | 2026&#8209;12&#8209;11 | [Fourteen Popular Nano Banana Image-Creation Trends of 2026](../../../articles/google/2026/81712396f7219f4ef0e2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) | [Chinese](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) |
 | 2026&#8209;12&#8209;11 | [Google Reviews a Decade of Public Evidence in Health and AI Research](../../../articles/google/2026/5543a982f0de6d2a70ce/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) | [Chinese](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) |
 | 2026&#8209;12&#8209;10 | [Search Live adds real-time visual responses to voice conversations](../../../articles/google/2026/d84a02b6fe9592f353c2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) | [Chinese](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) |
@@ -60,15 +59,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [The latest AI news we announced in November 2026](../../../articles/google/2026/b609acd62fea23332e1a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) | [Chinese](../../../articles/google/2026/b609acd62fea23332e1a/README.md) |
 | 2026&#8209;12&#8209;03 | [Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) | [Chinese](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) |
+| 2026&#8209;12&#8209;03 | [Introducing mid-conversation instructions in the Gemini API](../../../articles/google/2026/4346a676d698d15a2edc/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) | [Chinese](../../../articles/google/2026/4346a676d698d15a2edc/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–31 / 31)</strong> · 6 blog posts</summary>
+<summary><strong>2026-12 (26–30 / 30)</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;03 | [Introducing mid-conversation instructions in the Gemini API](../../../articles/google/2026/4346a676d698d15a2edc/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) | [Chinese](../../../articles/google/2026/4346a676d698d15a2edc/README.md) |
 | 2026&#8209;12&#8209;03 | [Introducing MedGemma 2: our most advanced open model for healthcare](../../../articles/google/2026/2ea956b89775aa4a05c9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) | [Chinese](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) |
 | 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
 | 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
@@ -575,7 +574,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 298 blog posts</summary>
+<summary>View 297 blog posts</summary>
 
 <details>
 <summary><strong>2025-12 (1–25 / 40)</strong> · 25 blog posts</summary>
@@ -856,13 +855,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-05 (1–25 / 37)</strong> · 25 blog posts</summary>
+<summary><strong>2025-05 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;05&#8209;27 | [We used Gemini to make a web app with stats from the I/O keynote.](../../../articles/google/2025/4a6040f5a26099b307b4/README.en.md) | [↗](https://blog.google/feed/gemini-canvas-stats-io-2025) | [Chinese](../../../articles/google/2025/4a6040f5a26099b307b4/README.md) |
 | 2025&#8209;05&#8209;22 | [Gemini Deep Research Adds File Inputs and Canvas Editing](../../../articles/google/2025/c021ab4ca27ca2c232fe/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/deep-research-updates-gemini-io-2025.html) | [Chinese](../../../articles/google/2025/c021ab4ca27ca2c232fe/README.md) |
-| 2025&#8209;05&#8209;22 | [Google I/O 2025 Recap: 18 Quiz Questions Covering AI Updates](../../../articles/google/2025/040084fee8141ae351ab/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-quiz) | [Chinese](../../../articles/google/2025/040084fee8141ae351ab/README.md) |
 | 2025&#8209;05&#8209;21 | [Google I/O 2025: 100 Announcements Spanning AI Products, Models, and Developer Tools](../../../articles/google/2025/f17295104ed91af1fb6b/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-all-our-announcements) | [Chinese](../../../articles/google/2025/f17295104ed91af1fb6b/README.md) |
 | 2025&#8209;05&#8209;20 | [How Android XR Will Bring Gemini to Glasses and Headsets](../../../articles/google/2025/e5194b0daa9d601fbfa6/README.en.md) | [↗](https://blog.google/products-and-platforms/platforms/android/android-xr-gemini-glasses-headsets) | [Chinese](../../../articles/google/2025/e5194b0daa9d601fbfa6/README.md) |
 | 2025&#8209;05&#8209;20 | [Google Introduces Veo 3, Imagen 4, and New Generative Media Creation Tools](../../../articles/google/2025/dd9803be39ca80cb7faa/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/generative-media-models-io-2025) | [Chinese](../../../articles/google/2025/dd9803be39ca80cb7faa/README.md) |
@@ -885,15 +883,15 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;05&#8209;15 | [Accessibility Updates Across Android, Chrome and Speech Recognition](../../../articles/google/2025/3d22f99dc7d1cca0da14/README.en.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/accessibility/android-gemini-ai-gaad-2025) | [Chinese](../../../articles/google/2025/3d22f99dc7d1cca0da14/README.md) |
 | 2025&#8209;05&#8209;14 | [AlphaEvolve: An evolutionary algorithm agent combining Gemini with automated evaluation](../../../articles/google/2025/682aca50f98353f53ffc/README.en.md) | [↗](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms) | [Chinese](../../../articles/google/2025/682aca50f98353f53ffc/README.md) |
 | 2025&#8209;05&#8209;14 | [AppSheet previews Gemini tasks for information extraction and categorization](../../../articles/google/2025/139ca142f11966798c22/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/extract-and-categorize-data-in-appsheet-with-gemini.html) | [Chinese](../../../articles/google/2025/139ca142f11966798c22/README.md) |
+| 2025&#8209;05&#8209;13 | [Gemini Smarts Are Coming to More Android Devices](../../../articles/google/2025/bc6074d9063b68aa9817/README.en.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) | [Chinese](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-05 (26–37 / 37)</strong> · 12 blog posts</summary>
+<summary><strong>2025-05 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;05&#8209;13 | [Gemini Smarts Are Coming to More Android Devices](../../../articles/google/2025/bc6074d9063b68aa9817/README.en.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) | [Chinese](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) |
 | 2025&#8209;05&#8209;13 | [Gemini adds natural-language editing actions in Google Sheets](../../../articles/google/2025/b1156d43dc18dfe75911/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/use-gemini-google-sheets-advanced-actions.html) | [Chinese](../../../articles/google/2025/b1156d43dc18dfe75911/README.md) |
 | 2025&#8209;05&#8209;13 | [Gemini app connections to Gmail, Drive, and four other Workspace services become generally available](../../../articles/google/2025/1bb86a01e5f45cfd00fc/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html) | [Chinese](../../../articles/google/2025/1bb86a01e5f45cfd00fc/README.md) |
 | 2025&#8209;05&#8209;09 | [Gemini Live Brings Two-Way Mobile Voice Conversations to Workspace Users](../../../articles/google/2025/accf4282c551c4d8e908/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/gemini-live-in-depth-two-way-conversations.html) | [Chinese](../../../articles/google/2025/accf4282c551c4d8e908/README.md) |
@@ -1025,10 +1023,10 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 119 blog posts</summary>
+<summary>View 118 blog posts</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 18 blog posts</summary>
+<summary><strong>2024-12</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1043,7 +1041,6 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;12&#8209;11 | [Adding Folder Support to Gemini in the Side Panel of Google Drive](../../../articles/google/2024/5a078507f164d60db731/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/adding-folder-support-to-gemini-in-side-panel-of-google-drive.html) | [Chinese](../../../articles/google/2024/5a078507f164d60db731/README.md) |
 | 2024&#8209;12&#8209;11 | [Three New Ways for Developers to Test Gemini 2.0](../../../articles/google/2024/2b736f578ba504bffd18/README.en.md) | [↗](https://blog.google/feed/gemini-jules-colab-updates) | [Chinese](../../../articles/google/2024/2b736f578ba504bffd18/README.md) |
 | 2024&#8209;12&#8209;10 | [Create Fully Styled Documents with Gemini in Google Docs](../../../articles/google/2024/a355be0201ec13310cce/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/help-me-create-in-google-docs.html) | [Chinese](../../../articles/google/2024/a355be0201ec13310cce/README.md) |
-| 2024&#8209;12&#8209;06 | [Gemini&#x27;s first-anniversary quiz reviews models, products, and the developer ecosystem](../../../articles/google/2024/d9873729b01d9ab6933e/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz) | [Chinese](../../../articles/google/2024/d9873729b01d9ab6933e/README.md) |
 | 2024&#8209;12&#8209;05 | [A Preview of Google DeepMind Research at NeurIPS 2024](../../../articles/google/2024/3f3a11460a6a126510be/README.en.md) | [↗](https://deepmind.google/blog/google-deepmind-at-neurips-2024) | [Chinese](../../../articles/google/2024/3f3a11460a6a126510be/README.md) |
 | 2024&#8209;12&#8209;04 | [Genie 2: A Large-Scale Foundation World Model](../../../articles/google/2024/9e0c24009d08375ccc33/README.en.md) | [↗](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model) | [Chinese](../../../articles/google/2024/9e0c24009d08375ccc33/README.md) |
 | 2024&#8209;12&#8209;04 | [GenCast: An AI Ensemble Weather Model with State-of-the-Art Accuracy](../../../articles/google/2024/9064eeaa92333f0da5fb/README.en.md) | [↗](https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy) | [Chinese](../../../articles/google/2024/9064eeaa92333f0da5fb/README.md) |

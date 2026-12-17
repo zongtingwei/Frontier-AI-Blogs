@@ -10,13 +10,13 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-10T22:18:49.200Z",
+  "sitemap_lastmod": "2026-12-16T11:39:59.860Z",
   "title": "Understanding the acceleration in AI capabilities",
   "aliases": [],
-  "last_attempt_at": "2026-12-16T03:40:36+00:00",
+  "last_attempt_at": "2026-12-17T03:21:53+00:00",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-10",
+  "modified_at": "2026-12-16",
   "canonical_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
   "description": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
   "author": {
@@ -34,24 +34,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "7382d0f562cb6f6e6c237204897c00495bda56c3c94733f34df71bafcf3564cd",
-  "word_count": 1612,
+  "content_hash": "b85f57eb6402e000c253683e8804938ce9e5f36e5a2a4695cbbb796ab9ec63c6",
+  "word_count": 1611,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-  "last_checked_at": "2026-12-16T03:40:37+00:00",
+  "last_checked_at": "2026-12-17T03:21:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-11T02:58:39+00:00",
-  "content_updated_at": "2026-12-11T02:58:39+00:00",
-  "path": "articles/anthropic/2026/239eb0f2751ab3ac549a",
-  "classification_input_hash": "7df15b1c8419d113ad50d94b0d2da0350e520cb2b19ce5dd16ff855211074371"
+  "content_updated_at": "2026-12-17T03:21:53+00:00",
+  "path": "articles/anthropic/2026/239eb0f2751ab3ac549a"
 }

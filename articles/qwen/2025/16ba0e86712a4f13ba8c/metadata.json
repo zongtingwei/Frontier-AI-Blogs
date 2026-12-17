@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen-image-edit"
   ],
-  "last_attempt_at": "2026-11-16T11:13:50+00:00",
+  "last_attempt_at": "2026-12-17T03:26:30+00:00",
   "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
   "published_at": "2025-08-19",
   "date_source": "structured_metadata",
@@ -44,7 +44,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen-image-edit",
-  "last_checked_at": "2026-11-16T11:13:56+00:00",
+  "last_checked_at": "2026-12-17T03:26:31+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-723a\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

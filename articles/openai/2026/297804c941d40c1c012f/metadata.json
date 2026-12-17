@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:54:11.748Z",
+  "sitemap_lastmod": "2026-12-17T01:07:31.202Z",
   "title": "AI use is accelerating. So is the gap between companies.",
   "published_at": "2026-12-15",
   "aliases": [],
   "feed_published_at": "2026-12-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T10:17:09+00:00",
+  "last_attempt_at": "2026-12-17T03:21:42+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
   "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
@@ -32,24 +32,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-15",
-  "content_hash": "d102474b513bfda0ffaee1d3bf8cb25c1f3e59ebb1ede638a7779ee062fea447",
-  "word_count": 1557,
+  "content_hash": "f0a72cd9a5bf98cc13df596bc3301b6adf891fa1b2bb63b9e94b814b1b11d2cb",
+  "word_count": 1606,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/enterprise-ai-in-2027",
-  "last_checked_at": "2026-12-16T10:17:11+00:00",
+  "last_checked_at": "2026-12-17T03:21:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T16:54:15+00:00",
-  "content_updated_at": "2026-12-16T03:40:26+00:00",
-  "path": "articles/openai/2026/297804c941d40c1c012f",
-  "classification_input_hash": "217763cb2b4eb8e0c77efe8a118fe5a6c0f5f3aa455624a3994a2d14466d102a"
+  "content_updated_at": "2026-12-17T03:21:43+00:00",
+  "path": "articles/openai/2026/297804c941d40c1c012f"
 }

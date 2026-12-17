@@ -11,13 +11,13 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:17:59.419Z",
+  "sitemap_lastmod": "2026-12-17T02:26:33.044Z",
   "title": "Preserving human understanding in the age of superintelligence",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T10:17:10+00:00",
+  "last_attempt_at": "2026-12-17T03:21:46+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/preserving-human-understanding",
   "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
@@ -33,24 +33,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "c4b4c5fb8b033dd17c691066359df385278e9b35b8dab9008fb625909d60a498",
-  "word_count": 1499,
+  "content_hash": "75e552e8632279126dee8da36b8bac77c44c3a759862b6026a07751729c09b70",
+  "word_count": 1561,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/preserving-human-understanding",
-  "last_checked_at": "2026-12-16T10:17:13+00:00",
+  "last_checked_at": "2026-12-17T03:21:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:53+00:00",
-  "content_updated_at": "2026-12-16T03:40:30+00:00",
-  "path": "articles/openai/2026/062ab09e0119b326dbd6",
-  "classification_input_hash": "301b48438c5918ae4fbae893197dc995a73b1abd435495ff1a9e2581e2a47e8b"
+  "content_updated_at": "2026-12-17T03:21:46+00:00",
+  "path": "articles/openai/2026/062ab09e0119b326dbd6"
 }

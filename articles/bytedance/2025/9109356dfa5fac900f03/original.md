@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released
 
-# Seedream 3.0 Text-to-Image Model Technical Report Released
-
-Date
-
-2025-04-16
-
-Category
-
-Visual
-
 ByteDance Seed team has officially released the technical report for Seedream 3.0. Seedream 3.0 is a high-resolution, bilingual (Chinese-English) foundational text-to-image model. Compared to Seedream 2.0, this version offers significant overall performance improvements, particularly in resolution, image structure accuracy, quantity consistency, multi-object attribute relationships, small text generation and layout, visual aesthetics, and realism.
 
 
@@ -28,22 +18,19 @@ The development of Seedream 3.0 began in late 2024. Based on thorough research i
 
 Comprehensive subjective and objective evaluations—across dimensions such as structure, aesthetics, portrait quality, text usability, and user preference (Elo score)—show that Seedream 3.0 represents a significant upgrade from version 2.0, with particularly outstanding performance in long-text rendering and realistic portrait generation.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r784zh.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r784zh.png) 
 
 Seedream 3.0's Performance Across Multiple Dimensions. The data in this chart has been normalized using the best indicators as a reference.
 
 On the renowned benchmarking platform Artificial Analysis, Seedream 3.0 has competed alongside other leading text-to-image models such as GPT-4o, Imagen 3, Midjourney v6.1, FLUX 1.1 Pro, and Ideogram 3.0. In recent rankings, Seedream 3.0 even held the top position at one point.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r7culm.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r7culm.png) 
 
 Artificial Analysis Ranking (as of the afternoon of April 15)
 
 Notably, Seedream 3.0 excels in poster design and creative generation tasks, aligning closely with the day-to-day needs of professional designers.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r7fual.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r7fual.png) 
 
 This report will outline the technical implementation of Seedream 3.0, covering aspects such as data collection and processing, pre-training, post-training, and inference acceleration.
 

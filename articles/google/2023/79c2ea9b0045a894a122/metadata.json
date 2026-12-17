@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2023/08/studio-look-google-meet.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
   ],
   "title": "Use studio look in Google Meet to look your best",
   "published_at": "2023-08-29",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2023-08-29",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "last_attempt_at": "2026-12-17T03:29:51+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/studio-look-google-meet.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2023-08-29",
   "content_hash": "0737e44aaf239b00706b798c61df9327368e6e9d838d2fd43e9a3f80809dd239",
-  "word_count": 196,
+  "word_count": 252,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2023/08/studio-look-google-meet.html",
-  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_checked_at": "2026-12-17T03:29:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

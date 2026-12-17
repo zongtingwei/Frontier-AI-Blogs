@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen3-coder"
   ],
-  "last_attempt_at": "2026-11-16T11:13:45+00:00",
+  "last_attempt_at": "2026-12-17T03:26:44+00:00",
   "title": "Qwen3-Coder: Agentic Coding in the World",
   "published_at": "2025-07-22",
   "date_source": "structured_metadata",
@@ -44,7 +44,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen3-coder",
-  "last_checked_at": "2026-11-16T11:13:52+00:00",
+  "last_checked_at": "2026-12-17T03:26:44+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-98e4\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

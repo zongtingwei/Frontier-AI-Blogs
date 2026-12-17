@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3-flash"
   ],
-  "last_attempt_at": "2026-11-16T11:05:50+00:00",
+  "last_attempt_at": "2026-12-17T03:25:11+00:00",
   "title": "Gemini 3 Flash: frontier intelligence built for speed",
   "published_at": "2025-12-17",
   "date_source": "structured_metadata",
@@ -28,11 +28,11 @@
   "resource_links": [],
   "language": "en-us",
   "content_hash": "460cf103847257cf861d969694c83af479acfbd0652203f01087ef425161f9c5",
-  "word_count": 1310,
+  "word_count": 1861,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash",
-  "last_checked_at": "2026-11-16T11:05:57+00:00",
+  "last_checked_at": "2026-12-17T03:25:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

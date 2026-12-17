@@ -12,11 +12,15 @@ We’re providing more insight into how Voice Engine works and our safety resear
 
 It’s important that people around the world understand where this technology is headed, whether we ultimately deploy it widely ourselves or not. Which is why we want to explain how the model works, how we use it for research and education, and how we are implementing our safety measures around it. Voice Engine is not widely available yet.
 
+## How Voice Engine works
+
 The voice capability is powered by a text-to-speech (TTS) model, capable of generating human-like audio from just text and 15-seconds of sample speech.
 
 The TTS system is developed by helping the model understand the nuances of speech from paired audio and transcriptions. The model learns to predict the most probable sounds a speaker will make for a given text transcript, taking into account different voices, accents, and speaking styles. After this, the model can generate not just spoken versions of text, but also spoken utterances that reflect how different types of speakers would say them.
 
 From there, generating audio with the TTS model requires just a 15-second sample from the speaker and the corresponding text. The model is not fine-tuned for any specific speaker, there is no model customization involved. Instead, it employs a diffusion process, starting with random noise and progressively de-noising it to closely match how the speaker from the 15-second audio sample would articulate the text.
+
+## We’ve been developing the model for over a year
 
 We first developed Voice Engine in late 2022. Early on, to assess the capabilities and limitations of our Voice Engine model, we tested it internally using a mix of public and private voice samples. This internal prototype was essential for our alignment and safety research, informing our safeguards, and is a continuation of our commitment to understand the technical frontier.
 
@@ -37,9 +41,13 @@ As part of our iterative deployment framework, this early prototype also played 
 
 These small scale deployments are also helping to inform our approach, safeguards, and thinking on how Voice Engine could be used for good across various industries.
 
+## Building Voice Engine safely is a top priority
+
 We continue to engage with U.S. and international partners from across government, media, entertainment, education, civil society and beyond to ensure we are incorporating their feedback as we build.
 
 The partners testing Voice Engine have agreed to usage policies that prohibit impersonation without consent and require explicit approval from the original speaker, and require that any AI-generated voices are disclosed to listeners as such. Additionally, [<u>safety measures like watermarking and proactive monitoring</u>](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/) are in place to trace and oversee the use of the technology.
+
+## Future synthetic voice safety
 
 Omnimodels such as GPT‑4o, with native audio capabilities, enable new interactions that previous models like Voice Engine could not. We also recognize that the audio modality of GPT‑4o introduces several new risks, particularly in voice generation. We are actively red-teaming GPT‑4o to identify and address both known and unforeseen risks across various fields such as social psychology, bias and fairness, and misinformation. We are building in multiple layers of mitigations such as refining model behaviors, adapting existing text-based systems for GPT‑4o’s architecture, and developing new classifiers.
 

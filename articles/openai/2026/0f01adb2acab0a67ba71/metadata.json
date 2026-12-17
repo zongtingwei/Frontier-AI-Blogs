@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:06.702Z",
+  "sitemap_lastmod": "2026-12-16T22:43:41.585Z",
   "title": "How we detect frontier model misalignment",
   "published_at": "2026-10-29",
-  "last_attempt_at": "2026-12-16T10:17:17+00:00",
+  "last_attempt_at": "2026-12-17T03:22:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -25,25 +25,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "1e875bc4e35dc9bc612d41e2e0816c2a81fba8fc73b1f61d4e45c4172798228d",
-  "word_count": 3759,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we monitor how agents reason, what actions they take, and how those actions affect their environment"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d5e60e8e07963df1a453ead6dddca6ae24b522d1b705defc7bc2fe0cad4264b9",
+  "word_count": 3829,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-  "last_checked_at": "2026-12-16T10:17:20+00:00",
+  "last_checked_at": "2026-12-17T03:22:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
-  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-12-17T03:22:00+00:00",
   "path": "articles/openai/2026/0f01adb2acab0a67ba71",
   "feed_published_at": "2026-10-29",
-  "classification_input_hash": "7d3b756a8d6195ba99730233350d9a023a57d6689d72e447657d53ad6c4a8118",
   "resource_links": [
     {
       "url": "https://arxiv.org/abs/2503.11926",

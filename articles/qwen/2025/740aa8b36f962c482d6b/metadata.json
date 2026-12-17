@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen-vlo"
   ],
-  "last_attempt_at": "2026-11-16T11:13:43+00:00",
+  "last_attempt_at": "2026-12-17T03:26:53+00:00",
   "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It",
   "published_at": "2025-06-26",
   "date_source": "structured_metadata",
@@ -32,7 +32,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen-vlo",
-  "last_checked_at": "2026-11-16T11:13:49+00:00",
+  "last_checked_at": "2026-12-17T03:26:53+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-167b9\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

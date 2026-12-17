@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2024/12/notebooklm-plus-gemini-for-google-workspace-users.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
   ],
   "title": "NotebookLM Plus now available to Google Workspace customers",
   "published_at": "2024-12-13",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2024-12-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "last_attempt_at": "2026-12-17T03:28:12+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/notebooklm-plus-gemini-for-google-workspace-users.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2024-12-13",
   "content_hash": "d09f0845bb6949b60351fdfd3ab2964699317d61dd035d5734c75019293f46aa",
-  "word_count": 596,
+  "word_count": 773,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2024/12/notebooklm-plus-gemini-for-google-workspace-users.html",
-  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_checked_at": "2026-12-17T03:28:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

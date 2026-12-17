@@ -19,7 +19,7 @@
   ],
   "feed_published_at": "2025-03-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "last_attempt_at": "2026-12-17T03:27:50+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source",
   "description": "Comet has been deployed in large-scale clusters, saving millions of GPU hours! MoE communication optimization technology COMET is now open-source!",
@@ -40,24 +40,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-03-10",
-  "content_hash": "4612f1314f837a01e713cb29e4d0c5b724a7d9830cfd29f2027a5677055683f6",
-  "word_count": 1761,
+  "content_hash": "25eeef5b65763245c1934446247e5eaefeb0692f60ed986a3754266e14a582ff",
+  "word_count": 1732,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source",
-  "last_checked_at": "2026-11-16T11:19:42+00:00",
+  "last_checked_at": "2026-12-17T03:27:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "COMET is a communication optimization system for MoE models that enhances large-scale model training through fine-grained computation-communication overlapping techniques."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:42+00:00",
-  "content_updated_at": "2026-11-16T11:19:42+00:00",
-  "path": "articles/bytedance/2025/6063978df90688894b3a",
-  "classification_input_hash": "fc71232d3be24de58fff82e6e4f12737e419bc9a6fbe07ba494ec330e892535f"
+  "content_updated_at": "2026-12-17T03:27:51+00:00",
+  "path": "articles/bytedance/2025/6063978df90688894b3a"
 }

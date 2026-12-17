@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:04.043Z",
+  "sitemap_lastmod": "2026-12-16T22:43:26.845Z",
   "title": "Our approach to EU text provenance rules",
   "published_at": "2026-10-05",
-  "last_attempt_at": "2026-12-16T10:17:18+00:00",
+  "last_attempt_at": "2026-12-17T03:22:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/eu-text-provenance",
@@ -26,22 +26,18 @@
     "https://huggingface.co/datasets/rexarski/eli5_category"
   ],
   "language": "en-US",
-  "content_hash": "91dc0cf3205f8c3b17e515852671e9211dbea88371e821257962cab3d372747a",
-  "word_count": 1688,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal to assess whether a passage contains an OpenAI watermark."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f449de6bbe01a8777f6fe88d02766dedf67b5c94bbaf9177152d807181fe0275",
+  "word_count": 1717,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/eu-text-provenance",
-  "last_checked_at": "2026-12-16T10:17:20+00:00",
+  "last_checked_at": "2026-12-17T03:22:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
-  "content_updated_at": "2026-12-16T03:41:09+00:00",
+  "content_updated_at": "2026-12-17T03:22:17+00:00",
   "path": "articles/openai/2026/d2b5b29b4c8155256199",
   "feed_published_at": "2026-10-05",
   "resource_links": [
@@ -73,6 +69,5 @@
   "page_published_at": "2026-10-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "12a53dfa74284215953f244dbbee6b3a292c1bf77abf8340f535fe12b5c7a7bf"
+  "aliases": []
 }

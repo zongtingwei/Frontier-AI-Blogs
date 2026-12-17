@@ -17,7 +17,7 @@ Previously, when browsing rooms in a building in Google Calendar on the web, you
 
 ### Rollout pace
 
-- [Rapid and Scheduled Release domains:](https://support.google.com/a/answer/172177) Extended rollout (potentially longer than 15 days for feature visibility) starting on Decemeber 11, 2026
+- [Rapid and Scheduled Release domains:](https://support.google.com/a/answer/172177) Extended rollout (potentially longer than 15 days for feature visibility) starting on Decemeber 13, 2026
 
 ### Availability
 

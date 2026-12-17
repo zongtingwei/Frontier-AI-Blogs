@@ -1,0 +1,7 @@
+# Claude for Word now lists its redlines in one place
+
+Source: https://claude.com/changelog/claude-for-word-redlining
+
+You can now ask Claude for Word to work through a counterparty's markup. In tracked changes mode, each edit Claude makes comes back as a tracked change. The changes are listed in one place, so you review them and accept or reject each one yourself.
+
+The new editing and redlining experience is available in the Claude for Word add-in on Pro, Max, Team, and Enterprise plans.

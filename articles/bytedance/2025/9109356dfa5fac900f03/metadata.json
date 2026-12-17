@@ -20,7 +20,7 @@
   ],
   "feed_published_at": "2025-04-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:34+00:00",
+  "last_attempt_at": "2026-12-17T03:27:28+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released",
   "description": "Seedream 3.0 Text-to-Image Model Technical Report Released",
@@ -36,24 +36,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-04-16",
-  "content_hash": "be90ec859ead25970ff8075b1c8dc5ec0c9298c3f4a76f03219010571c01248d",
-  "word_count": 1759,
+  "content_hash": "e63c62a8858be5a5c274b7013c12c6f092649738c8ea11815d451c8afa4b6cff",
+  "word_count": 1743,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released",
-  "last_checked_at": "2026-11-16T11:19:37+00:00",
+  "last_checked_at": "2026-12-17T03:27:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "covering aspects such as data collection and processing, pre-training, post-training, and inference acceleration"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:37+00:00",
-  "content_updated_at": "2026-11-16T11:19:37+00:00",
-  "path": "articles/bytedance/2025/9109356dfa5fac900f03",
-  "classification_input_hash": "f2b52647c563595fdc3815918a4d785d5e60329e8395a9b87b17c2b1eaf578a5"
+  "content_updated_at": "2026-12-17T03:27:29+00:00",
+  "path": "articles/bytedance/2025/9109356dfa5fac900f03"
 }

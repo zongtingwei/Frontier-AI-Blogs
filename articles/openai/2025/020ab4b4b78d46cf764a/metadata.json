@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:19.780Z",
+  "sitemap_lastmod": "2026-12-16T22:43:35.940Z",
   "title": "Updating our Model Spec with teen protections",
   "published_at": "2025-12-18",
-  "last_attempt_at": "2026-12-16T10:17:38+00:00",
+  "last_attempt_at": "2026-12-17T03:25:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
@@ -25,22 +25,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "be3ecceb51287b08d1a9cf245c92fa4f653b712587f3bfc9292e5c3d29fb56d0",
-  "word_count": 1152,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "our Model Spec, the written set of rules, values, and behavioral expectations that guides how we want our AI models to behave, especially in difficult or high stakes situations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "275be8f89ec410ac3dd6908e3aa157564b45d6deab42b792a3bee0636b4079b7",
+  "word_count": 1166,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
-  "last_checked_at": "2026-12-16T10:17:40+00:00",
+  "last_checked_at": "2026-12-17T03:25:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:44+00:00",
-  "content_updated_at": "2026-12-03T01:49:37+00:00",
+  "content_updated_at": "2026-12-17T03:25:11+00:00",
   "path": "articles/openai/2025/020ab4b4b78d46cf764a",
   "feed_published_at": "2025-12-18",
   "resource_links": [
@@ -60,6 +56,5 @@
   "page_published_at": "2025-12-18",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "ced7580716d76542bf1e6bc7c86e4bd076be8a93e7e5912f699b1fbcbb5b153b"
+  "aliases": []
 }

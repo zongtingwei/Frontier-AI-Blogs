@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Speeding up planning decisions with AI",
-  "last_attempt_at": "2026-11-16T11:13:54+00:00",
+  "last_attempt_at": "2026-12-17T03:21:58+00:00",
   "published_at": "2026-10-31",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-02",
@@ -38,13 +38,13 @@
   ],
   "language": "en",
   "content_hash": "a39abcb84d984a2da03b84af0fa7670a3edbdbf2e3586fb66c81ea9331498758",
-  "word_count": 585,
+  "word_count": 584,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
-  "last_checked_at": "2026-11-16T11:13:57+00:00",
+  "last_checked_at": "2026-12-17T03:21:58+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "productivity"

@@ -1,0 +1,42 @@
+{
+  "id": "fed14bfe299e1d191b50",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-17T03:20:38+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-12-17T03:21:34+00:00",
+  "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+  "published_at": "2026-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+  "description": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+  "author": {
+    "@type": "Person",
+    "name": "Kelly Lau-Kee"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "518cfaf57c0cfc3d284a46f0c4778f9f3d20b150ef1ed2bd94a884e6a9fa005f",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+  "last_checked_at": "2026-12-17T03:21:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-17T03:21:34+00:00",
+  "content_updated_at": "2026-12-17T03:21:34+00:00",
+  "path": "articles/google/2026/fed14bfe299e1d191b50"
+}

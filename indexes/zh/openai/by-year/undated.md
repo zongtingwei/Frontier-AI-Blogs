@@ -4,11 +4,11 @@
 
 [OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**47 篇博客** · 中文摘要与原文链接
+**46 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 11 |
+| [🧠 大模型技术与能力](#llm) | 10 |
 | [💼 办公与生产力](#productivity) | 31 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
 | [📁 其他博客](#other) | 7 |
@@ -20,7 +20,7 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期</strong> · 11 篇</summary>
+<summary><strong>未标注日期</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -29,7 +29,6 @@
 | — | [GPT‑4o 系统卡外部测试者致谢](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) |
 | — | [DALL·E 3：图像生成与创作控制](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) | [↗](https://openai.com/index/dall-e-3) |
 | — | [企业中的智能体安全](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) |
-| — | [OpenAI 打击 AI 恶意使用专题页](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [DALL·E 2：从自然语言生成图像](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
 | — | [Sora：从文本生成视频](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |

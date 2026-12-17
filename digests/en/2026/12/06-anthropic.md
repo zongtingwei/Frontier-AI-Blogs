@@ -31,6 +31,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;04 | [Combining capability and safety metrics to pace frontier AI development](../../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
+| 2026&#8209;12&#8209;04 | [Measuring model capabilities for pacing the frontier](../../../../articles/anthropic/2026/a01aee818330be8c2154/original.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | — |
 
 </details>

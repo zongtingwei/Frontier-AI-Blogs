@@ -1,0 +1,64 @@
+{
+  "id": "37db39016347584da83a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Live 1 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-live-1",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-1-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-1-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-live-1",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-1-Model-Card.pdf"
+  ],
+  "published_at": "2026-12-16",
+  "publication_label": "Updated 16 December 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/37db39016347584da83a",
+  "content_hash": "b8f9fa016857ae5720648d42911e48158103db1a36d37fd0c260f649fe6effb7",
+  "file_hash": "b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7",
+  "file_path": "files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7",
+      "content_hash": "b8f9fa016857ae5720648d42911e48158103db1a36d37fd0c260f649fe6effb7",
+      "path": "files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf",
+      "archived_at": "2026-12-17T03:37:29+00:00"
+    }
+  ],
+  "word_count": 1021,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-17T03:37:19+00:00",
+  "first_archived_at": "2026-12-17T03:37:29+00:00",
+  "last_checked_at": "2026-12-17T03:37:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-1-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-17T03:37:29+00:00"
+  },
+  "content_updated_at": "2026-12-17T03:37:29+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-17T03:37:29+00:00"
+}

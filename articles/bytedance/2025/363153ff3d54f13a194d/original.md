@@ -2,18 +2,6 @@
 
 Source: https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0
 
-# ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现
-
-ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现
-
-日期
-
-2025-01-06
-
-分类
-
-学术活动
-
 国际学习表征会议 ICLR 作为深度学习领域的顶级学术活动，将于 2025 年 4 月 24-28 日在新加坡举办。期间，首届 Open Science for Foundation Models (SCI-FM) Workshop 将在会场同步开启，现面向业界进行征稿。
 
 
@@ -61,13 +49,11 @@ ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现
 
 # 3. 现场演讲嘉宾（部分）
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm5koo02a.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm5koo02a.jpeg) 
 
 # 4. SCI-FM 组织委员会成员
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm5km7iyh.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm5km7iyh.jpeg) 
 
 本次活动赞助方：字节跳动。
 

@@ -1,18 +1,7 @@
-# 生成更真实，百轮编辑更稳定｜Seedream 5.5 发布
+# 生成更真实，百轮编辑更稳定
+Seedream 5.5 发布
 
 Source: https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83
-
-# 生成更真实，百轮编辑更稳定｜Seedream 5.5 发布
-
-生成更真实，百轮编辑更稳定｜Seedream 5.5 发布
-
-日期
-
-2026-11-09
-
-分类
-
-视觉智能
 
 **今天，我们正式发布新一代图像创作模型 Seedream 5.5。**
 

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2024/02/organizational-unit-mobile-device-management-admin-privileges.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
   ],
   "title": "Assign mobile device management admin privileges based on organizational unit",
   "published_at": "2024-02-15",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2024-02-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "last_attempt_at": "2026-12-17T03:29:24+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2024/02/organizational-unit-mobile-device-management-admin-privileges.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2024-02-15",
   "content_hash": "c22115b513681e045a794430d5e0ad09a80b7491478bb0ce36f4f6bd1c9589bc",
-  "word_count": 161,
+  "word_count": 224,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2024/02/organizational-unit-mobile-device-management-admin-privileges.html",
-  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_checked_at": "2026-12-17T03:29:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

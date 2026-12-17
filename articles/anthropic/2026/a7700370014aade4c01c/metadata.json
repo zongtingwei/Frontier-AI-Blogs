@@ -1,0 +1,45 @@
+{
+  "id": "a7700370014aade4c01c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-17T03:20:31+00:00",
+  "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "How the Claude Code team uses Artifacts",
+  "aliases": [],
+  "last_attempt_at": "2026-12-17T03:21:34+00:00",
+  "published_at": "2026-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "description": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Kevin Martin",
+      "jobTitle": "Claude Code @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d17b23eea9c76b9a0e59f901de3043d68557c9388921a94cfb4e547da3788249",
+  "word_count": 1817,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "last_checked_at": "2026-12-17T03:21:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-17T03:21:35+00:00",
+  "content_updated_at": "2026-12-17T03:21:35+00:00",
+  "path": "articles/anthropic/2026/a7700370014aade4c01c"
+}

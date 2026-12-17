@@ -12,8 +12,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;11 | [Mozilla 使用 GPT-6 Cyber 三周发现 146 个 Firefox 漏洞的客户案例](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
-| 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：多模态理解、编程与专业工作能力提升](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
+| 2026&#8209;12&#8209;11 | [How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
+| 2026&#8209;12&#8209;11 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
 | 2026&#8209;12&#8209;11 | [用 Audio Understanding 评测与调优 GPT-Live 语音对话](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) |
 
 </details>
@@ -41,7 +41,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;18 | [OpenAI 博客文章《沉默的共识》：关于人类主导权被让渡的未来思辨](../../../articles/openai/2026/184d931227f2504de1a3/README.md) | [↗](https://openai.com/index/the-silent-consensus) |
-| 2026&#8209;11&#8209;17 | [Astra for Law 更新：在法律基准上取得领先成绩](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) | [↗](https://openai.com/index/astra-law-6-2) |
 
 </details>
 

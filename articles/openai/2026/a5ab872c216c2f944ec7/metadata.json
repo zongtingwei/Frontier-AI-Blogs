@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:14.190Z",
+  "sitemap_lastmod": "2026-12-16T22:43:23.917Z",
   "title": "Safety and alignment in an era of long-horizon models",
   "published_at": "2026-07-20",
-  "last_attempt_at": "2026-12-16T10:17:26+00:00",
+  "last_attempt_at": "2026-12-17T03:23:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-alignment-long-horizon-models",
@@ -29,22 +29,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "5bed0bfd5ed1099f3b28f1285fede8bee04805bf6c4db6ef7278240005d0c4f4",
-  "word_count": 1462,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we observed novel failures not captured in our existing pre-deployment evaluations and paused access. We then used insights from these failures to build new evaluations, improve long-horizon alignment"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8b9162816cdb9bb6e3838ff45250cceea5fd5b2473e42c6c0d06b9950758c552",
+  "word_count": 1709,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/safety-alignment-long-horizon-models",
-  "last_checked_at": "2026-12-16T10:17:28+00:00",
+  "last_checked_at": "2026-12-17T03:23:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
-  "content_updated_at": "2026-12-16T03:41:25+00:00",
+  "content_updated_at": "2026-12-17T03:23:08+00:00",
   "path": "articles/openai/2026/a5ab872c216c2f944ec7",
   "feed_published_at": "2026-07-20",
   "resource_links": [
@@ -88,6 +84,5 @@
   "page_published_at": "2026-07-20",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "e5e110a8d554c273fc92bfd5ab7afe923a2646d99b0da74ecea50b26fb4a5447"
+  "aliases": []
 }

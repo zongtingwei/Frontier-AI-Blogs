@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
-  "last_attempt_at": "2026-11-16T11:13:58+00:00",
+  "last_attempt_at": "2026-12-17T03:22:40+00:00",
   "published_at": "2026-09-08",
   "date_source": "structured_metadata",
   "modified_at": "2026-09-15",
@@ -60,13 +60,13 @@
   ],
   "language": "en",
   "content_hash": "2dcbb826666819e6be118781ae8608f327c2ec692d0a26aeabaecab6df017452",
-  "word_count": 1919,
+  "word_count": 2096,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
-  "last_checked_at": "2026-11-16T11:14:00+00:00",
+  "last_checked_at": "2026-12-17T03:22:41+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"

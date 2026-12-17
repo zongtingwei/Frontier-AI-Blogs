@@ -16,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:40:25+00:00",
+  "last_attempt_at": "2026-12-17T03:21:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/meet-skydive",
   "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
@@ -32,26 +32,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "510649d71f508dddd4e7f3446fc0c70c75e83b88160dc2c9f54a084ab87626fa",
-  "word_count": 1660,
+  "content_hash": "61f8cd43a2ef3f76761e93db6e9813602480daa7a90e822089015ab2d06e57f6",
+  "word_count": 1683,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/meet-skydive",
-  "last_checked_at": "2026-12-16T03:40:27+00:00",
+  "last_checked_at": "2026-12-17T03:21:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "we evaluated it on [OSWorld 2.1(opens in a new window)](https://osworld-v2.xlang.ai/), a benchmark that asks AI to complete tasks in desktop software",
-    "productivity": "It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
-  "content_updated_at": "2026-12-16T03:40:27+00:00",
-  "path": "articles/openai/2026/db0dc8bb8f4891559202",
-  "classification_input_hash": "8a162a0df7c3a40b72ba035529dedfba24a6f346293290ec9cdf08a62640b302"
+  "content_updated_at": "2026-12-17T03:21:43+00:00",
+  "path": "articles/openai/2026/db0dc8bb8f4891559202"
 }

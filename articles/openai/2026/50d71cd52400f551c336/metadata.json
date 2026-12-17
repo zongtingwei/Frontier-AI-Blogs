@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:08.355Z",
+  "sitemap_lastmod": "2026-12-16T22:43:27.918Z",
   "title": "How we will do better for Australia",
   "published_at": "2026-09-28",
-  "last_attempt_at": "2026-12-16T10:17:19+00:00",
+  "last_attempt_at": "2026-12-17T03:22:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-will-do-better-for-australia",
@@ -23,22 +23,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "bc3b7cefa0c2b5a81a1b0806cabeb4d6bbcb9a00a0ae736f9a6ad71f936fc4e4",
-  "word_count": 1790,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "one of the tasks assigned to the model was to research government spending per person on medicines for skin conditions in Victorian communities. The model had difficulty obtaining that information, and it took actions that we had not authorised"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9a736dd8ff7816a2623fceb212884fd138115f46628abcb5d3494b969b7c70f1",
+  "word_count": 1818,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-we-will-do-better-for-australia",
-  "last_checked_at": "2026-12-16T10:17:21+00:00",
+  "last_checked_at": "2026-12-17T03:22:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:01+00:00",
-  "content_updated_at": "2026-12-03T01:48:46+00:00",
+  "content_updated_at": "2026-12-17T03:22:25+00:00",
   "path": "articles/openai/2026/50d71cd52400f551c336",
   "feed_published_at": "2026-09-28",
   "resource_links": [
@@ -50,6 +46,5 @@
   "page_published_at": "2026-09-28",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "e5b5fe8ef3270822fcdd2abb5db4f0bcb9a4b2ad04a1460291f7040110b9cc5c"
+  "aliases": []
 }

@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 70 篇中文摘要。
+共 69 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 36 |
+| [2026](#2026) | 35 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 25 |
@@ -16,7 +16,7 @@
 ## 2026
 
 <details>
-<summary>查看 36 篇博客</summary>
+<summary>查看 35 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 2 篇</summary>
@@ -66,11 +66,10 @@
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 4 篇</summary>
+<summary><strong>2026-08</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;27 | [Model Hardware Standard 研究预览：让 AI 代理协同操作硬件](../../../articles/anthropic/2026/35305757066a6f711440/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) |
 | 2026&#8209;08&#8209;27 | [扩大对科学研究人员的支持](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.md) | [↗](https://www.anthropic.com/news/expanding-support-for-scientists) |
 | 2026&#8209;08&#8209;18 | [博客介绍：Claude 加速蛋白质设计与分析化学的两组实验结果](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.md) | [↗](https://www.anthropic.com/research/Claude-accelerates-protein-design) |
 | 2026&#8209;08&#8209;07 | [Fable 5 生物安全防护改进：大幅减少误判降级](../../../articles/anthropic/2026/cdd8d819f4855db7d80d/README.md) | [↗](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards) |

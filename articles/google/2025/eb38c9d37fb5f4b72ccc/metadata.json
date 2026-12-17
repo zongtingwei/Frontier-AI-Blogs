@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3"
   ],
-  "last_attempt_at": "2026-11-16T11:05:33+00:00",
+  "last_attempt_at": "2026-12-17T03:25:35+00:00",
   "title": "A new era of intelligence with Gemini 3",
   "published_at": "2025-11-18",
   "date_source": "structured_metadata",
@@ -28,11 +28,11 @@
   "resource_links": [],
   "language": "en-us",
   "content_hash": "77c229a23aa56f33bd5b56011c96641890c0bbf4a4369ef09388626a104b35c8",
-  "word_count": 2174,
+  "word_count": 2683,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3",
-  "last_checked_at": "2026-11-16T11:05:40+00:00",
+  "last_checked_at": "2026-12-17T03:25:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

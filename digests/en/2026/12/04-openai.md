@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;03 | [Omnilux sees early signs of new-customer lift with ChatGPT Ads](../../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md) | [↗](https://openai.com/ads/customers/omnilux) | [Chinese](../../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) |
-| 2026&#8209;12&#8209;03 | [How we measure alignment](../../../../articles/openai/2026/945434b71ed25cba0649/README.en.md) | [↗](https://openai.com/index/how-we-measure-alignment) | [Chinese](../../../../articles/openai/2026/945434b71ed25cba0649/README.md) |
+| 2026&#8209;12&#8209;03 | [How we measure alignment](../../../../articles/openai/2026/945434b71ed25cba0649/original.md) | [↗](https://openai.com/index/how-we-measure-alignment) | — |
 | 2026&#8209;12&#8209;03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](../../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md) | [↗](https://openai.com/business/customer-stories/intuit) | [Chinese](../../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) |
 | 2026&#8209;12&#8209;03 | [Pillsbury is rethinking access to its collective legal knowledge](../../../../articles/openai/2026/3e66faa090f5761e701a/README.en.md) | [↗](https://openai.com/business/customer-stories/pillsbury) | [Chinese](../../../../articles/openai/2026/3e66faa090f5761e701a/README.md) |
 | 2026&#8209;12&#8209;02 | [Joint statement on transition to post-quantum cryptography](../../../../articles/openai/2026/5bd1befd09e03063d77c/README.en.md) | [↗](https://openai.com/index/joint-statement-post-quantum-cryptography) | [Chinese](../../../../articles/openai/2026/5bd1befd09e03063d77c/README.md) |
@@ -57,7 +57,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;02 | [Bringing Dots to More People in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
+| 2026&#8209;12&#8209;02 | [Bringing dots to more people in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/original.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | — |
 | 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../../articles/openai/2026/0578a492dd719d534746/README.md) |
 
 </details>

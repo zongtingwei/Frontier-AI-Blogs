@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Introducing SynthID Bio",
-  "last_attempt_at": "2026-11-16T11:13:57+00:00",
+  "last_attempt_at": "2026-12-17T03:22:24+00:00",
   "published_at": "2026-09-30",
   "date_source": "structured_metadata",
   "modified_at": "2026-09-30",
@@ -45,13 +45,13 @@
   ],
   "language": "en",
   "content_hash": "ec729ca402c8ce7c9bb09f3f7c424cc1e411ae716154d7f8e4cbe05f64c30675",
-  "word_count": 1343,
+  "word_count": 1514,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/introducing-synthid-bio",
-  "last_checked_at": "2026-11-16T11:13:59+00:00",
+  "last_checked_at": "2026-12-17T03:22:24+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"

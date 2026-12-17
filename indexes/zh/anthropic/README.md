@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
-共 **1,649 篇中文摘要**。
+共 **1,644 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,13 +12,13 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 1,004 |
+| [大模型技术与能力](llm.md) | 1,001 |
 | [办公与生产力](productivity.md) | 929 |
-| [生物医药与生命科学](life-sciences.md) | 70 |
+| [生物医药与生命科学](life-sciences.md) | 69 |
 
 ## 按年份浏览
 
-[2026（880）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（414）](by-year/undated.md)
+[2026（875）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（414）](by-year/undated.md)
 
 ## 最近发布
 
@@ -34,5 +34,5 @@
 | 2026&#8209;12&#8209;15 | [Anthropic威胁情报报告：解散利用Claude为俄军欺骗性招募外国人的行动GTG-23003](../../../articles/anthropic/2026/8613b98d30c20058ed6a/README.md) | [↗](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) |
 | 2026&#8209;12&#8209;15 | [Claude Max 计划上线个人资料与用户名测试功能](../../../articles/anthropic/2026/6a3eaecacc623739442c/README.md) | [↗](https://claude.com/changelog/claude-profiles-on-max-plans) |
 | 2026&#8209;12&#8209;15 | [Claude Code 网页与桌面版加入语音对话](../../../articles/anthropic/2026/40246fadd0184db6970b/README.md) | [↗](https://claude.com/changelog/voice-conversations-in-claude-code) |
-| 2026&#8209;12&#8209;15 | [Anthropic提出前沿AI公司嵌入式独立评估政策的七项原则](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
 | 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
+| 2026&#8209;12&#8209;14 | [Claude Enterprise 推出 Auto 模型路由器（beta）](../../../articles/anthropic/2026/e9c6b6d4486520e1df40/README.md) | [↗](https://claude.com/resources/articles/auto-model-router) |

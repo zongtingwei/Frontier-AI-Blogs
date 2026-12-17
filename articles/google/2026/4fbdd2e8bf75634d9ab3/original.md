@@ -24,23 +24,23 @@ Gemini can turn messy spreadsheets, receipts, and purchase records into clear fi
 
 ## Stories from small business owners around the world
 
-![A woman with long brown hair wearing a denim apron sits in a wicker chair in front of shelves filled with pottery.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Blue_Clementine.png) 
+![A woman with long brown hair wearing a denim apron sits in a wicker chair in front of shelves filled with pottery.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blue_Clementine.width-1200.format-webp.webp) 
 
 In Bordeaux, France, ceramicist Morgane grows her company, [Bleu Clémentine](https://www.youtube.com/watch?v=S6ApN3dJQgM), with the support of Gemini. She uses it to write product descriptions, newsletters, and catchy hooks for social media, saving her two to three hours every day — time she reinvests directly into crafting her beautiful tableware and home decor.
 
-![A farmer in a white polo shirt](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Indian_Farmer_NEW.png) 
+![A farmer in a white polo shirt](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indian_Farmer_NEW.width-1200.format-webp.webp) 
 
 In Maharashtra, India, farmer and creator [Santosh Jadhav](https://www.instagram.com/indianfarmer/?hl=en) transformed his traditional fields into a thriving ginger farm. With no formal training or local mentors, [he used Gemini](https://www.instagram.com/p/DZMP2GkjecL/) as his virtual agronomist to evaluate soil suitability, calculate precise seed requirements, and draft a comprehensive investment budget. He shares his tech-driven farming journey online, demystifying AI to show how easily it can elevate everyday agriculture and empower grassroots solopreneurs to integrate technology into their day-to-day businesses.
 
-![A woman with long brown hair smiles while sitting at a desk in a bright, modern room with a closet in the background.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Patricia_Morias.png) 
+![A woman with long brown hair smiles while sitting at a desk in a bright, modern room with a closet in the background.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Patricia_Morias.width-1200.format-webp.webp) 
 
 In Goiânia, Brazil, personal organizer [Patricia Morais](https://www.instagram.com/pathymorais.organizer/) helps clients bring peace and harmony to their spaces, offering everything from full home organization to digital decluttering. After relocating to Goiânia, she built her local visibility with Google Business Profile and uses Gemini to streamline customer service and content creation — freeing up time to innovate with accessible solutions like clothing QR codes for people with visual impairments.
 
-![Four young men walking together outdoors, each holding a soccer ball, in front of a wall.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Barelz_Arena.png) 
+![Four young men walking together outdoors, each holding a soccer ball, in front of a wall.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Barelz_Arena.width-1200.format-webp.webp) 
 
 In Jakarta, Indonesia [Gumilang transformed a neglected space](https://www.youtube.com/watch?v=WED6ihn1MAA&list=PLCTG-qdfTxdQ&index=5) under train tracks into [Barelz Arena](https://www.instagram.com/barelz.arena/), a vibrant sports and entertainment hub. With no experience in branding or sports, he used Gemini as his strategic partner to create a unique ”Brazilian-street” visual style, design merchandise, and draft brand partnership proposals. Today, this high-energy space brings new life to the area while supporting local job creation and community welfare.
 
-![Two cheeseburgers with pickles sit on branded paper, accompanied by metal cups of fries and chicken nuggets.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Burger__Butcher.png) 
+![Two cheeseburgers with pickles sit on branded paper, accompanied by metal cups of fries and chicken nuggets.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Burger__Butcher.width-1200.format-webp.webp) 
 
 In New Jersey, USA, Josh runs [Burger & Butcher](https://burgerandbutcher.com/), an independent restaurant and retail butcher shop specializing in grass-fed smash burgers, beef-tallow fries, and 100% seed-oil-free cooking. Operating a single location with no dedicated marketing team, Josh uses Gemini and a connected Google Business Profile between shifts to track local search and Maps performance, craft weekend updates tied to neighborhood events, and analyze regional flavor trends to shape a new breakfast program and take-home butcher counter offerings.
 

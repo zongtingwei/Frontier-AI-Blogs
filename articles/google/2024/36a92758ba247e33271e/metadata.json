@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-07-06",
   "aliases": [],
-  "last_attempt_at": "2026-11-16T11:04:26+00:00",
+  "last_attempt_at": "2026-12-17T03:28:58+00:00",
   "title": "Introducing the Frontier Safety Framework",
   "published_at": "2024-05-17",
   "date_source": "structured_metadata",
@@ -30,7 +30,9 @@
     },
     {
       "@type": "Person",
-      "name": "Allan Dafoe"
+      "name": "Allan Dafoe",
+      "jobTitle": "Distinguished Research Scientist at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/hinZcQwBxLpdkUv2DuD1Jik6H4J1Cr9KOKHdNZGWykn3hCGqB4qMuufrDx6kXgfIpxKAcEVSCbi7s67b7Hw2MaUHPmiwhLhlkDeC2tl4XD1ih_4NjQ=s0"
     }
   ],
   "resources": [
@@ -62,13 +64,13 @@
   ],
   "language": "en",
   "content_hash": "d1413875f32b5e9ece446df1d0ce8052e986aeaa46e59c61d444de8db49c6fce",
-  "word_count": 1002,
+  "word_count": 1090,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
-  "last_checked_at": "2026-11-16T11:04:34+00:00",
+  "last_checked_at": "2026-12-17T03:28:59+00:00",
   "last_error": null,
-  "etag": "\"ZJIjEg\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "llm"

@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents
 
-# Seed Alignment & Preparedness team looking for global talents
-
-Date
-
-2026-10-14
-
-Category
-
-Recruitment
-
 As models become increasingly capable, safety and alignment are essential to prevent risks while supporting the deployment of models that can benefit people at scale.
 
 **Seed recently established an Alignment & Preparedness team to further strengthen its models’ safety and alignment capabilities.**

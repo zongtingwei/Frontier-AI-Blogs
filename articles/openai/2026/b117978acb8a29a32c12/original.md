@@ -21,6 +21,8 @@ Today, we’re introducing two new protections designed to help users and organi
 
 These additions build on our existing protections across the model, product, and system levels. This includes sandboxing, [<u>protections against URL-based data exfiltration</u>](https://openai.com/index/ai-agent-link-safety/), monitoring and enforcement, and [<u>enterprise controls</u>](https://openai.com/business-data/) like role-based access and audit logs.
 
+## Helping organizations protect employees most at-risk of cyberattacks
+
 Lockdown Mode is an optional, advanced security setting designed for a small set of highly security-conscious users—such as executives or security teams at prominent organizations—who require increased protection against advanced threats. It is not necessary for most users. Lockdown Mode tightly constrains how ChatGPT can interact with external systems to reduce the risk of prompt injection–based data exfiltration.
 
 Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data from users’ conversations or connected apps via attacks such as prompt injections.
@@ -39,6 +41,8 @@ Because some critical workflows rely on apps, Workspace Admins retain more granu
 
 We plan to make Lockdown Mode available to consumers in the coming months.
 
+## Helping users make informed choices about risk
+
 AI products can be more helpful when connected to your apps and the web, and we’ve invested heavily in [<u>keeping connected data secure</u>](https://openai.com/safety/prompt-injections/). At the same time, some network-related capabilities introduce new risks that aren’t yet fully addressed by the industry’s safety and security mitigations. Some users may be comfortable taking on these risks, and we believe it’s important for users to have the ability to decide whether and how to use them, especially while working with their private data.
 
 Our approach has been to provide in-product guidance for features that may introduce additional risk. To make this clearer and more consistent, we’re standardizing how we label a short list of existing capabilities. These features will now use a consistent “Elevated Risk” label across ChatGPT, ChatGPT Atlas, and Codex, so users receive the same guidance wherever they encounter them.
@@ -48,6 +52,8 @@ For example, in Codex, our coding assistant, developers can grant Codex network 
 ![Settings panel for “Agent internet access” with the toggle set to On, showing options for a domain allowlist, additional allowed domains (including openai.com), allowed HTTP methods, and a highlighted warning noting elevated security risks when enabling internet access.](https://images.ctfassets.net/kftzwdyauwt9/2S6DegQI10grUrX1DVMNFH/fad0af938de1c38826c374a9708208e3/Lockdown-Mode_Blog-inline.png?w=3840&q=90&fm=webp)
 
 A screenshot of the Codex settings screen where users can configure what network access Codex has.
+
+## What’s next
 
 We continue to invest in strengthening our safety and security safeguards, especially for novel, emerging, or growing risks. As we strengthen the safeguards for these features, we will remove the “Elevated Risk” label once we determine that security advances have sufficiently mitigated those risks for general use. We will also continue to update which features carry this label over time to best communicate risk to users.
 

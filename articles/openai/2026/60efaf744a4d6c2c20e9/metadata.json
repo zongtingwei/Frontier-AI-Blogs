@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:15.402Z",
+  "sitemap_lastmod": "2026-12-16T22:43:50.389Z",
   "title": "Priorities and principles for effective third party assessments",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-12-16T10:17:20+00:00",
+  "last_attempt_at": "2026-12-17T03:22:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/priorities-principles-third-party-assessments",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2daf744ed536b2a5110af098327a2a56216185d0ec6d1564f7002b964cd4cb2e",
-  "word_count": 2073,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Do our misalignment monitors have any critical gaps that could lead to loss of control or severe misalignment, for both internal and external deployments?"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "89d1065d01d6ff52a1a9073881cc9a598c4cabc28d7c01fc629befde747bd541",
+  "word_count": 2084,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/priorities-principles-third-party-assessments",
-  "last_checked_at": "2026-12-16T10:17:23+00:00",
+  "last_checked_at": "2026-12-17T03:22:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:43+00:00",
-  "content_updated_at": "2026-11-13T05:07:43+00:00",
+  "content_updated_at": "2026-12-17T03:22:30+00:00",
   "path": "articles/openai/2026/60efaf744a4d6c2c20e9",
   "feed_published_at": "2026-09-22",
-  "classification_input_hash": "39b5fbd0e5552f97d3dd229ef404f1cbfa89c4a8471d82b5c1e28b9430363cb7",
   "resource_links": [
     {
       "url": "https://github.com/openai",

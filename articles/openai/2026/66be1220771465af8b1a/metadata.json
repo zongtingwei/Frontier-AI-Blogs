@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:16.727Z",
+  "sitemap_lastmod": "2026-12-16T22:43:40.437Z",
   "title": "Running Codex safely at OpenAI",
   "published_at": "2026-05-08",
-  "last_attempt_at": "2026-12-16T10:17:30+00:00",
+  "last_attempt_at": "2026-12-17T03:23:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/running-codex-safely",
@@ -23,24 +23,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c6d4f777bc9f211fffe3fd1be7f5763cc27ebafb44f86aa4d25f8874707d7e02",
-  "word_count": 1000,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Coding agents can autonomously review repositories, run commands, and interact with development tools",
-    "productivity": "sandbox defines the technical execution boundary, including where Codex can write, whether it can reach the network"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a9445092e4d52eb3441a8d84cbafb545a52e2b6035bf2690367e2e40cbf201ae",
+  "word_count": 1023,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/running-codex-safely",
-  "last_checked_at": "2026-12-16T10:17:32+00:00",
+  "last_checked_at": "2026-12-17T03:23:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
-  "content_updated_at": "2026-12-03T01:49:20+00:00",
+  "content_updated_at": "2026-12-17T03:23:48+00:00",
   "path": "articles/openai/2026/66be1220771465af8b1a",
   "feed_published_at": "2026-05-08",
   "resource_links": [
@@ -52,6 +46,5 @@
   "page_published_at": "2026-05-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "f5b51b6030ad0a39efdc300212299321889c90f6ed7ea5a6ef32391308f67d97"
+  "aliases": []
 }

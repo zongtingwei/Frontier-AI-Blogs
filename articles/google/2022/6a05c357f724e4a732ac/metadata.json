@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-hardware-frame-people-improvements.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
   ],
   "title": "Enhancements to the “Frame people” feature on Google Meet hardware devices",
   "published_at": "2022-08-16",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2022-08-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "last_attempt_at": "2026-12-17T03:30:47+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-hardware-frame-people-improvements.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2022-08-16",
   "content_hash": "6af168d593ab4da7f8d87deb5533ddc5d7ea7c928bf97b714a607b2fe489ab37",
-  "word_count": 273,
+  "word_count": 310,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-hardware-frame-people-improvements.html",
-  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_checked_at": "2026-12-17T03:30:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

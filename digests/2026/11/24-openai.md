@@ -30,7 +30,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;19 | [Prompting GPT-Live 多语言与地区口音语音代理开发指南](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) |
-| 2026&#8209;11&#8209;17 | [Astra for Law 更新：在法律基准上取得领先成绩](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) | [↗](https://openai.com/index/astra-law-6-2) |
 | 2026&#8209;11&#8209;10 | [ChatGPT 推出 Businesses 功能：企业认领、Business Hub 与 Business Agent（beta）](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 
 </details>

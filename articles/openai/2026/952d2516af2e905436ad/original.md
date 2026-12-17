@@ -10,6 +10,8 @@ Control Room is a central system to track model workloads across our research in
 
 Control Room is already deployed across our research infrastructure, where the need is greatest. Our external model-serving stack is already much more centralized by nature, with a well-developed operational capability to quickly take down model deployments if needed.
 
+## How it works
+
 Control Room works by integrating a few systems: the *workload*, the *inference engine*, and the centralized *Control Room service*.
 
 - The *workload* is the job being run, such as a reinforcement learning experiment, an evaluation, a high-volume sampling or data processing job. We require every research workload that does agentic inference to be associated with an approved [<u>safety case</u>](https://openai.com/index/towards-safety-cases-for-frontier-ai-training/).
@@ -36,6 +38,8 @@ Runs the model on GPUs
 - job\_040, active
 - job\_041, active
 
+## Example: reacting to a monitoring alert
+
 All of our frontier reinforcement learning jobs run with a monitor. A *monitor* is another model which inspects everything that the model-being-trained is doing, and raises an alert if it detects a problem. For example, our recent [<u>DNS-related incident</u>(opens in a new window)](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/) was caught by a monitor.
 
 Control Room and our monitoring system are integrated in the following way:
@@ -43,6 +47,8 @@ Control Room and our monitoring system are integrated in the following way:
 - If the monitoring system detects a potential issue, depending on the details and severity, the monitoring system may decide to stop the job.
 - In this case, the monitoring system sends a message to Control Room to stop the job, passing the job\_id. Control Room records that the job is terminated.
 - Next time the job having that job\_id makes an inference request to sample more tokens from *any* model running on *any* engine, the request will be denied, stopping further model output.
+
+## Speed and reliability
 
 The maximum time between the moment when Control Room receives an instruction to stop a job, and the moment when further progress is no longer possible, is 35 seconds. The 35-second lag comes from a caching layer for inference authorization, to support the required volume of traffic. We are working to drive this number down to zero so that we can end jobs instantly.
 

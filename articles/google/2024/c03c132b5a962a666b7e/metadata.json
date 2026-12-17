@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2024/12/improvements-to-mentions-in-google-chat.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
   ],
   "title": "Improvements to mentions in Google Chat",
   "published_at": "2024-12-12",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2024-12-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "last_attempt_at": "2026-12-17T03:28:13+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/improvements-to-mentions-in-google-chat.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2024-12-12",
   "content_hash": "d010afd1cab6e4efe55d7af8c1776c20900ca28a1fdbf44a2b9edc50671a06e0",
-  "word_count": 420,
+  "word_count": 540,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2024/12/improvements-to-mentions-in-google-chat.html",
-  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_checked_at": "2026-12-17T03:28:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

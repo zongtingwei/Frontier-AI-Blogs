@@ -2,20 +2,7 @@
 
 Source: https://seed.bytedance.com/zh/blog/seed-research-%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86%E6%96%B0-sota-bfs-prover-%E6%A8%A1%E5%9E%8B%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90
 
-# Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源
-
-Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源
-
-日期
-
-2025-02-25
-
-分类
-
-前沿研究
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7lif4br.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7lif4br.jpeg) 
 
 近日，豆包大模型团队提出 BFS-Prover，一个基于大语言模型 (LLM) 和最优先树搜索 (BFS) 的高效自动形式化定理证明系统。
 
@@ -89,8 +76,7 @@ Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源
 
 整个系统形成闭环：LLM 生成策略 → LeanDojo 执行 → 获取反馈 → 生成训练数据→优化 LLM → 再次生成策略，实现了持续改进的专家迭代机制。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li0jja.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li0jja.png) 
 
 团队认为，BFS-Prover 系统不仅证明了经过优化的 BFS 方法性能方面可以超越复杂的蒙特卡洛树搜索和价值函数，并且能保持架构的简洁性和计算效率。其技术特征如下：
 
@@ -102,8 +88,7 @@ BFS-Prover 采用专家迭代框架，通过多轮迭代不断增强 LLM 能力�
 
 如下图实验数据显示，随迭代进行，系统能够发现证明的平均长度变长，覆盖面变广，证明了这一方法的有效性。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li15x4.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li15x4.png) 
 
 与此同时，LLM 生成的策略分布也发生进化。
 
@@ -113,8 +98,7 @@ BFS-Prover 采用专家迭代框架，通过多轮迭代不断增强 LLM 能力�
 
 同时，模型生成简洁策略的能力并未摒弃。这种多样策略生成能力的保持，对于有效定理证明至关重要。因为不同的证明状态，需要不同复杂度的策略，涵盖从简单的项重写，到复杂的代数操作。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li1mv2.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li1mv2.png) 
 
 ### 从过程中总结“错误证明步骤”，提升证明能力
 
@@ -124,15 +108,13 @@ BFS-Prover 创新性地依靠这些数据，基于直接偏好优化(DPO)技术�
 
 如下图实验结果，在各种计算量级下，经过 DPO 优化的模型均取得了性能提升，证明了负面信号在定理证明中的重要价值。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li25tb.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li25tb.png) 
 
 避免对深度推理的打压，实现对高难度定理证明的突破
 
 为解决 BFS 对深度推理路径的天然打压问题，BFS-Prover 系统引入了可调节的长度归一化评分函数：
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li2nva.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li2nva.png) 
 
 其中，L 表示路径长度，α 是可调节的长度归一化参数。通过适当调整 α 值，系统可以平衡对高概率路径的利用与对深层路径的探索，使 BFS 能够更有效地探索长链证明。
 
@@ -150,8 +132,7 @@ BFS-Prover 创新性地依靠这些数据，基于直接偏好优化(DPO)技术�
 
 这一结果不仅证明了 BFS 方法的潜力，更展示了通过精心设计可以使简单算法超越复杂方法。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li3oje.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li3oje.png) 
 
 ### 成功证明多个 IMO 题目
 
@@ -161,8 +142,7 @@ BFS-Prover 创新性地依靠这些数据，基于直接偏好优化(DPO)技术�
 
 比如，对于 imo\_1983\_p6 不等式问题，BFS-Prover 能够生成简洁而优雅的形式化证明：
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li46jy.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7li46jy.png) 
 
 # 4. 写在最后
 

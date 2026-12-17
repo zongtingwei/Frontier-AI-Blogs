@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/llm.md)
 
-**1,004 blog posts** · English summaries and archived originals
+**1,001 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 483 |
+| [2026](#2026) | 480 |
 | [2025](#2025) | 144 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,10 +19,10 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 483 blog posts</summary>
+<summary>View 480 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 35)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 33)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -36,7 +36,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;10 | [Anthropic Updates Alignment and AI R&amp;D Risk Assessments from August Risk Report](../../../articles/anthropic/2026/88ab0d834e140996004a/README.en.md) | [↗](https://www.anthropic.com/news/risk-report-updates) | [Chinese](../../../articles/anthropic/2026/88ab0d834e140996004a/README.md) |
 | 2026&#8209;12&#8209;10 | [Claude Duet Leaves Research Preview and Drops the Waitlist](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.en.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) | [Chinese](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) |
 | 2026&#8209;12&#8209;10 | [Work has a new rhythm with Claude Duet](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.en.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | [Chinese](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) |
-| 2026&#8209;12&#8209;10 | [Understanding the acceleration in AI capabilities](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.en.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) | [Chinese](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) |
 | 2026&#8209;12&#8209;09 | [Manage Connector Requests Through the Admin API](../../../articles/anthropic/2026/d95b5462db02188727f5/README.en.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) | [Chinese](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) |
 | 2026&#8209;12&#8209;09 | [Anthropic: Pretraining Data Can Play a Large Role in Misalignment](../../../articles/anthropic/2026/c8d864f0a976d2229823/README.en.md) | [↗](https://alignment.anthropic.com/2026/pretraining-misalignment) | [Chinese](../../../articles/anthropic/2026/c8d864f0a976d2229823/README.md) |
 | 2026&#8209;12&#8209;09 | [Auto Permission Mode for Custom Tools in Claude Managed Agents](../../../articles/anthropic/2026/5e5811788185be42b4b8/README.en.md) | [↗](https://claude.com/changelog/auto-mode-for-custom-tools) | [Chinese](../../../articles/anthropic/2026/5e5811788185be42b4b8/README.md) |
@@ -51,16 +50,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;07 | [How Anthropic&#x27;s engineers turn ideas into AI agents: a five-phase, 13-step methodology](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) | [Chinese](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) |
 | 2026&#8209;12&#8209;07 | [Can Coding Agents Accelerate Social Science? A Randomized Controlled Trial](../../../articles/anthropic/2026/a394222af432e9a5baec/README.en.md) | [↗](https://www.anthropic.com/research/social-science-rct) | [Chinese](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) |
 | 2026&#8209;12&#8209;05 | [Anthropic and OpenAI joint statement: Cryptographic weaknesses and post-quantum migration plans](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md) | [↗](https://www.anthropic.com/news/joint-statement-cryptography) | [Chinese](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md) |
+| 2026&#8209;12&#8209;04 | [Computer use in Claude Code entered beta on Team and Enterprise](../../../articles/anthropic/2026/75406caf792c0c632f21/README.en.md) | [↗](https://claude.com/changelog/computer-use-in-claude-code-team-enterprise) | [Chinese](../../../articles/anthropic/2026/75406caf792c0c632f21/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–35 / 35)</strong> · 10 blog posts</summary>
+<summary><strong>2026-12 (26–33 / 33)</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;04 | [Combining capability and safety metrics to pace frontier AI development](../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
-| 2026&#8209;12&#8209;04 | [Computer use in Claude Code entered beta on Team and Enterprise](../../../articles/anthropic/2026/75406caf792c0c632f21/README.en.md) | [↗](https://claude.com/changelog/computer-use-in-claude-code-team-enterprise) | [Chinese](../../../articles/anthropic/2026/75406caf792c0c632f21/README.md) |
 | 2026&#8209;12&#8209;04 | [Inference hooks can now check uploaded files](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md) | [↗](https://claude.com/changelog/inference-hooks-check-uploaded-files) | [Chinese](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md) |
 | 2026&#8209;12&#8209;03 | [Add Remote MCP Connectors from the Terminal](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.en.md) | [↗](https://claude.com/changelog/add-connectors-from-your-terminal) | [Chinese](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.md) |
 | 2026&#8209;12&#8209;03 | [Looking back on the 2026 midterms](../../../articles/anthropic/2026/e54294d7c674b628d992/README.en.md) | [↗](https://www.anthropic.com/research/2026-midterms) | [Chinese](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) |
@@ -307,14 +305,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (1–25 / 48)</strong> · 25 blog posts</summary>
+<summary><strong>2026-08 (1–25 / 47)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;08&#8209;31 | [Improving our alignment and security efforts](../../../articles/anthropic/2026/8ed1599eb95bc766b101/README.en.md) | [↗](https://www.anthropic.com/news/improving-alignment-security-efforts) | [Chinese](../../../articles/anthropic/2026/8ed1599eb95bc766b101/README.md) |
 | 2026&#8209;08&#8209;28 | [Anthropic report: automated alignment research reliably mitigates ten classes of alignment failures](../../../articles/anthropic/2026/a9acbff7bd542e61d9b0/README.en.md) | [↗](https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures) | [Chinese](../../../articles/anthropic/2026/a9acbff7bd542e61d9b0/README.md) |
 | 2026&#8209;08&#8209;28 | [TASTE: Can AI Models Judge AI Safety Research Proposals?](../../../articles/anthropic/2026/7940727f22874991739a/README.en.md) | [↗](https://alignment.anthropic.com/2026/taste) | [Chinese](../../../articles/anthropic/2026/7940727f22874991739a/README.md) |
-| 2026&#8209;08&#8209;27 | [Previewing the Model Hardware Standard](../../../articles/anthropic/2026/35305757066a6f711440/README.en.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) | [Chinese](../../../articles/anthropic/2026/35305757066a6f711440/README.md) |
 | 2026&#8209;08&#8209;27 | [The Model Hardware Standard is now available as a research preview](../../../articles/anthropic/2026/18b4ccdc4e9a23349838/README.en.md) | [↗](https://claude.com/changelog/model-hardware-standard-preview) | [Chinese](../../../articles/anthropic/2026/18b4ccdc4e9a23349838/README.md) |
 | 2026&#8209;08&#8209;26 | [Anthropic pilots access to Claude usage data for independent external research](../../../articles/anthropic/2026/f4efc55098543f59e5e3/README.en.md) | [↗](https://www.anthropic.com/research/enabling-independent-research) | [Chinese](../../../articles/anthropic/2026/f4efc55098543f59e5e3/README.md) |
 | 2026&#8209;08&#8209;26 | [Manage your organization from the ant CLI or any SDK](../../../articles/anthropic/2026/f0d84457b9dde10b6ee9/README.en.md) | [↗](https://claude.com/changelog/admin-api-in-cli-and-sdks) | [Chinese](../../../articles/anthropic/2026/f0d84457b9dde10b6ee9/README.md) |
@@ -336,15 +333,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;19 | [Claude Managed Agents adds web domain controls](../../../articles/anthropic/2026/f40069cdeed2e027169f/README.en.md) | [↗](https://claude.com/changelog/managed-agents-web-domains) | [Chinese](../../../articles/anthropic/2026/f40069cdeed2e027169f/README.md) |
 | 2026&#8209;08&#8209;19 | [Browser toolset reads and acts in app-hosted browsers](../../../articles/anthropic/2026/84ce37351d840da80413/README.en.md) | [↗](https://claude.com/changelog/browser-use-tool) | [Chinese](../../../articles/anthropic/2026/84ce37351d840da80413/README.md) |
 | 2026&#8209;08&#8209;19 | [Computer use reaches general availability](../../../articles/anthropic/2026/4d90b5122f8653acf8ae/README.en.md) | [↗](https://claude.com/changelog/computer-use-generally-available) | [Chinese](../../../articles/anthropic/2026/4d90b5122f8653acf8ae/README.md) |
+| 2026&#8209;08&#8209;18 | [Claude Console Workbench becomes Playground](../../../articles/anthropic/2026/a7d7d77bfe82df910c39/README.en.md) | [↗](https://claude.com/changelog/workbench-is-now-playground) | [Chinese](../../../articles/anthropic/2026/a7d7d77bfe82df910c39/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-08 (26–48 / 48)</strong> · 23 blog posts</summary>
+<summary><strong>2026-08 (26–47 / 47)</strong> · 22 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;18 | [Claude Console Workbench becomes Playground](../../../articles/anthropic/2026/a7d7d77bfe82df910c39/README.en.md) | [↗](https://claude.com/changelog/workbench-is-now-playground) | [Chinese](../../../articles/anthropic/2026/a7d7d77bfe82df910c39/README.md) |
 | 2026&#8209;08&#8209;18 | [How Claude is accelerating protein design and analytical chemistry](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.en.md) | [↗](https://www.anthropic.com/research/Claude-accelerates-protein-design) | [Chinese](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.md) |
 | 2026&#8209;08&#8209;18 | [Claude on call: How Claude Tag serves as Anthropic&#x27;s first responder for CI/CD failures](../../../articles/anthropic/2026/6eea4a089f0fab4bc7d6/README.en.md) | [↗](https://claude.com/resources/articles/ai-ci-cd-on-call) | [Chinese](../../../articles/anthropic/2026/6eea4a089f0fab4bc7d6/README.md) |
 | 2026&#8209;08&#8209;17 | [How ABC Legal turned every employee into a builder with Claude Managed Agents](../../../articles/anthropic/2026/aeeaa986e159187e406c/README.en.md) | [↗](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/aeeaa986e159187e406c/README.md) |

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2018/05/twelve-third-party-applications-added.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
   ],
   "title": "Twelve third-party applications added to the G Suite pre-integrated SAML apps catalog ",
   "published_at": "2018-05-15",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2018-05-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "last_attempt_at": "2026-12-17T03:34:18+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/twelve-third-party-applications-added.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2018-05-15",
   "content_hash": "906a17abf2ad2cce7b8ae58f3d584077a75d82f52b7179806a2f4abaa7324c91",
-  "word_count": 236,
+  "word_count": 341,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2018/05/twelve-third-party-applications-added.html",
-  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_checked_at": "2026-12-17T03:34:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

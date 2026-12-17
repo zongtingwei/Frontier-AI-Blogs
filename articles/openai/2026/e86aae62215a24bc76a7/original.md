@@ -26,6 +26,8 @@ Exploit writers typically handle these differences by testing across environment
 
 Our follow-on NGINX exploit ran into exactly this problem. The HTTP/2 bug gave the exploit a live memory reader, which it used to identify its own objects in the server’s heap and recover the details it needed from the running binary. But when the exploit encountered an unexpected byte in the object it planned to modify, its logic determined that continuing would crash the worker, so the script stopped. We could have spent another couple days trying to figure out how to groom the heap better, but another path presented itself.
 
+## Exploit primitives and (very) weird machines
+
 Not to take everyone down a nostalgic drive through hacker history, but exploit writers have spent decades making the methodology of attacking a program more systematic.
 
 To start with, in the parlance of our times, an exploit “primitive” is an unintended operation that a vulnerability lets an attacker perform. It might mean you can use a particular memory corruption to read a piece of memory, write a chosen value, disclose an address, call a function, or manipulate the lifetime of an object. Different bugs can produce the same primitive, and one primitive can often be turned into another. Exploit development is the work of building useful capabilities from whatever control the target gives you, then combining them into a program.
@@ -33,6 +35,8 @@ To start with, in the parlance of our times, an exploit “primitive” is an un
 This is not a new process. In [<u>About Exploits Writing</u>(opens in a new window)](https://www.coresecurity.com/sites/default/files/private-files/publications/2016/05/2002.gera_.About_Exploits_Writing.pdf), gera described this process in 2002 as “Turning bugs into primitives” and “Turning primitives into exploits.” The following year, jp’s [<u>work on heap exploitation</u>(opens in a new window)](https://phrack.org/issues/61/advanced-doug-leas-malloc-exploits) showed how a constrained write could produce information leaks, which could then reveal the remote process’s layout. The exploit could learn where things were as it ran, which became doubly important for exploiting targets with Address Space Layout Randomization and other modern mitigations.
 
 [<u>Weird-machine research</u>(opens in a new window)](https://www.usenix.org/publications/login/december-2011-volume-36-number-6/exploit-programming-buffer-overflows-weird) gave the broader idea a name and pushed a philosophical take closer to a science of exploitation: a vulnerable program exposes unintended computational machinery. The primitives are its useful operations; the exploit is the program that combines them. Our question is how much of this work a reasoning model can do *while the exploit is running*. **Given working primitives and feedback from the live target, can it find another path where a more static plan fails?**
+
+## “Programming” the live target
 
 Models are already useful throughout offensive security, from planning and reverse engineering to exploit development. But what if the model could reason about the target while the exploit was running? Could this address the NGINX exploit’s reliability issues? We rethought how our exploit worked from the ground up. Rather than relying entirely on a set grooming plan and exploit logic, we let GPT‑6 Cyber decide what to inspect, interpret the results, and choose the next action. We also give it NGINX source code so it can connect the bytes returned by the live reader to the objects and code that use them. We call this approach “**dynamic weird machine programming**.”
 
@@ -46,17 +50,25 @@ In other words, skilled exploit writers used to work out the exploit and then ru
 
 *Both clients use the same HTTP/2 bug and live memory reader, but the model-driven exploit chooses at runtime how to proceed given the disclosed heap state.*
 
+## The frontier is composition
+
 The same pattern shows up when people use LLMs for web hacking. Consider an application where anyone can register an ordinary user account. A reporting feature has a SQL injection bug that gives logged-in users a limited read from the application’s database. Elsewhere, the account recovery service stores redeemable password reset tokens in that database. A model can connect the pieces: create an account to reach the reporting feature, request a password reset for an administrator, use the reporting bug to retrieve that token, and redeem it through the normal recovery flow. Models are incredibly good at looking at an entire application and finding a way to combine tiny mistakes into a serious compromise.
+
+## Helping address the vulnerability
 
 We helped connect Ikotas Labs with F5/NGINX’s security response team and shared our independent assessment of the vulnerability’s impact.
 
 The issue is tracked as CVE-2026-123007. F5 released fixes for NGINX Open Source in versions 1.31.9 and 1.30.7. Operators should, of course, upgrade to the appropriate fixed release.
+
+## What we’re doing and what defenders can do
 
 Our [<u>Linux kernel work</u>](https://openai.com/index/a-thousand-fewer-paths-to-root/) shows how we’re using our best models and substantial compute to find vulnerabilities in widely used open-source software, test their exploitability, and help maintainers fix them. We want defenders to have time to patch before comparable capabilities become widely available. Where possible, we aim to share our assessment of how exploitable these bugs are in practice. We’re also improving our models’ ability to find and patch vulnerabilities, write secure code, and make larger changes that harden existing code. As we learn more about limiting the impact of dynamic weird machine programming, we plan to share guidance and may release open-source skills or test harnesses.
 
 Through [<u>Patch the Planet</u>](https://openai.com/index/patch-the-planet/), we help open-source maintainers validate findings, develop and test patches, and coordinate disclosure. The [<u>Daybreak for Frontline Defenders</u>](https://openai.com/index/daybreak-for-frontline-defenders/) fund supports teams protecting essential services with subsidized Daybreak access, training, and technical support.
 
 Of course, the best way to avoid complicated heap overflows is not to have as many of them - and in many cases full-scale proactive rewriting of risky legacy code to a memory-safe language is the best solution - we continue to invest in research and development in this area to help defenders get ahead of the problem along with research into better patching and more secure code generation.
+
+## Conclusion
 
 Exploit writers already use LLMs to find vulnerabilities and develop exploits. Keeping the model involved at runtime changes a familiar question: Which versions does it work against? Traditionally, answering meant porting the exploit to different releases and configurations, then measuring reliability. Every new target could require more reverse engineering, a different strategy, and another round of testing.
 

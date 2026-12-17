@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:17.491Z",
+  "sitemap_lastmod": "2026-12-16T22:43:31.343Z",
   "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-12-16T10:17:35+00:00",
+  "last_attempt_at": "2026-12-17T03:24:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
@@ -23,22 +23,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "5ee2ee03244aeede21a449558e072e5648d37617d2b38658559b1eea98b7a7f3",
-  "word_count": 1164,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data from users’ conversations or connected apps via attacks such as prompt injections."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c05d35ba2921e5dd825e8a6b2c3afc672c55bd45a01517bebac558658ffbbded",
+  "word_count": 1183,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
-  "last_checked_at": "2026-12-16T10:17:36+00:00",
+  "last_checked_at": "2026-12-17T03:24:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:50+00:00",
-  "content_updated_at": "2026-12-03T01:49:29+00:00",
+  "content_updated_at": "2026-12-17T03:24:44+00:00",
   "path": "articles/openai/2026/b117978acb8a29a32c12",
   "feed_published_at": "2026-02-13",
   "resource_links": [
@@ -50,6 +46,5 @@
   "page_published_at": "2026-02-13",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "7e5544b5329dfb272a5600a5381f33a7cc70f5373c488952692894cd9e663234"
+  "aliases": []
 }

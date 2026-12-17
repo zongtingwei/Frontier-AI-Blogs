@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T10:20:43+00:00",
+  "generated_at": "2026-12-17T03:38:22+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-16T10:15:40+00:00",
-    "finished_at": "2026-12-16T10:18:18+00:00",
+    "started_at": "2026-12-17T03:20:03+00:00",
+    "finished_at": "2026-12-17T03:36:44+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 11152,
-    "archived": 11152,
-    "pending": 0,
-    "new": 2,
-    "updated": 62,
-    "failures": 0
+    "status": "partial",
+    "discovered": 11177,
+    "archived": 11176,
+    "pending": 1,
+    "new": 24,
+    "updated": 112,
+    "failures": 1
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -72,36 +72,6 @@
       "summary_en_path": "articles/openai/2026/5f721228af3682c2417b/README.en.md"
     },
     {
-      "id": "e86aae62215a24bc76a7",
-      "source": "openai",
-      "title": "Dynamic Weird Machine Programming",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:11+00:00",
-      "content_updated_at": "2026-12-16T03:40:23+00:00",
-      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "content_hash": "7480587ed577233a8ebdc81b2181500b8d7e371d8b7f5a9b237c987b4da6464f",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/e86aae62215a24bc76a7",
-      "word_count": 2344,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e86aae62215a24bc76a7/README.md",
-      "summary_en_path": "articles/openai/2026/e86aae62215a24bc76a7/README.en.md"
-    },
-    {
       "id": "4e8d7ac29fe69b03c9dc",
       "source": "openai",
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -130,202 +100,6 @@
       "summary_en_path": "articles/openai/2026/4e8d7ac29fe69b03c9dc/README.en.md"
     },
     {
-      "id": "297804c941d40c1c012f",
-      "source": "openai",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-15T16:53:10+00:00",
-      "content_updated_at": "2026-12-16T03:40:26+00:00",
-      "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "content_hash": "d102474b513bfda0ffaee1d3bf8cb25c1f3e59ebb1ede638a7779ee062fea447",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/297804c941d40c1c012f",
-      "word_count": 1557,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/297804c941d40c1c012f/README.md",
-      "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
-    },
-    {
-      "id": "db0dc8bb8f4891559202",
-      "source": "openai",
-      "title": "Meet Skydive",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:27+00:00",
-      "canonical_url": "https://openai.com/index/meet-skydive",
-      "content_hash": "510649d71f508dddd4e7f3446fc0c70c75e83b88160dc2c9f54a084ab87626fa",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/db0dc8bb8f4891559202",
-      "word_count": 1660,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/db0dc8bb8f4891559202/README.md",
-      "summary_en_path": "articles/openai/2026/db0dc8bb8f4891559202/README.en.md"
-    },
-    {
-      "id": "cf43bdf1328935a67eb6",
-      "source": "openai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:27+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "content_hash": "ac785da2bdb2138cb194ed28140f90d420a7960731059496d5778c20c2f8f955",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/cf43bdf1328935a67eb6",
-      "word_count": 620,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.md",
-      "summary_en_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.en.md"
-    },
-    {
-      "id": "be7dd943d58146611d41",
-      "source": "openai",
-      "title": "How teams across MIXI build software with Codex",
-      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:28+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/mixi-codex",
-      "content_hash": "e41561cfbaa234ba5efa6d0578bc0764858109c859a816145813e59ed388d2aa",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/be7dd943d58146611d41",
-      "word_count": 1283,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/be7dd943d58146611d41/README.md",
-      "summary_en_path": "articles/openai/2026/be7dd943d58146611d41/README.en.md"
-    },
-    {
-      "id": "5410625b4f9dcddccce5",
-      "source": "openai",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:28+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "content_hash": "886aad6782ba7832ec4941f89a75271a1c1aec875c50f4874951ddc79fa5869f",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/5410625b4f9dcddccce5",
-      "word_count": 816,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5410625b4f9dcddccce5/README.md",
-      "summary_en_path": "articles/openai/2026/5410625b4f9dcddccce5/README.en.md"
-    },
-    {
-      "id": "07658956d3a447949aaa",
-      "source": "openai",
-      "title": "Is insurance the answer?",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:29+00:00",
-      "canonical_url": "https://openai.com/index/is-insurance-the-answer",
-      "content_hash": "5c54ec70edeaece2f22910284c7f3b4ea348720fae328fcf22c30e1373627011",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/07658956d3a447949aaa",
-      "word_count": 2321,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/07658956d3a447949aaa/README.md",
-      "summary_en_path": "articles/openai/2026/07658956d3a447949aaa/README.en.md"
-    },
-    {
-      "id": "062ab09e0119b326dbd6",
-      "source": "openai",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-16T03:40:30+00:00",
-      "canonical_url": "https://openai.com/index/preserving-human-understanding",
-      "content_hash": "c4b4c5fb8b033dd17c691066359df385278e9b35b8dab9008fb625909d60a498",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/062ab09e0119b326dbd6",
-      "word_count": 1499,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/062ab09e0119b326dbd6/README.md",
-      "summary_en_path": "articles/openai/2026/062ab09e0119b326dbd6/README.en.md"
-    },
-    {
       "id": "b7baee2645b4c7251106",
       "source": "openai-developers",
       "title": "Building a photorealistic browser game with GPT-6.3 Astra",
@@ -352,63 +126,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
       "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
-    },
-    {
-      "id": "e81222d1930030d56abf",
-      "source": "openai",
-      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:33+00:00",
-      "content_updated_at": "2026-12-16T03:40:32+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "content_hash": "7826ba1851c08fb632c22c666b3c90bd9ad1f25614ebed0120d6a292525bbbf1",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/e81222d1930030d56abf",
-      "word_count": 814,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e81222d1930030d56abf/README.md",
-      "summary_en_path": "articles/openai/2026/e81222d1930030d56abf/README.en.md"
-    },
-    {
-      "id": "c530ccf1893932c2fbed",
-      "source": "openai",
-      "title": "GPT-6.3 Astra",
-      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:33+00:00",
-      "content_updated_at": "2026-12-16T03:40:33+00:00",
-      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "content_hash": "abc5ce9450c2fa40d5cfeb20674710d37e8cf45afc9ea353cf5fd5286887c49e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/c530ccf1893932c2fbed",
-      "word_count": 1967,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/",
-        "https://openai.com/sitemap.xml/release/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/c530ccf1893932c2fbed/README.md",
-      "summary_en_path": "articles/openai/2026/c530ccf1893932c2fbed/README.en.md"
     },
     {
       "id": "9ce313f63a874a90af20",
@@ -465,90 +182,6 @@
       "summary_en_path": "articles/openai/2026/4e6348debdc5c0112f79/README.en.md"
     },
     {
-      "id": "cf030aa2cfc262793e89",
-      "source": "openai",
-      "title": "Honoring human rights defenders",
-      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:56:48+00:00",
-      "content_updated_at": "2026-12-16T03:40:34+00:00",
-      "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "content_hash": "12800d92e76ef8b4a09d1d4c9bcb5ace9693a2fa4a0363de563606b55adf5e20",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/cf030aa2cfc262793e89",
-      "word_count": 981,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/cf030aa2cfc262793e89/README.md",
-      "summary_en_path": "articles/openai/2026/cf030aa2cfc262793e89/README.en.md"
-    },
-    {
-      "id": "4f1e76d04dfc68cdcb7b",
-      "source": "model-reports",
-      "title": "CryoAnalysisBench",
-      "description": null,
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T12:09:06+00:00",
-      "content_updated_at": "2026-12-15T06:20:51+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
-      "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
-      "word_count": 15959,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md",
-      "summary_en_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md"
-    },
-    {
-      "id": "4009cd96dd7293702503",
-      "source": "openai",
-      "title": "Reconstructing molecular structures with AI",
-      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:56:48+00:00",
-      "content_updated_at": "2026-12-16T03:40:39+00:00",
-      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "content_hash": "9f6cdaf071f409ac266cd58efefda49b3423ae0ebc034c0ac2347470ace9e56e",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/4009cd96dd7293702503",
-      "word_count": 1867,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/publication/",
-        "https://openai.com/sitemap.xml/research/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4009cd96dd7293702503/README.md",
-      "summary_en_path": "articles/openai/2026/4009cd96dd7293702503/README.en.md"
-    },
-    {
       "id": "4e15380ee7ce05b52ce0",
       "source": "openai",
       "title": "The judgement bubble",
@@ -600,29 +233,31 @@
       "summary_en_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md"
     },
     {
-      "id": "41662e5aecd5b067d63c",
-      "source": "openai",
-      "title": "Investing in San Francisco",
-      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "id": "4f1e76d04dfc68cdcb7b",
+      "source": "model-reports",
+      "title": "CryoAnalysisBench",
+      "description": null,
       "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:56:48+00:00",
-      "content_updated_at": "2026-12-11T02:58:39+00:00",
-      "canonical_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "content_hash": "7ded7824fca9edc2886400bd5d6ab3e1f33ce8a6ec1277f644c20a66e905e30d",
-      "tags": [],
-      "path": "articles/openai/2026/41662e5aecd5b067d63c",
-      "word_count": 321,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
+      "first_seen_at": "2026-12-11T12:09:06+00:00",
+      "content_updated_at": "2026-12-15T06:20:51+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
+      "word_count": 15959,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
       "publication_label": null,
       "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/41662e5aecd5b067d63c/README.md",
-      "summary_en_path": "articles/openai/2026/41662e5aecd5b067d63c/README.en.md"
+      "summary_zh_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md",
+      "summary_en_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md"
     },
     {
       "id": "d07834eb3d561c9210d3",
@@ -652,34 +287,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
       "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
-    },
-    {
-      "id": "9aaa3714ce73d7126d38",
-      "source": "openai",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-16T03:40:41+00:00",
-      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "content_hash": "70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9aaa3714ce73d7126d38",
-      "word_count": 1396,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.md",
-      "summary_en_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.en.md"
     },
     {
       "id": "8e6b1c07d0ac437b5810",
@@ -955,34 +562,6 @@
       "summary_en_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md"
     },
     {
-      "id": "945434b71ed25cba0649",
-      "source": "openai",
-      "title": "How we measure alignment",
-      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-04T02:16:54+00:00",
-      "canonical_url": "https://openai.com/index/how-we-measure-alignment",
-      "content_hash": "8e9286d0f52b567e618f7cd054afe5dfd5e90a2c7ca4809ee3b8ccb1cb143ce7",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/945434b71ed25cba0649",
-      "word_count": 1493,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/945434b71ed25cba0649/README.md",
-      "summary_en_path": "articles/openai/2026/945434b71ed25cba0649/README.en.md"
-    },
-    {
       "id": "4cb875fa8c036c79f5f0",
       "source": "openai",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -1119,6 +698,424 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b0b0d8a03e09294cc39e/README.md",
       "summary_en_path": "articles/openai/2026/b0b0d8a03e09294cc39e/README.en.md"
+    },
+    {
+      "id": "2b3d8cfffe0cafcc422b",
+      "source": "model-reports",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "description": null,
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-02T18:25:29+00:00",
+      "content_updated_at": "2026-12-02T18:25:36+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+      "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/2b3d8cfffe0cafcc422b",
+      "word_count": 1798,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.md",
+      "summary_en_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md"
+    },
+    {
+      "id": "29451cfad35c65c6713a",
+      "source": "openai",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-03T01:45:40+00:00",
+      "content_updated_at": "2026-12-03T01:48:01+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/godaddy",
+      "content_hash": "3b574ffa7e8860582710b92540b207dfee158e9490186802f690e262ca41f1cc",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/29451cfad35c65c6713a",
+      "word_count": 496,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/29451cfad35c65c6713a/README.md",
+      "summary_en_path": "articles/openai/2026/29451cfad35c65c6713a/README.en.md"
+    },
+    {
+      "id": "1e64b36b869d8d72f4a2",
+      "source": "openai",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-03T01:45:40+00:00",
+      "content_updated_at": "2026-12-03T01:48:01+00:00",
+      "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "content_hash": "7bb541a4b05513f9a4916bc304efe9f601a46cc75d5f12d21593bf794ac3255f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/1e64b36b869d8d72f4a2",
+      "word_count": 984,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/1e64b36b869d8d72f4a2/README.md",
+      "summary_en_path": "articles/openai/2026/1e64b36b869d8d72f4a2/README.en.md"
+    },
+    {
+      "id": "0578a492dd719d534746",
+      "source": "openai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published_at": "2026-12-01",
+      "first_seen_at": "2026-12-02T01:30:59+00:00",
+      "content_updated_at": "2026-12-05T00:39:07+00:00",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/0578a492dd719d534746",
+      "word_count": 791,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/0578a492dd719d534746/README.md",
+      "summary_en_path": "articles/openai/2026/0578a492dd719d534746/README.en.md"
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf6",
+      "source": "openai",
+      "title": "People must remain in control of the future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:30+00:00",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "content_hash": "5b4383e238e6c4b6934d5212ab393a50c9d07b5b2194a936acc426967fb7d1ab",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/ed36a6f663ddfbb00cf6",
+      "word_count": 579,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ed36a6f663ddfbb00cf6/README.md",
+      "summary_en_path": "articles/openai/2026/ed36a6f663ddfbb00cf6/README.en.md"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "source": "openai",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "content_hash": "5254e160abcf354583281a3921cdcc443e5a7830f93a52ab7d1ab00a91b8edfa",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/c342853d324ffd162b14",
+      "word_count": 1269,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/c342853d324ffd162b14/README.md",
+      "summary_en_path": "articles/openai/2026/c342853d324ffd162b14/README.en.md"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "source": "openai",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "content_hash": "d02a75507d61bd7518282a7c7744b0b11feb9ca1423cd8ba791a864398a68297",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a435f3dde9cf1dba2e55",
+      "word_count": 805,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.md",
+      "summary_en_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.en.md"
+    },
+    {
+      "id": "ac2f786b30f6d45772c4",
+      "source": "openai",
+      "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
+      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-12-15T16:54:26+00:00",
+      "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "content_hash": "35d556011d82733a3f90d7d92093b0753c80b749a539e3633512417120b46b23",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/ac2f786b30f6d45772c4",
+      "word_count": 4662,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ac2f786b30f6d45772c4/README.md",
+      "summary_en_path": "articles/openai/2026/ac2f786b30f6d45772c4/README.en.md"
+    },
+    {
+      "id": "a3c9028eefd69cfd15ff",
+      "source": "openai",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "content_hash": "ff069d2936b8175201c53d36ea7334e0c655a426025f82f485354a5ca3b19b5a",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a3c9028eefd69cfd15ff",
+      "word_count": 642,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a3c9028eefd69cfd15ff/README.md",
+      "summary_en_path": "articles/openai/2026/a3c9028eefd69cfd15ff/README.en.md"
+    },
+    {
+      "id": "a285414248d17b0c6822",
+      "source": "openai-developers",
+      "title": "Production monitoring with Codex",
+      "description": "Investigate production failures with Codex using telemetry, deployment history, and code.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:54+00:00",
+      "content_updated_at": "2026-11-25T00:42:47+00:00",
+      "canonical_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
+      "content_hash": "1980883e929ec5f915148fe6539b2e8be8369f2562dbdd735f704671e194e89c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a285414248d17b0c6822",
+      "word_count": 954,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a285414248d17b0c6822/README.md",
+      "summary_en_path": "articles/openai/2026/a285414248d17b0c6822/README.en.md"
+    },
+    {
+      "id": "89a905d5eae9fa3ef5a8",
+      "source": "openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "description": null,
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/ifood",
+      "content_hash": "dd561ce83f002b678dd035d7a032604f3ac77a93e29efd6a81a5249c8e6ebaed",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/89a905d5eae9fa3ef5a8",
+      "word_count": 1345,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.md",
+      "summary_en_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.en.md"
+    },
+    {
+      "id": "7e14b56be67443085907",
+      "source": "openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
+      "content_hash": "414bccf18f0a410fe5d121a657fd73383abe62f4369be107421fd3b638959d24",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7e14b56be67443085907",
+      "word_count": 961,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7e14b56be67443085907/README.md",
+      "summary_en_path": "articles/openai/2026/7e14b56be67443085907/README.en.md"
+    },
+    {
+      "id": "7758c04a629331bf9638",
+      "source": "openai",
+      "title": "Searching for distant planets with Astra",
+      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-12-15T16:54:26+00:00",
+      "canonical_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "content_hash": "b800fd3abc4fb09f26a307ea41a3aa69bb8485a4c729f831e97dacfbbab279d7",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7758c04a629331bf9638",
+      "word_count": 1934,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7758c04a629331bf9638/README.md",
+      "summary_en_path": "articles/openai/2026/7758c04a629331bf9638/README.en.md"
+    },
+    {
+      "id": "5e213a573c9a59af412f",
+      "source": "model-reports",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "description": null,
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T01:20:41+00:00",
+      "content_updated_at": "2026-12-05T01:14:07+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/5e213a573c9a59af412f",
+      "word_count": 42213,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5e213a573c9a59af412f/README.md",
+      "summary_en_path": "articles/openai/2026/5e213a573c9a59af412f/README.en.md"
+    },
+    {
+      "id": "e8c73626679201e23c0e",
+      "source": "openai-developers",
+      "title": "Building security review into your SDLC with Codex Security",
+      "description": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:50+00:00",
+      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "canonical_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+      "content_hash": "d046e72a4a31b8f7695807571e898533a33566ce80cc7c5fe5c3a7029926e763",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/e8c73626679201e23c0e",
+      "word_count": 4725,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/e8c73626679201e23c0e/README.md",
+      "summary_en_path": "articles/openai/2026/e8c73626679201e23c0e/README.en.md"
     }
   ],
   "report_candidates": [

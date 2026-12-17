@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwq-32b"
   ],
-  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "last_attempt_at": "2026-12-17T03:27:50+00:00",
   "title": "QwQ-32B: Embracing the Power of Reinforcement Learning",
   "published_at": "2025-03-06",
   "date_source": "structured_metadata",
@@ -48,7 +48,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwq-32b",
-  "last_checked_at": "2026-11-16T11:13:44+00:00",
+  "last_checked_at": "2026-12-17T03:27:51+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-962d\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

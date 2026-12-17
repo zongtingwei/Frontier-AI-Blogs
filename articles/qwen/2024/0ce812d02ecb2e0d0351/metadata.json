@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen1.5"
   ],
-  "last_attempt_at": "2026-11-16T11:13:51+00:00",
+  "last_attempt_at": "2026-12-17T03:29:28+00:00",
   "title": "Introducing Qwen1.5",
   "published_at": "2024-02-04",
   "date_source": "structured_metadata",
@@ -130,7 +130,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen1.5",
-  "last_checked_at": "2026-11-16T11:13:58+00:00",
+  "last_checked_at": "2026-12-17T03:29:28+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-14d40\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

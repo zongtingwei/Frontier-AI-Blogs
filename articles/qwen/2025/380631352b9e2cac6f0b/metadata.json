@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen3"
   ],
-  "last_attempt_at": "2026-11-16T11:13:47+00:00",
+  "last_attempt_at": "2026-12-17T03:27:24+00:00",
   "title": "Qwen3: Think Deeper, Act Faster",
   "published_at": "2025-04-29",
   "date_source": "structured_metadata",
@@ -54,7 +54,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen3",
-  "last_checked_at": "2026-11-16T11:13:54+00:00",
+  "last_checked_at": "2026-12-17T03:27:24+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-117d6\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

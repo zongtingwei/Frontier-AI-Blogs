@@ -13,7 +13,7 @@
   "published_at": "2026-10-20",
   "feed_published_at": "2026-10-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:13:56+00:00",
+  "last_attempt_at": "2026-12-17T03:22:05+00:00",
   "modified_at": "2026-10-20",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
   "description": "Streamline tasks with the new Gemini business hub. Connect Google apps, generate on-brand visuals, and get financial insights. See what’s new.",
@@ -25,26 +25,21 @@
   "resource_links": [],
   "language": "en-us",
   "page_published_at": "2026-10-20",
-  "content_hash": "daf9f0703b3b76733c74242c34a645bb033c67cbe4bf8fb6f5de90b499dad606",
-  "word_count": 755,
+  "content_hash": "936c78b14513dc70e479caf4b4bc22494312ef2b7433318642280c3e82627252",
+  "word_count": 925,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
-  "last_checked_at": "2026-11-16T11:13:58+00:00",
+  "last_checked_at": "2026-12-17T03:22:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "She uses it to write product descriptions, newsletters, and catchy hooks for social media, saving her two to three hours every day"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:38:56+00:00",
-  "content_updated_at": "2026-11-16T08:38:56+00:00",
+  "content_updated_at": "2026-12-17T03:22:07+00:00",
   "path": "articles/google/2026/4fbdd2e8bf75634d9ab3",
-  "classification_input_hash": "5531b43769d25cff9d9c53b8afcd7c76f5c59946fd42b1c27e694121aa860ef9",
   "aliases": [],
   "sitemap_lastmod": "2026-10-20"
 }

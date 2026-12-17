@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2016/11/pre-announcement-drive-sharing.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
   ],
   "title": "[Pre-announcement] Drive sharing notification improvements to support Gmail smart hosting",
   "published_at": "2016-11-17",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2016-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "last_attempt_at": "2026-12-17T03:35:43+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2016/11/pre-announcement-drive-sharing.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2016-11-17",
   "content_hash": "949b772c94c5c05b78420ca7cdd2cdc5a642e24c0b750a067ffbaa253abd8d1e",
-  "word_count": 290,
+  "word_count": 389,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2016/11/pre-announcement-drive-sharing.html",
-  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_checked_at": "2026-12-17T03:35:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

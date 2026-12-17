@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-  "last_attempt_at": "2026-11-16T11:13:56+00:00",
+  "last_attempt_at": "2026-12-17T03:22:09+00:00",
   "published_at": "2026-10-14",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-05",
@@ -37,13 +37,13 @@
   ],
   "language": "en",
   "content_hash": "2ead60e5272ca9a1dc720cb9a72bd5ea6daae36cb49d1a06a8fc63344b84a5db",
-  "word_count": 738,
+  "word_count": 798,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi",
-  "last_checked_at": "2026-11-16T11:14:01+00:00",
+  "last_checked_at": "2026-12-17T03:22:10+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "llm"

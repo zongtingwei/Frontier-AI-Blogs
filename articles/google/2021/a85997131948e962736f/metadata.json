@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2021/08/security-groups-are-now-generally.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
   ],
   "title": "Security groups are now generally available ",
   "published_at": "2021-08-24",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2021-08-24",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "last_attempt_at": "2026-12-17T03:31:34+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/security-groups-are-now-generally.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2021-08-24",
   "content_hash": "a2d33447f283bccf758a00c7e0a708d92e9729602057a4a8ca3f9b4bb8b74ec7",
-  "word_count": 375,
+  "word_count": 480,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2021/08/security-groups-are-now-generally.html",
-  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_checked_at": "2026-12-17T03:31:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d
 
-# ByteDance Seed and BYD Lithium Battery Partner to Launch AI Lab for Battery R&D
-
-Date
-
-2025-06-18
-
-Category
-
-Partnership
-
 On June 11, the Volcano Engine Force Conference announced that ByteDance Seed and Volcano Engine will strengthen their partnership with BYD Lithium Battery. Through initiatives such as joint laboratories, the partners will jointly explore the integration of AI for Science with high-throughput experimentation (HTE) to boost the development of lithium batteries.
 
 Recently, BYD unveiled its Megawatt Flash Charging Battery. This breakthrough technology achieves a 400-kilometer driving range with only 5 minutes of charging, drawing significant attention. A key factor enabling BYD's breakthrough was the early adoption of BAMBOO during R&D. Developed by the ByteDance Seed team, this AI-powered electrolyte framework helps rapidly screen potential electrolyte formulations. Compared to conventional trial-and-error approaches, BAMBOO integrates experimental data to accurately predict key electrolyte properties, including density, viscosity, and ionic conductivity. During the development of the Megawatt Flash Charging Battery, BAMBOO dramatically narrowed down the experimental formulation space, significantly accelerating the R&D process.
@@ -44,8 +34,7 @@ However, traditional approaches to electrolyte formulation design rely heavily o
 
 The abovementioned challenges make conventional R&D approaches time-consuming, costly, and difficult to systematize or automate. To overcome these challenges, the ByteDance Seed team developed BAMBOO, an AI-powered framework for electrolytes. By bridging microscopic solvent structures and macroscopic conductivity, BAMBOO enhances the fast-charging performance of lithium batteries. Fine-tuned with experimental data, BAMBOO is able to accurately predict key properties such as electrolyte density, viscosity, and ionic conductivity, providing precise theoretical support for battery R&D.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1iooph.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1iooph.png) 
 
 Research on the BAMBOO machine learning force field has been published in Nature Machine Intelligence
 
@@ -53,8 +42,7 @@ Research on the BAMBOO machine learning force field has been published in Nature
 
 BAMBOO-MLFF is a machine learning force field designed for liquid-phase organic small molecules, with electrolytes as the primary application. Its design integrates physical algorithms from MD with network architectures and training/fine-tuning techniques from AI models.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1ireub.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1ireub.png) 
 
 BAMBOO-MLFF Framework Overview
 
@@ -77,8 +65,7 @@ Specifically, the BAMBOO-MLFF model design features the following technical inno
 
 **4. High-Precision Property Prediction:** By fine-tuning with minimal experimental data, the model outperforms conventional methods in viscosity and conductivity prediction, achieving density prediction errors as low as 0.01g/cm³. Furthermore, the model uncovers microscopic electrolyte mechanisms, such as solvation structure dynamics, delivering molecular-level insights to guide formulation design.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1j0lut.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1j0lut.png) 
 
 Effects of GET, Ensemble Knowledge Distillation, and Density Alignment in BAMBOO-MLFF
 
@@ -93,8 +80,7 @@ Panels g and h show the inference speed comparisons between BAMBOO-MLFF and Torc
 
 **Furthermore, to overcome the time-consuming nature of MD methods and navigate the vast chemical formulation search space during broad screening, the Seed team developed BAMBOO-Mix, a unified predictive and generative model for formulation**. This model can rapidly predict properties for given formulations (forward prediction) or directly generate potential formulations meeting specific property constraints (reverse generation).
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1j8dfc.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1j8dfc.png) 
 
 Predictive and Generative Electrolyte Design Workflow
 
@@ -107,8 +93,7 @@ Ultimately, the model achieves high accuracy in predicting key parameters, such 
 
 In terms of reverse generation capabilities, the model represents a pioneering exploration of applying diffusion generative models to electrolyte formulation design. Based on a conditional diffusion model, it achieves formulation design under multi-objective constraints. By inputting target conductivity (5–30 mS/cm) and anion coordination ratio (0.1–0.7), the model can instantly generate feasible formulations containing 62 solvent types and 17 lithium salt options. Each generation completes within seconds.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1jbjai.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymc1jbjai.png) 
 
 Predictive Performance of BAMBOO-Mix
 

@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**319 份报告** · PDF、原文与中英文摘要
+**321 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -31,10 +31,12 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 28 份报告</summary>
+<summary><strong>2026</strong> · 30 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/original.md) | 其他 | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/original.md) | 其他 | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 模型卡：多模态图像生成与编辑模型报告](../../../articles/google/2026/ab95a9724d1ed40d9332/README.md) | 大模型 | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio（Live 与 Live Translate）模型卡中文摘要](../../../articles/google/2026/b8d0060e95154b54be1a/README.md) | 大模型 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |

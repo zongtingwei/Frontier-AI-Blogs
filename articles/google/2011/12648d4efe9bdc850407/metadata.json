@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2011/05/people-widget-in-gmail.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
   ],
   "title": "People widget in Gmail",
   "published_at": "2011-05-26",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2011-05-26",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "last_attempt_at": "2026-12-17T03:36:27+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2011/05/people-widget-in-gmail.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2011-05-26",
   "content_hash": "018988506df9e469bd269233a9d8757c42d8bceb92302f0e55ee01fb8c4f881d",
-  "word_count": 146,
+  "word_count": 205,
   "extractor_version": 2,
-  "content_quality": "short_page",
+  "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2011/05/people-widget-in-gmail.html",
-  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_checked_at": "2026-12-17T03:36:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

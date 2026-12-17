@@ -1,0 +1,60 @@
+{
+  "id": "8a87dc44398f8e832463",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-17T03:20:33+00:00",
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-16",
+  "title": "Rethinking Claude Code best practices",
+  "aliases": [],
+  "last_attempt_at": "2026-12-17T03:21:34+00:00",
+  "published_at": "2026-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+  "description": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+  "author": {
+    "@type": "Person",
+    "name": "Lydia Hallie"
+  },
+  "resources": [
+    "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+    "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners"
+  ],
+  "resource_links": [
+    {
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+      "label": "code owners"
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+      "label": "rulesets"
+    },
+    {
+      "url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+      "label": "environments"
+    }
+  ],
+  "language": "en",
+  "content_hash": "7c5f649c40d1aba870f86a46575b989a0387bb30daa10a8712cd390a76e40f34",
+  "word_count": 12324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+  "last_checked_at": "2026-12-17T03:21:34+00:00",
+  "last_error": null,
+  "etag": "W/\"076bfb7173eeabbf4cec1147d4bafd36\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-17T03:21:34+00:00",
+  "content_updated_at": "2026-12-17T03:21:34+00:00",
+  "path": "articles/anthropic/2026/8a87dc44398f8e832463"
+}

@@ -2,18 +2,7 @@
 
 Source: https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program
 
-# Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!
-
-Date
-
-2025-01-23
-
-Category
-
-Recruitment
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm73240pz.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm73240pz.jpeg) 
 
 To support longer-term AI projects, **the Doubao (Seed) team has officially launched the Seed Edge research program!**
 
@@ -43,7 +32,6 @@ We aim to explore areas of change in future learning paradigms that challenge th
 
 Following pretraining and test-time scaling, the next scaling direction will be crucial in evolving intelligence boundaries in the future. We will conduct explorations in the next scaling direction and push the boundaries of intelligence.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7324uue.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm7324uue.jpeg) 
 
 If you're interested in cutting-edge research on large models, please visit the [Seed Edge program website](https://team.doubao.com/zh/seed-edge?view_from=homepage_tab), and if you want to join the Doubao (Seed) team, please visit the [recruitment page](https://jobs.toutiao.com/campus/position?keywords=%E8%B1%86%E5%8C%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%A2%E9%98%9F&category=&location=&project=&type=&job_hot_flag=¤t=1&limit=10&functionCategory=&tag=&spread=5EGTKR8) for job details.

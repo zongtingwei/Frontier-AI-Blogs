@@ -10,13 +10,13 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-05T19:46:51.669Z",
+  "sitemap_lastmod": "2026-12-16T13:43:19.158Z",
   "title": "Measuring model capabilities for pacing the frontier",
   "aliases": [],
-  "last_attempt_at": "2026-12-11T02:58:56+00:00",
+  "last_attempt_at": "2026-12-17T03:21:53+00:00",
   "published_at": "2026-12-04",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-05",
+  "modified_at": "2026-12-16",
   "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
   "author": {
@@ -34,24 +34,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
+  "content_hash": "b0f54a0a1a1bfdfa71df4fffa5794d17b63787e23a3df9f013a10a0aa37bd114",
   "word_count": 3842,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-  "last_checked_at": "2026-12-11T02:58:57+00:00",
+  "last_checked_at": "2026-12-17T03:21:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-05T00:38:55+00:00",
-  "content_updated_at": "2026-12-06T00:32:43+00:00",
-  "path": "articles/anthropic/2026/a01aee818330be8c2154",
-  "classification_input_hash": "0132057a768a25070f66f87fee38b401e1b72a248fb9977d2390285b4c6d3fc0"
+  "content_updated_at": "2026-12-17T03:21:54+00:00",
+  "path": "articles/anthropic/2026/a01aee818330be8c2154"
 }

@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**319 reports** · PDFs, original text and bilingual summaries
+**321 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deepmind.google/models/model-cards/)
 
@@ -31,10 +31,12 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 28 reports</summary>
+<summary><strong>2026</strong> · 30 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/original.md) | Other | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/original.md) | Other | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 Model Card: Multimodal Image Generation and Editing Model Report](../../../articles/google/2026/ab95a9724d1ed40d9332/README.en.md) | LLMs | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |

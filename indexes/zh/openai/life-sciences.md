@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 74 篇中文摘要。
+共 68 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 43 |
-| [2025](#2025) | 13 |
+| [2026](#2026) | 39 |
+| [2025](#2025) | 11 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 2 |
@@ -17,16 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 43 篇博客</summary>
-
-<details>
-<summary><strong>2026-12</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重构分子结构：CryoAnalysisBench 冷冻电镜基准介绍](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
-
-</details>
+<summary>查看 39 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 7 篇</summary>
@@ -78,13 +69,12 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 4 篇</summary>
+<summary><strong>2026-07</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：面向10万名学术研究人员的免费前沿模型计划](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
-| 2026&#8209;07&#8209;23 | [ChatGPT 推出 Health 健康功能](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物风险通用越狱悬赏计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 
 </details>
@@ -107,13 +97,12 @@
 </details>
 
 <details>
-<summary><strong>2026-05</strong> · 3 篇</summary>
+<summary><strong>2026-05</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;29 | [波士顿儿童医院借助 AI 推进疑难病例诊断](../../../articles/openai/2026/e62972f402e43362a660/README.md) | [↗](https://openai.com/index/boston-childrens-hospital) |
 | 2026&#8209;05&#8209;29 | [通过 Rosalind Biodefense 增强社会应对生物威胁的韧性](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.md) | [↗](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) |
-| 2026&#8209;05&#8209;07 | [ChatGPT 推出可信联系人功能](../../../articles/openai/2026/a6fcbba288389a6bed07/README.md) | [↗](https://openai.com/index/introducing-trusted-contact-in-chatgpt) |
 
 </details>
 
@@ -148,13 +137,12 @@
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 3 篇</summary>
+<summary><strong>2026-01</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;01&#8209;20 | [Horizon 1000：推动 AI 应用于基层医疗](../../../articles/openai/2026/b857161094218dbbb5f8/README.md) | [↗](https://openai.com/index/horizon-1000) |
 | 2026&#8209;01&#8209;08 | [推出 OpenAI for Healthcare](../../../articles/openai/2026/bedda3a88515a4926f18/README.md) | [↗](https://openai.com/index/openai-for-healthcare) |
-| 2026&#8209;01&#8209;07 | [推出 ChatGPT Health](../../../articles/openai/2026/15e34c2e2d89d828b731/README.md) | [↗](https://openai.com/index/introducing-chatgpt-health) |
 
 </details>
 
@@ -163,7 +151,7 @@
 ## 2025
 
 <details>
-<summary>查看 13 篇博客</summary>
+<summary>查看 11 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 篇</summary>
@@ -177,20 +165,10 @@
 </details>
 
 <details>
-<summary><strong>2025-10</strong> · 1 篇</summary>
+<summary><strong>2025-08</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;10&#8209;27 | [加强 ChatGPT 在敏感对话中的回应表现](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) |
-
-</details>
-
-<details>
-<summary><strong>2025-08</strong> · 5 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;08&#8209;26 | [OpenAI 介绍 ChatGPT 心理危机应对机制与改进计划](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) |
 | 2025&#8209;08&#8209;22 | [利用蛋白质设计模型加速生命科学研究](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) |
 | 2025&#8209;08&#8209;07 | [GPT‑5：医学研究主题介绍](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) | [↗](https://openai.com/index/gpt-5-medical-research) |
 | 2025&#8209;08&#8209;07 | [OpenAI 发布 GPT-5：统一系统与基准表现介绍](../../../articles/openai/2025/05738f6c55b714788050/README.md) | [↗](https://openai.com/index/introducing-gpt-5) |

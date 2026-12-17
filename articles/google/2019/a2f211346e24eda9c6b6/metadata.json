@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2019/05/automatically-provision-users-hootsuite-huddle-officespace.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
   ],
   "title": "Automatically provision users with three additional apps",
   "published_at": "2019-05-20",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2019-05-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "last_attempt_at": "2026-12-17T03:33:18+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/automatically-provision-users-hootsuite-huddle-officespace.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2019-05-20",
   "content_hash": "f3acc097692a7aa71351ab1f6b87ed5ecf8ea8ba4a16e148246b844815f414e2",
-  "word_count": 221,
+  "word_count": 268,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2019/05/automatically-provision-users-hootsuite-huddle-officespace.html",
-  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_checked_at": "2026-12-17T03:33:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,13 +9,13 @@
     "https://deepmind.google/blog/",
     "https://deepmind.google/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-10",
+  "sitemap_lastmod": "2026-12-16",
   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
   "aliases": [],
-  "last_attempt_at": "2026-12-16T03:40:33+00:00",
+  "last_attempt_at": "2026-12-17T03:21:49+00:00",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-10",
+  "modified_at": "2026-12-16",
   "canonical_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
   "description": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
   "author": [
@@ -26,11 +26,12 @@
   ],
   "resources": [
     "https://github.com/google-deepmind",
-    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1"
   ],
   "resource_links": [
     {
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1",
       "label": "Read the paper"
     },
     {
@@ -38,7 +39,7 @@
       "label": "Read our preprint"
     },
     {
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1",
       "label": "Read the paper"
     },
     {
@@ -52,9 +53,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-  "last_checked_at": "2026-12-16T03:40:34+00:00",
+  "last_checked_at": "2026-12-17T03:21:50+00:00",
   "last_error": null,
-  "etag": "\"rZVxeQ\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"

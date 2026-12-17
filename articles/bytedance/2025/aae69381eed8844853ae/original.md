@@ -2,18 +2,7 @@
 
 Source: https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025
 
-# 23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!
-
-Date
-
-2025-04-23
-
-Category
-
-Conferences
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v2urrd.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v2urrd.png) 
 
 ICLR 2025 is set to kick off in Singapore! As one of the premier academic conferences in the field of machine learning, ICLR brings together researchers and industry professionals from around the globe.
 
@@ -43,8 +32,7 @@ During the event, **we'll host a booth at area L07**, showcasing cutting-edge te
 
 We have curated 6 featured papers that were either accepted or invited for presentation:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v33xsu.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v33xsu.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2502.20766](https://arxiv.org/pdf/2502.20766)
 
@@ -62,8 +50,7 @@ In this paper, **we introduce FlexPrefill**, a Flexible sparse Pre-filling mecha
 
 FlexPrefill adaptively optimizes the sparse pattern and sparse ratio of each attention head based on the prompt, enhancing efficiency in long-sequence inference tasks. Experimental results show significant improvements in both speed and accuracy over prior methods, providing a more flexible and efficient solution for LLM inference.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3cabe.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3cabe.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2409.16211](https://arxiv.org/pdf/2409.16211)
 
@@ -79,8 +66,7 @@ The first contribution furnishes a transparent, reproducible, and high-performin
 
 The second contribution demonstrates that embedding-free image generation using bit tokens achieves a new state-of-the-art FID of 1.52 on the ImageNet 256 × 256 benchmark, with a compact generator model of mere 305M parameters.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3odii.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3odii.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2312.10300](https://arxiv.org/pdf/2312.10300)
 
@@ -90,8 +76,7 @@ The second contribution demonstrates that embedding-free image generation using 
 
 A short clip of video may contain progression of multiple events and an interesting storyline. A human need to capture both the event in every shot and associate them together to understand the story behind it. In this work, **we present a new multishot video understanding benchmark Shot2Story** with detailed shot-level captions, comprehensive video summaries and question-answering pairs.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3z2zn.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3z2zn.png) 
 
 Shot2Story Annotation Example: Single-shot visual and speech descriptions, multi-shot video summarization, and Q&A pairs
 
@@ -99,8 +84,7 @@ To facilitate better semantic understanding of videos, we provide captions for b
 
 Preliminary experiments show some challenges to generate a long and comprehensive video summary for multi-shot videos. Nevertheless, the generated imperfect summaries can already achieve competitive performance on existing video understanding tasks such as video question-answering, promoting an underexplored setting of video understanding with detailed summaries.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3jlxa.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3jlxa.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2410.18745](https://arxiv.org/pdf/2410.18745)
 
@@ -113,8 +97,7 @@ To address this challenge, we introduce ShifTed Rotary position embeddING (STRIN
 
 Experimental results show that without additional training, STRING dramatically improves the performance of the latest large-scale models, such as Llama3.1 70B and Qwen2 72B, by over 10 points on popular long-context benchmarks RULER and InfiniteBench, establishing new state-of-the-art results for open-source LLMs. Compared to commercial models, Llama 3.1 70B with STRING even achieves better performance than GPT-4-128K and clearly surpasses Claude 2 and Kimi-chat.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3t21c.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3t21c.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2406.07537](https://arxiv.org/pdf/2406.07537)
 
@@ -128,8 +111,7 @@ By grouping adjacent image patches into prediction units, ARM reduces computatio
 
 The development of ARM establishes a foundation for Mamba’s applications in computer vision. It not only resolves stability issues in large-scale model training but also provides new directions for long-sequence modeling and multimodal research, pushing the boundaries of performance in visual tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3e52e.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3m9v3e52e.png) 
 
 **Paper URL**：[https://arxiv.org/pdf/2405.18424](https://arxiv.org/pdf/2405.18424)
 

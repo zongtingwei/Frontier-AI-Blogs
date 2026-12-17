@@ -1,0 +1,64 @@
+{
+  "id": "9d4a7b03c9b0f4c71eb2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Live Duplex 1 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-Duplex-1-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-Duplex-1-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-live-duplex-1",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-Duplex-1-Model-Card.pdf"
+  ],
+  "published_at": "2026-12-16",
+  "publication_label": "Updated 16 December 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/9d4a7b03c9b0f4c71eb2",
+  "content_hash": "c2caaf29615796046f0ff995eb64dfd423f82fc87ab82a27a4f398776ffe6e68",
+  "file_hash": "5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561",
+  "file_path": "files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561",
+      "content_hash": "c2caaf29615796046f0ff995eb64dfd423f82fc87ab82a27a4f398776ffe6e68",
+      "path": "files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf",
+      "archived_at": "2026-12-17T03:37:30+00:00"
+    }
+  ],
+  "word_count": 1052,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-17T03:37:19+00:00",
+  "first_archived_at": "2026-12-17T03:37:30+00:00",
+  "last_checked_at": "2026-12-17T03:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Live-Duplex-1-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-17T03:37:30+00:00"
+  },
+  "content_updated_at": "2026-12-17T03:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-17T03:37:30+00:00"
+}

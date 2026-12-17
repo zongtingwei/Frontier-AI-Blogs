@@ -10,7 +10,7 @@ Today, we're taking a major step toward our vision of making Gemini a universal 
 [<sup>1</sup>](https://blog.google#footnote-1)
 , all at no cost.
 
-## **Introducing the new Gemini agent**
+## Introducing the new Gemini agent
 
 Getting help from Gemini should be as easy as talking to a trusted assistant. That’s why we’re introducing a new way to use Gemini, built to keep up with your day from start to finish. Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows, whether you’re typing or talking.
 

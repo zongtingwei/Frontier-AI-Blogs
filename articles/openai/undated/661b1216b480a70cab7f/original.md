@@ -12,7 +12,7 @@ Explore OpenAI’s latest case studies and reports on how we detect and disrupt 
 
 ## Disrupting & warning of Russian deceptive war recruitment across the internet
 
-[Read more(opens in a new window)](https://oai.link/disrupting-deceptive-war-recruitment-russia)
+[Learn more(opens in a new window)](https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/)
 
 ## How human review works
 

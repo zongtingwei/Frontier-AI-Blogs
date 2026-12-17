@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:23.202Z",
+  "sitemap_lastmod": "2026-12-16T22:43:31.850Z",
   "title": "How we monitor internal coding agents for misalignment",
   "published_at": "2026-03-19",
-  "last_attempt_at": "2026-12-16T10:17:33+00:00",
+  "last_attempt_at": "2026-12-17T03:24:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
@@ -27,25 +27,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "22a03fe166a8e51f68780e55bdc744eb60e5e570fa9ca8a119d14e106f779ef1",
-  "word_count": 1733,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "The monitor logs and analyzes the agents’ chains of thought and actions"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "15b88f9b9ef230dd013aaaf960a89faf4a52a4abee64c5509c231124833252fc",
+  "word_count": 1752,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
-  "last_checked_at": "2026-12-16T10:17:35+00:00",
+  "last_checked_at": "2026-12-17T03:24:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:57+00:00",
-  "content_updated_at": "2026-11-13T05:10:57+00:00",
+  "content_updated_at": "2026-12-17T03:24:21+00:00",
   "path": "articles/openai/2026/b4b340379768876cac65",
   "feed_published_at": "2026-03-19",
-  "classification_input_hash": "f78246dd265ff66c9e77d7d835ee187859c452e34e97ddbc0145f48d1b283e93",
   "resource_links": [
     {
       "url": "https://arxiv.org/abs/2507.11473",

@@ -19,7 +19,7 @@
   ],
   "feed_published_at": "2025-03-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "last_attempt_at": "2026-12-17T03:27:49+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow",
   "description": "Doubao Text-to-Image Technical Report Released! Full Disclosure of Data Processing, Pre-training, and RLHF Workflow",
@@ -35,24 +35,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-03-12",
-  "content_hash": "b67140d5cdebc8de9250c28f7a39d55918f14ab7ff778508bf0e47b8c2a59947",
-  "word_count": 2267,
+  "content_hash": "d515e081bde6a9cdc3ea486658b906088786bc2aebae60554d106572e3db561b",
+  "word_count": 2244,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow",
-  "last_checked_at": "2026-11-16T11:19:44+00:00",
+  "last_checked_at": "2026-12-17T03:27:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "the technical details of the Seedream 2.0 image generation model for the first time"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:44+00:00",
-  "content_updated_at": "2026-11-16T11:19:44+00:00",
-  "path": "articles/bytedance/2025/9446ae2c30ecd77ae19d",
-  "classification_input_hash": "d0b0207e7de600a764e417f7773e01e4455662386ffb198a1a9bef0d19472f00"
+  "content_updated_at": "2026-12-17T03:27:50+00:00",
+  "path": "articles/bytedance/2025/9446ae2c30ecd77ae19d"
 }

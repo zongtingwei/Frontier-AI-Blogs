@@ -9,14 +9,14 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
-  "sitemap_lastmod": "2026-12-14",
+  "sitemap_lastmod": "2026-12-16",
   "title": "Meet the new Gemini agent, built to stay steps ahead",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:40:28+00:00",
-  "modified_at": "2026-12-14",
+  "last_attempt_at": "2026-12-17T03:21:46+00:00",
+  "modified_at": "2026-12-16",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
   "description": "Google unveils the Gemini agent and updated Gemini Live to proactively manage errands across apps in one conversation. See what's new.",
   "author": {
@@ -27,26 +27,19 @@
   "resource_links": [],
   "language": "en-us",
   "page_published_at": "2026-12-14",
-  "content_hash": "592b6feceefc92d7c0f2d4ace707f45306dec9d87dbb0faf73eac56229bb1541",
+  "content_hash": "a5da8cd912cca1cbaf14a58f2ffc27f2f5d0482801ed9634ef0b66c3c5d1d0c9",
   "word_count": 1425,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-  "last_checked_at": "2026-12-16T03:40:30+00:00",
+  "last_checked_at": "2026-12-17T03:21:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model",
-    "productivity": "Pull deadlines or household emails onto your Google Calendar, stage draft replies in Gmail, and research products and prices across the web"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:51+00:00",
-  "content_updated_at": "2026-12-15T06:04:51+00:00",
-  "path": "articles/google/2026/016b890a6914cff8a663",
-  "classification_input_hash": "649d664df5e93831f74924992159d12b2c4a4974ca1d73bf2cba213a26c3a54c"
+  "content_updated_at": "2026-12-17T03:21:46+00:00",
+  "path": "articles/google/2026/016b890a6914cff8a663"
 }

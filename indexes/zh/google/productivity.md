@@ -2,14 +2,14 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,693 篇中文摘要。
+共 4,686 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 697 |
-| [2025](#2025) | 638 |
+| [2026](#2026) | 691 |
+| [2025](#2025) | 637 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
 | [2022](#2022) | 291 |
@@ -33,10 +33,10 @@
 ## 2026
 
 <details>
-<summary>查看 697 篇博客</summary>
+<summary>查看 691 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 47）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 45）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -48,9 +48,7 @@
 | 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
 | 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
-| 2026&#8209;12&#8209;14 | [新版 Gemini Agent 与 Gemini Live 代理能力](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [Google Workspace 2026年12月11日当周更新汇总](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) |
-| 2026&#8209;12&#8209;11 | [Google Calendar新增按楼层和设施筛选会议室](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 | 2026&#8209;12&#8209;10 | [Chrome中的Gemini技能新增三项能力](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) |
 | 2026&#8209;12&#8209;10 | [Gemini新增多款Connected Apps处理日常任务](../../../articles/google/2026/c003f20a5c0256ef1f9d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps) |
 | 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
@@ -65,16 +63,16 @@
 | 2026&#8209;12&#8209;09 | [使用 Gemini 减轻婚礼筹备负担的七种方法](../../../articles/google/2026/e0742ed766802478c950/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini) |
 | 2026&#8209;12&#8209;09 | [谷歌与南非共同设计政策研究 AI 助手](../../../articles/google/2026/ab54aee8fed58cfbedbc/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) |
 | 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
+| 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
+| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–47 / 47）</strong> · 22 篇</summary>
+<summary><strong>2026-12（26–45 / 45）</strong> · 20 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
-| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
@@ -175,7 +173,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 66）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 65）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -198,21 +196,20 @@
 | 2026&#8209;10&#8209;21 | [Google Docs 移动端推出 Docs Live 语音生成结构化文档](../../../articles/google/2026/37748f8d153469d39d92/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html) |
 | 2026&#8209;10&#8209;21 | [Gemini Notebook 增强幻灯片与视频概览的创作控制](../../../articles/google/2026/1fd0b38e6044bcff654b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/gain-more-creative-control-over-slide-Decks-and-Video-Overviews-in-Gemini-Notebook.html) |
 | 2026&#8209;10&#8209;20 | [Gemini 在车载场景推出 Personal Intelligence](../../../articles/google/2026/f6b8feb6e1afd66825f3/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence) |
-| 2026&#8209;10&#8209;20 | [Gemini 推出面向小型企业主的新工具：品牌视觉、财务洞察与统一入口](../../../articles/google/2026/4fbdd2e8bf75634d9ab3/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners) |
 | 2026&#8209;10&#8209;19 | [Gemini Notebook 新增幻灯片与视频共创流程](../../../articles/google/2026/ec66f82fc81869384488/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos) |
 | 2026&#8209;10&#8209;19 | [用 Gemini 打造穿搭的 4 个技巧](../../../articles/google/2026/d6e814ad2d3b10574fb7/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini) |
 | 2026&#8209;10&#8209;19 | [Google Chat 推出会议回顾，跟进会议任务](../../../articles/google/2026/c8e2bbedbc3b1bef1ef9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html) |
 | 2026&#8209;10&#8209;19 | [Google Sheets 的 Gemini 功能现已登陆 iOS 设备](../../../articles/google/2026/930b1f827d3aeb247476/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/gemini-in-google-sheets-is-now-available-on-iOS-devices.html) |
 | 2026&#8209;10&#8209;19 | [Google Sheets 中的 Gemini 支持用自然语言分析 BigQuery 数据](../../../articles/google/2026/716723dc3d0994709f4c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html) |
+| 2026&#8209;10&#8209;19 | [Gemini 应用中的交互式应用可一键发布到 Google Sites](../../../articles/google/2026/36266d3f9617ed2f3647/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（26–50 / 66）</strong> · 25 篇</summary>
+<summary><strong>2026-10（26–50 / 65）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;19 | [Gemini 应用中的交互式应用可一键发布到 Google Sites](../../../articles/google/2026/36266d3f9617ed2f3647/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html) |
 | 2026&#8209;10&#8209;19 | [Google Classroom 教师主导的 Gemini Notebook 新增洞察摘要与共享设置](../../../articles/google/2026/0e28962e7ad0fea8d79b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html) |
 | 2026&#8209;10&#8209;16 | [Gemini Notebook 学习技巧：三项新功能使用建议](../../../articles/google/2026/cc65a49a48b209e9fbb1/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook) |
 | 2026&#8209;10&#8209;16 | [Google Workspace 每周汇总（2026年10月16日）](../../../articles/google/2026/34c74207fb3a08267c29/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-16-2026.html) |
@@ -237,15 +234,15 @@
 | 2026&#8209;10&#8209;06 | [Google 博客：Producers can now vibe code their own music production tools using Google Flow Music.](../../../articles/google/2026/41c67fbc57089a0b554e/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow) |
 | 2026&#8209;10&#8209;06 | [Google Earth AI结合地理与人口数据支持公共卫生预测](../../../articles/google/2026/26d1f854e36357e24616/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-earth-ai) |
 | 2026&#8209;10&#8209;06 | [通过 Trello for Google Workspace 从 Google Chat 消息创建 Trello 卡片](../../../articles/google/2026/0880941fa152a4410b4a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-trello-cards-from-google-chat-messages-with-Trello-for-Google-Workspace.html) |
+| 2026&#8209;10&#8209;05 | [Google Sheets 新增股票图表类型用于价格走势可视化](../../../articles/google/2026/e5d776e88228c7383cf7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（51–66 / 66）</strong> · 16 篇</summary>
+<summary><strong>2026-10（51–65 / 65）</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;05 | [Google Sheets 新增股票图表类型用于价格走势可视化](../../../articles/google/2026/e5d776e88228c7383cf7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html) |
 | 2026&#8209;10&#8209;05 | [Drive 和 Docs 原生支持 Markdown 文件的预览、编辑与协作](../../../articles/google/2026/d9faefe69e679f3bbd05/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/preview-edit-and-collaborate-on-Markdown-files-natively-across-Drive-and-Docs.html) |
 | 2026&#8209;10&#8209;05 | [教师用技术和 Gemini 让科学课堂更具互动性](../../../articles/google/2026/b818e10d69450758ef1e/README.md) | [↗](https://blog.google/products-and-platforms/products/education/science-teacher-gemini) |
 | 2026&#8209;10&#8209;05 | [教师分享：五年级学生用 Gemini 头脑风暴创意](../../../articles/google/2026/98a4f3f92e2ef374501b/README.md) | [↗](https://blog.google/products-and-platforms/products/education/teacher-voices-gemini-creativity) |
@@ -441,7 +438,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07（1–25 / 55）</strong> · 25 篇</summary>
+<summary><strong>2026-07（1–25 / 54）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -451,7 +448,6 @@
 | 2026&#8209;07&#8209;30 | [在 Google Forms 中用 Gemini 快速生成测验](../../../articles/google/2026/fae9c28f8827e70cc23c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/use-gemini-in-google-forms-to-quickly-create-a-new-quiz.html) |
 | 2026&#8209;07&#8209;30 | [Gmail 新增 Reply All 警告以防意外泄露信息](../../../articles/google/2026/f5b02c19b5479b738389/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/prevent-accidental-disclosures-with-new-Reply-All-BCC-warnings-in-Gmail.html) |
 | 2026&#8209;07&#8209;30 | [Gemini Spark 与 Chrome 集成并扩展至更多国家](../../../articles/google/2026/52aa7b8ad42c4d3f8ec2/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026) |
-| 2026&#8209;07&#8209;29 | [Gemini Spark：全天候个人AI代理](../../../articles/google/2026/f6ab5d74e336a308925c/README.md) | [↗](https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai) |
 | 2026&#8209;07&#8209;29 | [Google Calendar 更新大显示器信息密度选项](../../../articles/google/2026/c21f671622f09927dee1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/updated-options-to-better-view-google-Calendar-on-large-monitors.html) |
 | 2026&#8209;07&#8209;29 | [macOS 版 Gemini 新增语音自然语言能力](../../../articles/google/2026/3cb1a28dae7929c2fd29/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/speak-naturally-gemini-app-mac-os) |
 | 2026&#8209;07&#8209;29 | [Google Sheets 支持多 x 轴散点图的创建与导入](../../../articles/google/2026/348b704d47f92c8dcaa1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/create-and-import-scatter-charts-with-multiple-x-series-in-Google-Sheets.html) |
@@ -470,15 +466,15 @@
 | 2026&#8209;07&#8209;21 | [推出Gemini 3.6 Flash、3.5 Flash-Lite与3.5 Flash Cyber](../../../articles/google/2026/268e6f2a79ee0b9bb7d8/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber) |
 | 2026&#8209;07&#8209;20 | [Google Sheets 新增组合图表创建与导入支持](../../../articles/google/2026/cd0f6baf5bc268ec393d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/import-and-create-combo-charts-in-Google-Sheets.html) |
 | 2026&#8209;07&#8209;20 | [用 Gemini 做副业的五个方法](../../../articles/google/2026/45746ba05b91bee55d95/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/launch-business-with-gemini) |
+| 2026&#8209;07&#8209;17 | [Google Workspace 每周更新汇总（2026年7月17日）](../../../articles/google/2026/2e18094a23f2aea16313/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-17-2026.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（26–50 / 55）</strong> · 25 篇</summary>
+<summary><strong>2026-07（26–50 / 54）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;17 | [Google Workspace 每周更新汇总（2026年7月17日）](../../../articles/google/2026/2e18094a23f2aea16313/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-17-2026.html) |
 | 2026&#8209;07&#8209;16 | [Google Vids 支持用方括号标签控制 AI 配音与头像的情绪和节奏](../../../articles/google/2026/e3af9c87a8f83bf191d7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/06/easily-steer-ai-voiceover-and-avatar-speaking-with-emotions-pacing-and-sound-effects.html) |
 | 2026&#8209;07&#8209;16 | [Gemini in Google Docs 扩展至新增11种语言](../../../articles/google/2026/9d39119de23e6d7e8185/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/expanded-language-support-for-gemini-in-Google-Docs.html) |
 | 2026&#8209;07&#8209;16 | [NotebookLM 更名为 Gemini Notebook](../../../articles/google/2026/7a40a45d7b6d5907da2a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook) |
@@ -503,15 +499,15 @@
 | 2026&#8209;07&#8209;07 | [Google 日历新增共享权限级别并调整重复活动可见性](../../../articles/google/2026/85c8fb250e2b4d3763ce/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/new-calendar-sharing-permission-level-and-changes-to-recurring-event-visibility.html) |
 | 2026&#8209;07&#8209;07 | [Google Meet 在 Neat 会议室硬件上推出占用人数统计](../../../articles/google/2026/836035613dc73c973902/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/occupancy-counting-now-available-for-Google-Meet-on-Neat-room-hardware.html) |
 | 2026&#8209;07&#8209;07 | [政府与组织如何借助 Google AI 提升危机韧性](../../../articles/google/2026/316dbe88a826d644c28d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience) |
+| 2026&#8209;07&#8209;07 | [Google Sheets 的 Fill with Gemini 新增支持 11 种语言](../../../articles/google/2026/06e6dfec15fd5923f1d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/fill-with-gemini-in-sheets-now-available-in-11-additional-languages.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（51–55 / 55）</strong> · 5 篇</summary>
+<summary><strong>2026-07（51–54 / 54）</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;07 | [Google Sheets 的 Fill with Gemini 新增支持 11 种语言](../../../articles/google/2026/06e6dfec15fd5923f1d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/fill-with-gemini-in-sheets-now-available-in-11-additional-languages.html) |
 | 2026&#8209;07&#8209;06 | [Google Meet 硬件通过 Pexip 网关加入 SIP 视频会议](../../../articles/google/2026/412d3ed51ee3105e7c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/join-video-conferences-on-google-meet-hardware-via-SIP-through-Pexip.html) |
 | 2026&#8209;07&#8209;03 | [Google Workspace 周报：2026年7月3日功能更新汇总](../../../articles/google/2026/c8fff1acd3d6a0dc85b5/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-03-2026.html) |
 | 2026&#8209;07&#8209;01 | [Google 2026 年 6 月 AI 更新：本地模型、计算机操作与研究工具](../../../articles/google/2026/dc57fe4bb76578549e16/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026) |
@@ -615,7 +611,7 @@
 </details>
 
 <details>
-<summary><strong>2026-05（1–25 / 68）</strong> · 25 篇</summary>
+<summary><strong>2026-05（1–25 / 67）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -648,7 +644,7 @@
 </details>
 
 <details>
-<summary><strong>2026-05（26–50 / 68）</strong> · 25 篇</summary>
+<summary><strong>2026-05（26–50 / 67）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -674,18 +670,17 @@
 | 2026&#8209;05&#8209;13 | [Android 推出 Gemini Intelligence 帶來主動智慧新功能](../../../articles/google/2026/b98e332c20fd2223ddcd/README.md) | [↗](https://blog.google/intl/zh-tw/products/android-chrome-play/android-gemini-intelligence) |
 | 2026&#8209;05&#8209;13 | [小型组织首次设置 Workspace 时可批量导入 Microsoft 用户](../../../articles/google/2026/4de95e99f4e8ae1c75d1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/small-businesses-can-now-seamlessly-import-users-from-Microsoft-to-Google-Workspace.html) |
 | 2026&#8209;05&#8209;12 | [Workspace Studio 工作流接入 NotebookLM 笔记本知识源](../../../articles/google/2026/c071015f594dd76cd37d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/notebooklm-in-workspace-studio.html) |
-| 2026&#8209;05&#8209;12 | [Google Workspace Assignments LTI 与 Gemini LTI 扩展支持 Moodle](../../../articles/google/2026/904a3f21408799bc73c6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/workspace-assignments-lti-and-gemini-lti-for-moodle.html) |
 | 2026&#8209;05&#8209;12 | [Gemini驱动的AI指针探索跨应用上下文交互](../../../articles/google/2026/19b41a3a4a21bec8e3d2/README.md) | [↗](https://deepmind.google/blog/ai-pointer) |
 | 2026&#8209;05&#8209;11 | [将 Slides 转为 Vids 时添加 AI 虚拟讲解员](../../../articles/google/2026/e21aec7e15493da2821b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/add-avatars-when-you-convert-presentations-to-Vids.html) |
+| 2026&#8209;05&#8209;11 | [用 Gemini 将纸质笔记整理为学习资料](../../../articles/google/2026/347ee01caead5eab3828/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide) |
 
 </details>
 
 <details>
-<summary><strong>2026-05（51–68 / 68）</strong> · 18 篇</summary>
+<summary><strong>2026-05（51–67 / 67）</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;05&#8209;11 | [用 Gemini 将纸质笔记整理为学习资料](../../../articles/google/2026/347ee01caead5eab3828/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide) |
 | 2026&#8209;05&#8209;08 | [Google Workspace 更新周报（2026年5月8日）](../../../articles/google/2026/30a31b5fb0711dffd967/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/weekly-recap-05-08-2026.html) |
 | 2026&#8209;05&#8209;07 | [Google Meet 自适应会议满员后自动转入直播](../../../articles/google/2026/d0346fd5a5e379fddc70/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/view-google-meet-live-stream-automatically-if-an-adaptive-meeting-becomes-full.html) |
 | 2026&#8209;05&#8209;07 | [Gmail 写作辅助新增上下文引用与语气个性化](../../../articles/google/2026/bf5a1bf03314baeb1010/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/improvements-to-help-me-write-in-gmail.html) |
@@ -795,14 +790,13 @@
 </details>
 
 <details>
-<summary><strong>2026-03（1–25 / 51）</strong> · 25 篇</summary>
+<summary><strong>2026-03（1–25 / 50）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;03&#8209;30 | [Google 推迟次级日历生命周期变更并预告所有权转移 API](../../../articles/google/2026/fc9393f17af948433232/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/an-update-on-secondary-calendar-lifecycle-changes-and-a-new-API.html) |
 | 2026&#8209;03&#8209;30 | [Google Drive 勒索软件检测与文件批量恢复正式发布](../../../articles/google/2026/f17f93129f812d46ab77/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/ransomware-detection-and-file-restoration-for-Google-Drive-now-generally-available.html) |
 | 2026&#8209;03&#8209;30 | [NotebookLM 与皇家学会合作推出“本杰明·富兰克林的科学”精选笔记本](../../../articles/google/2026/c25375156037f000c407/README.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm) |
-| 2026&#8209;03&#8209;30 | [Google Workspace 访客账户：通过 Chat 邀请外部人员并统一管理](../../../articles/google/2026/9893e76c31eff3e0816f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html) |
 | 2026&#8209;03&#8209;30 | [和泰汽車以 Gemini Enterprise 推動數位轉型](../../../articles/google/2026/29443327a125a81bde08/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/hotai-motor-accelerates-digital-transformation-with-gemini-enterprise) |
 | 2026&#8209;03&#8209;27 | [Google Workspace 2026年3月27日周报：会议管理与音乐生成](../../../articles/google/2026/bc2e8de14d54450dc5fd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/weekly-recap-03-27-2026.html) |
 | 2026&#8209;03&#8209;26 | [Gemini 3.1 Flash Live：更自然可靠的实时语音 AI](../../../articles/google/2026/a0db1ee43fab850ea3e6/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live) |
@@ -824,15 +818,15 @@
 | 2026&#8209;03&#8209;18 | [Google 博客：Introducing “vibe design” with Stitch](../../../articles/google/2026/c41ca133bb1d703dd8f5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design) |
 | 2026&#8209;03&#8209;18 | [Google AI Studio 全栈应用开发升级：数据库、认证与外部服务](../../../articles/google/2026/3bfbd84bddbc255b4989/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/full-stack-vibe-coding-google-ai-studio) |
 | 2026&#8209;03&#8209;17 | [Gemini API 更新：工具组合、上下文流转与 Gemini 3 地图接入](../../../articles/google/2026/02f867f5cb1eae18834e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tooling-updates) |
+| 2026&#8209;03&#8209;16 | [Google Calendar 网页版支持按城市或国家搜索时区](../../../articles/google/2026/d74c99e400450b6bf383/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-03（26–50 / 51）</strong> · 25 篇</summary>
+<summary><strong>2026-03（26–50 / 50）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;03&#8209;16 | [Google Calendar 网页版支持按城市或国家搜索时区](../../../articles/google/2026/d74c99e400450b6bf383/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html) |
 | 2026&#8209;03&#8209;16 | [Gemini API 成本管理：项目支出上限、用量等级与监控面板](../../../articles/google/2026/c9be88f93c920dfbb4ca/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/more-control-over-gemini-api-costs) |
 | 2026&#8209;03&#8209;13 | [Google Earth AI 结合地理与健康数据预测公共卫生需求](../../../articles/google/2026/dd4a29ad743bd47db0e8/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health) |
 | 2026&#8209;03&#8209;13 | [Gemini in Chrome 扩展至加拿大、新西兰和印度并增加语言支持](../../../articles/google/2026/238b860ec00115107c43/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/gemini-in-chrome-expands-to-more-countries-and-languages.html) |
@@ -857,14 +851,6 @@
 | 2026&#8209;03&#8209;04 | [Google Meet 会议码固定关联最初的 Calendar 活动](../../../articles/google/2026/4815f72991427e792c76/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/improving-connection-between-Google-Calendar-events-and-Google-Meet-calls.html) |
 | 2026&#8209;03&#8209;04 | [NotebookLM推出Cinematic Video Overviews](../../../articles/google/2026/378358bc386eaa8a48de/README.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm) |
 | 2026&#8209;03&#8209;04 | [Google 与台湾健保署探索 AI 糖尿病风险评估](../../../articles/google/2026/174f9ec57801dc270e7b/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health) |
-
-</details>
-
-<details>
-<summary><strong>2026-03（51–51 / 51）</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;03&#8209;02 | [Google Meet 审计日志新增入会权限与授权人记录](../../../articles/google/2026/f9e9a7a81ced797eeecb/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/02/improved-join-permission-logging-for-Meet-audit-events.html) |
 
 </details>
@@ -1009,7 +995,7 @@
 ## 2025
 
 <details>
-<summary>查看 638 篇博客</summary>
+<summary>查看 637 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 66）</strong> · 25 篇</summary>
@@ -1580,7 +1566,7 @@
 </details>
 
 <details>
-<summary><strong>2025-05（1–25 / 52）</strong> · 25 篇</summary>
+<summary><strong>2025-05（1–25 / 51）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1593,7 +1579,6 @@
 | 2025&#8209;05&#8209;27 | [Google 博客：We used Gemini to make a web app with stats from the I/O keynote.](../../../articles/google/2025/4a6040f5a26099b307b4/README.md) | [↗](https://blog.google/feed/gemini-canvas-stats-io-2025) |
 | 2025&#8209;05&#8209;23 | [Google Workspace 2025年5月23日更新周报](../../../articles/google/2025/d0e293eb3134fce12cd9/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/release-notes-05-23-2025.html) |
 | 2025&#8209;05&#8209;22 | [Gemini Deep Research 新增文件输入与 Canvas 编辑流程](../../../articles/google/2025/c021ab4ca27ca2c232fe/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/deep-research-updates-gemini-io-2025.html) |
-| 2025&#8209;05&#8209;22 | [Google I/O 2025 发布回顾：18 道问答梳理 AI 更新](../../../articles/google/2025/040084fee8141ae351ab/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-quiz) |
 | 2025&#8209;05&#8209;21 | [Google I/O 2025百项公告：AI产品、模型与开发者工具](../../../articles/google/2025/f17295104ed91af1fb6b/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-all-our-announcements) |
 | 2025&#8209;05&#8209;21 | [SharePoint Online 向 Google Drive 迁移功能进入公开测试](../../../articles/google/2025/afdf34dfeda2a2041580/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/open-beta-microsoft-sharepoint-online-migration-to-google-workspace.html) |
 | 2025&#8209;05&#8209;20 | [用 NotebookLM 梳理 Google I/O 2025 新闻](../../../articles/google/2025/ffad4a03c27c7f473df0/README.md) | [↗](https://blog.google/feed/notebooklm-google-io-2025) |
@@ -1609,15 +1594,15 @@
 | 2025&#8209;05&#8209;20 | [Jules进入公开测试，成为异步编码代理](../../../articles/google/2025/1d6c24f7558684c8ddcc/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules) |
 | 2025&#8209;05&#8209;20 | [LearnLM 融入 Gemini：I/O 2025 学习功能更新](../../../articles/google/2025/1ae65a9705e900d42d4d/README.md) | [↗](https://blog.google/products-and-platforms/products/education/google-gemini-learnlm-update) |
 | 2025&#8209;05&#8209;20 | [Google I/O 2025 开发者更新：模型、编程智能体与 Gemini API](../../../articles/google/2025/194596dd2fc19910b6ad/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025) |
+| 2025&#8209;05&#8209;19 | [Google Vault 新增文档 ID 导出及共享云端硬盘筛选选项](../../../articles/google/2025/be4cb1ccc805e69f6ea6/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-vault-search-and-export-updates-for-google-drive.html) |
 
 </details>
 
 <details>
-<summary><strong>2025-05（26–50 / 52）</strong> · 25 篇</summary>
+<summary><strong>2025-05（26–50 / 51）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;05&#8209;19 | [Google Vault 新增文档 ID 导出及共享云端硬盘筛选选项](../../../articles/google/2025/be4cb1ccc805e69f6ea6/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-vault-search-and-export-updates-for-google-drive.html) |
 | 2025&#8209;05&#8209;19 | [Gmail 移动端 Gemini 新增日历事件操作](../../../articles/google/2025/a11c7c6b07042202a1fa/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/reference-google-calendar-using-gemini-in-gmail-on-mobile.html) |
 | 2025&#8209;05&#8209;19 | [NotebookLM移动应用：离线收听音频概览与随手添加资料](../../../articles/google/2025/803f91d8c4d03889cc88/README.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm-app) |
 | 2025&#8209;05&#8209;19 | [Google Docs 测试支持编辑客户端加密的 Word 文件](../../../articles/google/2025/6935494a37ea6f20c91b/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/edit-client-side-encrypted-microsoft-word-files-with-google-docs.html) |
@@ -1642,15 +1627,15 @@
 | 2025&#8209;05&#8209;06 | [Google 2025年4月AI更新：多模态搜索、智能体协议与科研](../../../articles/google/2025/7c5a497ceedb7241dcaf/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-ai-updates-april-2025) |
 | 2025&#8209;05&#8209;05 | [Gemini 应用对话历史管理设置：预配置、保留期限与发布完成](../../../articles/google/2025/c2ef6c3fee1e227352e9/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/pre-configure-the-gemini-app-conversation-history-admin-setting.html) |
 | 2025&#8209;05&#8209;02 | [Google Workspace 2025年5月2日周报：API、移动研究与 Gems 文件更新](../../../articles/google/2025/69ccf357d1c800e46a4b/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/release-notes-05-02-2025.html) |
+| 2025&#8209;05&#8209;01 | [Google Drive 的 Gemini 侧边栏支持指定对话来源文件](../../../articles/google/2025/ef530b05fb516d0ce16a/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/start-conversation-with-gemini-in-drive-about-specific-files.html) |
 
 </details>
 
 <details>
-<summary><strong>2025-05（51–52 / 52）</strong> · 2 篇</summary>
+<summary><strong>2025-05（51–51 / 51）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;05&#8209;01 | [Google Drive 的 Gemini 侧边栏支持指定对话来源文件](../../../articles/google/2025/ef530b05fb516d0ce16a/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/start-conversation-with-gemini-in-drive-about-specific-files.html) |
 | 2025&#8209;05&#8209;01 | [Google Voice 新增三方通话并更新通话界面](../../../articles/google/2025/6e236cd51524192fe36b/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-voice-three-way-call-support-and-updated-user-interface.html) |
 
 </details>

@@ -6,6 +6,8 @@ Source: https://openai.com/business/customer-stories/deutsche-telekom-iaw
 
 Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.
 
+## Connected but not understood
+
 For decades, [<u>Deutsche Telekom</u>(opens in a new window)](https://www.telekom.com/en) has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.
 
 “We've had communication where people could hear each other, but they couldn't understand each other. That’s where the new product comes in: real-time translation”
@@ -15,6 +17,8 @@ The problem becomes most apparent when the conversation matters. People often re
 “Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”
 
 The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026.
+
+## Putting intelligence into the network
 
 Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.
 
@@ -32,6 +36,8 @@ The human potential became tangible for Sheth during a stay in Prague. He encoun
 
 “That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life.
 
+## Making AI feel like a natural conversation
+
 A successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally.
 
 All this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”
@@ -41,6 +47,8 @@ For example, he says, time behaves differently in a phone call. A delay of sever
 “Real-time translation becomes a good product when it feels like a natural conversation. You want to participate in a human conversation, not feel that you’re interacting with an AI translation service.”
 
 Starting the translation sooner can reduce that delay, but it also gives the model less context. Deutsche Telekom’s product team therefore has to balance two competing goals: speed and accuracy. “You want high-quality translation, but you also want speed,” explains Product Manager Khaoula Ben Chabaane. “You don’t want something fast enough that it outputs nonsense and loses customers’ trust.”
+
+## Faster testing with Codex
 
 Testing the complete experience inside a telecommunications network takes time. To learn faster, Ben Chabaane uses Codex to build smaller working prototypes that reproduce the essential elements of a call.
 
@@ -64,17 +72,23 @@ Building with Codex, says Ben Chabaane has “broken a barrier in my brain.”
 
 The ultimate test isn’t whether people are impressed by the AI. It’s whether they stop thinking about it. “I want our future customers, when they try the product, to forget AI is in the call,” says Ben Chabaane. “I want them to have a normal conversation, knowing in the back of their minds that they have the additional benefit of speaking any language they’d like.”
 
+## Results at a glance
+
 - **Approximately 12 months** from the first OpenAI demonstration to a working network-integrated translation experience.
 - **A day or more → hours** to build and test some translation prototypes using Codex.
 - **50,000 employees** using ChatGPT Enterprise, up from 18,000 within weeks.
 - **Real-time translation integrated into a working telecommunications-network experience**, without requiring customers to install a separate application.
 - **Earlier customer testing and faster feedback loops**, allowing the team to identify failure modes and edge cases sooner.
 
+## Leadership lessons
+
 1. **Start with the human problem, not the technology.** AI capabilities will continue to evolve, but a clear customer need provides a consistent direction for product development.
 2. **Bring intelligence into familiar experiences.** Embedding AI into everyday interactions can make advanced capabilities accessible without requiring customers to learn entirely new behaviours.
 3. **Use AI to accelerate learning, not just development.** Tools like Codex help teams prototype faster, test assumptions and gather feedback earlier in the product lifecycle.
 4. **Engineer for the complete experience.** Model performance alone isn't enough. Reliability, latency, context and natural interaction determine whether AI becomes a dependable product.
 5. **Build trust through testing and collaboration.** Real-world evaluation, clear safeguards and close collaboration between model providers and product teams are essential to bringing AI into trusted services.
+
+## What’s next
 
 Deutsche Telekom has shown that it can bring AI natively into its network and make it part of a shared conversation. The next opportunity is to use that foundation for more personalised services.
 

@@ -10,7 +10,7 @@
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true"
   ],
-  "title": "ByteDance Seed Open-Sources VeOmni, Unlocking Any Modality Model Training",
+  "title": "ByteDance Seed Open-Sources VeOmni\nUnlocking Any Modality Model Training",
   "published_at": "2025-08-14",
   "source_language": "en",
   "source_identity": "seed:1788420302787",
@@ -19,10 +19,10 @@
   ],
   "feed_published_at": "2025-08-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:24+00:00",
+  "last_attempt_at": "2026-12-17T03:26:32+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training",
-  "description": "ByteDance Seed Open-Sources VeOmni, Unlocking Any Modality Model Training ",
+  "description": "ByteDance Seed Open-Sources VeOmniUnlocking Any Modality Model Training ",
   "author": null,
   "resources": [
     "https://arxiv.org/pdf/2508.02317",
@@ -45,24 +45,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-08-14",
-  "content_hash": "35f573ca29d243857ca35247af0ab0e9095bcdfb277ab261c40713e05b213b87",
-  "word_count": 2429,
+  "content_hash": "41f5c3761c8bc58572f668e6d48171038f32fa8379ee510d9a6baa54b5899f68",
+  "word_count": 2412,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training",
-  "last_checked_at": "2026-11-16T11:19:27+00:00",
+  "last_checked_at": "2026-12-17T03:26:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "training omni-modal LLMs capable of \"seeing,\" \"hearing,\" and \"talking\" remains a significant challenge"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:27+00:00",
-  "content_updated_at": "2026-11-16T11:19:27+00:00",
-  "path": "articles/bytedance/2025/fccc26c9358c3bee8ed5",
-  "classification_input_hash": "26b5f36172c179992a478d44aeecab3abd64574894584c61dcdbca8476f3e7de"
+  "content_updated_at": "2026-12-17T03:26:34+00:00",
+  "path": "articles/bytedance/2025/fccc26c9358c3bee8ed5"
 }

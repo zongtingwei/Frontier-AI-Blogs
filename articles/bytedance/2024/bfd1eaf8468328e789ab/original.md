@@ -2,24 +2,11 @@
 
 Source: https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E4%B8%8E%E6%B8%85%E5%8D%8E-air-%E6%88%90%E7%AB%8B%E8%81%94%E5%90%88%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83-%E6%8E%A8%E5%8A%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%A7%E5%AD%A6%E7%A0%94%E5%90%88%E4%BD%9C
 
-# 字节跳动与清华 AIR 成立联合研究中心，推动大模型产学研合作
-
-字节跳动与清华 AIR 成立联合研究中心，推动大模型产学研合作
-
-日期
-
-2024-10-11
-
-分类
-
-学术合作
-
 10 月 11 日，清华大学智能产业研究院（AIR）- 字节跳动 “可扩展大模型智能技术联合研究中心（SIA Lab）” 在清华大学举行成立仪式。SIA Lab 聚焦预训练大语言模型技术，致力于发展更为通用与可扩展的智能系统，提升智能技术在互联网以及更多场景、更复杂任务中表现能力。
 
 清华 AIR 院长张亚勤院士，清华大学科研院院长刘奕群，清华 AIR 首席科学家马维英教授，AIR 执行院长刘洋教授，字节跳动豆包大模型大语言模型团队负责人乔木，SIA Lab 主任、清华 AIR 周浩副教授，字节跳动科研战略与学术合作负责人金小伟，SIA Lab 联合主任、字节跳动豆包大模型大语言资深研究员王明轩等嘉宾出席中心成立仪式。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4oteom24inyml.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4oteom24inyml.png) 
 
 近年来人工智能呈爆发式发展，预训练大语言模型（Pre-trained Language Model）已经成为迈向通用智能的重要发展路线之一。全球科技公司与研究机构正在投入大量资源研究预训练大语言模型，字节跳动组建豆包大模型团队，在相关领域持续研究与投入，致力于开发业界先进的 AI 大模型技术，成为世界一流的研究团队。双方联合成立的 SIA Lab 旨在通过有效的产学研合作，实现大模型底层技术突破与产业应用构建。
 
@@ -35,8 +22,7 @@ Source: https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%
 
 “大语言模型技术几年来得到了很快发展，但不论是进一步推动当前范式下的 Scaling Law ，还是模型逻辑推理能力的强化，或是模型学习、记忆能力的进一步提高，仍然有非常多的工作亟待我们去深入研究。希望双方能充分发挥各自优势，在同样梦想的引领下，一起努力做有价值、有意义的长期研究。”
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4oteom24ipjbr.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4oteom24ipjbr.png) 
 
 在签约仪式后，双方进行了深入的技术交流，并探讨了未来合作的多种可能性。SIA Lab 将务实地聚焦于基础技术研究，配合沙龙、研讨会等方式，促进国内学术界与产业界的更多交流，推动人工智能领域的开放研究合作，助力相关技术的持续进步。
 

@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/bytedance-seed-helps-tsinghua-win-robocup-championship
 
-# ByteDance Seed Helps Tsinghua Win RoboCup Championship
-
-Date
-
-2025-08-01
-
-Category
-
-Team News
-
 Recently, the 2025 RoboCup Soccer Humanoid League AdultSize competition concluded in Salvador, Brazil. The Tsinghua Hephaestus team clinched the championship, powered by the HumanoidKick locomotion algorithm. This key technology was co-developed by the ByteDance Seed team and Professor Zhao Mingguo's research team at Tsinghua University. This victory marks the first time a Chinese robot soccer team has won in the AdultSize league at the RoboCup.
 
 # Challenge the Most Competitive LeagueWin the Championship of Humanoid League AdultSize
@@ -24,13 +14,11 @@ RoboCup features diverse leagues categorized by robot type, including Standard P
 
 Leveraging decentralized computing, real-time dynamic response, and hardware-algorithm co-optimization, Tsinghua Hephaestus conquered complex on-field challenges and dominated the group stage, posting decisive wins of 6-3, 16-0, and 9-0.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmjcd2.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmjcd2.png) 
 
 After sweeping the semi-final round 12-0, Tsinghua Hephaestus defeated the opponent 5-2 in the championship match, claiming China's first-ever title in this league.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmky3l.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmky3l.png) 
 
 # Vision-Based End-to-End Kicking AlgorithmFrom Fragmented Skills to Holistic Strategies
 
@@ -38,8 +26,7 @@ A key factor in this championship victory was **HumanoidKick, a vision-based, en
 
 The HumanoidKick algorithm is specifically designed for humanoid robot hardware. It utilizes a vision-based deep reinforcement learning approach to implement a unified strategy covering the entire process of "ball finding, chasing, and kicking". This algorithm has demonstrated its effectiveness in real-world soccer games.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmoce3.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmdsmoce3.png) 
 
 The HumanoidKick algorithm addresses the following core challenges in robot soccer:
 

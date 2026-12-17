@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2020/09/coming-soon-see-read-receipts-on-direct.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
   ],
   "title": "Coming soon: See read receipts on direct messages in Google Chat",
   "published_at": "2020-09-03",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2020-09-03",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "last_attempt_at": "2026-12-17T03:32:27+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/coming-soon-see-read-receipts-on-direct.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2020-09-03",
   "content_hash": "a14b7854ae3fcf73f854c45515d7e96652cf53d569c079dc7971f416fdb61702",
-  "word_count": 160,
+  "word_count": 183,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2020/09/coming-soon-see-read-receipts-on-direct.html",
-  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_checked_at": "2026-12-17T03:32:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

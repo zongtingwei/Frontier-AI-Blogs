@@ -2,6 +2,8 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html
 
+**Update (November 17, 2026):**We have updated this post to reflect that the API capability to create guest accounts is now generally available (GA). It was previously available in Beta.
+
 Today, we're excited to announce the general availability of **guest accounts** in Google Workspace. Guest accounts empower organizations to securely collaborate with customers, partners, and vendors that are not on Google Workspace. More than secure, real-time messaging in Google Chat, guest accounts enable organizations to extend their security and data protection policies to these non-Workspace users. Whether it’s collaborating on a marketing brief in Google Docs or a presentation in Google Slides, non-Workspace users with guest accounts adhere to your organization’s security policies.
 
 **How it works**
@@ -30,7 +32,7 @@ To learn more about the full set of capabilities for guest accounts and features
 **Important notes**
 
 
-- Guest accounts are created only for non-Workspace external users. Functionality to collaborate with external Workspace users and consumer Google accounts remains unchanged and does not require guest account creation. API capability to create guests will be available in open beta by May 2026.
+- Guest accounts are created only for non-Workspace external users. Functionality to collaborate with external Workspace users and consumer Google accounts remains unchanged and does not require guest account creation. API capability to create guests is also available.
 - If you use trusted domains to only allow sharing only with certain organizations outside of your business, you can now start adding non-Workspace domains to your [allowlisted domains](https://knowledge.workspace.google.com/admin/domains/allow-external-sharing-with-only-trusted-domains) to start collaborating securely with non-Workspace domains. Note that setting up trusted domains prevents your organisation from collaborating with consumer Google accounts. This includes collaboration with non-Workspace users who may have created consumer Google accounts using their work email address.
 - Guests are modelled as a type of user. In the [Directory API](https://developers.google.com/workspace/admin/directory/v1/guides), user.list will now include guests by default. The API now also includes a new field is\_guest\_user to identify guests. Guests will not be auto provisioned to existing 3P SAML apps that support automated user provisioning.
 

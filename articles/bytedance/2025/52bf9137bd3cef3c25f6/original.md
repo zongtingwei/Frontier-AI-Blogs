@@ -2,20 +2,7 @@
 
 Source: https://seed.bytedance.com/zh/blog/%E5%90%91-ai-%E6%9C%AA%E7%9F%A5%E4%B9%8B%E5%A2%83%E5%87%BA%E5%8F%91-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%90%AF%E5%8A%A8-seed-edge-%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92
 
-# 向 AI 未知之境出发，字节跳动启动 Seed Edge 研究计划！
-
-向 AI 未知之境出发，字节跳动启动 Seed Edge 研究计划！
-
-日期
-
-2025-01-23
-
-分类
-
-招聘信息
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm6a7c5uh.gif)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm6a7c5uh.gif) 
 
 为支持以更长周期攻坚 AI 课题，**豆包大模型团队正式启动 Seed Edge 研究计划！**
 
@@ -45,7 +32,6 @@ Transformer 的高效很大程度上取决于它与 GPU 的适配性，能充分
 
 继 Pretraining Scaling 和 Test-Time Scaling 之后，下一个 Scaling 方向对未来智能边界的演化会起到重要的作用。探索下一个 Scaling 方向，并推动智能边界的进步。
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm6a7dw0k.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3r7ojm6a7dw0k.jpeg) 
 
 如果你也对大模型前沿研究感兴趣，欢迎访问 [Seed Edge 计划官网](https://team.doubao.com/zh/seed-edge?view_from=homepage_tab)，希望加入豆包大模型，可前往[招聘页面](https://jobs.toutiao.com/campus/position?keywords=%E8%B1%86%E5%8C%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%A2%E9%98%9F&category=&location=&project=&type=&job_hot_flag=¤t=1&limit=10&functionCategory=&tag=&spread=5EGTKR8)，了解岗位详情。

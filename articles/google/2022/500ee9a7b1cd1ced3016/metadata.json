@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2022/03/see-google-drive-events-involving.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
   ],
   "title": "See Google Drive events involving external users in your audit logs",
   "published_at": "2022-03-02",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2022-03-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "last_attempt_at": "2026-12-17T03:31:13+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/see-google-drive-events-involving.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2022-03-02",
   "content_hash": "2ba53354677c72d2e617e98d66b1b61e9e87149afa94151dff782cfefcd05a84",
-  "word_count": 169,
+  "word_count": 190,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2022/03/see-google-drive-events-involving.html",
-  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_checked_at": "2026-12-17T03:31:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

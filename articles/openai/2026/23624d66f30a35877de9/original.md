@@ -8,9 +8,13 @@ Source: https://openai.com/index/accelerating-cyber-defense-ecosystem
 
 The strength of this approach comes from the breadth of defenders involved. Cybersecurity is a team sport, and the systems people rely on are protected by organizations of many kinds, from major enterprises and security vendors to researchers, maintainers, public institutions, nonprofits, and smaller teams with limited security resources.
 
+## Investing in the broader ecosystem
+
 Not every organization has the benefit of a 24x7 security team who is able to respond to incidents when they are [<u>disclosed on a Friday night</u>(opens in a new window)](https://github.com/axios/axios/issues/10636). It’s important for all software developers to benefit from the advanced cybersecurity capabilities of frontier models, which is why we’ve committed $10 million in API credits through our Cybersecurity Grant Program.
 
 Initial recipients include [<u>Socket</u>(opens in a new window)](https://socket.dev/) and [<u>Semgrep</u>(opens in a new window)](https://semgrep.dev/), which focus on software supply chain security, and [<u>Calif</u>(opens in a new window)](https://calif.io) and [<u>Trail of Bits</u>(opens in a new window)](https://trailofbits.com), which pair frontier models with vulnerability research experts. We’re looking to partner with more teams that have a proven track record of identifying and remediating vulnerabilities in open source software and critical infrastructure systems—teams can apply [<u>here</u>](https://openai.com/form/cybersecurity-grant-program/).
+
+## Building resilience together
 
 The critical defenders joining this program protect digital infrastructure we all rely on, and will help us learn from real-world use, improve our safety systems, and make advanced defensive capabilities more useful across the ecosystem. These are firms that are already world-renowned for enterprise security leadership in their respective industries. The goal is to build the trust, verification, and accountability needed to make these tools available to the many defenders whose work keeps people, institutions, and critical systems safe.
 

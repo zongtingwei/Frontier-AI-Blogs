@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**70 blog posts** · English summaries and archived originals
+**69 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 36 |
+| [2026](#2026) | 35 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 25 |
@@ -16,7 +16,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 36 blog posts</summary>
+<summary>View 35 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 2 blog posts</summary>
@@ -66,11 +66,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 4 blog posts</summary>
+<summary><strong>2026-08</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;27 | [Previewing the Model Hardware Standard](../../../articles/anthropic/2026/35305757066a6f711440/README.en.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) | [Chinese](../../../articles/anthropic/2026/35305757066a6f711440/README.md) |
 | 2026&#8209;08&#8209;27 | [Expanding our support for scientists](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.en.md) | [↗](https://www.anthropic.com/news/expanding-support-for-scientists) | [Chinese](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.md) |
 | 2026&#8209;08&#8209;18 | [How Claude is accelerating protein design and analytical chemistry](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.en.md) | [↗](https://www.anthropic.com/research/Claude-accelerates-protein-design) | [Chinese](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.md) |
 | 2026&#8209;08&#8209;07 | [Improving Fable 5&#x27;s biology safeguards](../../../articles/anthropic/2026/cdd8d819f4855db7d80d/README.en.md) | [↗](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards) | [Chinese](../../../articles/anthropic/2026/cdd8d819f4855db7d80d/README.md) |

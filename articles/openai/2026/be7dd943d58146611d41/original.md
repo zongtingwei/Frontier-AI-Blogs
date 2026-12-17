@@ -14,6 +14,8 @@ MIXI is a leading Japanese technology company that brings people together throug
 
 [<u>MIXI rolled out ChatGPT Enterprise companywide</u>](https://openai.com/index/mixi/), and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software.
 
+## From asking questions to building together
+
 MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams.
 
 For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”
@@ -23,6 +25,8 @@ For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work 
 “We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”
 
 For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly.
+
+## Watching Codex play to see where players get stuck
 
 Every new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players.
 
@@ -34,6 +38,8 @@ The QA team used the MCP to connect Codex to physical Android and iOS devices. C
 
 As Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players.
 
+## Prototyping software for a robot in a day
+
 Some older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning.
 
 The MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use.
@@ -43,6 +49,8 @@ The MIXI employee who built the system for the trial worked on the business side
 With guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”
 
 “Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”
+
+## How MIXI makes room for experimentation
 
 As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market.
 
@@ -56,6 +64,8 @@ MIXI reports the following results across its teams.
 \*As of October 2026
 
 Teams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier.
+
+## Small teams try out new services in months
 
 MIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas.
 

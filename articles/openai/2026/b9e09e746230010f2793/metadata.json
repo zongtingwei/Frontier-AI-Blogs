@@ -6,14 +6,15 @@
   "first_seen_at": "2026-12-16T10:16:03+00:00",
   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "discovered_via": [
+    "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-12-16T09:33:30.302Z",
   "aliases": [],
-  "last_attempt_at": "2026-12-16T10:17:09+00:00",
+  "last_attempt_at": "2026-12-17T03:21:38+00:00",
   "title": "How Deutsche Telekom turns conversation into connection",
   "published_at": "2026-12-16",
-  "date_source": "visible_article_header",
+  "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -28,12 +29,12 @@
     }
   ],
   "language": "en-US",
-  "content_hash": "063c0502d2b4bb70337dfaec4d7b5614b413d14ed1f2d4f0edcb349dc359027e",
-  "word_count": 1779,
+  "content_hash": "3264d423c5c3e87407adb39aa75f721f7e662e19484bd2bc7cacb8ebc4abd9df",
+  "word_count": 1808,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-  "last_checked_at": "2026-12-16T10:17:09+00:00",
+  "last_checked_at": "2026-12-17T03:21:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,6 +42,8 @@
   "tag_evidence": {},
   "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-16T10:17:09+00:00",
-  "content_updated_at": "2026-12-16T10:17:09+00:00",
-  "path": "articles/openai/2026/b9e09e746230010f2793"
+  "content_updated_at": "2026-12-17T03:21:38+00:00",
+  "path": "articles/openai/2026/b9e09e746230010f2793",
+  "feed_published_at": "2026-12-16",
+  "page_published_at": "2026-12-16"
 }

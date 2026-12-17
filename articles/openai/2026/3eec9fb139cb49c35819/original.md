@@ -14,6 +14,8 @@ Age prediction builds on protections already in place. Teens who tell us they ar
 
 We previously shared our [early plans](https://openai.com/index/building-towards-age-prediction/) for age prediction, and today we’re sharing more detail as the rollout is underway.
 
+## How age prediction works
+
 ChatGPT uses an age prediction model to help estimate whether an account likely belongs to someone under 18. The model looks at a combination of behavioral and account-level signals, including how long an account has existed, typical times of day when someone is active, usage patterns over time, and a user’s stated age. Deploying age prediction helps us learn which signals improve accuracy, and we use those learnings to continuously refine the model over time.
 
 Users who are incorrectly placed in the under-18 experience will always have a fast, simple way to confirm their age and restore their full access with a selfie through Persona, a secure identity-verification service. Users can check if safeguards have been added to their account and start this process at any time by going to Settings > Account.
@@ -29,6 +31,8 @@ When the age prediction model estimates that an account may belong to someone un
 This approach is guided by expert input and rooted in academic literature about the science of child development and acknowledges known teen differences in risk perception, impulse control, peer influence, and emotional regulation. While these content restrictions help reduce teens’ exposure to sensitive material, we are focused on continually improving these protections, especially to address attempts to bypass our safeguards. When we are not confident about someone’s age or have incomplete information, we default to a safer experience.
 
 In addition to these safeguards, parents can choose to customize their teen’s experience further through [parental controls(opens in a new window)](https://help.openai.com/en/articles/12315553-parental-controls-on-chatgpt-faq) including setting quiet hours when ChatGPT can not be used, controlling features such as memory or model training, and receiving notifications if signs of acute distress are detected.
+
+## What’s next
 
 We’re learning from the initial rollout and continuing to improve the accuracy of age prediction over time. We will closely track rollout and use those signals to guide ongoing improvements.
 

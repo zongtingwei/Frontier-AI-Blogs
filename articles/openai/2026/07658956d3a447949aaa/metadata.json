@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/intelligence-age/"
   ],
-  "sitemap_lastmod": "2026-12-16T02:37:16.265Z",
+  "sitemap_lastmod": "2026-12-16T16:43:08.754Z",
   "title": "Is insurance the answer?",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:40:28+00:00",
+  "last_attempt_at": "2026-12-17T03:21:45+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/is-insurance-the-answer",
   "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
@@ -32,24 +32,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "5c54ec70edeaece2f22910284c7f3b4ea348720fae328fcf22c30e1373627011",
-  "word_count": 2321,
+  "content_hash": "bdbf2fd4f04524e8fdd90032076b62c071d082996b8e83ce070c0f9f25b4eb16",
+  "word_count": 2342,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/is-insurance-the-answer",
-  "last_checked_at": "2026-12-16T03:40:29+00:00",
+  "last_checked_at": "2026-12-17T03:21:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "the model’s alignment properties, the tooling used to monitor the model’s behavior"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:53+00:00",
-  "content_updated_at": "2026-12-16T03:40:29+00:00",
-  "path": "articles/openai/2026/07658956d3a447949aaa",
-  "classification_input_hash": "01f72536db31d551cc516a3620dc76b7a28101d8f50dbc3f35ec9ac8276e834f"
+  "content_updated_at": "2026-12-17T03:21:46+00:00",
+  "path": "articles/openai/2026/07658956d3a447949aaa"
 }

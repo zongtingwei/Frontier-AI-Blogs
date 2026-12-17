@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2023/08/generate-meeting-backgrounds-duet-ai.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
   ],
   "title": "Create custom, unique meeting backgrounds using generative AI",
   "published_at": "2023-08-29",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2023-08-29",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "last_attempt_at": "2026-12-17T03:29:51+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/generate-meeting-backgrounds-duet-ai.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2023-08-29",
   "content_hash": "829d957aff661d8430b42db2cca786fa89bd1c40448d1edf0dbf3d4359a2b617",
-  "word_count": 262,
+  "word_count": 332,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2023/08/generate-meeting-backgrounds-duet-ai.html",
-  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_checked_at": "2026-12-17T03:29:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

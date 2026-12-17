@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:40:27+00:00",
+  "last_attempt_at": "2026-12-17T03:21:44+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
   "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
@@ -31,24 +31,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "886aad6782ba7832ec4941f89a75271a1c1aec875c50f4874951ddc79fa5869f",
-  "word_count": 816,
+  "content_hash": "20f3c61a3ffca45dc9962d2da785d9b2a046e200e5188c5376ea82559b947ea5",
+  "word_count": 844,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-  "last_checked_at": "2026-12-16T03:40:28+00:00",
+  "last_checked_at": "2026-12-17T03:21:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "She can create a working preview, refine it, open a pull request, and ship the change herself."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
-  "content_updated_at": "2026-12-16T03:40:28+00:00",
-  "path": "articles/openai/2026/5410625b4f9dcddccce5",
-  "classification_input_hash": "4a4b5224113c6f09fada771b644a34d6559e7af0c7c2070b8e9b7b3cbda4d2fe"
+  "content_updated_at": "2026-12-17T03:21:45+00:00",
+  "path": "articles/openai/2026/5410625b4f9dcddccce5"
 }

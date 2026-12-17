@@ -10,6 +10,8 @@ Since introducing [<u>parental controls</u>](https://openai.com/index/introducin
 
 We are also [<u>continuing</u>](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/) to advance how our models detect and respond to signs of emotional distress. This includes new evaluation methods that simulate extended mental health-related conversations, helping us better identify potential risks and improve how ChatGPT responds in sensitive moments. We’ll share more about this work in the coming weeks as we continue strengthening ChatGPT’s safeguards.
 
+## Litigation updates
+
 Separately, the Court recently coordinated a number of mental health-related cases involving ChatGPT into a single proceeding in California. In the coming days, the Court will assign the coordination judge for this proceeding. As part of this consolidation process, plaintiffs’ attorneys involved in these proceedings have informed the Court that they intend to file a number of new cases\*.
 
 As with the earlier filed mental health-related litigation, OpenAI will continue to handle any additional cases with care, transparency, respect for the people involved, and in line with the following principles:

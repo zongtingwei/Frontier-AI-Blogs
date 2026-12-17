@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025
 
-# ByteDance Seed Prover Achieves Silver Medal Score in IMO 2025
-
-Date
-
-2025-07-23
-
-Category
-
-Team News
-
 By official invitation, the ByteDance Seed team participated in IMO (The International Mathematical Olympiad) 2025, deploying our specialized formal mathematical reasoning model, Seed Prover. After three days of sustained effort, Seed Prover fully solved 4 out of 6 problems and partially solved 1, receiving an **IMO-certified score of 30 points, equivalent to a silver medal performance** (scores per problem: 2/7/7/7/7/0). Our subsequent extended search efforts resulted in the successful completion of proofs for the first five problems.
 
 Seed Prover is constructed upon the Lean proof assistant and trained using multi-stage reinforcement learning. It guarantees the absolute reliability of mathematical proofs by facilitating interaction between natural language reasoning and formally verified code. Through extended chain-of-thought reasoning and computational scaling via multi-agent interaction, **Seed Prover is capable of deeply analyzing individual mathematical problems continuously over several days**.
@@ -75,8 +65,7 @@ Seed Prover has been evaluated against multiple formal reasoning benchmarks, out
 
 **Seed Prover has successfully proved 79% previously formalized IMO problems**, and almost solved the MiniF2F benchmark. It further proves more than half of the Putnam benchmark, which is an Undergraduate-level Math Contest. For other benchmarks, including CombiBench and MiniCTX-v2, Seed Prover shows superior performance. These results suggest that Seed Prover is effective not only in high school competition-level mathematics but also across broader mathematical domains.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymdfewdkk.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymdfewdkk.jpeg) 
 
 Results until July 22nd
 

@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-07-29",
   "aliases": [],
-  "last_attempt_at": "2026-11-16T11:17:48+00:00",
+  "last_attempt_at": "2026-12-17T03:23:01+00:00",
   "title": "隆重介紹 Gemini Spark：你全天候的個人 AI 代理",
   "published_at": "2026-07-29",
   "date_source": "structured_metadata",
@@ -24,24 +24,19 @@
   "resources": [],
   "resource_links": [],
   "language": "zh-tw",
-  "content_hash": "ad457b720d77233f4acd01d5c91ae84c3050a422372a1920b573cec808f9373d",
-  "word_count": 478,
+  "content_hash": "ff62d274c4f7e758ec7aac2ed4964f53db0cc1b2181431e992bcd2f3153368c4",
+  "word_count": 562,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai",
-  "last_checked_at": "2026-11-16T11:17:58+00:00",
+  "last_checked_at": "2026-12-17T03:23:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "它架設在 Google 安全的雲端基礎架構之上，表示它不需要任何複雜的設定，就能直接和你常用的 Gmail、Google 文件與試算表等 Google Workspace 上的工具原生整合。"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:17:58+00:00",
-  "content_updated_at": "2026-11-16T11:17:58+00:00",
-  "path": "articles/google/2026/f6ab5d74e336a308925c",
-  "classification_input_hash": "797b9738bd5e1d7a78df1f65decb2585d9eeb361fe1b0cc4a449d24e55aba2a6"
+  "content_updated_at": "2026-12-17T03:23:04+00:00",
+  "path": "articles/google/2026/f6ab5d74e336a308925c"
 }

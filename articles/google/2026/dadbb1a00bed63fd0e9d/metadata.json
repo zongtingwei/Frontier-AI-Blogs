@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/01/automatic-addition-owned-secondary-calendars.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
   ],
   "title": "Automatic addition of owned secondary calendars to your calendar list ",
   "published_at": "2026-01-19",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2026-01-19",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "last_attempt_at": "2026-12-17T03:24:56+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/automatic-addition-owned-secondary-calendars.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2026-01-19",
   "content_hash": "d366fa1891f9910baf436b97560d93da1ea91e2e1f7a5ec60d44df6c5a8b09b1",
-  "word_count": 362,
+  "word_count": 400,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/01/automatic-addition-owned-secondary-calendars.html",
-  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_checked_at": "2026-12-17T03:24:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

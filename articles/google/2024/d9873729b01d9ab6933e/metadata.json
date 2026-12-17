@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2024-12-06",
   "aliases": [],
-  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "last_attempt_at": "2026-12-17T03:28:17+00:00",
   "title": "Take our pop quiz for Gemini’s first anniversary",
   "published_at": "2024-12-06",
   "date_source": "structured_metadata",
@@ -31,24 +31,19 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "5eff73ae536236b95b89e99dc206a9ecb94a2f860a4582229933fb22ba473069",
-  "word_count": 5058,
+  "content_hash": "96ca996ddc9920b51fe94a8c3295e8878fbd511e1f1018939a70b7406c1c5c3b",
+  "word_count": 6994,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz",
-  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_checked_at": "2026-12-17T03:28:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "CodeGemma specializes in code completion and code generation tasks; RecurrentGemma is well-suited for text generation tasks and requires less memory and can generate long sequences faster than Gemma."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:10:05+00:00",
-  "content_updated_at": "2026-11-16T11:10:05+00:00",
-  "path": "articles/google/2024/d9873729b01d9ab6933e",
-  "classification_input_hash": "cff5aec5bd316621853ea1dd260c437eb11fc8bfae19ca248f7e1b2a0b0384bc"
+  "content_updated_at": "2026-12-17T03:28:20+00:00",
+  "path": "articles/google/2024/d9873729b01d9ab6933e"
 }

@@ -2,15 +2,15 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 960 篇中文摘要。
+共 957 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 355 |
-| [2025](#2025) | 298 |
-| [2024](#2024) | 119 |
+| [2026](#2026) | 354 |
+| [2025](#2025) | 297 |
+| [2024](#2024) | 118 |
 | [2023](#2023) | 61 |
 | [2022](#2022) | 33 |
 | [2021](#2021) | 15 |
@@ -28,10 +28,10 @@
 ## 2026
 
 <details>
-<summary>查看 355 篇博客</summary>
+<summary>查看 354 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 31）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 30）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -41,7 +41,6 @@
 | 2026&#8209;12&#8209;15 | [Google Flow Music 引入 Lyria 4 音乐生成与编辑](../../../articles/google/2026/7a6dc645d37c2de9317c/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4) |
 | 2026&#8209;12&#8209;15 | [Lyria 4 以歌曲规划和可编辑分轨推进协作音乐生成](../../../articles/google/2026/4301242bde4fbe093399/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4) |
 | 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
-| 2026&#8209;12&#8209;14 | [新版 Gemini Agent 与 Gemini Live 代理能力](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [2026年14种热门Nano Banana图像创作趋势](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) |
 | 2026&#8209;12&#8209;11 | [Google回顾健康与AI研究的十年公开证据](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) |
 | 2026&#8209;12&#8209;10 | [Search Live为语音对话增加实时可视化回答](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) |
@@ -60,15 +59,15 @@
 | 2026&#8209;12&#8209;03 | [Gemini 假日三大使用趋势与提示词示例](../../../articles/google/2026/f72d1d40936600152823/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | 2026&#8209;12&#8209;03 | [谷歌 2026 年 11 月 AI 动态汇总](../../../articles/google/2026/b609acd62fea23332e1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |
 | 2026&#8209;12&#8209;03 | [Google Meet 实时语音翻译升级至 Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
+| 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–31 / 31）</strong> · 6 篇</summary>
+<summary><strong>2026-12（26–30 / 30）</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
 | 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
 | 2026&#8209;12&#8209;02 | [Gemini 4 Live 与 Gemini 4 Live Translate 发布：更低延迟的实时语音对话与翻译](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
@@ -574,7 +573,7 @@
 ## 2025
 
 <details>
-<summary>查看 298 篇博客</summary>
+<summary>查看 297 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 40）</strong> · 25 篇</summary>
@@ -855,13 +854,12 @@
 </details>
 
 <details>
-<summary><strong>2025-05（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2025-05（1–25 / 36）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;05&#8209;27 | [Google 博客：We used Gemini to make a web app with stats from the I/O keynote.](../../../articles/google/2025/4a6040f5a26099b307b4/README.md) | [↗](https://blog.google/feed/gemini-canvas-stats-io-2025) |
 | 2025&#8209;05&#8209;22 | [Gemini Deep Research 新增文件输入与 Canvas 编辑流程](../../../articles/google/2025/c021ab4ca27ca2c232fe/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/deep-research-updates-gemini-io-2025.html) |
-| 2025&#8209;05&#8209;22 | [Google I/O 2025 发布回顾：18 道问答梳理 AI 更新](../../../articles/google/2025/040084fee8141ae351ab/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-quiz) |
 | 2025&#8209;05&#8209;21 | [Google I/O 2025百项公告：AI产品、模型与开发者工具](../../../articles/google/2025/f17295104ed91af1fb6b/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-all-our-announcements) |
 | 2025&#8209;05&#8209;20 | [Android XR 将 Gemini 带到眼镜和头显](../../../articles/google/2025/e5194b0daa9d601fbfa6/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/android-xr-gemini-glasses-headsets) |
 | 2025&#8209;05&#8209;20 | [Google发布Veo 3、Imagen 4等生成式媒体模型与创作工具](../../../articles/google/2025/dd9803be39ca80cb7faa/README.md) | [↗](https://blog.google/innovation-and-ai/products/generative-media-models-io-2025) |
@@ -884,15 +882,15 @@
 | 2025&#8209;05&#8209;15 | [Android、Chrome 与语音识别的无障碍更新](../../../articles/google/2025/3d22f99dc7d1cca0da14/README.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/accessibility/android-gemini-ai-gaad-2025) |
 | 2025&#8209;05&#8209;14 | [AlphaEvolve：结合 Gemini 与自动评估的算法进化智能体](../../../articles/google/2025/682aca50f98353f53ffc/README.md) | [↗](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms) |
 | 2025&#8209;05&#8209;14 | [AppSheet 预览 Gemini 信息提取与分类自动化任务](../../../articles/google/2025/139ca142f11966798c22/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/extract-and-categorize-data-in-appsheet-with-gemini.html) |
+| 2025&#8209;05&#8209;13 | [Gemini 将登陆更多 Android 设备](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) |
 
 </details>
 
 <details>
-<summary><strong>2025-05（26–37 / 37）</strong> · 12 篇</summary>
+<summary><strong>2025-05（26–36 / 36）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;05&#8209;13 | [Gemini 将登陆更多 Android 设备](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) |
 | 2025&#8209;05&#8209;13 | [Gemini 在 Google Sheets 中新增自然语言编辑功能](../../../articles/google/2025/b1156d43dc18dfe75911/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/use-gemini-google-sheets-advanced-actions.html) |
 | 2025&#8209;05&#8209;13 | [Gemini 应用正式连接 Gmail、Drive 等六项 Workspace 服务](../../../articles/google/2025/1bb86a01e5f45cfd00fc/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html) |
 | 2025&#8209;05&#8209;09 | [Gemini Live 向 Workspace 用户提供移动端双向语音对话](../../../articles/google/2025/accf4282c551c4d8e908/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/gemini-live-in-depth-two-way-conversations.html) |
@@ -1023,10 +1021,10 @@
 ## 2024
 
 <details>
-<summary>查看 119 篇博客</summary>
+<summary>查看 118 篇博客</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 18 篇</summary>
+<summary><strong>2024-12</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1041,7 +1039,6 @@
 | 2024&#8209;12&#8209;11 | [Google Drive 侧边栏 Gemini 新增文件夹支持](../../../articles/google/2024/5a078507f164d60db731/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/adding-folder-support-to-gemini-in-side-panel-of-google-drive.html) |
 | 2024&#8209;12&#8209;11 | [开发者测试Gemini 2.0的三类新方式](../../../articles/google/2024/2b736f578ba504bffd18/README.md) | [↗](https://blog.google/feed/gemini-jules-colab-updates) |
 | 2024&#8209;12&#8209;10 | [Gemini 在 Google Docs 中创建完整样式文档](../../../articles/google/2024/a355be0201ec13310cce/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/help-me-create-in-google-docs.html) |
-| 2024&#8209;12&#8209;06 | [Gemini 一周年测验：回顾模型、产品与开发生态](../../../articles/google/2024/d9873729b01d9ab6933e/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz) |
 | 2024&#8209;12&#8209;05 | [Google DeepMind在NeurIPS 2024的研究预览](../../../articles/google/2024/3f3a11460a6a126510be/README.md) | [↗](https://deepmind.google/blog/google-deepmind-at-neurips-2024) |
 | 2024&#8209;12&#8209;04 | [Genie 2：可生成动作可控 3D 交互世界的基础世界模型](../../../articles/google/2024/9e0c24009d08375ccc33/README.md) | [↗](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model) |
 | 2024&#8209;12&#8209;04 | [GenCast：达到业界领先精度的 AI 集合天气预报模型](../../../articles/google/2024/9064eeaa92333f0da5fb/README.md) | [↗](https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy) |

@@ -29,13 +29,19 @@ This update also clarifies how the assistant should respond when safety concerns
 
 As with the rest of the Model Spec, the U18 Principles reflect our intended model behavior. We will continue to refine them as we incorporate new research, expert input, and real-world use.
 
+## Building on our work to strengthen teen safety
+
 Alongside updating the Model Spec, we’ve taken a multi-layered approach to [<u>strengthening teen safety</u>](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone/) across ChatGPT, spanning product safeguards, family support, and expert guidance.
 
 Since rolling out [<u>parental controls</u>(opens in a new window)](https://help.openai.com/en/articles/12315553-parental-controls-on-chatgpt-faq), we’ve extended protections across new products including group chats, the ChatGPT Atlas browser, and the Sora app. These updates help parents tailor their teen’s ChatGPT experience as we introduce new products and features.
 
 Consistent with expert guidance, we encourage ongoing conversations between parents and teens about healthy and responsible AI use in their family. To support these conversations, we’ve added new expert-vetted resources to the [<u>parents resource hub</u>(opens in a new window)](https://chatgpt.com/parent-resources), including a [<u>Family Guide to Help Teens Use AI Responsibly</u>(opens in a new window)](https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf) and [<u>tips for parents</u>(opens in a new window)](https://cdn.openai.com/pdf/tips-for-talking-to-your-teen-about-ai.pdf) on how to talk with their kids about AI, that were reviewed by ConnectSafely and members of our [<u>Expert Council on Well-Being and AI</u>](https://openai.com/index/expert-council-on-well-being-and-ai/). We’ll continue adding more resources over time. We also support healthy use directly in the product, with [<u>built-in break reminders</u>](https://openai.com/index/optimizing-chatgpt/) during long sessions to help keep time spent with ChatGPT intentional and balanced.
 
+## Working with experts
+
 Our work in teen safety is guided by close engagement with experts across disciplines and expertise. In October, we established an [<u>Expert Council on Well-Being and AI</u>](https://openai.com/index/expert-council-on-well-being-and-ai/) to help advise and define what healthy interactions with AI should look like for all ages. That work has informed guidance on parental controls and parent notifications. We also incorporate clinical expertise through our [<u>Global Physician Network</u>](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/) to inform safety research and evaluate model behavior, including improving how ChatGPT recognizes distress and guides people toward professional care when appropriate. We built on these foundations with [<u>GPT‑5.2</u>](https://openai.com/index/introducing-gpt-5-2/), and we’ve also expanded access to real-world support by surfacing localized helplines in ChatGPT and Sora through our partnership with [<u>ThroughLine</u>(opens in a new window)](https://www.throughlinecare.com).
+
+## What’s next
 
 We’re in the early stages of rolling out an [<u>age prediction model</u>(opens in a new window)](https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt) on ChatGPT consumer plans. This will help us automatically apply teen safeguards when we believe an account belongs to a minor. If we are not confident about someone’s age or have incomplete information, we’ll default to an U18 experience and give adults ways to verify their age.
 

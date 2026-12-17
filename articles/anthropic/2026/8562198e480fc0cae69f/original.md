@@ -1,0 +1,7 @@
+# Security center now covers Claude for Microsoft 365
+
+Source: https://claude.com/changelog/security-center-covers-microsoft-365
+
+The [security center](https://support.claude.com/en/articles/18246629) in Claude Enterprise now shows the security controls for Claude in Excel, Word, PowerPoint, and Outlook, so you can review those Claude for Microsoft 365 controls alongside your organization's other Claude settings. It compares your organization's Claude settings with Anthropic's recommended configuration.
+
+Go to **Organization settings > Security posture** to see the Claude for Microsoft 365 controls. They cover who has access to Claude for Microsoft 365, whether Claude can work across Office apps, code execution, and Microsoft Purview sensitivity labels.

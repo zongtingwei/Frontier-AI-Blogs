@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/chinese-clip"
   ],
-  "last_attempt_at": "2026-11-16T11:13:48+00:00",
+  "last_attempt_at": "2026-12-17T03:30:26+00:00",
   "title": "Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese",
   "published_at": "2022-12-24",
   "date_source": "structured_metadata",
@@ -62,7 +62,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/chinese-clip",
-  "last_checked_at": "2026-11-16T11:13:55+00:00",
+  "last_checked_at": "2026-12-17T03:30:26+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-692b\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

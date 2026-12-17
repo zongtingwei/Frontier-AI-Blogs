@@ -20,7 +20,7 @@
   ],
   "feed_published_at": "2025-04-23",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:33+00:00",
+  "last_attempt_at": "2026-12-17T03:27:26+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025",
   "description": "23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!",
@@ -75,24 +75,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-04-23",
-  "content_hash": "6a0642257fcacea900cb424fe9b0a26a6d861a549077ff066fd7e58cad3e0336",
-  "word_count": 1737,
+  "content_hash": "ae9337707bf5f7a22dec41e86657d354e4747e17ebba0170796136284ff4b5ce",
+  "word_count": 1718,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025",
-  "last_checked_at": "2026-11-16T11:19:41+00:00",
+  "last_checked_at": "2026-12-17T03:27:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Large language models (LLMs) encounter computational challenges during longsequence inference, especially in the attention pre-filling phase, where the complexity grows quadratically with the prompt length."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:41+00:00",
-  "content_updated_at": "2026-11-16T11:19:41+00:00",
-  "path": "articles/bytedance/2025/aae69381eed8844853ae",
-  "classification_input_hash": "e9f74862519f03c732c237235395e80e793b42c18fc0b9e11fe398835b135477"
+  "content_updated_at": "2026-12-17T03:27:27+00:00",
+  "path": "articles/bytedance/2025/aae69381eed8844853ae"
 }

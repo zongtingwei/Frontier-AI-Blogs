@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed
 
-# ByteDance's Latest Thinking Model, Seed-Thinking-v1.5 Technical Details Disclosed
-
-Date
-
-2025-04-14
-
-Category
-
-Foundation models
-
 ByteDance Seed has released the technology report for its latest thinking model, Seed-Thinking-v1.5 , covering explorations in data systems, reward models, RL algorithms, infrastructure and other dimensions:
 
 
@@ -44,8 +34,7 @@ Below are the model's key benchmarks, compared against selected industry-leading
 
 - **Cost Advantages**: The unit reasoning cost is reduced by 50% compared by DeepSeek R1, balancing between performance and efficiency.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r4qgmh.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9r4qgmh.jpeg) 
 
 ## **A Deeper Dive from Data, RL****to ****Infra**** **
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:00.139Z",
+  "sitemap_lastmod": "2026-12-16T21:32:55.796Z",
   "title": "Datadog uses Codex for system-level code review",
   "published_at": "2026-01-09",
-  "last_attempt_at": "2026-12-10T07:37:54+00:00",
+  "last_attempt_at": "2026-12-17T03:25:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/datadog",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d048acc38d154f98aa02c88b3d625d8b64c9865d490654d47bfccf9165fa2c28",
-  "word_count": 933,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Datadog began piloting Codex, the coding agent from OpenAI, by integrating it into the live development workflows."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "05a728a0deb16072cf98b507cf42b9a7dd3bacf077004c769d2f6e9ed53aec8c",
+  "word_count": 966,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/datadog",
-  "last_checked_at": "2026-12-10T07:38:00+00:00",
+  "last_checked_at": "2026-12-17T03:25:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:19+00:00",
-  "content_updated_at": "2026-11-13T05:05:19+00:00",
+  "content_updated_at": "2026-12-17T03:25:00+00:00",
   "path": "articles/openai/2026/27d219dd79b5e1d1b433",
   "feed_published_at": "2026-01-09",
-  "classification_input_hash": "d79ee31f44d29b5ea24dfca435d15c1f5c9b8518922fbe557222a7a1236e1fa0",
   "aliases": [],
   "resource_links": [
     {

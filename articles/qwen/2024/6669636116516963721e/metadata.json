@@ -13,7 +13,7 @@
   "aliases": [
     "https://qwenlm.github.io/zh/blog/qwen2-audio"
   ],
-  "last_attempt_at": "2026-11-16T11:13:44+00:00",
+  "last_attempt_at": "2026-12-17T03:28:46+00:00",
   "title": "Qwen2-Audio: Chat with Your Voice!",
   "published_at": "2024-08-09",
   "date_source": "structured_metadata",
@@ -54,7 +54,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwenlm.github.io/blog/qwen2-audio",
-  "last_checked_at": "2026-11-16T11:13:51+00:00",
+  "last_checked_at": "2026-12-17T03:28:46+00:00",
   "last_error": null,
   "etag": "W/\"6970c244-114b5\"",
   "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4501"
   ],
   "title": "Mail Fetcher added to Gmail",
   "published_at": "2007-03-05",
@@ -15,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2007-03-05",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "last_attempt_at": "2026-12-17T03:36:35+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
   "description": null,
@@ -25,11 +26,11 @@
   "language": "en",
   "page_published_at": "2007-03-05",
   "content_hash": "d9ef0e8e1dfe287371912e5593659f10b0882f7d7b30d205817fdb31be77f223",
-  "word_count": 64,
+  "word_count": 89,
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
-  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_checked_at": "2026-12-17T03:36:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

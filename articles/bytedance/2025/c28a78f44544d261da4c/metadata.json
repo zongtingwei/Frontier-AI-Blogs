@@ -20,7 +20,7 @@
   ],
   "feed_published_at": "2025-02-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T11:19:40+00:00",
+  "last_attempt_at": "2026-12-17T03:27:59+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
   "description": "Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source",
@@ -45,24 +45,19 @@
   ],
   "language": "en",
   "page_published_at": "2025-02-10",
-  "content_hash": "933fe35dfa22d4acc08a3bf7eb352cdf9449d1025467d111c70e8d0d82ce70fc",
-  "word_count": 1797,
+  "content_hash": "b790a50cb842e69cd401e7f1f4d69acf8250b1117a8279f3fb9cd9c412d8b38f",
+  "word_count": 1773,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
-  "last_checked_at": "2026-11-16T11:19:45+00:00",
+  "last_checked_at": "2026-12-17T03:28:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "As a general-purpose experimental video generation model, VideoWorld eliminates the need for language models and effectively handles complex tasks requiring reasoning and planning."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T11:19:45+00:00",
-  "content_updated_at": "2026-11-16T11:19:45+00:00",
-  "path": "articles/bytedance/2025/c28a78f44544d261da4c",
-  "classification_input_hash": "244dc89609b77a5f55bca5b5011d1674fa0aadccdfd3d6b9f750012c8b41b2d9"
+  "content_updated_at": "2026-12-17T03:28:00+00:00",
+  "path": "articles/bytedance/2025/c28a78f44544d261da4c"
 }

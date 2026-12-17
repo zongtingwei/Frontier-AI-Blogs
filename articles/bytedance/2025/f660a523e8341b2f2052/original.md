@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models
 
-# Call for Papers for ICLR 2025 Workshop: Promoting Open-source, Sharing, and Reproducibility of Foundation Models
-
-Date
-
-2025-01-06
-
-Category
-
-Conferences
-
 The International Conference on Learning Representations (ICLR), recognized as the premier academic campaign in the field of deep learning, will be held in Singapore on April 24-28, 2025. During this period, the first Open Science for Foundation Models (SCI-FM) Workshop will be held concurrently at the conference venue. The workshop is now accepting submissions from the industry.
 
 

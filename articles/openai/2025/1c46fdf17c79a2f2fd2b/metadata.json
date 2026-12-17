@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:21.219Z",
+  "sitemap_lastmod": "2026-12-16T22:43:52.373Z",
   "title": "gpt-oss-120b & gpt-oss-20b Model Card",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-12-16T10:17:47+00:00",
+  "last_attempt_at": "2026-12-17T03:26:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-oss-model-card",
@@ -24,22 +24,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "6cac62dc6346f9cccd4ce1ccb567890cda9e7e712039bb480c658f85ca2addb5",
-  "word_count": 468,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "two open-weight reasoning models available under the Apache 2.0 license"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ab757989dc754f78aa0875d0e0aee93558ca0ea0a68e38504c5b833b6f599bdc",
+  "word_count": 469,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/gpt-oss-model-card",
-  "last_checked_at": "2026-12-16T10:17:49+00:00",
+  "last_checked_at": "2026-12-17T03:26:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:50+00:00",
-  "content_updated_at": "2026-12-03T01:49:51+00:00",
+  "content_updated_at": "2026-12-17T03:26:37+00:00",
   "path": "articles/openai/2025/1c46fdf17c79a2f2fd2b",
   "feed_published_at": "2025-08-05",
   "resource_links": [
@@ -55,6 +51,5 @@
   "page_published_at": "2025-08-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "bb863a53401779db8f3f420da8db6365075f2655a9e29145f8d2e853d41acc8e"
+  "aliases": []
 }

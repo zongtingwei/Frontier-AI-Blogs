@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T09:18:01.576Z",
-  "last_attempt_at": "2026-12-16T10:17:09+00:00",
+  "sitemap_lastmod": "2026-12-16T22:43:19.982Z",
+  "last_attempt_at": "2026-12-17T03:21:37+00:00",
   "title": "Disrupting malicious uses of AI",
   "published_at": null,
   "date_source": null,
@@ -21,22 +21,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "fb8a9e4ab7b68796126d69f3a086bcd2d64116632a587a0ee200c9887113d8b9",
-  "word_count": 376,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "human reviewers play an integral role in identifying and disrupting malicious uses of AI—including scams, malicious cyber activity, covert influence operations, and other harmful or illegal conduct."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a7474f4866b411b34de096fb9d3ebe75d8064c6d4c76c6b77e3890b4b66ae577",
+  "word_count": 377,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
-  "last_checked_at": "2026-12-16T10:17:10+00:00",
+  "last_checked_at": "2026-12-17T03:21:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:56+00:00",
-  "content_updated_at": "2026-12-16T03:40:25+00:00",
+  "content_updated_at": "2026-12-17T03:21:38+00:00",
   "path": "articles/openai/undated/661b1216b480a70cab7f",
   "extractor_version": 2,
   "content_quality": "extracted",
@@ -46,6 +42,5 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": [],
-  "classification_input_hash": "57d4aada53794d121fbd07e7cbe0202f0c909da5059a38d57b2fc49d108d4cbf"
+  "aliases": []
 }

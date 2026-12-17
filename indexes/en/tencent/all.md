@@ -2,13 +2,13 @@
 
 [Tencent Hunyuan blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/tencent/all.md)
 
-**29 blog posts** · English summaries and archived originals
+**30 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 24 |
+| [2026](#2026) | 25 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 1 |
 | [2023](#2023) | 2 |
@@ -16,13 +16,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 24 blog posts</summary>
+<summary>View 25 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 2 blog posts</summary>
+<summary><strong>2026-12</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版发布](../../../articles/tencent/2026/0ab22f6da2153bd30786/original.md) | [↗](https://hunyuan.tencent.com/hy-image35) | — |
 | 2026&#8209;12&#8209;03 | [Tencent Hunyuan Hy4: Benchmarking Open-Source Models on 140 Unsolved Math Problems](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.en.md) | [↗](https://hunyuan.tencent.com/hymath) | [Chinese](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) |
 | 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../articles/tencent/2026/8b34079a68046c04309b/README.en.md) | [↗](https://hunyuan.tencent.com/hybiobench) | [Chinese](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) |
 

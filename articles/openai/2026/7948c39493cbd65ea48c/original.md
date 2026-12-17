@@ -10,6 +10,8 @@ Generative AI is becoming part of how teens learn, create, and seek advice. Its 
 
 We want to build a stronger evidence base about the way teens use AI, as well as the impacts of AI on their lives, to inform development of AI products for teens and to help answer major questions facing policymakers and regulators. For example, we aim to deepen industry-wide understanding of the nuances across age and context, efficacy of safeguards and interventions, and the ways that evidence can inform implementation and evaluation. This program will fund independent research into the opportunities and challenges associated with AI use during adolescence, with a particular focus on teens’ social and emotional development.
 
+## What we’re funding
+
 We welcome proposals that can deepen understanding and generate evidence relevant to current and emerging discourse, including:
 
 - How teens use generative AI and how different patterns of use relate to developmental outcomes
@@ -22,12 +24,16 @@ We welcome interdisciplinary research involving fields such as child and adolesc
 
 Qualitative, quantitative, experimental, observational, theoretical, participatory, and mixed-methods approaches are all eligible. Research involving teens in the design or interpretation of studies is welcome but not required.
 
+## Research priorities
+
 We encourage submissions that relate to one or more of the following topics:
 
 - **Emotional development and well-being:** Research on emotion regulation, resilience, identity, agency, self-esteem, and social connection.
 - **Social development and relationships:** Research on friendships, family relationships, belonging, communication, empathy, social skills, and the relationship between AI and human connection.
 - **Patterns, contexts, and variance across demographics:** Research on how outcomes vary by time spent, type and purpose of use, age, culture, language, socioeconomic circumstances, and other individual or contextual factors.
 - **Mitigations, age-appropriate design, and policy approaches:** Research evaluating safeguards, product interventions, AI literacy, parental or educator support, and healthy-use practices.
+
+## Research involving minors
 
 Research involving minors requires particular attention to informed consent and assent, privacy, safeguarding, data security, and the possibility that participation may expose or generate sensitive information.
 
@@ -42,6 +48,8 @@ Applicants proposing research involving minors must explain:
 - Parental consent, where appropriate
 
 Collecting sensitive information does not automatically make a project ineligible. However, such projects may require additional ethical review, expertise, safeguards, and time.
+
+## Application requirements
 
 Applications should be formatted as a single-spaced Google doc. Applicants should submit:
 
@@ -63,6 +71,8 @@ Applications should be formatted as a single-spaced Google doc. Applicants shoul
 
 Applications must be submitted in English. Research itself may be conducted in any language.
 
+## Review criteria
+
 Proposals will be evaluated based on:
 
 - Scientific rigor: The strength and appropriateness of the research design and analysis
@@ -80,7 +90,11 @@ Preference may be given to research involving ChatGPT, interdisciplinary teams, 
 
 Final grants may be subject to the grantee’s execution of a grant agreement, award letter, certification, acknowledgment, or other documentation setting forth applicable terms and conditions. Grantees must accept and comply with any such requirements as a condition of receiving grant funding.
 
+## How to apply
+
 Submissions are open today through October 6, 2026. A panel of internal experts and advisors will review applications on a rolling basis and notify selected proposals on or before November 13, 2026. Follow this [link(opens in a new window)](https://openai.smapply.org/prog/openais_ai_and_teen_development_research_grant_program) to apply.
+
+## FAQ
 
 **Q: What are the expected outputs?**
 

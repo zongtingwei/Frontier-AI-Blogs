@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Genie 4: A new generation of world simulation",
-  "last_attempt_at": "2026-11-16T11:13:56+00:00",
+  "last_attempt_at": "2026-12-17T03:22:01+00:00",
   "published_at": "2026-10-27",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-05",
@@ -41,13 +41,13 @@
   ],
   "language": "en",
   "content_hash": "3c8b073deffc38005cb95875d94cd51f460b36419b31b5a8fc131fa9c2669afc",
-  "word_count": 1843,
+  "word_count": 1886,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
-  "last_checked_at": "2026-11-16T11:13:58+00:00",
+  "last_checked_at": "2026-12-17T03:22:02+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"bBitkg\"",
   "http_last_modified": null,
   "tags": [
     "llm"

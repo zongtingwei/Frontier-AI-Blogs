@@ -2,18 +2,6 @@
 
 Source: https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-seed-2027-%E5%B1%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%BA%E6%89%8D%E6%A0%A1%E6%8B%9B%E5%90%AF%E5%8A%A8-%E5%90%AB%E5%AE%9E%E4%B9%A0
 
-# 字节跳动 Seed 2027 届大模型人才校招启动（含实习）
-
-字节跳动 Seed 2027 届大模型人才校招启动（含实习）
-
-日期
-
-2026-04-01
-
-分类
-
-招聘信息
-
 Seed 大模型人才校招 2027 届正式启动。
 
 我们始终相信，真正重要的技术进步来自对高难度问题的持续挑战。面对 AI 时代的巨大机遇，Seed 团队并不止步于模型迭代，而是选择进入技术深水区，推进下一代 AI 范式突破，不断探索智能的边界与上限。
@@ -22,7 +10,6 @@ Seed 大模型人才校招 2027 届正式启动。
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3gxwwmn5uvalr.jpeg)
 
-
 **我们寻找这样的你**
 
 - **应届生**（2026 年 9 月—2027 年 8 月毕业的本科、硕士及博士同学）
@@ -30,7 +17,6 @@ Seed 大模型人才校招 2027 届正式启动。
 - **实习生**（2027 年 9 月及以后毕业的高校在读同学）
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3gxwwmnffx9x5.png)
-
 
 技术研究方向
 
@@ -79,7 +65,6 @@ Seed 大模型人才校招 2027 届正式启动。
 加入我们，你也有机会做出业界领先的工作
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3gxwwmnectqw6.png)
-
 
 查看更多成果：[https://seed.bytedance.com/zh/models?view\_from=homepage\_tab](https://seed.bytedance.com/zh/models?view_from=homepage_tab)
 

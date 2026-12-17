@@ -18,11 +18,15 @@ We’ve worked closely with experts, advocacy groups including Common Sense Medi
 
 “These parental controls are a good starting point for parents in managing their teen’s ChatGPT use. Parental controls are just one piece of the puzzle when it comes to keeping teens safe online, though—they work best when combined with ongoing conversations about responsible AI use, clear family rules about technology, and active involvement in understanding what their teen is doing online.” —**Robbie Torney, Senior Director, AI Programs, Common Sense Media**
 
+## Getting started
+
 To set up parental controls, a parent or guardian sends an invite to their teen to connect accounts. After the teen accepts, the parent can manage the teen’s settings from their own account. Teens can also invite a parent to connect.
 
 Once linked, parents can customize their teen’s experience in ChatGPT in a simple control page in account settings. If a teen unlinks their account, their parent will be notified.
 
 ![App settings screen showing the left-hand menu with options including General, Notifications, Personalization, Connectors, Data controls, Security, Account, and Parental controls (selected). The main panel is titled ‘Parental controls’ with text: ‘Parents can link accounts with their teens to help manage settings and set limits that feel right for their family.’ A button below reads ‘+ Add family member.’](https://images.ctfassets.net/kftzwdyauwt9/6mkPJxnYzdNzJHbMjb41RP/5cea1e77fd55e8fa375c8ffd91c2f346/Blog_Static_Invite_screen_1080x1080.png?w=3840&q=90&fm=webp)
+
+## Stronger safeguards for linked teen accounts
 
 As part of parental controls, we’re rolling out enhanced safeguards for linked teen accounts. Once parents and teens connect their accounts, the teen account will automatically get additional content protections, including reduced graphic content, viral challenges, sexual, romantic or violent roleplay, and extreme beauty ideals, to help keep their experience age-appropriate.
 
@@ -31,6 +35,8 @@ These safeguards were guided by careful review of existing research to understan
 Parents will have the option to turn this setting off if they choose, but teen users cannot make changes.
 
 Guardrails help, but they’re not foolproof and can be bypassed if someone is intentionally trying to get around them. We will continue to thoughtfully iterate and improve over time. We recommend parents talk with their teens about healthy AI use and what that looks like for their family.
+
+## Customizing your teen’s experience
 
 We’re also giving parents additional features they can customize for their teens. From a simple control page, parents can:
 
@@ -44,6 +50,8 @@ These settings are optional and flexible so families can choose what works best 
 
 ![Parental controls detail screen for user Peter Foster (peter.@gmail.com ). Options shown with toggle switches include: Reduce sensitive content (on), Improve the model for everyone (on), Reference saved memories (on), Voice mode (on), Image generation (off), and Quiet hours (off). Each option has a short description and some include ‘Learn more’ links.](https://images.ctfassets.net/kftzwdyauwt9/1vQach0Gsf42AjY8pOn1IK/c4bcbf0ef8bcb2ee0a91e50d56723e8a/Blog_Static_Controls_screen_1080x1080.png?w=3840&q=90&fm=webp)
 
+## Notifications in parental controls
+
 We know some teens turn to ChatGPT during hard moments, so we’ve built a new notification system to help parents know if something may be seriously wrong.
 
 We’ve added protections that help ChatGPT recognize potential signs that a teen might be thinking about harming themselves. If our systems detect potential harm, a small team of specially trained people reviews the situation. If there are signs of acute distress, we will contact parents by email, text message and push alert on their phone, unless they have opted out.
@@ -56,9 +64,13 @@ Even in these rare situations, we take teen privacy seriously, and will only sha
 
 ![App settings screen with the left-hand menu showing options such as General, Notifications, Personalization, Connectors, Data controls, Security, Account, and Parental controls (selected). The main panel is titled ‘Parental controls’ with text: ‘Parents can link accounts with their teens to help manage settings and set limits that feel right for their family.’ Below is a ‘Family members’ list displaying: Vanessa Foster (blue icon with initials VF), Peter Foster (green icon with initials PF), and Amanda Foster (purple icon with initials AF). At the bottom is a button labeled ‘+ Add child.’](https://images.ctfassets.net/kftzwdyauwt9/oAPvRWkgq9eG7NZvXytJl/55f2ee012881a2ca724403a5e0cf6b2e/Blog_Static_Safety_Notifications_1080x1080.png?w=3840&q=90&fm=webp)
 
+## Resources for parents
+
 Families are finding more ways to bring ChatGPT into daily life, whether it’s tackling schoolwork with study mode, brainstorming weekend ideas, or just answering quick questions. For some, it’s also a first step into exploring AI together. So we want to give parents the information they need about ChatGPT and how to guide their teen toward safe and positive use.
 
 We’ve created a [new parent resource page(opens in a new window)](https://chatgpt.com/parent-resources) to bring everything together in one place. It explains how ChatGPT works, the parental controls available, and offers ideas for how teens can use it for learning, creativity, and everyday life. This is just a starting point and we expect to regularly update it with tips, guides, expert advice, and conversation starters so parents feel supported as their family’s use of AI grows.
+
+## Looking ahead
 
 Over the coming months, we’re building an [age prediction system](https://openai.com/index/building-towards-age-prediction/) that will help us predict whether a user is under 18 so that ChatGPT can automatically apply teen-appropriate settings. In instances where we’re unsure of a user’s age, we’ll take the safer route and apply teen settings proactively. In the meantime, parental controls will be the most effective way for parents to ensure their teens are opted into our age-appropriate teen experience.
 
