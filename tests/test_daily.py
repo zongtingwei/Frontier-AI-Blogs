@@ -441,3 +441,23 @@ def test_retry_same_commit_only_on_unchanged_remote(monkeypatch):
         assert daily.push_commit('work') == expected
         assert len(pushes) == attempts
         assert all(cmd[-1] == 'HEAD:refs/heads/main' for cmd in pushes)
+
+
+def test_recover_only_current_reviewed_pairs_from_interrupted_blog_pass(tmp_path, monkeypatch):
+    source = tmp_path / 'daily-sync/run-1'
+    source.mkdir(parents=True)
+    records = fixture_archive(source, monkeypatch)
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api([]))
+    enrich.complete(workers=2, allow_pending_reports=True)
+    target = tmp_path / 'daily-sync/run-2'
+    by_id = list(records.values())
+    for rec in by_id:
+        folder = target / rec['path']
+        folder.mkdir(parents=True)
+        shutil.copyfile(source / rec['path'] / 'original.md', folder / 'original.md')
+    (target / by_id[1]['path'] / 'original.md').write_text('Revised')
+    assert enrich.recover_reviewed(by_id, target) == 1
+    assert review.reviewed(by_id[0], target)
+    assert not (target / by_id[1]['path'] / 'summary.zh.md').exists()
+    assert not enrich.recover_reviewed([dict(by_id[0], content_hash='different')], target)

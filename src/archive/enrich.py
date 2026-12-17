@@ -4,6 +4,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 from pathlib import Path
 import threading
+import shutil
+import yaml
 
 import requests
 from archive.cli_json import post as model_post, ContentRestricted, report_overview
@@ -130,6 +132,39 @@ def parallel(rows, function, workers):
             yield future.result()
 
 
+def recover_reviewed(pending, root):
+    """A report retry can separate a new checkout from the previous blog attempt."""
+    runtime = root.parent
+    if runtime.name != 'daily-sync' or not root.name.startswith('run-'):
+        return 0
+    prior = sorted((p for p in runtime.glob('run-*') if p.name < root.name
+                    and not p.is_symlink() and (p / 'state/catalog.json').is_file()), reverse=True)[:4]
+    restored = 0
+    for rec in pending:
+        rel = Path(rec['path'])
+        if rel.is_absolute() or '..' in rel.parts or not rel.parts or rel.parts[0] != 'articles':
+            continue
+        dest = root / rel
+        for old in prior:
+            try:
+                source = old / rel
+                header, item = zh.read_summary(source / 'summary.zh.md')
+                audit = header.get('source_review') or {}
+                if (audit.get('verdict') != 'pass' or audit.get('source_content_hash') != rec['content_hash']
+                        or not review.reviewed(rec, old)):
+                    continue
+                original = (dest / 'original.md').read_text()
+                if (source / 'original.md').read_text() != original or zh.validate_summary(item, rec, original):
+                    continue
+            except (OSError, ValueError, KeyError, TypeError, AttributeError, yaml.YAMLError):
+                continue
+            for name in ('summary.zh.md', 'summary.en.md'):
+                shutil.copyfile(source / name, dest / name)
+            restored += 1
+            break
+    return restored
+
+
 def complete(docx=None, workers=6, allow_pending_reports=False, allow_pending_report_candidates=False):
     from archive.translations import complete as deduplicate_translations
     deduplicate_translations(docx, workers, root=ROOT)
@@ -140,7 +175,12 @@ def complete(docx=None, workers=6, allow_pending_reports=False, allow_pending_re
     queue = read_json(queue_path, {})
     # Large historical imports use paired generation and an independent full-source
     # bilingual audit. The regular resumable passes below repair any remaining gaps.
-    backlog = [r for r in zh.eligible(records) if r.get('kind') != 'model_report' and (
+    pending = zh.eligible(records)
+    restored = recover_reviewed(pending, ROOT)
+    if restored:
+        print(json.dumps(dict(stage='recover_reviewed', restored=restored)), flush=True)
+        pending = [r for r in pending if not summary_current(r)]
+    backlog = [r for r in pending if r.get('kind') != 'model_report' and (
         r['publisher'] in ('google','qwen','tencent','bytedance') or
         r.get('url', '').startswith('https://claude.com/changelog/'))]
     if len(backlog) >= 16:
