@@ -34,13 +34,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the preview release delivers significant improvements in agentic coding (e.g., SkillsBench +9.9, SciCode +6.3, NL2Repo +5.0, Terminal-Bench 2.0 +3.8)"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:05+00:00",
   "content_updated_at": "2026-11-16T08:39:05+00:00",
   "path": "articles/qwen/2026/068eb427302c0a7c73a9",
   "aliases": [],
   "source_identity": "qwen:qwen3.6-max-preview",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "dbb9a97c8545df8df3b893b8fd226261777771966f6f51ffbfa19739fa93e162"
 }

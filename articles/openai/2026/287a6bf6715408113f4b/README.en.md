@@ -4,14 +4,14 @@
 
 Published: 2026-03-05
 
-OpenAI released open-source CoT-Control, using over 13,000 tasks to test whether models can alter their chain-of-thought format as instructed, such as avoiding keywords or using only lowercase letters. Evaluating 13 reasoning models, the authors found control success rates of 0.1% to 15.4% for the frontier models tested, with longer reasoning and more post-training generally associated with lower controllability. They conclude that actively rewriting chains of thought to evade monitoring was not yet a major risk at the time, and recommend continued tracking of this capability.
+OpenAI introduces CoT-Control, an open-source evaluation suite that generates over 13,000 tasks from benchmarks including GPQA, MMLU-Pro, HLE, BFCL, and SWE-Bench Verified, each giving the model an instruction about its chain of thought itself (e.g., use only lowercase letters, avoid specific keywords) and measures compliance rates. Testing 13 reasoning models found that frontier models have very low CoT controllability, between 0.1% and 15.4%; controllability rises slightly with model scale but declines with longer reasoning time and more post-training (RL training on OLMo-3-7B-RL-Zero-Math dropped the score more than tenfold). The authors argue this shows current models struggle to actively obfuscate their reasoning to evade monitoring, so chain-of-thought monitoring remains a reliable safety layer.
 
 ## Practical use
 
-Provides a reusable proxy evaluation for chain-of-thought monitoring research, useful for tracking whether models become better at hiding or adjusting how their reasoning is expressed.
+CoT-Control can be used as an open-source metric of chain-of-thought controllability in reasoning models, serving as an early warning indicator as model capabilities improve; OpenAI will report this metric alongside CoT monitorability in system cards starting with GPT-5.4 Thinking.
 
 ## Evidence and limitations
 
-Following chain-of-thought formatting instructions is only a proxy for evasion capability; the study did not directly test models that naturally pursue misaligned goals. Low controllability alone does not guarantee monitorability, nor that future models will retain this trait.
+The evaluation uses instruction-following over the CoT as a proxy and does not directly test whether models naturally pursuing misaligned goals can evade monitoring; it covers only limited types of controllability and may over- or underestimate. Low controllability alone does not guarantee high monitorability—other mechanisms (e.g., direct optimization pressure on the CoT) could still degrade monitoring—and results reflect the models at testing time, requiring ongoing evaluation.
 
 [Source](https://openai.com/index/reasoning-models-chain-of-thought-controllability)

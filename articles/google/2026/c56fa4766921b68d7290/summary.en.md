@@ -1,29 +1,29 @@
 ---
 article_id: c56fa4766921b68d7290
-source_content_hash: 9b7cb04c2ae9a3b527663e7028eb935ccee2880659c2e84cbc0fb36279b86858
-source_summary_hash: dc2244922ae26c185d1ec4b20e5a360eb6f5b86ef66e6ce1f33a270c7641bec4
-generated_at: '2026-11-16T08:44:50+00:00'
+source_content_hash: aa62cb4f0a75346890cf77189b6c433e6d75d83f6cad6358df4237d65aee4b3c
+source_summary_hash: 17414b38c142a1ab21a0b3179c988815c29bd7f1d06082ab9f1c91079905eef4
+generated_at: '2026-12-16T12:53:47+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: CSE integrates directly with the Google Workspace Rules Engine
+model: k3.1-pro-highspeed
+source_anchor: Encryption is enforced “in place”, preserving the file’s original URL.
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:36+00:00'
-  input_hash: b38074b172f90aeb7806c5328bf1dccd03bf1ad3eb3654b67194b775af9f95cf
+  checked_at: '2026-12-16T12:53:47+00:00'
+  input_hash: d71bb3bba39602ceabba9df9a2a4331dc66cf62049fd1bcf71d8f8244ec5303d
 ---
 
-# Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files
+# Google Workspace Beta Automatically Applies Client-Side Encryption by Policy
 
-On November 5, 2026, Google Workspace announced the beta of Policy-Based Enforcement, which lets admins use rules integrated with the Workspace Rules Engine to automatically apply client-side encryption in place to qualifying sensitive files in My Drive and shared drives. Original file URLs are preserved, and coverage includes Docs, Sheets, Slides, Office files, PDFs, and images. Users opening encrypted files receive a notice, and admins can monitor activity in the security investigation tool and receive KACLS anomaly alerts.
+The blog introduced a Policy-Based Enforcement beta that let administrators automatically apply client-side encryption to sensitive files matching rules in the Workspace Rules Engine, replacing manual encrypted copies and deletion of unencrypted originals. Encryption occurred in place and preserved the original URL, covering supported Google, Microsoft Office, PDF, image, and other files in My Drive and shared drives. Users received notifications, while administrators could audit outcomes in SIT and receive KACLS issue alerts.
 
 ## Practical use
 
-Helps enterprise admins with Assured Controls add-on licenses automatically encrypt sensitive files at scale, reducing the burden of manual encryption by users and supporting compliance with ITAR, EAR, HIPAA, and similar requirements.
+Security teams could integrate encryption into existing data-governance rules, protect sensitive files centrally, and monitor enforcement outcomes as a control for rigorous compliance requirements.
 
 ## Evidence and limitations
 
-The feature is in beta, requires an application and allowlist approval, and is off by default. It is limited to Enterprise Plus customers with the Assured Controls or Assured Controls Plus add-on, and end users have no standalone setting.
+Access required beta allowlist enrollment and Assured Controls or Assured Controls Plus with Enterprise Plus. The feature was off by default and required application and configuration. Supporting ITAR, EAR, or HIPAA requirements does not guarantee compliance.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html)

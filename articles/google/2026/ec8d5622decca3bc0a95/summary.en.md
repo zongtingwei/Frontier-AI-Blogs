@@ -1,29 +1,30 @@
 ---
 article_id: ec8d5622decca3bc0a95
-source_content_hash: 68656a4e92c1d28566c486934df39cfb219212a509b25a5c987e693734765250
-source_summary_hash: 8c81dc8f9e7c14c8841e39f5dd86739eb0b25d548c65bf3a185ad81fa06b0041
-generated_at: '2026-11-16T08:44:57+00:00'
+source_content_hash: c8385b61dcc959609e24d96bd0839f82bdffe56aa0c36c1949e7858cefb303b0
+source_summary_hash: 517125333d54b62b3faddeb6238a4aa67c0511b2192f5582b45e316ae896273a
+generated_at: '2026-12-16T12:53:49+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: type @Gemini Notebook in a Gemini chat to quickly create new notebooks
+model: k3.1-pro-highspeed
+source_anchor: This new integration allows you to manage and query notebooks directly
+  within your chats
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:39+00:00'
-  input_hash: b8f8bf3b913ad2a74d7bb629e2abb223cb50ca2c86289d04da8c098a5c211584
+  checked_at: '2026-12-16T12:53:49+00:00'
+  input_hash: 64593c53626318329059a784ae8055f5a3479d73f9ba819d0b048e7a3f3e3382
 ---
 
-# Take actions on your notebooks from Gemini Notebook directly in the Gemini app
+# Manage Gemini Notebook directly from Gemini chats
 
-Gemini Notebook is now integrated into the Gemini app as a Connected App. Users can type @Gemini Notebook in a chat to create, edit, and delete notebooks, manage sources, or ask questions based on notebook content using natural language, and Gemini can automatically detect relevant prompts and invoke the app. The feature is available to Rapid Release and Scheduled Release domains for all Google Workspace customers, Workspace Individual subscribers, and personal Google accounts.
+Gemini Notebook became available as a Connected App in the Gemini app. Users could invoke it with @Gemini Notebook, or let Gemini automatically detect relevant prompts, to manage and query notebooks in natural language. Supported actions included creating, editing, or deleting notebooks; adding, updating, or deleting sources; saving notes; listing notebooks and sources; and answering questions using notebook context.
 
 ## Practical use
 
-Helps Workspace users manage notebooks directly within Gemini chats, and informs admins of default settings: the app is on by default in most regions but off in the EEA, controllable under Settings > Connected Apps.
+Users could add chat material to course or research notebooks and organize sources, retrieve information, and ask contextual questions without leaving the conversation.
 
 ## Evidence and limitations
 
-This is an official feature announcement; exact operational details and support scope should be confirmed in the Help Center, and feature availability and default states may change with updates.
+Admin access required both Gemini and Gemini Notebook to be enabled for the relevant group or organizational unit. The feature was on by default globally except in the European Economic Area, where it was off by default, and could be managed under Settings > Connected Apps. Availability covered Workspace, Workspace Individual, and personal account users.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html)

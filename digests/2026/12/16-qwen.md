@@ -14,7 +14,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation](https://qwen.ai/blog?id=qwen-image-2.1) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) |
+| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1统一图像生成与编辑](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) |
 
 </details>
 

@@ -1,17 +1,17 @@
-# Funding grants for new research into AI and teen development
+# OpenAI Announces $5 Million in Funding Grants for New Research into AI and Teen Development
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-08
 
-The article announces OpenAI committing a total of $5 million to fund independent research on how generative AI affects the lives and development of 13- to 17-year-olds, with up to $1 million per project and a particular focus on social and emotional development. Projects may span multiple disciplines and research methods, and the program encourages comparing usage patterns, ages, and sociocultural backgrounds and evaluating safeguards and product design. Applications involving minors must explain ethics review, informed consent, privacy protection, and risk response; the application deadline at the time was October 6, 2026.
+OpenAI is committing $5 million to fund independent research on how generative AI affects the lives and development of 13–17 year olds, with individual grants up to $1 million and indirect costs capped at 10% per project. Priority areas include emotional and social development, differences in usage across populations and contexts, and mitigations and age-appropriate design. Applications involving minors must describe ethics review, informed consent, privacy protection, and handling of harm disclosures.
 
 ## Practical use
 
-Provides topic directions, application materials, review criteria, and ethics requirements for research on teens and AI, useful as a reference for designing study plans and assessing fit with the funding.
+Researchers can learn the application requirements (project abstract, research plan of up to three pages, budget, ethics and safeguard statements), review criteria (scientific rigor, actionability, independence), and timeline: submissions due October 6, 2026, notifications by November 13, 2026, a discussable working draft within 12 months of funding, and progress updates in Q1 2027.
 
 ## Evidence and limitations
 
-This is a funding program, not research findings, and cannot be used to judge whether AI benefits or harms teens. Public publication is encouraged but not a funding condition, and the eligibility, timeline, and funding rules apply only to this round.
+The program is funded and administered by OpenAI Group PBC; review is rolling, unsuccessful applicants receive no individual status updates. Review favors research involving ChatGPT, interdisciplinary teams, and underrepresented populations, and does not currently prioritize for-profit institutions; applications must be in English (though research may be conducted in any language), and grantees must sign a funding agreement before receiving funds.
 
 [Source](https://openai.com/index/teen-development-research-grants)

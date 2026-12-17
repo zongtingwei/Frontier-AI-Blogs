@@ -1,30 +1,29 @@
 ---
 article_id: 6aa8935159471a507c5c
-source_content_hash: fc2e01e337ac732c6cccf4dcc1619f72c96a32bd5d67018c111778e7c19d2ecf
-source_summary_hash: 95b258b76f834917bda353e959fd6d3d05c949334a96680a1616349cf3b50b72
-generated_at: '2026-11-16T08:44:50+00:00'
+source_content_hash: 821aa3945f7c487708f9dc3e86f70e63debf9460a366f3c91048155afc3ec47c
+source_summary_hash: 87218a2e0dcb85a9423ff08996f3f928aaed3f5f33b1c67091d80fbbb1f27f16
+generated_at: '2026-12-16T12:53:56+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Omni 1.2 provides longer duration videos up to 15 seconds and improved
-  quality
+model: k3.1-pro-highspeed
+source_anchor: Omni 1.2 provides longer duration videos up to 15 seconds
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:36+00:00'
-  input_hash: ca71c981b97e3b24ef4a535b2a4d6315b1a74534bec80b2032c76bf7382a1b46
+  checked_at: '2026-12-16T12:53:56+00:00'
+  input_hash: e1028f94487c5c3aedcbc6caba53e41822799eb939828c474cd85a82ac038bcf
 ---
 
-# Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality
+# Google Vids Adds Gemini Omni 1.2 Flash and 15-Second Videos
 
-According to an official blog post, Gemini Omni 1.2 Flash launched in Google Vids on November 5, 2026. The new version supports generating video clips of 3 to 15 seconds via a slider, keeps characters or product images more consistent when referencing them, and produces voice output with a wider dynamic range and greater realism. There are no admin controls for the feature, and users with the AI Expanded Access add-on license get higher usage limits.
+The blog introduces Gemini Omni 1.2 Flash in Google Vids, with a slider for setting generated video duration from 3 to 15 seconds to adjust pacing. Google reports improved consistency of characters or products across reference-based generations, along with greater speaker variety and dynamic range for more realistic voices.
 
 ## Practical use
 
-Helps Google Workspace admins and users understand the feature changes in Vids' Omni 1.2, the release timing, and availability across editions, so they can plan video creation workflows and confirm subscription eligibility.
+Users can create more flexibly paced clips in Vids, maintain character or product appearance across generations, and exercise greater control over narrated presentations and creative videos.
 
 ## Evidence and limitations
 
-The information comes from official product release notes from November 2026 and only describes features and editions available at that time; specific usage limits and feature availability should be confirmed with the official Help Center.
+The quality and realism improvements are official product claims without independent comparative evaluations. Full rollout began on November 5, 2026, with visibility taking one to three days. Availability depended on account and edition, there was no admin control, and AI Expanded Access add-on licenses only provided higher usage limits.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html)

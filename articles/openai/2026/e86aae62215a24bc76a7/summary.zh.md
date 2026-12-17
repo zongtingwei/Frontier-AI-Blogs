@@ -1,27 +1,28 @@
 ---
 article_id: e86aae62215a24bc76a7
-source_content_hash: 7480587ed577233a8ebdc81b2181500b8d7e371d8b7f5a9b237c987b4da6464f
-generated_at: '2026-12-16T03:45:15+00:00'
+source_content_hash: ef3bbfa2a9d0a5326858f4f18e2f08bedc7c47c5bc623e635a97db3b4f7a6ce4
+generated_at: '2026-12-17T05:38:41+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 7480587ed577233a8ebd
+batch_id: ef3bbfa2a9d0a5326858
 source_anchor: GPT‑6 Cyber achieved code execution in every trial under conditions
+  where a conventional exploit consistently failed
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:45:15+00:00'
-  source_content_hash: 7480587ed577233a8ebdc81b2181500b8d7e371d8b7f5a9b237c987b4da6464f
+  checked_at: '2026-12-17T05:38:41+00:00'
+  source_content_hash: ef3bbfa2a9d0a5326858f4f18e2f08bedc7c47c5bc623e635a97db3b4f7a6ce4
   reading_scope: full_text
 ---
 
-# 动态怪机编程：GPT‑6 Cyber 在运行时自适应利用 NGINX HTTP/2 漏洞
+# 动态怪机编程：AI 模型在漏洞利用运行时自适应定制载荷
 
-博客介绍 OpenAI 提出的利用技术“动态怪机编程”（dynamic weird machine programming）：模型在漏洞利用运行过程中读取目标实时堆内存状态，结合 NGINX 源码推理并动态选择利用路径，而非依赖预先写死的脚本。在 Rocky Linux 高负载测试服务器上，针对 Ikotas Labs 发现的 NGINX HTTP/2 漏洞（CVE-2026-123007），硬编码利用在每次测试中均停止，而使用 GPT‑6 Cyber 的代理式利用在相同条件下每次都达成代码执行，且无需预知操作系统，还可在运行时判断 AVX-512 支持并实现信息泄露与远程代码执行。
+博客介绍 OpenAI 提出的“动态怪机编程”利用技术：模型在漏洞利用运行时读取目标实时状态（如堆内存内容）并动态选择下一步动作，而不是依赖预设脚本。在对 Ikotas Labs 发现的 NGINX HTTP/2 堆溢出漏洞（CVE-2026-123007）的测试中，硬编码利用在高负载 Rocky Linux 测试服务器上每次都中止，而由 GPT-6 Cyber 驱动的代理式利用在同样条件下每次均实现代码执行，且无需预先知道操作系统，还能在运行时判断 AVX-512 支持并验证信息泄露与远程代码执行两种影响。博客建议防御者将 AI 辅助测试纳入漏洞分级，并在证据支持时上调 CVSS 优先级。
 
-**阅读价值：**帮助安全团队重新评估漏洞的可利用性：在高风险漏洞的分流中引入 AI 辅助利用测试，记录成功率、副作用、目标覆盖范围和所需人工投入，据此修正 CVSS 评分和修复优先级；运营者应升级至 F5 发布的 NGINX 1.31.9 或 1.30.7 修复版本。
+**阅读价值：**帮助安全团队理解模型在运行时参与利用会改变漏洞可利用性评估：可用“影响≈利用可靠性×暴露系统数量×重要性”的框架，在真实测试环境中用模型实测漏洞可靠性、副作用、开发成本和适用目标，据此优先安排修复；对运维者的直接行动是升级到 F5 已发布的 NGINX Open Source 1.31.9 或 1.30.7 修复版本。
 
-**证据与限制：**结果基于 OpenAI 自建测试环境中的单例漏洞（NGINX HTTP/2 堆漏洞），攻击成功率是官方自报，不代表对其他漏洞或真实生产环境同样有效；博客称该技术影响漏洞可利用性评估，但未提供跨漏洞的系统验证数据；CVE 编号与修复版本信息以 F5 官方发布为准。
+**证据与限制：**结果基于 OpenAI 在 Rocky Linux 测试服务器上对单一 NGINX HTTP/2 漏洞的自报测试，未涵盖其他漏洞、软件或真实生产环境；成功率数字来自其自身实验条件，不代表对所有目标的通用表现；官方称相关防御指引、开源技能或测试工具仍在评估与规划中，尚未发布。
 
 [原文](https://openai.com/index/dynamic-weird-machine-programming)

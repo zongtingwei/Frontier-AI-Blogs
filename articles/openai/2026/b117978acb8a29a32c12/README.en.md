@@ -4,14 +4,14 @@
 
 Published: 2026-02-13
 
-OpenAI introduced two protections against prompt injection attacks in ChatGPT. An optional Lockdown Mode deterministically disables or restricts externally connected features—web browsing, image support, Deep Research, Agent Mode, file downloads—to reduce data exfiltration risk, with browsing limited to cached content. A unified 'Elevated Risk' label for ChatGPT, ChatGPT Atlas, and Codex flags features that may carry additional risk. The mode initially rolled out to Enterprise, Edu, Healthcare, and Teachers plans; a June 4, 2026 update extended it to individual accounts and self-serve Business accounts.
+OpenAI announced two prompt-injection protections for ChatGPT: an optional Lockdown Mode security setting and Elevated Risk labels in ChatGPT, ChatGPT Atlas, and Codex. When enabled, Lockdown Mode restricts or disables features such as web access, image responses, Deep Research, Agent Mode, Canvas web browsing, live connectors, and file downloads, and web browsing is limited to cached content to reduce data-exfiltration risk; enterprise admins can enable it per role in Workspace Settings while keeping app-level fine-grained controls. A June 2026 update notes the mode has rolled out to personal accounts and self-serve ChatGPT Business accounts.
 
 ## Practical use
 
-Helps evaluate whether to enable Lockdown Mode in high-security scenarios, understand which features are restricted or disabled, and how admins can enable it per workspace via role settings; the Elevated Risk label also informs developers configuring features like Codex web access.
+Helps security-conscious users and admins understand the specific feature trade-offs of Lockdown Mode and how to enable it (individuals via Settings > Security; enterprise admins by creating new roles in Workspace Settings), plus how Elevated Risk labels flag risks of web-connected features, supporting configuration decisions between security and functionality.
 
 ## Evidence and limitations
 
-This is an official OpenAI product announcement, so protection effectiveness is vendor-reported with no quantitative evaluations or attack-test data; feature availability and settings paths may change over time, so official docs should be consulted.
+The content is an official OpenAI product description of its own security measures, with no third-party security validation or attack success-rate data. Lockdown Mode sacrifices some functionality and is not necessary for most ordinary users; applicability is limited to the account versions and feature list stated in the article.
 
 [Source](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt)

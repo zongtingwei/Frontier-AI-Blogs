@@ -4,14 +4,14 @@
 
 Published: 2026-01-07
 
-The article introduces ChatGPT Health, a separate health space where users can, after granting permission, connect medical records and health apps to explain lab results, organize health trends, and prepare questions for doctor visits. Health conversations, files, and memories are stored separately from normal chats and are not used to train base models; normal-chat context can assist health conversations, but health information does not flow back into normal chats. The text records the early phased rollout, with an added note about a later launch to adult users in the US.
+OpenAI introduced ChatGPT Health, a dedicated health space within ChatGPT where users can securely connect medical records and apps such as Apple Health, Function, and MyFitnessPal to interpret lab results, prepare for appointments, and get diet and exercise guidance. The company reports that over 230 million people worldwide ask health-related questions on ChatGPT each week. The feature was developed with more than 260 doctors from 60 countries and is evaluated using the physician-written HealthBench standard.
 
 ## Practical use
 
-Helps readers understand use cases for organizing personal health information and preparing for appointments, as well as data-control mechanisms such as authorized connections, separate memory, and revoking access.
+Readers can learn the feature's scope, connectable data sources, and usage, such as asking about cholesterol trends or summarizing recent bloodwork before an appointment, plus privacy design choices (Health conversations are not used to train base models and apps can be disconnected anytime).
 
 ## Evidence and limitations
 
-The product is explicitly not intended for diagnosis or treatment and cannot replace healthcare providers; physician feedback and HealthBench are development and evaluation inputs, no clinical efficacy is reported, and availability is limited by timing, region, and platform.
+The feature is positioned as support, not a replacement for medical care, and is explicitly not for diagnosis or treatment. Medical record integration and some apps are US-only, Apple Health requires iOS, early access is limited to Free, Go, Plus, and Pro users outside the EEA, Switzerland, and the UK via a waitlist, and availability details may change per official updates.
 
 [Source](https://openai.com/index/introducing-chatgpt-health)

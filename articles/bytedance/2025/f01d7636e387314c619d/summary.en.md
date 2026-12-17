@@ -1,30 +1,29 @@
 ---
 article_id: f01d7636e387314c619d
-source_content_hash: e99c7e234c0975f800cadc4dd294438686bd78abf45b298695de79a41b4fdb46
-source_summary_hash: 1e0de830e14b1bbf75dc1ab93cda17d7efe4b180593ea8a33de758b3c172c84d
-generated_at: '2026-11-16T08:45:45+00:00'
+source_content_hash: ad3c22f5dddf702d7025541ca6f7e19dbc5c1a4b82e33999466686792b8f8d53
+source_summary_hash: cddb446aeb0746110dc4199f597277f9c88320c6f0ae601783470d06129ffe72
+generated_at: '2026-12-16T12:53:27+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
+model: k3.1-pro-highspeed
 source_anchor: BAGEL is a Unified Multimodal Model for both understanding and generation
-  with 7B activated parameters
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:56+00:00'
-  input_hash: 9a41112e4c025e56b1bfc55ec834f26394b9177efac25082328af541df9b0943
+  checked_at: '2026-12-16T12:53:27+00:00'
+  input_hash: 2dfb095acffeb53bd37c3e2d2be9afce46dc56a1ef899c923257b8d551de9338
 ---
 
-# Seed Research | BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!
+# BAGEL: An Open-Source Unified Model for Multimodal Understanding and Generation
 
-ByteDance's Seed team open-sourced BAGEL, a unified multimodal understanding and generation model using a Mixture-of-Transformer-Experts (MoT) architecture with 7B activated parameters (14B total), pretrained on interleaved text, image, and video data. The team reports it outperforms previous open-source unified models on MMBench, MMMU, GenEval (88%), GEdit-Bench, and IntelligentBench (44.9); with chain-of-thought, WISE improves by 0.18 to 0.70 and IntelligentBench rises to 55.3. They also describe a three-phase emergence pattern: basic generation around 1.5T tokens, basic editing at 2.5T-3.5T tokens, and after 3.5T tokens complex abilities like free-form editing, future frame prediction, 3D manipulation, and world navigation.
+The blog introduces BAGEL, open-sourced by the Seed team. It has 14B total parameters and 7B activated parameters, uses a Mixture-of-Transformer-Experts architecture, and is pretrained on interleaved text, image, video, and web data to unify understanding, generation, editing, style transfer, and navigation. The team summarizes capability emergence in three stages: basic generation at approximately 1.5T tokens, conventional editing at 2.5T–3.5T tokens, and concentrated emergence of complex control and reasoning after 3.5T tokens. Its official results include an overall GenEval score of 88%, while adding Chain of Thought raised its IntelligentBench score from 44.9 to 55.3. At publication, the team stated that the weights, code, and demonstration platform had been released.
 
 ## Practical use
 
-Model weights, code, and a demo platform are open-sourced, enabling research into unified multimodal architectures, interleaved-data pretraining, emergence patterns, and reproduction of understanding, generation, editing, and style transfer; the three-phase emergence analysis offers reference for sizing multimodal training data.
+The article is useful for studying Mixture-of-Transformer-Experts architectures, scaling interleaved data, and the effect of Chain of Thought on reasoning-intensive generation and editing, and it offers a reference for stage-based capability observation and benchmark selection.
 
 ## Evidence and limitations
 
-Benchmark scores and the emergence-phase conclusions come from the team's own evaluations, and the claim of ranking just behind GPT-4o on WISE is based on selected benchmarks without independent third-party verification; emergence abilities rest on team demonstrations and a self-created benchmark (IntelligentBench).
+Both the benchmark scores and the proposed emergence stages come from the team's experiments. Evaluation strategies for complex intelligent editing remained immature, and some conclusions relied on a new team-designed benchmark. The comparisons cover only the models and settings listed in the article and do not establish comprehensive superiority or a general causal relationship between data scaling and capability gains.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model)

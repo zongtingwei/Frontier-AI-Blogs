@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**321 份报告** · PDF、原文与中英文摘要
+**323 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -35,8 +35,8 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/original.md) | 其他 | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
-| 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/original.md) | 其他 | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live Duplex 1 模型卡](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/README.md) | 大模型 | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live 1 模型卡：实时语音与交互音频能力说明](../../../articles/google/2026/37db39016347584da83a/README.md) | 大模型 | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 模型卡：多模态图像生成与编辑模型报告](../../../articles/google/2026/ab95a9724d1ed40d9332/README.md) | 大模型 | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio（Live 与 Live Translate）模型卡中文摘要](../../../articles/google/2026/b8d0060e95154b54be1a/README.md) | 大模型 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
@@ -134,11 +134,12 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 31 份报告</summary>
+<summary><strong>2026</strong> · 32 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-16 | [WeatherNext 3 技术报告：利用原始观测数据提升全球天气预报的分辨率与性能](../../../articles/google/2026/52447a2c498a8f79bc11/README.md) | 其他 | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/7479547d24ff3f804165eaa1411c4540309da69698b445b1dc452090c59fb4c3.pdf?raw=1) |
+| 2026-12-16 | [LiveAV-Bench 技术报告：实时音视频全双工助手评测基准](../../../articles/google/2026/4b83f523298cff150687/README.md) | 大模型 | [PDF](../../../articles/google/2026/4b83f523298cff150687/files/eb695496f3e6446b6c8638ad5c755dbba97206386c54d9bfcb93dc201890de95.pdf?raw=1) |
 | 2026-12-14 | [打破stellarator对称性的解析三维MHD平衡解技术报告](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/README.md) | 其他 | [PDF](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf?raw=1) |
 | 2026-12-01 | [Gemini科学数据集自动整理技术报告：dataset-curator技能与跨学科基准评测](../../../articles/google/2026/e9a4516e037d30eae17e/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
 | 2026-12-01 | [CellGemma技术报告：用自回归语言模型预测细胞对多样扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
@@ -412,7 +413,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 68 份报告</summary>
+<summary><strong>未标注日期</strong> · 69 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -478,6 +479,7 @@
 | 未标注日期 | [The Kanerva Machine：生成式分布式记忆模型技术报告](../../../articles/google/undated/21e8906f4df615413737/README.md) | 大模型 | [PDF](../../../articles/google/undated/21e8906f4df615413737/files/d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a.pdf?raw=1) |
 | 未标注日期 | [NoisyNet：用可学习参数噪声驱动深度强化学习探索](../../../articles/google/undated/1f48b9e472f1b3e0563e/README.md) | 其他 | [PDF](../../../articles/google/undated/1f48b9e472f1b3e0563e/files/583638121c46ec864d94be8373175aadf429c402508efcccbb762afd27ac76dd.pdf?raw=1) |
 | 未标注日期 | [面向低资源地区的胎儿超声AI系统技术报告：盲扫估测孕龄与胎位异常](../../../articles/google/undated/1c6027a5b0a8c4406080/README.md) | 生命科学 | [PDF](../../../articles/google/undated/1c6027a5b0a8c4406080/files/d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99.pdf?raw=1) |
+| 未标注日期 | [地理空间基础模型嵌入预测马拉维卫生机构项目指标的评估报告](../../../articles/google/undated/10834dbb8da00ef2aabc/README.md) | 生命科学 | [PDF](../../../articles/google/undated/10834dbb8da00ef2aabc/files/ff29f35f2e6339aa8e3403c52c579cd2c5e723e4d3c18d73cef2aee9736cec06.pdf?raw=1) |
 | 未标注日期 | [SC2LE：DeepMind 与 Blizzard 将《星际争霸II》开放为深度强化学习研究环境的技术报告](../../../articles/google/undated/0e6ab39b984011e021fd/README.md) | 其他 | [PDF](../../../articles/google/undated/0e6ab39b984011e021fd/files/59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9.pdf?raw=1) |
 | 未标注日期 | [AlphaGenome Atlas：全基因组硅饱和突变预测非编码变异影响的技术报告](../../../articles/google/undated/0a83405dcbd0313f2567/README.md) | 生命科学 | [PDF](../../../articles/google/undated/0a83405dcbd0313f2567/files/07011853872613cb7bd3ce8ca62cd2621ad50b0a16e6f5dec3e480b3d190af2c.pdf?raw=1) |
 | 未标注日期 | [基于人类偏好的深度强化学习技术报告](../../../articles/google/undated/06487c88cb70eb4ab099/README.md) | 大模型 | [PDF](../../../articles/google/undated/06487c88cb70eb4ab099/files/4c2b5a0ff6f9cd6696d3e9c8263efbbe701123d4fa09f22bf28d6ef861b73a2a.pdf?raw=1) |

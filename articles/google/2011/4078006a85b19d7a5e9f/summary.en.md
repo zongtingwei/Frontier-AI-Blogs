@@ -1,29 +1,30 @@
 ---
 article_id: 4078006a85b19d7a5e9f
 source_content_hash: e7368ae8c50ec5c23de69f98ef889e32e11446379e417e7f66350763a50e41f7
-source_summary_hash: e5d37c1dce752ce946cc622980d4b92b659cbf10f26cd940fcffa26476bb0c42
-generated_at: '2026-11-16T12:46:06+00:00'
+source_summary_hash: f9a11bcdf8bd5aba35869038c815f5f3979aeb9ead710e8496614aab0e49c3e7
+generated_at: '2026-12-17T05:36:35+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Counting unique values for Pivot Tables
+model: k3.1-pro-highspeed
+source_anchor: The following features are intended for release to these domains on
+  July 19
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:46:08+00:00'
-  input_hash: 254731f86697daf8bfa8d7287ab793f0d5332cc827f6ba64edd0c87c2747212b
+  checked_at: '2026-12-17T05:36:36+00:00'
+  input_hash: b1fbd5dbd3c299ff3cbd151c9570365f977de8238dbea29d0d1f653cc30d1fdf
 ---
 
-# Scheduled Release Track Features Preview 7/13/11
+# Scheduled Release feature plans for July 2011
 
-The post previews features intended for release to Scheduled Release track domains on July 19, 2011: Gmail's People widget and phishing protection, a new Calendar interface option and improved event printing, and counting unique values for Pivot Tables in Google Spreadsheets.
+The blog listed features intended for release to the relevant domains on July 19: Gmail's People widget and phishing protection, a new Google Calendar interface option and improved event printing, and unique-value counting for Pivot Tables in Google Spreadsheets. The scope included Google Apps, Google Apps for Business, Government, and Education, but only Scheduled Release domains with the “Enable scheduled releases” checkbox selected in the administrator control panel.
 
 ## Practical use
 
-Useful for reviewing the scheduled release plan at the time, including the preview of unique value counting for Pivot Tables.
+This entry helps verify the product ownership and planned timing of these historical features, allowing admins to identify relevant mail, calendar, and spreadsheet changes and check whether their domain's release track was included.
 
 ## Evidence and limitations
 
-This is a release preview; features were not yet live at the time, and the post covers only the Scheduled release track.
+The original describes an intended release schedule and does not confirm that every feature launched on time. It provides no detailed instructions, protection results, or usage outcomes, and it excludes domains without scheduled releases enabled.
 
 [Source](https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update.html)

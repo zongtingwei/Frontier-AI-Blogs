@@ -51,13 +51,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a model capable of decomposing an image into multiple RGBA layers. This layered representation unlocks inherent editability"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/324598de202cc4f25d51",
   "aliases": [],
   "source_identity": "qwen:qwen-image-layered",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "ee5f000701e0f2f9372d78e3325496bf4b53433ec4c579c617825c2452f7d2e0"
 }

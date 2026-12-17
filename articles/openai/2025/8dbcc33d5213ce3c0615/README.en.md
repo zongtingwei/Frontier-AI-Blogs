@@ -4,14 +4,14 @@
 
 Published: 2025-11-19
 
-The article describes three types of OpenAI external evaluations: independent capability and risk testing, methodology review, and domain experts directly trying models and providing structured judgments. Using GPT-5 and gpt-oss as examples, it explains how early models, partially low-safeguard versions, and controlled inference access were provided, with external feedback feeding into evaluation methods and deployment decisions. It also discloses confidentiality, publication-review, and funding principles, stating payment is never contingent on assessment results.
+The OpenAI blog describes three forms of external safety evaluation for frontier models used since the GPT-4 release: independent assessments (e.g., METR time horizon, SecureBio VCT), methodology review (e.g., third-party review of worst-case capability estimates from adversarial fine-tuning of gpt-oss), and direct probing by domain experts (SME probing). It explains how these evaluations inform deployment decisions, the confidentiality and publication terms with partners, and collaboration principles such as compensation not being tied to evaluation outcomes.
 
 ## Practical use
 
-Useful for distinguishing the evidentiary roles of independent testing, methodology review, and expert judgment, and for scrutinizing access levels, funding arrangements, and publication conditions in third-party evaluations.
+Useful for understanding three types of third-party safety evaluation for frontier models and when each applies; the concrete descriptions of confidentiality terms, review processes, and collaboration principles can inform designing or assessing external safety evaluation partnerships.
 
 ## Evidence and limitations
 
-This is an official description of OpenAI's own processes, not a complete external audit report. Methodology review is not independent replication of experiments, expert bio-scenario judgments are not wet-lab validation, and publication still requires confidentiality and factual-accuracy review.
+The content is OpenAI's official self-description and does not provide full contract details; evaluation results (e.g., expert ratings, worst-case estimates) are conclusions within that framework and cannot be equated directly to real-world safety risk or clinical effectiveness.
 
 [Source](https://openai.com/index/strengthening-safety-with-external-testing)

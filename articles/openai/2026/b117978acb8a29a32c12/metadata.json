@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "c05d35ba2921e5dd825e8a6b2c3afc672c55bd45a01517bebac558658ffbbded",
   "word_count": 1183,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Lockdown Mode tightly constrains how ChatGPT can interact with external systems to reduce the risk of prompt injection–based data exfiltration"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
   "last_checked_at": "2026-12-17T03:24:44+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-02-13",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "aae012ddd95b1b6bcec106dfcdbdaa043728f5f2884ac9709079b41e6c2fe9c2"
 }

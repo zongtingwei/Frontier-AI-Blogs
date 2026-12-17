@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "extract a video's audio as a standalone clip that can play under other video tracks"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:56+00:00",
   "content_updated_at": "2026-12-16T10:17:17+00:00",
   "path": "articles/google/2026/969a7c2b77873a8f1c85",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3489562556752981599",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "b11428c8497bfd0220243196c5da48c6bb05df8edd2dd8566e214a96a355f6f2"
 }

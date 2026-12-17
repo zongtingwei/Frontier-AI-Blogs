@@ -1,17 +1,17 @@
-# Pin Up to Five Links in the Admin Console Navigation
+# Pin links to the top of the Admin console navigation bar
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-07-05
 
-The Google Admin console allows administrators to pin up to five links at the top of the left-hand navigation menu. Pinning frequently used pages can reduce clicks and speed access to commonly visited administration areas.
+The blog explained that admins could then pin up to five links to the top of the Admin console's left-hand navigation menu, making frequently used management pages faster to reach and reducing clicks. The feature was available by default and had no end-user impact. Gradual rollout to Rapid Release and Scheduled Release domains began on July 5, 2023, with feature visibility taking up to 15 days, and it was available to all Google Workspace customers.
 
 ## Practical use
 
-Workspace administrators can place high-use settings pages at the top of the menu, shortening routine configuration and troubleshooting paths. The feature is available by default to admins and requires no action from end users.
+Admins can use the pinned links to shorten repeated navigation to frequently visited pages and verify the feature's default state, rollout schedule, and customer eligibility.
 
 ## Evidence and limitations
 
-The blog said the feature was available to all Google Workspace customers and began gradual rollout to Rapid and Scheduled Release domains on July 5, 2023, with visibility potentially taking up to 15 days. It provided no quantitative measurement of clicks saved.
+The blog covers only the navigation entry point and rollout. It does not quantify time savings or efficiency gains or explain how to pin and unpin pages, and it does not describe the current console interface.
 
 [Source](https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html)

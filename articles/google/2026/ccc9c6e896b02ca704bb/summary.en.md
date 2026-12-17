@@ -1,30 +1,30 @@
 ---
 article_id: ccc9c6e896b02ca704bb
-source_content_hash: 99374e33066ac3dab5b50e2b921a7c2346fe4dd4a4ac147b18a72c618a1efc17
-source_summary_hash: 2e2591ef969fed5969f5a968ebf7bb44bd10eb55f64b64027e775a6ac5ac1def
-generated_at: '2026-11-16T08:44:57+00:00'
+source_content_hash: c8508b79a8fb9483f3098948ea28a67a35bc14c8a328d05d2ee0df9d89496f02
+source_summary_hash: 5301b4fe62fbb2551723f2a11bdaff7d37b6b1b9ef602f58edc73c6fa8ffd70d
+generated_at: '2026-12-16T12:53:49+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
+model: k3.1-pro-highspeed
 source_anchor: The announcements above were published on the Workspace Updates blog
   over the last week
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:38+00:00'
-  input_hash: 1abdf728b343305637b4eccb518ba5dcb68693f79b89e11bdb8060d1eec6affa
+  checked_at: '2026-12-16T12:53:49+00:00'
+  input_hash: 5c2196ef59c2c60f54ff54e82be15f4b81f768f687d76e5a8d42d22ed4f7a249
 ---
 
-# Google Workspace Weekly Recap - October 23, 2026
+# Google Workspace weekly recap for October 23, 2026
 
-This recap compiles a week of announcements from the Workspace Updates blog, including Google Chat meeting notes, Gemini in Sheets on iOS plus natural-language analysis of BigQuery data, the Gemini app publishing interactive apps to Google Sites, Classroom teacher insight summaries, Meet mobile video tile pairing and real-time voice translation expanded to 63 languages, Docs Live voice for creating documents, native box plots in Sheets, Vids clip playback speed and audio track extraction, and Vault filtering/exporting of Gemini conversations.
+This recap covered 15 updates: meeting recaps in Chat; Gemini in Sheets on iOS; one-click export of Gemini interactive apps to private Sites drafts; natural-language analysis of full BigQuery datasets through Connected Sheets; educator insight summaries and trusted-domain sharing settings for teacher-led Gemini Notebook in Classroom; and a centralized Gemini customization hub. It also covered video tile pairing on Meet mobile, step-by-step Slide Deck and Video Overview creation in Notebook, voice-based structured documents through mobile Docs Live, native box-and-whisker charts in Sheets, and Meet speech translation in 63 languages with automatic language detection. Vault gained filtered exports of Gemini conversations across apps, Vids gained clip speed adjustment and audio extraction, and Gemini Notebook became manageable as a Connected App in Gemini chats.
 
 ## Practical use
 
-Readers can quickly review the week's Workspace feature updates across products, useful for admins assessing deployment impact or users learning new features; each item links to the original announcement for full details.
+The recap serves as an index to the week's Workspace changes across collaboration, education, data analysis, accessibility, compliance, and content production, with links to detailed announcements.
 
 ## Evidence and limitations
 
-It is only a brief summary of one week's announcements; feature details, applicable editions, and rollout scope require checking each original post. Actual availability depends on the official blog information at the time of publication.
+It provides only brief summaries and does not fully specify plans, regions, rollout dates, admin settings, or usage restrictions. Some features, including Docs Live, were limited to eligible users; the linked original posts are required for complete conditions.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html)

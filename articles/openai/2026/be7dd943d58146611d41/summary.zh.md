@@ -1,27 +1,28 @@
 ---
 article_id: be7dd943d58146611d41
-source_content_hash: e41561cfbaa234ba5efa6d0578bc0764858109c859a816145813e59ed388d2aa
-generated_at: '2026-12-16T03:45:33+00:00'
+source_content_hash: 530509bc628af6d450a223c34725d7fc7ec0ead79853c923b5f77b862294d490
+generated_at: '2026-12-17T05:38:45+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: e41561cfbaa234ba5efa
-source_anchor: MIXI is a leading Japanese technology company that brings people together
+batch_id: 530509bc628af6d450a2
+source_anchor: Using Codex and the RomiCore SDK, they connected Romi to a temperature
+  and humidity sensor
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:45:33+00:00'
-  source_content_hash: e41561cfbaa234ba5efa6d0578bc0764858109c859a816145813e59ed388d2aa
+  checked_at: '2026-12-17T05:38:45+00:00'
+  source_content_hash: 530509bc628af6d450a223c34725d7fc7ec0ead79853c923b5f77b862294d490
   reading_scope: full_text
 ---
 
-# MIXI 多团队使用 Codex 的官方客户案例
+# MIXI 团队使用 Codex 构建软件的实践案例
 
-博客介绍日本公司 MIXI 在 2025 年 3 月引入 ChatGPT Enterprise、2026 年春季推广 Codex 后的使用情况。QA 团队通过 MCP 将 Codex 连接真实 Android/iOS 设备进行游戏自动化测试；一名无编程经验员工用 Codex 与 RomiCore SDK 在一天内完成养老 trials 中暑提醒系统的软件原型，约一周可测试。官方报告 AI 协助至少 80% 的编码工作（截至 2026 年 10 月），Small Pods 小组将新服务验证周期从约 18 个月缩短至几个月。
+博客介绍日本 MIXI 如何在多部门使用 Codex。QA 团队通过 MCP 将 Codex 连接到实体 Android 和 iOS 设备，让 AI 读屏并试玩游戏以发现卡点和 bug。一名从未写过代码的业务员工在一天内用 Codex 和 RomiCore SDK 完成会说话提醒开空调的 Romi 机器人软件原型，约一周内完成软硬件搭建待测试；Small Pods 四至六人团队将新服务验证周期从约 18 个月缩短至几个月。
 
-**阅读价值：**了解企业级 AI 编码工具在游戏 QA 真机测试、非工程员工自建工具、跨部门法务协作流程等场景的实际部署方式、配套的安全与 ROI 管理机制，可作为企业引入 AI 编码工具的组织参考。
+**阅读价值：**展示了客服式 AI 编程工具在非工程部门（QA、法务、总裁办等）的具体用法，包括实体设备自动化测试、零代码员工搭建软硬件原型的路径，以及 AI 推进委员会、AI 大使和 skills 共享等组织落地机制，可供企业参考推行方式。
 
-**证据与限制：**数据来自 MIXI 自报，属企业客户案例，'80% 编码工作由 AI 协助'为公司口径；Romi 中暑提醒试验尚在试点阶段，效果未经验证；时间线与成果均为官方叙述，无独立评测。
+**证据与限制：**内容为 MIXI 官方客户故事的自报结果，'AI 协助至少 80% 编码工作' 为公司自报且截至 2026 年 10 月；Romi 老人住房防中暑试验尚在测试阶段，未报告临床效果；Codex 于 2026 年春季推广的表述基于博客当时的介绍。
 
 [原文](https://openai.com/business/customer-stories/mixi-codex)

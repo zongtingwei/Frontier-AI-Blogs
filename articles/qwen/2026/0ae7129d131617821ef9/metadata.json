@@ -1,0 +1,68 @@
+{
+  "id": "0ae7129d131617821ef9",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System",
+  "description": null,
+  "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf",
+  "canonical_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf",
+  "final_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf",
+  "aliases": [
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf"
+  ],
+  "published_at": "2026-06-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/0ae7129d131617821ef9",
+  "content_hash": "6f317bd9ff07101c1c95ce83931c9ce1aad6fe578a187232af651c7227ab5932",
+  "file_hash": "b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d",
+  "file_path": "files/b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d",
+      "content_hash": "6f317bd9ff07101c1c95ce83931c9ce1aad6fe578a187232af651c7227ab5932",
+      "path": "files/b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d.pdf",
+      "archived_at": "2026-12-17T05:49:32+00:00"
+    }
+  ],
+  "word_count": 20187,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T10:19:19+00:00",
+  "first_archived_at": "2026-12-17T05:49:32+00:00",
+  "last_checked_at": "2026-12-17T05:49:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-robotnav"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-16T13:01:15+00:00"
+  },
+  "content_updated_at": "2026-12-17T05:49:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We present Qwen-RobotNav, a scalable navigation model built on Qwen3-VL that addresses it through a parameterised interface with two complementary dimensions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T05:49:32+00:00",
+  "classification_input_hash": "d79d26b0789c655e786893762d4cf3613ae0d365b7c27432bbef255b279a578f"
+}

@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版发布](../../../../articles/tencent/2026/0ab22f6da2153bd30786/original.md) | [↗](https://hunyuan.tencent.com/hy-image35) | — |
+| 2026&#8209;12&#8209;17 | [Hy Image3.5 Full Release: Upgrades to Image Generation, Editing, and Layer Separation](../../../../articles/tencent/2026/0ab22f6da2153bd30786/README.en.md) | [↗](https://hunyuan.tencent.com/hy-image35) | [Chinese](../../../../articles/tencent/2026/0ab22f6da2153bd30786/README.md) |
 
 </details>
 

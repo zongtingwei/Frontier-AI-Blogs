@@ -1,17 +1,17 @@
-# Seed LiveInterpret 2.0：端到端同声传译模型发布
+# Seed LiveInterpret 2.0：低延迟端到端中英同传
 
 [字节豆包 博客索引](../../../../indexes/zh/bytedance/README.md) · [按年份浏览](../../../../indexes/zh/bytedance/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-07-24
 
-字节跳动 Seed 发布端到端同声传译模型 Seed LiveInterpret 2.0，支持中英双向语音到语音翻译。模型采用全双工语音理解与生成框架，经持续训练、SFT 和基于质量与延迟奖励的强化学习训练，强化学习使延迟较 SFT 模型降低超过 20%。模型支持零样本实时语音克隆，并可根据语音清晰度自动调节输出节奏以平衡质量与延迟。
+博客介绍端到端中英双向同传模型Seed LiveInterpret 2.0：全双工框架边听边译，支持零样本声音克隆，并经持续训练、人工标注微调和奖励模型强化学习平衡质量与延迟。官方报告多人会议准确率超过70%、单人演讲超过80%，语音到语音平均得分66.3、延迟2.53秒；当时已发布技术报告并在火山引擎开放。
 
 ### 用途
 
-了解产品级同传模型的技术路线（CT+SFT+RL）与评测方法，可用于对比传统级联式同传系统的延迟与质量差异；模型可在火山引擎试用，技术报告见 arXiv。
+为中英会议同传、跨语言语音交互及质量—延迟联合评测提供模型设计与训练流程参考。
 
 ### 证据与限制
 
-评测数据主要来自 RealSI 数据集与内部数据集，由字节跳动组织人工评测，企业自报结果需独立验证；目前仅支持中英双向，多语言与复杂场景能力仍在扩展中。
+成绩来自官方在RealSI十个领域及公开、内部句子级数据上的评测；66.3是含准确率、延迟、语速、发音和流利度的综合分，并非单纯准确率。当时仅支持中英双向，极复杂场景和声音稳定性仍待改进。
 
 [原文](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning)

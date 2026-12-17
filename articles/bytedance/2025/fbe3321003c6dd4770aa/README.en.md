@@ -1,17 +1,17 @@
-# Seed-Thinking-v1.5 Reasoning Model: Technical Report
+# Data, Reinforcement Learning, and Training Systems for the Seed-Thinking-v1.5 Reasoning Model
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-04-14
 
-ByteDance Seed released a technical report on Seed-Thinking-v1.5 covering data processing, a dual-track reward model, supervised fine-tuning and reinforcement learning, HybridFlow, a streaming reasoning system, and three-level parallelism. The blog describes a 200B-total-parameter MoE model with 20B activated parameters and reports AIME 2024, Codeforces, GPQA, human-evaluation, and per-unit reasoning-cost comparisons with DeepSeek R1.
+Seed-Thinking-v1.5 is an MoE reasoning model with 200B total parameters and 20B activated parameters, using verifiable and non-verifiable data, a dual-track reward system, and two-stage SFT and RL training. The team also presents HybridFlow, a streaming reasoning system, a three-layer parallel architecture, and BeyondAIME for differentiating performance on very difficult mathematics. Official figures include 86.7 on AIME 2024, 55.0% Codeforces pass@8, and 77.3% on GPQA, with claimed human-evaluation performance 8% above DeepSeek R1 and 50% lower unit reasoning cost.
 
 ## Practical use
 
-The report can help readers study separate treatment of verifiable and non-verifiable tasks, construction of the BeyondAIME dataset, reward verification, and systems supporting training of a 20B-activated-parameter MoE model.
+The article is a reference for verifiable-data cleaning, preference training on non-verifiable tasks, long-chain-of-thought SFT, RL stability, and distributed MoE training-system design.
 
 ## Evidence and limitations
 
-The performance, cost, and training-stability figures are team-reported results or evaluations cited by the blog. Human evaluations and cost comparisons depend on their specific settings and do not establish universal conclusions. API and BeyondAIME availability are described according to the announcement at that time.
+The metrics, cost claims, threefold training speedup, and validator training/test accuracy above 99% are team-reported and lack standardized third-party reproduction. API testing was planned to begin on April 17 and BeyondAIME was to be released, so neither should be treated as permanently available.
 
 [Source](https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed)

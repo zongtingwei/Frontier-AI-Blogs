@@ -1,29 +1,30 @@
 ---
 article_id: e5da722e0237f6a6aa03
 source_content_hash: 4d6aae353360cb47106b699ea9b17c5d7ce9248a9b0f0c1d85f32198a6b4f960
-source_summary_hash: e99441a732ebb8f517a5afdae148a6480e8ea75b3f0d08994d8f8c0632de4f08
-generated_at: '2026-11-16T12:52:59+00:00'
+source_summary_hash: 3d3cfdb7ec22dbbfecb380067752d8e882becbdb954694048f409f72c4b3cafc
+generated_at: '2026-12-17T05:36:23+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Customizable styles - You can restyle all your regular paragraphs
+model: k3.1-pro-highspeed
+source_anchor: You can restyle all your regular paragraphs, headings, or titles with
+  just a couple clicks
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:52:59+00:00'
-  input_hash: 7bf8ddbec5373ecfb4b6ca52a059f742f8ed2302c8aba7f5ba1c0b5a074ae611
+  checked_at: '2026-12-17T05:36:24+00:00'
+  input_hash: 02b001cdb448dd48ed56f317813fcd7bb29e2b4f4038a19728fa418884f6c64b
 ---
 
-# Scheduled Release Track Features Update 2/7/12
+# Calendar's New Look Becomes Permanent and Docs Gains Customizable Styles
 
-The blog lists features now live on the Scheduled Release track: the new Calendar look is the permanent interface, and Docs gains customizable styles for restyling paragraphs, headings, and titles in a couple of clicks. No new features planned for Feb 7.
+The announcement stated that Calendar's new look had become the permanent interface for Scheduled Release domains. Docs also gained customizable styles, allowing regular paragraphs, headings, or titles to be restyled in a couple of clicks; no additional features were announced for February 7, and the covered editions were Google Apps and its Business, Government, and Education editions.
 
 ## Practical use
 
-Lets administrators confirm the Calendar interface transition and the availability of Docs style customization for user guidance.
+It documents the release timing of Calendar's interface transition and Docs' feature for restyling document elements.
 
 ## Evidence and limitations
 
-Only Scheduled Release domains; a brief announcement without detailed documentation of the styles feature.
+The post gives no detailed style configuration or compatibility information and no subsequent deployment verification, so it cannot establish the products' current status.
 
 [Source](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update.html)

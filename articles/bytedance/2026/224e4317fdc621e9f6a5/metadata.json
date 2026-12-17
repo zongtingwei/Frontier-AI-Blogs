@@ -31,9 +31,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SeedRealtime uses a unified architecture to natively fuse audio, video, and text, enabling real-time interaction over continuous multimodal streams"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:39+00:00",
   "content_updated_at": "2026-12-16T10:17:25+00:00",
   "path": "articles/bytedance/2026/224e4317fdc621e9f6a5",
@@ -43,5 +47,6 @@
   ],
   "source_identity": "seed:1785893583524",
   "source_language": "en",
-  "page_published_at": "2026-08-05"
+  "page_published_at": "2026-08-05",
+  "classification_input_hash": "cd7eedd45501a707fb92abfcc6e145bcef76fcb8a879eac3b5802a629e4df847"
 }

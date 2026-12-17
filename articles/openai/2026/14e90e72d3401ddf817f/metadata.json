@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "a91f9aea1f1fe1a2caade5eb8e39540be754f40acc55ddb51e37cf66fc70a78a",
   "word_count": 2243,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber. It also follows task boundaries more reliably: in a separate alignment evaluation, GPT‑6 Cyber avoided exploiting out-of-scope services in 99.93% of tests"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-cyber",
   "last_checked_at": "2026-12-17T03:21:58+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   "page_published_at": "2026-11-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d6a916c5c546c4fdb9393876a284c1938f4d87d95107a66ac803c9ff563ab082"
 }

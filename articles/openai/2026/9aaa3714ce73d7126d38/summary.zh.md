@@ -1,27 +1,27 @@
 ---
 article_id: 9aaa3714ce73d7126d38
-source_content_hash: 70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8
-generated_at: '2026-12-16T03:45:28+00:00'
+source_content_hash: be5661ec4f70ba3aa5bf596b005c01d8f3211b4b3dfc540903d6f427bf574c4c
+generated_at: '2026-12-17T05:39:00+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 70f52c8a1ed3fde9eef0
-source_anchor: The new protections can also help reduce requests for help with violence
+batch_id: be5661ec4f70ba3aa5bf
+source_anchor: conversations that show persistent and concerning interest in violence
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:45:28+00:00'
-  source_content_hash: 70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8
+  checked_at: '2026-12-17T05:39:00+00:00'
+  source_content_hash: be5661ec4f70ba3aa5bf596b005c01d8f3211b4b3dfc540903d6f427bf574c4c
   reading_scope: full_text
 ---
 
-# OpenAI 与 Moonshot 合作推出 ChatGPT 暴力风险早期干预措施
+# OpenAI 与 Moonshot 合作推出 ChatGPT 针对暴力风险的早期干预措施
 
-OpenAI 与暴力预防组织 Moonshot 合作，在 ChatGPT 中引入针对潜在暴力相关风险的早期干预，包括对表现出持续暴力关注倾向的用户发出聊天内警告、结束存在安全担忧的对话，并在担忧持续时暂停账号访问 24 小时。OpenAI 估计约 60% 需专家复核的账号此前会先收到干预，对比测试显示启用保护后涉暴力风险消息平均减少 43%。干预针对持续且令人担忧的暴力关注，而非一般性讨论暴力； teen 账号触发对话关闭或暂停时，关联家长或监护人可能收到安全通知。
+博客介绍 OpenAI 与暴力预防组织 Moonshot 合作，在 ChatGPT 中加入针对暴力相关风险的早期干预：对疑似执着于暴力的对话显示自动警告，在引发他人安全担忧时结束对话并展示说明信息，持续出现担忧行为时暂停账号访问 24 小时；青少年相关情况会通知关联的家长或监护人。官方报告初步数据显示，约 60% 符合专家复核条件的账号在复核前就会收到警告、对话结束或访问暂停，启用保护后涉及潜在伤害他人风险的请求平均减少 43%。博客强调讨论暴力本身不会导致对话被终止，干预针对的是持续且令人担忧的暴力兴趣。
 
-**阅读价值：**说明 AI 平台在对话层与账号层分级应对暴力风险的具体机制（警告、终止对话、24小时暂停、永久停用）及其适用边界，可用于了解 AI 产品安全设计与干预阈值划分方式。
+**阅读价值：**了解 ChatGPT 在暴力风险场景下的分层防护机制（警告、结束对话、账号暂停、青少年通知）及其实际效果的官方初步数据，可用于对比不同 AI 平台的安全干预设计。
 
-**证据与限制：**60% 与 43% 为 OpenAI 自报的内部评估和 rollout 期间对比数据，适用范围和长期效果未经独立验证；博客明确说明单一技术无法可靠预测谁会实施暴力，干预措施仍在持续评估中，效果不应被外推为普遍的暴力预防结论。
+**证据与限制：**数据为 OpenAI 自报的初步结果，干预措施处于逐步推出阶段，效果仍待持续评估；博客明确指出没有任何单一技术能可靠预测谁会实施暴力或阻止每一次暴力行为。
 
 [原文](https://openai.com/index/violence-interventions-in-chatgpt)

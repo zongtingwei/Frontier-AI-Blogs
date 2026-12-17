@@ -1,28 +1,28 @@
 ---
 article_id: 6a6d7de7830eed894be2
-source_content_hash: 54628acb365a00f5fccb22c01424f3279be22ceb5251b9a31056c22892c64e21
-generated_at: '2026-11-16T08:43:51+00:00'
+source_content_hash: 7338ec7117323e5ab7e6f17166387ac2ed827fbe42c3abcc327bda686672f5a8
+generated_at: '2026-12-16T12:54:09+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 54628acb365a00f5fccb
-source_anchor: it represents a significant breakthrough in multimodal performance,
-  speed, and usability
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 7338ec7117323e5ab7e6
+source_anchor: Seedream 4.0 features a unified architecture that enables both text-to-image
+  generation and general-purpose editing
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:43:51+00:00'
-  source_content_hash: 54628acb365a00f5fccb22c01424f3279be22ceb5251b9a31056c22892c64e21
+  checked_at: '2026-12-16T12:54:08+00:00'
+  source_content_hash: 7338ec7117323e5ab7e6f17166387ac2ed827fbe42c3abcc327bda686672f5a8
   reading_scope: full_text
 ---
 
-# Seedream 4.0 发布：字节跳动 Seed 团队新一代图像生成与编辑模型
+# Seedream 4.0：统一图像生成、编辑与推理创作
 
-字节跳动 Seed 团队于2025-09-09发布 Seedream 4.0 图像创作模型，采用统一架构同时支持文生图与通用图像编辑，输入可接受文本、图像或两者组合。博客介绍其支持多图编辑与合成、多风格切换、4K 生成与自适应宽高比，并通过对抗蒸馏、分布匹配、量化和投机解码等加速技术使 DiT 推理速度比 Seedream 3.0 提升十倍以上。官方评测称其在美学、文本渲染等核心指标上位居行业前列。
+Seedream 4.0 将文生图和通用编辑置于统一架构，支持多图参考与输出、视觉信号控制、上下文推理、文字渲染及自适应比例，最高生成4K图像。其 DiT、高压缩 VAE 和微调 SeedVLM 配合全后训练阶段联合训练；官方称训练与推理速度较 Seedream 3.0 均提高逾十倍，并以对抗蒸馏、分布匹配、量化和投机解码加速，少步采样可接近常规多步结果。
 
-**阅读价值：**可用于了解该模型当时的功能边界与适用场景，如广告设计、电商修图、虚拟形象生成、户型图转效果图等具体任务示例，以及生成与编辑联合训练、推理加速等技术方案的官方说明。
+**阅读价值：**可覆盖广告修图、角色衍生设计、户型图可视化、品牌物料和信息图等任务；联合生成编辑及多级推理优化的说明，也可为多模态创作系统的训练与部署提供参考。
 
-**证据与限制：**性能对比与评测结果为 ByteDance 官方自报，博客未给出第三方复现数据；功能与平台可用性以博客发布时为准；示例图片效果为官方展示，实际输出质量因任务而异。
+**证据与限制：**功能与速度均为发布时官方表述，正文评价图未提供可核对的数值和完整测试设置，示例不能证明所有提示下的一致性。文中“10步等同50步”等结果限其所述实验，4K与数秒2K生成也依赖具体推理配置。
 
 [原文](https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination)

@@ -34,7 +34,7 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-12-16T10:17:40+00:00",
   "path": "articles/bytedance/2025/dc8fffab9519a8ef8861",
@@ -42,5 +42,6 @@
     "https://seed.bytedance.com/zh/blog/gr-rl-发布-突破-vla-精细操作瓶颈-首次实现真机强化学习穿鞋带"
   ],
   "source_identity": "seed:1764650289938",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "c013ab40c5cb5afc930980d0914fe3f58ebed0b5c0ea4b517bdfa2fb94d87220"
 }

@@ -47,10 +47,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-16T03:40:23+00:00",
   "content_updated_at": "2026-12-17T03:21:39+00:00",
-  "path": "articles/openai/2026/e86aae62215a24bc76a7"
+  "path": "articles/openai/2026/e86aae62215a24bc76a7",
+  "classification_input_hash": "41292b3ff3e11372391aff2e04929731317ae5539964b9b6bcdb9b1de78ec2d8"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "ab757989dc754f78aa0875d0e0aee93558ca0ea0a68e38504c5b833b6f599bdc",
   "word_count": 469,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-oss-model-card",
   "last_checked_at": "2026-12-17T03:26:37+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2025-08-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d6d7a4167c9724bc9d28fe971e7a65fdbe265383fb332580d5bf7eaa1170b36a"
 }

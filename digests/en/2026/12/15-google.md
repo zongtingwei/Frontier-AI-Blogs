@@ -15,7 +15,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;14 | [Google Calendar adds temporary display time zones](../../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) | [Chinese](../../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio adds per-step approvals, Gmail label triggers, and webhook headers](../../../../articles/google/2026/ad5d31ec7383508e6735/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) | [Chinese](../../../../articles/google/2026/ad5d31ec7383508e6735/README.md) |
 | 2026&#8209;12&#8209;14 | [Gemini Live expands into a voice agent for parallel tasks](../../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
-| 2026&#8209;12&#8209;14 | [Meet the new Gemini agent, built to stay steps ahead](../../../../articles/google/2026/016b890a6914cff8a663/original.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | — |
+| 2026&#8209;12&#8209;14 | [New Gemini agent: Continuous conversations, proactive alerts, and cross-app task handling](../../../../articles/google/2026/016b890a6914cff8a663/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | [Chinese](../../../../articles/google/2026/016b890a6914cff8a663/README.md) |
 
 </details>
 

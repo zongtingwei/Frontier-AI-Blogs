@@ -1,17 +1,17 @@
-# Seed Research | BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!
+# BAGEL: An Open-Source Unified Model for Multimodal Understanding and Generation
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-05-28
 
-ByteDance's Seed team open-sourced BAGEL, a unified multimodal understanding and generation model using a Mixture-of-Transformer-Experts (MoT) architecture with 7B activated parameters (14B total), pretrained on interleaved text, image, and video data. The team reports it outperforms previous open-source unified models on MMBench, MMMU, GenEval (88%), GEdit-Bench, and IntelligentBench (44.9); with chain-of-thought, WISE improves by 0.18 to 0.70 and IntelligentBench rises to 55.3. They also describe a three-phase emergence pattern: basic generation around 1.5T tokens, basic editing at 2.5T-3.5T tokens, and after 3.5T tokens complex abilities like free-form editing, future frame prediction, 3D manipulation, and world navigation.
+The blog introduces BAGEL, open-sourced by the Seed team. It has 14B total parameters and 7B activated parameters, uses a Mixture-of-Transformer-Experts architecture, and is pretrained on interleaved text, image, video, and web data to unify understanding, generation, editing, style transfer, and navigation. The team summarizes capability emergence in three stages: basic generation at approximately 1.5T tokens, conventional editing at 2.5T–3.5T tokens, and concentrated emergence of complex control and reasoning after 3.5T tokens. Its official results include an overall GenEval score of 88%, while adding Chain of Thought raised its IntelligentBench score from 44.9 to 55.3. At publication, the team stated that the weights, code, and demonstration platform had been released.
 
 ## Practical use
 
-Model weights, code, and a demo platform are open-sourced, enabling research into unified multimodal architectures, interleaved-data pretraining, emergence patterns, and reproduction of understanding, generation, editing, and style transfer; the three-phase emergence analysis offers reference for sizing multimodal training data.
+The article is useful for studying Mixture-of-Transformer-Experts architectures, scaling interleaved data, and the effect of Chain of Thought on reasoning-intensive generation and editing, and it offers a reference for stage-based capability observation and benchmark selection.
 
 ## Evidence and limitations
 
-Benchmark scores and the emergence-phase conclusions come from the team's own evaluations, and the claim of ranking just behind GPT-4o on WISE is based on selected benchmarks without independent third-party verification; emergence abilities rest on team demonstrations and a self-created benchmark (IntelligentBench).
+Both the benchmark scores and the proposed emergence stages come from the team's experiments. Evaluation strategies for complex intelligent editing remained immature, and some conclusions relied on a new team-designed benchmark. The comparisons cover only the models and settings listed in the article and do not establish comprehensive superiority or a general causal relationship between data scaling and capability gains.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model)

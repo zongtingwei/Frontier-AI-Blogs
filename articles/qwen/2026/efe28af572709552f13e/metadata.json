@@ -55,13 +55,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we inserted and trained Sparse Autoencoders (SAEs) within Qwen's hidden layers. By imposing sparsity constraints, SAEs decompose the model's dense hidden representations into sparse, disentangled, and interpretable features."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/efe28af572709552f13e",
   "aliases": [],
   "source_identity": "qwen:qwen-scope",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "3fe6466493f58c48aab317f4082285550d78c7790318fdbd063d114ceaf530f4"
 }

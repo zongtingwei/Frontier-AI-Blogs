@@ -1,0 +1,64 @@
+{
+  "id": "0d0828fe342b373805a9",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models",
+  "description": null,
+  "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf",
+  "canonical_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf",
+  "final_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf",
+  "aliases": [
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf"
+  ],
+  "published_at": "2026-06-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/0d0828fe342b373805a9",
+  "content_hash": "d7c79ded0c9aa54f534a8215baa5d0c397f7c8b3b0c62015447cdaa0fc2d6907",
+  "file_hash": "857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408",
+  "file_path": "files/857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408.pdf",
+  "pages": 44,
+  "extraction_quality": {
+    "pages": 44,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408",
+      "content_hash": "d7c79ded0c9aa54f534a8215baa5d0c397f7c8b3b0c62015447cdaa0fc2d6907",
+      "path": "files/857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408.pdf",
+      "archived_at": "2026-12-17T05:49:32+00:00"
+    }
+  ],
+  "word_count": 26281,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T10:19:19+00:00",
+  "first_archived_at": "2026-12-17T05:49:32+00:00",
+  "last_checked_at": "2026-12-17T05:49:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-robotmanip"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-16T13:01:17+00:00"
+  },
+  "content_updated_at": "2026-12-17T05:49:32+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T05:49:32+00:00",
+  "classification_input_hash": "092af2f60bd43dc8b1c7475ccb694cd8f0bc9a139a83fe61bb38d87455165764"
+}

@@ -4,14 +4,14 @@
 
 Published: 2026-08-19
 
-OpenAI introduces Zero Data Retention for eligible API customers: prompts and model responses are not retained after a request is processed, and enterprise data is not used for training unless the customer explicitly opts in. It also previews Private Safety Processing, in which automated systems identify risk patterns across related interactions and return limited safety signals, with OpenAI staff unable to access underlying content. A September 22, 2026 update notes the feature is being rolled out in phases to API customers.
+OpenAI describes Zero Data Retention for eligible API customers: prompts and responses are not retained after processing, customer content is not exposed to OpenAI staff for review, and enterprise data is not used for training without explicit consent. Because severe risks may only emerge across multiple interactions, OpenAI is previewing Private Safety Processing, an automated system that identifies patterns across related interactions and returns narrowly defined safety signals without OpenAI personnel accessing the underlying content. In ZDR deployments content stays on customer-controlled infrastructure, or is encrypted with customer-controlled keys when OpenAI provides storage; a September 22, 2026 update announced phased rollout to API customers.
 
 ## Practical use
 
-Helps enterprise API customers understand the specific scope of the ZDR commitment, the two storage options (customer-controlled infrastructure or OpenAI storage encrypted with customer-held keys), and the appeal and handling process for risk signals.
+Helps evaluate deployment options combining ZDR with cross-interaction safety monitoring: customers can learn how risk signals are generated and adjudicated for law enforcement, how to investigate alerts and appeal themselves, and what safety exceptions apply.
 
 ## Evidence and limitations
 
-The content is an official OpenAI announcement and preview; rollout is ongoing in phases, with actual effects and details subject to official technical documentation and developer guides. No performance data or third-party verification is provided.
+This is an official preview and planned update; Private Safety Processing was only being tested with early customers and rolling out in phases, with no technical white paper published alongside. Statutory exceptions exist: suspected CSAM images are retained even in ZDR deployments for human review and reporting.
 
 [Source](https://openai.com/index/offering-zero-data-retention-for-frontier-models)

@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now trace Message Batches API requests, follow tool use into your MCP servers, and track token usage and errors by end user"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:37+00:00",
   "content_updated_at": "2026-12-17T03:21:37+00:00",
-  "path": "articles/anthropic/2026/896d0c6affc8dc186e40"
+  "path": "articles/anthropic/2026/896d0c6affc8dc186e40",
+  "classification_input_hash": "db89dae594eb55dc68688bf19678531b35849b9ef7763f27d075ac4f3e38b42c"
 }

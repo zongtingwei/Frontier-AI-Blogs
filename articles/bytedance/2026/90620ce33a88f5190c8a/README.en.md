@@ -4,14 +4,14 @@
 
 Published: 2026-02-14
 
-ByteDance's Seed team released the Seed 2.0 series in February 2026, comprising general Agent models in Pro, Lite, and Mini sizes plus a dedicated Code model, optimized for multimodal understanding of complex documents, charts, and video and for long multi-step task execution. At launch, Seed 2.0 Pro led or scored highly on benchmarks including MathVista, ChartQAPro, OmniDocBench 1.5, SuperGPQA, and FrontierSci, reaching gold-medal level on ICPC, IMO, and CMO; as of February 16, 2026, it ranked 6th on the LMSYS Chatbot Arena text leaderboard and 3rd on the Vision leaderboard. With performance comparable to other industry-leading large models, token pricing is lowered by approximately an order of magnitude; at launch the Pro and Code models were available in the Doubao App and TRAE, with the full series' APIs open on Volcano Engine.
+ByteDance's Seed team launched the Seed2.0 series: three general Agent models (Pro, Lite, Mini) and one Code model. The company reports industry-leading results on benchmarks for visual perception, document and long-video understanding, and multi-step instruction execution (e.g., MathVista, ChartQAPro, BrowseComp-zh, GDPVal-Diamond), and demonstrates turning a research idea into an executable experimental plan using a Golgi protein analysis example. Pro and Code models are live on the Doubao app and TRAE, with APIs available on Volcano Engine.
 
 ## Practical use
 
-Useful for understanding the Seed 2.0 series' model specifications, officially reported benchmark results, pricing positioning, and launch channels at the time, providing official reference data for model selection comparisons and reproduction of evaluations.
+Readers can learn the positioning of each Seed2.0 tier, official evaluation results, and deployment channels to assess fit for document parsing, long-video analysis, and multi-step agent tasks; token pricing reportedly about an order of magnitude lower than comparable models aids cost estimation.
 
 ## Evidence and limitations
 
-All benchmark scores are vendor-reported, with some data noted as coming from public technical reports; the models still lagged top global models on some challenging benchmarks, and the vendor itself acknowledges room for improvement. Availability in the Doubao App and TRAE and API access reflect statements at launch only and cannot be confirmed as current.
+All performance figures are vendor-reported benchmark results, not independently reproduced; the experimental-plan example is expert-reviewed only, without wet-lab or clinical validation; the blog admits trailing top global models on some hard benchmarks. LMSYS rankings as of Feb 16, 2026 are time-sensitive.
 
 [Source](https://seed.bytedance.com/en/blog/seed-2-0-official-launch)

@@ -1,21 +1,28 @@
 ---
 article_id: 8dbcc33d5213ce3c0615
-source_content_hash: c0fe6c22941ab35527498936e7308a7d8f5720ad9c3e2040a924dca912bab9bc
-generated_at: '2026-11-13T07:11:42+00:00'
+source_content_hash: f145172fcef6ea94c9edc3e81e1b8bcf36677e1e4459c6fe68fa93097c923382
+generated_at: '2026-12-17T05:39:42+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6ec0e6daef2db5
-source_anchor: No payment is ever contingent on the results of a third party assessment.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f145172fcef6ea94c9ed
+source_anchor: we believe that independent, trusted third party assessments play a
+  critical role
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-17T05:39:42+00:00'
+  source_content_hash: f145172fcef6ea94c9edc3e81e1b8bcf36677e1e4459c6fe68fa93097c923382
+  reading_scope: full_text
 ---
 
-# 通过外部测试加强前沿 AI 安全生态
+# OpenAI 介绍外部第三方测试如何补充其前沿模型安全评估
 
-文章介绍 OpenAI 的三类外部评估：独立能力与风险测试、方法学审查，以及领域专家直接试用并提供结构化判断。以 GPT‑5 和 gpt-oss 为例，官方说明如何提供早期模型、部分低防护版本及受控推理访问，并将外部反馈用于评估方法和部署决策。文章也披露保密、发表审查与资助原则，称报酬不与评估结果挂钩。
+博客介绍 OpenAI 自 GPT‑4 发布以来与外部机构合作开展模型安全评估的三种形式：独立评估（如 METR time horizon、SecureBio VCT）、方法论审查（如 gpt-oss 对抗微调最坏情况能力估计的第三方复核）以及领域专家直接探测（SME probing）。文中说明这些评估如何影响部署决策、合作方的保密与发表条款，以及报酬不与评估结果挂钩等合作原则。
 
-**阅读价值：**可用于区分独立测试、方法审查和专家判断的证据作用，并审视第三方评估中的访问权限、资助安排及发表条件。
+**阅读价值：**了解前沿模型第三方安全评估的三类做法及其适用条件，可参考其关于保密条款、审查流程和合作原则的具体描述，用于设计或评估外部安全评测合作。
 
-**证据与限制：**这是官方对自身流程的说明，并非完整外部审计报告；方法审查不等于独立复现实验，专家生物场景判断也不等于湿实验验证，发表仍需保密与事实准确性审查。
+**证据与限制：**内容为 OpenAI 官方自述，未提供完整合同原文细节；评估结果（如专家打分、最坏情况估计）为该框架下的测评结论，不能直接等同于真实安全风险或临床效果。
 
 [原文](https://openai.com/index/strengthening-safety-with-external-testing)

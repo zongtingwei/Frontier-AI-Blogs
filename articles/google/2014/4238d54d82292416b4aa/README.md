@@ -1,17 +1,17 @@
-# 在 Word 与 Google Docs 间使用建议修改
+# Google Docs 导入 Word 修订并转为建议修改
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2014.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2014-07-25
 
-博客介绍 Google Docs 的 Suggested Edits 可让文档所有者接受或拒绝修改。导入 .docx 文件时，Microsoft Word 的修订会自动转换为 Docs 中的建议修改，用户随后可以与同事实时协作。
+博客介绍，Google Docs 此前推出可由文档所有者接受或拒绝的“建议修改”；自当时起，.docx 文件中的修订会自动带入 Docs 并转为建议修改。导入后用户可立即与同事实时协作，功能面向快速发布和计划发布轨道。
 
 ### 用途
 
-适合跨用 Word 和 Google Docs 的团队保留修订流程并继续协同编辑。
+便于需要混用 Word 与 Google Docs 的团队延续审阅流程，并据此规划文档导入和实时协作。
 
 ### 证据与限制
 
-内容只说明导入修订和实时协作功能，未说明复杂格式、批注或兼容性范围。
+这是2014年的产品公告，不能证明当前功能行为；原文未报告修订转换的完整性或实际协作效果。除另有说明外，当时发布适用于所有 Google Apps 版本。
 
 [原文](https://workspaceupdates.googleblog.com/2014/07/using-suggested-edits-between-microsoft.html)

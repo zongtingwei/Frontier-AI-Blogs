@@ -4,14 +4,14 @@
 
 Published: 2026-10-30
 
-The article announces a first community safety report to be published in early 2027 covering the second half of 2026, with semiannual updates thereafter, and reports over 200 referrals to law enforcement in the third quarter of that year. New measures limit all users' access to detailed reconstructions of mass attacks and further tighten practical weapons information available to teens. The company is also advancing conservative responses informed by recent chat warnings, automatically ending high-risk conversations, account suspension after repeated triggers, and age prediction and parental notification mechanisms.
+OpenAI announced two safety measures: a commitment to publish community safety reports every six months starting in early 2027, describing how its systems detect and respond to community safety issues such as violence; and a tightened policy for all users restricting details of past mass attacks, such as weapon sourcing and comparisons of casualty scale, that could amplify attackers' notoriety. The blog states OpenAI made over 200 law enforcement referrals in Q3 2026, and plans to restrict practical information about weapons and security systems for users predicted to be under 18, even when conversations show no signs of violence. When a conversation shows sustained focus on violence, ChatGPT may automatically end it; repeated triggers may pause the account, and OpenAI plans to notify parents in such cases.
 
 ## Practical use
 
-Helps readers understand how the platform combines content restrictions, cross-session risk identification, human review, and real-world support for violence prevention, and how general rules differ from additional teen protections.
+Readers can learn the specific policy boundaries and intervention mechanisms around violent content, teen age prediction, parental controls, and safety alerts, useful for evaluating AI product safety disclosure practices or comparing minors' protection across platforms.
 
 ## Evidence and limitations
 
-Several measures were still in development or slated to roll out in the following weeks. Referral counts do not equal successfully prevented violence, and the article provides no false-positive or false-negative rates or independent assessment of overall effectiveness.
+The content is OpenAI's own account; referral numbers and the effectiveness of the measures are company-reported and not independently verified. The new protections were only planned for gradual rollout in the coming weeks, and some features, such as parent notifications, were still in development and not yet live.
 
 [Source](https://openai.com/index/community-safety-report-and-new-protections-for-teens)

@@ -42,10 +42,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "refine [dengue forecasts](https://www.medrxiv.org/content/10.64898/2026.11.05.26367335v1) across more than 5,500 Brazilian municipalities, and [track Ebola spread]"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-17T03:21:35+00:00",
-  "path": "articles/google/2026/11371d5175f359ec60c7"
+  "path": "articles/google/2026/11371d5175f359ec60c7",
+  "classification_input_hash": "1340f72af90ab467a2e693f328e30ba7ab73ed7d9136ee06ac765d493d8d8e58"
 }

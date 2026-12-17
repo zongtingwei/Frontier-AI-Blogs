@@ -27,7 +27,7 @@
   "word_count": 1501,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-parental-controls",
   "last_checked_at": "2026-12-17T03:26:15+00:00",
   "last_error": null,
@@ -46,5 +46,6 @@
   "page_published_at": "2025-09-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "89b16f15aba6718238257657741f3806015cfd8e48b1b0fbcb5971df65913801"
 }

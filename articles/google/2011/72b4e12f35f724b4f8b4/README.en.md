@@ -1,17 +1,17 @@
-# Web Font Customization in Google Sites
+# Over 100 Fonts and More Styling Controls for Google Sites
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-04-27
 
-The blog announced more than 100 new fonts for Google Sites, along with controls for changing font sizes and applying styling to one page or an entire site. The feature was on the Rapid Release track and supported all languages supported by Google Sites; administrators accessed it through Manage site and Color and Fonts.
+The blog announced that Google Sites then offered more than 100 new fonts, font-size controls, and the ability to apply styling selectively to one page or an entire site. Users opened “Manage site” under “More actions” and selected “Color and Fonts” in the left navigation; the feature was on Rapid Release for the four listed Apps editions and all languages supported by Sites.
 
 ## Practical use
 
-Site maintainers could adjust fonts, sizes, and styling per page or across an entire site to improve layout consistency.
+It gives the historical configuration path for adjusting fonts, sizes, and page-level or site-wide styling.
 
 ## Evidence and limitations
 
-This was a historical Rapid Release description. The source does not list specific fonts, browser compatibility, or the full range of styling options.
+The announcement does not list the fonts or demonstrate layout results, and it applied only to Rapid Release domains without scheduled releases enabled; it does not confirm current functionality.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/get-more-creative-with-web-fonts-in.html)

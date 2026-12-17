@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built with a unified multimodal audio-video joint generation architecture, Seedance 2.0 supports four input modalities: text, image, audio, and video"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:45+00:00",
   "content_updated_at": "2026-12-16T10:17:37+00:00",
   "path": "articles/bytedance/2026/724cb3e9025c287db24b",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/seedance-2-0-正式发布"
   ],
   "source_identity": "seed:1770879949203",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "83ac82f4414d9752181c0414253321f9559e6cd3610c491a24fbcfe30a189b66"
 }

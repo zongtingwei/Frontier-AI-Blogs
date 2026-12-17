@@ -1,17 +1,17 @@
-# Google Cloud Connect Adds 38 Languages and a Minimize Toolbar Option
+# 38 more languages and minimize toolbar added to Google Cloud Connect for Microsoft Office
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-03-31
 
-The blog introduced two updates to Google Cloud Connect for Microsoft Office: the interface became available in 38 languages, and the plugin toolbar could be minimized. The update covered Google Apps and the Business, Government, and Education editions.
+The post announces two new features in Google Cloud Connect for Microsoft Office: the plug-in interface now supports 38 languages (including Simplified and Traditional Chinese), and the plug-in toolbar can be minimized. The update applies to Google Apps, Google Apps for Business, Government, and Education editions, and is available from the download page.
 
 ## Practical use
 
-Useful for multilingual teams using the Office plugin and for reducing toolbar space while editing documents.
+Helps Google Apps users understand the plug-in's multilingual support and interface improvements at the time; non-English users can check whether their language (e.g., Simplified or Traditional Chinese) is included before downloading.
 
 ## Evidence and limitations
 
-The article gives no performance, compatibility, or usage-effect data; its language list includes the spellings “Portual” and “Ukranian.”
+Only the two new features and applicable editions are described, with no feature details or usage restrictions; this is historical product update information from 2011, so the features' current status needs separate verification.
 
 [Source](https://workspaceupdates.googleblog.com/2011/03/38-more-languages-and-minimize-toolbar.html)

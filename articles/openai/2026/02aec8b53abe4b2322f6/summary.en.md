@@ -1,8 +1,8 @@
 ---
 article_id: 02aec8b53abe4b2322f6
-source_content_hash: 0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0
-source_summary_hash: 06b6df2babcf9b346376b36370efca632877006252f8d4ab8f626cc3c7746d7a
-generated_at: '2026-12-16T03:46:55+00:00'
+source_content_hash: 80a1a5a8fc6f1e3c650708fa2b6a8e35294c099cae2e8fa3a52122f33d498ea3
+source_summary_hash: 300aa03a0c7a9cc13f7ab935ef9ae022dd211a5452ab49c3018a96812ce0d1b8
+generated_at: '2026-12-17T05:41:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Dots are now available globally on Plus, Pro, Business Standard, 
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:48:17+00:00'
-  input_hash: 3507108e06cbc689738009c63d2a6275d1c577f3e4c687435629ed4d0bebd544
+  checked_at: '2026-12-17T05:42:45+00:00'
+  input_hash: ada50e957bc4fb1d0719c731951d2577c608a5c840759995d7c58b4979529c2d
 ---
 
-# Bringing Dots to More People in ChatGPT
+# Bringing dots to more people in ChatGPT
 
-OpenAI announced that Dots, a proactive personal assistant, is now available globally to ChatGPT Plus, Pro, Business Standard, and Business Premium users, with expanded availability in the EEA, UK, and Switzerland, and enabled by default in Enterprise workspaces. Dots can handle recurring tasks such as monitoring bill increases, tracking listings, resolving schedule conflicts, assigning bug reports, summarizing budget variances, and following up on sales pipelines. The post also describes features including sign-in checkout via ChatGPT Wallet and 1Password, multi-channel contact via Slack and iMessage, an activity view, a directory of 10,000+ plugins, and a privacy center.
+OpenAI is rolling out Dots, a proactive assistant for recurring tasks, globally on ChatGPT Plus, Pro, Business Standard, and Business Premium plans, expanding to the EEA, UK, and Switzerland, with Enterprise workspaces enabled by default. Dots can monitor bills and price changes, search apartments across sites, organize schedules, connect to email, calendar, 1Password, ChatGPT Wallet checkout, and over 10,000 apps like OpenTable and Instacart. New features include smoother sign-in and checkout, contacting dots via more channels such as iMessage/RCS and CarPlay, viewing and deleting in-progress tasks in an activity view, and a new Dots Privacy Center for privacy settings.
 
 ## Practical use
 
-Readers can learn Dots' availability scope, concrete personal and work use cases, integrated app list, and the Enterprise free trial through January 13, 2027, to evaluate team deployment or personal task automation.
+Helps users understand which plans, regions, and contact channels Dots currently covers, plus concrete personal and enterprise use cases such as developers triaging bug reports and finance teams summarizing department budget variances. Enterprise teams can use it to plan deployment and controls during the free trial period before January 13, 2027.
 
 ## Evidence and limitations
 
-The content is an official OpenAI product announcement, and the personal and business scenarios are official examples or self-reported use cases, not independently verified results. ChatGPT Wallet is limited to US Plus and Pro users, and some features (such as email addresses and meeting assistance) are still in development.
+The stated personal and business benefits are official examples or self-reported observations, not independent evaluations. ChatGPT Wallet is limited to US Plus and Pro users, and tasks in Codex or ChatGPT Work still count against subscription usage limits.
 
 [Source](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)

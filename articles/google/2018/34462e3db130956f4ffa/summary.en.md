@@ -1,30 +1,30 @@
 ---
 article_id: 34462e3db130956f4ffa
 source_content_hash: 4010061d0cd81472d8caf2c97c0050010a7f7e93fa076094a8c6b334d9c5dab8
-source_summary_hash: eacccb33b9454a193b8a56b462261a35ecb15000715ed322569c158c56e62f2b
-generated_at: '2026-11-16T12:51:52+00:00'
+source_summary_hash: 1ef11d847d8ceec650540a96eeaca692fc7ed3410d03915c94e9c91a742951b7
+generated_at: '2026-12-17T05:36:34+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: we’re removing some Drive metrics from the Admin console Reports API
-  starting May 29th, 2018
+model: k3.1-pro-highspeed
+source_anchor: we’re removing absolute count metrics, which have been replaced by
+  activity based metrics
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:51:52+00:00'
-  input_hash: 81af0f9e8c56516079b8385b06001e774e832d35e6253ff61d0a0869ce294d93
+  checked_at: '2026-12-17T05:36:34+00:00'
+  input_hash: 1eb11a711b87ff0bc5729b5fae67bf8ca94320f15acf76f46525264f8a1683b1
 ---
 
-# Reminder: Absolute Metrics Removed from the Admin Console Reports API
+# Reminder: Drive Absolute Count Metrics Removed from the Admin Console Reports API
 
-The blog reminds readers that starting May 29, 2018, absolute count metrics for Google Drive would be removed from the Admin console Reports API and replaced by activity-based metrics. The change had been announced earlier, and the Admin console interface had been updated in October 2017. The old metrics would no longer be available through the Reports API after that date.
+The blog reminded readers that, starting May 29, 2018, some Google Drive absolute count metrics would be removed from the Admin console Reports API because they had been replaced by activity-based metrics. The old metrics would no longer be available through that API. Google said the change had been announced a year earlier and that the Admin console interface had been updated the previous October.
 
 ## Practical use
 
-Scripts and data pipelines using the Drive reporting API needed to move to activity-based metrics and review reports or alerts that depended on absolute counts.
+It provides a historical migration deadline and reminds administrators and developers of that period to replace dependencies on old absolute count metrics with activity-based metrics.
 
 ## Evidence and limitations
 
-The source gives the removal date and metric category but no specific field names, replacement mapping, or migration code; it is a 2018 change reminder.
+This is only a product-change reminder. It does not enumerate affected metrics, replacement fields, or code-migration steps, and it does not establish the API's current status.
 
 [Source](https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html)

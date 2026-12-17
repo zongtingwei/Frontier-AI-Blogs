@@ -36,10 +36,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This post covers the two kinds of artifacts our teams make, examples of each, how routines and live data keep living artifacts current"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-17T03:21:35+00:00",
-  "path": "articles/anthropic/2026/a7700370014aade4c01c"
+  "path": "articles/anthropic/2026/a7700370014aade4c01c",
+  "classification_input_hash": "57526b24f29448873ae194ead0c7604b2c95dc4e464fb6e715e7ea825bfc546e"
 }

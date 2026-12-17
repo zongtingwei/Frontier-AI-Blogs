@@ -1,17 +1,17 @@
-# Download Options for Offline Gmail
+# Offline Gmail Adds Message Timeframe and Label Download Options
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2009.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2009-11-05
 
-The blog introduces new offline settings for Offline Gmail: in the 'Offline' section of Gmail settings, 'Download options' lets users pick a timeframe for messages downloaded for offline use (e.g., 4 days, 1 month), and 'Change label settings' allows choosing 'All', the selected timeframe, or 'None' per label.
+The blog explained that Gmail users with offline access enabled could open the Offline settings and choose a timeframe for downloaded messages, such as four days or one month. Under Change label settings, they could select All, Timeframe selected, or None for each label; the chosen timeframe would appear among the label options. The feature covered Standard, Premier, Education, and Partner Editions and all languages supported by Gmail Labs.
 
 ## Practical use
 
-Helps Gmail users who have offline enabled control how much content is cached offline, avoiding unnecessary downloads.
+These controls allowed administrators and users to limit offline message downloads by age and label according to storage and reading needs.
 
 ## Evidence and limitations
 
-Applies to Standard, Premier, Education, and Partner Editions and all languages supported by Gmail Labs; this is a 2009 historical update announcement describing features as they existed then.
+Offline access had to be enabled first. The post describes download management only, not offline sending, attachment handling, or the current Gmail interface.
 
 [Source](https://workspaceupdates.googleblog.com/2009/11/download-options-for-offline-gmail.html)

@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "ae79789d94cd7109ccbdb46ab5deccbe8d99f220072675a265b45dfebc0c6d33",
   "word_count": 1891,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We use dedicated training to improve the models behind health conversations in ChatGPT",
+    "life-sciences": "ChatGPT can now draw on relevant information you’ve connected in Health to help you compare a new result with prior tests"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/health-in-chatgpt",
   "last_checked_at": "2026-12-17T03:23:06+00:00",
   "last_error": null,
@@ -50,5 +56,6 @@
   ],
   "page_published_at": "2026-07-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "76cd591380ecb67a1b93116ce2c30f91cb5bca546161e0936abea6e538e4ded0"
 }

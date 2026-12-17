@@ -31,13 +31,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "one of our latest general-purpose multimodal models"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:43+00:00",
   "content_updated_at": "2026-12-16T10:17:35+00:00",
   "path": "articles/bytedance/2026/f848729f229f19b9462d",
   "aliases": [],
   "source_identity": "seed:1771205892121",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "a0a11d627e17508c16db96fcb3178077d074839826d8c482d4df52ca4e4d4c47"
 }

@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "08289d24896b7a48a2aa15aa0e261f800e40350f1d0838942bf5947bdf8e753f",
   "word_count": 239,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.1‑Codex‑Max is our new frontier agentic coding model"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
   "last_checked_at": "2026-12-17T03:25:35+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2025-11-19",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d260fc8dc006ce37043639a1ef6b4c3bdb2cb5284212d9677262f1d9eb28aa51"
 }

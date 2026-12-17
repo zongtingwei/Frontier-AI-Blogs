@@ -1,29 +1,29 @@
 ---
 article_id: f660a523e8341b2f2052
-source_content_hash: c842d9e6bedd742026fa444b01a1525e8717d93da0aed6e590a57a7b664d254a
-source_summary_hash: 34503205f8098fca233bfb5da918c592386226589880cc9ea56b6b8510804823
-generated_at: '2026-11-16T13:06:24+00:00'
+source_content_hash: 4e810b02997a065af19b9b562b56b47fc2ed2f9c2d22630135fe44d97447296b
+source_summary_hash: fdf445e008e3e984bbf68a9f80fc35084ac58685103a9bdf714abad239d5d845
+generated_at: '2026-12-17T05:37:30+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: The workshop aims to promote open-source, sharing, and reproducibility
+model: k3.1-pro-highspeed
+source_anchor: All accepted papers will be presented as posters
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:06:24+00:00'
-  input_hash: 12581fb660d8025718b254feb0c3515752252366328dfe0b1bec583946053226
+  checked_at: '2026-12-17T05:37:30+00:00'
+  input_hash: 52312c07e42f197a9ff2c948b003b4dd7b43d3ef34ce6f7c9a813031edd4579e
 ---
 
-# ICLR 2025 SCI-FM Workshop Call for Open Foundation-Model Science
+# ICLR 2025 SCI-FM Workshop Call for Papers and Open-Science Topics
 
-ByteDance introduced the Open Science for Foundation Models (SCI-FM) Workshop held during ICLR 2025, focused on promoting open source, sharing, and reproducibility for foundation models, and invited industry researchers to submit papers. Topics included open datasets, open models, training protocols, evaluation, compute efficiency, multimodal models, interactive and agent systems, and replication of proprietary systems; short and regular papers had page limits of 6 and 9 pages. The announcement lists submission and notification dates, poster presentation, oral talks, and awards.
+The first SCI-FM Workshop was scheduled for April 24–28, 2025, during ICLR in Singapore. Its call covered open datasets, foundation models, training and alignment, evaluation, compute efficiency, multimodality, agents, and replication of proprietary systems. Short and regular papers had main-text limits of 6 and 9 pages respectively; all accepted papers would be posters, with about 3 selected for short oral presentations and 2 for outstanding paper awards. The submission deadline was February 10, 2025.
 
 ## Practical use
 
-Useful for finding the SCI-FM topic scope, submission format, OpenReview site, key dates, and reviewer-registration information.
+It provides a record of the submission scope, length limits, and schedule, and outlines the data, training, replication, and evaluation issues included in open science for foundation models.
 
 ## Evidence and limitations
 
-The announcement concerned a 2025 workshop, with a submission deadline of February 10, 2025, so the schedule is historical. It does not provide later acceptance results or paper contents.
+This is a call for papers with historical deadlines and should not be treated as a current submission channel or schedule. Acceptance counts and onsite arrangements reflect the announcement, and no paper-review outcomes are provided.
 
 [Source](https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models)

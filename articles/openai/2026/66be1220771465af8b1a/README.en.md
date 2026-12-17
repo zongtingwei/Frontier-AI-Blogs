@@ -4,14 +4,14 @@
 
 Published: 2026-05-08
 
-OpenAI describes how it safely deploys the Codex coding agent internally: sandboxes define write and network boundaries, approval policies require human confirmation for out-of-bounds or high-risk actions, and an Auto-review mode auto-approves low-risk requests. Network access is restricted by managed policies to expected destinations, credentials are stored in the system keychain and bound to enterprise workspaces, and OpenTelemetry logs export prompts, approval decisions, tool executions, and network proxy events for analysis by compliance platforms and an internal AI security triage agent.
+The post describes how OpenAI deploys the Codex coding agent internally with safety controls: sandboxes define execution boundaries with approval policies deciding when human confirmation is needed; network policies allow only expected destinations and block unknown domains; and credentials are stored in the OS keyring and bound to the ChatGPT enterprise workspace. Cloud-hosted configuration, macOS managed preferences, and local requirements files enforce a unified baseline, and OpenTelemetry exports agent logs for analysis by a compliance platform and an AI security triage agent.
 
 ## Practical use
 
-Provides concrete controls for managing coding agents in enterprise environments — sandboxes, approval policies, network allowlists, credential management, and agent-native telemetry — and shows how logs can distinguish expected behavior, mistakes, and security incidents needing escalation.
+Offers security teams and enterprises a reference model for governing agent-based tool deployments, covering sandbox-plus-approval combinations, network access restrictions, credential identity management, and audit use of agent-native logs.
 
 ## Evidence and limitations
 
-The content is OpenAI's own account of its internal deployment practices, an official report rather than an independent audit; specific configuration details are in the official configuration docs, and the setup is not a general-purpose security solution.
+The content is OpenAI describing its own deployment practices; availability of some capabilities (such as Auto-review mode and compliance-platform logs) varies by product and subscription tier. The post provides no quantitative assessment of security outcomes.
 
 [Source](https://openai.com/index/running-codex-safely)

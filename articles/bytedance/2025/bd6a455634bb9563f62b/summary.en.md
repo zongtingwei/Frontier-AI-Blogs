@@ -1,29 +1,30 @@
 ---
 article_id: bd6a455634bb9563f62b
-source_content_hash: 8a4108464bba1e1c7e990720bdb0673a749cf6fb5e192576001fe72c7f30eef1
-source_summary_hash: 1f82f59fa0838bcdc32be86fce0f778d578f29b6627fa903ea2ac12e91487259
-generated_at: '2026-11-16T08:45:41+00:00'
+source_content_hash: aac12ce29857c3dcb5232caec80079d0126c8eade04d96d3c3754873bc91f9ee
+source_summary_hash: 0ce51bccfdae0327b382841ed79535b6ebf77ea11486a28de27854a6416adac6
+generated_at: '2026-12-16T12:54:05+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: achieved accuracies of 79.4% on AIME25 and 81.2% on AIME24, outperforming
+model: k3.1-pro-highspeed
+source_anchor: By employing model-centric data and training parameter configurations,
+  the open-source 4B-parameter model Qwen3-4B achieved accuracies
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:56+00:00'
-  input_hash: fb4d7ccb2b55aad899eafcc312ae231414ec6b298331e08a0c743b10fbb739fe
+  checked_at: '2026-12-16T12:54:05+00:00'
+  input_hash: 8c1c110a883409f5fce61a73ee08330f2c5aeb0b0cfc94f70adcf2475e1aa6c0
 ---
 
-# POLARIS: ByteDance Seed's Open-Source RL Recipe Lets Qwen3-4B Approach a 235B Model on Math Reasoning
+# POLARIS: A Model-Adaptive Reinforcement Learning Recipe for Small Models
 
-ByteDance Seed, with the University of Hong Kong and Fudan University, released the POLARIS reinforcement learning method, whose core idea is customizing data and hyperparameters to a specific model. Key elements: building and dynamically updating a hard-problem data distribution (53K items filtered from DeepScaleR-40K and AReaL-boba-106k), initializing from a 'controlled exploration zone' with staged dynamic sampling temperature adjustment (1.4 for Qwen3-4B), YaRN (factor 1.5) for length extrapolation, and training directly at maximum length (40K) rather than short-to-long. After just 700 RL steps, Qwen3-4B reached 79.4% on AIME25 and 81.2% on AIME24, surpassing some larger closed-source models; YaRN raised accuracy on answers over 32K tokens from 26% to over 50%.
+POLARIS, developed by ByteDance Seed with the University of Hong Kong and Fudan University, dynamically selects difficult samples and adjusts sampling temperatures for each target model, while using YaRN length extrapolation and multi-stage long-context RL. After 700 RL steps, Qwen3-4B reached 79.4% on AIME25 and 81.2% on AIME24, which the team describes as close to Qwen3-235B. For responses exceeding 32K tokens, YaRN raised accuracy from 26% to above 50%; the methodology, data, code, and models were open-sourced.
 
 ## Practical use
 
-Readers can reuse the open-sourced configurations for data construction, dynamic temperature adjustment, YaRN length extrapolation, and staged training-length choices for small-model RL math training; training scripts, data, and models are on GitHub and Hugging Face.
+It supplies reproducible methods for updating data difficulty, defining and dynamically adjusting temperature regimes, applying RoPE extrapolation, and selecting training lengths for small-model mathematical-reasoning RL experiments.
 
 ## Evidence and limitations
 
-Results come from officially reported evaluations on five reasoning benchmarks such as AIME24/25, mainly covering Qwen3-4B, Qwen3-1.7B, and DeepSeek-R1-Distill-Qwen-7B. Conclusions on temperature zoning and training-length strategies derive from experiments and may need recalibration for other models, so they are not universally optimal.
+Conclusions are based mainly on three models, five reasoning benchmarks, and specific long-text samples. Comparable AIME performance does not imply equivalent general capability. Optimal temperatures, first-stage lengths, and data distributions vary by model, and the team explicitly states that no universal hyperparameter exists.
 
 [Source](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning)

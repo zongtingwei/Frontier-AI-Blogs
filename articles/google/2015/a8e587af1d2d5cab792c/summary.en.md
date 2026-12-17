@@ -1,30 +1,30 @@
 ---
 article_id: a8e587af1d2d5cab792c
 source_content_hash: 233d6830edb0d332f0e51481a9d4a5207a31ca4f3216ebac47ab1b35096ca693
-source_summary_hash: bf17ac2ead492f507eaefa05e524cb989e7d745d152a504d1ba4e30c30e60341
-generated_at: '2026-11-16T12:56:17+00:00'
+source_summary_hash: 570bec4b97eb67ae03cec92968eabdfc08eeaaa14fab5b44054c4b6291f17599
+generated_at: '2026-12-17T05:36:33+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: New versions of the Google Docs, Sheets and Slides apps are now available
-  on Google Play and the App Store
+model: k3.1-pro-highspeed
+source_anchor: New features include real-time spell-checking in documents (new for
+  iOS only)
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:56:17+00:00'
-  input_hash: a74aefb3e1c464813c5cb60c95ed3ed383b4529bf391baabdccae52545ddc3d7
+  checked_at: '2026-12-17T05:36:33+00:00'
+  input_hash: c5eac96eb641b69b1817fc37e4d13b00aa7f400c219aa0f12c614ed1a2dcb36b
 ---
 
-# New Versions of the Google Docs, Sheets, and Slides Apps for Android and iOS
+# Updates to the Google Docs, Sheets, and Slides mobile apps
 
-The blog announces new versions of Google Docs, Sheets, and Slides on Google Play and the App Store. Features include real-time spell-checking in documents on iOS, link insertion on Android, hiding spreadsheet rows and columns, grouping shapes in presentations, and Touch ID support on iOS for unlocking the apps.
+The blog announced that new versions of the Google Docs, Sheets, and Slides mobile apps were then available on Google Play and the App Store. Documents gained real-time spell-checking exclusively as a new iOS feature, while the Android apps supported inserting links; spreadsheets could hide rows or columns, and presentations could group shapes. The iOS apps also supported unlocking all three apps with a Touch ID fingerprint. The release covered both Rapid release and Scheduled release, with no Google Apps editions specifically excluded.
 
 ## Practical use
 
-Mobile users could use this information to determine whether the update included needed features and improve editing workflows on supported platforms.
+This record helps identify the platform-specific mobile features available at the time and determine whether document proofreading, spreadsheet organization, slide editing, and app unlocking were supported in the relevant versions.
 
 ## Evidence and limitations
 
-The post describes the features and app stores available at that time but gives no exact version numbers, device compatibility details, or later support status.
+This is a 2015 product release record. It lists features and release tracks but provides no operating instructions, device or operating-system requirements, performance tests, or information about current availability.
 
 [Source](https://workspaceupdates.googleblog.com/2015/01/new-versions-of-google-docs-sheets-and.html)

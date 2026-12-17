@@ -1,30 +1,30 @@
 ---
 article_id: ae343c98fde97531a90c
 source_content_hash: 0ddd2de3e88cb7df84b72a35a6f27df47b62ea9d0d518356325d51ac57ef00c4
-source_summary_hash: 2638dac14a81ef2687b21d47d132805af1f5192ef293ed06123e4443ef4052e9
-generated_at: '2026-11-16T12:57:29+00:00'
+source_summary_hash: c6645d2ac9de565ed4807e0a7924fc8a091dab1513818b92f0fa10b36c34ba10
+generated_at: '2026-12-17T05:36:27+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: lets you view Gmail attachments and save files directly to Google Drive
-  without ever leaving Gmail
+model: k3.1-pro-highspeed
+source_anchor: view Gmail attachments and save files directly to Google Drive without
+  ever leaving Gmail
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:57:29+00:00'
-  input_hash: d39c25384edce418b24d34e9a83db9469ba2db1e4a3fa43f99fb521cb28f6fe6
+  checked_at: '2026-12-17T05:36:27+00:00'
+  input_hash: 8566011e69a608c325f2cb51dd3e063497739aeaaaa6c0e79d66e3b46082855e
 ---
 
-# View and Save Gmail Attachments Directly to Drive
+# View Gmail Attachments and Save Them Directly to Drive
 
-Gmail would show attachment previews at the bottom of messages, with full-screen viewing for images or documents. Hovering over a preview would reveal a Drive button that saves the attachment directly to Google Drive without leaving Gmail.
+The blog says a feature rolling out over the following days would let users view Gmail attachments and save files directly to Google Drive without leaving Gmail. Previews would appear at the bottom of an email; clicking an image or document preview opened a full-screen view, while hovering over a preview exposed a Drive button for saving. It was on Rapid release for Business, Education, and Government editions.
 
 ## Practical use
 
-This reduces switching between Gmail and Drive when reviewing and filing email attachments.
+This reduces switching between email and storage and supports direct attachment viewing and filing into Drive.
 
 ## Evidence and limitations
 
-The post said the feature would roll out over several days on the Rapid release track. It did not specify supported file types, storage limits, or final availability timing; the listed editions were Google Apps for Business, Education, and Government at that time.
+This 2013 rollout notice does not confirm completion of the rollout, enumerate all supported file types, or provide performance data. It does not establish current behavior.
 
 [Source](https://workspaceupdates.googleblog.com/2013/11/view-and-save-gmail-attachment-directly.html)

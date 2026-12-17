@@ -1,28 +1,28 @@
 ---
 article_id: 285b188a14fccd68e69b
 source_content_hash: 798f692dfb6895ae934b4b483ff336313d2fac8eb3bf80eab7e1a323ad77016a
-generated_at: '2026-11-16T11:44:32+00:00'
+generated_at: '2026-12-17T05:36:34+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
+generator: k3.1-pro-highspeed
 batch_id: 798f692dfb6895ae934b
 source_anchor: admins can now pin up to five links to the top of the left-hand navigation
   menu
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T11:44:31+00:00'
+  checked_at: '2026-12-17T05:36:33+00:00'
   source_content_hash: 798f692dfb6895ae934b4b483ff336313d2fac8eb3bf80eab7e1a323ad77016a
   reading_scope: full_text
 ---
 
-# Admin console 可固定最多五个导航链接
+# 管理控制台支持将链接固定到导航栏顶部
 
-Google Admin console 允许管理员将最多五个链接固定到左侧导航菜单顶部。固定常用页面可以减少点击次数，并更快进入经常访问的管理区域。
+博客介绍，管理员当时可在 Admin console 左侧导航菜单顶部固定最多五个链接，以便更快进入常用管理页面、减少点击。该功能默认开放，不影响终端用户。Rapid Release 和 Scheduled Release 域自2023年7月5日起逐步推出，功能可见最长需要15天，适用于所有 Google Workspace 客户。
 
-**阅读价值：**负责 Workspace 管理的人员可把高频使用的设置页面置顶，缩短日常配置和排查路径。该功能默认提供给管理员，终端用户无需进行任何操作。
+**阅读价值：**管理员可把高频页面放到导航栏顶部，缩短重复查找路径；也可据此确认该功能的默认状态、发布节奏和客户适用范围。
 
-**证据与限制：**博客仅说明该功能当时对所有 Google Workspace 客户开放，并从 2023 年 7 月 5 日起在 Rapid 和 Scheduled Release 域逐步推出，显示可能最多延迟 15 天。文章没有提供节省点击次数的量化数据。
+**证据与限制：**博客只说明导航入口和发布安排，没有量化节省时间或提升效率的效果，也未介绍固定、取消固定的具体操作；内容不代表当前控制台界面。
 
 [原文](https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html)

@@ -4,14 +4,14 @@
 
 Published: 2024-06-07
 
-The article explains how Voice Engine generates audio closely matching a speaker's style from text and roughly 15 seconds of voice sample, using diffusion denoising without fine-tuning the model for individuals. OpenAI reviews its internal testing, preset-voice products, and trusted-partner trials, and describes safeguards including explicit consent from original speakers, disclosure of synthetic voices, watermarking, and active monitoring; at the time, custom voice creation was not broadly available.
+The post explains Voice Engine's technical basis: a text-to-speech model that generates human-like audio from just text and a 15-second speech sample, without speaker-specific fine-tuning, using a diffusion process that gradually denoises random noise. Developed in late 2022, it powered ChatGPT's voice mode in September 2023, drove six preset voices in the TTS API in November 2023, and was previewed to a small number of trusted partners for custom voices in March 2024. Safety measures include usage policies barring impersonation without consent (requiring explicit permission from the original speaker and disclosure to listeners), plus watermarking and proactive monitoring.
 
 ## Practical use
 
-Helps clarify the difference between short-sample voice generation and speaker-specific fine-tuning, and offers a reference for designing consent, labeling, and staged rollout in voice products.
+Explains the generation mechanism (15-second sample plus text, diffusion denoising, no fine-tuning), the official deployment timeline (ChatGPT Voice Mode, TTS API, partner pilot), and the safety constraints in place at the time, useful for assessing synthetic voice applications and risks.
 
 ## Evidence and limitations
 
-No quantitative test results on audio quality, speaker similarity, or anti-abuse measures are provided. GPT-4o's audio capabilities and risks are discussed separately in the article and cannot be directly equated with Voice Engine.
+Voice Engine was not broadly available at the time; custom voice was only previewed to a small set of trusted partners. Safety measures and watermarking are company-reported with no independent verification, and GPT-4o-related risks and mitigations were only said to be covered in a later system card.
 
 [Source](https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research)

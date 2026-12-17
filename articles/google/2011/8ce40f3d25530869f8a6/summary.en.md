@@ -1,30 +1,30 @@
 ---
 article_id: 8ce40f3d25530869f8a6
 source_content_hash: 2601163e5c4d14e2f6587d0e7164519ad1d38b067362d0dae8c076aea5190d04
-source_summary_hash: 8ef06edb2426c506a46aea1dc6525357d42218c1062f24e3cf53c7c2679af9d6
-generated_at: '2026-11-16T12:58:24+00:00'
+source_summary_hash: 9f14d9298adb5feae2933e17655ff1a327da91fcb2e572f4d0478b9a7baaf02e
+generated_at: '2026-12-17T05:36:25+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Using Client Handlers, your application can now respond to events in
-  the browser
+model: k3.1-pro-highspeed
+source_anchor: your application can now respond to events in the browser without the
+  need
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:58:24+00:00'
-  input_hash: 2091223a857929d1d9c64f7f5eac8f37c0cfc7ee5a8ab8ab81f50d1363c74977
+  checked_at: '2026-12-17T05:36:25+00:00'
+  input_hash: 8e9c78ad855270545f2702fde4998bddfb1a4853b946fddb6d3445d173972beb
 ---
 
 # Google Apps Script Adds Client Handlers and Validators
 
-Google Apps Script added Client Handlers and Validators. Client Handlers let applications respond to browser events without a round trip to Google Apps Script servers, while Validators let handlers check simple or complex conditions before invocation.
+The blog introduced Client Handlers and Validators for building more responsive Google Apps Script applications. Client Handlers allowed applications to respond to browser events without a round trip to Google Apps Script servers, while validators let handlers check simple and complex conditions before invocation; the update covered Google Apps and its Business, Government, and Education editions.
 
 ## Practical use
 
-Developers could use client-side handlers to reduce interaction latency and validators to prevent handlers from running when conditions were not met, supporting more responsive applications.
+It explains the intended uses of these features for reducing server round trips and validating conditions before handler invocation.
 
 ## Evidence and limitations
 
-The blog described the mechanisms and supported editions but provided no latency reduction figures, benchmarks, or application outcomes.
+The announcement includes no code examples, performance measurements, or detailed compatibility information and does not establish that the interfaces remain available.
 
 [Source](https://workspaceupdates.googleblog.com/2011/11/google-apps-script-client-handlers-and.html)

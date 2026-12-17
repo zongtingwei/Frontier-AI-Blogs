@@ -1,17 +1,17 @@
-# Qwen-Image-2.1 Released: A Compact, Efficient Model Unifying Image Generation and Editing
+# Qwen-Image-2.1 Unifies Image Generation and Editing
 
 [Alibaba Qwen blogs](../../../../indexes/en/qwen/README.md) · [Browse by year](../../../../indexes/en/qwen/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-20
 
-The blog introduces the open-source Qwen-Image-2.1 model, which unifies text-to-image generation and image editing, with a visual generation component containing just 7B parameters and 32 Single-Stream DiT layers. It supports native transparent image generation and editing, extraction of RGBA subjects from photos, and a mixed-granularity attention architecture with KV cache reuse to improve inference efficiency. Editing supports up to 10 reference images and local changes guided by circles, scribbles, or separate masks, alongside improvements in portrait identity preservation, product consistency, text rendering, portrait lighting, and other aspects of image quality.
+The blog introduced the open-source Qwen-Image-2.1, whose visual generation component contains 32 Single-Stream DiT layers and seven billion parameters and unifies text-to-image generation with editing. Mixed-granularity attention applies token-level causal masking to text and chunk-level masking to images, while KV cache reuse reduces overhead in multi-image editing. The model natively generates and edits transparent images, extracts RGBA subjects from photographs, accepts up to ten reference images, supports circle or separate-mask local editing, and addresses portrait and product consistency, panoramas, infographics, and storyboards.
 
 ## Practical use
 
-The features and examples cover transparent layers, composition from multiple reference images—including group portraits, virtual try-on, and interior arrangement—and local editing, helping readers assess suitability for design assets, e-commerce displays, and visual storytelling. Model weights are available on GitHub, Hugging Face, and ModelScope.
+It supports evaluation of single-model workflows for transparent assets, multi-subject composition, virtual try-on, localized edits, and visual storytelling, and offers a reference design for caching static inputs to improve multi-image editing efficiency.
 
 ## Evidence and limitations
 
-The claims come from the official blog, with performance comparisons based on Qwen-Image-Bench and no third-party verification provided. Editing examples are selected by the authors, actual results vary by task, and the blog provides neither detailed quantitative evaluation data nor numerical inference timings.
+Claims about quality, texture, and efficiency rely mainly on official descriptions, examples, and Qwen-Image-Bench graphics. The text provides no complete scores, test conditions, or independent reproduction, so general superiority over other models cannot be established.
 
 [Source](https://qwen.ai/blog?id=qwen-image-2.1)

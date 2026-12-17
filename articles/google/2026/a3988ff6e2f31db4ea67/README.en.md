@@ -1,17 +1,17 @@
-# Edit entire presentations with Gemini in Google Slides
+# Gemini Can Edit Entire Google Slides Presentations
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-30
 
-Gemini in Google Slides now supports editing multiple slides or an entire presentation at once. From the sidebar, a single prompt can batch-update content, unify fonts and colors, merge or add slides, and match styles based on reference files in Google Drive. Edits apply directly to natively editable slides, can be undone via undo and version history, and are English-only at launch.
+The blog introduces single-prompt editing of multiple slides or an entire Google Slides deck, including fonts, backgrounds, color schemes, content grounded in Drive files, slide consolidation or expansion, and matching another presentation's style. Gemini edits native, editable slides and provides a change summary; users can make further adjustments and revert changes with undo or version history.
 
 ## Practical use
 
-Lets Slides users quickly unify styling, rewrite content, and restructure whole decks via prompts instead of manual per-slide edits; admins can note that there are no admin controls and check eligibility by edition.
+It supports bulk updates to old lessons or reports, consolidation of selected slides, and deck-wide style corrections while preserving human review and rollback options.
 
 ## Evidence and limitations
 
-Available only in specified editions (Business/Enterprise Standard and Plus, Google AI Pro and Ultra), English-only at launch, and a promotional higher usage allowance applies until December 1, 2026, after which per-user usage limits take effect.
+At launch it supported English only and had no admin control. Extended rollout began October 29, 2026 and could exceed 15 days. Promotional higher limits for multi-slide creation lasted at least through December 1, followed by per-user limits. Access was restricted to listed business, enterprise, and AI editions, and generated edits still required content and citation review.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html)

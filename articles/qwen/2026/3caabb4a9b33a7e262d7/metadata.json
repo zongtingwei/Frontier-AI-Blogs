@@ -48,11 +48,12 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/3caabb4a9b33a7e262d7",
   "aliases": [],
   "source_identity": "qwen:qwen-robotmanip",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "efb78f68e5cf32a99421b76748af840ab2ef08d78f0c8b5dc66ede1767438e0a"
 }

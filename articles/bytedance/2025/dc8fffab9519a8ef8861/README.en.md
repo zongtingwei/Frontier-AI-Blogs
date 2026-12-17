@@ -1,17 +1,17 @@
-# GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning
+# GR-RL: Continuous Real-Robot Shoe Lacing with Reinforcement Learning
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-12-02
 
-ByteDance's Seed team introduces GR-RL, a framework for long-horizon, high-precision dexterous manipulation that completes shoe lacing on a real robot. The method has three stages: offline RL with counterfactual negative-sample labeling of teleoperated trajectories via a critic model to filter low-quality segments; data augmentation using bimanual mirror symmetry; and online exploration via a 51.5M-parameter noise predictor in latent space with dual-buffer policy fine-tuning of a flow model policy. The team reports success rates of 61.6% after data filtering, 72.7% after mirror augmentation, and 83.3% after roughly 150 rounds of real-robot online RL, with emergent behaviors like automatic retries and scene adjustments.
+The blog introduces ByteDance Seed's GR-RL, which uses a Critic Transformer to score actions and combines offline RL data filtering, dual-arm mirror augmentation, and online steering RL to address suboptimal demonstrations and the mismatch between training and execution. On ByteMini-v2, shoe-lacing success rose from 45.7% for GR-3 to 61.6%, 72.7%, and finally 83.3% across the stages, with about 150 real-world closed-loop exploration episodes online. The team also observed recovery behaviors such as retrying after a lace slipped.
 
 ## Practical use
 
-Shows a concrete training recipe for VLA models on deformable-object, millimeter-precision, long-horizon tasks, with engineering details on negative-sample construction, mirror augmentation, latent-space exploration, and dual-buffer online RL that can be referenced for reproduction or transfer to similar manipulation tasks.
+It provides a concrete multi-stage recipe for long-horizon, millimeter-precision manipulation of deformable objects, including counterfactual failure samples, latent-space exploration, dual replay buffers, and stage-wise ablations.
 
 ## Evidence and limitations
 
-Success rates come from company-reported real-robot experiments in a blog post, limited to the shoe-lacing task on the ByteMini-v2 platform; no independent evaluation of cross-task generalization or other environments is provided.
+The results are reported by the team for a specified eyelet-threading task on ByteMini-v2 with sparse rewards and do not establish generality across robots or tasks. Behavioral drift remains under sparse, noisy rewards, potentially because of limited noise-predictor capacity or difficult credit assignment in latent action space.
 
 [Source](https://seed.bytedance.com/en/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning)

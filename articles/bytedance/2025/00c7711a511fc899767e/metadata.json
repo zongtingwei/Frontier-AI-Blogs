@@ -45,10 +45,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "UltraMem, a new sparse model architecture. UltraMem effectively addresses high inference costs and memory access issues during MoE inference, achieving 2-6x faster inference speeds"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:42+00:00",
   "content_updated_at": "2026-12-17T03:27:59+00:00",
-  "path": "articles/bytedance/2025/00c7711a511fc899767e"
+  "path": "articles/bytedance/2025/00c7711a511fc899767e",
+  "classification_input_hash": "8144b732970c6a35e98952d4f359342b6cada85101097c7491b27076b366b0a5"
 }

@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For finance teams, dots gather each department’s budget and flag discrepancies at month-end, leaving more time to investigate why the numbers don’t match."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
   "content_updated_at": "2026-12-17T03:21:55+00:00",
-  "path": "articles/openai/2026/02aec8b53abe4b2322f6"
+  "path": "articles/openai/2026/02aec8b53abe4b2322f6",
+  "classification_input_hash": "737fbf4841aab4415ba4c81761b59828a9b78fd6978f03cc5f4e3eb91c85a6ff"
 }

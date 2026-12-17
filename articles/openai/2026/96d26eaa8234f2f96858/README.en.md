@@ -1,17 +1,17 @@
-# The Sora feed philosophy
+# The Sora Feed Philosophy
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-02-03
 
-The blog explains Sora's feed design principles: optimizing for creativity, user-controllable tunable ranking, prioritizing connection (such as the Cameo feature), and balancing safety with freedom. It describes signals personalization may use, including user activity in Sora, ChatGPT history, content interactions, author signals, and safety signals, with an option to disable ChatGPT data use in settings. Safety measures include built-in guardrails at generation time, automated scanning, filtering for teen accounts, and human review plus takedowns via reports.
+OpenAI's explainer page describes four principles of the Sora feed: optimizing creativity, user control (adjustable ranking, parents can disable personalization and manage teen continuous scrolling), prioritizing connection (Cameo-related content first), and balancing safety with freedom. Personalization signals include user activity in Sora, ChatGPT history, content interactions, author signals, and safety signals; ChatGPT history can be disabled in Settings under Data Controls. Safety guardrails are set at generation, all content is scanned by automated tools plus human review and report-and-removal mechanisms, and removed content categories are listed, such as graphic sexual content, violence, hate, self-harm, and likeness reproduction without consent. The page notes that as of April 26, 2026, the Sora product is no longer available.
 
 ## Practical use
 
-Readers can learn the official explanation of Sora's ranking principles, available personalization controls (such as disabling ChatGPT data use and parental controls), and content moderation and reporting mechanisms—useful for researchers or parents seeking product policy details.
+Useful for understanding Sora's feed ranking principles, the specific categories of personalization signals, how to turn off ChatGPT history's role in recommendations, and the multi-layer content moderation mechanism with its prohibited content list.
 
 ## Evidence and limitations
 
-This is an official policy page, not an independent evaluation. The blog notes that as of April 26, 2026, the Sora product is no longer available; the features and policies described reflect the design at that time, and actual implementation details should be checked against official policy pages.
+It is only a philosophy and mechanism explainer with no algorithm details, data, or effectiveness results; parental controls depend on ChatGPT features; the product was discontinued as of April 26, 2026, so the description reflects that period.
 
 [Source](https://openai.com/index/sora-feed-philosophy)

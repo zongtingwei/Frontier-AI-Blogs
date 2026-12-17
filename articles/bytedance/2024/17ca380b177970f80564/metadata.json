@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "在模型架构、训练框架、推理优化等方面持续探索创新"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:46+00:00",
   "content_updated_at": "2026-12-17T03:28:15+00:00",
-  "path": "articles/bytedance/2024/17ca380b177970f80564"
+  "path": "articles/bytedance/2024/17ca380b177970f80564",
+  "classification_input_hash": "cbbeb94453062aa82906e2ce6a38793049eb86d8c6d114995593401b1716d58a"
 }

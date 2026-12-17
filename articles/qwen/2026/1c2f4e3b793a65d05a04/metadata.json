@@ -61,13 +61,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today we introduce **Qwen3.7-Max**, our latest proprietary model designed for the agent era.",
+    "productivity": "Qwen3.7-Max serves as your advanced coworker for real-world productivity. Its powerful agent capabilities fundamentally streamline professional workflows"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:03+00:00",
   "content_updated_at": "2026-11-16T08:39:03+00:00",
   "path": "articles/qwen/2026/1c2f4e3b793a65d05a04",
   "aliases": [],
   "source_identity": "qwen:qwen3.7",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "02f80645001a875d4cd6786d77ce28a79312ca99de1a400624683a5298cc7fb3"
 }

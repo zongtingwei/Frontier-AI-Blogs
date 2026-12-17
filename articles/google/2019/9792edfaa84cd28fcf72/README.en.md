@@ -1,17 +1,17 @@
-# G Suite Quick Access Side Panel in Drive
+# G Suite quick-access side panel in Google Drive
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-02-26
 
-G Suite added the side panel to Drive on the web, allowing users to access Calendar, Keep, and Tasks while working in Drive, Gmail, Calendar, or Docs, Sheets, and Slides. The panel was intended to support quick information retrieval and task completion without leaving the current application.
+The blog explained that the side panel could then be opened in Drive on the web to use Calendar, Keep, and Task. The same panel was available in Drive, Gmail, Calendar, and Editor products including Docs, Sheets, and Slides, with the aim of reducing app switching while viewing information or completing tasks. It was on by default for all G Suite editions. Full one-to-three-day rollouts began on February 26, 2019 for Rapid Release domains and March 4 for Scheduled Release domains.
 
 ## Practical use
 
-Users could check schedules, consult Keep notes, or handle Tasks while editing files, reducing switching between applications.
+Users can consult calendars, notes, and tasks beside their Drive workspace instead of looking them up in separate apps. The cross-product entry points, default state, and rollout dates also support training and historical change verification.
 
 ## Evidence and limitations
 
-The post describes access and workflow benefits but provides no productivity measurements. The feature was on by default for all G Suite editions.
+Reduced switching and increased productivity describe the official design intent rather than measured results. The blog provides no detailed task workflows, restrictions, or current availability, and eligibility is stated only in terms of G Suite editions at the time.
 
 [Source](https://workspaceupdates.googleblog.com/2019/02/drive-side-panel.html)

@@ -64,10 +64,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed Prover is constructed upon the Lean proof assistant and trained using multi-stage reinforcement learning"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:27+00:00",
   "content_updated_at": "2026-12-17T03:26:45+00:00",
-  "path": "articles/bytedance/2025/0bfd1e7b0e2a300e6b76"
+  "path": "articles/bytedance/2025/0bfd1e7b0e2a300e6b76",
+  "classification_input_hash": "2c3aa4706363c3403f3c58086ecce8217d37f9f03cb4691e773a2865f1615b0e"
 }

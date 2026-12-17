@@ -1,17 +1,17 @@
-# New Version of Google Apps Connector for Blackberry Enterprise Services (Release 1.5)
+# Google Apps Connector 1.5 Adds BlackBerry Enterprise Service Capabilities
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2009.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2009-11-24
 
-The blog announces Release 1.5 of the Google Apps Connector for Blackberry Enterprise Services. New features include support for up to 500 users per Blackberry Enterprise Server, 64-bit Windows support, support for Blackberry Professional Software, hosted support for multiple companies on a single server, and enhanced logging.
+The blog announced that Google Apps Connector Release 1.5 allowed administrators to run up to 500 users per BlackBerry Enterprise Server. It also added 64-bit Windows support, BlackBerry Professional Software support, hosted support for multiple companies on one server, and enhanced logging. The release applied to Premier and Education Editions and was available through the official download page.
 
 ## Practical use
 
-Useful for administrators on Premier and Education Editions to assess the connector's expanded capacity, system compatibility, and multi-tenant support, and to download via the linked page.
+This provides a historical reference for administrator capacity, server-system compatibility, multi-company hosting, and the scope of the release.
 
 ## Evidence and limitations
 
-This is a 2009 historical product update announcement; features reflect the state at that time and may not be available today. No capacity testing details are provided.
+This is a 2009 release notice covering only the stated version and editions. It does not establish current compatibility, download availability, or capacity limits.
 
 [Source](https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html)

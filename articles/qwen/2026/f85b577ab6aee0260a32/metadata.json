@@ -41,13 +41,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3.8-LiveTranslate adopts a Hybrid-MoE-based Thinker–Talker two-module design"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/f85b577ab6aee0260a32",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-livetranslate",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "4e809aebcf199b02363c7712a3d9f8eda274639ff39a39bca3cc68450295ee28"
 }

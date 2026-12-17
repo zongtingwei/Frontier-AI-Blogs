@@ -1,0 +1,71 @@
+{
+  "id": "1f8b772d297f55630f55",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2608.30730",
+  "canonical_url": "https://arxiv.org/pdf/2608.30730",
+  "final_url": "https://arxiv.org/pdf/2608.30730",
+  "aliases": [
+    "https://arxiv.org/pdf/2608.30730"
+  ],
+  "published_at": "2026-09-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/1f8b772d297f55630f55",
+  "content_hash": "a21ec1aa11d4e52e11401ae02c0ee83633dbdfd260801a08274b2d1c23a1333a",
+  "file_hash": "9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82",
+  "file_path": "files/9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82.pdf",
+  "pages": 64,
+  "extraction_quality": {
+    "pages": 64,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82",
+      "content_hash": "a21ec1aa11d4e52e11401ae02c0ee83633dbdfd260801a08274b2d1c23a1333a",
+      "path": "files/9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82.pdf",
+      "archived_at": "2026-12-17T05:49:32+00:00"
+    }
+  ],
+  "word_count": 42783,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T10:19:19+00:00",
+  "first_archived_at": "2026-12-17T05:49:32+00:00",
+  "last_checked_at": "2026-12-17T05:49:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=e-commerce-bench"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "1 Qwen Team, Alibaba Group      2 Taobao & Tmall Group, Alibaba Group",
+    "reason": "Authors affiliated with Qwen Team, Alibaba Group (and Taobao & Tmall Group, Alibaba); HKUST affiliation not a valid company ID.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T13:01:01+00:00"
+  },
+  "content_updated_at": "2026-12-17T05:49:32+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate 18 frontier models across seven dimensions, including year-end assets, and find that no single model dominates.",
+    "productivity": "an LLM agent concurrently runs multiple online stores, researching the market, negotiating with suppliers to source inventory, optimizing sales strategies, fulfilling orders, handling returns, and managing cash flow"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T05:49:32+00:00",
+  "classification_input_hash": "64a6a93703c5087a12e80f3ef64d4a1981258208bb7b7255878f40bb112bee3d"
+}

@@ -30,13 +30,22 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It adds vision capabilities for the first time and delivers major gains in instruction following, long-context understanding",
+    "productivity": "we built thousands of realistic workspaces and tens of thousands of tasks spanning fund research, equity analysis, quantitative strategies, asset allocation",
+    "life-sciences": "Hy4 Reconstructs a 3D Mouse Embryo from 7 Million Cells in 1.5 Hours on a Single Machine"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:40+00:00",
   "content_updated_at": "2026-12-16T10:17:16+00:00",
   "path": "articles/tencent/2026/28ee44f671f2b5ae5145",
   "aliases": [],
   "source_identity": "hunyuan:100129",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "02770381b6918f7b100951257617a910141941e56d8cd0ef7cb9c681cf38c38f"
 }

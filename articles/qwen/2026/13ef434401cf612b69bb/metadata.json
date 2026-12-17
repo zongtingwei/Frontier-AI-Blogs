@@ -79,13 +79,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we are launching Qwen3.8-Omni-Flash, our next-generation native omnimodal model. Its core objective is to strengthen agent capabilities",
+    "productivity": "Qwen3.8-Omni-Flash further extends agentic applications centered on audio and video, delivering strong results across workflows such as video editing"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/13ef434401cf612b69bb",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-omni-flash",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "37b2bcf51f780b32eee92a702c3453134d92a1984b7d5b39d3ff6dc9923ab10f"
 }

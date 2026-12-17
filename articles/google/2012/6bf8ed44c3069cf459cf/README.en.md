@@ -1,17 +1,17 @@
-# Scheduled Release Track Features Update 7/31/12: Offline Document Creation
+# Scheduled Release Update: Offline Document Creation
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2012.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2012-08-01
 
-The blog announces that Documents users will be able to create documents offline, requiring the latest version of Chrome or ChromeOS and the Google Drive Chrome app. No new features are planned for release to Scheduled Release track domains on August 7th.
+The blog stated that Documents users would be able to create documents offline, provided they ran the latest version of Chrome or ChromeOS and installed the Google Drive Chrome app. It also said there were no new features to announce for the intended August 7 release to these domains; the information applied to domains using Scheduled Release.
 
 ## Practical use
 
-Users of Scheduled Release track domains can learn the prerequisites (Chrome/ChromeOS version and Google Drive Chrome app) for offline document creation and deploy them in advance.
+Clarifies the historical software prerequisites for offline document creation and separates that feature notice from the August 7 schedule, which contained no new features.
 
 ## Evidence and limitations
 
-The feature depends on the latest Chrome or ChromeOS and the Google Drive Chrome app; it applies to Scheduled Release track Google Apps editions, and the date was a plan at the time.
+The announcement did not describe offline synchronization scope, storage limits, or other editing capabilities. Its versions and dates are historical and should not be treated as current configuration requirements.
 
 [Source](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update.html)

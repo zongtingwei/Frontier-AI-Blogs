@@ -33,10 +33,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our frontier cybersecurity model with state-of-the-art performance for cyber defense",
+    "productivity": "The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-17T03:21:35+00:00",
-  "path": "articles/google/2026/624afa75f327c5f9ad8d"
+  "path": "articles/google/2026/624afa75f327c5f9ad8d",
+  "classification_input_hash": "d31a20687dc780f26405df5bf615dd9363ca0c5b08710cb86da33609b68d21d1"
 }

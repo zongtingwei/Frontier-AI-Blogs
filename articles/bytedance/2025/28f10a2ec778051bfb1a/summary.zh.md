@@ -1,27 +1,27 @@
 ---
 article_id: 28f10a2ec778051bfb1a
-source_content_hash: d6d86029f4b6da0932326ce367958958187e48042561b206e4182712b63ebe1d
-generated_at: '2026-11-16T08:44:05+00:00'
+source_content_hash: 1321b90d780fefd4b65ef971c84768e30eb0a3ed70958010cffe94898ee2902c
+generated_at: '2026-12-16T12:54:01+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: d6d86029f4b6da093232
-source_anchor: achieving state-of-the-art (SOTA) performance on 38 out of 60
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 1321b90d780fefd4b65e
+source_anchor: The pre-training of Seed1.5-VL is divided into three phases
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:44:04+00:00'
-  source_content_hash: d6d86029f4b6da0932326ce367958958187e48042561b206e4182712b63ebe1d
+  checked_at: '2026-12-16T12:54:00+00:00'
+  source_content_hash: 1321b90d780fefd4b65ef971c84768e30eb0a3ed70958010cffe94898ee2902c
   reading_scope: full_text
 ---
 
-# Seed1.5-VL 技术报告发布：图像、视频、GUI 与游戏的多模态解决方案
+# Seed1.5-VL技术报告：图像、视频、GUI与游戏多模态方案
 
-博客介绍字节跳动 Seed 团队发布的 Seed1.5-VL，由 532M 参数的 SeedViT、MLP 适配器和 20B 激活参数的 MoE 语言模型组成，预训练使用超过 3T 多模态数据 token。官方报告其在 60 个公开基准中的 38 个达到 SOTA，视频理解 19 个基准中 14 个 SOTA，GUI 智能体任务 7 个中 3 个 SOTA。技术报告详述三阶段预训练、结合拒绝采样与强化学习的后训练，以及多模态并行框架等基础设施设计。
+Seed1.5-VL由532M参数的SeedViT、MLP适配器和20B激活参数的MoE语言模型组成，预训练使用超过3万亿多模态token，并分三阶段扩展对齐、知识和长序列能力，后训练结合SFT、RLHF与RLVR。官方评测称其60个公开基准中38项达到SOTA，19项视频基准中14项、7项GUI任务中3项达到SOTA；训练设施还采用分组视觉token负载均衡和定制数据加载器。
 
-**阅读价值：**了解 VLM 的数据构建、分阶段训练流程、混合奖励强化学习和针对视觉编码器与语言模型负载不均衡的并行训练方案；文中 API、GitHub 示例代码和技术报告链接可用于复现或应用。
+**阅读价值：**可用于参考视觉编码器与MoE语言模型的组合、可切换思考模式的多模态后训练，以及视觉与语言计算不均衡时的并行和数据加载设计。
 
-**证据与限制：**性能数据为官方自报基准评测结果，模型在细粒度感知（计数、找差异、空间关系）、复杂推理和视频事件时序推断上仍存在局限；文中能力示例为官方演示，实际效果需自行验证。
+**证据与限制：**结果来自团队当时公开基准与内部评测，不能等同于独立复测。官方承认其在不规则排列、相似颜色、遮挡下的细粒度感知，华容道、迷宫等高层推理，以及视频动作和事件顺序判断上仍有不足。
 
 [原文](https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game)

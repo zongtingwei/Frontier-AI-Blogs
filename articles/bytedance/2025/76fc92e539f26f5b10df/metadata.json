@@ -40,9 +40,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Today, ByteDance Seed released **Seed Diffusion Preview**, an experimental diffusion language model."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:15+00:00",
   "content_updated_at": "2026-12-16T10:17:49+00:00",
   "path": "articles/bytedance/2025/76fc92e539f26f5b10df",
@@ -50,5 +54,6 @@
     "https://seed.bytedance.com/zh/blog/seed-research-每秒推理速度-2146-tokens-扩散语言模型-seed-diffusion-preview-发布"
   ],
   "source_identity": "seed:1788419759074",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "0e631153c8f0040f53d5862e0caf95869ae4e52b4614bd2acf9e8b36fd07b2d0"
 }

@@ -1,17 +1,17 @@
-# Path to Astra: critical capabilities and frontier safeguards
+# Path to Astra: Critical Cybersecurity Capability Assessment and Frontier Safeguards
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-01
 
-OpenAI announced that Astra has reached the Critical cybersecurity capability threshold under its Preparedness Framework, making it the company's first model at that level. With appropriate tools and access, it can find previously unknown vulnerabilities and build exploit chains without step-by-step human guidance. Evaluations showed a 100% score on ExploitBench, higher arbitrary code execution rates with fewer tokens on an internal benchmark of 20 V8 high-severity vulnerabilities, discovery of two zero-day vulnerabilities (being reported to maintainers), and full exploit chains in hardened browsers and operating systems. Safeguards include Astra refusing 91.5% of jailbreak cyber requests (versus 59% for GPT-5.6 Sol), layered measures such as activation classifiers, chain-of-thought monitoring, and stricter boundaries for high-risk users; the post also covers a training pause and infrastructure hardening after the Hugging Face incident, plus release plans.
+OpenAI's official blog reports that, under its Preparedness Framework, Astra has reached the Critical cybersecurity capability threshold, the first model rated at that level: in evaluations it scored a perfect result on ExploitBench, and in internal benchmarks and expert assessments it found previously unknown vulnerabilities and built usable exploit chains. Alongside the release, OpenAI delayed some development and strengthened safeguards against cyber misuse and unauthorized model behavior, including raising the rate of refusing harmful requests (91.5% versus GPT-5.6 Sol's 59%), alignment training, and chain-of-thought monitoring. Advanced cybersecurity features will initially be available to a small group of testers, then extended to defensive uses via Daybreak Blue.
 
 ## Practical use
 
-Useful reference for AI safety evaluation and governance research on frontier model cyber capability rating standards, the Critical threshold definition, layered safeguard design (model refusal, system classifiers, misalignment monitoring), and deployment restrictions.
+Readers can learn the specific criteria for designating a model as Critical, the evaluation methods (public and internal benchmarks, expert assessments, honeypot testing), and the layered safety measures taken before release, as well as the false-positive suspensions and review process users may encounter.
 
 ## Evidence and limitations
 
-All figures come from OpenAI's self-reported assessments; Astra's results were obtained with Daybreak Blue access rather than the default production configuration. Jailbreak refusal and honeypot results reflect specific test conditions, safeguard effectiveness lacks independent verification, and the model is unreleased with system card details pending.
+Astra has not yet been formally released, and detailed safety and alignment test results will appear in the system card at launch; some figures (such as the 91.5% refusal rate and honeypot comparisons) come from specific test conditions without production safeguards enabled and do not represent everyday use. Vulnerability disclosure is still ongoing.
 
 [Source](https://openai.com/index/path-to-astra)

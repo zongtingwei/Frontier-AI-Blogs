@@ -1,29 +1,29 @@
 ---
 article_id: 7b237ff6c3d81f4e7e4e
 source_content_hash: 99d4bf6927271bd679e33b761b15531556eb2529f75e7e5d9438a2ff374f29a9
-source_summary_hash: 0d64b8c211f3fba6667fd4e8ca4f4507237fd1cbd9ba2a50105e387d8f20eeaa
-generated_at: '2026-11-16T12:58:39+00:00'
+source_summary_hash: 83f77b1d23dcf2e0ef609086e6fcaf2d4c3317524993e63bb54d532d3b401c28
+generated_at: '2026-12-17T05:40:38+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: A new version of the Google Apps Directory Sync tool is now available
+model: glm-5.3-flash
+source_anchor: with improvements to stability and performance
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T12:58:39+00:00'
-  input_hash: 115e9fac19e8a4e7ab5a8921ddcf1b126a01fc653f9e98c4493124e976c94ffc
+  checked_at: '2026-12-17T05:42:41+00:00'
+  input_hash: e630a60f48c1180278fc4bde94fba6973ecd665614c63dfa51843e4dac20f2c3
 ---
 
-# New Google Apps Directory Sync Tool Version Available
+# New version of Google Apps Directory Sync tool available for download
 
-The blog announces a new version of the Google Apps Directory Sync tool with stability and performance improvements. It was available for Google Apps for Business, Government, and Education editions, with access through a download page and further details in the release notes.
+The blog announces that a new version of the Google Apps Directory Sync tool is available for download, with improvements to stability and performance. The tool applies to Google Apps for Business, Government, and Education editions. Users can get it from the official download page and view detailed changes on the release notes page.
 
 ## Practical use
 
-Useful for directory-sync administrators planning an update and reviewing the release notes for possible stability and performance effects.
+Administrators can download the new Directory Sync tool to get stability and performance improvements, and check the release notes for the specific updates.
 
 ## Evidence and limitations
 
-The post gives no version number, specific performance metrics, fix list, or compatibility details; it only states that a new version was available at that time.
+The blog does not describe the specific improvements or give a version number. It was published in 2011, so the information reflects the product state at that time.
 
 [Source](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html)

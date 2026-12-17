@@ -1,30 +1,29 @@
 ---
 article_id: 6bf8ed44c3069cf459cf
 source_content_hash: 3342a75dab3e9cbe42f82b8b52defbbf6ed8862b13cb19124884a30c3442df47
-source_summary_hash: 9510f112a888fb2884c6dfa5ba40b78d5be080d9857c5a703d45a6765993d6a2
-generated_at: '2026-11-16T12:45:43+00:00'
+source_summary_hash: aaf792cb58faf2a49b40dd8546b399180ed4b6e49aed4319a2887a1d2fee5251
+generated_at: '2026-12-17T05:36:32+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: You must be running the latest version of Chrome or ChromeOS and install
-  the Google Drive Chrome app
+model: k3.1-pro-highspeed
+source_anchor: Users will have the ability to create documents offline
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:43+00:00'
-  input_hash: b2d2c27b29c732a522f7a7be8d452b0a3606531ff8f61ae12705091b1e226a7e
+  checked_at: '2026-12-17T05:36:32+00:00'
+  input_hash: 575720fc06d7f1a7476a37ff24eb61abe0bfaa6bbc5f9f05022dc5ae82445ee4
 ---
 
-# Scheduled Release Track Features Update 7/31/12: Offline Document Creation
+# Scheduled Release Update: Offline Document Creation
 
-The blog announces that Documents users will be able to create documents offline, requiring the latest version of Chrome or ChromeOS and the Google Drive Chrome app. No new features are planned for release to Scheduled Release track domains on August 7th.
+The blog stated that Documents users would be able to create documents offline, provided they ran the latest version of Chrome or ChromeOS and installed the Google Drive Chrome app. It also said there were no new features to announce for the intended August 7 release to these domains; the information applied to domains using Scheduled Release.
 
 ## Practical use
 
-Users of Scheduled Release track domains can learn the prerequisites (Chrome/ChromeOS version and Google Drive Chrome app) for offline document creation and deploy them in advance.
+Clarifies the historical software prerequisites for offline document creation and separates that feature notice from the August 7 schedule, which contained no new features.
 
 ## Evidence and limitations
 
-The feature depends on the latest Chrome or ChromeOS and the Google Drive Chrome app; it applies to Scheduled Release track Google Apps editions, and the date was a plan at the time.
+The announcement did not describe offline synchronization scope, storage limits, or other editing capabilities. Its versions and dates are historical and should not be treated as current configuration requirements.
 
 [Source](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update.html)

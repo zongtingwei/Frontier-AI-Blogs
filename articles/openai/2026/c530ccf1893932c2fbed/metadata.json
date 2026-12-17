@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-12T02:39:06+00:00",
   "content_updated_at": "2026-12-17T03:21:47+00:00",
-  "path": "articles/openai/2026/c530ccf1893932c2fbed"
+  "path": "articles/openai/2026/c530ccf1893932c2fbed",
+  "classification_input_hash": "a9d3de8c9f9366b88fcd9fde50aeed9b6aa2b0d4a7c09e126d9c9b319d215e4a"
 }

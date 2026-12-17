@@ -50,9 +50,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "POLARIS, a novel Reinforcement Learning (RL) training method. This carefully designed scaling RL method enables small models to achieve mathematical reasoning capabilities comparable to super-large models."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:17+00:00",
   "content_updated_at": "2026-12-16T10:17:50+00:00",
   "path": "articles/bytedance/2025/bd6a455634bb9563f62b",
@@ -60,5 +64,6 @@
     "https://seed.bytedance.com/zh/blog/seed-research-4b-模型数学推理接近-235b-表现-seed-最新强化学习配方全面开源"
   ],
   "source_identity": "seed:1788418022926",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "4f5785ff5985e2561d1b5c34784db17359a3adfb3e547c7d771081df2d05b73d"
 }

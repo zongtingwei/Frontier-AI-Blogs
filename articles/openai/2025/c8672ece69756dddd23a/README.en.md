@@ -1,17 +1,17 @@
-# GPT‑5.1 Instant and GPT‑5.1 Thinking System Card Addendum
+# GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-11-12
 
-This system-card page summarizes GPT‑5.1 Instant's improvements in conversation, instruction following, and adaptive reasoning, plus Thinking's finer allocation of thinking time. OpenAI says safety mitigations largely carry over from GPT‑5, and this addendum updates baseline safety metrics and notes that pre-deployment evaluations incorporated mental-health-related scenarios and unhealthy emotional attachment.
+OpenAI introduced GPT-5.1 Instant and GPT-5.1 Thinking as the next generation of the GPT-5 family. Instant has stronger conversational ability, better instruction following, and adaptive reasoning that lets it decide when to think before responding; Thinking adjusts its thinking time more precisely per question, while Auto routes queries to the most suitable model. Safety mitigations are largely the same as the GPT-5 system card, with the addendum providing updated baseline safety metrics for the new versions.
 
 ## Practical use
 
-Useful for locating the scope of GPT‑5.1 safety evaluations and understanding how the new system card relates to the original GPT‑5 system card.
+Provides official descriptions of the two models' conversation, instruction following, adaptive reasoning, and thinking-time control, plus the expanded pre-deployment safety evaluation scope covering mental health and emotional reliance assessments.
 
 ## Evidence and limitations
 
-The supplied text is only an introduction page, without specific safety metrics, test results, or full methodology, so model safety cannot be compared from it; the evaluations also do not constitute clinical-effectiveness evidence.
+The page is a brief introduction; safety mitigations carry over from the earlier GPT-5 system card, and the addendum only gives updated baseline safety metrics without specific evaluation numbers or detailed results.
 
 [Source](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1)

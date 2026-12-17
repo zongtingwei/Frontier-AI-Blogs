@@ -1,29 +1,30 @@
 ---
 article_id: a3988ff6e2f31db4ea67
-source_content_hash: 8ace3f8fa4760bfd23bd82bf8c1be76cf4fea1ab418fbc06cf9cfac742743e54
-source_summary_hash: 891e8b83c909f53757d7bc40fb40238ddce267c946f822d46f515ac402097dbd
-generated_at: '2026-11-16T08:44:51+00:00'
+source_content_hash: 8cc42eca7dfabed6276de9ca8e4a4adc1f026e1f1db35ea2a0428402198b6b5f
+source_summary_hash: bb3175677e666033c6dcfc148be8a47bedefa89604cd141abc2c881bcf3b8319
+generated_at: '2026-12-16T12:54:02+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: edit multiple slides or an entire presentation at once
+model: k3.1-pro-highspeed
+source_anchor: Gemini determines which slides need to change and applies edits directly
+  to your native, editable slides
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:37+00:00'
-  input_hash: 59c8ebe35434f9e3d0520c447a63182f6374a5a0e995b135b153d99fbd06dd03
+  checked_at: '2026-12-16T12:54:03+00:00'
+  input_hash: 75a80307a136d5182886c639c832802575b26fc8495f1e57e5333b0d0cb5c657
 ---
 
-# Edit entire presentations with Gemini in Google Slides
+# Gemini Can Edit Entire Google Slides Presentations
 
-Gemini in Google Slides now supports editing multiple slides or an entire presentation at once. From the sidebar, a single prompt can batch-update content, unify fonts and colors, merge or add slides, and match styles based on reference files in Google Drive. Edits apply directly to natively editable slides, can be undone via undo and version history, and are English-only at launch.
+The blog introduces single-prompt editing of multiple slides or an entire Google Slides deck, including fonts, backgrounds, color schemes, content grounded in Drive files, slide consolidation or expansion, and matching another presentation's style. Gemini edits native, editable slides and provides a change summary; users can make further adjustments and revert changes with undo or version history.
 
 ## Practical use
 
-Lets Slides users quickly unify styling, rewrite content, and restructure whole decks via prompts instead of manual per-slide edits; admins can note that there are no admin controls and check eligibility by edition.
+It supports bulk updates to old lessons or reports, consolidation of selected slides, and deck-wide style corrections while preserving human review and rollback options.
 
 ## Evidence and limitations
 
-Available only in specified editions (Business/Enterprise Standard and Plus, Google AI Pro and Ultra), English-only at launch, and a promotional higher usage allowance applies until December 1, 2026, after which per-user usage limits take effect.
+At launch it supported English only and had no admin control. Extended rollout began October 29, 2026 and could exceed 15 days. Promotional higher limits for multi-slide creation lasted at least through December 1, followed by per-user limits. Access was restricted to listed business, enterprise, and AI editions, and generated edits still required content and citation review.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html)

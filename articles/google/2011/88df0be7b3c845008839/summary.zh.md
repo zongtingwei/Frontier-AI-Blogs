@@ -1,28 +1,28 @@
 ---
 article_id: 88df0be7b3c845008839
 source_content_hash: e536fc86f154c386c67233ab70e56caa208863f578d92312883276213ce77a6d
-generated_at: '2026-11-16T12:45:59+00:00'
+generated_at: '2026-12-17T05:44:45+00:00'
 language: zh-CN
-method: batch_source_review
-generator: glm-5.3-flash
+method: api_reading
+generator: k3.1-pro-highspeed
 batch_id: e536fc86f154c386c672
-source_anchor: Version 4.0 of the Google Apps Connector for BlackBerry Enterprise
-  Server is now available
+source_anchor: Google Apps Connector for BlackBerry Enterprise Server is now available
+  with the following new updates
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:58+00:00'
+  checked_at: '2026-12-17T05:44:45+00:00'
   source_content_hash: e536fc86f154c386c67233ab70e56caa208863f578d92312883276213ce77a6d
   reading_scope: full_text
 ---
 
-# Google Apps Connector for BlackBerry Enterprise Server 4.0 版发布
+# Google Apps Connector for BlackBerry Enterprise Server 4.0 更新
 
-博客介绍当时发布的 Google Apps Connector for BlackBerry Enterprise Server 4.0 版，新增两项更新：Free/Busy 空闲时间查询，以及对 BlackBerry Enterprise Server 5.0.3 的支持。适用于 Google Apps for Business、Government 和 Education 版，官方提供下载页面和更多说明链接。
+博客介绍，Google Apps Connector for BlackBerry Enterprise Server 4.0 当时已发布，新增忙闲状态查询，并支持 BlackBerry Enterprise Server 5.0.3。适用产品版本包括 Google Apps for Business、Government 和 Education，用户可通过博客提供的官方下载页面获取更新，并查阅官方说明了解更多信息。
 
-**阅读价值：**使用 BlackBerry Enterprise Server 的企业 IT 管理员可据此确认升级内容并获取下载与说明入口。
+**阅读价值：**帮助当时使用该连接器的管理员确认4.0的新增功能、支持的服务器版本和适用产品范围，并找到下载与说明入口。
 
-**证据与限制：**为 2011 年 8 月公告，仅列出两项变更，未提及兼容性细节或后续版本。
+**证据与限制：**原文仅列出更新内容、适用版本和访问方式，未提供部署步骤、兼容性细节、性能评估或问题修复清单；属于历史产品信息。
 
 [原文](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-connector.html)

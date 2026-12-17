@@ -1,17 +1,17 @@
-# Dola-Seed-2.0-Preview Model Release on Arena
+# Dola-Seed-2.0-Preview Released on Arena Leaderboards
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-02-16
 
-On 2026-02-16, Dola-Seed-2.0-Preview, described as a general-purpose multimodal model, was released on Arena's Text and Vision leaderboards with reported strong results. The model is explicitly labeled experimental and not final. The community is invited to try it via arena.ai.
+The blog said the general-purpose multimodal model Dola-Seed-2.0-Preview had been released on the Arena Text and Vision leaderboards, with the developer reporting impressive results. The model was still being tested before finalization, and the community was invited to try it at arena.ai.
 
 ## Practical use
 
-Readers learn the release status of this preview model and where to try it, and can test its text and vision capabilities on the Arena leaderboards.
+The post provided the Arena access point available at that time and indicated that the preview covered both text and vision evaluation.
 
 ## Evidence and limitations
 
-The post is only a short release announcement with no model size, evaluation methodology, or specific scores; the claimed good results are self-reported without evidence. The model is in preview and the final version may differ.
+No leaderboard positions, scores, evaluation methods, or technical details were supplied. “Impressive results” was the developer’s characterization, and the experimental preview’s performance could not establish the capabilities of a final version.
 
 [Source](https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena)

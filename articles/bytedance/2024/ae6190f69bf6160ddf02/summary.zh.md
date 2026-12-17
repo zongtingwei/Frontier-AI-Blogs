@@ -1,28 +1,28 @@
 ---
 article_id: ae6190f69bf6160ddf02
-source_content_hash: f74e32af09e9a2824fb6bc08df6cce135ecac61a4e701c2b5fff16bcd76dd4b1
-generated_at: '2026-11-16T13:06:11+00:00'
+source_content_hash: 04fbc6e9971b2cf8d815e41dd80f8ed2b5f2f04d63ad05cef5f9107ca450847a
+generated_at: '2026-12-17T05:37:23+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: f74e32af09e9a2824fb6
-source_anchor: The jointly established SIA Lab aims to achieve foundational breakthroughs
-  in large model technologies
+generator: k3.1-pro-highspeed
+batch_id: 04fbc6e9971b2cf8d815
+source_anchor: SIA Lab focuses on pre-trained large language model technologies and
+  is committed
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:06:11+00:00'
-  source_content_hash: f74e32af09e9a2824fb6bc08df6cce135ecac61a4e701c2b5fff16bcd76dd4b1
+  checked_at: '2026-12-17T05:37:23+00:00'
+  source_content_hash: 04fbc6e9971b2cf8d815e41dd80f8ed2b5f2f04d63ad05cef5f9107ca450847a
   reading_scope: full_text
 ---
 
-# 字节跳动与清华AIR成立大模型联合研究中心
+# 字节跳动与清华AIR成立SIA Lab推进大模型合作
 
-清华大学人工智能产业研究院（AIR）与字节跳动共同成立可扩展智能模型技术联合研究中心（SIA Lab），重点研究预训练大语言模型技术，目标是发展更通用、可扩展的智能系统并服务复杂互联网应用。双方计划结合AIR的基础研究与字节跳动在用户场景、数据、算力和工程方面的优势，推进基础技术研究、产业应用和学术交流。
+博客介绍，10月11日，清华AIR与字节跳动为可扩展大模型智能技术联合研究中心SIA Lab举行成立仪式。中心研究预训练大语言模型，旨在提升互联网及更复杂任务中的智能技术表现，结合AIR的前沿探索和字节跳动的用户场景、数据、算力与工程能力。豆包团队负责人指出，Scaling Law、逻辑推理、学习和记忆仍需深入研究；中心计划聚焦基础技术，并通过沙龙和研讨会推动国内学界与产业界交流。
 
-**阅读价值：**可作为大模型产学研合作组织模式的案例，参考其如何把基础技术探索、工程资源、产业应用和人才培养结合起来。
+**阅读价值：**可据此确认中心的成立主体、研究范围和合作资源，并将Scaling Law、推理、学习与记忆视为其提出的长期研究议题。
 
-**证据与限制：**文章记录的是成立仪式和合作愿景，没有报告具体模型、实验设计、量化结果或已完成的产业应用；文中关于团队能力和应用覆盖的内容主要是机构自述。
+**证据与限制：**内容主要是官方成立公告和致辞，未提供可检验的研究结果或性能提升；通用智能、产业应用和人才培养均为目标，不能当作已经实现的效果。
 
 [原文](https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models)

@@ -1,29 +1,29 @@
 ---
 article_id: 71b99f57ce520584313f
 source_content_hash: ae040af9a471067a434f7039e5eae7ec897151435d95c25f3e2d4e14fedc6fee
-source_summary_hash: 8bc5c1944ebc8b0db9f669249fbfdd87f76ce67f483b1c95836766afcb5e9e2e
-generated_at: '2026-11-16T12:46:18+00:00'
+source_summary_hash: fb5437bf9653d196f57f7b80ab6e91ba9415926f56be5be5badd71b09d8e0c47
+generated_at: '2026-12-17T05:36:24+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: now supports .doc and .docx formats
+model: k3.1-pro-highspeed
+source_anchor: You can now view Microsoft® Word files as attachments in Gmail with
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:46:20+00:00'
-  input_hash: f2df65353b18746e723eb7eef3b49750aa7e021867cdc355d355dd4684160c93
+  checked_at: '2026-12-17T05:36:24+00:00'
+  input_hash: e2392f9e44b4308c0c3dff553b931b3b03a1dd4beaede8c2363440db53064370
 ---
 
-# Google Docs Viewer Now Supports .doc and .docx File Types in Gmail
+# Google Docs Viewer in Gmail Adds Word Attachment Support
 
-The blog announced that Gmail supported one-click previewing of Microsoft Word file attachments, without needing to download, save, and open files in a desktop application. The Google Docs viewer, which already allowed viewing .pdf, .ppt, and .tiff files in the browser, added support for .doc and .docx formats.
+The post explains that .doc and .docx attachments in Gmail could then be previewed by clicking “View” at the bottom of the message, without downloading, saving, and opening them in a desktop application. The Google Docs viewer, which already displayed .pdf, .ppt, and .tiff files in the browser, added these Word formats. It applied to Standard, Premier, Education, and Partner Editions in all languages supported by Gmail.
 
 ## Practical use
 
-Explains the specific operation for viewing Word attachments in Gmail: click 'View' at the bottom of the message to preview, saving download and open steps.
+Identifies the one-click preview entry point for historical Gmail users and the supported attachment formats.
 
 ## Evidence and limitations
 
-A 2010 announcement reflecting the feature state at that time; it applied to Standard, Premier, Education, and Partner Editions.
+It concerns browser previews only, does not imply editing support, and gives no information about rendering fidelity for complex Word documents.
 
 [Source](https://workspaceupdates.googleblog.com/2010/06/google-docs-viewer-now-supports-doc-and.html)

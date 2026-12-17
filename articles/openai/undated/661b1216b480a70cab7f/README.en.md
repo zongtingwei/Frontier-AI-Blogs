@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This is OpenAI's overview page summarizing cases where it detected and disrupted malicious uses of AI. The described process is: automated systems flag potential violation signals, human reviewers investigate cases and assess behavior, the company takes action against accounts and networks that violate its terms, and publishes reports where appropriate. The page lists links to disruption reports from February 2024 to June 2026, including cases such as Russian fake war recruitment.
+OpenAI's topic page aggregates its case studies and reports on detecting and disrupting malicious AI use, covering fraud, malicious cyber activity, and covert influence operations, including a case of a deceptive Russian war recruitment campaign. It describes a four-step process: automated systems flag potential violations, human investigators review activity and connect related cases, violating accounts and networks are removed, and findings are publicly disclosed where appropriate. The page lists links to its 'Disrupting malicious uses of AI' reports from February 2024 through June 2026.
 
 ## Practical use
 
-Offers a quick way to understand OpenAI's official process framework for countering scams, malicious cyber activity, and covert influence operations, with a chronological index to the detailed original reports.
+Useful as an index to the original sources of OpenAI's past malicious-use investigation reports, its detection-to-disclosure workflow, and the tactics of threat actors versus platform responses in each case.
 
 ## Evidence and limitations
 
-The page itself is only a brief introduction and link index; case details require reading the underlying reports. The content reflects OpenAI's own account, and the effectiveness of its detection and enforcement is not independently verified.
+The page is only an index and process overview without case-specific technical details; linked reports must be read separately, and page content reflects the time of publication.
 
 [Source](https://openai.com/index/disrupting-malicious-uses-of-ai)

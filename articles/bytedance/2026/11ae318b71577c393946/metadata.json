@@ -32,9 +32,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we officially introduce Seeduplex, a native full-duplex speech LLM"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:43+00:00",
   "content_updated_at": "2026-12-16T10:17:32+00:00",
   "path": "articles/bytedance/2026/11ae318b71577c393946",
@@ -42,5 +46,6 @@
     "https://seed.bytedance.com/zh/blog/seed-全双工语音大模型发布-懂倾听-抗干扰-走向更自然的交互"
   ],
   "source_identity": "seed:1775551487993",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "d3a03c1d05215a6ec075222239caff196a8e129f4da539e7709b52c50e34693c"
 }

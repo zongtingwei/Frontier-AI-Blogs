@@ -1,30 +1,30 @@
 ---
 article_id: fe33c138dc148779b01c
 source_content_hash: d3f8be759b9b9d9510186a5b923e2c4fcd12f2c88c139d6e815bd9dc9b0d12bd
-source_summary_hash: 4eaaa8795f2dd3ed761194b96ec9f33bc3e13560a51c0963b3498aa57a84f834
-generated_at: '2026-11-16T13:00:38+00:00'
+source_summary_hash: beb904d2659843cd3e5ca73a388ae4412ecce5ff0aa766c8c20db844f8fe565a
+generated_at: '2026-12-17T05:37:18+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: You can now apply a theme to your Gmail inbox to personalize it's look
-  and feel
+  and feel.
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:00:39+00:00'
-  input_hash: 5c9082b65f92d36d03d668f64cbbc884c4f4712ff4695e4203420ad89ae6c0ec
+  checked_at: '2026-12-17T05:37:18+00:00'
+  input_hash: 4b3208d4005ef188010dfa6de7e2cd739a0e34441565296a8bf3729daabd3fd2
 ---
 
 # Themes for the Gmail Inbox
 
-The blog introduced themes for personalizing the appearance of the Gmail inbox. Administrators had to enable “Turn on new features” under “Domain settings” in the administrative control panel, after which users could choose a theme under “Settings” and “Themes.”
+The blog reported that users could apply themes to personalize the appearance of their Gmail inboxes. Rollout had begun and was expected to reach all domains over the next few days; all Gmail languages and Standard, Premier, Education, and Partner Editions were included. Administrators first had to select Turn on new features under Domain settings in the administrative control panel, after which end users could choose Themes under Settings.
 
 ## Practical use
 
-Useful for historical Gmail domain administration, enabling themes and allowing end users to customize the inbox appearance.
+Documents the two-level administrator and end-user activation process and shows that domain-level enablement was required before themes could be applied.
 
 ## Evidence and limitations
 
-Themes were rolling out to all domains over several days at that time. The notice applied to Standard, Premier, Education, and Partner Editions and to languages supported by Gmail.
+This was a 2009 staged-rollout notice. Availability within a few days was an expectation, and the notice did not list theme names, browser requirements, or a confirmed completion date.
 
 [Source](https://workspaceupdates.googleblog.com/2009/03/themes-for-your-gmail-inbox.html)

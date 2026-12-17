@@ -1,30 +1,30 @@
 ---
 article_id: 18ba0c6ad33e9be0d5cf
-source_content_hash: f133ba57c0153c81b35d2da114b8dfb0aa5c4376ebb9348f2231745031660a57
-source_summary_hash: d80c40574ae1ebc5687043bb1ebd646339548f1f2092c69f48ebfcc61eb7b4ca
-generated_at: '2026-12-03T01:54:46+00:00'
+source_content_hash: 60964eb2cac5fb4f31f461d41c20f2dcdae6a1ebdf1e5f3d0785b37d3b75721d
+source_summary_hash: 5c6477500c91b173204956080274cd69e9addf4760a3d0fba0749fd079c8bb1a
+generated_at: '2026-12-17T05:41:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: The comprehensive safety mitigation approach for these models is largely
-  the same
+  the same as that described
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:40+00:00'
-  input_hash: 177628a638ee396c640fe6e109646143caa87b38d8878fb3323f46b04135f6ae
+  checked_at: '2026-12-17T05:42:31+00:00'
+  input_hash: 776bd8b3b4eec893eb84731a0be152c745ba81ed4b4e2218e6b29fb7f8b63535
 ---
 
 # Update to GPT-5 System Card: GPT-5.2
 
-OpenAI introduces GPT-5.2, the latest model family in the GPT-5 series, comprising GPT-5.2 Instant (gpt-5.2-instant) and GPT-5.2 Thinking (gpt-5.2-thinking). The company states that the safety mitigation approach for these models is largely the same as described in the earlier GPT-5 and GPT-5.1 system cards. The update does not detail specific evaluation data.
+This page is an update to OpenAI's GPT-5 system card introducing the GPT-5.2 model series and distinguishing GPT-5.2 Instant (gpt-5.2-instant) from GPT-5.2 Thinking (gpt-5.2-thinking). OpenAI states its safety mitigation approach is largely the same as described in the earlier GPT-5 and GPT-5.1 system cards, with detailed model information in an official blog post.
 
 ## Practical use
 
-Readers can quickly learn the naming structure of GPT-5.2 (Instant and Thinking variants) and the official position that its safety approach carries over from previous system cards, helping them decide whether to consult the original cards.
+Useful for quickly confirming GPT-5.2's official naming, the two variants, and where the safety evaluation documentation is indexed, making it easier to locate the original system cards.
 
 ## Evidence and limitations
 
-This is a brief update notice with no specific capability evaluations, benchmark data, or new safety measure details for GPT-5.2; readers must refer to the linked GPT-5 and GPT-5.1 system cards for that content.
+It is only a brief pointer-style update page with no specific safety evaluation data or model performance results; details require consulting the linked system card versions.
 
 [Source](https://openai.com/index/gpt-5-system-card-update-gpt-5-2)

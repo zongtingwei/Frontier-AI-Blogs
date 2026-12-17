@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "finding an available room on the right floor or with the right equipment shouldn’t require checking rooms one by one"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-12T02:39:02+00:00",
   "content_updated_at": "2026-12-17T03:21:49+00:00",
-  "path": "articles/google/2026/1e10e10c313e79d0c3dd"
+  "path": "articles/google/2026/1e10e10c313e79d0c3dd",
+  "classification_input_hash": "da5d592d9799f805ea8ca6e4e6eb53c6da15f2d479cebc78c8bd0c1c688801f7"
 }

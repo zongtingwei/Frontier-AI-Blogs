@@ -30,10 +30,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude helps you catch up on unread email and draft replies."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-17T03:21:35+00:00",
-  "path": "articles/anthropic/2026/baf5e9e877884a39e958"
+  "path": "articles/anthropic/2026/baf5e9e877884a39e958",
+  "classification_input_hash": "c8d09fc6ed859e122fd6639ba4d1928cf18569f2f3368446c246ab24de870328"
 }

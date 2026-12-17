@@ -1,17 +1,17 @@
-# Gmail 新增自动添加联系人偏好设置
+# Gmail 联系人自动添加偏好设置
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2011.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2011-04-07
 
-博客介绍 Gmail 用户可自行选择发信后是否自动将收件人添加为联系人。设置入口在 Gmail 设置页的 Create contacts for auto-complete 区块。该功能面向 Rapid 发布轨道的域，覆盖 Gmail 支持的全部语言。
+博客介绍，当时 Gmail 用户可选择是否在向他人发送消息后自动添加联系人。该功能面向 Rapid Release 轨道，覆盖 Google Apps、商务、政府和教育版，支持 Gmail 的所有语言；用户可打开 Gmail 设置，滚动到“Create contacts for auto-complete”部分进行配置。
 
 ### 用途
 
-用户可按个人习惯关闭自动添加联系人，减少联系人列表中的冗余条目。
+为查找历史联系人设置提供明确入口，并列出当时的发布轨道、适用版本和语言范围。
 
 ### 证据与限制
 
-Rapid 轨道指在管理员控制面板中未勾选 Enable scheduled releases 的域；博客未说明该选项是否可由管理员统一管控。
+这是2011年的简短功能通知，未说明默认选项，也未提供联系人管理效果、采用情况或后续变更信息。
 
 [原文](https://workspaceupdates.googleblog.com/2011/04/gmail-contacts-auto-add-preference.html)

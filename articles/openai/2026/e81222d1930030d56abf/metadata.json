@@ -40,10 +40,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them.",
+    "productivity": "A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-12T02:39:05+00:00",
   "content_updated_at": "2026-12-17T03:21:47+00:00",
-  "path": "articles/openai/2026/e81222d1930030d56abf"
+  "path": "articles/openai/2026/e81222d1930030d56abf",
+  "classification_input_hash": "e5c5c0890039b60af1ba7752f6d134893283f529b421848f90847aaa7e3d26bd"
 }

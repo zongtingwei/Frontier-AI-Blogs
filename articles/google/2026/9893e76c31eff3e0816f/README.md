@@ -1,17 +1,17 @@
-# Google Workspace 访客账户：通过 Chat 邀请外部人员并统一管理
+# Google Workspace 来宾账号支持与非 Workspace 用户协作
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-03-30
 
-博客宣布推出访客账户：组织成员通过 Chat 私信或空间邀请非 Workspace 外部人员后，系统会在本组织域内创建账户，并自动纳入专用 Workspace Guests 组织单位。访客可参与 Chat、Drive、Docs、Slides、Sheets 和 Meet 协作；管理员可控制邀请权限、管理账户生命周期并配置安全策略，组织保有域内协作数据的所有权。
+博客当时宣布 Google Workspace 来宾账号正式发布，组织可邀请非 Workspace 外部用户通过 Chat 协作，并将安全与数据保护策略扩展到 Docs、Slides、Drive、Sheets 和 Meet。受邀者会在宿主域获得唯一账号并进入“Workspace Guests”组织单元，管理员可控制邀请权限、生命周期和两步验证等策略；组织保留域内数据所有权，来宾不能创建或拥有 Drive 新文件。2026 年 11 月 17 日更新称，创建来宾账号的 API 已由 Beta 转为正式可用。
 
 ### 用途
 
-可用于规划客户、供应商和合作伙伴的协作权限，重点检查外部聊天开关、默认开启的邀请权限，以及访客组织单位的独立安全策略。
+管理员可据此配置外部聊天、来宾邀请、专用组织单元及可信域名，并利用 Directory API 的 is_guest_user 字段识别来宾；user.list 默认也会包含来宾。最终用户可经私信或 Chat Space 发出邀请，外部用户通过邮件注册后协作。
 
 ### 证据与限制
 
-当时面向 Business 和 Enterprise 的 Starter、Standard、Plus 版本分批推出。访客不能创建或拥有新的 Drive 文件；现有外部 Workspace 用户和个人 Google 账户的协作方式不变。访客创建 API 当时仅预告于2026年5月进入公开测试；可信域设置会阻止与个人 Google 账户协作，包括使用工作邮箱创建的个人账户。
+仅适用于列明的 Business 和 Enterprise Starter、Standard、Plus 版本，来宾功能有限。外部 Workspace 用户和消费者 Google 账号的原有协作方式不变；启用可信域名会阻止与消费者 Google 账号协作，来宾也不会自动配置到支持自动用户配置的第三方 SAML 应用。
 
 [原文](https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html)

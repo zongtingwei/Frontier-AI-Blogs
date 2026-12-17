@@ -1,30 +1,30 @@
 ---
 article_id: 9446ae2c30ecd77ae19d
-source_content_hash: b67140d5cdebc8de9250c28f7a39d55918f14ab7ff778508bf0e47b8c2a59947
-source_summary_hash: 0d66c0cd17bc075f23bdfa6f36159a30612e852ddeb95ee5bcb6d7c62a3d1909
-generated_at: '2026-11-16T12:49:04+00:00'
+source_content_hash: d515e081bde6a9cdc3ea486658b906088786bc2aebae60554d106572e3db561b
+source_summary_hash: cdd6bcd9ae059381bfb96d824b92569fbb3efc1e721b4690332827e194186749
+generated_at: '2026-12-17T05:37:34+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Seedream 2.0 also excels in Chinese-language tasks, achieving a 78%
-  usability rate
+model: k3.1-pro-highspeed
+source_anchor: Seedream 2.0 directly utilizes CLIP embedding space distance as a fundamental
+  reward value
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:04+00:00'
-  input_hash: 79ee276f039877495bd8de50b599025610b5bcb1ac6dd0ae2c6ed07a99f5467d
+  checked_at: '2026-12-17T05:37:34+00:00'
+  input_hash: 59b6ea6e3fe20bc42ca0aa284209538aa5aed65693ec37a8b10ac085ea3bd93a
 ---
 
-# Doubao Text-to-Image Technical Report Released: Seedream 2.0's Data, Pre-training, and RLHF Workflow
+# Seedream 2.0 Text-to-Image Technical Report: Bilingual Alignment, Text Rendering, and RLHF
 
-The Doubao (Seed) team released a technical report in March 2025 detailing Seedream 2.0, a text-to-image model launched on Doubao APP and Jimeng in December 2024. The report covers a four-dimensional data architecture, LLM-based bilingual alignment, fusion of LLM and ByT5 encoders for text rendering, Scaling RoPE, and RLHF post-training with three specialized reward models. On Chinese tasks, the model achieved a 78% usability rate and a 63% perfect response rate for generated and rendered text.
+The Seedream 2.0 report discloses a four-layer data architecture, hierarchical annotation, and parallel ETL. It aligns Chinese-English semantics with a Decoder-Only LLM and combines LLM and ByT5 representations to handle textual meaning and glyph appearance respectively. DiT pretraining adds QK-Norm and Scaling RoPE, while post-training combines CT, SFT, prompt engineering, super-resolution, and RLHF with three reward-model types. Using its own Bench-240, the team reports 78% usability and a 63% fully correct response rate for generated Chinese text, alongside an eightfold increase in data-packaging speed.
 
 ## Practical use
 
-Provides implementation details of data construction, pre-training, and RLHF for a bilingual text-to-image model, useful for image generation research and data engineering.
+The report supports study of bilingual semantic and cultural data construction, end-to-end text rendering, multi-resolution DiT training, and joint optimization of image-text alignment, aesthetic, and text-rendering reward models.
 
 ## Evidence and limitations
 
-Metrics come from the team's own Bench-240 benchmark and self-reported evaluations; comparisons with other models reflect the report at the time, not independent third-party verification.
+Most comparisons, efficiency figures, and quality results are team-reported. Bench-240 is internally constructed and some charts are normalized, so superiority across all prompts or commercial design tasks is not established; the December 2024 launch was a statement about that time.
 
 [Source](https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow)

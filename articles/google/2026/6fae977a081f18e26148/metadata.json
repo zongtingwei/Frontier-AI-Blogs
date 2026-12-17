@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This cell-level source attribution gives you full visibility to audit, verify, and cross-reference outputs"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:55+00:00",
   "content_updated_at": "2026-12-16T10:17:17+00:00",
   "path": "articles/google/2026/6fae977a081f18e26148",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3858645513632418783",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "b84fd318c8ff550045c78dc01b899db41e4c051be798e60633eab1dbd706fb7a"
 }

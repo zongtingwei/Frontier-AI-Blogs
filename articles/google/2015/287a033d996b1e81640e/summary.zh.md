@@ -1,28 +1,28 @@
 ---
 article_id: 287a033d996b1e81640e
 source_content_hash: 7847c5da6e28518735d24d8452a7837fe8ffd970f3cb3f3e40a930748152a0b6
-generated_at: '2026-11-16T12:55:13+00:00'
+generated_at: '2026-12-17T05:36:24+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
+generator: k3.1-pro-highspeed
 batch_id: 7847c5da6e28518735d2
-source_anchor: With just your phone or tablet and the Google Slides app, you can present
-  easily to any screen
+source_anchor: you can use your smaller screen to advance slides, view speaker notes
+  and stay on track
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:55:13+00:00'
+  checked_at: '2026-12-17T05:36:24+00:00'
   source_content_hash: 7847c5da6e28518735d24d8452a7837fe8ffd970f3cb3f3e40a930748152a0b6
   reading_scope: full_text
 ---
 
-# Google Slides支持Chromecast与AirPlay投屏
+# Google Slides 当时新增 Chromecast 和 AirPlay 演示支持
 
-博客介绍 Google Slides 移动应用新增 Chromecast 和 AirPlay 支持。用户可用手机或平板将演示文稿投到大屏，同时在小屏上切换幻灯片、查看演讲者备注并使用计时器。
+博客介绍，更新后的 Google Slides 应用可仅通过手机或平板电脑，将演示文稿投送到支持 Chromecast 或 AirPlay 的屏幕。大屏演示时，较小的设备屏幕可用于翻页、查看演讲者备注和计时，让演示者把更多精力放在讲述和观众互动上。
 
-**阅读价值：**适合会议、课堂和现场演讲，让移动设备承担演示控制与提示功能，减少操作大屏的后勤负担。
+**阅读价值：**可用于了解当时的移动演示流程：大屏负责展示，手机或平板承担翻页、备注查看和时间控制，适合会议及课堂演示准备。
 
-**证据与限制：**原文只说明支持投屏及辅助控制功能，未说明具体设备、系统版本、网络条件或投屏稳定性。
+**证据与限制：**这是2015年的历史功能说明，未列出所需系统版本、网络配置或兼容设备清单，也不能据此确认当前应用仍采用相同方式。
 
 [原文](https://workspaceupdates.googleblog.com/2015/06/google-slides-now-supports-chromecast.html)

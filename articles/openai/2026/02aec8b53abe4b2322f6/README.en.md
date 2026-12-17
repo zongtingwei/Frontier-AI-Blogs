@@ -1,17 +1,17 @@
-# Bringing Dots to More People in ChatGPT
+# Bringing dots to more people in ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-02
 
-OpenAI announced that Dots, a proactive personal assistant, is now available globally to ChatGPT Plus, Pro, Business Standard, and Business Premium users, with expanded availability in the EEA, UK, and Switzerland, and enabled by default in Enterprise workspaces. Dots can handle recurring tasks such as monitoring bill increases, tracking listings, resolving schedule conflicts, assigning bug reports, summarizing budget variances, and following up on sales pipelines. The post also describes features including sign-in checkout via ChatGPT Wallet and 1Password, multi-channel contact via Slack and iMessage, an activity view, a directory of 10,000+ plugins, and a privacy center.
+OpenAI is rolling out Dots, a proactive assistant for recurring tasks, globally on ChatGPT Plus, Pro, Business Standard, and Business Premium plans, expanding to the EEA, UK, and Switzerland, with Enterprise workspaces enabled by default. Dots can monitor bills and price changes, search apartments across sites, organize schedules, connect to email, calendar, 1Password, ChatGPT Wallet checkout, and over 10,000 apps like OpenTable and Instacart. New features include smoother sign-in and checkout, contacting dots via more channels such as iMessage/RCS and CarPlay, viewing and deleting in-progress tasks in an activity view, and a new Dots Privacy Center for privacy settings.
 
 ## Practical use
 
-Readers can learn Dots' availability scope, concrete personal and work use cases, integrated app list, and the Enterprise free trial through January 13, 2027, to evaluate team deployment or personal task automation.
+Helps users understand which plans, regions, and contact channels Dots currently covers, plus concrete personal and enterprise use cases such as developers triaging bug reports and finance teams summarizing department budget variances. Enterprise teams can use it to plan deployment and controls during the free trial period before January 13, 2027.
 
 ## Evidence and limitations
 
-The content is an official OpenAI product announcement, and the personal and business scenarios are official examples or self-reported use cases, not independently verified results. ChatGPT Wallet is limited to US Plus and Pro users, and some features (such as email addresses and meeting assistance) are still in development.
+The stated personal and business benefits are official examples or self-reported observations, not independent evaluations. ChatGPT Wallet is limited to US Plus and Pro users, and tasks in Codex or ChatGPT Work still count against subscription usage limits.
 
 [Source](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)

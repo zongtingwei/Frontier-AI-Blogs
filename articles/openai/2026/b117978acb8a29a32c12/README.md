@@ -1,17 +1,17 @@
-# ChatGPT 新增 Lockdown Mode 与 Elevated Risk 风险标签
+# ChatGPT 推出 Lockdown Mode 与 Elevated Risk 标签
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-02-13
 
-博客介绍 ChatGPT 推出两项针对提示注入攻击的防护：可 选的 Lockdown Mode 通过确定性地关闭或限制联网浏览、图片支持、Deep Research、Agent Mode、文件下载等外部连接功能，降低数据被外泄的风险，浏览仅限缓存内容；以及面向 ChatGPT、ChatGPT Atlas 和 Codex 的统一"Elevated Risk"标签，用于提示哪些功能可能带来额外风险。当时该模式先面向 Enterprise、Edu、Healthcare、Teachers 等企业级方案提供，2026年6月4日更新宣布扩展至个人账户和自助式 Business 账户。
+博客介绍 ChatGPT 新增两项针对提示注入攻击的防护：可选的 Lockdown Mode 安全设置，以及 ChatGPT、ChatGPT Atlas 和 Codex 中的 Elevated Risk 风险标签。Lockdown Mode 开启后限制或关闭联网、图片响应、Deep Research、Agent Mode、Canvas 联网、live connectors 和文件下载等功能，网页浏览仅限缓存内容，以降低数据外泄风险；企业版管理员还可在 Workspace Settings 中按角色启用，并保留应用级细粒度控制。2026年6月更新称该模式已向个人账户和自助 ChatGPT Business 账户推出。
 
 ### 用途
 
-帮助评估在高安全需求场景下是否启用 Lockdown Mode，理解哪些功能在开启后被限制或禁用，以及管理员如何通过角色设置在工作区启用；"Elevated Risk"标签可提示开发者在使用 Codex 网络访问等功能时的风险配置。
+帮助安全要求较高的用户和管理员了解 Lockdown Mode 的具体功能取舍、启用路径（个人用户在 Settings > Security，企业管理员通过 Workspace Settings 创建新角色），以及 Elevated Risk 标签如何提示联网类功能的风险，便于在安全与功能之间做配置决策。
 
 ### 证据与限制
 
-为 OpenAI 官方产品介绍，防护效果为厂商自述，未提供量化评测或攻击测试数据；功能可用范围和设置路径随时间可能变化，具体以官方文档为准。
+内容为 OpenAI 官方产品介绍，属于其自身安全防护描述，未提供第三方安全验证或攻击成功率数据；Lockdown Mode 会牺牲部分功能，对多数普通用户并非必要，适用范围以文中列出的账户版本和功能清单为准。
 
 [原文](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt)

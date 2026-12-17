@@ -51,13 +51,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the first vision-language foundation model for autonomous driving that unifies 3D perception and visual question answering"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/7b407445d69b4fc897ac",
   "aliases": [],
   "source_identity": "qwen:qwen-drive-1.0",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "f9219eca4d6dad2460867b34eb31e16e885e851f1bcdf6c739c544dcb7c486cb"
 }

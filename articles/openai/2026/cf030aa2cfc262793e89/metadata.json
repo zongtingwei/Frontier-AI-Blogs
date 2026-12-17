@@ -45,10 +45,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:39+00:00",
   "content_updated_at": "2026-12-17T03:21:50+00:00",
-  "path": "articles/openai/2026/cf030aa2cfc262793e89"
+  "path": "articles/openai/2026/cf030aa2cfc262793e89",
+  "classification_input_hash": "d68d42eaeab1e1fade8af0869b3279435caeac78a7bea138ff0fefccb7806a6b"
 }

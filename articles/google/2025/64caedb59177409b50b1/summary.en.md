@@ -1,30 +1,30 @@
 ---
 article_id: 64caedb59177409b50b1
 source_content_hash: 7cec67b8d8e5b66cc8adba4ff95b4ea84b1b2f91bab7c1b6d27ea3b42bb86120
-source_summary_hash: 1030d512725a223c43fb92b4faa6a1a927c809c0a691a97c47158c5e7a28c46f
-generated_at: '2026-11-16T11:30:49+00:00'
+source_summary_hash: dce40ff784d43aee5ce4620bdb12e34a5e7ad824d01dea6e9a0dbad9b6ed0d2c
+generated_at: '2026-12-17T05:37:33+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: The experimental version of Gemini 2.5 Pro remains available for free
-  with lower rate limits.
+  with lower rate limits
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T11:30:53+00:00'
-  input_hash: 5b698fbaa944fc97ff1fcb604d04d7375420d2efc78541757b1bfd83e80d3fa1
+  checked_at: '2026-12-17T05:37:33+00:00'
+  input_hash: 6c96bf0e1fb1fd2489206a6bd8e9e3def0dbfa7ba065319f8a4b2eaad97d9e14
 ---
 
-# Gemini 2.5 Pro enters public preview with higher rate limits
+# Gemini 2.5 Pro Enters Public Preview in the Gemini API
 
-The blog announced that Gemini 2.5 Pro was entering public preview in the Gemini API through Google AI Studio, with Vertex AI to follow shortly. Paid access offered higher rate limits, while the experimental version remained free with lower limits.
+Google announced at the time that Gemini 2.5 Pro was entering public preview in the Gemini API in Google AI Studio, with Vertex AI rolling out shortly afterward and paid access offering higher rate limits. The experimental version remained free with lower rate limits; the post links to a pricing page and presents input and output prices per million tokens only in an image.
 
 ## Practical use
 
-The announcement helps developers compare rate-limit arrangements for paid preview access and the free experimental version, and identify access channels.
+The announcement documents the then-current distinction between paid public-preview access and the lower-limit free experimental version; actual costs require the original pricing material.
 
 ## Evidence and limitations
 
-This is a brief release announcement. The supplied text and image description do not specify prices or quotas or provide model evaluations, and cannot establish current billing or availability.
+This brief historical product announcement provides no context-window, performance, or numerical pricing details and cannot establish current availability or rates.
 
 [Source](https://blog.google/products-and-platforms/products/gemini/gemini-preview-model-billing-update)

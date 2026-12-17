@@ -1,27 +1,28 @@
 ---
 article_id: ec8d5622decca3bc0a95
-source_content_hash: 68656a4e92c1d28566c486934df39cfb219212a509b25a5c987e693734765250
-generated_at: '2026-11-16T08:42:49+00:00'
+source_content_hash: c8385b61dcc959609e24d96bd0839f82bdffe56aa0c36c1949e7858cefb303b0
+generated_at: '2026-12-16T12:53:48+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 68656a4e92c1d28566c4
-source_anchor: type @Gemini Notebook in a Gemini chat to quickly create new notebooks
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: c8385b61dcc959609e24
+source_anchor: This new integration allows you to manage and query notebooks directly
+  within your chats
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:42:49+00:00'
-  source_content_hash: 68656a4e92c1d28566c486934df39cfb219212a509b25a5c987e693734765250
+  checked_at: '2026-12-16T12:53:48+00:00'
+  source_content_hash: c8385b61dcc959609e24d96bd0839f82bdffe56aa0c36c1949e7858cefb303b0
   reading_scope: full_text
 ---
 
-# Gemini Notebook 作为 Connected App 接入 Gemini 应用
+# Gemini 聊天可直接操作 Gemini Notebook
 
-博客介绍 Gemini Notebook 现已作为 Connected App 集成到 Gemini 应用中，用户可在聊天中输入 @Gemini Notebook，用自然语言创建、编辑、删除笔记本，管理来源，或基于笔记本内容回答问题；Gemini 也能自动识别相关提示并调用该应用。该功能对 Rapid Release 和 Scheduled Release 域已可用，面向所有 Google Workspace 客户、Workspace Individual 订阅者及个人 Google 账户用户。
+Gemini Notebook 当时作为 Connected App 接入 Gemini 应用，用户可输入 @Gemini Notebook，或由 Gemini 自动识别相关请求，用自然语言管理和查询笔记本。支持创建、编辑或删除笔记本，增删和更新来源，保存笔记、列出来源，并依据笔记本上下文回答问题。
 
-**阅读价值：**帮助 Workspace 用户了解如何在 Gemini 聊天中直接管理笔记本；管理员可据此了解默认开关设置：多数地区默认开启，欧洲经济区默认关闭，并可在设置 > Connected Apps 中控制。
+**阅读价值：**可把当前聊天内容加入指定课程或研究笔记本，并在同一对话中整理资料、检索来源和提问，减少切换应用的操作。
 
-**证据与限制：**内容为官方功能发布公告，具体操作细节和支持范围需以 Help Center 说明为准；功能可用性和默认状态可能随版本更新变化。
+**证据与限制：**管理员需同时为相关群组或组织单位开启 Gemini 与 Gemini Notebook，才能控制和使用该连接。功能当时默认全球开启，但欧洲经济区默认关闭，可在 Gemini 的“设置—Connected Apps”中调整；发布范围包括 Workspace、Workspace Individual 和个人账号用户。
 
 [原文](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html)

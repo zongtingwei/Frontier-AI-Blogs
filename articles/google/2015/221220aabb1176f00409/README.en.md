@@ -1,17 +1,17 @@
-# Google Apps Directory Sync Updated to v4.1.0 with License Synchronization
+# Google Apps Directory Sync v4.1.0 Released
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2015.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2015-11-19
 
-This blog describes v4.1.0 of Google Apps Directory Sync (GADS), released November 2015. The new feature is license synchronization, which assigns specific licenses to Google Apps user accounts. Admins were instructed to download the latest version, with Help Center links provided.
+The blog announced Google Apps Directory Sync (GADS) version 4.1.0, which added license synchronization to assign specific licenses to Google Apps user accounts. It launched to both Rapid and Scheduled Release tracks, with full rollout taking one to three days for feature visibility. The change affected admins only, and admin action was required to download the latest GADS version.
 
 ## Practical use
 
-Admins can use license synchronization to assign licenses to user accounts during directory sync, with details and download links in the Help Center.
+This helps administrators identify the license synchronization capability, required upgrade action, and rollout timeframe, with Help Center resources for configuration and download details.
 
 ## Evidence and limitations
 
-Impact is admins only, with admin action required (downloading the latest version); feature descriptions apply to that version at the time.
+The announcement does not explain synchronization rules or licensing configuration in detail. It is a historical version notice and does not provide current version information or guarantee that downloads remain available.
 
 [Source](https://workspaceupdates.googleblog.com/2015/11/updated-version-v410-of-google-apps.html)

@@ -12,7 +12,9 @@
   "canonical_url": "https://arxiv.org/pdf/2509.17765",
   "final_url": "https://arxiv.org/pdf/2509.17765",
   "aliases": [
-    "https://arxiv.org/pdf/2509.17765"
+    "https://arxiv.org/pdf/2509.17765",
+    "https://github.com/QwenLM/Qwen3-Omni/tree/main/assets/Qwen3_Omni.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3-Omni/main/assets/Qwen3_Omni.pdf"
   ],
   "published_at": "2025-09-23",
   "publication_label": null,
@@ -32,6 +34,25 @@
       "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
       "path": "files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf",
       "archived_at": "2026-12-12T02:53:42+00:00"
+    },
+    {
+      "file_hash": "c3dfdc5d6186fe2b0e73bbe89933729b51fd2d2fca8f6d438cbb34a614e433b5",
+      "content_hash": "3150521afb91ab806bc67789ff6ddb4dd8690cfb240700edd0dc3901aca4147e",
+      "path": "files/c3dfdc5d6186fe2b0e73bbe89933729b51fd2d2fca8f6d438cbb34a614e433b5.pdf",
+      "archived_at": "2026-12-17T05:49:35+00:00",
+      "source_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Omni/main/assets/Qwen3_Omni.pdf",
+      "ownership": {
+        "version": 1,
+        "file_hash": "c3dfdc5d6186fe2b0e73bbe89933729b51fd2d2fca8f6d438cbb34a614e433b5",
+        "publisher": "qwen",
+        "authors": [
+          "qwen"
+        ],
+        "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-Omni/main/assets/Qwen3_Omni.pdf",
+        "method": "official_publication_url",
+        "checked_at": "2026-12-16T13:01:15+00:00"
+      },
+      "published_at": "2025-09-22"
     }
   ],
   "word_count": 12991,
@@ -42,7 +63,8 @@
   "last_checked_at": "2026-12-12T02:53:42+00:00",
   "resources": [],
   "discovered_via": [
-    "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+    "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md",
+    "https://qwen.ai/blog?id=qwen3-omni-flash-20251201"
   ],
   "ownership": {
     "version": 1,

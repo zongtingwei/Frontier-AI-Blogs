@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "update content throughout a deck, refresh visual styles in bulk, or match the style of another presentation"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:53+00:00",
   "content_updated_at": "2026-12-16T10:17:16+00:00",
   "path": "articles/google/2026/a3988ff6e2f31db4ea67",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6271859387109690031",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "c973d6001ebe348ccdf12c5ba1dc056ae42fe9bf172c294eaa3d339d4d222594"
 }

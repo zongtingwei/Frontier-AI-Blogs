@@ -1,30 +1,30 @@
 ---
 article_id: 42bf5cde617028e5851a
 source_content_hash: e59f16b7752ec50aa3368ff895ecbcabc620d77eb208debd0390dc3acea7f0d1
-source_summary_hash: 4f699b5b520aa15f1f86432544331922721fb16e1b344a207edbf3a550c68a46
-generated_at: '2026-11-16T13:00:33+00:00'
+source_summary_hash: 892644123ff6e17115c02a8b5c9b762e9598e7f9676d7408db867a3ef73d5a4a
+generated_at: '2026-12-17T05:40:47+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: allows users to access Gmail, Google Calendar and Contacts using built-in
-  BlackBerry applications
+model: glm-5.3-flash
+source_anchor: installs on BlackBerry® Enterprise Server, connecting it to the Google
+  Apps servers
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T13:00:33+00:00'
-  input_hash: 9c753fe8c457554ac84591b30fd9b3a12e15815820a0a0992c4b8e348ea529f1
+  checked_at: '2026-12-17T05:42:44+00:00'
+  input_hash: 2b1f9224375575e71e859b84776545c6f9eb077bc0c1556d9cec677d786a6521
 ---
 
 # Google Apps Connector for BlackBerry Enterprise Server
 
-The blog introduces Google Apps Connector for BlackBerry Enterprise Server, allowing users to access Gmail, Google Calendar, and Contacts through built-in BlackBerry applications. The connector installs on BlackBerry Enterprise Server, connects it to Google Apps servers, and synchronizes email, calendars, and contacts for BlackBerry users.
+The Google Apps Connector for BlackBerry Enterprise Server installs on the BlackBerry Enterprise Server and connects it to Google Apps servers, letting BlackBerry users access Gmail, Google Calendar, and Contacts with their built-in apps and sync mail, calendar, and contacts. At the time, it was available only to Premier and Education edition customers, and only US English was supported.
 
 ## Practical use
 
-It is intended for administrators and users of Premier and Education Editions who need Google Apps email, calendar, and contact access through built-in BlackBerry applications.
+Administrators can learn the connector's features, applicable editions, and language support, and use the blog's links to find installation access and instructions for upgrading to Premier Edition.
 
 ## Evidence and limitations
 
-The blog lists US English and the then-supported Premier and Education Editions. It provides no data on synchronization latency, capacity, or reliability.
+The information comes from an official product announcement from 2009 and describes only the functionality, editions, and language support available at that time, not the product's current state.
 
 [Source](https://workspaceupdates.googleblog.com/2009/05/google-apps-connector-for-blackberry.html)

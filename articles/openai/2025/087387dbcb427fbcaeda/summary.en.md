@@ -1,29 +1,30 @@
 ---
 article_id: 087387dbcb427fbcaeda
-source_content_hash: 7666fdf18d654e1c2a55efff74b94b8686cb30fd84d338444646955848a4614b
-source_summary_hash: 247d584d1f8376e115a2b1157a54d2d82b366c95d3b2266177e69759e3f3d342
-generated_at: '2026-11-13T10:46:07+00:00'
+source_content_hash: 44080206195de0feda30b43ab7d6a7cadda5fc24965f543a2d13887c6232d1c8
+source_summary_hash: b788bb95dc21d17f7548678de5c56a9e5871d3cab0eb0bef393dbdcf58f0947a
+generated_at: '2026-12-17T05:41:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: error rates are not representative of average production traffic.
+source_anchor: We worked with more than 170 mental health experts to help ChatGPT
+  more reliably recognize signs of distress
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: 394df376931e1f41a96e64c7fc171d2b8dff3991abb389078eb3a8998cf30c11
+  checked_at: '2026-12-17T05:42:36+00:00'
+  input_hash: b4279fce8bf124e829a7c92b0599af006710b198d5d284f21a9b95954091d0d3
 ---
 
 # Strengthening ChatGPT's responses in sensitive conversations
 
-The article describes how a GPT-5 update, developed with input from over 170 mental health experts, improved responses to signs of psychosis, mania, self-harm, suicide risk, and emotional dependence, and guided users toward real-world support. OpenAI reported a 65-80% reduction in responses violating its behavior standards in these areas, and independent clinical experts rated 39-52% fewer undesirable responses on difficult conversations compared to GPT-4o; these are model behavior evaluation results.
+OpenAI worked with more than 170 mental health experts on a five-step process—defining a taxonomy, offline evaluations, post-training, and product interventions—to improve ChatGPT's recognition and handling of three sensitive conversation types: psychological crisis, self-harm/suicide, and emotional dependence. The company reports non-compliant response rates fell 65–80% in production traffic (65% for mania/psychosis and self-harm/suicide, ~80% for emotional dependence), and expert raters found the new GPT-5 produced 39–52% fewer inappropriate responses than GPT-4o across categories. OpenAI estimates such extreme conversations are rare, with roughly 0.07% of weekly active users showing suspected psychotic or manic emergencies.
 
 ## Practical use
 
-Offers design lessons for sensitive-conversation systems, including risk taxonomies, expert involvement, long-conversation testing, and combining online observation with hard-case offline evaluations.
+Useful for understanding AI product safety evaluation in mental health, including combining offline adversarial testing with production-traffic measurement for rare events, expert rating with 71–77% inter-rater agreement, and adding dimensions like emotional dependence to baseline safety tests.
 
 ## Evidence and limitations
 
-The results do not demonstrate therapeutic efficacy or reduced crisis events; the offline sample was deliberately curated with hard cases and does not represent everyday error rates. Traffic estimates for rare risks carry measurement uncertainty, expert rating agreement was 71-77%, and future changes to criteria affect comparability.
+Prevalence estimates are based on OpenAI's self-reported preliminary analysis, and the taxonomy and measurement methods are still being refined, so numbers may change substantially. Evaluation cases were deliberately difficult scenarios, error rates do not reflect average production traffic, and all improvements are company-reported rather than independent clinical outcomes.
 
 [Source](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations)

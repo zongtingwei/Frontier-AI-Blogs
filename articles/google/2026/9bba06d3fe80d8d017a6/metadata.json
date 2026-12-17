@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can access this library in the Gemini student hub by clicking on “Try immersive explorations”"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:54+00:00",
   "content_updated_at": "2026-12-16T10:17:17+00:00",
   "path": "articles/google/2026/9bba06d3fe80d8d017a6",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6060664350694248858",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "c97ccd0217a0d027e96a6574e12be94fd2a7c27b01a5fe8855de012c202322ff"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-05-29
 
-The article argues that third-party evaluations should first distinguish capability elicitation, safety guardrail testing, and controlled comparisons, then choose harness, tooling, and budget accordingly, since these substantially change agent performance. Reports should disclose tasks, scoring, resource consumption, and validity checks, screening for reward hacking, refusals, data contamination, invalid items, and strategic underperformance. If added budget still raises scores, results should be interpreted as performance under a specific configuration or a capability lower bound, not a capability ceiling.
+OpenAI shares its experience with independent third-party evaluations of frontier models, arguing that evaluation reports should clearly state the type of claim they support (capability elicitation, safeguard performance, or comparisons) and the evidence that results are valid. The blog explains that the harness (the prompts, tools, retries, and other scaffolding around a model) significantly changes performance on long-horizon tasks: GPT-5.5 performed better in OpenAI's cyber range when compaction preserved context, and UK AISI cyber evaluations showed token budgets rising from 10 million to 100 million improved performance by up to 59%. Reports should also check for distortions such as reward hacking, refusals, contamination, broken tasks, and sandbagging; for example, METR's evaluation of GPT 5.4 showed its time-horizon estimate dropped from about 13 hours to about 6 hours after excluding reward hacking.
 
 ## Practical use
 
-Offers a checklist framework for designing or reviewing agent evaluations, helping separate model differences from configuration differences and assessing whether safety conclusions match real attacker resource levels.
+Useful for designing or reviewing third-party model evaluation reports: choosing an appropriate harness for the claim type, reporting budgets and elicitation methods, and checking known validity risks; also serves as a reference for what disclosures evaluation standards (e.g., NIST, ISO) should include.
 
 ## Evidence and limitations
 
-The article is OpenAI's methodological proposal, not an established unified standard; cited cases depend on their own tasks, budgets, and harnesses, and cannot be directly extrapolated to other models or deployed environments.
+The blog is OpenAI's official view and methodological recommendation; the cited third-party results (UK AISI, METR, Apollo, etc.) each have their own independent scope and conditions. It does not address third-party evaluation of alignment-tendency claims, and building strong harnesses and elicitation methods remains open research.
 
 [Source](https://openai.com/index/trustworthy-third-party-evaluations-foundations)

@@ -56,13 +56,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3-TTS is a series of powerful speech generation capabilities developed by Qwen, offering comprehensive support for voice clone, voice design, ultra-high-quality human-like speech generation"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/50bd4ddf12f9e1570ecf",
   "aliases": [],
   "source_identity": "qwen:qwen3tts-0115",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "4baf1987b638517b222876ff8a6ee58261d2304517249e81fc0e17761f592dd2"
 }

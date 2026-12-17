@@ -1,17 +1,17 @@
-# Gemini's first-anniversary quiz reviews models, products, and the developer ecosystem
+# Fifteen-Question Quiz Reviews Gemini's First-Year Model and Product Milestones
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-12-06
 
-The blog used 15 quiz questions to review Gemini's first year, including the 2 million token context window of 1.5 Pro, Nano's on-device capabilities, NotebookLM's two-host Audio Overviews, the Gemma family, and TPUs. Google reported that the Gemini app then covered 45 languages and 200 countries and territories, while AI Overviews reached 1 billion people monthly; Workspace customers self-reported average savings of 105 minutes per user per week, and the article also revisited AI agent capabilities that remained a future direction.
+The blog uses a 15-question quiz to review Gemini's first year. Its early project name was Titan; Gemini 1.5 Pro had been announced with a two-million-token context window; Nano supported on-device Android features and could work offline; and Pixel 8 Pro was the first Android phone with Nano. The quiz also covers multimodality, NotebookLM Audio Overviews, Cloud TPU v5p, the AI agent concept, and the Gemma family. Google stated at the time that the Gemini app covered 45 languages and 200 countries and territories, AI Overviews reached one billion people monthly, and Workspace customers reported saving an average of 105 minutes per user per week.
 
 ## Practical use
 
-The article serves as an index of first-year product and model developments, helping distinguish uses for long context, on-device models, audio content conversion, and open models while pointing readers to related source material.
+It serves as a quick index to Gemini's first-year model names, on-device and long-context capabilities, product integrations, and supporting hardware, while distinguishing the roles of CodeGemma, RecurrentGemma, and PaliGemma.
 
 ## Evidence and limitations
 
-This was an official anniversary retrospective rather than an independent evaluation, and the 105-minute figure was customer-reported without survey methods provided; the supplied text contained repeated answers, missing options, and appended recommended stories, which should not be treated as first-year achievements, while descriptions of future agents did not establish delivered functionality.
+This is an official anniversary quiz with repeated answers, not a technical evaluation. The article provides no methodology or independent verification for reach, time savings, or usage preferences. Its features, figures, and release plans describe that period rather than current conditions.
 
 [Source](https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz)

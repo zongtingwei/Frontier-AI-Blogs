@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SIA Lab 聚焦预训练大语言模型技术，致力于发展更为通用与可扩展的智能系统"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:20:00+00:00",
   "content_updated_at": "2026-12-17T03:28:35+00:00",
-  "path": "articles/bytedance/2024/bfd1eaf8468328e789ab"
+  "path": "articles/bytedance/2024/bfd1eaf8468328e789ab",
+  "classification_input_hash": "c04b8f6253388f499d4a1748d560978da7fe79ca97d85a9b8c06d4dfbd90436f"
 }

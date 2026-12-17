@@ -44,13 +44,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an efficient automated formal theorem proving system based on large language models (LLMs) and best-first search (BFS)"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:22+00:00",
   "content_updated_at": "2026-12-16T10:17:55+00:00",
   "path": "articles/bytedance/2025/9b3106bb3d0b94876c6d",
   "aliases": [],
   "source_identity": "seed:1763524053256",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "8f7980f19b1a4bf45a729a942882c275ba1c1e3ecb7719f4a7d6e1cbdf30f054"
 }

@@ -1,22 +1,28 @@
 ---
 article_id: 15e34c2e2d89d828b731
-source_content_hash: 454ca8691e5497059124543a33de095656c67f11fe9f3e364cd2fa4e78ffd994
-generated_at: '2026-11-13T06:27:14+00:00'
+source_content_hash: ef6b00a8996dc6eea26568adea663ea8a0979c0d0409cf0992168aab8ab39e49
+generated_at: '2026-12-17T05:39:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 77b5b04e3a60ee
-source_anchor: Health is designed to support, not replace, medical care. It is not
-  intended for diagnosis or treatment.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ef6b00a8996dc6eea265
+source_anchor: over 230 million people globally ask health and wellness related questions
+  on ChatGPT every week
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-17T05:39:41+00:00'
+  source_content_hash: ef6b00a8996dc6eea26568adea663ea8a0979c0d0409cf0992168aab8ab39e49
+  reading_scope: full_text
 ---
 
-# 推出 ChatGPT Health
+# ChatGPT Health 健康功能介绍
 
-文章介绍 ChatGPT Health 这一独立健康空间，可在用户授权后连接病历和健康应用，用于解释检验结果、整理健康趋势及准备就诊问题。健康对话、文件和记忆与普通聊天分开保存，内容不用于基础模型训练；普通聊天的背景可辅助健康对话，健康信息则不会反向流入普通聊天。正文记录早期分批开放安排，页首另附后来面向美国成年用户推出的更新。
+博客介绍 ChatGPT Health，一个在 ChatGPT 内的独立健康空间，用户可安全连接医疗记录及 Apple Health、Function、MyFitnessPal 等应用，用于理解化验结果、准备就诊和获取饮食运动建议。官方报告全球每周有超过 2.3 亿人在 ChatGPT 提问健康相关问题。该功能与超过 260 名来自 60 个国家的医生合作开发，并使用医生撰写的 HealthBench 评估标准。
 
-**阅读价值：**帮助读者理解个人健康信息整理与就诊准备的使用场景，以及授权连接、独立记忆和撤销访问等数据控制机制。
+**阅读价值：**帮助读者了解 ChatGPT Health 的功能范围、可连接的数据源与使用方式，如问“我的胆固醇趋势如何”或就诊前总结最新血液检查，以及隐私隔离设计（Health 对话不用于训练基础模型、可随时断开应用）。
 
-**证据与限制：**产品明确不用于诊断或治疗，也不能替代医护人员；医师反馈与 HealthBench 属于开发和评估依据，文中未报告临床疗效，开放范围还受时间、地区与平台限制。
+**证据与限制：**该功能定位为支持而非替代医疗，明确不用于诊断或治疗；医疗记录集成和部分应用仅在美国可用，连接 Apple Health 需 iOS；早期访问限于 EEA、瑞士和英国以外的 Free、Go、Plus 和 Pro 用户，需先加入候补名单；发布日期与可用范围以官方后续更新为准。
 
 [原文](https://openai.com/index/introducing-chatgpt-health)

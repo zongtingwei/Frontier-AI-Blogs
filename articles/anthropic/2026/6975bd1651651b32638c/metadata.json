@@ -30,10 +30,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "developers can now add Claude as a sign in option from their plugin’s MCP server."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:37+00:00",
   "content_updated_at": "2026-12-17T03:21:37+00:00",
-  "path": "articles/anthropic/2026/6975bd1651651b32638c"
+  "path": "articles/anthropic/2026/6975bd1651651b32638c",
+  "classification_input_hash": "1cbd6eb664e178986b24e0ee48ef4ffc8c08cf3127c26734c6c8825f0ab1f190"
 }

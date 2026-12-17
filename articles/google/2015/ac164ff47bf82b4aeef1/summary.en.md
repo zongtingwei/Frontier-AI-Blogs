@@ -1,29 +1,29 @@
 ---
 article_id: ac164ff47bf82b4aeef1
 source_content_hash: 0547571c4f5bad57cc9705edd9e432ae3546cc73f45c65598f68cb5376151c65
-source_summary_hash: ebfcc3b2969ac627acf6d19b1bddd15cb2681feef7f8ade63623d1f1b1bbf5c7
-generated_at: '2026-11-16T12:44:48+00:00'
+source_summary_hash: 060c8f2efdfb05dc2b5914b706741e4624e924c49d3dc5b534cebdfbf5d1abfd
+generated_at: '2026-12-17T05:37:19+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: The latest version now supports Office 2016 and Windows® 10
+model: k3.1-pro-highspeed
+source_anchor: The latest version now supports Office 2016 and Windows 10
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:44:51+00:00'
-  input_hash: 6fa5c023ec667a8fdf5486824bca39ae86ba684eff77df31aa0a9c486b40b779
+  checked_at: '2026-12-17T05:37:19+00:00'
+  input_hash: ad3cc1ac90bdee375c8e33d7f01f3856ef3fba3e081d3a250ab2f4f6549da0c5
 ---
 
-# Google Apps Sync for Microsoft Outlook (GASMO) v3.8 Released
+# Google Apps Sync for Microsoft Outlook v3.8 Released
 
-This blog describes v3.8 of Google Apps Sync for Microsoft Outlook (GASMO), released November 2015. The latest version supports Office 2016 and Windows 10. Users can manually install it from the download page, and auto-updates for existing users would start in the coming days.
+The blog announced Google Apps Sync for Microsoft Outlook (GASMO) version 3.8, adding support for Office 2016 and Windows 10. Automatic updates for existing GASMO users would begin in the coming days, with full rollout taking one to three days for feature visibility or auto-update. Users and admins could upgrade sooner by manually installing the new version from the download page.
 
 ## Practical use
 
-Users and admins who need GASMO on Office 2016 or Windows 10 can download and install the new version immediately; others can wait for automatic updates.
+This records the stated compatibility with Office 2016 and Windows 10 and distinguishes automatic updating from the manual upgrade option.
 
 ## Evidence and limitations
 
-The main change in this version is support for Office 2016 and Windows 10; launch details reflect the situation at the time.
+Automatic updates were only described as starting in the coming days, without a day-by-day schedule. No other feature changes are listed, and the announcement does not establish that this version or download link remains applicable today.
 
 [Source](https://workspaceupdates.googleblog.com/2015/11/new-version-v38-of-google-apps-sync-for.html)

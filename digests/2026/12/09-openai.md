@@ -46,7 +46,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](https://openai.com/index/eu-text-provenance) | [↗](https://openai.com/index/eu-text-provenance) |
+| 2026&#8209;10&#8209;05 | [OpenAI 应对欧盟文本溯源规则：textGrain 水印方案与限制说明](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
 
 </details>
 

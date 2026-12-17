@@ -1,17 +1,17 @@
-# ChatGPT 与 Internet Sans Crainte 发布家庭亲子 AI 使用指南
+# OpenAI 与 Internet Sans Crainte 发布青少年 AI 家庭使用指南
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-02
 
-博客介绍 OpenAI 与法国数字教育项目 Internet Sans Crainte 合作制作的家庭指南，帮助家长与青少年讨论 AI 使用。指南包含家庭可尝试的示例，如用 ChatGPT 逐步提问复习功课、用语音模式练习外语、生成测验等，并介绍青少年版 ChatGPT 体验：家长可绑定账户调整设置，如限制使用时段，但无法阅读青少年对话。指南还提供讨论话题，帮助家庭商定使用规则、鼓励核查信息、保持现实中的人际交流。
+该指南由 ChatGPT 与法国青少年及家庭数字教育项目 Internet Sans Crainte（由 TRALALERE 运营）合作推出，面向家长和青少年。内容涵盖借助 ChatGPT 的 study mode 逐步理解概念、请 AI 一次提一个问题辅助复习、用语音模式练习外语、创建测验和插画故事等家庭活动。指南还介绍面向青少年的 ChatGPT 体验及家长账户绑定方式，例如设置禁止使用时段，但家长无法阅读青少年对话。
 
 ### 用途
 
-家长可直接使用指南中的家庭练习示例和讨论问题（如让孩子举例说明 AI 何时有帮助、何时出错），了解家长控制功能的具体范围与限制，制定家庭内部 AI 使用规则。
+家长可直接按指南中的示例与青少年一起试用学习场景，用提供的讨论问题（如让 AI 帮过忙和出过错的具体经历）开启家庭对话，并了解如何设置时段限制等家长控制功能。
 
 ### 证据与限制
 
-该指南由 OpenAI 与合作方撰写，以 ChatGPT 及其青少年功能为参照，属于使用建议而非独立研究结论；博客未提供效果验证数据。
+指南为教育建议性质，其中的具体功能（如 study mode、voice mode、家长控制）以博客发布时 ChatGPT 官方页面为准，且文中强调这些设置需与家庭共同制定的规则配合使用。
 
 [原文](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte)

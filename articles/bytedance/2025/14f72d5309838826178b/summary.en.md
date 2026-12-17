@@ -1,29 +1,29 @@
 ---
 article_id: 14f72d5309838826178b
-source_content_hash: e59bdd99ee56910d8f6c76a7b871facbc5edf0c6e3000cd6547490bfa192e0ad
-source_summary_hash: 3813b73315154753088b60f89ebad721cbb08433a277d2f8df669988b6ce37cc
-generated_at: '2026-11-16T12:49:04+00:00'
+source_content_hash: 561488b5efce4551386e64e86b0eb763f2d1e06a1a7eaec077c36f989eee123c
+source_summary_hash: 7aa97112cdeb0d17d1f60a37f1b130401f20c7c359a69eda6365c723d9e8d6b0
+generated_at: '2026-12-17T05:37:29+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: 豆包实时语音大模型评分为 4.36，GPT-4o 为 3.18
+model: k3.1-pro-highspeed
+source_anchor: 该框架面向语音生成和理解进行统一建模，最终实现多模态输入和输出效果。
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:04+00:00'
-  input_hash: b5dfb7b17f9c4edbb6c603bdcc75af83ca5332762bc29c4635cf501871588558
+  checked_at: '2026-12-17T05:37:29+00:00'
+  input_hash: b79c03b6330e171b5568dec49727cfa1da3cb7ba4d30a34ca18b39c929c67c16
 ---
 
-# Doubao Real-time Speech Model Fully Launched: End-to-End Voice Conversation
+# End-to-End Dialogue Technology and User Testing for the Doubao Real-Time Speech Model
 
-The Doubao real-time speech model was launched on January 20, 2025 and made fully available on the Doubao APP. It is an end-to-end model integrating speech understanding and generation, supporting interruptions and low-latency conversation, mainly for Chinese scenarios. In a user test with dozens of external testers across 270 topic groups, its overall satisfaction score was 4.36 versus 3.18 for GPT-4o; over 30% of feedback called GPT-4o 'too AI-like' while under 2% said so of this model.
+The blog introduces the real-time speech model released with Doubao APP 7.2.0 at the time. Joint speech-text modeling enables end-to-end understanding and generation, with emotional responsiveness, complex voice instructions, role performance, online information retrieval, low latency, and interruption handling. The team's external user test covered 270 topic groups and more than 800 Chinese conversations, producing an overall satisfaction score of 4.36 versus 3.18 for GPT-4o, although language and dialect support remained limited.
 
 ## Practical use
 
-Explains the technical approach and evaluation methodology of an end-to-end speech conversation model in emotional response, voice control, and safety, useful for speech multimodal development.
+It illustrates engineering trade-offs in pretraining, post-training, safety filtering, and real-time interaction for end-to-end speech systems. Its multidimensional user-test design can also inform evaluation of Chinese speech dialogue.
 
 ## Evidence and limitations
 
-The evaluation was a user test organized by the team with a small sample (dozens of testers, over 800 Chinese calls); the model mainly supported Chinese and only some dialects at the time, with limited multilingual support.
+The scores came from dozens of external testers in a team-organized study covering 10 cities, ages 21–33, and specified topics, so they cannot be generalized to all users. At the time, the model mainly supported Chinese and only some dialects and accents, while multilingual capability and safety required continued work.
 
 [Source](https://seed.bytedance.com/zh/blog/%E8%B1%86%E5%8C%85%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8A%E7%BA%BF%E5%8D%B3%E5%BC%80%E6%94%BE-%E6%83%85%E5%95%86%E6%99%BA%E5%95%86%E5%8F%8C%E9%AB%98)

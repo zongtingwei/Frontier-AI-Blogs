@@ -1,21 +1,28 @@
 ---
 article_id: d1406200c99ecf17fe68
-source_content_hash: 4faecfcf52e000916523b89271514c5955570690a9d0ce4f6535cc27f98a9abe
-generated_at: '2026-11-13T07:38:51+00:00'
+source_content_hash: 894d64857dba887e8745c305842c2cc1457b8db32daecfbd38011728625a7cbe
+generated_at: '2026-12-17T05:39:53+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d5e260ddd6530
-source_anchor: It is not exhaustive, and we expect it to change over time.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 894d64857dba887e8745
+source_anchor: a first draft of the Model Spec, a new document that specifies how
+  we want our models to behave
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-17T05:39:53+00:00'
+  source_content_hash: 894d64857dba887e8745c305842c2cc1457b8db32daecfbd38011728625a7cbe
+  reading_scope: full_text
 ---
 
-# 介绍 Model Spec：公开模型行为规范草案
+# OpenAI 发布 Model Spec 首版草稿：规范模型行为框架
 
-文章介绍2024年首次公开的 Model Spec 草案，以目标、规则和默认行为组织对 API 与 ChatGPT 模型的行为期望，涉及指令优先级、隐私、帮助用户和表达不确定性等取舍。官方计划用其指导研究与人类反馈强化学习，并征求公众和专家意见；页面另附2025年更新说明，强调可定制性、透明度及探索自由。
+博客介绍 OpenAI 于 2024 年 5 月 8 日发布的 Model Spec 首版草稿，用于规定模型在 OpenAI API 和 ChatGPT 中的行为方式。文档由三层构成：目标（协助开发者与用户、造福人类、维护 OpenAI 声誉）、规则（遵循指令链、遵守法律、不提供信息危害、尊重创作者权利、保护隐私、不输出 NSFW 内容）和默认行为（如必要时追问澄清、表达不确定性、不试图改变用户观点等）。官方当时计划将其作为研究人员和 AI 训练师开展 RLHF 工作的指南，并探索模型能否直接从该文档学习。
 
-**阅读价值：**为开发者和评估者提供分析模型行为冲突的框架，也便于区分期望行为规范与具体训练、评估工作的关系。
+**阅读价值：**可用于了解当时 OpenAI 对模型行为权衡的官方框架，例如开发者指令优先于用户指令、敏感领域仅提供信息而不提供受监管建议等具体处理原则，为讨论 AI 行为规范设计提供参考样本。
 
-**证据与限制：**草案并不穷尽所有情境，且明确会持续修订；它描述期望行为与训练方向，不证明当时模型已完全遵守，也不能将历史规则直接当作现行政策。
+**证据与限制：**该文档为 2024 年 5 月的首版草稿，官方明确说明内容不全面且会随时间调整，并于 2025 年 2 月发布过更新版本；文中示例仅为行为规范的说明，不构成任何效果或安全性的实验验证。
 
 [原文](https://openai.com/index/introducing-the-model-spec)

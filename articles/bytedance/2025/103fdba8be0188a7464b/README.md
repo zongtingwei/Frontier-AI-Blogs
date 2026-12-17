@@ -1,17 +1,17 @@
-# ByteDance Seed 在 CVPR 2025 录用 12 篇论文
+# Seed团队CVPR 2025入选论文与六项研究概览
 
 [字节豆包 博客索引](../../../../indexes/zh/bytedance/README.md) · [按年份浏览](../../../../indexes/zh/bytedance/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-06-10
 
-博客介绍 CVPR 2025（2025 年 6 月 11–15 日，美国纳什维尔）上 ByteDance Seed 团队录用 12 篇论文，其中 4 篇为 Highlight，覆盖视觉推理、视觉建模、3D 视觉与工业应用，并详细解读 6 篇：PAR 并行自回归视觉生成（图像生成加速 3.6–9.5 倍、FID 退化 0–0.7，视频生成加速 12.6 倍）；Video Depth Anything 超长视频深度估计（精度较前最高模型提升超 10%，速度快 10 倍以上，V100 上紧凑版达 30 FPS）；SeedVR 通用视频修复（2.48B 参数、Swin-MMDiT 窗口注意力与 CVVAE，6 个基准中 4 个达 SOTA）；X-Dyna 单图人像动画（DTFVD 1.518，较 MagicAnimate 提升超 50%）；DiG 门控线性注意力扩散模型（1792×1792 分辨率训练快 2.5 倍、省 75.7% 显存）；Dora-VAE 3D 形状自编码器（潜空间缩小至少 8 倍且重建质量对标 XCube-VAE）。展位 1101 展示 Seedance 1.0、Seedream 3.0、Seed1.5-VL、SeedEdit 3.0、BAGEL，并有两场技术演讲。
+博客介绍，CVPR 2025于6月11日至15日在美国纳什维尔举行，Seed团队有12篇论文入选，其中4篇为Highlight，并安排Seed1.5-VL和BAGEL两场展位报告。文章详解六项研究：PAR并行加速自回归视觉生成，VDA估计超长视频的一致深度，SeedVR用扩散Transformer做通用视频修复，X-Dyna生成单图人物动画，DiG以门控线性注意力降低高分辨率扩散成本，Dora结合锐边采样、双交叉注意力和Dora-Bench改进3D VAE。
 
 ### 用途
 
-读者可按方向快速了解视觉生成加速、长视频深度、视频修复、人像动画、高效扩散骨干与 3D 生成各论文的核心方法与官方报告数据，并获取 arXiv 与代码链接。
+可按任务定位视觉生成加速、视频深度与修复、人物动画、高分辨率扩散和3D形状表示的方法、代码或项目入口，并用文中实验指标比较技术路线。
 
 ### 证据与限制
 
-各论文指标为作者自报实验结果，未附复现细节；博客为摘要式解读，方法与数据细节需查阅论文原文。
+各项加速倍数、质量指标、显存节省和重建结果均为官方报告的特定实验结果，受数据集、硬件和设置限制；文章仅展开12篇中的6篇，未提供独立复现或普遍适用性证明。
 
 [原文](https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks)

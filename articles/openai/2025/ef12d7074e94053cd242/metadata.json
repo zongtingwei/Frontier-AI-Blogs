@@ -26,9 +26,15 @@
   "language": "en-US",
   "content_hash": "fa95b7cb0d27a49c2795eef390942544cf65aa88655b2d994240a6a4923084ac",
   "word_count": 884,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "to shape our model behavior and policies, and to test how ChatGPT responds in real-world situations",
+    "life-sciences": "This work spans psychiatry, psychology, pediatrics, and crisis intervention, helping ensure our systems are grounded in clinical understanding and best practices."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
   "last_checked_at": "2026-12-17T03:26:02+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
   "page_published_at": "2025-10-14",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "0e8933f727b913f4d17bca7e38804512945eff6c97659de27428d66139da6ed8"
 }

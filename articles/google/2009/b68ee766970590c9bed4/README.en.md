@@ -1,17 +1,17 @@
-# Google Docs Forms Automatically Collect Usernames
+# Collect username in Google Docs
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2009.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2009-03-18
 
-The blog introduces automatic collection of a respondent's username when a Google Docs form is submitted. After an administrator checks “Automatically collect respondent's username” and saves the form, a new “Username” column appears in the form spreadsheet and displays usernames. The feature covered Standard, Premier, Education, Team, and Partner Editions and all languages supported by Google Docs.
+Google Docs forms added a feature to automatically collect respondents' usernames, available in Standard, Premier, Education, Team, and Partner Editions and supporting all Google Docs languages. To use it, check the 'Automatically collect respondent's username' checkbox at the top of a domain-internal form; after saving, the linked spreadsheet gains a 'Username' column showing each respondent's username.
 
 ## Practical use
 
-Useful for domain forms that need to identify respondents by username, reducing manual registration and helping organize responses by user.
+Admins can follow the checkbox steps to automatically record respondent usernames on domain-internal forms, removing the need for manual entry and making it easier to track who submitted responses.
 
 ## Evidence and limitations
 
-This is a historical product update; the applicable editions and workflow are limited to what the blog states. The original does not describe anonymous forms, external-domain respondents, or later product changes.
+The feature applies only to domain-internal forms and only to the Google Apps editions and languages listed at the time; its status reflects the 2009 official update and may not reflect current availability.
 
 [Source](https://workspaceupdates.googleblog.com/2009/03/collect-username-in-google-docs.html)

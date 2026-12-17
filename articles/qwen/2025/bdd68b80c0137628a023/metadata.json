@@ -46,13 +46,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the December update of Qwen-Image’s text-to-image foundational model"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2025/bdd68b80c0137628a023",
   "aliases": [],
   "source_identity": "qwen:qwen-image-2512",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "971dae9b80b5e3cd90e0c9e72680b2524d45cb535b76ae2b568ec48b141723fe"
 }

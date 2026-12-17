@@ -1,17 +1,17 @@
-# New Apps Icon in Admin Console for Unified App Management
+# A better place to manage your apps
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2014.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2014-12-09
 
-The blog introduces a new Apps icon in the Admin console as a single place to manage Google Apps, Additional Google services, and Google Marketplace apps. Admins can log in to admin.google.com and click the Apps icon to access the management screen.
+Google added an Apps icon to the Admin console, providing a single place to find and manage Google Apps, Additional Google services, and Google Marketplace apps. Administrators could access the management page by signing in at admin.google.com and clicking the icon. The update rolled out to both Rapid release and Scheduled release tracks and, unless otherwise noted, applied to all Google Apps editions.
 
 ## Practical use
 
-Admins can use the unified entry point to simplify finding and managing the three categories of apps.
+The article documents the unified navigation path administrators could use at the time to manage the three categories of apps. It also identifies the rollout tracks and product editions covered by the interface change.
 
 ## Evidence and limitations
 
-It is only an entry-point interface change; the blog is from December 2014, and the current console layout should be checked against official documentation.
+The original post covers only the entry point and access steps, without detailing management functions, permissions, efficiency changes, or quantified effects. It describes a product update from that period and cannot establish the current console interface.
 
 [Source](https://workspaceupdates.googleblog.com/2014/12/a-better-place-to-manage-your-apps.html)

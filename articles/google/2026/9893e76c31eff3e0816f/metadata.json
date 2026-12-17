@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Guest accounts empower organizations to securely collaborate with customers, partners, and vendors that are not on Google Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:05:25+00:00",
   "content_updated_at": "2026-12-17T03:24:13+00:00",
-  "path": "articles/google/2026/9893e76c31eff3e0816f"
+  "path": "articles/google/2026/9893e76c31eff3e0816f",
+  "classification_input_hash": "7c81c0dc8cd4ab5eab0ffe6f0d9f98c329f4b57b4933acc96741c5546b47ce63"
 }

@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They cover who has access to Claude for Microsoft 365, whether Claude can work across Office apps, code execution"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:37+00:00",
   "content_updated_at": "2026-12-17T03:21:37+00:00",
-  "path": "articles/anthropic/2026/8562198e480fc0cae69f"
+  "path": "articles/anthropic/2026/8562198e480fc0cae69f",
+  "classification_input_hash": "d167bba4f5d4edf57841bb26fe82217e7e0b580fad097e2cb0dff482f1d843d3"
 }

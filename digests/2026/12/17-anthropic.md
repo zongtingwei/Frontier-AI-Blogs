@@ -12,20 +12,20 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;16 | [Claude for Word now lists its redlines in one place](https://claude.com/changelog/claude-for-word-redlining) | [↗](https://claude.com/changelog/claude-for-word-redlining) |
-| 2026&#8209;12&#8209;16 | [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) |
-| 2026&#8209;12&#8209;16 | [Advancing Claude for Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
-| 2026&#8209;12&#8209;16 | [How the Claude Code team uses Artifacts](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
-| 2026&#8209;12&#8209;16 | [MCP tunnels are now generally available on Claude Enterprise](https://claude.com/changelog/mcp-tunnels-is-generally-available) | [↗](https://claude.com/changelog/mcp-tunnels-is-generally-available) |
-| 2026&#8209;12&#8209;16 | [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices) | [↗](https://claude.dev/blog/rethinking-claude-code-best-practices) |
-| 2026&#8209;12&#8209;16 | [OpenTelemetry for the Claude Platform is generally available](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available) | [↗](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available) |
-| 2026&#8209;12&#8209;16 | [Security center now covers Claude for Microsoft 365](https://claude.com/changelog/security-center-covers-microsoft-365) | [↗](https://claude.com/changelog/security-center-covers-microsoft-365) |
-| 2026&#8209;12&#8209;16 | [Let users sign up and connect to your plugin with their Claude account](https://claude.com/resources/articles/connect-plugins-with-claude-account) | [↗](https://claude.com/resources/articles/connect-plugins-with-claude-account) |
-| 2026&#8209;12&#8209;16 | [Rust SDK for the Claude API is now available](https://claude.com/changelog/rust-sdk-for-claude-api) | [↗](https://claude.com/changelog/rust-sdk-for-claude-api) |
-| 2026&#8209;12&#8209;16 | [Sign in to plugins with your Claude account](https://claude.com/changelog/sign-in-with-claude-is-now-available) | [↗](https://claude.com/changelog/sign-in-with-claude-is-now-available) |
-| 2026&#8209;12&#8209;16 | [You can now send and save files with managed MCP servers](https://claude.com/changelog/desktop-3p-mcp-file-transfers) | [↗](https://claude.com/changelog/desktop-3p-mcp-file-transfers) |
-| 2026&#8209;12&#8209;16 | [Claude for PowerPoint now builds slides in parallel](https://claude.com/changelog/claude-for-powerpoint-parallel-slides) | [↗](https://claude.com/changelog/claude-for-powerpoint-parallel-slides) |
-| 2026&#8209;12&#8209;14 | [Claude Docs links can now open without an account](https://claude.com/changelog/claude-docs-links-open-without-an-account) | [↗](https://claude.com/changelog/claude-docs-links-open-without-an-account) |
+| 2026&#8209;12&#8209;16 | [Claude for Word 集中列出修订记录](../../../articles/anthropic/2026/edc139bf73dc797804fd/README.md) | [↗](https://claude.com/changelog/claude-for-word-redlining) |
+| 2026&#8209;12&#8209;16 | [Anthropic 与 Arm 推进 Model Hardware Standard 硬件标准](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) |
+| 2026&#8209;12&#8209;16 | [Claude for Microsoft 365 更新：Outlook 正式可用及 Word、PowerPoint 功能改进](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.md) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
+| 2026&#8209;12&#8209;16 | [Claude Code 团队如何使用 Artifacts：临时与长期两类工具](../../../articles/anthropic/2026/a7700370014aade4c01c/README.md) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
+| 2026&#8209;12&#8209;16 | [Claude Enterprise 的 MCP tunnels 正式可用](../../../articles/anthropic/2026/8ea281e59384e48dc265/README.md) | [↗](https://claude.com/changelog/mcp-tunnels-is-generally-available) |
+| 2026&#8209;12&#8209;16 | [Claude Code 长时运行会话最佳实践指南](../../../articles/anthropic/2026/8a87dc44398f8e832463/README.md) | [↗](https://claude.dev/blog/rethinking-claude-code-best-practices) |
+| 2026&#8209;12&#8209;16 | [Claude Platform 正式支持 OpenTelemetry 追踪](../../../articles/anthropic/2026/896d0c6affc8dc186e40/README.md) | [↗](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available) |
+| 2026&#8209;12&#8209;16 | [Claude Enterprise 安全中心覆盖 Microsoft 365 控件](../../../articles/anthropic/2026/8562198e480fc0cae69f/README.md) | [↗](https://claude.com/changelog/security-center-covers-microsoft-365) |
+| 2026&#8209;12&#8209;16 | [博客介绍插件与自家应用新增“使用 Claude 登录”功能（beta）](../../../articles/anthropic/2026/6975bd1651651b32638c/README.md) | [↗](https://claude.com/resources/articles/connect-plugins-with-claude-account) |
+| 2026&#8209;12&#8209;16 | [Claude API 的 Rust SDK 公测发布](../../../articles/anthropic/2026/6780146caf69b316b600/README.md) | [↗](https://claude.com/changelog/rust-sdk-for-claude-api) |
+| 2026&#8209;12&#8209;16 | [Claude 账号支持登录插件](../../../articles/anthropic/2026/62bc23751206d6b7feab/README.md) | [↗](https://claude.com/changelog/sign-in-with-claude-is-now-available) |
+| 2026&#8209;12&#8209;16 | [托管 MCP 服务器支持文件传输](../../../articles/anthropic/2026/5d932221e114f9f0878e/README.md) | [↗](https://claude.com/changelog/desktop-3p-mcp-file-transfers) |
+| 2026&#8209;12&#8209;16 | [Claude for PowerPoint 支持并行生成幻灯片](../../../articles/anthropic/2026/4fbc51d8084f86424dfe/README.md) | [↗](https://claude.com/changelog/claude-for-powerpoint-parallel-slides) |
+| 2026&#8209;12&#8209;14 | [Claude Docs 链接支持免账号查看](../../../articles/anthropic/2026/574cd6ecb945e793f557/README.md) | [↗](https://claude.com/changelog/claude-docs-links-open-without-an-account) |
 
 </details>
 
@@ -39,10 +39,10 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;15 | [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
-| 2026&#8209;12&#8209;10 | [Accept artifact invites with your existing Claude account](https://claude.com/changelog/accept-artifact-invites-existing-account) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
-| 2026&#8209;12&#8209;10 | [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
-| 2026&#8209;12&#8209;04 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
+| 2026&#8209;12&#8209;15 | [Anthropic 提出前沿 AI 公司嵌入式独立评估的政策原则](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
+| 2026&#8209;12&#8209;10 | [现有 Claude 账户可接受其他邮箱的 artifact 邀请](../../../articles/anthropic/2026/3240bd57fb297d124806/README.md) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
+| 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
+| 2026&#8209;12&#8209;04 | [Anthropic 首席科学家 Jared Kaplan 论预训练损失作为前沿限速指标的优劣](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
 
 </details>
 
@@ -51,7 +51,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;27 | [Previewing the Model Hardware Standard](https://www.anthropic.com/news/model-hardware-standard-research-preview) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) |
+| 2026&#8209;08&#8209;27 | [Model Hardware Standard（MHS）研究预览：让 AI 智能体安全操作实验与制造设备](../../../articles/anthropic/2026/35305757066a6f711440/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) |
 
 </details>
 

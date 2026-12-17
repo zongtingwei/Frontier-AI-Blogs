@@ -33,10 +33,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "今天，我们发布 Hy Image3.5 正式版，这是腾讯混元新一代图像生成与编辑模型的完整形态",
+    "productivity": "制作透明素材是设计、游戏开发和电商营销中一项常见又耗时的工作"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/tencent/2026/0ab22f6da2153bd30786"
+  "path": "articles/tencent/2026/0ab22f6da2153bd30786",
+  "classification_input_hash": "ee3b79ca1139af574b5ef11a7a38c64b182279d2fbfe8e7eb3b4c6c2a773dcfe"
 }

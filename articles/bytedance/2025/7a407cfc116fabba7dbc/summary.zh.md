@@ -1,28 +1,28 @@
 ---
 article_id: 7a407cfc116fabba7dbc
-source_content_hash: e57935a369d06b11a45e8f549eec6b34f57688a627e955708f64c6549823c2f8
-generated_at: '2026-11-16T07:27:33+00:00'
+source_content_hash: 4a9b19b92b7aee541c89ea10c089fbe74dec108677a9a35ffd22e61594e2e29b
+generated_at: '2026-12-16T12:54:33+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: e57935a369d06b11a45e
-source_anchor: Even when configured with fewer Max Video Tokens, Seed1.8 still outperforms
-  Seed1.5-VL
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 4a9b19b92b7aee541c89
+source_anchor: Seed1.8 integrates search, code, and GUI Agent capabilities, and its
+  native foundational vision capabilities
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:27:33+00:00'
-  source_content_hash: e57935a369d06b11a45e8f549eec6b34f57688a627e955708f64c6549823c2f8
+  checked_at: '2026-12-16T12:54:33+00:00'
+  source_content_hash: 4a9b19b92b7aee541c89ea10c089fbe74dec108677a9a35ffd22e61594e2e29b
   reading_scope: full_text
 ---
 
-# Seed1.8 通用 Agentic 模型官方发布
+# Seed1.8 发布通用 Agent 模型
 
-博客介绍字节跳动 Seed 于2025年12月18日正式发布通用 agentic 模型 Seed1.8，支持文本与图像输入，整合搜索、代码和 GUI Agent 能力，可完成信息检索、代码生成、GUI 交互和复杂工作流任务。模型支持三种思考模式，按任务复杂度自动调整处理方式，并优化图像编码的 token 数以提升推理效率；在视频理解上，官方报告称即使在较低 Max Video Tokens 配置下仍在多个长视频基准上超过 Seed1.5-VL。博客还列出 LLM 与 VLM 各项评测结果及未来在长期任务执行、长上下文与 agentic 记忆方面的规划。
+博客介绍 Seed1.8 支持文本和图像输入，整合搜索、代码与 GUI Agent 能力，可直接理解并操作界面，面向信息检索、代码生成和复杂工作流。它提供三种思考模式以按任务复杂度调整处理，并优化图像编码 token 数量；官方称其语言、多模态和模拟真实工作流评测表现较强，当时可通过火山引擎的 Doubao1.8 入口体验。
 
-**阅读价值：**可用于了解 Seed1.8 的能力构成、思考模式设计、评测基准覆盖及官方提供的模型主页与试用入口，便于对比其与 Seed1.5-VL 等前代模型在多模态和 agentic 任务上的差异。
+**阅读价值：**适合评估需要并行任务、跨领域知识、复杂约束和视觉界面操作的 Agent 场景，也可用较少 Max Video Tokens 的长视频结果及成本—准确率比较辅助部署选型。
 
-**证据与限制：**各项成绩为厂商自报或引自公开技术报告（部分标记*、1、‡），WorldTravel 分数取五次尝试中最佳；评测细节与真实场景表现需参考模型卡独立验证。
+**证据与限制：**主要结果位于图片，正文未列出完整分数和测试条件；星号数据来自公开技术报告，标记1来自官方全套成绩，WorldTravel 取五次最佳，部分视频评测含字幕。模拟工作流和基准不等于真实业务可靠性，长期任务、Agent 记忆与自主探索仍属后续优化方向。
 
 [原文](https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model)

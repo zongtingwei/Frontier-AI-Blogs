@@ -34,10 +34,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "large-scale reinforcement learning with pre-training level computing resources, iteration of pre-training and reinforcement learning, or generalisable test-time scaling"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:30:51+00:00",
   "content_updated_at": "2026-12-17T03:28:07+00:00",
-  "path": "articles/bytedance/2025/621c3b94a192ec1e697e"
+  "path": "articles/bytedance/2025/621c3b94a192ec1e697e",
+  "classification_input_hash": "6e793357e8ae7d4db1a27d0e3945f3e7f01eb9df4fcadbef8bc48b0ea81861da"
 }

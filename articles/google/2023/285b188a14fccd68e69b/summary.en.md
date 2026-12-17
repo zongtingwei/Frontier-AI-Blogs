@@ -1,30 +1,30 @@
 ---
 article_id: 285b188a14fccd68e69b
 source_content_hash: 798f692dfb6895ae934b4b483ff336313d2fac8eb3bf80eab7e1a323ad77016a
-source_summary_hash: 35e702632f180c4a5e229a15c58b364f5767889b787fdc8f45c79a6b094befd4
-generated_at: '2026-11-16T11:44:32+00:00'
+source_summary_hash: 80a9293e0d1f89c99d9a3808bff4d536005c11833265dfeb21822a4b72b81ade
+generated_at: '2026-12-17T05:36:34+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: admins can now pin up to five links to the top of the left-hand navigation
   menu
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T11:44:32+00:00'
-  input_hash: b222699caba20953dc7ae25653b25372b0ea89a0e247fff958e4e986e8f3546a
+  checked_at: '2026-12-17T05:36:34+00:00'
+  input_hash: 3e7b9174af59c0e56694b6d6fc0331775ca898e0e2fe7138a94967184e21f6dc
 ---
 
-# Pin Up to Five Links in the Admin Console Navigation
+# Pin links to the top of the Admin console navigation bar
 
-The Google Admin console allows administrators to pin up to five links at the top of the left-hand navigation menu. Pinning frequently used pages can reduce clicks and speed access to commonly visited administration areas.
+The blog explained that admins could then pin up to five links to the top of the Admin console's left-hand navigation menu, making frequently used management pages faster to reach and reducing clicks. The feature was available by default and had no end-user impact. Gradual rollout to Rapid Release and Scheduled Release domains began on July 5, 2023, with feature visibility taking up to 15 days, and it was available to all Google Workspace customers.
 
 ## Practical use
 
-Workspace administrators can place high-use settings pages at the top of the menu, shortening routine configuration and troubleshooting paths. The feature is available by default to admins and requires no action from end users.
+Admins can use the pinned links to shorten repeated navigation to frequently visited pages and verify the feature's default state, rollout schedule, and customer eligibility.
 
 ## Evidence and limitations
 
-The blog said the feature was available to all Google Workspace customers and began gradual rollout to Rapid and Scheduled Release domains on July 5, 2023, with visibility potentially taking up to 15 days. It provided no quantitative measurement of clicks saved.
+The blog covers only the navigation entry point and rollout. It does not quantify time savings or efficiency gains or explain how to pin and unpin pages, and it does not describe the current console interface.
 
 [Source](https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html)

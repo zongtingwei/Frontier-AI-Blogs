@@ -34,9 +34,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built on an innovative Diffusion Transformer (DiT) architecture and trained on large-scale datasets, Seed3D 1.0 can generate complete 3D models with detailed geometry"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:15+00:00",
   "content_updated_at": "2026-12-16T10:17:44+00:00",
   "path": "articles/bytedance/2025/0f108be293ea591bf0d9",
@@ -44,5 +48,6 @@
     "https://seed.bytedance.com/zh/blog/seed3d-1-0-发布-一张图生成高精度-3d-模型-纹理生成能力-sota"
   ],
   "source_identity": "seed:1761634922701",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "7fac0b18a01a3721217605c5eda1095e3852c979b53d18d5e0173c1b274e32f2"
 }

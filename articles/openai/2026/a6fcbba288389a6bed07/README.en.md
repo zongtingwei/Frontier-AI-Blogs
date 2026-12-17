@@ -4,14 +4,14 @@
 
 Published: 2026-05-07
 
-The article introduces Trusted Contact, an opt-in safety feature rolling out at the time, letting adults designate a trusted contact who activates it by accepting an invitation. When automated systems detect a conversation that may involve serious self-harm risk, a specially trained human team reviews it and, on confirming serious safety concerns, sends a brief notification containing no chat details or transcripts. Both users and contacts can opt out; the company says it aims to complete safety notification reviews within an hour and positions the feature as a supplement connecting users to real-world support.
+OpenAI is rolling out Trusted Contact, an opt-in feature letting users 18+ (19+ in Korea) designate an adult trusted contact who must accept the invitation within a week. When automated monitoring detects a user discussing self-harm that raises serious safety concerns, a specially trained small human team reviews it (officially targeting completion within an hour) before ChatGPT notifies the contact by email, SMS, or in-app message; the notification includes only a general reason, not chat content or records. The feature builds on existing parental safety notifications for teen accounts and works alongside other layers such as localized crisis hotlines.
 
 ## Practical use
 
-Illustrates how crisis-support products can combine opt-in design, human review, minimized notification content, and opt-out mechanisms, informing related product design.
+Readers can learn who the feature applies to (18+/19+ in Korea), how to enable it, the notification trigger process, and its privacy boundaries, to decide whether to enable it for themselves or family and understand what notifications do and do not contain.
 
 ## Evidence and limitations
 
-The article provides no clinical data on reducing self-harm or suicide risk. Notifications may not accurately reflect the person's state, the one-hour target is a goal rather than a guarantee, and the feature cannot replace professional care or crisis services.
+The feature is not a substitute for professional care or crisis services; even with human review the system is imperfect and notifications may not fully reflect the person's actual situation. Detection only triggers on serious safety cases identified by the automated system, and the article reports no clinical outcome data.
 
 [Source](https://openai.com/index/introducing-trusted-contact-in-chatgpt)

@@ -46,13 +46,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "E-Commerce Bench, which evaluates how well a model runs online stores as a merchant in a realistic market"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/33577d137c27eff9e7ac",
   "aliases": [],
   "source_identity": "qwen:e-commerce-bench",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "9f253dd79c16f6cb518f521e59fa3a675143616baad80c0ec136e64458934a0a"
 }

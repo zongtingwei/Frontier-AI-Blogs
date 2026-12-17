@@ -41,13 +41,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It perceives real-world scenes, reads screens and operates GUIs, writes code from visual references, navigates mobile apps end-to-end, and answers visual questions grounded in web knowledge",
+    "productivity": "it handles the full spectrum from frontend prototyping to complex software engineering and multi-step workflow automation with full-modality input."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:02+00:00",
   "content_updated_at": "2026-11-16T08:39:02+00:00",
   "path": "articles/qwen/2026/1809664d20064a1ba891",
   "aliases": [],
   "source_identity": "qwen:qwen3.7-plus",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "d7d3028d5cbb6105e100ee475a5d8863d314256cad4f5a3259f37434608290e9"
 }

@@ -57,8 +57,13 @@
     "checked_at": "2026-12-17T03:37:30+00:00"
   },
   "content_updated_at": "2026-12-17T03:37:30+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-17T03:37:30+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Live Duplex 1 brings real-time full-duplex audio and video conversational capabilities to the Gemini model family."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T03:37:30+00:00",
+  "classification_input_hash": "7f645f09f92555ec50822c96840be06bf9c075c43d194011f3533a7fa78f9860"
 }

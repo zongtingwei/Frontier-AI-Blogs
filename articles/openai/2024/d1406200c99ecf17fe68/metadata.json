@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "894d64857dba887e8745c305842c2cc1457b8db32daecfbd38011728625a7cbe",
   "word_count": 1444,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a new document that specifies our approach to shaping desired model behavior and how we evaluate tradeoffs when conflicts arise"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-model-spec",
   "last_checked_at": "2026-12-17T03:29:06+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2024-05-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "114411a5009b2c8472ba3fff644d3844096ffdc1eb55dab6b3687afbb834ef37"
 }

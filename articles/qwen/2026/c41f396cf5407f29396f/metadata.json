@@ -34,13 +34,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We are launching Qwen-Image-2.0, a next-generation foundational image generation model."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/c41f396cf5407f29396f",
   "aliases": [],
   "source_identity": "qwen:qwen-image-2.0",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "7f38459e7b964011a674c6df5e69dcb0535dc201b1967b3d43056654c44bbb14"
 }

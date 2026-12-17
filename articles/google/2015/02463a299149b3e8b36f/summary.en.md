@@ -1,30 +1,30 @@
 ---
 article_id: 02463a299149b3e8b36f
 source_content_hash: 98b25cded867b14208f43f04abfc413d511f0d9e1a5b218aeca93718c7d059ec
-source_summary_hash: 1231e7a075a9b81d2d654bf987ce8461a8c5dde2584b2bde7fdff3bf07414689
-generated_at: '2026-11-16T12:44:41+00:00'
+source_summary_hash: 9f33d4806bde50d18814eaef65e91b000fda38ddd58a6f70cbb8db63f956b0b5
+generated_at: '2026-12-17T05:36:24+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
+model: k3.1-pro-highspeed
 source_anchor: larger images, images in less common formats (like TIFF), and images
-  with non-RGB color profiles (like CMYK)
+  with non-RGB color profiles
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:44:44+00:00'
-  input_hash: bad4c6019f3927e62caaca0f09d6db7318a0fea274878f9b456f66e3d53b5fe4
+  checked_at: '2026-12-17T05:36:24+00:00'
+  input_hash: 9542d53eff3fbc823799d2f009385e5069403f6f7e38334375c1747ec710cddb
 ---
 
-# More Image Types Supported During Conversion in Google Docs, Sheets, and Slides
+# Google Docs Editors Support More Image Types During Conversion
 
-The post announces that when converting Microsoft Office files in the web Google editors, beyond JPEG, PNG, EMF, and WMF, larger images, images in less common formats (like TIFF), and images with non-RGB color profiles (like CMYK) could now be successfully imported to and exported from Google Docs, Sheets, and Slides.
+The blog explains that converting files to Google Docs, Sheets, or Slides enables online editing, collaboration, and sharing. At the time, JPEG, PNG, EMF, and WMF images remained readable when converting Microsoft Office files; the update also enabled the web editors to successfully import and export larger images, less common formats such as TIFF, and images with non-RGB color profiles such as CMYK.
 
 ## Practical use
 
-Users working with Office documents containing unusual formats or CMYK images can gauge whether converted images will remain readable.
+This helps users assessing historical Office-file migration understand the image types covered, including large images, uncommon formats, and print-oriented color profiles.
 
 ## Evidence and limitations
 
-A 2015 update note; no specific size limits or exhaustive format list given.
+This is a 2015 product announcement and does not establish current support. It provides no image-size ceiling, exhaustive format list, or evidence that converted images remain visually identical.
 
 [Source](https://workspaceupdates.googleblog.com/2015/06/more-image-types-now-supported-during.html)

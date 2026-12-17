@@ -2,15 +2,15 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,881 篇中文摘要。
+共 6,915 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 1,007 |
-| [2025](#2025) | 869 |
-| [2024](#2024) | 542 |
+| [2026](#2026) | 1,039 |
+| [2025](#2025) | 870 |
+| [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
 | [2022](#2022) | 458 |
 | [2021](#2021) | 438 |
@@ -33,13 +33,19 @@
 ## 2026
 
 <details>
-<summary>查看 1,007 篇博客</summary>
+<summary>查看 1,039 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 76）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 84）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;16 | [Gemini Notebook 推出沉浸式音频概览测试版](../../../articles/google/2026/fed14bfe299e1d191b50/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook) |
+| 2026&#8209;12&#8209;16 | [Gemini Live 1 与 Gemini Live Duplex 1 实时音视频对话模型](../../../articles/google/2026/aca19848d698d837b3fd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1) |
+| 2026&#8209;12&#8209;16 | [Gemini Titanium 网络防御模型与 Fairwind Beacon](../../../articles/google/2026/624afa75f327c5f9ad8d/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) |
+| 2026&#8209;12&#8209;16 | [Workspace Business 计划纳入 Gemini 代理及管理控制](../../../articles/google/2026/592d887a7025613daac6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) |
+| 2026&#8209;12&#8209;16 | [Google Chat AI 代理支持消息流与会话](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) |
+| 2026&#8209;12&#8209;16 | [Google Earth AI 推出疫情韧性预测支持](../../../articles/google/2026/11371d5175f359ec60c7/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience) |
 | 2026&#8209;12&#8209;15 | [Gemini Decision 2 的多模态决策模型与评测](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) |
 | 2026&#8209;12&#8209;15 | [ATLAS 2.0：6000万次 AI 交互揭示采用差异](../../../articles/google/2026/b0ddd4a0b8bbb833b466/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026) |
 | 2026&#8209;12&#8209;15 | [Gemini 4 在科研代理工作流中的案例与证据](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
@@ -55,24 +61,26 @@
 | 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
 | 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
+| 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [Google Workspace 2026年12月11日当周更新汇总](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) |
 | 2026&#8209;12&#8209;11 | [2026年14种热门Nano Banana图像创作趋势](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) |
 | 2026&#8209;12&#8209;11 | [CANOS-PST与CANOS-Switch以毫秒级计算缓解电网拥塞](../../../articles/google/2026/7ca95df875c0ffa18ab1/README.md) | [↗](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–50 / 84）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;11 | [Google回顾健康与AI研究的十年公开证据](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) |
+| 2026&#8209;12&#8209;11 | [Google Calendar 网页版新增会议室楼层与设施筛选](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 | 2026&#8209;12&#8209;10 | [AlphaFold Kinome预测激酶信号网络](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.md) | [↗](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) |
 | 2026&#8209;12&#8209;10 | [Playground扩展至更多国家和语言](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/playground-expansion) |
 | 2026&#8209;12&#8209;10 | [Google Drive共享云端硬盘上限增至100万项](../../../articles/google/2026/db5169c9e2d348b969ac/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html) |
 | 2026&#8209;12&#8209;10 | [Search Live为语音对话增加实时可视化回答](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) |
 | 2026&#8209;12&#8209;10 | [Google欺诈与诈骗公告列出五类风险](../../../articles/google/2026/d1e6244b4f7c3326be1c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026) |
 | 2026&#8209;12&#8209;10 | [Chrome中的Gemini技能新增三项能力](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) |
-
-</details>
-
-<details>
-<summary><strong>2026-12（26–50 / 76）</strong> · 25 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;10 | [Gemini新增多款Connected Apps处理日常任务](../../../articles/google/2026/c003f20a5c0256ef1f9d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps) |
 | 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
 | 2026&#8209;12&#8209;10 | [Google与美国农场局合作支持农业](../../../articles/google/2026/8b61f33c514458c8625b/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership) |
@@ -90,6 +98,14 @@
 | 2026&#8209;12&#8209;09 | [Google Quantum AI 将在 MIT 部署商用量子计算机](../../../articles/google/2026/872d80680884363f441e/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit) |
 | 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
 | 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（51–75 / 84）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;09 | [Google DeepMind 与 CRUK 设立数据科学博士后 fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) |
 | 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
@@ -98,14 +114,6 @@
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
-
-</details>
-
-<details>
-<summary><strong>2026-12（51–75 / 76）</strong> · 25 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;08 | [Google Meet 支持 Logitech Android 会议室硬件发送 1080p 全高清视频](../../../articles/google/2026/03b7bed98a123224bcfb/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;07 | [Pomelli 新增三项视频功能：照片和视频片段可生成宣传短片](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) |
@@ -123,6 +131,14 @@
 | 2026&#8209;12&#8209;03 | [Google Labs 推出实验性游戏创作画布 Pillowfort](../../../articles/google/2026/45744e479f0b4392f258/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort) |
 | 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
 | 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（76–84 / 84）</strong> · 9 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;03 | [谷歌等公司支持美国政府后量子密码迁移指引](../../../articles/google/2026/29abd12de52c35a882b2/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) |
 | 2026&#8209;12&#8209;02 | [谷歌宣布在佐治亚州哥伦比亚县投资170亿美元建设数据中心园区](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
@@ -131,20 +147,12 @@
 | 2026&#8209;12&#8209;02 | [Google Meet 网页版推出合并的 Capturing 会议捕获徽标](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) |
 | 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗的反应以加速癌症研究](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
 | 2026&#8209;12&#8209;01 | [Google Antigravity 新增 Scientific Literature 定制化功能：Dataset Curator 与 Citation Checker](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) |
-
-</details>
-
-<details>
-<summary><strong>2026-12（76–76 / 76）</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;01 | [Ask Family Link：Family Link 中的对话式家长控制助手](../../../articles/google/2026/78c71abb22e8c65f823c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 101）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -177,7 +185,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 101）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -210,7 +218,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（51–75 / 101）</strong> · 25 篇</summary>
+<summary><strong>2026-11（51–75 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -243,7 +251,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（76–100 / 101）</strong> · 25 篇</summary>
+<summary><strong>2026-11（76–100 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -266,46 +274,74 @@
 | 2026&#8209;11&#8209;09 | [在 AI Studio 中直接调用 Google Maps Platform 构建应用](../../../articles/google/2026/f116c1896a2161e2c2d9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio) |
 | 2026&#8209;11&#8209;09 | [新一代 TPU：8tx 与 8i Max，面向智能体时代](../../../articles/google/2026/a7b39cb0698327aa7f25/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx) |
 | 2026&#8209;11&#8209;09 | [用Gemini讓購物更簡單](../../../articles/google/2026/8a6ecf2de9220f6b948c/README.md) | [↗](https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-shopping) |
-| 2026&#8209;11&#8209;05 | [用 Gemini 将手绘草图转换为应用](../../../articles/google/2026/502c395cb72e52281f58/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) |
-| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
-| 2026&#8209;11&#8209;05 | [Google宣布170亿美元投资怀俄明州首个数据中心](../../../articles/google/2026/0a5cae75efd808fbf19d/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center) |
-| 2026&#8209;11&#8209;04 | [Google介绍健康AI的准确性、安全性与实用性评估框架](../../../articles/google/2026/6ca7ade89b448d15482d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale) |
-| 2026&#8209;11&#8209;03 | [Google在新加坡资助大学研究逾600万美元](../../../articles/google/2026/4bbda0ce74fa502d3f00/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery) |
-| 2026&#8209;11&#8209;03 | [Google Antigravity 智能体化学信息学：加速药物设计流程](../../../articles/google/2026/23c4f130369cb97228de/README.md) | [↗](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity) |
+| 2026&#8209;11&#8209;09 | [Google Workspace 与 Workspace Studio 推出团队 Skills](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) |
+| 2026&#8209;11&#8209;09 | [Workspace Studio 新增“Wait until”流程等待步骤](../../../articles/google/2026/5fa4783d27351b91a513/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) |
+| 2026&#8209;11&#8209;09 | [Google Drive 与文档应用简化自动分类标签确认](../../../articles/google/2026/5ed1623ec80a43c5308d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) |
+| 2026&#8209;11&#8209;06 | [Google Workspace 2026年11月6日周更新汇总](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) |
+| 2026&#8209;11&#8209;05 | [Google Workspace 测试按策略自动应用客户端加密](../../../articles/google/2026/c56fa4766921b68d7290/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) |
+| 2026&#8209;11&#8209;05 | [Gemini为Google Forms生成可操作洞察](../../../articles/google/2026/9e323c37109d16218f2c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（101–101 / 101）</strong> · 1 篇</summary>
+<summary><strong>2026-11（101–111 / 111）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;05 | [Google Vids接入Gemini Omni 1.2 Flash并支持15秒视频](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
+| 2026&#8209;11&#8209;05 | [用 Gemini 将手绘草图转换为应用](../../../articles/google/2026/502c395cb72e52281f58/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
+| 2026&#8209;11&#8209;05 | [Google宣布170亿美元投资怀俄明州首个数据中心](../../../articles/google/2026/0a5cae75efd808fbf19d/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center) |
+| 2026&#8209;11&#8209;04 | [Google Classroom作业可加入Guided Learning学习辅导](../../../articles/google/2026/9390d5604c0a9593dc36/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) |
+| 2026&#8209;11&#8209;04 | [Google介绍健康AI的准确性、安全性与实用性评估框架](../../../articles/google/2026/6ca7ade89b448d15482d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale) |
+| 2026&#8209;11&#8209;03 | [Google在新加坡资助大学研究逾600万美元](../../../articles/google/2026/4bbda0ce74fa502d3f00/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery) |
+| 2026&#8209;11&#8209;03 | [Google Antigravity 智能体化学信息学：加速药物设计流程](../../../articles/google/2026/23c4f130369cb97228de/README.md) | [↗](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity) |
+| 2026&#8209;11&#8209;03 | [Google Meet可在入会前显示自定义政策提示](../../../articles/google/2026/14e418fb528dc0154373/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html) |
+| 2026&#8209;11&#8209;02 | [Google Vids自定义头像图片上传功能暂停发布](../../../articles/google/2026/ef72bc6ebce38b904069/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html) |
 | 2026&#8209;11&#8209;02 | [Google 2026年10月AI动态：模型、应用与科研进展](../../../articles/google/2026/996c88dfa31d64c0a9d6/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 95）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 106）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;31 | [PlanAssist：用 AI 缩短住宅改建规划申请评估时间](../../../articles/google/2026/59623d61a7aaaf734c51/README.md) | [↗](https://deepmind.google/blog/speeding-up-planning-decisions-with-ai) |
 | 2026&#8209;10&#8209;30 | [Project Suncatcher原型卫星收到首个AI响应](../../../articles/google/2026/cbcd682a693800b6056a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response) |
 | 2026&#8209;10&#8209;30 | [两分钟检查谁能访问你的 Gmail 收件箱](../../../articles/google/2026/c468748a949f72d4dc5f/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/google-security-checkup) |
+| 2026&#8209;10&#8209;30 | [Gemini可批量编辑Google Slides整份演示文稿](../../../articles/google/2026/a3988ff6e2f31db4ea67/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html) |
+| 2026&#8209;10&#8209;30 | [Google Workspace 2026年10月30日每周更新汇总](../../../articles/google/2026/039bb5c6ff614c4f1dbd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html) |
 | 2026&#8209;10&#8209;29 | [如何用 Gemini 将工作经历整理为简历要点](../../../articles/google/2026/e8b654ca9543c3054765/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini) |
 | 2026&#8209;10&#8209;29 | [Google 与新加坡合作将前沿 AI 应用于公共卫生](../../../articles/google/2026/ce1b34a80db9a6e7c540/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-for-health-summit-singapore) |
 | 2026&#8209;10&#8209;29 | [Gemini Notebook 免费开放数百本教科书供学生学习](../../../articles/google/2026/bfe4fa6b3e5fe5f12268/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks) |
 | 2026&#8209;10&#8209;29 | [Gemini 博客介绍聊天内文件生成、预览与编辑功能](../../../articles/google/2026/7ff097b88dbb7fb2e75d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly) |
 | 2026&#8209;10&#8209;29 | [Google 推出面向医疗专业人士的 AI 证书课程](../../../articles/google/2026/78f16d28b1ed69b60235/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-ai-for-healthcare-professionals-certificate) |
+| 2026&#8209;10&#8209;29 | [Gemini 应用支持直接创建、预览和编辑文件](../../../articles/google/2026/3571ebde91f82d4f6806/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html) |
 | 2026&#8209;10&#8209;28 | [Gemini 应用推出沉浸式探索（immersive explorations）交互学习库](../../../articles/google/2026/f1b1625f67db9cc81d99/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub) |
 | 2026&#8209;10&#8209;28 | [Gemini 4 Carbon：强化长程编码与网络安全防御](../../../articles/google/2026/a92d7b7ef0e2da4d5922/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon) |
 | 2026&#8209;10&#8209;28 | [Google 发布 Connected Apps Platform 预览版：一处构建并管理接入 Gemini 与搜索的应用](../../../articles/google/2026/a128891378e42ce095b4/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place) |
+| 2026&#8209;10&#8209;28 | [Gemini 应用推出沉浸式互动探索](../../../articles/google/2026/9bba06d3fe80d8d017a6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html) |
+| 2026&#8209;10&#8209;28 | [Google Sheets 数据透视表支持紧凑布局](../../../articles/google/2026/7383a87bb4983d60bf7f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html) |
+| 2026&#8209;10&#8209;28 | [Sheets 的 Fill with Gemini 增加单元格来源引用](../../../articles/google/2026/6fae977a081f18e26148/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html) |
 | 2026&#8209;10&#8209;27 | [Genie 4：结合 Gemini 推理的实时多模态世界模拟](../../../articles/google/2026/e960e8891f7d7ad86d1b/README.md) | [↗](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation) |
 | 2026&#8209;10&#8209;27 | [Google DeepMind发布实时交互模拟世界模型Genie 4](../../../articles/google/2026/9ff996ab2fc65b5415bf/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4) |
 | 2026&#8209;10&#8209;27 | [Gemini 4 Argon 实战的 8 个示例](../../../articles/google/2026/6465e0c566e45f98f2ac/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action) |
 | 2026&#8209;10&#8209;26 | [Google Beam通过USO试点连接海外军人与家人](../../../articles/google/2026/d43c5eef92ce2ffba0a0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members) |
 | 2026&#8209;10&#8209;26 | [15名大学生分享最爱的Gemini功能](../../../articles/google/2026/81ff42b19b35676c9f88/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features) |
+| 2026&#8209;10&#8209;23 | [Gemini 聊天可直接操作 Gemini Notebook](../../../articles/google/2026/ec8d5622decca3bc0a95/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html) |
+| 2026&#8209;10&#8209;23 | [Google Workspace 2026 年 10 月 23 日更新周报](../../../articles/google/2026/ccc9c6e896b02ca704bb/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html) |
 | 2026&#8209;10&#8209;23 | [5 位开发者用 Gemini 4 Argon 构建的作品示例](../../../articles/google/2026/bcd96a08564411867142/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders) |
+
+</details>
+
+<details>
+<summary><strong>2026-10（26–50 / 106）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;10&#8209;23 | [Google Vids 支持从视频提取独立音轨](../../../articles/google/2026/969a7c2b77873a8f1c85/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html) |
+| 2026&#8209;10&#8209;23 | [Google Vids 支持调整单个视频片段速度](../../../articles/google/2026/6023f76c84c69ab1d358/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html) |
 | 2026&#8209;10&#8209;22 | [Google与Voltus合作建设1吉瓦虚拟电厂](../../../articles/google/2026/c9198e128db4f1243577/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virtual-power-plant-1-gigawatt) |
 | 2026&#8209;10&#8209;22 | [Google Vault 支持 Workspace 内 Gemini 对话的筛选导出](../../../articles/google/2026/b5c3b1b6c264ee3f2c81/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/google-vault-now-supports-filtered-exports-for-Gemini-in-Workspace.html) |
 | 2026&#8209;10&#8209;22 | [Google Sheets 原生支持箱线图](../../../articles/google/2026/b2da4697592a7467d9df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-box-and-whisker-charts-in-google-sheets.html) |
@@ -314,17 +350,10 @@
 | 2026&#8209;10&#8209;21 | [Google Meet 移动端支持视频磁贴配对以提升无障碍体验](../../../articles/google/2026/d8fefb9c17f9bcf840b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/video-tile-pairing-is-now-available-on-Google-Meet-mobile-to-improve-accessibility-for-users-and-language-interpreters.html) |
 | 2026&#8209;10&#8209;21 | [Gemini 应用新增集中式“自定义”中心](../../../articles/google/2026/b57e9927d9191bf0947b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html) |
 | 2026&#8209;10&#8209;21 | [Google Docs 移动端推出 Docs Live 语音生成结构化文档](../../../articles/google/2026/37748f8d153469d39d92/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html) |
-
-</details>
-
-<details>
-<summary><strong>2026-10（26–50 / 95）</strong> · 25 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;21 | [Gemini Notebook 增强幻灯片与视频概览的创作控制](../../../articles/google/2026/1fd0b38e6044bcff654b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/gain-more-creative-control-over-slide-Decks-and-Video-Overviews-in-Gemini-Notebook.html) |
 | 2026&#8209;10&#8209;20 | [Gemini 在车载场景推出 Personal Intelligence](../../../articles/google/2026/f6b8feb6e1afd66825f3/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence) |
 | 2026&#8209;10&#8209;20 | [AMIE研究访谈：AI问诊代理如何帮医生把时间用于协作诊疗](../../../articles/google/2026/d57ddeaa485c7191315b/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study) |
+| 2026&#8209;10&#8209;20 | [Gemini 面向小企业推出品牌、财务与应用连接工具](../../../articles/google/2026/4fbdd2e8bf75634d9ab3/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners) |
 | 2026&#8209;10&#8209;19 | [Gemini Notebook 新增幻灯片与视频共创流程](../../../articles/google/2026/ec66f82fc81869384488/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos) |
 | 2026&#8209;10&#8209;19 | [用 Gemini 打造穿搭的 4 个技巧](../../../articles/google/2026/d6e814ad2d3b10574fb7/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini) |
 | 2026&#8209;10&#8209;19 | [Google Chat 推出会议回顾，跟进会议任务](../../../articles/google/2026/c8e2bbedbc3b1bef1ef9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html) |
@@ -336,6 +365,14 @@
 | 2026&#8209;10&#8209;16 | [Gemini Notebook 学习技巧：三项新功能使用建议](../../../articles/google/2026/cc65a49a48b209e9fbb1/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook) |
 | 2026&#8209;10&#8209;16 | [Google Workspace 每周汇总（2026年10月16日）](../../../articles/google/2026/34c74207fb3a08267c29/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-16-2026.html) |
 | 2026&#8209;10&#8209;15 | [Google量子计算突破：在Willow处理器上实证“魔法态培育”](../../../articles/google/2026/a7cf7b5743bc41152d85/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing) |
+
+</details>
+
+<details>
+<summary><strong>2026-10（51–75 / 106）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;15 | [用 Circle to Search 检查短信是否为诈骗](../../../articles/google/2026/9f330545df8b1651d762/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/circle-to-search-android-text-message-scams) |
 | 2026&#8209;10&#8209;15 | [Gmail AI Inbox 向付费 Workspace 用户推出](../../../articles/google/2026/804a3d21cdaccb47746c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html) |
 | 2026&#8209;10&#8209;15 | [谷歌介绍危机韧性工作：用AI预警洪水、气旋、野火与地震](../../../articles/google/2026/7c2c7d55b5b0eabab267/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper) |
@@ -347,14 +384,6 @@
 | 2026&#8209;10&#8209;14 | [Google DeepMind与Google Cloud为欧洲科学研究提供AI算力与前沿模型](../../../articles/google/2026/8c997f8b183458ce9e44/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models) |
 | 2026&#8209;10&#8209;14 | [Research@ 2026介绍面向专家的AI研究进展](../../../articles/google/2026/3ddecbe234eb639b578e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/research-capabilities-intelligence-2026) |
 | 2026&#8209;10&#8209;13 | [印第安纳州社区清洁能源投资](../../../articles/google/2026/fce4c82f74a56b30c278/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/indiana-energy-imact-program) |
-
-</details>
-
-<details>
-<summary><strong>2026-10（51–75 / 95）</strong> · 25 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;13 | [Gemini 4 Argon：面向复杂任务的全球发布与科研应用](../../../articles/google/2026/ed1be8ea5f53c7373a9c/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon) |
 | 2026&#8209;10&#8209;13 | [Gemini 4 Argon 上线 Gemini 应用](../../../articles/google/2026/c69ca328a70433eddd10/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability) |
 | 2026&#8209;10&#8209;13 | [Google Meet Android 端支持从直播观看者切换为会议参与者](../../../articles/google/2026/b5823d65e90efada6d6a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/switch-from-live-stream-viewer-to-contributor-in-Google-Meet-on-Android.html) |
@@ -369,6 +398,14 @@
 | 2026&#8209;10&#8209;09 | [Workspace Studio 新增嵌套条件、邮件触发控制与文档搜索](../../../articles/google/2026/225307d021076fa8afe2/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/new-logic-and-search-steps-in-workspace-Studio-help-expand-automation-capabilities.html) |
 | 2026&#8209;10&#8209;08 | [谷歌云发布Gemini agent：面向工作的通用智能体](../../../articles/google/2026/f4e24246f1f86d5ef741/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work) |
 | 2026&#8209;10&#8209;08 | [AMIE就诊前问诊研究：98名患者的临床观察结果](../../../articles/google/2026/d03b0c3cffb801dae5e0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet) |
+
+</details>
+
+<details>
+<summary><strong>2026-10（76–100 / 106）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;08 | [Google Voice Carrier Link 新增覆盖14个国家](../../../articles/google/2026/ad5674068fb5d394d174/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/carrier-link-for-google-voice-available-in-14-additional-countries.html) |
 | 2026&#8209;10&#8209;08 | [用 passkey 快速安全登录 Google 账号](../../../articles/google/2026/3b4e00f80438de3ba827/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/how-to-set-up-passkey) |
 | 2026&#8209;10&#8209;08 | [Google Cloud 推出通用 Gemini 工作代理](../../../articles/google/2026/33b9e61fc433ca818356/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini) |
@@ -380,14 +417,6 @@
 | 2026&#8209;10&#8209;06 | [EmbeddingGemma 2：轻量级端侧多模态嵌入模型](../../../articles/google/2026/651d5d4131fcec8ac936/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2) |
 | 2026&#8209;10&#8209;06 | [Google 博客：Producers can now vibe code their own music production tools using Google Flow Music.](../../../articles/google/2026/41c67fbc57089a0b554e/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow) |
 | 2026&#8209;10&#8209;06 | [Google Earth AI结合地理与人口数据支持公共卫生预测](../../../articles/google/2026/26d1f854e36357e24616/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-earth-ai) |
-
-</details>
-
-<details>
-<summary><strong>2026-10（76–95 / 95）</strong> · 20 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;06 | [通过 Trello for Google Workspace 从 Google Chat 消息创建 Trello 卡片](../../../articles/google/2026/0880941fa152a4410b4a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-trello-cards-from-google-chat-messages-with-Trello-for-Google-Workspace.html) |
 | 2026&#8209;10&#8209;05 | [Google Sheets 新增股票图表类型用于价格走势可视化](../../../articles/google/2026/e5d776e88228c7383cf7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html) |
 | 2026&#8209;10&#8209;05 | [Drive 和 Docs 原生支持 Markdown 文件的预览、编辑与协作](../../../articles/google/2026/d9faefe69e679f3bbd05/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/preview-edit-and-collaborate-on-Markdown-files-natively-across-Drive-and-Docs.html) |
@@ -402,6 +431,14 @@
 | 2026&#8209;10&#8209;05 | [Gemini帮助特殊教育学生表达想法](../../../articles/google/2026/28127ef714bd022132e8/README.md) | [↗](https://blog.google/products-and-platforms/products/education/special-education-gemini) |
 | 2026&#8209;10&#8209;05 | [Gemini帮助小学数学教师制作个性化材料](../../../articles/google/2026/00df35013f732ffd4e9a/README.md) | [↗](https://blog.google/products-and-platforms/products/education/education-officer-gemini) |
 | 2026&#8209;10&#8209;02 | [Google 2026年9月 AI 动态汇总：Gemini 4 Argon 等多项发布](../../../articles/google/2026/aacb8ca8a4a96bc0cfec/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026) |
+
+</details>
+
+<details>
+<summary><strong>2026-10（101–106 / 106）</strong> · 6 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;10&#8209;02 | [Google Workspace 每周回顾（2026年10月2日）](../../../articles/google/2026/4cea7ee44dae57740ccc/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-02-2026.html) |
 | 2026&#8209;10&#8209;01 | [Google Workspace 客户端加密推出简化设置选项](../../../articles/google/2026/f40b5114cd27b34088a6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/simple-setup-option-for-workspace-client-side-encryption.html) |
 | 2026&#8209;10&#8209;01 | [Gemini Live 推出 Guided Vision 无障碍实时视觉辅助功能](../../../articles/google/2026/e8e0bfab56ba1a2c98e0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live) |
@@ -657,7 +694,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07（1–25 / 72）</strong> · 25 篇</summary>
+<summary><strong>2026-07（1–25 / 73）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -670,6 +707,7 @@
 | 2026&#8209;07&#8209;30 | [Gemini Robotics 2：为机器人带来全身智能控制](../../../articles/google/2026/bba16244a7af23a2584c/README.md) | [↗](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots) |
 | 2026&#8209;07&#8209;30 | [Gemini Robotics ER 2提升机器人时序推理与协作](../../../articles/google/2026/a27bdeca482902167344/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2) |
 | 2026&#8209;07&#8209;30 | [Gemini Spark 与 Chrome 集成并扩展至更多国家](../../../articles/google/2026/52aa7b8ad42c4d3f8ec2/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026) |
+| 2026&#8209;07&#8209;29 | [Gemini Spark：面向台湾订阅用户的后台个人 AI 代理](../../../articles/google/2026/f6ab5d74e336a308925c/README.md) | [↗](https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai) |
 | 2026&#8209;07&#8209;29 | [Lyria 3.5升级音乐生成能力](../../../articles/google/2026/d0cb8897142476046f06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5) |
 | 2026&#8209;07&#8209;29 | [Google Calendar 更新大显示器信息密度选项](../../../articles/google/2026/c21f671622f09927dee1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/updated-options-to-better-view-google-Calendar-on-large-monitors.html) |
 | 2026&#8209;07&#8209;29 | [YouTube 健康负责人分享家庭屏幕时间管理经验](../../../articles/google/2026/72a7707aaabf5684f9a6/README.md) | [↗](https://blog.google/innovation-and-ai/technology/families/kids-summer-screen-time-tips) |
@@ -685,15 +723,15 @@
 | 2026&#8209;07&#8209;24 | [Google Workspace 每周更新汇总（2026 年 7 月 24 日）](../../../articles/google/2026/eb887474bd55a6133f93/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-24-2026.html) |
 | 2026&#8209;07&#8209;23 | [理解 AI 经济：Google 发布 ATLAS v1.0 研究](../../../articles/google/2026/fd6648d06b6e33c0c039/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/understanding-the-ai-economy) |
 | 2026&#8209;07&#8209;23 | [申请 Google for Startups Gemini Startup Forum](../../../articles/google/2026/ec02ce74ace820ba5ec4/README.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/gemini-startup-forum-winter-2026) |
-| 2026&#8209;07&#8209;23 | [Google Calendar 访客列表显示日程委托人图标](../../../articles/google/2026/8bfff6e5611a7c8173b7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/view-supporting-calendar-delegates-in-meeting-guest-list.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（26–50 / 72）</strong> · 25 篇</summary>
+<summary><strong>2026-07（26–50 / 73）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;07&#8209;23 | [Google Calendar 访客列表显示日程委托人图标](../../../articles/google/2026/8bfff6e5611a7c8173b7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/view-supporting-calendar-delegates-in-meeting-guest-list.html) |
 | 2026&#8209;07&#8209;23 | [Google 账号推出自拍视频登录新方式](../../../articles/google/2026/8993197dc39e9a85b64c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/selfie-video-sign-in) |
 | 2026&#8209;07&#8209;22 | [Google Meet 会议笔记、转录和录像自动整理至 Google Drive](../../../articles/google/2026/e1538d3a87ce443ac8af/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/google-meet-now-organizes-your-meeting-notes-transcripts-and-recordings-in-your-Google-Drive.html) |
 | 2026&#8209;07&#8209;22 | [如何用 Gemini Live 对所见内容即时求助](../../../articles/google/2026/7e7a522206d4147f30c7/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-live-camera-how-to) |
@@ -718,15 +756,15 @@
 | 2026&#8209;07&#8209;14 | [Gemini in Chrome 扩展至英国用户](../../../articles/google/2026/c9be6b02905086bcffb9/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/were-expanding-gemini-in-chrome-to-users-in-the-uk) |
 | 2026&#8209;07&#8209;14 | [Google Meet 硬件改进会议室问题反馈与管理台监控](../../../articles/google/2026/bd00faa32970aa0866ab/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/improvement-to-in-room-problem-reporting-for-Google-Meet-hardware.html) |
 | 2026&#8209;07&#8209;14 | [用AI重建贝利&#x27;消失&#x27;的进球](../../../articles/google/2026/9947dc4991f0591df0ed/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/reconstructing-peles-lost-goal) |
-| 2026&#8209;07&#8209;14 | [Gemini在东南亚的使用报告：本地语言与移动端驱动增长](../../../articles/google/2026/856bda6f994a40679ff5/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-southeast-asia-report-2026) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（51–72 / 72）</strong> · 22 篇</summary>
+<summary><strong>2026-07（51–73 / 73）</strong> · 23 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;07&#8209;14 | [Gemini在东南亚的使用报告：本地语言与移动端驱动增长](../../../articles/google/2026/856bda6f994a40679ff5/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-southeast-asia-report-2026) |
 | 2026&#8209;07&#8209;14 | [美国最大太阳能设施与Google迄今最大太阳能储能项目开工](../../../articles/google/2026/3691e2e564db747c990a/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/steel-river-arkansas) |
 | 2026&#8209;07&#8209;14 | [Gmail Help me write 新增自定义润色指令](../../../articles/google/2026/2282b695e2f7de0530b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/07/new-refinement-capabilities-allow-custom-editing-with-Help-me-write-in-Gmail.html) |
 | 2026&#8209;07&#8209;14 | [ATL Saathi试点辅助印度创客教师](../../../articles/google/2026/13a6d9819972b9b7d709/README.md) | [↗](https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi) |
@@ -874,7 +912,7 @@
 </details>
 
 <details>
-<summary><strong>2026-05（1–25 / 91）</strong> · 25 篇</summary>
+<summary><strong>2026-05（1–25 / 92）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -907,7 +945,7 @@
 </details>
 
 <details>
-<summary><strong>2026-05（26–50 / 91）</strong> · 25 篇</summary>
+<summary><strong>2026-05（26–50 / 92）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -940,7 +978,7 @@
 </details>
 
 <details>
-<summary><strong>2026-05（51–75 / 91）</strong> · 25 篇</summary>
+<summary><strong>2026-05（51–75 / 92）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -956,6 +994,7 @@
 | 2026&#8209;05&#8209;13 | [小型组织首次设置 Workspace 时可批量导入 Microsoft 用户](../../../articles/google/2026/4de95e99f4e8ae1c75d1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/small-businesses-can-now-seamlessly-import-users-from-Microsoft-to-Google-Workspace.html) |
 | 2026&#8209;05&#8209;13 | [Google 从产品防护、教育到执法协作的五项反诈骗措施](../../../articles/google/2026/3eceb20cebfea71ae8c1/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/scams-fraud-protection) |
 | 2026&#8209;05&#8209;12 | [Workspace Studio 工作流接入 NotebookLM 笔记本知识源](../../../articles/google/2026/c071015f594dd76cd37d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/notebooklm-in-workspace-studio.html) |
+| 2026&#8209;05&#8209;12 | [Assignments LTI 与 Gemini LTI 扩展至 Moodle](../../../articles/google/2026/904a3f21408799bc73c6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/workspace-assignments-lti-and-gemini-lti-for-moodle.html) |
 | 2026&#8209;05&#8209;12 | [Gemini Intelligence 让 Android 更主动](../../../articles/google/2026/8bddb8f7afee168bc5b0/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-intelligence) |
 | 2026&#8209;05&#8209;12 | [Android 的智能代理愿景：以安全与隐私为基础构建 Gemini Intelligence](../../../articles/google/2026/413e0e8152e5fcf6dcc9/README.md) | [↗](https://blog.google/security/android-gemini-intelligence-security-privacy) |
 | 2026&#8209;05&#8209;12 | [Gemini驱动的AI指针探索跨应用上下文交互](../../../articles/google/2026/19b41a3a4a21bec8e3d2/README.md) | [↗](https://deepmind.google/blog/ai-pointer) |
@@ -968,15 +1007,15 @@
 | 2026&#8209;05&#8209;07 | [Google Meet 自适应会议满员后自动转入直播](../../../articles/google/2026/d0346fd5a5e379fddc70/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/view-google-meet-live-stream-automatically-if-an-adaptive-meeting-becomes-full.html) |
 | 2026&#8209;05&#8209;07 | [Gmail 写作辅助新增上下文引用与语气个性化](../../../articles/google/2026/bf5a1bf03314baeb1010/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/improvements-to-help-me-write-in-gmail.html) |
 | 2026&#8209;05&#8209;07 | [AlphaEvolve 一年进展：从研究走向实际应用](../../../articles/google/2026/95af36ad3d212857fae9/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates) |
-| 2026&#8209;05&#8209;07 | [Google介绍保护账户登录与恢复的五类工具](../../../articles/google/2026/830035f801902b8e4f76/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026) |
 
 </details>
 
 <details>
-<summary><strong>2026-05（76–91 / 91）</strong> · 16 篇</summary>
+<summary><strong>2026-05（76–92 / 92）</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;05&#8209;07 | [Google介绍保护账户登录与恢复的五类工具](../../../articles/google/2026/830035f801902b8e4f76/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026) |
 | 2026&#8209;05&#8209;07 | [AlphaEvolve在基础设施与商业优化中的应用进展](../../../articles/google/2026/04549386e189060e5c4c/README.md) | [↗](https://deepmind.google/blog/alphaevolve-impact) |
 | 2026&#8209;05&#8209;06 | [Workspace Studio 扩展会议触发条件与日历时间预留](../../../articles/google/2026/e10a5837d59fe16f78e9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/05/improvements-to-meet-starter-step-and-Calendar-time-blocking-capabilities-in-Google-Workspace-Studio.html) |
 | 2026&#8209;05&#8209;06 | [Flow Music 与 Believe 合作支持音乐创作](../../../articles/google/2026/df1bd40e87a715e55c6a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/believe-flow-music-partnership) |
@@ -1123,7 +1162,7 @@
 </details>
 
 <details>
-<summary><strong>2026-03（1–25 / 79）</strong> · 25 篇</summary>
+<summary><strong>2026-03（1–25 / 80）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1132,6 +1171,7 @@
 | 2026&#8209;03&#8209;30 | [Google Drive 勒索软件检测与文件批量恢复正式发布](../../../articles/google/2026/f17f93129f812d46ab77/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/ransomware-detection-and-file-restoration-for-Google-Drive-now-generally-available.html) |
 | 2026&#8209;03&#8209;30 | [Google讨论个性化AI助手与隐私保护的共同演进](../../../articles/google/2026/d6b697f0dd0c282757e9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/evolving-expectations-of-whats-possible) |
 | 2026&#8209;03&#8209;30 | [NotebookLM 与皇家学会合作推出“本杰明·富兰克林的科学”精选笔记本](../../../articles/google/2026/c25375156037f000c407/README.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm) |
+| 2026&#8209;03&#8209;30 | [Google Workspace 来宾账号支持与非 Workspace 用户协作](../../../articles/google/2026/9893e76c31eff3e0816f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html) |
 | 2026&#8209;03&#8209;30 | [Google Workspace 提供数据区域控制的第三方鉴证报告下载](../../../articles/google/2026/82dacc26c1b8ff4226db/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/download-third-party-attestation-for-data-regions.html) |
 | 2026&#8209;03&#8209;30 | [和泰汽車以 Gemini Enterprise 推動數位轉型](../../../articles/google/2026/29443327a125a81bde08/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/hotai-motor-accelerates-digital-transformation-with-gemini-enterprise) |
 | 2026&#8209;03&#8209;27 | [Google 博客：MLB pitches AI-powered commentary in its play-by-play app](../../../articles/google/2026/e786946de14e6edae124/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mlb-scout-insights) |
@@ -1151,15 +1191,15 @@
 | 2026&#8209;03&#8209;25 | [Lyria 3 音乐生成：短片段、完整歌曲与分段控制](../../../articles/google/2026/4b9012fd9475a982020a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/lyria-3-developers) |
 | 2026&#8209;03&#8209;24 | [Google Meet 将入会申请分为两个队列以辅助主持人审核](../../../articles/google/2026/f185cc2e94517455d88c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/02/safeguarded-guest-admit-flow-in-google-meet.html) |
 | 2026&#8209;03&#8209;24 | [Google Quantum AI扩展中性原子量子计算研究](../../../articles/google/2026/e56fa631d98dd1a88afd/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers) |
-| 2026&#8209;03&#8209;24 | [Gemini for Google TV 推出三项新功能](../../../articles/google/2026/91737b886a6d2f490fa7/README.md) | [↗](https://blog.google/products-and-platforms/platforms/google-tv/new-gemini-features-march-2026) |
 
 </details>
 
 <details>
-<summary><strong>2026-03（26–50 / 79）</strong> · 25 篇</summary>
+<summary><strong>2026-03（26–50 / 80）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;03&#8209;24 | [Gemini for Google TV 推出三项新功能](../../../articles/google/2026/91737b886a6d2f490fa7/README.md) | [↗](https://blog.google/products-and-platforms/platforms/google-tv/new-gemini-features-march-2026) |
 | 2026&#8209;03&#8209;23 | [Google NewFront 2026：Google Marketing Platform 引入 Gemini 能力](../../../articles/google/2026/d415eb4119d30d9913c4/README.md) | [↗](https://blog.google/products/marketingplatform/360/gemini-models-advantage-google-marketing-platform) |
 | 2026&#8209;03&#8209;23 | [Mandiant M-Trends 2026 报告揭示网络攻击趋势](../../../articles/google/2026/0b9ea48c345a0b5d01e3/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/m-trends-2026-report-cybersecurity) |
 | 2026&#8209;03&#8209;20 | [NotebookLM 更新幻灯片修改、视频概览、学习工具与文件支持](../../../articles/google/2026/fcff601a0c3f3b0c9192/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html) |
@@ -1184,15 +1224,15 @@
 | 2026&#8209;03&#8209;13 | [Google Earth AI 结合地理与健康数据预测公共卫生需求](../../../articles/google/2026/dd4a29ad743bd47db0e8/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health) |
 | 2026&#8209;03&#8209;13 | [Gemini in Chrome 扩展至加拿大、新西兰和印度并增加语言支持](../../../articles/google/2026/238b860ec00115107c43/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/gemini-in-chrome-expands-to-more-countries-and-languages.html) |
 | 2026&#8209;03&#8209;13 | [Google Workspace 2026年3月13日每周更新汇总](../../../articles/google/2026/2097bb398caa451538ed/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/weekly-recap-03-13-2026.html) |
-| 2026&#8209;03&#8209;12 | [Groundsource：用AI预测城市突发洪水](../../../articles/google/2026/bb53f658a8fdf9f1940e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/gemini-help-communities-predict-crisis) |
 
 </details>
 
 <details>
-<summary><strong>2026-03（51–75 / 79）</strong> · 25 篇</summary>
+<summary><strong>2026-03（51–75 / 80）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;03&#8209;12 | [Groundsource：用AI预测城市突发洪水](../../../articles/google/2026/bb53f658a8fdf9f1940e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/gemini-help-communities-predict-crisis) |
 | 2026&#8209;03&#8209;12 | [Whisk 宣布于2026年4月30日停用并将主要功能迁入 Flow](../../../articles/google/2026/a7017463715d2944496a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html) |
 | 2026&#8209;03&#8209;12 | [Gmail 的 Help me schedule 扩展支持多人会议安排](../../../articles/google/2026/9b123d6e9438bc8b4e91/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/use-help-me-schedule-in-gmail-to-easily-set-up-a-meeting-time-with-multiple-guests.html) |
 | 2026&#8209;03&#8209;12 | [Google 用人群健康 AI 支持澳大利亚偏远地区心脏健康](../../../articles/google/2026/2e00ba21a5e2c0750ea0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/google-ai-heart-health-australia) |
@@ -1217,15 +1257,15 @@
 | 2026&#8209;03&#8209;04 | [Workspace 管理员可开放 Gemini 对话公开链接分享](../../../articles/google/2026/d91a6316468b1c5d5e4c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/workspace-admins-can-allow-gemini-app-conversation-for-their-organizations.html) |
 | 2026&#8209;03&#8209;04 | [Google Meet 会议码固定关联最初的 Calendar 活动](../../../articles/google/2026/4815f72991427e792c76/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/improving-connection-between-Google-Calendar-events-and-Google-Meet-calls.html) |
 | 2026&#8209;03&#8209;04 | [NotebookLM推出Cinematic Video Overviews](../../../articles/google/2026/378358bc386eaa8a48de/README.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm) |
-| 2026&#8209;03&#8209;04 | [Google 与台湾健保署探索 AI 糖尿病风险评估](../../../articles/google/2026/174f9ec57801dc270e7b/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health) |
 
 </details>
 
 <details>
-<summary><strong>2026-03（76–79 / 79）</strong> · 4 篇</summary>
+<summary><strong>2026-03（76–80 / 80）</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;03&#8209;04 | [Google 与台湾健保署探索 AI 糖尿病风险评估](../../../articles/google/2026/174f9ec57801dc270e7b/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health) |
 | 2026&#8209;03&#8209;04 | [Google 支持白宫电价保护承诺：负责任能源增长的五项做法](../../../articles/google/2026/05757eccc1c99902ebfb/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth) |
 | 2026&#8209;03&#8209;03 | [Gemini 3.1 Flash-Lite：面向大规模场景的高性价比模型](../../../articles/google/2026/17c63c408bfbe70619e9/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite) |
 | 2026&#8209;03&#8209;03 | [Project Genie创建世界的4条提示技巧](../../../articles/google/2026/12d367d1f8d26965670f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/tips-prompt-writing-project-genie) |
@@ -1415,7 +1455,7 @@
 ## 2025
 
 <details>
-<summary>查看 869 篇博客</summary>
+<summary>查看 870 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 93）</strong> · 25 篇</summary>
@@ -2174,7 +2214,7 @@
 </details>
 
 <details>
-<summary><strong>2025-05（1–25 / 73）</strong> · 25 篇</summary>
+<summary><strong>2025-05（1–25 / 74）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -2192,6 +2232,7 @@
 | 2025&#8209;05&#8209;23 | [Google Workspace 2025年5月23日更新周报](../../../articles/google/2025/d0e293eb3134fce12cd9/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/release-notes-05-23-2025.html) |
 | 2025&#8209;05&#8209;22 | [Google AI: Release Notes 播客回顾 I/O 2025 发布](../../../articles/google/2025/e506421b3e2fed42adf8/README.md) | [↗](https://blog.google/innovation-and-ai/products/release-notes-podcast-io-2025) |
 | 2025&#8209;05&#8209;22 | [Gemini Deep Research 新增文件输入与 Canvas 编辑流程](../../../articles/google/2025/c021ab4ca27ca2c232fe/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/deep-research-updates-gemini-io-2025.html) |
+| 2025&#8209;05&#8209;22 | [Google I/O 2025 发布内容问答回顾](../../../articles/google/2025/040084fee8141ae351ab/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-quiz) |
 | 2025&#8209;05&#8209;21 | [Google I/O 2025百项公告：AI产品、模型与开发者工具](../../../articles/google/2025/f17295104ed91af1fb6b/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-io-2025-all-our-announcements) |
 | 2025&#8209;05&#8209;21 | [SharePoint Online 向 Google Drive 迁移功能进入公开测试](../../../articles/google/2025/afdf34dfeda2a2041580/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/open-beta-microsoft-sharepoint-online-migration-to-google-workspace.html) |
 | 2025&#8209;05&#8209;20 | [用 NotebookLM 梳理 Google I/O 2025 新闻](../../../articles/google/2025/ffad4a03c27c7f473df0/README.md) | [↗](https://blog.google/feed/notebooklm-google-io-2025) |
@@ -2202,15 +2243,15 @@
 | 2025&#8209;05&#8209;20 | [Google DeepMind 阐述通用 AI 助手愿景](../../../articles/google/2025/9a920072dc0ea9650b55/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant) |
 | 2025&#8209;05&#8209;20 | [Gemini Canvas 新增交互测验与答题反馈](../../../articles/google/2025/8e14161882b5c49f2389/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html) |
 | 2025&#8209;05&#8209;20 | [Gemini Canvas 扩展应用、网页与音频概览创作](../../../articles/google/2025/896387a70483add24799/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/more-ways-to-create-with-canvas-gemini.html) |
-| 2025&#8209;05&#8209;20 | [Gemini Diffusion：谷歌新的实验性文本扩散研究模型](../../../articles/google/2025/7c4a1dc0238129d02de7/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-diffusion) |
 
 </details>
 
 <details>
-<summary><strong>2025-05（26–50 / 73）</strong> · 25 篇</summary>
+<summary><strong>2025-05（26–50 / 74）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2025&#8209;05&#8209;20 | [Gemini Diffusion：谷歌新的实验性文本扩散研究模型](../../../articles/google/2025/7c4a1dc0238129d02de7/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-diffusion) |
 | 2025&#8209;05&#8209;20 | [Google Cloud 与 NVIDIA 推出联合开发者社区](../../../articles/google/2025/5f70b6a5d95d5f2875bb/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nvidia-google-cloud-developer-community) |
 | 2025&#8209;05&#8209;20 | [Google I/O 介绍 Gemini 多模态、研究及订阅更新](../../../articles/google/2025/4fe23f57d9dd100db92a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025) |
 | 2025&#8209;05&#8209;20 | [Gemini Code Assist 正式发布并升级至 Gemini 2.5](../../../articles/google/2025/4a1679124c2c9bbd04a4/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-google-io-2025) |
@@ -2235,15 +2276,15 @@
 | 2025&#8209;05&#8209;14 | [AlphaEvolve：结合 Gemini 与自动评估的算法进化智能体](../../../articles/google/2025/682aca50f98353f53ffc/README.md) | [↗](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms) |
 | 2025&#8209;05&#8209;14 | [AppSheet 预览 Gemini 信息提取与分类自动化任务](../../../articles/google/2025/139ca142f11966798c22/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/extract-and-categorize-data-in-appsheet-with-gemini.html) |
 | 2025&#8209;05&#8209;14 | [旧版迁移服务停止支持本地 Microsoft Exchange 新迁移](../../../articles/google/2025/1064cb0aea91cc8c3bff/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/upcoming-changes-for-microsoft-exchange-migrations.html) |
-| 2025&#8209;05&#8209;13 | [Gemini 将登陆更多 Android 设备](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) |
 
 </details>
 
 <details>
-<summary><strong>2025-05（51–73 / 73）</strong> · 23 篇</summary>
+<summary><strong>2025-05（51–74 / 74）</strong> · 24 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2025&#8209;05&#8209;13 | [Gemini 将登陆更多 Android 设备](../../../articles/google/2025/bc6074d9063b68aa9817/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-watches-cars-tvs-xr) |
 | 2025&#8209;05&#8209;13 | [Gemini 在 Google Sheets 中新增自然语言编辑功能](../../../articles/google/2025/b1156d43dc18dfe75911/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/use-gemini-google-sheets-advanced-actions.html) |
 | 2025&#8209;05&#8209;13 | [Gemini 让驾驶更高效有趣](../../../articles/google/2025/4424ff2b65011c8482cd/README.md) | [↗](https://blog.google/products-and-platforms/platforms/android/gemini-for-cars) |
 | 2025&#8209;05&#8209;13 | [Gemini 应用正式连接 Gmail、Drive 等六项 Workspace 服务](../../../articles/google/2025/1bb86a01e5f45cfd00fc/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html) |
@@ -2349,7 +2390,7 @@
 | 2025&#8209;04&#8209;07 | [Google Docs 的 Help me write 新增日语等四种语言](../../../articles/google/2025/49992e8a396cf64c9044/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/04/help-me-write-language-expansion-google-docs.html) |
 | 2025&#8209;04&#8209;04 | [Google Workspace 数据导出新增服务、标签、日期与共享云端硬盘筛选](../../../articles/google/2025/cfd61a00bf7571b4ab36/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/04/open-beta-more-options-for-exporting-google-workspace-data.html) |
 | 2025&#8209;04&#8209;04 | [Google 发布实验性网络安全模型 Sec-Gemini v1](../../../articles/google/2025/bfab76d3fdb3262d6f64/README.md) | [↗](https://blog.google/security/google-launches-sec-gemini-v1-new) |
-| 2025&#8209;04&#8209;04 | [Gemini 2.5 Pro 进入公开预览并提高调用额度](../../../articles/google/2025/64caedb59177409b50b1/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-preview-model-billing-update) |
+| 2025&#8209;04&#8209;04 | [Gemini 2.5 Pro 在 Gemini API 进入公开预览](../../../articles/google/2025/64caedb59177409b50b1/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-preview-model-billing-update) |
 | 2025&#8209;04&#8209;04 | [Google 2025年3月AI更新：Gemini、机器人与自然保护](../../../articles/google/2025/4c0b6b74b7f5fae82632/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-ai-updates-march-2025) |
 | 2025&#8209;04&#8209;04 | [Google Workspace 2025年4月4日周报：移动签名、表格聚合与 Gemini 集成](../../../articles/google/2025/3e86e65111daf5034e1b/README.md) | [↗](https://workspaceupdates.googleblog.com/2025/04/release-notes-04-04-2025.html) |
 | 2025&#8209;04&#8209;03 | [媒体与娱乐企业使用 Gemini 的四类场景](../../../articles/google/2025/9eee0c6df53fb2157442/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-cloud-media-entertainment) |
@@ -2603,10 +2644,10 @@
 ## 2024
 
 <details>
-<summary>查看 542 篇博客</summary>
+<summary>查看 543 篇博客</summary>
 
 <details>
-<summary><strong>2024-12（1–25 / 56）</strong> · 25 篇</summary>
+<summary><strong>2024-12（1–25 / 57）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -2639,7 +2680,7 @@
 </details>
 
 <details>
-<summary><strong>2024-12（26–50 / 56）</strong> · 25 篇</summary>
+<summary><strong>2024-12（26–50 / 57）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -2655,6 +2696,7 @@
 | 2024&#8209;12&#8209;09 | [Willow 量子芯片展示阈值以下纠错与随机电路采样结果](../../../articles/google/2024/e5aa3f6dd505a1c97d04/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip) |
 | 2024&#8209;12&#8209;09 | [走进 Google Quantum AI 实验室：量子计算的六个基础概念](../../../articles/google/2024/cf184836978ef2cf3b42/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/behind-the-scenes-google-quantum-ai-lab) |
 | 2024&#8209;12&#8209;09 | [推出 Gemini LTI：集成第三方学习管理系统的 AI 助手](../../../articles/google/2024/3ccae050c7e57d1855ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/Gemini-Learning-Tools-Interoperability.html) |
+| 2024&#8209;12&#8209;06 | [Gemini一周年15题测验回顾模型与产品进展](../../../articles/google/2024/d9873729b01d9ab6933e/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz) |
 | 2024&#8209;12&#8209;06 | [exploreCSR 将资助重点转向持续的院系级包容性研究支持](../../../articles/google/2024/b5b79fb0afb79adacc72/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/explorecsr-final-cycle) |
 | 2024&#8209;12&#8209;06 | [Gemini 推出一周年：开发者使用情况回顾](../../../articles/google/2024/41be584205694a040e43/README.md) | [↗](https://blog.google/feed/gemini-anniversary-developers) |
 | 2024&#8209;12&#8209;06 | [Gemini 网页和移动应用新增 HIPAA 与 ISO 认证](../../../articles/google/2024/410183fc3750d5f327fe/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/hippa-and-more-iso-certifications-for-the-gemini-app-on-web-and-mobile.html) |
@@ -2667,15 +2709,15 @@
 | 2024&#8209;12&#8209;04 | [Genie 2：可生成动作可控 3D 交互世界的基础世界模型](../../../articles/google/2024/9e0c24009d08375ccc33/README.md) | [↗](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model) |
 | 2024&#8209;12&#8209;04 | [GenCast：达到业界领先精度的 AI 集合天气预报模型](../../../articles/google/2024/9064eeaa92333f0da5fb/README.md) | [↗](https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy) |
 | 2024&#8209;12&#8209;03 | [测试版：Vault 或 Takeout 导出后可转换客户端加密电子表格](../../../articles/google/2024/ff7b68b611c02df2bbb3/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/convert-client-side-encrypted-spreadsheets-vault-takeout-export-beta.html) |
-| 2024&#8209;12&#8209;03 | [为 Google Forms 设置更细粒度的答题权限](../../../articles/google/2024/fe31cccfb9d5decbcfba/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/add-granular-control-to-google-forms.html) |
 
 </details>
 
 <details>
-<summary><strong>2024-12（51–56 / 56）</strong> · 6 篇</summary>
+<summary><strong>2024-12（51–57 / 57）</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2024&#8209;12&#8209;03 | [为 Google Forms 设置更细粒度的答题权限](../../../articles/google/2024/fe31cccfb9d5decbcfba/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/add-granular-control-to-google-forms.html) |
 | 2024&#8209;12&#8209;03 | [Google 2024年11月七项AI动态：学习、洪水预报与量子纠错](../../../articles/google/2024/a323104339b3904e6282/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-ai-updates-november-2024) |
 | 2024&#8209;12&#8209;03 | [Google Drive for desktop 支持 Arm Windows 电脑的 beta](../../../articles/google/2024/8e12537998b34c512ab6/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/beta-for-running-google-drive-on-arm-compatible-windows-pcs.html) |
 | 2024&#8209;12&#8209;03 | [第三方应用可按选定 API 权限范围配置](../../../articles/google/2024/12294eaf9555b3cb57e8/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/12/configure-third-party-apps-by-select-api-scopes-general-availability.html) |
@@ -3176,7 +3218,7 @@
 | 2024&#8209;04&#8209;18 | [Google Chat 与其他消息平台实现互通](../../../articles/google/2024/28c883ce89b358e31346/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/google-chat-interoperability-mio-generally-available.html) |
 | 2024&#8209;04&#8209;16 | [在 Meet 设备上直接启动 FigJam 白板](../../../articles/google/2024/f43bd01eae44c378134f/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/figjam-google-meet-series-one-board-65-desk-27.html) |
 | 2024&#8209;04&#8209;16 | [构建能理解自然语言的 Dialogflow CX Google Chat 应用](../../../articles/google/2024/af3f187089bf3c5602c9/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/dialogflow-CX-integration-google-chat.html) |
-| 2024&#8209;04&#8209;16 | [Google Drive 网页版支持深色模式](../../../articles/google/2024/4cebff51bd6d6b42a076/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/dark-mode-now-available-in-google-drive.html) |
+| 2024&#8209;04&#8209;16 | [Google Drive网页版当时推出深色模式](../../../articles/google/2024/4cebff51bd6d6b42a076/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/dark-mode-now-available-in-google-drive.html) |
 | 2024&#8209;04&#8209;16 | [Google Cloud Next 2024的五个重点](../../../articles/google/2024/374d2f0d2d1246ae1504/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-recap-highlights) |
 | 2024&#8209;04&#8209;12 | [Google Workspace 2024年4月12日更新周报](../../../articles/google/2024/8530a0dc2af443ffd6db/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/04/release-notes-04-12-2024.html) |
 
@@ -3720,7 +3762,7 @@
 | 2023&#8209;07&#8209;07 | [Google Workspace 2023年7月7日更新周报](../../../articles/google/2023/d56a0640d16a9de958ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2023/07/release-notes-07-07-2023.html) |
 | 2023&#8209;07&#8209;06 | [Google Chat DLP 支持自定义拦截提示](../../../articles/google/2023/8aa53a49520b85f79d24/README.md) | [↗](https://workspaceupdates.googleblog.com/2023/07/custom-error-messages-google-chat-data-loss-prevention-rules-beta.html) |
 | 2023&#8209;07&#8209;06 | [Google 就 AI 时代网站内容控制发起公开讨论](../../../articles/google/2023/3f35fa252f4d7dc152ea/README.md) | [↗](https://blog.google/innovation-and-ai/products/ai-web-publisher-controls-sign-up) |
-| 2023&#8209;07&#8209;05 | [Admin console 可固定最多五个导航链接](../../../articles/google/2023/285b188a14fccd68e69b/README.md) | [↗](https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html) |
+| 2023&#8209;07&#8209;05 | [管理控制台支持将链接固定到导航栏顶部](../../../articles/google/2023/285b188a14fccd68e69b/README.md) | [↗](https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html) |
 
 </details>
 
@@ -4455,7 +4497,7 @@
 | 2022&#8209;05&#8209;26 | [客户端加密的Google Docs、Sheets和Slides支持复制](../../../articles/google/2022/59809d2d2656567122d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/client-side-encryption-copy.html) |
 | 2022&#8209;05&#8209;25 | [新版Google Sites支持将嵌入内容设为整页](../../../articles/google/2022/45bd9a9b20c7619a720e/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/embed-content-as-full-page-in-new.html) |
 | 2022&#8209;05&#8209;25 | [共享云端硬盘可分配到指定组织单位](../../../articles/google/2022/421d3b221e8caeb861df/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/shared-drives-in-organizational-units-open-beta.html) |
-| 2022&#8209;05&#8209;25 | [Google 文档支持同时处理多处文本选择](../../../articles/google/2022/2cd166530bc83dd47b63/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/multiple-text-selections-in-google-docs.html) |
+| 2022&#8209;05&#8209;25 | [Google Docs 支持对多处文本选区统一操作](../../../articles/google/2022/2cd166530bc83dd47b63/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/multiple-text-selections-in-google-docs.html) |
 | 2022&#8209;05&#8209;24 | [构建负责任开拓的企业文化：DeepMind COO 的实践反思](../../../articles/google/2022/1cc0d8b3a88303f61ac3/README.md) | [↗](https://deepmind.google/blog/building-a-culture-of-pioneering-responsibly) |
 | 2022&#8209;05&#8209;23 | [从 Google Chat 创建个人任务](../../../articles/google/2022/83ae7d54c9429d5448c6/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/05/add-personal-tasks-from-google-chat.html) |
 | 2022&#8209;05&#8209;23 | [MuJoCo 物理模拟器完成开源](../../../articles/google/2022/35bdeddf64c65a3a524f/README.md) | [↗](https://deepmind.google/blog/open-sourcing-mujoco) |
@@ -4679,7 +4721,7 @@
 | 2022&#8209;01&#8209;31 | [Gmail 集成邮件、Meet、Chat 和 Spaces 的新视图](../../../articles/google/2022/f80ad5903414fcd18ba1/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/new-integrated-view-for-gmail.html) |
 | 2022&#8209;01&#8209;28 | [技术专家问答：什么是海底电缆？](../../../articles/google/2022/932dbb9b3353128876f2/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/whats-a-subsea-cable) |
 | 2022&#8209;01&#8209;28 | [Google Drive 标签支持自动分类与内容保护](../../../articles/google/2022/212fe53a51bacdb80794/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/categorize-content-and-enhance-content.html) |
-| 2022&#8209;01&#8209;27 | [Google Drive 导航栏新增快捷功能](../../../articles/google/2022/89b827928acab333a7fc/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/new-navigation-bar-functions-in-google.html) |
+| 2022&#8209;01&#8209;27 | [Google Drive 地址栏新增快捷导航功能](../../../articles/google/2022/89b827928acab333a7fc/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/new-navigation-bar-functions-in-google.html) |
 | 2022&#8209;01&#8209;27 | [Hash Code 2022：新竞赛平台与团队编程规则](../../../articles/google/2022/4e53c034d162c416d95f/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/hash-code-2022-returns-new-look) |
 | 2022&#8209;01&#8209;27 | [Directory Sync beta：云端同步用户与群组](../../../articles/google/2022/2f3ee33f85ca15f33575/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/directory-sync-beta.html) |
 | 2022&#8209;01&#8209;26 | [Google Chat 空间显示消息删除时间](../../../articles/google/2022/ebfa312bc09f3a2bd7b3/README.md) | [↗](https://workspaceupdates.googleblog.com/2022/01/see-when-message-is-deleted-in-google.html) |
@@ -4943,7 +4985,7 @@
 | 2021&#8209;08&#8209;24 | [Google 安全群组正式可用](../../../articles/google/2021/a85997131948e962736f/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/security-groups-are-now-generally.html) |
 | 2021&#8209;08&#8209;23 | [以小农需求为中心的全球南方AI研究](../../../articles/google/2021/8d9bb610d6debbbd5708/README.md) | [↗](https://blog.google/innovation-and-ai/products/researchers-make-sure-ai-works-for-farmers) |
 | 2021&#8209;08&#8209;23 | [Google Meet帮助用户识别并减少回声](../../../articles/google/2021/01a6d590ae77dacbec5f/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/helping-users-prevent-echo-in-google.html) |
-| 2021&#8209;08&#8209;20 | [Google Chat网页端和PWA支持深色模式](../../../articles/google/2021/e8f81a3caef7c23d382e/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/dark-mode-for-google-chat-on-web.html) |
+| 2021&#8209;08&#8209;20 | [Google Chat网页版与PWA当时支持深色模式](../../../articles/google/2021/e8f81a3caef7c23d382e/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/dark-mode-for-google-chat-on-web.html) |
 | 2021&#8209;08&#8209;20 | [Google Workspace更新周报：2021年8月20日](../../../articles/google/2021/af1e167b66a48b7537d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/google-workspace-updates-weekly-recap.html) |
 | 2021&#8209;08&#8209;18 | [用填字游戏开展Google AI原则培训](../../../articles/google/2021/bd2ff9a360c996f1b2ee/README.md) | [↗](https://blog.google/innovation-and-ai/products/crossword-puzzle-big-purpose) |
 | 2021&#8209;08&#8209;18 | [Google Chat可将外部消息限制到可信域名](../../../articles/google/2021/8ff97080c87b5a7c862b/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/08/limit-external-messaging-to-trusted.html) |
@@ -5256,7 +5298,7 @@
 | 2021&#8209;02&#8209;26 | [Google Workspace 更新周报（2021年2月26日）](../../../articles/google/2021/dd0d6c3c7d58d5bc32ad/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/02/google-workspace-updates-weekly-recap.html) |
 | 2021&#8209;02&#8209;25 | [研究用 AI 优先分流乳腺筛查影像，探索缩短诊断等待](../../../articles/google/2021/fcc959e57a8d78a79b29/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/artificial-intelligence-breast-cancer-screening) |
 | 2021&#8209;02&#8209;25 | [在 Google Slides 中快速定位嵌入式 Drive 音视频源文件](../../../articles/google/2021/b8fb888db0b7a3ac34ee/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/02/locate-source-file-for-embedded-drive-audio-and-video-files-slides.html) |
-| 2021&#8209;02&#8209;25 | [Google Workspace 将于 2021 年 3 月 15 日停止支持 IE11](../../../articles/google/2021/aed63c0afadbf50be41a/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/02/reminder-ending-support-for-ie11-for.html) |
+| 2021&#8209;02&#8209;25 | [Google Workspace当时提醒停止支持IE11](../../../articles/google/2021/aed63c0afadbf50be41a/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/02/reminder-ending-support-for-ie11-for.html) |
 | 2021&#8209;02&#8209;25 | [Google Calendar 自动预订替代会议室](../../../articles/google/2021/a20bccc05d203b086700/README.md) | [↗](https://workspaceupdates.googleblog.com/2021/02/let-google-calendar-automatically-book.html) |
 | 2021&#8209;02&#8209;24 | [Google 如何识别儿童性虐待材料并支持跨平台治理](../../../articles/google/2021/3de6518fd54a756a89ef/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/our-efforts-fight-child-sexual-abuse-online) |
 | 2021&#8209;02&#8209;23 | [Care Studio 扩大临床试点，整合跨系统患者记录](../../../articles/google/2021/9a99f9c3b6cd03d64281/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/updates-on-google-healths-clinical-tools) |
@@ -5901,10 +5943,10 @@
 | 2019&#8209;12&#8209;05 | [Admin console 搜索结果新增帮助内容并改善可读性](../../../articles/google/2019/35f5d507da90a454d8fc/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/more-helpful-search-results-admin-console.html) |
 | 2019&#8209;12&#8209;04 | [2019年Santa’s Village节日活动一览](../../../articles/google/2019/7459a9b3839fef6d484d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/families/live-from-the-north-pole-its-santas-village) |
 | 2019&#8209;12&#8209;04 | [安全代码新增限制为同一设备或网络使用的选项](../../../articles/google/2019/51cc477020432c5618a8/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/make-security-codes-more-secure-restrict.html) |
-| 2019&#8209;12&#8209;04 | [Hangouts Meet 支持在 Internet Explorer 11 上使用](../../../articles/google/2019/35a8e065da7d19d5ee17/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/use-hangouts-meet-with-internet.html) |
+| 2019&#8209;12&#8209;04 | [Hangouts Meet 在 Internet Explorer 11 上提供有限支持](../../../articles/google/2019/35a8e065da7d19d5ee17/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/use-hangouts-meet-with-internet.html) |
 | 2019&#8209;12&#8209;04 | [Google Sites 发布前可并排检查草稿与已发布版本](../../../articles/google/2019/180cf74b2f292843f200/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/informed-publishing-sites.html) |
 | 2019&#8209;12&#8209;03 | [新版 Google Sites 查看版本历史](../../../articles/google/2019/f7f2567c2eda93cc1dfc/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/version-history-sites.html) |
-| 2019&#8209;12&#8209;03 | [Google Tasks 在 iOS 支持深色模式](../../../articles/google/2019/d19b499ca75007a0830e/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/dark-mode-google-tasks.html) |
+| 2019&#8209;12&#8209;03 | [Google Tasks iOS 版支持深色模式](../../../articles/google/2019/d19b499ca75007a0830e/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/dark-mode-google-tasks.html) |
 | 2019&#8209;12&#8209;03 | [新 Google Sites 集成 Cloud Search](../../../articles/google/2019/1db9e985e2fcdd496dba/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/12/embed-cloud-search-in-your-new-google.html) |
 
 </details>
@@ -6396,8 +6438,8 @@
 | :--- | :--- | :---: |
 | 2019&#8209;02&#8209;28 | [Endpoint verification 支持对 Chrome、Mac 和 Windows 设备的公司数据访问控制](../../../articles/google/2019/89a2d5453c0615b1a7b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/endpoint-verification-corporate-data.html) |
 | 2019&#8209;02&#8209;27 | [Jamboard 网页主页更新界面](../../../articles/google/2019/3b6382b3c64e2f516462/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/updated-ui-for-jamboard-web-home-page.html) |
-| 2019&#8209;02&#8209;27 | [Docs、Sheets 和 Slides 更易访问辅助功能设置](../../../articles/google/2019/1d2f3bf75235578b5018/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/accessibility-settings-editors.html) |
-| 2019&#8209;02&#8209;26 | [Drive 新增 G Suite 快速访问侧边栏](../../../articles/google/2019/9792edfaa84cd28fcf72/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/drive-side-panel.html) |
+| 2019&#8209;02&#8209;27 | [Docs、Sheets 和 Slides 的无障碍设置入口简化](../../../articles/google/2019/1d2f3bf75235578b5018/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/accessibility-settings-editors.html) |
+| 2019&#8209;02&#8209;26 | [Google Drive 网页版加入 G Suite 快速访问侧边栏](../../../articles/google/2019/9792edfaa84cd28fcf72/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/drive-side-panel.html) |
 | 2019&#8209;02&#8209;26 | [机器学习提高风电预测性与电网价值](../../../articles/google/2019/4adac8e8bbff7538ebdc/README.md) | [↗](https://deepmind.google/blog/machine-learning-can-boost-the-value-of-wind-energy) |
 | 2019&#8209;02&#8209;26 | [Google Sites 新增目录组件](../../../articles/google/2019/473b270259de475aeefe/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/table-of-contents-sites.html) |
 | 2019&#8209;02&#8209;26 | [Docs 拼写和语法检查改进](../../../articles/google/2019/11017199754b3aeffcec/README.md) | [↗](https://workspaceupdates.googleblog.com/2019/02/spelling-grammar-improvements.html) |
@@ -6507,7 +6549,7 @@
 | 2018&#8209;12&#8209;12 | [Email Log Search 提供垃圾邮件标记原因等详细信息](../../../articles/google/2018/ac2f48648e680b998a51/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/better-information-on-spam-messages-in.html) |
 | 2018&#8209;12&#8209;11 | [G Suite 新增用 Google 群组控制应用与服务访问权限](../../../articles/google/2018/9272b3e51b8349aed32d/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/control-g-suite-apps-using-google-groups.html) |
 | 2018&#8209;12&#8209;11 | [Google Fusion Tables 将于2019年12月3日停止服务](../../../articles/google/2018/833b232655a71a4a1238/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/google-fusion-tables-to-be-shut-down-on.html) |
-| 2018&#8209;12&#8209;11 | [通过 Box for G Suite 扩展协作](../../../articles/google/2018/3e008f04a4030f078596/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/more-ways-to-collaborate-using-box-for.html) |
+| 2018&#8209;12&#8209;11 | [Box for G Suite 集成面向全部客户开放](../../../articles/google/2018/3e008f04a4030f078596/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/more-ways-to-collaborate-using-box-for.html) |
 | 2018&#8209;12&#8209;10 | [Hangouts Meet 支持查看 Google 日历附件](../../../articles/google/2018/d1f9f3629d34d4cda4b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/view-google-calendar-attachments-in-meet.html) |
 | 2018&#8209;12&#8209;10 | [G Suite 管理控制台统一查看公司拥有的桌面与移动设备](../../../articles/google/2018/803b0a8c658557a0aa0f/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/view-company-owned-devices-g-suite-admin.html) |
 | 2018&#8209;12&#8209;10 | [G Suite 管理控制台改进群组管理](../../../articles/google/2018/649e21e0e889d62d2065/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/12/better-group-management-in-g-suite.html) |
@@ -6751,7 +6793,7 @@
 | 2018&#8209;07&#8209;20 | [Next ’18：共同建设包容的云](../../../articles/google/2018/85b1616461be35781386/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-the-cloud-together-diversity-and-inclusion-at-next-18) |
 | 2018&#8209;07&#8209;19 | [Move Mirror 用姿态估计匹配八万张图片](../../../articles/google/2018/e46db7871684a2426ab8/README.md) | [↗](https://blog.google/innovation-and-ai/products/move-mirror-you-move-and-80000-images-move-you) |
 | 2018&#8209;07&#8209;19 | [用云技术改善医疗服务与医务人员体验](../../../articles/google/2018/cccfbee4927706551922/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/making-healthcare-better-for-everyone-including-providers) |
-| 2018&#8209;07&#8209;19 | [Google+ 将停止支持 Internet Explorer 10](../../../articles/google/2018/aec40a1e14796a55c4ba/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/07/google-will-no-longer-support-ie10.html) |
+| 2018&#8209;07&#8209;19 | [Google+ 于 2018 年 10 月停止支持 Internet Explorer 10](../../../articles/google/2018/aec40a1e14796a55c4ba/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/07/google-will-no-longer-support-ie10.html) |
 | 2018&#8209;07&#8209;19 | [Google Forms 迁移至新版界面](../../../articles/google/2018/9799d1a55f0f84e5ac9a/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/07/migration-to-new-google-forms-ui_19.html) |
 | 2018&#8209;07&#8209;17 | [Google 宣布私有跨大西洋海底光缆 Dunant](../../../articles/google/2018/b53ade98e2bd50333645/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/delivering-increased-connectivity-with-our-first-private-trans-atlantic-subsea-cable) |
 | 2018&#8209;07&#8209;17 | [面向高校的 Course Kit：在 LMS 中集成 Google Docs 和 Drive](../../../articles/google/2018/3aaeac79e6e584165dbf/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/07/google-course-kit.html) |
@@ -6859,7 +6901,7 @@
 | 2018&#8209;05&#8209;29 | [推出Machine Learning Practica：图像分类实践课程](../../../articles/google/2018/61efce82944a3217367b/README.md) | [↗](https://blog.google/innovation-and-ai/products/introducing-machine-learning-practica) |
 | 2018&#8209;05&#8209;25 | [经典 Google Sites 嵌入内容升级](../../../articles/google/2018/b4023c1a859c393b0116/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/changes-to-embedded-content-on-classic.html) |
 | 2018&#8209;05&#8209;24 | [Hangouts Meet 房间显示屏主页与屏保更新](../../../articles/google/2018/872816008f1b3bbc3afb/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/updates-to-hangouts-meet-home-screen.html) |
-| 2018&#8209;05&#8209;24 | [Admin console Reports API 移除绝对指标](../../../articles/google/2018/34462e3db130956f4ffa/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html) |
+| 2018&#8209;05&#8209;24 | [Admin console Reports API 移除 Drive 绝对计数指标提醒](../../../articles/google/2018/34462e3db130956f4ffa/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html) |
 | 2018&#8209;05&#8209;23 | [纽约时报用 AI 改善评论对话](../../../articles/google/2018/014ddcb5eb14de31d352/README.md) | [↗](https://blog.google/innovation-and-ai/products/new-york-times-using-ai-host-better-conversations) |
 | 2018&#8209;05&#8209;22 | [Google Sheets 扩展盲文显示支持](../../../articles/google/2018/ee5c0e409283b152f08d/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/expanding-braille-support-in-google.html) |
 | 2018&#8209;05&#8209;22 | [为 Android 工作资料强制设置密码策略](../../../articles/google/2018/cbb271590d7123f77cfa/README.md) | [↗](https://workspaceupdates.googleblog.com/2018/05/enforce-password-policy-on-android-work-profiles.html) |
@@ -7146,7 +7188,7 @@
 | 2017&#8209;12&#8209;06 | [Google Sheets 新增智能数据透视表与公式建议](../../../articles/google/2017/4f13d9900f4f5fc0fd73/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/12/intelligent-features-in-sheets.html) |
 | 2017&#8209;12&#8209;06 | [METRO、Viessmann 与 BOTfriends 迁移到 Google Cloud](../../../articles/google/2017/2fd153bb872657eebe4e/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/metro-ag-viessmann-and-botfriends-move-google-cloud) |
 | 2017&#8209;12&#8209;05 | [Files Go：清理存储、查找文件与离线分享](../../../articles/google/2017/e09242c9a08ae738885a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/next-billion-users/ready-set-files-go) |
-| 2017&#8209;12&#8209;05 | [新版 Google Sites 支持嵌入 HTML 和 JavaScript 代码](../../../articles/google/2017/91e292c8bf78fd116f1b/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/12/embed-html-and-javascript-in-new-google-sites.html) |
+| 2017&#8209;12&#8209;05 | [新版 Google Sites 支持嵌入 HTML 和 JavaScript](../../../articles/google/2017/91e292c8bf78fd116f1b/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/12/embed-html-and-javascript-in-new-google-sites.html) |
 | 2017&#8209;12&#8209;05 | [Google 面向印度打造的产品与功能](../../../articles/google/2017/36386c838c7a2d4e36ba/README.md) | [↗](https://blog.google/innovation-and-ai/technology/next-billion-users/building-india-first-products-and-features) |
 | 2017&#8209;12&#8209;04 | [用贝叶斯优化与人工试吃迭代巧克力曲奇配方](../../../articles/google/2017/9ad820385dc97b0c248b/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/makings-smart-cookie) |
 
@@ -7229,7 +7271,7 @@
 | 2017&#8209;10&#8209;27 | [用TensorFlow制作石头剪刀布机器](../../../articles/google/2017/68550a0206a1ee14d1b1/README.md) | [↗](https://blog.google/innovation-and-ai/products/tensorflow-lends-hand-build-rock-paper-scissors-machine) |
 | 2017&#8209;10&#8209;25 | [查看最新的 G Suite 发布](../../../articles/google/2017/b8ccad62eaac45c2bd56/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/10/check-out-most-recent-g-suite-launches_25.html) |
 | 2017&#8209;10&#8209;25 | [Cisco 与 Google 推出开放混合云方案](../../../articles/google/2017/095e5616cb62ee3388d2/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cisco-and-google-partner-open-hybrid-cloud) |
-| 2017&#8209;10&#8209;24 | [新版 Google Sites 支持五层页面层级](../../../articles/google/2017/7c8fa02a6114807d4e20/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/10/expanded-page-hierarchy-in-new-google-sites.html) |
+| 2017&#8209;10&#8209;24 | [新版 Google Sites 页面层级扩展至五级](../../../articles/google/2017/7c8fa02a6114807d4e20/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/10/expanded-page-hierarchy-in-new-google-sites.html) |
 | 2017&#8209;10&#8209;24 | [Gmail Add-ons 正式发布，可在收件箱内使用第三方业务应用](../../../articles/google/2017/3794e22e6bbbc03e05ff/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/10/do-more-your-inbox-gmail-add-ons.html) |
 | 2017&#8209;10&#8209;20 | [Chrome 推动网页迁移 HTTPS：非加密站点将标记“不安全”](../../../articles/google/2017/498224977feb39d4db35/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/say-yes-https-chrome-secures-web-one-site-time) |
 | 2017&#8209;10&#8209;18 | [将 Google Prompt 设为两步验证首选方式](../../../articles/google/2017/254c5918a8f3b2548e06/README.md) | [↗](https://workspaceupdates.googleblog.com/2017/10/making-google-prompt-primary-choice-for-2sv.html) |
@@ -7726,7 +7768,7 @@
 | 2016&#8209;10&#8209;13 | [Google与Salesforce合作：Gmail与Google Sheets集成](../../../articles/google/2016/c4798f3f9c0c76a24f09/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/peek-into-the-future-of-work-with-salesforce) |
 | 2016&#8209;10&#8209;12 | [可微分神经计算机的记忆与推理机制](../../../articles/google/2016/222b5880f9dfaa788eee/README.md) | [↗](https://deepmind.google/blog/differentiable-neural-computers) |
 | 2016&#8209;10&#8209;10 | [G Suite 非管理员自助密码恢复新增恢复邮箱选项](../../../articles/google/2016/24ac406458cd6d9f1f9b/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/recover-password-with-recovery-mail-addresses.html) |
-| 2016&#8209;10&#8209;05 | [Google Docs 目录支持页码](../../../articles/google/2016/d8fa0e4373701b9b6d18/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/page-numbers-now-in-table-of-contents.html) |
+| 2016&#8209;10&#8209;05 | [Google Docs 目录支持显示页码](../../../articles/google/2016/d8fa0e4373701b9b6d18/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/page-numbers-now-in-table-of-contents.html) |
 | 2016&#8209;10&#8209;04 | [Gmail、Google 日历、Groups 和 Drive 网页版推出整合搜索](../../../articles/google/2016/20feec59a883edc2c3b9/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/integrated-search-now-available-in-gmail-drive-groups-calendar.html) |
 | 2016&#8209;10&#8209;03 | [管理员隔离邮件新增邮件通知功能](../../../articles/google/2016/fa3da864233630c817ad/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/email-notifications-now-available-for-admin-quarantine.html) |
 | 2016&#8209;10&#8209;03 | [G Suite 月度通讯“Whats New in G Suite”（2016年9月）](../../../articles/google/2016/c132d4136899f8c48b59/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/10/what-new-in-g-suite-newsletter.html) |
@@ -7871,7 +7913,7 @@
 | 2016&#8209;05&#8209;18 | [移动端离线打开 Google Docs、Sheets 和 Slides 文件](../../../articles/google/2016/22f985d7ae994bd3db1e/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/opening-google-docs-sheets-and-slides.html) |
 | 2016&#8209;05&#8209;16 | [Gmail SMTP 将于 2016 年 6 月 16 日后停用 SSLv3 与 RC4 支持](../../../articles/google/2016/c1d2c3226b7fd2c5dbfd/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/disabling-support-for-sslv3-and-rc4-for.html) |
 | 2016&#8209;05&#8209;12 | [数据中心壁画项目介绍](../../../articles/google/2016/aed746c6b92c1ba18409/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/introducing-data-center-mural-project) |
-| 2016&#8209;05&#8209;12 | [Google Calendar 网页版直接显示活动地点](../../../articles/google/2016/522f8cd92b7fb0572c00/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/see-event-locations-at-glance-with.html) |
+| 2016&#8209;05&#8209;12 | [网页版 Google Calendar 日程视图直接显示活动地点](../../../articles/google/2016/522f8cd92b7fb0572c00/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/see-event-locations-at-glance-with.html) |
 | 2016&#8209;05&#8209;12 | [印度车站 Wi-Fi 覆盖15站，官方报告每周逾30万人使用](../../../articles/google/2016/15468a604e9cbbf02753/README.md) | [↗](https://blog.google/innovation-and-ai/technology/next-billion-users/300000-logging-in-each-week-from-15) |
 | 2016&#8209;05&#8209;11 | [Google Apps 支持 2048 位 DKIM 密钥以防范邮件伪造](../../../articles/google/2016/55ae4f91508f7a8f1557/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/getting-rid-of-spoofers-digitally-sign.html) |
 | 2016&#8209;05&#8209;11 | [Android 版 Google Calendar 更新：拨入会议电话自动填入密码](../../../articles/google/2016/2cfaabe8a1c95bc772ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/05/dial-in-with-ease-using-latest-google.html) |
@@ -7902,7 +7944,7 @@
 | 2016&#8209;04&#8209;20 | [Google Sheets Android 版扩展图表编辑功能](../../../articles/google/2016/70ec7ba1f52edd963c64/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/do-more-with-charts-in-google-sheets-on.html) |
 | 2016&#8209;04&#8209;20 | [Google 将于 2016 年 10 月 20 日关闭 OAuth 1.0 (2LO)](../../../articles/google/2016/092d9d35bae3e56af983/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/saying-goodbye-to-oauth-10-2lo.html) |
 | 2016&#8209;04&#8209;18 | [为 Google Docs、Sheets 和 Slides 选择离线文件](../../../articles/google/2016/a1170f05fc23691f6064/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/choose-google-docs-sheets-and-slides.html) |
-| 2016&#8209;04&#8209;14 | [Drive Android 支持直接上传到目标文件夹](../../../articles/google/2016/de314620723ceeb1cafe/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/upload-directly-to-folder-with-inline.html) |
+| 2016&#8209;04&#8209;14 | [Android 版 Google Drive 支持目标文件夹内上传](../../../articles/google/2016/de314620723ceeb1cafe/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/upload-directly-to-folder-with-inline.html) |
 | 2016&#8209;04&#8209;14 | [EDF 借助 Google Maps API 绘制城市甲烷泄漏地图](../../../articles/google/2016/aee17a3e107c88c3a123/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/environmental-defense-fund-finds-methane-leaks-and-helps-slow-climate-change-using-google-maps-apis) |
 | 2016&#8209;04&#8209;14 | [Google Drive for Mac/PC 新增选择性子文件夹同步等功能](../../../articles/google/2016/7090ecb2a12d0f93381b/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/sync-only-subfolders-and-safe-shared-files-drive-for-mac-pc.html) |
 | 2016&#8209;04&#8209;12 | [Google 日历移动版推出 Goals 目标安排](../../../articles/google/2016/db1eb4d488c8047ce2fa/README.md) | [↗](https://workspaceupdates.googleblog.com/2016/04/create-goals-in-google-calendar-mobile.html) |
@@ -8047,9 +8089,9 @@
 | 2015&#8209;11&#8209;20 | [Google Drive 支持将文件拖入文件夹](../../../articles/google/2015/3a3f9ebb4a0f7260a11e/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/drag-and-drop-files-directly-into.html) |
 | 2015&#8209;11&#8209;19 | [Hangouts 视频通话允许无 Google 账号访客加入](../../../articles/google/2015/81f54dd5b8dc7959d3c0/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/guest-access-to-hangouts-video-calls.html) |
 | 2015&#8209;11&#8209;19 | [Google Drive for Microsoft Office 插件更新至 v1.1.132.0](../../../articles/google/2015/5f4962a675d0032db23f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/updated-version-v111320-of-google-drive.html) |
-| 2015&#8209;11&#8209;19 | [Google Apps Directory Sync 更新至 v4.1.0，新增许可证同步](../../../articles/google/2015/221220aabb1176f00409/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/updated-version-v410-of-google-apps.html) |
+| 2015&#8209;11&#8209;19 | [Google Apps Directory Sync 发布 v4.1.0](../../../articles/google/2015/221220aabb1176f00409/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/updated-version-v410-of-google-apps.html) |
 | 2015&#8209;11&#8209;17 | [Google+ 更新版介绍：新信息流、Communities 与 Collections](../../../articles/google/2015/08c1fbf551ef85e8a1c5/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/a-simpler-better-google.html) |
-| 2015&#8209;11&#8209;16 | [Google Apps Sync for Outlook (GASMO) 发布 v3.8](../../../articles/google/2015/ac164ff47bf82b4aeef1/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/new-version-v38-of-google-apps-sync-for.html) |
+| 2015&#8209;11&#8209;16 | [Google Apps Sync for Microsoft Outlook 发布 v3.8](../../../articles/google/2015/ac164ff47bf82b4aeef1/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/new-version-v38-of-google-apps-sync-for.html) |
 | 2015&#8209;11&#8209;12 | [Google Drive 网页版“最近”视图引入智能排序](../../../articles/google/2015/e9e78b2c211b5bc9c187/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/smarter-sorting-in-google-drive-recent.html) |
 | 2015&#8209;11&#8209;12 | [Android 版 Docs 和 Sheets 增强评论、图表与字体功能](../../../articles/google/2015/61f603cf32746653dbe8/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/11/enhanced-commenting-charts-and-font.html) |
 | 2015&#8209;11&#8209;10 | [Google Maps API 推出预测出行时间功能](../../../articles/google/2015/718ef11c3b2b618c93f3/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/predicting-future-travel-times-with-the-google-maps-apis) |
@@ -8075,9 +8117,9 @@
 | 2015&#8209;10&#8209;22 | [Google Apps Admin SDK 推出 Roles API，支持编程方式管理管理员角色](../../../articles/google/2015/93eccf6812e5e1e51103/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/google-apps-admin-sdk-introducing-roles.html) |
 | 2015&#8209;10&#8209;19 | [迁移到 Google 更加容易](../../../articles/google/2015/fed2f3bd3e2704bab54a/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/going-google-just-got-easier) |
 | 2015&#8209;10&#8209;13 | [Google Apps 单点登录支持多个 SAML 和 OIDC 云服务](../../../articles/google/2015/c341b3feaa419c641600/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/manage-multiple-saml-and-oidc-based.html) |
-| 2015&#8209;10&#8209;08 | [Google Drive Android 应用新增请求文件访问权限功能](../../../articles/google/2015/93b9a9a1d212a5307b7d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/request-access-to-files-with-google.html) |
+| 2015&#8209;10&#8209;08 | [Android 版 Google Drive 支持申请文件访问权限](../../../articles/google/2015/93b9a9a1d212a5307b7d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/request-access-to-files-with-google.html) |
 | 2015&#8209;10&#8209;07 | [SpaceIL 获得经核验的发射合同，推进 Google Lunar XPRIZE 登月竞赛](../../../articles/google/2015/8c48f48e391d0b19b845/README.md) | [↗](https://blog.google/innovation-and-ai/technology/the-space-race-is-on-first-google-lunar) |
-| 2015&#8209;10&#8209;06 | [Google Drive iOS 应用更新：灵活的编辑与分享选项](../../../articles/google/2015/c0090548eae8b106d56f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/flexible-editing-and-sharing-options.html) |
+| 2015&#8209;10&#8209;06 | [iOS 版 Google Drive 增加跨应用编辑及照片视频备份分享](../../../articles/google/2015/c0090548eae8b106d56f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/flexible-editing-and-sharing-options.html) |
 | 2015&#8209;10&#8209;05 | [Google Apps 每月动态通讯（2015年9月）](../../../articles/google/2015/9d941c92bd1bfa73cb6d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/what-new-in-google-apps-newsletter.html) |
 | 2015&#8209;10&#8209;05 | [Admin SDK 新增域名管理 API](../../../articles/google/2015/64ccd222c23b4b0aa5ea/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/new-domain-management-features-in-admin.html) |
 | 2015&#8209;10&#8209;05 | [Google Apps Migration for Microsoft Outlook（GAMMO）更新版](../../../articles/google/2015/25a472fbd3bb741ee98d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/10/updated-version-of-google-apps.html) |
@@ -8091,7 +8133,7 @@
 | :--- | :--- | :---: |
 | 2015&#8209;09&#8209;30 | [Google 账户默认头像改为姓名首字母](../../../articles/google/2015/258b0471a4c5933ad08c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/change-to-default-avatar-for-google.html) |
 | 2015&#8209;09&#8209;27 | [Google 宣布印度400座火车站公共高速 Wi-Fi 计划](../../../articles/google/2015/7b4ebf3f41c67cf198fa/README.md) | [↗](https://blog.google/innovation-and-ai/technology/next-billion-users/bringing-the-internet-to-more-indians) |
-| 2015&#8209;09&#8209;25 | [Apps Script Execution API 发布](../../../articles/google/2015/d88cfbbdd3c3b0575a35/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/get-more-out-of-google-apps-script-with_25.html) |
+| 2015&#8209;09&#8209;25 | [Google 发布 Apps Script Execution API：让任意应用调用 Apps Script](../../../articles/google/2015/d88cfbbdd3c3b0575a35/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/get-more-out-of-google-apps-script-with_25.html) |
 | 2015&#8209;09&#8209;23 | [Google Calendar 主网址改为 calendar.google.com](../../../articles/google/2015/a13acedf0ec0bd3d3f36/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/update-upcoming-change-to-google.html) |
 | 2015&#8209;09&#8209;22 | [Gmail 新增屏蔽和退订功能](../../../articles/google/2015/d7b8b6da7dae23356d4a/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/block-and-unsubscribe-in-gmail.html) |
 | 2015&#8209;09&#8209;21 | [Google Sheets 粘贴后可选择仅保留值或格式](../../../articles/google/2015/813898dad505faf5c18e/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/more-formatting-options-after-pasting_21.html) |
@@ -8106,7 +8148,7 @@
 | 2015&#8209;09&#8209;03 | [Google Drive iOS 支持多选离线、加星和整理文件](../../../articles/google/2015/6884511ab4552acbb284/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/multi-select-files-for-offline-use.html) |
 | 2015&#8209;09&#8209;02 | [Share to Classroom Chrome 扩展发布：一键向全班推送网页](../../../articles/google/2015/c16d33b1acefcb307f71/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/send-students-to-same-website-with.html) |
 | 2015&#8209;09&#8209;02 | [Google Docs 推出 Research、语音输入与 Explore 等新功能](../../../articles/google/2015/7b3f7602d7ace16a8d47/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-season-new-ways-to-get-work-done-with-google-docs) |
-| 2015&#8209;09&#8209;02 | [Hangouts 服务逐步迁移至 hangouts.google.com](../../../articles/google/2015/5ea5856b83b3b1f34500/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/hangouts-services-to-be-served-from.html) |
+| 2015&#8209;09&#8209;02 | [Hangouts 服务新增 hangouts.google.com 域名](../../../articles/google/2015/5ea5856b83b3b1f34500/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/hangouts-services-to-be-served-from.html) |
 | 2015&#8209;09&#8209;02 | [Google Docs、Sheets、Slides 和 Forms 增加协作与创作功能](../../../articles/google/2015/48708428b2a9ced7c2d6/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/do-your-best-work-with-google-docs.html) |
 | 2015&#8209;09&#8209;02 | [Google Admin 移动应用新功能与新界面](../../../articles/google/2015/3831e2d87b8cdf6fb457/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/new-features-new-look-for-google-admin.html) |
 | 2015&#8209;09&#8209;01 | [2015 年 8 月 Google Apps 新功能 newsletter](../../../articles/google/2015/6592972270a61e5ddb94/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/09/what-new-in-google-apps-newsletter.html) |
@@ -8185,14 +8227,14 @@
 | 2015&#8209;06&#8209;23 | [Google Apps 入站邮件网关功能增强](../../../articles/google/2015/27b4277327fc2e1e9b4d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/enhanced-inbound-mail-gateway.html) |
 | 2015&#8209;06&#8209;23 | [Google Calendar 网页端和 API 改进活动附件](../../../articles/google/2015/04805018159343515356/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/event-attachment-improvements-for.html) |
 | 2015&#8209;06&#8209;22 | [Gmail 网页版正式加入撤销发送](../../../articles/google/2015/0facf7c4b4097d7757ba/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/undo-send-for-gmail-on-web.html) |
-| 2015&#8209;06&#8209;22 | [Google Docs、Sheets、Slides 转换支持更多图像格式](../../../articles/google/2015/02463a299149b3e8b36f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/more-image-types-now-supported-during.html) |
+| 2015&#8209;06&#8209;22 | [Google 文档编辑器转换支持更多图像类型](../../../articles/google/2015/02463a299149b3e8b36f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/more-image-types-now-supported-during.html) |
 | 2015&#8209;06&#8209;19 | [新版 Google Drive 界面全面发布](../../../articles/google/2015/ad245f76fec66333c21a/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/full-launch-of-new-google-drive-ui.html) |
 | 2015&#8209;06&#8209;17 | [Google Apps Password Sync 1.4 修复崩溃问题](../../../articles/google/2015/7a1661c6b4305fb636e0/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/updated-version-of-google-apps-password.html) |
 | 2015&#8209;06&#8209;16 | [Google Sheets 离线时可插入图片](../../../articles/google/2015/222251159528260f19fa/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/insert-images-into-google-sheets-when.html) |
 | 2015&#8209;06&#8209;15 | [Google Sheets 网页端新增图表、数据分析和协作选项](../../../articles/google/2015/d1f62533acc2b9231cac/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/more-options-for-charts-cells-and_15.html) |
 | 2015&#8209;06&#8209;11 | [Google Hangouts推出全视图屏幕共享](../../../articles/google/2015/59ee6068354ab640b402/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/full-view-screen-sharing-for-google.html) |
-| 2015&#8209;06&#8209;11 | [Google Slides支持Chromecast与AirPlay投屏](../../../articles/google/2015/287a033d996b1e81640e/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/google-slides-now-supports-chromecast.html) |
-| 2015&#8209;06&#8209;10 | [Android 版 Gmail 应用为微软和雅虎账户加强安全性](../../../articles/google/2015/245cf32956367e27704f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/security-improvements-for-microsoft-and.html) |
+| 2015&#8209;06&#8209;11 | [Google Slides 当时新增 Chromecast 和 AirPlay 演示支持](../../../articles/google/2015/287a033d996b1e81640e/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/google-slides-now-supports-chromecast.html) |
+| 2015&#8209;06&#8209;10 | [Android 版 Gmail 为 Microsoft 和 Yahoo 账户加入 OAuth 支持](../../../articles/google/2015/245cf32956367e27704f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/security-improvements-for-microsoft-and.html) |
 | 2015&#8209;06&#8209;09 | [iOS选择性账户擦除与Android for Work管理功能更新](../../../articles/google/2015/590ab4f3bd071406683c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/ios-account-wipe-and-new-features-in.html) |
 | 2015&#8209;06&#8209;08 | [Google Docs桌面版改善非拉丁文字导出到Word](../../../articles/google/2015/d1987dc074cfa123004c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/export-non-latin-text-from-google-docs.html) |
 | 2015&#8209;06&#8209;03 | [Google Drive iOS 应用更新：新界面和更快同步](../../../articles/google/2015/a1684a3d8d6bb7037cda/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/06/new-ui-faster-syncing-and-more-with.html) |
@@ -8216,7 +8258,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2015&#8209;05&#8209;28 | [Inbox by Gmail 工作版早期采用者计划扩大](../../../articles/google/2015/962551d55db410624b64/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/expanding-inbox-by-gmail-early-adopter.html) |
-| 2015&#8209;05&#8209;13 | [Google Docs 和 Slides 移动应用新增图片与表格功能](../../../articles/google/2015/cee8656c38db511d9f6a/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/mobile-image-and-table-insertion-on.html) |
+| 2015&#8209;05&#8209;13 | [Google Docs 和 Slides 移动应用新增图片与表格操作](../../../articles/google/2015/cee8656c38db511d9f6a/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/mobile-image-and-table-insertion-on.html) |
 | 2015&#8209;05&#8209;13 | [Google Drive Android应用增强PDF查看与性能](../../../articles/google/2015/b2ced28007aa1308b520/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/pdf-viewer-and-performance-improvements.html) |
 | 2015&#8209;05&#8209;13 | [Google Drive 文件夹与页面 URL 结构调整](../../../articles/google/2015/043851c5ca8f7c92299d/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/changes-to-drive-folder-and-page-url.html) |
 | 2015&#8209;05&#8209;06 | [Google Classroom 移动应用支持创建、编辑和批改作业](../../../articles/google/2015/021fd1368ba4e1019370/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/05/create-edit-and-grade-assignments-on-go.html) |
@@ -8271,7 +8313,7 @@
 | 2015&#8209;03&#8209;11 | [简化 Google Apps 两步验证部署](../../../articles/google/2015/7f0333621316d2a1e842/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/simpler-deployment-of-2-step.html) |
 | 2015&#8209;03&#8209;10 | [Google Calendar iPhone 应用发布](../../../articles/google/2015/c356433bd63b3241b35a/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/google-calendar-app-for-iphone.html) |
 | 2015&#8209;03&#8209;10 | [邮件流故障告警提升可见性](../../../articles/google/2015/c2fe60dab35a3d0afa56/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/greater-mail-flow-transparency-with.html) |
-| 2015&#8209;03&#8209;05 | [Google Docs 编辑器 iOS 应用新版本](../../../articles/google/2015/f49aa6b683770bb0a64f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/new-versions-of-google-docs-editor-ios.html) |
+| 2015&#8209;03&#8209;05 | [Google Docs 编辑器 iOS 应用更新简介](../../../articles/google/2015/f49aa6b683770bb0a64f/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/new-versions-of-google-docs-editor-ios.html) |
 | 2015&#8209;03&#8209;05 | [Google Drive Android 应用改进批量操作和 PDF 查看器](../../../articles/google/2015/be392afd0430ca8d5ea7/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/improved-bulk-operations-pdf-viewer-and.html) |
 | 2015&#8209;03&#8209;05 | [Gmail iOS 应用新增分享扩展和可操作通知](../../../articles/google/2015/b625b8544756617416cb/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/share-extensions-actionable.html) |
 | 2015&#8209;03&#8209;05 | [Calendar 网页版新增生日设置](../../../articles/google/2015/38162b2cc148ad0ae005/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/03/new-birthday-settings-for-calendar-web.html) |
@@ -8326,12 +8368,12 @@
 | 2015&#8209;01&#8209;29 | [Google Apps for Education 全面加入 Google Apps Vault](../../../articles/google/2015/408fdac2257521fd4a9c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/google-apps-vault-added-to-all-google.html) |
 | 2015&#8209;01&#8209;27 | [Google Apps 管理控制台采用新设计](../../../articles/google/2015/63f1e621bc2e8654c4b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/a-new-look-for-google-apps-admin-console.html) |
 | 2015&#8209;01&#8209;21 | [Google Sheets 保护工作表和区域功能改进](../../../articles/google/2015/edac8de6c7ab4470b24e/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/protected-sheets-and-ranges.html) |
-| 2015&#8209;01&#8209;21 | [Google Docs、Sheets 和 Slides 安卓与 iOS 应用更新](../../../articles/google/2015/a8e587af1d2d5cab792c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/new-versions-of-google-docs-sheets-and.html) |
+| 2015&#8209;01&#8209;21 | [Google Docs、Sheets 和 Slides 移动应用更新](../../../articles/google/2015/a8e587af1d2d5cab792c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/new-versions-of-google-docs-sheets-and.html) |
 | 2015&#8209;01&#8209;16 | [Chrome NPAPI 支持变更将影响 Google Talk 音频拨号](../../../articles/google/2015/d48fc540f546e734db5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/upcoming-changes-to-npapi-support-in.html) |
 | 2015&#8209;01&#8209;14 | [Google 博客：A Classroom mobile app and new desktop options for teachers](../../../articles/google/2015/a6ab7cee58135d2ec5d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/a-classroom-mobile-app-and-new-desktop.html) |
 | 2015&#8209;01&#8209;14 | [Google Drive for Mac/PC 增加状态菜单和带宽控制](../../../articles/google/2015/35bc6007632180090afc/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/new-status-menu-for-google-drive-for.html) |
 | 2015&#8209;01&#8209;13 | [Google Sheets 冻结区域支持插入图片](../../../articles/google/2015/adefc260e7d25318c475/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/images-in-frozen-sections-in-google.html) |
-| 2015&#8209;01&#8209;13 | [Docs、Sheets 和 Slides 加入应用启动器](../../../articles/google/2015/18ce963ae2b622424782/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/docs-sheets-and-slides-added-to-app.html) |
+| 2015&#8209;01&#8209;13 | [Docs、Sheets 和 Slides 图标加入 App Launcher](../../../articles/google/2015/18ce963ae2b622424782/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/docs-sheets-and-slides-added-to-app.html) |
 | 2015&#8209;01&#8209;09 | [Gmail 中 Hangouts 搜索体验改进](../../../articles/google/2015/f575e108a247fa32bcbe/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/better-search-experience-for-hangouts.html) |
 | 2015&#8209;01&#8209;09 | [Gmail iOS 应用为 Google Apps 客户改进邮件搜索](../../../articles/google/2015/5b1c61618f2f05b2c6fd/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/search-improvements-in-gmail-ios-app.html) |
 | 2015&#8209;01&#8209;07 | [Hangouts 增加“最后在线”时间提示](../../../articles/google/2015/93c6823489d1301317e4/README.md) | [↗](https://workspaceupdates.googleblog.com/2015/01/last-seen-indication-in-hangouts.html) |
@@ -8369,11 +8411,11 @@
 | 2014&#8209;12&#8209;11 | [Drive 与 Docs 共享界面改进：头像确认与协作者建议](../../../articles/google/2014/4437403ecaee09c10887/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/smarter-sharing-in-drive-and-docs.html) |
 | 2014&#8209;12&#8209;11 | [Google Apps iOS Sync 新增安全策略与报表](../../../articles/google/2014/0962edfe7403ef2de59d/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/new-reports-policies-and-more-for-ios.html) |
 | 2014&#8209;12&#8209;09 | [Google Sheets 新增 SPARKLINE 迷你图选项](../../../articles/google/2014/64b88d92d7784161f8ec/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/new-sparkline-options-in-google-sheets.html) |
-| 2014&#8209;12&#8209;09 | [Admin console 新增 Apps 图标统一管理应用](../../../articles/google/2014/5087321b1df6112afe85/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/a-better-place-to-manage-your-apps.html) |
+| 2014&#8209;12&#8209;09 | [Admin console 新增 Apps 图标以集中管理应用](../../../articles/google/2014/5087321b1df6112afe85/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/a-better-place-to-manage-your-apps.html) |
 | 2014&#8209;12&#8209;08 | [Google Docs、Sheets、Slides iOS 应用发布新版本](../../../articles/google/2014/6e0acd0cbee4ecbbf88f/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/new-versions-of-google-docs-sheets-and.html) |
 | 2014&#8209;12&#8209;04 | [Calendar API v3 默认配额提高十倍](../../../articles/google/2014/714c650387e9a353e4b6/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/quota-for-calendar-api-v3-now-10-times.html) |
 | 2014&#8209;12&#8209;04 | [Gmail 的 Apps Search lab 功能将于2015年初移除](../../../articles/google/2014/03d2e0349112c8b1124f/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/upcoming-removal-of-apps-search-lab.html) |
-| 2014&#8209;12&#8209;02 | [Gmail 桌面版附件新增 Office 文件编辑图标](../../../articles/google/2014/90be7f074ef93abb6cee/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/edit-icons-for-office-files-in-gmail.html) |
+| 2014&#8209;12&#8209;02 | [Gmail 桌面附件新增 Office 文件编辑图标](../../../articles/google/2014/90be7f074ef93abb6cee/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/edit-icons-for-office-files-in-gmail.html) |
 | 2014&#8209;12&#8209;02 | [Google Docs、Sheets 和 Slides 支持更多 Office 格式转换](../../../articles/google/2014/5324df9bfb82a2b3271c/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/conversion-support-for-additional.html) |
 | 2014&#8209;12&#8209;01 | [2014 年 11 月 Google Apps 新功能通讯](../../../articles/google/2014/d721e323864e725c5366/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/what-new-in-google-apps-newsletter.html) |
 | 2014&#8209;12&#8209;01 | [Google Slides 新增幻灯片页码功能](../../../articles/google/2014/6c94c8fa73f9f90aa5ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/12/slide-numbers-in-google-slides.html) |
@@ -8411,7 +8453,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2014&#8209;10&#8209;31 | [Google Calendar API v1、v2 停止服务](../../../articles/google/2014/aa0307a13311f4efccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/10/deprecated-google-calendar-apis-v1-v2.html) |
+| 2014&#8209;10&#8209;31 | [Google Calendar API v1、v2 于 2014 年 11 月 17 日关停](../../../articles/google/2014/aa0307a13311f4efccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/10/deprecated-google-calendar-apis-v1-v2.html) |
 | 2014&#8209;10&#8209;30 | [Android 版 Google Admin 应用功能增强](../../../articles/google/2014/5abdb3ace81788cde30b/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/10/enhanced-google-admin-app-for-android.html) |
 | 2014&#8209;10&#8209;30 | [Google Talk Windows 应用将由 Hangouts Chrome 应用替代](../../../articles/google/2014/446d2db382b6b67d22d6/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/10/notification-re-google-talk-app-for.html) |
 | 2014&#8209;10&#8209;30 | [旧版 Google Sheets 迁移通知](../../../articles/google/2014/40392a2aface27c40bff/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/10/notification-in-older-spreadsheets-of.html) |
@@ -8448,13 +8490,13 @@
 | 2014&#8209;09&#8209;30 | [提醒：Google Apps Marketplace 将向非管理员开放](../../../articles/google/2014/4cd40479deca3ebff64f/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/reminder-making-google-apps-marketplace.html) |
 | 2014&#8209;09&#8209;30 | [Google Admin iOS 应用发布新版本](../../../articles/google/2014/003a8e43fb481bebcf2a/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/new-version-of-google-admin-app-on-ios.html) |
 | 2014&#8209;09&#8209;29 | [Google Forms 增加建表和分享方式](../../../articles/google/2014/a1ef1d4e3313c63b6eca/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/more-ways-to-build-and-share-google.html) |
-| 2014&#8209;09&#8209;26 | [Google Apps 政府版日历自动添加视频通话链接](../../../articles/google/2014/432ecdfd1dfa40bfc596/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html) |
+| 2014&#8209;09&#8209;26 | [政府版 Google Apps 日历新事件自动添加视频通话链接](../../../articles/google/2014/432ecdfd1dfa40bfc596/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html) |
 | 2014&#8209;09&#8209;25 | [Google Calendar“其他日历”列表排序调整](../../../articles/google/2014/c084382a2a8f381faad4/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/change-to-other-calendars-list-order-in.html) |
 | 2014&#8209;09&#8209;25 | [Chrome Legacy Browser Support 稳定版更新时间线与测试渠道](../../../articles/google/2014/c079f4d8718b7ce7f753/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/chrome-legacy-browser-support-stable.html) |
-| 2014&#8209;09&#8209;25 | [Google Drive 移动网页体验简化](../../../articles/google/2014/6a8edd364fd50453df56/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/simpler-faster-experience-for-mobile.html) |
+| 2014&#8209;09&#8209;25 | [Google Drive 移动网页版当时简化界面并加快访问](../../../articles/google/2014/6a8edd364fd50453df56/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/simpler-faster-experience-for-mobile.html) |
 | 2014&#8209;09&#8209;24 | [Google Apps Marketplace 应用迁移至 OAuth 2.0](../../../articles/google/2014/a8853eb4f65b3d4c8994/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/google-apps-marketplace-apps-migration.html) |
 | 2014&#8209;09&#8209;23 | [Admin SDK 新功能：自定义用户属性与开放全域用户读取权限](../../../articles/google/2014/baf5470567c0c204bced/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/new-features-in-admin-sdk-custom-user.html) |
-| 2014&#8209;09&#8209;23 | [Google Apps Directory Sync v4.0.1 发布](../../../articles/google/2014/793e3fdfc34ce5b53c95/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/enhanced-google-apps-directory-sync.html) |
+| 2014&#8209;09&#8209;23 | [Google Apps Directory Sync v4.0.1 发布公告](../../../articles/google/2014/793e3fdfc34ce5b53c95/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/enhanced-google-apps-directory-sync.html) |
 | 2014&#8209;09&#8209;23 | [Google Admin console 支持管理 Android 和 iOS 上的 Chrome 政策](../../../articles/google/2014/47256711f7520769c857/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/manage-chrome-policies-on-android-and.html) |
 | 2014&#8209;09&#8209;23 | [已弃用的 Google Apps Admin API 将于 2015 年 4 月停用](../../../articles/google/2014/42546c26f1e3846554f3/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/deprecated-google-apps-admin-apis-to-be.html) |
 | 2014&#8209;09&#8209;18 | [Google 博客：Support for third-party internationalized email addresses in Google Calendar](../../../articles/google/2014/89bed29523c5e1c59b1f/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/09/support-for-third-party.html) |
@@ -8518,7 +8560,7 @@
 | 2014&#8209;07&#8209;30 | [Hangouts 纳入 Google Apps 商务版服务条款，提供全天候支持与正常运行保障](../../../articles/google/2014/13b90572d3b283886a3b/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/enhanced-reliability-and-support-for.html) |
 | 2014&#8209;07&#8209;30 | [Google Apps 全员开放 Hangouts 视频通话，无需 Google+ 资料](../../../articles/google/2014/116c0a5018769dc4f7e5/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/hangouts-video-calls-for-all.html) |
 | 2014&#8209;07&#8209;30 | [Hangouts 视频通话新增移除参会者功能](../../../articles/google/2014/08e63c3bdfaeed8073c5/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/eject-guests-from-hangout.html) |
-| 2014&#8209;07&#8209;25 | [在 Word 与 Google Docs 间使用建议修改](../../../articles/google/2014/4238d54d82292416b4aa/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/using-suggested-edits-between-microsoft.html) |
+| 2014&#8209;07&#8209;25 | [Google Docs 导入 Word 修订并转为建议修改](../../../articles/google/2014/4238d54d82292416b4aa/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/using-suggested-edits-between-microsoft.html) |
 | 2014&#8209;07&#8209;24 | [Chromebook 支持 SAML 单点登录](../../../articles/google/2014/6c159e1211f26e437e06/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/saml-single-sign-on-sso-available-on.html) |
 | 2014&#8209;07&#8209;24 | [Google Apps Migration for Microsoft Outlook 更新至 v3.0](../../../articles/google/2014/50809b6fc5630842cdcc/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/updated-version-of-google-apps.html) |
 | 2014&#8209;07&#8209;24 | [新版 Gmail iOS 应用](../../../articles/google/2014/3df2a76e1b899682717a/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/07/new-version-of-gmail-ios-app.html) |
@@ -8557,7 +8599,7 @@
 | 2014&#8209;06&#8209;28 | [Google Drive 更新以保护共享链接](../../../articles/google/2014/37360d78bc1fb260258a/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/google-drive-update-to-protect-shared.html) |
 | 2014&#8209;06&#8209;27 | [Google Docs、Slides 和 Drawings 新增盲文显示器支持](../../../articles/google/2014/9955ea490b5599078e73/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/increased-accessibility-with-braille.html) |
 | 2014&#8209;06&#8209;25 | [Google Drive for Work：企业无限存储与安全控制](../../../articles/google/2014/fb241583374839a35c9e/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/unlimit-your-business-with-google-drive.html) |
-| 2014&#8209;06&#8209;25 | [Quickoffice 集成到 Android 和 iOS 的 Google Docs](../../../articles/google/2014/edc9a3f71c813c8acf24/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/integration-of-quickoffice-into-google.html) |
+| 2014&#8209;06&#8209;25 | [Quickoffice 整合进 Google Docs 移动应用（Android 与 iOS）](../../../articles/google/2014/edc9a3f71c813c8acf24/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/integration-of-quickoffice-into-google.html) |
 | 2014&#8209;06&#8209;25 | [Quickoffice 从 Google Play 和 App Store 下架](../../../articles/google/2014/e9bce782c1760c48157a/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/removal-of-quickoffice-from-google-play.html) |
 | 2014&#8209;06&#8209;25 | [在 Chrome 和 ChromeOS 中编辑 Microsoft Office 文件](../../../articles/google/2014/e4837b68516a3f893cba/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/edit-microsoft-office-files-in-chrome.html) |
 | 2014&#8209;06&#8209;25 | [Quickoffice 集成到 Android 和 iOS 的 Google Sheets](../../../articles/google/2014/d7221bcc29d2e42bca98/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/integration-of-quickoffice-into-google_25.html) |
@@ -8568,8 +8610,8 @@
 | 2014&#8209;06&#8209;25 | [新版 Google Drive 移动应用：活动视图、链接共享等](../../../articles/google/2014/7bd3e1353ce854c89555/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/activity-view-link-sharing-and-more-in.html) |
 | 2014&#8209;06&#8209;25 | [Google Docs、Sheets 和 Slides 专用桌面首页](../../../articles/google/2014/353f9aad0862a3173246/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/dedicated-desktop-home-pages-for-google.html) |
 | 2014&#8209;06&#8209;25 | [Google Docs 中的建议修改](../../../articles/google/2014/196d52ab3d52565c4bae/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/suggested-edits-in-google-docs.html) |
-| 2014&#8209;06&#8209;25 | [支持 PowerPoint 编辑的 Google Slides Android 和 iOS 移动应用](../../../articles/google/2014/18466da8539034701582/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/google-slides-mobile-app-for-android.html) |
-| 2014&#8209;06&#8209;24 | [Calendar GData API 与 Google Calendar Connectors 停用公告](../../../articles/google/2014/1fe1e1d10a0acdc2a3fd/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/calendar-gdata-api-google-calendar.html) |
+| 2014&#8209;06&#8209;25 | [Google Slides 安卓移动应用发布，支持编辑 PowerPoint](../../../articles/google/2014/18466da8539034701582/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/google-slides-mobile-app-for-android.html) |
+| 2014&#8209;06&#8209;24 | [Calendar GData API 与 Google Calendar Connectors 的停用安排](../../../articles/google/2014/1fe1e1d10a0acdc2a3fd/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/calendar-gdata-api-google-calendar.html) |
 | 2014&#8209;06&#8209;23 | [Message Center：改进垃圾邮件管理](../../../articles/google/2014/e076c771dcea0ef96bf4/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/better-spam-management-with-message.html) |
 | 2014&#8209;06&#8209;23 | [SMTP 中继服务多项功能增强](../../../articles/google/2014/bb20bea04473c8b8480b/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/enhancements-to-smtp-relay-service.html) |
 | 2014&#8209;06&#8209;19 | [Google Vault 一键排除邮件草稿](../../../articles/google/2014/c60d0decb780bc5b3c30/README.md) | [↗](https://workspaceupdates.googleblog.com/2014/06/exclude-email-drafts-from-google-vault.html) |
@@ -8688,7 +8730,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2013&#8209;12&#8209;05 | [Google Calendar 中可为 Hangouts 视频会议命名](../../../articles/google/2013/b893017f394cbea123cf/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/add-names-to-hangouts-video-calls-in.html) |
-| 2013&#8209;12&#8209;05 | [Google 日历加入 Google Maps 地点自动补全](../../../articles/google/2013/b784383633051f86a4d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/google-maps-autocomplete-in-google.html) |
+| 2013&#8209;12&#8209;05 | [Google 日历地点栏集成 Google 地图自动补全](../../../articles/google/2013/b784383633051f86a4d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/google-maps-autocomplete-in-google.html) |
 | 2013&#8209;12&#8209;05 | [管理控制台新增设备管理入口](../../../articles/google/2013/762813a57b821867c370/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/update-to-device-management-setting-in.html) |
 | 2013&#8209;12&#8209;05 | [Google Takeout 支持导出 Gmail 和日历数据](../../../articles/google/2013/27d894387e4c5b0fa840/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/gmail-and-calendar-support-in-google.html) |
 | 2013&#8209;12&#8209;03 | [Calendar 活动将随 Google Groups 成员变动自动更新](../../../articles/google/2013/f95cd5bd116441fd7047/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/12/scheduled-release-calendar-events-that.html) |
@@ -8705,7 +8747,7 @@
 | 2013&#8209;11&#8209;21 | [Hangouts 增加管理员控制和全局地址列表补全](../../../articles/google/2013/3d13affa7f18c69cc9a6/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/admin-controls-and-global-address-list.html) |
 | 2013&#8209;11&#8209;19 | [管理员可在 Admin console 直接查找和部署第三方应用](../../../articles/google/2013/f21c7538d014be1dc2ed/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/third-party-apps-now-easier-to-find-and.html) |
 | 2013&#8209;11&#8209;19 | [YouTube 支持限定域内可见的视频](../../../articles/google/2013/c0e907b15fdaceef6ae1/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/domain-restricted-videos-in-youtube.html) |
-| 2013&#8209;11&#8209;13 | [Gmail 可直接预览并保存附件到 Drive](../../../articles/google/2013/ae343c98fde97531a90c/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/view-and-save-gmail-attachment-directly.html) |
+| 2013&#8209;11&#8209;13 | [Gmail 附件可直接预览并保存至 Drive](../../../articles/google/2013/ae343c98fde97531a90c/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/view-and-save-gmail-attachment-directly.html) |
 | 2013&#8209;11&#8209;05 | [Google+ 社群默认限制为本域可见](../../../articles/google/2013/e0f597d3a0614684e361/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/domain-restricted-google-communities.html) |
 | 2013&#8209;11&#8209;05 | [停止支持 Internet Explorer 9](../../../articles/google/2013/9bee271c9772adffc450/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/end-of-support-for-internet-explorer-9.html) |
 | 2013&#8209;11&#8209;05 | [Google Groups 变更时日历活动自动更新](../../../articles/google/2013/5f94d41b58080527dabc/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/11/calendar-events-that-update-when-google.html) |
@@ -8719,7 +8761,7 @@
 | :--- | :--- | :---: |
 | 2013&#8209;10&#8209;31 | [全年网络安全：账户保护、隐私设置与设备找回](../../../articles/google/2013/2d8fb422244911fb43d0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/how-not-to-get-tricked-your-favorite) |
 | 2013&#8209;10&#8209;30 | [Google Apps 推出新版 Google bar](../../../articles/google/2013/4a81a8e5928391113317/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/10/new-version-of-google-bar.html) |
-| 2013&#8209;10&#8209;21 | [Google Apps Vault 域启用新版 Hangouts](../../../articles/google/2013/a2331a52a3ef56d90ad6/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html) |
+| 2013&#8209;10&#8209;21 | [使用 Vault 的网域可启用 Hangouts 但保留清除受限](../../../articles/google/2013/a2331a52a3ef56d90ad6/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html) |
 | 2013&#8209;10&#8209;08 | [Google Summer of Code 十周年计划与学生开源贡献](../../../articles/google/2013/3305720d653fa3e4facd/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/50-million-lines-of-code-and-counting) |
 | 2013&#8209;10&#8209;07 | [Docs、Slides 和 Drawings 可分享给无 Google 账户用户](../../../articles/google/2013/15ff69d9c038f4610b71/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/10/share-docs-slides-and-drawings-with.html) |
 | 2013&#8209;10&#8209;01 | [Admin SDK Reports API 新增登录、存储与应用使用监控功能](../../../articles/google/2013/f52a2c2208372254c931/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/10/monitor-user-logins-storage-consumption.html) |
@@ -8794,7 +8836,7 @@
 | 2013&#8209;05&#8209;07 | [关闭 Gmail 邮件和联系人导入工具](../../../articles/google/2013/9ab2d1141379f414e052/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/05/email-and-contacts-import-tool-shutdown.html) |
 | 2013&#8209;05&#8209;07 | [Scheduled release：Google Drive 文档与幻灯片新聊天体验](../../../articles/google/2013/0736a38a2d16abbd0783/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/05/scheduled-release-new-chat-experience_7.html) |
 | 2013&#8209;05&#8209;02 | [Scheduled release：Google Drive 新聊天体验上线](../../../articles/google/2013/ce04b1f45aff3d508bf7/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/05/scheduled-release-new-chat-experience.html) |
-| 2013&#8209;05&#8209;02 | [Google Cloud Connect 正式关闭，用户需改用 Google Drive](../../../articles/google/2013/5d28b7216dc815498851/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/05/cloud-connect-shut-down.html) |
+| 2013&#8209;05&#8209;02 | [Google Cloud Connect 停止服务并建议改用 Drive](../../../articles/google/2013/5d28b7216dc815498851/README.md) | [↗](https://workspaceupdates.googleblog.com/2013/05/cloud-connect-shut-down.html) |
 
 </details>
 
@@ -8878,14 +8920,14 @@
 | 2012&#8209;12&#8209;19 | [12月19日计划发布轨道功能更新](../../../articles/google/2012/292325f768bcd1a50668/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update_19.html) |
 | 2012&#8209;12&#8209;14 | [Google Apps Groups Migration API 发布](../../../articles/google/2012/9aa02e80de0a9456bf37/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/google-apps-groups-migration-api.html) |
 | 2012&#8209;12&#8209;14 | [Gmail 新版撰写支持从 Drive 插入 10GB 文件](../../../articles/google/2012/7eb4c6267e4b97a457ee/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update_14.html) |
-| 2012&#8209;12&#8209;14 | [GAMME 3.0 迁移功能更新](../../../articles/google/2012/6a576e07bcf54bec0c04/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/google-apps-migration-for-microsoft.html) |
+| 2012&#8209;12&#8209;14 | [GAMME 3.0：从 Microsoft Exchange 迁移到 Google Apps 的新功能](../../../articles/google/2012/6a576e07bcf54bec0c04/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/google-apps-migration-for-microsoft.html) |
 | 2012&#8209;12&#8209;11 | [Fusion Tables 有限版本向 Google Apps for Business 开放](../../../articles/google/2012/d583b33e19d6dbcead49/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/fusion-tables-available-for-google-apps.html) |
 | 2012&#8209;12&#8209;10 | [Campus Tel Aviv 通过社区空间和训练营支持初创企业](../../../articles/google/2012/e4bc136b4aef1763bed4/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/supporting-israels-start-up-nation) |
 | 2012&#8209;12&#8209;07 | [Scheduled Release 渠道更新（2012年12月7日）：Gmail 直接插入 Drive 大文件](../../../articles/google/2012/a96833e8eead9567ce01/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update.html) |
 | 2012&#8209;12&#8209;07 | [Google Apps 管理员权限可限定到组织单元](../../../articles/google/2012/38ea20fb11913e68c035/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/restrict-admin-privileges-to.html) |
 | 2012&#8209;12&#8209;06 | [Google Apps 免费版停止新注册](../../../articles/google/2012/4ac69f89da0bcfa72b3d/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/changes-to-google-apps-packages.html) |
 | 2012&#8209;12&#8209;04 | [通过 Google Apps Device Policy 管理锁屏小工具](../../../articles/google/2012/b1c40c773ac47884293a/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/control-lock-screen-widgets-through.html) |
-| 2012&#8209;12&#8209;04 | [Google Play 私有频道：企业内部应用分发渠道](../../../articles/google/2012/203406c433b97afdc6d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/google-play-private-channel-your-own.html) |
+| 2012&#8209;12&#8209;04 | [Google Play Private Channel：组织内部 Android 应用分发渠道](../../../articles/google/2012/203406c433b97afdc6d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/12/google-play-private-channel-your-own.html) |
 
 </details>
 
@@ -8908,7 +8950,7 @@
 | :--- | :--- | :---: |
 | 2012&#8209;10&#8209;30 | [Gmail 新撰写界面：底部窗口可同时撰写多封邮件](../../../articles/google/2012/dda3d8e8d6d0c72787cb/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/new-compose-gmail-experience.html) |
 | 2012&#8209;10&#8209;25 | [定期发布轨道更新：Gmail 输入工具](../../../articles/google/2012/4a3ccfecb3c7e9a5273c/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/scheduled-release-track-features-update_25.html) |
-| 2012&#8209;10&#8209;18 | [Google Calendar 安卓应用登陆 Play Store](../../../articles/google/2012/d88a05c261c2aab5f027/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/bringing-google-calendar-to-play-store.html) |
+| 2012&#8209;10&#8209;18 | [Google 日历安卓版在 Google Play 上架](../../../articles/google/2012/d88a05c261c2aab5f027/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/bringing-google-calendar-to-play-store.html) |
 | 2012&#8209;10&#8209;17 | [从其他网络邮箱导入邮件和联系人](../../../articles/google/2012/e8c467ed305a4eeb1b1a/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/import-emails-and-contacts-from-other.html) |
 | 2012&#8209;10&#8209;17 | [定期发布轨道更新：Gmail 输入工具计划发布](../../../articles/google/2012/ad8ad120b28a411332ba/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/10/scheduled-release-track-features-update_17.html) |
 | 2012&#8209;10&#8209;17 | [走进 Google 数据中心](../../../articles/google/2012/7529f045de3c6e902926/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/googles-data-centers-inside-look) |
@@ -8947,14 +8989,14 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2012&#8209;08&#8209;29 | [Google Calendar 日程可添加 Hangouts](../../../articles/google/2012/e5bc50a7eaa1250fb934/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/hangouts-in-google-calendar-events.html) |
+| 2012&#8209;08&#8209;29 | [Google 日历活动支持添加 Hangouts](../../../articles/google/2012/e5bc50a7eaa1250fb934/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/hangouts-in-google-calendar-events.html) |
 | 2012&#8209;08&#8209;29 | [Google+ 企业功能预览与默认访问限制](../../../articles/google/2012/7ff9b6ca9e488250a142/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/bringing-google-to-work-preview-of.html) |
 | 2012&#8209;08&#8209;29 | [Scheduled Release 轨道功能更新（2012 年 8 月 28 日）：Gmail 视频聊天升级为 Hangouts](../../../articles/google/2012/0c35a45097deba84cc15/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update_29.html) |
 | 2012&#8209;08&#8209;24 | [管理员控制面板新增入站邮件默认路由设置](../../../articles/google/2012/9eb3f425e91869c74217/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/default-routing-settings-for-inbound.html) |
 | 2012&#8209;08&#8209;24 | [License Manager API：以编程方式管理 Google Drive 存储许可证](../../../articles/google/2012/7e5077e28d273c3df115/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/a-programmatic-way-to-managing-licenses.html) |
 | 2012&#8209;08&#8209;24 | [新增强制对特定域名收发邮件使用 TLS 的安全设置](../../../articles/google/2012/6982924827990714f027/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/new-setting-to-enforce-tls-for-inbound.html) |
 | 2012&#8209;08&#8209;24 | [三个 Gmail Labs 功能转为正式功能](../../../articles/google/2012/58f7884fe1ff8bb526d1/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/three-gmail-labs-graduation-into.html) |
-| 2012&#8209;08&#8209;22 | [Delivery Manager：新的邮件路由管理方式](../../../articles/google/2012/89632b97107784dc2197/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/delivery-manager-new-way-to-manage.html) |
+| 2012&#8209;08&#8209;22 | [Delivery Manager 统一管理邮件路由与基础过滤](../../../articles/google/2012/89632b97107784dc2197/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/delivery-manager-new-way-to-manage.html) |
 | 2012&#8209;08&#8209;22 | [Scheduled Release 轨道功能更新（2012/8/21）](../../../articles/google/2012/2c9f3cd842ac0445c1ab/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update_22.html) |
 | 2012&#8209;08&#8209;22 | [Google Apps Sync for Microsoft Outlook 简化 SSO 登录](../../../articles/google/2012/140dbe3749d2b294e4d2/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/simplified-sso-login-screen-in-google.html) |
 | 2012&#8209;08&#8209;14 | [Scheduled Release：日历和电子表格功能更新](../../../articles/google/2012/3ae2790e02a502f7e0bc/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update_14.html) |
@@ -8963,7 +9005,7 @@
 | 2012&#8209;08&#8209;08 | [Scheduled Release 轨道功能更新（2012 年 8 月 7 日）：日历自定义颜色](../../../articles/google/2012/c0cfbad5a1cf10ade7cf/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update_8.html) |
 | 2012&#8209;08&#8209;08 | [Google 电子表格新增命名与受保护范围及边框样式](../../../articles/google/2012/77d54fd17b60dbdc8155/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/named-protected-ranges-and-border.html) |
 | 2012&#8209;08&#8209;01 | [Google Calendar 支持自定义颜色选择器](../../../articles/google/2012/e7425846ab3365e9e3b0/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/custom-color-picker-in-google-calendar.html) |
-| 2012&#8209;08&#8209;01 | [Scheduled Release 轨道功能更新（2012/7/31）：文档离线创建](../../../articles/google/2012/6bf8ed44c3069cf459cf/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update.html) |
+| 2012&#8209;08&#8209;01 | [Scheduled Release 轨道更新：Documents 离线创建](../../../articles/google/2012/6bf8ed44c3069cf459cf/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/08/scheduled-release-track-features-update.html) |
 
 </details>
 
@@ -8975,7 +9017,7 @@
 | 2012&#8209;07&#8209;25 | [Google Apps 管理控制面板新增反馈提交方式](../../../articles/google/2012/a5cd28098e5cda2f27e5/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/new-way-to-submit-feedback-about.html) |
 | 2012&#8209;07&#8209;24 | [Scheduled Release：离线编辑文档与保留 Drive 版本](../../../articles/google/2012/fafe43731066a1c0b49e/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update_24.html) |
 | 2012&#8209;07&#8209;17 | [Scheduled Release：Groups 新界面与离线功能更新](../../../articles/google/2012/d0539f0f876a60458e04/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update_17.html) |
-| 2012&#8209;07&#8209;11 | [Scheduled Release 轨道功能更新（2012年7月11日）](../../../articles/google/2012/b44a8262e0235dabdc0d/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update_11.html) |
+| 2012&#8209;07&#8209;11 | [Google Apps 定期发布轨道功能更新（2012年7月11日）](../../../articles/google/2012/b44a8262e0235dabdc0d/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update_11.html) |
 | 2012&#8209;07&#8209;03 | [Google Apps Directory Sync 3.1.3 版本更新](../../../articles/google/2012/ff776e0bd914add6d5b9/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/google-apps-directory-sync-313-update.html) |
 | 2012&#8209;07&#8209;03 | [管理控制面板新增 Gmail 日志搜索功能](../../../articles/google/2012/c2ef022f7108b8dee459/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/search-gmail-logs-in-administrator.html) |
 | 2012&#8209;07&#8209;03 | [定时发布轨道功能更新：Gmail 自定义主题与 Groups 界面](../../../articles/google/2012/1f57637c755c8898df50/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update.html) |
@@ -8999,7 +9041,7 @@
 | 2012&#8209;06&#8209;25 | [iOS 版 Gmail 更新：通知中心与备用邮箱支持](../../../articles/google/2012/cb1a1e947e94cf214bcd/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/06/notification-center-and-alternate-email.html) |
 | 2012&#8209;06&#8209;25 | [Google I/O 直播预告：主题演讲、技术课程与远程参与](../../../articles/google/2012/1390074b64b4d408898f/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/tune-in-to-io-live-at-930-am-pdt-on) |
 | 2012&#8209;06&#8209;22 | [Project Re: Brief 纪录片：经典广告的数字化再创作](../../../articles/google/2012/959f259b2065282110cd/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ads/project-re-brief-documentary) |
-| 2012&#8209;06&#8209;20 | [管理员可强制启用两步验证](../../../articles/google/2012/f43dbaaa2d94e8084724/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html) |
+| 2012&#8209;06&#8209;20 | [管理员可强制用户启用两步验证](../../../articles/google/2012/f43dbaaa2d94e8084724/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html) |
 | 2012&#8209;06&#8209;19 | [Scheduled Release 轨道功能更新（2012年6月19日）](../../../articles/google/2012/95f4578980711ad9af9f/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/06/scheduled-release-track-features-update_19.html) |
 | 2012&#8209;06&#8209;19 | [Safe Browsing 五年回顾：恶意网站检测与安全警告](../../../articles/google/2012/5aa19f8881b41dcc8e84/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/safe-browsingprotecting-web-users-for) |
 | 2012&#8209;06&#8209;19 | [Gmail 自定义主题](../../../articles/google/2012/4de67f170f3cdf4e6540/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/06/custom-themes-in-gmail.html) |
@@ -9022,7 +9064,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2012&#8209;05&#8209;30 | [新产品：Google Apps Password Sync for Active Directory](../../../articles/google/2012/d1579c3829f2a5701877/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/05/new-product-google-apps-password-sync.html) |
-| 2012&#8209;05&#8209;30 | [Gmail 新增威尔士语和拉丁美洲西班牙语](../../../articles/google/2012/42d6202d8af1653b7b1c/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/05/gmail-is-now-available-in-welsh-and.html) |
+| 2012&#8209;05&#8209;30 | [Gmail 新增威尔士语与拉丁美洲西班牙语界面语言支持](../../../articles/google/2012/42d6202d8af1653b7b1c/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/05/gmail-is-now-available-in-welsh-and.html) |
 | 2012&#8209;05&#8209;30 | [Scheduled Release：Docs、Gmail 和 Contacts 功能更新](../../../articles/google/2012/263bbcd793125a27136c/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/05/scheduled-release-track-features-update_30.html) |
 | 2012&#8209;05&#8209;25 | [Google 披露违规广告治理与人工抽样评估方法](../../../articles/google/2012/8f07f9d11f08d21fd52d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ads/fight-against-scam-adsby-numbers) |
 | 2012&#8209;05&#8209;24 | [搜索版权移除透明度：公开请求来源、规模与处理结果](../../../articles/google/2012/87805cffcd7947bc7c1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/transparency-for-copyright-removals-in) |
@@ -9051,7 +9093,7 @@
 | 2012&#8209;04&#8209;30 | [新版 Google Apps 控制面板仪表板界面](../../../articles/google/2012/4cecb445778d360773c2/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/new-google-apps-control-panel-dashboard.html) |
 | 2012&#8209;04&#8209;26 | [联系人委派功能](../../../articles/google/2012/b04db737212e85101f98/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/new-feature-contacts-delegation.html) |
 | 2012&#8209;04&#8209;26 | [Google Apps Connector for BlackBerry Enterprise Server 4.5 版本发布](../../../articles/google/2012/2040ead585798b81bd11/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/new-version-of-google-apps-connector.html) |
-| 2012&#8209;04&#8209;24 | [Scheduled Release 轨道功能更新（2012年4月24日）](../../../articles/google/2012/73e4afbe5ac57a487bc3/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/scheduled-release-track-features-update_24.html) |
+| 2012&#8209;04&#8209;24 | [Google Apps Scheduled Release 轨道功能更新（2012年4月24日）](../../../articles/google/2012/73e4afbe5ac57a487bc3/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/scheduled-release-track-features-update_24.html) |
 | 2012&#8209;04&#8209;24 | [新产品：Google Drive](../../../articles/google/2012/24983d4e81b76dc6edfa/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/new-product-google-drive.html) |
 | 2012&#8209;04&#8209;24 | [管理员管理的 Google Drive 存储空间](../../../articles/google/2012/0dfbce094aea549dd962/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/administrator-managed-google-drive.html) |
 | 2012&#8209;04&#8209;23 | [Gmail 新功能：一键分享 YouTube 视频与图片、People Widget、添加 Google+ 联系人](../../../articles/google/2012/aca0f051fe748b64c345/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/04/new-gmail-features-youtube-video-image.html) |
@@ -9073,15 +9115,15 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2012&#8209;03&#8209;30 | [审计 Marketplace 应用登录记录](../../../articles/google/2012/3f1f3f45de0a949a6231/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/audit-your-marketplace-app-logins.html) |
+| 2012&#8209;03&#8209;30 | [审计 Marketplace 应用的成功登录记录](../../../articles/google/2012/3f1f3f45de0a949a6231/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/audit-your-marketplace-app-logins.html) |
 | 2012&#8209;03&#8209;28 | [新电子取证产品 Google Apps Vault 发布](../../../articles/google/2012/2e61e9dcba6b0758e5d1/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/new-e-discovery-product-google-apps.html) |
 | 2012&#8209;03&#8209;26 | [Google Apps Directory Sync 3.0.6 更新](../../../articles/google/2012/6cb8e2777e2561a32588/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/google-apps-directory-sync-306-update.html) |
 | 2012&#8209;03&#8209;22 | [停止支持不支持认证 Cookie 的移动浏览器](../../../articles/google/2012/a4fcf7dbb0ae8d339892/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/discontinuing-support-for-mobile.html) |
 | 2012&#8209;03&#8209;22 | [Google Docs 和 Presentations 拼写检查更新](../../../articles/google/2012/5f1f14a286307c7114a4/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/update-to-google-docs-and-presentations.html) |
-| 2012&#8209;03&#8209;20 | [Gmail 新界面自 3 月 27 日起面向所有用户推出](../../../articles/google/2012/f2312db6128839e49c4f/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/gmail-new-look-will-be-released-to-all.html) |
+| 2012&#8209;03&#8209;20 | [Gmail New Look 开始向全部用户强制迁移](../../../articles/google/2012/f2312db6128839e49c4f/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/gmail-new-look-will-be-released-to-all.html) |
 | 2012&#8209;03&#8209;20 | [Scheduled Release 渠道功能更新（2012年3月20日）](../../../articles/google/2012/31b70dd2011a74f71a4d/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update_20.html) |
 | 2012&#8209;03&#8209;20 | [Gmail 垃圾邮件文件夹显示标记原因](../../../articles/google/2012/23676d6938c4af02cc39/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/learn-why-message-was-flagged-as-spam.html) |
-| 2012&#8209;03&#8209;15 | [Gmail 发送前可加星标和标签](../../../articles/google/2012/851b38fd1dfe8f3001f1/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html) |
+| 2012&#8209;03&#8209;15 | [Gmail支持发送前为邮件加星和添加标签](../../../articles/google/2012/851b38fd1dfe8f3001f1/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html) |
 | 2012&#8209;03&#8209;13 | [Scheduled 发布轨道功能更新（2012 年 3 月 13 日）](../../../articles/google/2012/47053e783c173a1eb89f/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update_13.html) |
 | 2012&#8209;03&#8209;06 | [Google Docs 新功能：评论菜单、PDF 搜索增强与环形图](../../../articles/google/2012/5ba39c67531321892ac9/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/new-features-in-google-docs.html) |
 | 2012&#8209;03&#8209;06 | [Scheduled Release 轨道功能更新（2012年3月6日）](../../../articles/google/2012/121f614bf944a520dc81/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update.html) |
@@ -9100,9 +9142,9 @@
 | 2012&#8209;02&#8209;27 | [Google Contacts 集成个人资料与 Google+ 圈子](../../../articles/google/2012/0c1e572f6293f7232dd8/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/google-contacts-integration-with.html) |
 | 2012&#8209;02&#8209;23 | [Google Docs for Android 更新：随时随地协作编辑](../../../articles/google/2012/f2a8fea731c4b1306457/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/collaborate-and-edit-anywhere-with.html) |
 | 2012&#8209;02&#8209;23 | [新版 Google Presentations 编辑器成为默认并加入讨论功能](../../../articles/google/2012/7ab828504a9c6fcb4624/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/new-presentations-editor-is-now-default.html) |
-| 2012&#8209;02&#8209;21 | [Scheduled Release 新增 Sites 图片和附件上传界面](../../../articles/google/2012/a8d45f9d0dab11de858e/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_21.html) |
-| 2012&#8209;02&#8209;15 | [Scheduled Release 轨道功能更新（2012年2月15日）](../../../articles/google/2012/d387b14ccd6771f392b5/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_15.html) |
-| 2012&#8209;02&#8209;07 | [Scheduled Release 轨道功能更新（2012年2月7日）](../../../articles/google/2012/e5da722e0237f6a6aa03/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update.html) |
+| 2012&#8209;02&#8209;21 | [2012年2月21日 Google Apps Scheduled Release 轨道功能更新](../../../articles/google/2012/a8d45f9d0dab11de858e/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_21.html) |
+| 2012&#8209;02&#8209;15 | [2012年2月15日Scheduled Release功能更新](../../../articles/google/2012/d387b14ccd6771f392b5/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_15.html) |
+| 2012&#8209;02&#8209;07 | [Calendar新界面转正与Docs自定义样式发布](../../../articles/google/2012/e5da722e0237f6a6aa03/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update.html) |
 | 2012&#8209;02&#8209;07 | [Google 电子表格新增迷你图等图表及 Google+ 表单分享](../../../articles/google/2012/70ad7be1d2ea18b1f551/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/sparklines-and-more-charts-in.html) |
 | 2012&#8209;02&#8209;07 | [Google 博客：New look for Google Calendar now the default for all Google Apps domains](../../../articles/google/2012/5d29d1ffdba186a2aa30/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/new-look-for-google-calendar-now.html) |
 | 2012&#8209;02&#8209;01 | [Google Docs Android 应用支持离线访问并改善平板阅读](../../../articles/google/2012/8f8ed6202e7c940fe6ba/README.md) | [↗](https://workspaceupdates.googleblog.com/2012/02/updates-to-google-docs-app-for-android.html) |
@@ -9163,7 +9205,7 @@
 | 2011&#8209;11&#8209;17 | [Google 博客：New version of Google Apps Sync for Microsoft Outlook® now available](../../../articles/google/2011/7e3e1553faf4bcc667de/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-sync-for.html) |
 | 2011&#8209;11&#8209;17 | [Gmail iOS 应用支持 iOS 4 及以上版本](../../../articles/google/2011/0844e04393d52846c3d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/gmail-app-for-ios-4-now-available.html) |
 | 2011&#8209;11&#8209;17 | [管理员可立即切换 Gmail 新界面](../../../articles/google/2011/024f502e10f4e2e26f06/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/why-wait-move-your-entire-domain-to.html) |
-| 2011&#8209;11&#8209;15 | [Google Apps Script 新增客户端处理器和验证器](../../../articles/google/2011/8ce40f3d25530869f8a6/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/google-apps-script-client-handlers-and.html) |
+| 2011&#8209;11&#8209;15 | [Google Apps Script新增Client Handlers与Validators](../../../articles/google/2011/8ce40f3d25530869f8a6/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/google-apps-script-client-handlers-and.html) |
 | 2011&#8209;11&#8209;15 | [Google Apps Directory Sync 工具新版本发布](../../../articles/google/2011/871f074383a7b0be97c3/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-directory.html) |
 | 2011&#8209;11&#8209;15 | [Scheduled Release 轨道功能更新（2011-11-15）：Gmail 管理链接迁移、Calendar 新界面与 Suggested times](../../../articles/google/2011/7cb8430d1cf23da1119b/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update_15.html) |
 | 2011&#8209;11&#8209;14 | [Google Apps Migration for Lotus Notes 工具 3.1.4 版发布](../../../articles/google/2011/e158267b770c7591961d/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-migration_14.html) |
@@ -9175,7 +9217,7 @@
 | 2011&#8209;11&#8209;08 | [Scheduled Release 功能更新：Gmail 授权与日历界面](../../../articles/google/2011/ca5c1468bcfaea4411e2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update_08.html) |
 | 2011&#8209;11&#8209;08 | [Google 博客：Deprecation of Gmail App for BlackBerry](../../../articles/google/2011/8bfddf65911d2848f6fb/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/deprecation-of-gmail-app-for-blackberry.html) |
 | 2011&#8209;11&#8209;08 | [管理员可控制 Google Sites 创建和可见性](../../../articles/google/2011/3b5387135b5e0e7864d2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/more-control-for-administrators-over.html) |
-| 2011&#8209;11&#8209;03 | [Rapid release 域：Google Docs 和 Sites 新界面成为永久默认（2011年官方更新）](../../../articles/google/2011/f4dfdc48ff99ee425511/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/new-look-now-permanent-in-google-docs.html) |
+| 2011&#8209;11&#8209;03 | [Google 官方公告：新版界面在快速发布域名的 Docs 和 Sites 中成为永久默认](../../../articles/google/2011/f4dfdc48ff99ee425511/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/new-look-now-permanent-in-google-docs.html) |
 | 2011&#8209;11&#8209;03 | [Scheduled release 域：新界面成为 Google Docs 和 Sites 默认界面（2011年官方更新）](../../../articles/google/2011/f0ff3fb58ddd44f14995/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/scheduled-release-domains-new-look-is.html) |
 | 2011&#8209;11&#8209;03 | [Google Calendar 推出 Suggested times 功能，辅助安排会议时间](../../../articles/google/2011/559a7f7b04db946f99cd/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/having-trouble-scheduling-that-event.html) |
 | 2011&#8209;11&#8209;01 | [Scheduled Release 功能更新：日历、演示文稿与 Sites 图表](../../../articles/google/2011/c1b5e06788a2a49db5d2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update.html) |
@@ -9208,11 +9250,11 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2011&#8209;09&#8209;28 | [Google Apps Script 新增三个 API](../../../articles/google/2011/c80fc018971baef52e58/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/three-new-apis-for-google-apps-script.html) |
+| 2011&#8209;09&#8209;28 | [Google Apps Script 当时新增三个 API](../../../articles/google/2011/c80fc018971baef52e58/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/three-new-apis-for-google-apps-script.html) |
 | 2011&#8209;09&#8209;28 | [Google Sites 支持嵌入电子表格图表](../../../articles/google/2011/69813f9557c14f003c56/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/visualize-your-data-with-charts-in.html) |
 | 2011&#8209;09&#8209;27 | [Scheduled Release 9 月 27 日功能更新](../../../articles/google/2011/260611d0b490ef802754/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/scheduled-release-track-features-update_27.html) |
 | 2011&#8209;09&#8209;23 | [Gmail for mobile 支持多账户登录、移动签名和外出自动回复](../../../articles/google/2011/e8ca0606c317cc0cec6a/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/multiple-sign-in-preferences-and-auto.html) |
-| 2011&#8209;09&#8209;23 | [Gmail 和移动版 Gmail 新增波斯语](../../../articles/google/2011/dd10eb61113aad5658f2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/going-global-gmail-and-gmail-for-mobile.html) |
+| 2011&#8209;09&#8209;23 | [Gmail 与移动版 Gmail 新增波斯语支持](../../../articles/google/2011/dd10eb61113aad5658f2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/going-global-gmail-and-gmail-for-mobile.html) |
 | 2011&#8209;09&#8209;23 | [Google Spreadsheets 增加纵向合并、选择性粘贴和透视表导入导出](../../../articles/google/2011/61f83d85db48a3f01c96/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/vertical-merge-more-paste-options-and.html) |
 | 2011&#8209;09&#8209;20 | [Scheduled Release 联系人管理器更新](../../../articles/google/2011/2963914d7c2997a54e28/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/scheduled-release-track-features-update_20.html) |
 | 2011&#8209;09&#8209;19 | [Google Apps Profiles API 支持隐藏域用户联系信息](../../../articles/google/2011/020d8e7d388d81c65600/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/09/hide-users-from-domains-contact-list.html) |
@@ -9235,13 +9277,13 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2011&#8209;08&#8209;30 | [Scheduled Release 轨道新增 Google Sites 页面级权限](../../../articles/google/2011/3ecb1f9c47ab3e9115bc/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_30.html) |
-| 2011&#8209;08&#8209;26 | [Google Apps Connector for BlackBerry Enterprise Server 4.0 版发布](../../../articles/google/2011/88df0be7b3c845008839/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-connector.html) |
-| 2011&#8209;08&#8209;25 | [Android 版 Google Docs 应用新增 Web Clipboard 并扩展至 46 种语言](../../../articles/google/2011/404e0fb3c901af55beff/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/google-docs-app-for-android-now-with.html) |
+| 2011&#8209;08&#8209;26 | [Google Apps Connector for BlackBerry Enterprise Server 4.0 更新](../../../articles/google/2011/88df0be7b3c845008839/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-connector.html) |
+| 2011&#8209;08&#8209;25 | [Android 版 Google Docs 应用加入 Web Clipboard 并支持 46 种语言](../../../articles/google/2011/404e0fb3c901af55beff/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/google-docs-app-for-android-now-with.html) |
 | 2011&#8209;08&#8209;23 | [Scheduled Release 轨道功能更新（2011年8月23日）](../../../articles/google/2011/79671e67b5541ab7e423/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_23.html) |
 | 2011&#8209;08&#8209;19 | [Google Sites 新增页面级共享权限](../../../articles/google/2011/ccba51baa8e27ca8d852/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/want-to-give-access-to-site-but-not-to.html) |
 | 2011&#8209;08&#8209;19 | [免费版 Google Apps 开放更多管理员功能](../../../articles/google/2011/66372c3dbea36da2cfaa/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/more-power-to-google-apps.html) |
 | 2011&#8209;08&#8209;16 | [Scheduled Release 轨道功能更新（2011年8月16日）](../../../articles/google/2011/d7036fa4c57089c5a929/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_16.html) |
-| 2011&#8209;08&#8209;12 | [Google Apps Directory Sync 工具发布新版本](../../../articles/google/2011/7b237ff6c3d81f4e7e4e/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html) |
+| 2011&#8209;08&#8209;12 | [Google Apps Directory Sync 工具新版发布](../../../articles/google/2011/7b237ff6c3d81f4e7e4e/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html) |
 | 2011&#8209;08&#8209;10 | [Google Spreadsheets 新增函数帮助提示与自动建议](../../../articles/google/2011/9995a70d3ff4eab7c15f/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/google-spreadsheets-now-easier-to.html) |
 | 2011&#8209;08&#8209;09 | [Scheduled Release Gmail 功能更新](../../../articles/google/2011/ebaa302dc0fc28789c54/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_09.html) |
 | 2011&#8209;08&#8209;09 | [Google Documents List 新界面与键盘快捷键预览](../../../articles/google/2011/dc2c6f7cc793930e6c4a/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/08/google-documents-list-try-out-new-look.html) |
@@ -9268,9 +9310,9 @@
 | 2011&#8209;07&#8209;15 | [Google Apps Directory Sync 更新](../../../articles/google/2011/e76809e9454abdb27c53/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/google-apps-directory-sync-update.html) |
 | 2011&#8209;07&#8209;14 | [Gmail 可直接预览 ZIP 和 RAR 压缩包](../../../articles/google/2011/646d720d712bf2d8c3d0/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/preview-zip-and-rar-files-from-your.html) |
 | 2011&#8209;07&#8209;13 | [Google Apps 支持在辅助域创建群组](../../../articles/google/2011/82546c40c6a12590ce31/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/create-groups-on-secondary-domains.html) |
-| 2011&#8209;07&#8209;13 | [Scheduled Release 轨道功能预告（2011 年 7 月 13 日）](../../../articles/google/2011/4078006a85b19d7a5e9f/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update.html) |
+| 2011&#8209;07&#8209;13 | [2011年7月 Scheduled Release 功能发布计划](../../../articles/google/2011/4078006a85b19d7a5e9f/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update.html) |
 | 2011&#8209;07&#8209;08 | [Gmail 收件箱新增多种收件箱样式选项](../../../articles/google/2011/5c3fab03c470d0ab63d1/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/more-options-for-your-inbox.html) |
-| 2011&#8209;07&#8209;07 | [Google Apps Migration for Lotus Notes 更新至 R3.1.2](../../../articles/google/2011/5c432bcc4d4dfc9fa3c2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/new-version-of-google-apps-migration.html) |
+| 2011&#8209;07&#8209;07 | [Google Apps Migration for Lotus Notes R3.1.2 版本发布](../../../articles/google/2011/5c432bcc4d4dfc9fa3c2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/new-version-of-google-apps-migration.html) |
 | 2011&#8209;07&#8209;01 | [Gmail 与 Google Calendar 开放新界面预览](../../../articles/google/2011/a7c5e8067df8fd42bbce/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/07/new-interface-available-for-gmail-and.html) |
 
 </details>
@@ -9284,20 +9326,20 @@
 | 2011&#8209;06&#8209;29 | [Google Apps Sync for Microsoft Outlook 新版本发布](../../../articles/google/2011/b83b12341d6840446323/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/new-version-of-google-apps-sync-for.html) |
 | 2011&#8209;06&#8209;29 | [Gmail 推出两项防钓鱼安全增强功能](../../../articles/google/2011/ad5da8df801b657608bf/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/protect-your-account-with-new-security.html) |
 | 2011&#8209;06&#8209;28 | [Google Chat 暂时移除 AIM 功能](../../../articles/google/2011/79db0007e894b0560e63/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/temporary-removal-of-aim-functionality.html) |
-| 2011&#8209;06&#8209;28 | [Scheduled Release 电子表格与 Google Sites 更新](../../../articles/google/2011/6e9a68837f66a553bcd8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_28.html) |
+| 2011&#8209;06&#8209;28 | [Google Apps 计划发布轨道功能更新（2011年6月28日）](../../../articles/google/2011/6e9a68837f66a553bcd8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_28.html) |
 | 2011&#8209;06&#8209;28 | [Google Apps 停止支持 BlackBerry Enterprise Server 4.1.6 和 4.1.7](../../../articles/google/2011/4f96c25c93984b650b75/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/deprecating-support-for-blackberry.html) |
 | 2011&#8209;06&#8209;24 | [Google Apps for Education 邮箱容量从 7GB 提升至 25GB](../../../articles/google/2011/8f18de682451def7fc6c/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/google-apps-for-education-mailbox-sizes.html) |
-| 2011&#8209;06&#8209;22 | [在 Google Sites 中嵌入 Google Docs 视频](../../../articles/google/2011/ddbeb5121508260fc348/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/embed-your-google-docs-videos.html) |
+| 2011&#8209;06&#8209;22 | [Google Docs 视频可嵌入 Google Sites（2011年更新公告）](../../../articles/google/2011/ddbeb5121508260fc348/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/embed-your-google-docs-videos.html) |
 | 2011&#8209;06&#8209;22 | [通过 Google Cloud Connect 在 Microsoft Office 中直接打开 Google Docs 中的 Office 文件](../../../articles/google/2011/83c3b82df5e622326017/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/easily-open-your-google-docs-hosted.html) |
 | 2011&#8209;06&#8209;21 | [Scheduled Release 轨道功能更新](../../../articles/google/2011/886420271bd00d51f266/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_21.html) |
 | 2011&#8209;06&#8209;17 | [Google Sync 支持 iOS 设备搜索全部 Gmail 邮件](../../../articles/google/2011/b22a3dab511c7d9c53b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/search-all-your-email-on-ios-devices.html) |
 | 2011&#8209;06&#8209;16 | [更方便地重命名用户](../../../articles/google/2011/37898de0724be65cbd46/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/now-easier-to-rename-user.html) |
 | 2011&#8209;06&#8209;14 | [Scheduled Release 轨道功能更新（2011年6月14日）](../../../articles/google/2011/320c5f4656d2f80ab8dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_14.html) |
-| 2011&#8209;06&#8209;13 | [在 Gmail 中复制粘贴图片](../../../articles/google/2011/2019b85f600472c44dc8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/copy-and-paste-images-with-gmail.html) |
+| 2011&#8209;06&#8209;13 | [Gmail 支持从剪贴板直接粘贴图片](../../../articles/google/2011/2019b85f600472c44dc8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/copy-and-paste-images-with-gmail.html) |
 | 2011&#8209;06&#8209;10 | [管理员可在用户之间转移 Google Documents](../../../articles/google/2011/a1cb6182147f5866d2f0/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/admins-can-now-transfer-google.html) |
 | 2011&#8209;06&#8209;08 | [Google Docs 讨论功能改进](../../../articles/google/2011/c1638c21377b63e5ca74/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/improvements-to-discussions-in-google.html) |
 | 2011&#8209;06&#8209;08 | [更方便地恢复已删除的 Google Sites 网站](../../../articles/google/2011/57a340e8d4a80f271758/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/now-easier-to-recover-deleted-site-in.html) |
-| 2011&#8209;06&#8209;07 | [Scheduled Release 轨道功能更新（2011年6月7日）：Google Sites 多项改进](../../../articles/google/2011/c17446a539ea1b0d3b4b/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_07.html) |
+| 2011&#8209;06&#8209;07 | [2011年6月7日计划发布轨道功能更新](../../../articles/google/2011/c17446a539ea1b0d3b4b/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_07.html) |
 | 2011&#8209;06&#8209;07 | [用 Google Calendar appointment slots 管理可预约时间](../../../articles/google/2011/92c7da9228425caccfb2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/manage-your-availability-with.html) |
 | 2011&#8209;06&#8209;06 | [Google Apps Migration for Lotus Notes 工具更新](../../../articles/google/2011/b3e5a7c4259dbdc676d2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/updated-version-of-google-apps.html) |
 | 2011&#8209;06&#8209;02 | [Google Apps 管理员审计 API 发布](../../../articles/google/2011/dd409ba3bb99ddffe032/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/06/admin-audit-api-now-available-for.html) |
@@ -9313,8 +9355,8 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2011&#8209;05&#8209;26 | [Gmail 新增 People widget 社交侧栏](../../../articles/google/2011/12648d4efe9bdc850407/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/people-widget-in-gmail.html) |
-| 2011&#8209;05&#8209;25 | [Scheduled Release 轨道功能更新（2011年5月25日）：日历彩色事件等](../../../articles/google/2011/4b4a1f289bde0e54b1d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/scheduled-release-track-features-update_25.html) |
-| 2011&#8209;05&#8209;19 | [Google Apps Directory Sync 工具更新](../../../articles/google/2011/70533cfa55cb5d1104d4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps_19.html) |
+| 2011&#8209;05&#8209;25 | [2011年5月25日计划发布轨道功能更新](../../../articles/google/2011/4b4a1f289bde0e54b1d3/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/scheduled-release-track-features-update_25.html) |
+| 2011&#8209;05&#8209;19 | [Google Apps Directory Sync 工具更新版发布](../../../articles/google/2011/70533cfa55cb5d1104d4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps_19.html) |
 | 2011&#8209;05&#8209;18 | [Google Tasks API 发布](../../../articles/google/2011/fe086852af5a0bb5dd9c/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/google-tasks-api-now-available.html) |
 | 2011&#8209;05&#8209;18 | [Google Spreadsheets 新增数据透视表](../../../articles/google/2011/6667b710837a0a786639/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/pivot-tables-for-google-spreadsheets.html) |
 | 2011&#8209;05&#8209;17 | [Scheduled Release 轨道功能更新（2011年5月17日）：文档编辑器升级与彩色事件](../../../articles/google/2011/e3f947dca49b81cfe6e5/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/05/scheduled-release-track-features-update_17.html) |
@@ -9335,28 +9377,28 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2011&#8209;04&#8209;29 | [Google Spreadsheets 支持上传图片](../../../articles/google/2011/9204f83dde761767ac72/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/image-upload-now-available-in-google.html) |
+| 2011&#8209;04&#8209;29 | [Google Spreadsheets 新增图片上传功能](../../../articles/google/2011/9204f83dde761767ac72/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/image-upload-now-available-in-google.html) |
 | 2011&#8209;04&#8209;29 | [Google Docs 上传功能改进：文件夹上传与拖放](../../../articles/google/2011/4f856487492f9432d4ff/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/upload-entire-folders-and-more-in.html) |
 | 2011&#8209;04&#8209;28 | [Google Apps Sync 支持同步 Outlook Notes](../../../articles/google/2011/445794c4ccf85a54855a/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/sync-outlook-notes-with-new-update-of.html) |
-| 2011&#8209;04&#8209;27 | [Google Sites 新增 Web Fonts 字体定制](../../../articles/google/2011/72b4e12f35f724b4f8b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/get-more-creative-with-web-fonts-in.html) |
+| 2011&#8209;04&#8209;27 | [Google Sites 增加百余种字体与样式控制](../../../articles/google/2011/72b4e12f35f724b4f8b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/get-more-creative-with-web-fonts-in.html) |
 | 2011&#8209;04&#8209;27 | [Google Docs 推出 Android 原生应用](../../../articles/google/2011/3e2050c2e6510574dfcc/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/google-docs-app-for-android.html) |
 | 2011&#8209;04&#8209;26 | [Google Spreadsheets 菜单选项调整](../../../articles/google/2011/d3314ebd12f56a77a184/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/some-small-changes-to-menu-options-in.html) |
 | 2011&#8209;04&#8209;26 | [控制面板支持隐藏全局地址簿昵称](../../../articles/google/2011/a6290f44d6b917ea8a86/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/ability-to-hide-nicknames-from-global.html) |
 | 2011&#8209;04&#8209;26 | [Scheduled Release 轨道功能更新](../../../articles/google/2011/0e29e2161d2d24b8aa56/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/scheduled-release-track-features-update_26.html) |
-| 2011&#8209;04&#8209;22 | [Gmail 标签名称长度提升](../../../articles/google/2011/b7441a4969808db0fbc4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html) |
+| 2011&#8209;04&#8209;22 | [Gmail 标签名称上限提升至 225 个字符](../../../articles/google/2011/b7441a4969808db0fbc4/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html) |
 | 2011&#8209;04&#8209;22 | [Google Calendar Connector for Lotus Notes 新版本 R1.2.3 发布](../../../articles/google/2011/0d3208b9c0c97f36911f/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-calendar.html) |
 | 2011&#8209;04&#8209;21 | [管理员新增 Calendar Labs 域级开关](../../../articles/google/2011/f01c3b90af31fe8ffbbb/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for_21.html) |
 | 2011&#8209;04&#8209;19 | [Scheduled Release 轨道功能更新](../../../articles/google/2011/cc9410c60d13e441dd6c/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/scheduled-release-track-features-update_19.html) |
-| 2011&#8209;04&#8209;19 | [移动版 Gmail 增加撤销操作](../../../articles/google/2011/7cc86abbf71b45f37eac/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/undo-in-mobile-gmail.html) |
+| 2011&#8209;04&#8209;19 | [Gmail 移动网页版新增操作撤销功能](../../../articles/google/2011/7cc86abbf71b45f37eac/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/undo-in-mobile-gmail.html) |
 | 2011&#8209;04&#8209;14 | [Gmail 主题支持自定义背景图片](../../../articles/google/2011/df90fdd9091416882619/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/customize-your-own-inbox-background.html) |
 | 2011&#8209;04&#8209;14 | [Google Apps 管理员可按组织配置 Chat 设置](../../../articles/google/2011/dc4eccbe58db4f449e3e/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/ability-to-configure-chat-settings-at.html) |
 | 2011&#8209;04&#8209;14 | [Email Settings API 新增邮件过滤器功能](../../../articles/google/2011/ba66ec1706fa0b565ebb/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/email-settings-api-new-filters-added.html) |
 | 2011&#8209;04&#8209;14 | [Gmail 收件人建议脱离 Labs](../../../articles/google/2011/5f0f36ab773bac4220ac/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/recipient-suggestions-graduating-from.html) |
-| 2011&#8209;04&#8209;14 | [管理员控制 Google Cloud Connect 安装权限](../../../articles/google/2011/54dba6f2f7fe17a323be/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html) |
+| 2011&#8209;04&#8209;14 | [管理员可控制 Google Cloud Connect 插件安装](../../../articles/google/2011/54dba6f2f7fe17a323be/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html) |
 | 2011&#8209;04&#8209;14 | [管理员控制面板设置区新界面推出](../../../articles/google/2011/3baa1e9a7049fe39c2e7/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-interface-for-settings-in.html) |
 | 2011&#8209;04&#8209;13 | [Google Apps Migration for Microsoft Exchange 新版本](../../../articles/google/2011/b75950fe81aec916941a/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/gamme-22.html) |
 | 2011&#8209;04&#8209;13 | [IMAP 邮件迁移工具将于 4 月 30 日起停用](../../../articles/google/2011/80879fb063dd4b75dd56/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/imap-mail-migration-tool-deprecation.html) |
-| 2011&#8209;04&#8209;13 | [管理员可重命名用户邮箱地址](../../../articles/google/2011/4f99793e10b2b636ef94/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/need-to-change-username-ability-to.html) |
+| 2011&#8209;04&#8209;13 | [Google Apps 管理控制面板新增重命名用户邮箱地址功能](../../../articles/google/2011/4f99793e10b2b636ef94/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/need-to-change-username-ability-to.html) |
 | 2011&#8209;04&#8209;12 | [Google Sites 删除站点后可恢复](../../../articles/google/2011/bb898dedeac1d5ff1dfa/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/accidentally-delete-site-owners-can-now.html) |
 | 2011&#8209;04&#8209;12 | [Google Apps Migration for Lotus Notes 3.1 版发布](../../../articles/google/2011/4d4e4b905541abb4df42/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-apps-migration.html) |
 | 2011&#8209;04&#8209;12 | [Google Docs 支持分页显示](../../../articles/google/2011/30dd77c7965fdc4c4606/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/pagination-in-google-docs.html) |
@@ -9369,11 +9411,11 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2011&#8209;04&#8209;12 | [Scheduled Release 轨道更新：Gmail、Calendar 与 Sites 功能](../../../articles/google/2011/277380f221c2a9349884/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/scheduled-release-track-features-update_12.html) |
-| 2011&#8209;04&#8209;11 | [Spreadsheets 打印选项与移动打印](../../../articles/google/2011/3fff3d8b4dbd7f49af18/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/improved-printing-options-in.html) |
+| 2011&#8209;04&#8209;11 | [Google Spreadsheets 打印选项改进与移动设备云打印](../../../articles/google/2011/3fff3d8b4dbd7f49af18/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/improved-printing-options-in.html) |
 | 2011&#8209;04&#8209;08 | [管理员可控制 Gmail 主题开关](../../../articles/google/2011/6ee8f60e672762f2a433/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/administrator-control-for-gmail-themes.html) |
 | 2011&#8209;04&#8209;07 | [通过非加密连接发送 Custom From 邮件](../../../articles/google/2011/da44c3e6708d539882ce/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/send-custom-from-messages-via-unsecured.html) |
-| 2011&#8209;04&#8209;07 | [Gmail 新增自动添加联系人偏好设置](../../../articles/google/2011/da0719843c7ca646d933/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/gmail-contacts-auto-add-preference.html) |
-| 2011&#8209;04&#8209;07 | [Google Apps Directory Sync 2.0.1 版发布](../../../articles/google/2011/886f14c2fa1e86f41845/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-apps-directory.html) |
+| 2011&#8209;04&#8209;07 | [Gmail 联系人自动添加偏好设置](../../../articles/google/2011/da0719843c7ca646d933/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/gmail-contacts-auto-add-preference.html) |
+| 2011&#8209;04&#8209;07 | [Google Apps Directory Sync 2.0.1 发布](../../../articles/google/2011/886f14c2fa1e86f41845/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-apps-directory.html) |
 | 2011&#8209;04&#8209;07 | [Android 安全与联系人查询功能](../../../articles/google/2011/80d12e64233d14e61a02/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-security-and-connectivity-features.html) |
 | 2011&#8209;04&#8209;07 | [Gmail 推出新版联系人界面](../../../articles/google/2011/52fde6faccce2886d84b/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/new-contacts-interface-in-gmail.html) |
 | 2011&#8209;04&#8209;05 | [Scheduled 发布轨道功能更新（2011年4月5日）](../../../articles/google/2011/ca035dfef170972d0617/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/04/scheduled-release-track-features-update.html) |
@@ -9385,7 +9427,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2011&#8209;03&#8209;31 | [Google Cloud Connect 新增 38 种语言与工具栏最小化](../../../articles/google/2011/2215e79d167ade12fd40/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/38-more-languages-and-minimize-toolbar.html) |
+| 2011&#8209;03&#8209;31 | [Google Cloud Connect for Microsoft Office 新增38种语言界面与工具栏最小化功能](../../../articles/google/2011/2215e79d167ade12fd40/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/38-more-languages-and-minimize-toolbar.html) |
 | 2011&#8209;03&#8209;30 | [2011 年 3 月 30 日 Scheduled Release 功能更新](../../../articles/google/2011/6c250e24ac27cb1c438e/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update_30.html) |
 | 2011&#8209;03&#8209;29 | [Gmail for iPhone 新增连接状态栏](../../../articles/google/2011/3e22ec17f33c29b9ffdc/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/connection-bar-in-gmail-for-iphone.html) |
 | 2011&#8209;03&#8209;28 | [Email Settings API 支持 Gmail 邮箱委派](../../../articles/google/2011/ef4532b4fb3884f5f206/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/email-settings-api-now-includes-email.html) |
@@ -9396,13 +9438,13 @@
 | 2011&#8209;03&#8209;16 | [Google Docs 推出讨论式评论功能](../../../articles/google/2011/1ffdcb214eae609cdf3b/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/want-to-collaborate-even-more.html) |
 | 2011&#8209;03&#8209;15 | [Scheduled Release 轨道功能更新](../../../articles/google/2011/fdb631742f49704b6bfa/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update.html) |
 | 2011&#8209;03&#8209;15 | [Google Apps 新增八字符最低密码长度](../../../articles/google/2011/e60735e47140ba3a3874/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/new-minimum-password-length-requirement.html) |
-| 2011&#8209;03&#8209;15 | [Google Apps 宣布停止支持 Blackberry Enterprise Server 4.1.7](../../../articles/google/2011/a5edc3d572ac94896973/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/deprecating-support-for-blackberry.html) |
+| 2011&#8209;03&#8209;15 | [Google Apps 停止支持 BES 4.1.6 和 4.1.7](../../../articles/google/2011/a5edc3d572ac94896973/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/deprecating-support-for-blackberry.html) |
 | 2011&#8209;03&#8209;15 | [Google Spreadsheets 新增多图表数据范围与隐藏工作表功能](../../../articles/google/2011/7919ffdf251b3554bd31/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/multiple-chart-ranges-and-hidden-sheets.html) |
 | 2011&#8209;03&#8209;15 | [Google Apps 推出双轨功能发布流程供管理员选择](../../../articles/google/2011/68715829bee888d0434d/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/more-choice-for-administrators-new.html) |
 | 2011&#8209;03&#8209;15 | [Google Sites 与 Apps Script 深度集成](../../../articles/google/2011/31079059eb1a03aaadb2/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/more-integration-between-google-sites.html) |
 | 2011&#8209;03&#8209;09 | [Google Apps 管理控制面板推出协作仪表板与改进报表](../../../articles/google/2011/06cfc060742ecdf21b11/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/collaboration-dashboard-and-improved.html) |
 | 2011&#8209;03&#8209;08 | [Gmail 可见密送与 Chrome PDF 查看器开放](../../../articles/google/2011/ad7b05bb8ab85e46ba48/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/visible-bcc-and-pdf-viewer-in-chrome.html) |
-| 2011&#8209;03&#8209;02 | [Google Docs 移动编辑支持 45 种语言](../../../articles/google/2011/d0a3b6aac5d476091426/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html) |
+| 2011&#8209;03&#8209;02 | [Google Docs 移动端文档编辑新增 45 种语言支持](../../../articles/google/2011/d0a3b6aac5d476091426/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html) |
 | 2011&#8209;03&#8209;02 | [Gmail 可见密送与 PDF 查看器计划面向全域名发布](../../../articles/google/2011/49ec5b5a1e059f5a1f34/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/updated-gmail-visible-bcc-and-pdf.html) |
 | 2011&#8209;03&#8209;01 | [Google Docs OCR 扩展至 34 种语言](../../../articles/google/2011/9308d69b072c251a4bb8/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/optical-character-recognition-ocr-in-34.html) |
 | 2011&#8209;03&#8209;01 | [Google Apps 新账户架构域推出用户自购存储服务](../../../articles/google/2011/2fb49cbe34d972c7c061/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/03/user-managed-storage-now-available-for.html) |
@@ -9420,7 +9462,7 @@
 | 2011&#8209;02&#8209;25 | [Google Apps 新顶部导航栏逐步推出](../../../articles/google/2011/44ad58871c0b7437b84c/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/new-top-navigation-bar-rolling-out-for.html) |
 | 2011&#8209;02&#8209;25 | [Gmail 标签显示控制增强](../../../articles/google/2011/322f65d2f419fc0d7964/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/more-control-on-how-labels-are-shown-in.html) |
 | 2011&#8209;02&#8209;24 | [Google Cloud Connect for Microsoft Office 开放下载](../../../articles/google/2011/9ec4f82a38b1d85dea5e/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/teach-your-old-docs-new-tricks-with.html) |
-| 2011&#8209;02&#8209;18 | [Google Docs Viewer 新增支持12种文件类型](../../../articles/google/2011/0a1e2ed109cd8bae5a2d/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/12-new-file-types-supported-in-google.html) |
+| 2011&#8209;02&#8209;18 | [Google Docs Viewer 当年新增支持12种文件类型](../../../articles/google/2011/0a1e2ed109cd8bae5a2d/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/12-new-file-types-supported-in-google.html) |
 | 2011&#8209;02&#8209;16 | [Gmail 下周面向所有 Google Apps 域推出可见密送与 Chrome PDF 查看功能](../../../articles/google/2011/1cc34fab3b1e1e0f8a79/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/new-gmail-features-due-out-to-all.html) |
 | 2011&#8209;02&#8209;15 | [Google 博客：Automate your workflow with Apps Scripts integration in Google Sites](../../../articles/google/2011/5ef10b7b9ba5b27ad74c/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/automate-your-workflow-with-apps.html) |
 | 2011&#8209;02&#8209;14 | [Gmail 和 Tasks 支持可见密送及更多语言的面向更多语言](../../../articles/google/2011/c4980be2bd008b83c415/README.md) | [↗](https://workspaceupdates.googleblog.com/2011/02/visible-bcc-in-gmail-and-tasks-for-more.html) |
@@ -9464,7 +9506,7 @@
 | :--- | :--- | :---: |
 | 2010&#8209;12&#8209;22 | [Google Chrome for Business 提供企业下载版](../../../articles/google/2010/3fc08282b93d91b3831c/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/google-chrome-for-business-now.html) |
 | 2010&#8209;12&#8209;20 | [Google Spreadsheets 新版修订历史界面](../../../articles/google/2010/f54a8e267b34ca4aee49/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/new-revision-history-interface-in.html) |
-| 2010&#8209;12&#8209;17 | [Google Apps 迁移工具新增 PST、IMAP 与 64 位支持](../../../articles/google/2010/63cbd2007acae03a2fba/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/migrating-to-google-apps-and-not-using.html) |
+| 2010&#8209;12&#8209;17 | [Google Apps 迁移工具更新：支持 PST 文件与多款 IMAP 服务器](../../../articles/google/2010/63cbd2007acae03a2fba/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/migrating-to-google-apps-and-not-using.html) |
 | 2010&#8209;12&#8209;14 | [邮件委托功能向全部 Google Apps 客户开放](../../../articles/google/2010/62c9acd738c7eb4bcaab/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/email-delegation-now-available-for-all.html) |
 | 2010&#8209;12&#8209;13 | [Android 版 Gmail 新增 Priority Inbox，移动网页版 Gmail 支持 44 种语言](../../../articles/google/2010/a835fedb433cf1ad4697/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/priority-inbox-for-gmail-for-android.html) |
 | 2010&#8209;12&#8209;08 | [Google Docs 新增图形连接、Picasa 插入与 WMF 上传](../../../articles/google/2010/b8f1bd4cac340449bd96/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/12/new-in-google-docs-connectors-hidden.html) |
@@ -9482,7 +9524,7 @@
 | 2010&#8209;11&#8209;19 | [Google Apps 客户可访问的应用数量增至十倍](../../../articles/google/2010/5db828f3b05a6e1cece7/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/ten-times-more-applications-for-google.html) |
 | 2010&#8209;11&#8209;17 | [Google Docs 增加移动编辑、文本替换和公式快捷输入](../../../articles/google/2010/5ee54752d813979e4854/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/mobile-browser-editing-editing-on-ipad.html) |
 | 2010&#8209;11&#8209;09 | [App Tuesday：Apps Marketplace 上线 8 个新应用](../../../articles/google/2010/1ca28aa6c9937bcc3073/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/app-tuesday-8-new-apps-available-for.html) |
-| 2010&#8209;11&#8209;05 | [Gmail 新增五种主题](../../../articles/google/2010/3933f9fbb263758387aa/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/five-new-themes-now-available-in-gmail.html) |
+| 2010&#8209;11&#8209;05 | [Gmail 当时新增五款界面主题及使用限制](../../../articles/google/2010/3933f9fbb263758387aa/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/five-new-themes-now-available-in-gmail.html) |
 | 2010&#8209;11&#8209;03 | [Google Apps 控制面板新增服务活动图表](../../../articles/google/2010/8bdf17ecc350fda28f97/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/new-service-activity-graphs-in-google.html) |
 | 2010&#8209;11&#8209;03 | [Google Sites 扩展简化共享体验](../../../articles/google/2010/79630d14af9f1c7dcd92/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/simplified-sharing-experience-extended.html) |
 | 2010&#8209;11&#8209;03 | [Google Apps Directory Sync 1.6.20 版本发布](../../../articles/google/2010/76ce706105f12b4e5b17/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/11/new-version-of-google-apps-directory.html) |
@@ -9547,12 +9589,12 @@
 | 2010&#8209;08&#8209;18 | [Google Spreadsheets 新增拼写检查功能](../../../articles/google/2010/351491c4188a3d1162c3/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/check-spelling-in-google-spreadsheets.html) |
 | 2010&#8209;08&#8209;17 | [Google Calendar Sync 更新支持 Outlook 2010（仅 32 位）](../../../articles/google/2010/7dc9a7a2bca5978b69ad/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/google-calendar-sync-now-supports.html) |
 | 2010&#8209;08&#8209;17 | [Google Docs 新增自动链接、偏好设置和更多页面尺寸](../../../articles/google/2010/61235d5e57a5eb97dc8f/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/auto-linking-preferences-and-more-page.html) |
-| 2010&#8209;08&#8209;11 | [Google Apps Directory Sync 发布 1.6.18 版支持多组织单元](../../../articles/google/2010/a8541e18f74baeaadce9/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/newer-version-for-google-apps-directory.html) |
+| 2010&#8209;08&#8209;11 | [Google Apps Directory Sync 1.6.18 支持多组织单元](../../../articles/google/2010/a8541e18f74baeaadce9/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/newer-version-for-google-apps-directory.html) |
 | 2010&#8209;08&#8209;11 | [Google Docs 文档列表内文件格式转换功能上线](../../../articles/google/2010/8b5611e982177b9240ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/convert-files-in-documents-list-to.html) |
 | 2010&#8209;08&#8209;11 | [Google Drawings新增曲线工具](../../../articles/google/2010/3affbc198bad3d796544/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/new-curve-tool-in-google-drawings.html) |
 | 2010&#8209;08&#8209;11 | [Google Apps Migration for Microsoft Exchange新增迁移能力](../../../articles/google/2010/079d0c100f21a0c24068/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/email-migration-now-even-easier-with.html) |
 | 2010&#8209;08&#8209;10 | [App Tuesday：Apps Marketplace 上线 9 款第三方应用](../../../articles/google/2010/9d58ae56a505e899b125/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/app-tuesday-9-new-apps-available-for.html) |
-| 2010&#8209;08&#8209;04 | [Chrome支持将Gmail附件拖到桌面](../../../articles/google/2010/02a9894ad649b9cfc7ae/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/drag-and-drop-attachments-received-in.html) |
+| 2010&#8209;08&#8209;04 | [Chrome 浏览器下 Gmail 附件拖拽保存到桌面](../../../articles/google/2010/02a9894ad649b9cfc7ae/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/drag-and-drop-attachments-received-in.html) |
 | 2010&#8209;08&#8209;03 | [Google Docs支持调整表格及多项编辑功能](../../../articles/google/2010/b3a86461482bbf84845c/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/08/table-resizing-in-documents-and-more.html) |
 
 </details>
@@ -9585,8 +9627,8 @@
 | :--- | :--- | :---: |
 | 2010&#8209;06&#8209;29 | [移动浏览器可用 Google Docs Viewer 查看文档列表中的文件](../../../articles/google/2010/8f49cdffb64824351265/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/view-files-from-docs-list-in-your.html) |
 | 2010&#8209;06&#8209;28 | [Gmail新增斯瓦希里语和阿姆哈拉语](../../../articles/google/2010/be6dc9d8a12f7ab9c940/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/gmail-is-now-available-in-two-more.html) |
-| 2010&#8209;06&#8209;26 | [Gmail 中 Google Docs 查看器支持 .doc 和 .docx 文件](../../../articles/google/2010/71b99f57ce520584313f/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/google-docs-viewer-now-supports-doc-and.html) |
-| 2010&#8209;06&#8209;25 | [新版 Google Calendar 界面成为所有域名的默认设置](../../../articles/google/2010/14bf5567624b00c30c95/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/new-google-calendar-interface-is-now.html) |
+| 2010&#8209;06&#8209;26 | [Gmail 的 Google Docs 查看器支持 Word 附件](../../../articles/google/2010/71b99f57ce520584313f/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/google-docs-viewer-now-supports-doc-and.html) |
+| 2010&#8209;06&#8209;25 | [新版 Google Calendar 界面成为所有域的默认界面](../../../articles/google/2010/14bf5567624b00c30c95/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/new-google-calendar-interface-is-now.html) |
 | 2010&#8209;06&#8209;24 | [Google Apps支持多域名管理](../../../articles/google/2010/e5887e8ca5bc2501f26c/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/multi-domain-management-now-available.html) |
 | 2010&#8209;06&#8209;23 | [Google Docs 新增光学字符识别功能](../../../articles/google/2010/7fbcf32f95b4ca91b2df/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/optical-character-recognition-now-in.html) |
 | 2010&#8209;06&#8209;23 | [新版 Google Spreadsheets 编辑器新增格式刷和 GoogleLookup 函数](../../../articles/google/2010/3862e31a24cfeb82cddf/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/format-painter-and-googlelookup.html) |
@@ -9596,8 +9638,8 @@
 | 2010&#8209;06&#8209;17 | [Google Sites 支持为现有网站更换主题](../../../articles/google/2010/d82e8159ffe09bce0b68/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/improvements-to-themes-in-google-sites.html) |
 | 2010&#8209;06&#8209;15 | [App Tuesday:Google Apps Marketplace 新增16款第三方应用](../../../articles/google/2010/dc6f665ab7e79bf36363/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/app-tuesday-16-new-apps-available-for.html) |
 | 2010&#8209;06&#8209;14 | [Google Docs 模板库新增绘图模板](../../../articles/google/2010/910ff331e2c549e94f2e/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/drawing-templates-added-to-google-docs.html) |
-| 2010&#8209;06&#8209;12 | [Google Docs 新增搜索运算符](../../../articles/google/2010/fb17e519a692b1d5f7ce/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/more-ways-to-search-in-google-docs-with.html) |
-| 2010&#8209;06&#8209;08 | [新版 Google Spreadsheets 支持调整行高和列宽](../../../articles/google/2010/c9646636819b9522a756/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/resize-columns-and-rows-in-new-google.html) |
+| 2010&#8209;06&#8209;12 | [Google Docs 文档列表新增搜索运算符](../../../articles/google/2010/fb17e519a692b1d5f7ce/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/more-ways-to-search-in-google-docs-with.html) |
+| 2010&#8209;06&#8209;08 | [新版 Google Spreadsheets 编辑器支持自定义列宽和行高](../../../articles/google/2010/c9646636819b9522a756/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/06/resize-columns-and-rows-in-new-google.html) |
 
 </details>
 
@@ -9647,7 +9689,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2010&#8209;03&#8209;20 | [Google Sites 为查看者增加活动与修订记录访问控制](../../../articles/google/2010/620a858e12b7b97aa0c2/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/03/more-access-control-for-viewers-in.html) |
+| 2010&#8209;03&#8209;20 | [Google Sites 可向查看者开放活动与修订记录](../../../articles/google/2010/620a858e12b7b97aa0c2/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/03/more-access-control-for-viewers-in.html) |
 | 2010&#8209;03&#8209;18 | [Google Apps Migration for Microsoft Exchange 简化迁移](../../../articles/google/2010/a88ae3d739d8dd43ff7a/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/03/migrating-from-microsoft-exchange-now.html) |
 | 2010&#8209;03&#8209;15 | [Gmail 邮件委派新增联系人访问](../../../articles/google/2010/5b875f881cbdb53fd546/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/03/contact-delegation-available-in-gmail.html) |
 | 2010&#8209;03&#8209;10 | [Google Apps Marketplace 正式推出](../../../articles/google/2010/342076bd436449a09646/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/03/google-apps-marketplace-now-launched.html) |
@@ -9680,7 +9722,7 @@
 | 2010&#8209;01&#8209;26 | [Google Docs 新增缩略图、拼写纠正和 1GB 文件上限](../../../articles/google/2010/1feb61805a1d4b65cef4/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/thumbnail-view-spelling-correction-and.html) |
 | 2010&#8209;01&#8209;21 | [Gmail 改进广告相关性](../../../articles/google/2010/fd3bae19d8e09662bb78/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/serving-better-ads-in-gmail.html) |
 | 2010&#8209;01&#8209;14 | [Gmail 默认启用 HTTPS 访问](../../../articles/google/2010/243147a3a993452d6fa0/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/default-https-access-for-gmail-accounts.html) |
-| 2010&#8209;01&#8209;12 | [Google Apps BlackBerry Connector 发布修复版本](../../../articles/google/2010/72227a43607f7fbd43d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html) |
+| 2010&#8209;01&#8209;12 | [Google Apps Connector for BlackBerry 企业服务器 1.5.71.1550 更新发布](../../../articles/google/2010/72227a43607f7fbd43d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html) |
 | 2010&#8209;01&#8209;12 | [Documents List API 支持上传任意文件及更多操作](../../../articles/google/2010/5b2572d7d14e7c18eba0/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/documents-list-api-upload-any-file-and.html) |
 | 2010&#8209;01&#8209;12 | [Google Docs 支持上传任意类型文件到云端](../../../articles/google/2010/46e5c3f58febda169467/README.md) | [↗](https://workspaceupdates.googleblog.com/2010/01/upload-any-type-of-file-to-cloud-with.html) |
 
@@ -9718,13 +9760,13 @@
 | :--- | :--- | :---: |
 | 2009&#8209;11&#8209;27 | [Google Apps Migration for Lotus Notes 工具 2.1.0 版发布说明](../../../articles/google/2009/5cb666be83143f3468f9/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-migration.html) |
 | 2009&#8209;11&#8209;24 | [Offline Gmail 支持离线添加附件](../../../articles/google/2009/fcab814eae67300fd5c4/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/add-attachments-when-using-offline.html) |
-| 2009&#8209;11&#8209;24 | [Google Apps Connector for Blackberry Enterprise Services 1.5 版发布](../../../articles/google/2009/3bc42c468c1dd1bd1e29/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html) |
+| 2009&#8209;11&#8209;24 | [Google Apps Connector 1.5 版增强 BlackBerry 企业服务支持](../../../articles/google/2009/3bc42c468c1dd1bd1e29/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html) |
 | 2009&#8209;11&#8209;24 | [Google Calendar 扩大邀请人数并预览新版排程器](../../../articles/google/2009/2df6872ec08f0bab4278/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/ability-to-invite-larger-groups.html) |
 | 2009&#8209;11&#8209;17 | [Google Sites 推出站点模板库](../../../articles/google/2009/f49e93c93f8954fb9960/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/site-templates-launched-in-google-sites.html) |
 | 2009&#8209;11&#8209;12 | [Google Docs 增加打开方式和更新提示控制](../../../articles/google/2009/6bb8ff2892f56086df54/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/more-control-when-opening-and-viewing.html) |
 | 2009&#8209;11&#8209;10 | [Google Apps 一年内更新精选回顾](../../../articles/google/2009/c4ec42fdc6ce4c914341/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/google-apps-updates-greatest-hits-from.html) |
 | 2009&#8209;11&#8209;06 | [Google Apps Sync for Microsoft Outlook 新增多日历与 Exchange 空闲忙碌查询](../../../articles/google/2009/e5eb915ddbb37d4720a2/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/multiple-calendars-and-more-in-new.html) |
-| 2009&#8209;11&#8209;05 | [Offline Gmail 新增下载选项设置](../../../articles/google/2009/07c179663f491c0f7699/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/download-options-for-offline-gmail.html) |
+| 2009&#8209;11&#8209;05 | [离线 Gmail 增加邮件下载时间与标签选项](../../../articles/google/2009/07c179663f491c0f7699/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/11/download-options-for-offline-gmail.html) |
 
 </details>
 
@@ -9750,7 +9792,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2009&#8209;09&#8209;30 | [Google Video 单个视频上传上限从 1GB 提升至 16GB](../../../articles/google/2009/103ace8af101adfc2007/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/increased-upload-limit-for-google-video.html) |
-| 2009&#8209;09&#8209;26 | [Google Docs Viewer 支持在线查看 PDF、Powerpoint 和 TIFF 文件](../../../articles/google/2009/acecfb5f3de96e089adb/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/view-online-files-using-google-docs.html) |
+| 2009&#8209;09&#8209;26 | [Google Docs Viewer 在线查看文档功能介绍](../../../articles/google/2009/acecfb5f3de96e089adb/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/view-online-files-using-google-docs.html) |
 | 2009&#8209;09&#8209;25 | [Google Sites 推出 Labs 阶段的 Data API](../../../articles/google/2009/37bb56d5f6efa5099a35/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/new-api-for-google-sites.html) |
 | 2009&#8209;09&#8209;23 | [Google Sync 为 iPhone 和 Windows Mobile 支持推送邮件](../../../articles/google/2009/75c9db0476da8072dfba/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/push-mail-on-iphone-and-windows-mobile.html) |
 | 2009&#8209;09&#8209;18 | [Google Docs 增加发布到公共互联网的管理员控制](../../../articles/google/2009/d91651798139f38e5022/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/09/additional-sharing-feature-in-google.html) |
@@ -9771,7 +9813,7 @@
 | 2009&#8209;08&#8209;27 | [Google Docs 新增文档翻译功能，支持 42 种语言](../../../articles/google/2009/e68a88c160625daf7d51/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/translate-document-in-google-docs.html) |
 | 2009&#8209;08&#8209;25 | [Google Video 新增播放速度选择功能](../../../articles/google/2009/bd99b670519429d92a93/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/speed-selection-in-google-video.html) |
 | 2009&#8209;08&#8209;21 | [Gmail 支持邮件发送任务列表](../../../articles/google/2009/6104cf180c13edb6129d/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/email-task-list-in-gmail.html) |
-| 2009&#8209;08&#8209;21 | [Google Apps Connector 连接 BlackBerry Enterprise Server](../../../articles/google/2009/42bf5cde617028e5851a/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/05/google-apps-connector-for-blackberry.html) |
+| 2009&#8209;08&#8209;21 | [Google Apps Connector for BlackBerry Enterprise Server 产品介绍](../../../articles/google/2009/42bf5cde617028e5851a/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/05/google-apps-connector-for-blackberry.html) |
 | 2009&#8209;08&#8209;19 | [Google Docs 中提供 Google Apps Script](../../../articles/google/2009/9d2b785a0ce04a989576/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/google-apps-script-available-from.html) |
 | 2009&#8209;08&#8209;17 | [Google Docs 支持向群组共享文件](../../../articles/google/2009/6794896749ebe51a541c/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/sharing-with-groups-in-google-docs.html) |
 | 2009&#8209;08&#8209;14 | [Google Sites 支持希伯来语和阿拉伯语](../../../articles/google/2009/ca01ac7c16e4c87a5afc/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/08/support-for-hebrew-and-arabic-in-google.html) |
@@ -9838,9 +9880,9 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2009&#8209;04&#8209;30 | [Google Docs 表单主题](../../../articles/google/2009/af2fb99417448386b264/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/themes-for-forms-in-google-docs.html) |
-| 2009&#8209;04&#8209;30 | [Google Apps Directory Sync：基于 LDAP 同步用户和群组](../../../articles/google/2009/146f59b43fbda536566f/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html) |
+| 2009&#8209;04&#8209;30 | [Google Apps Directory Sync 根据 LDAP 自动配置用户和群组](../../../articles/google/2009/146f59b43fbda536566f/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html) |
 | 2009&#8209;04&#8209;28 | [Google Docs 电子表格工作表保护](../../../articles/google/2009/3a9dcb20cb17b6fd8a00/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/sheet-protection-in-google-docs.html) |
-| 2009&#8209;04&#8209;23 | [Gmail 浏览 PPT 和 TIFF 附件](../../../articles/google/2009/ea468a23bc389f1652c4/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/easier-viewing-of-ppt-and-tiff.html) |
+| 2009&#8209;04&#8209;23 | [Gmail 附件查看器支持 PPT 和 TIFF 且无需 Flash](../../../articles/google/2009/ea468a23bc389f1652c4/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/easier-viewing-of-ppt-and-tiff.html) |
 | 2009&#8209;04&#8209;20 | [Google Docs 上传 .ppt 时支持保留演讲者备注](../../../articles/google/2009/16ac5cd04de15d29a995/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/speaker-notes-now-included-in-ppt.html) |
 | 2009&#8209;04&#8209;16 | [Google Calendar 支持农历显示](../../../articles/google/2009/a2fb6ed04e442b8e8e3b/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/alternate-chinese-calendar-available-in.html) |
 | 2009&#8209;04&#8209;16 | [Page Creator 页面自动迁移至 Google Sites](../../../articles/google/2009/a201b1151a9c9e848686/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/04/automatic-transition-of-page-creator.html) |
@@ -9864,9 +9906,9 @@
 | 2009&#8209;03&#8209;23 | [Gmail 通讯录允许同一邮箱地址关联多个联系人](../../../articles/google/2009/446a3243f8fc0a720ebd/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/non-unique-email-addresses-now-allowed.html) |
 | 2009&#8209;03&#8209;20 | [Google Sites 小工具加密与站点加密保持一致](../../../articles/google/2009/710c3b3aa50f04fc0a35/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/security-enhancement-for-gadgets-in.html) |
 | 2009&#8209;03&#8209;20 | [Google Sites 小工具新增用户起始页与私有小工具两项功能](../../../articles/google/2009/093768f81a2a00f9c1a9/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/two-new-features-for-gadgets-in-google.html) |
-| 2009&#8209;03&#8209;18 | [Google Docs 表单自动收集用户名](../../../articles/google/2009/b68ee766970590c9bed4/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/collect-username-in-google-docs.html) |
+| 2009&#8209;03&#8209;18 | [Google Docs 表单新增自动收集用户名功能](../../../articles/google/2009/b68ee766970590c9bed4/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/collect-username-in-google-docs.html) |
 | 2009&#8209;03&#8209;18 | [Google Docs 电子表格新增列表视图](../../../articles/google/2009/4257d204c0c97e000f90/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/update-to-list-view-in-google-docs.html) |
-| 2009&#8209;03&#8209;18 | [Gmail 姓名显示格式设置](../../../articles/google/2009/3e944858017986b1e37a/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/update-to-name-format-in-gmail.html) |
+| 2009&#8209;03&#8209;18 | [Google Apps 管理员可设置 Gmail 用户姓名显示格式](../../../articles/google/2009/3e944858017986b1e37a/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/update-to-name-format-in-gmail.html) |
 | 2009&#8209;03&#8209;18 | [Gmail 使用情况的 Google Analytics 分析](../../../articles/google/2009/2418b210ab6b8fa8c220/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/analytics-for-gmail-usage.html) |
 | 2009&#8209;03&#8209;17 | [Gmail“标记为未读”更新](../../../articles/google/2009/b0c10e404bba9764171e/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/gmail-as-unread-update.html) |
 | 2009&#8209;03&#8209;17 | [Education 版每校获得 10GB Google Video 存储空间](../../../articles/google/2009/acbd33de8147a2d388c7/README.md) | [↗](https://workspaceupdates.googleblog.com/2009/03/more-google-video-storage-in-education.html) |

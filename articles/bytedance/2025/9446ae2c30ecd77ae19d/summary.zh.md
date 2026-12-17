@@ -1,28 +1,28 @@
 ---
 article_id: 9446ae2c30ecd77ae19d
-source_content_hash: b67140d5cdebc8de9250c28f7a39d55918f14ab7ff778508bf0e47b8c2a59947
-generated_at: '2026-11-16T12:49:04+00:00'
+source_content_hash: d515e081bde6a9cdc3ea486658b906088786bc2aebae60554d106572e3db561b
+generated_at: '2026-12-17T05:37:33+00:00'
 language: zh-CN
 method: batch_source_review
-generator: glm-5.3-flash
-batch_id: b67140d5cdebc8de9250
-source_anchor: Seedream 2.0 also excels in Chinese-language tasks, achieving a 78%
-  usability rate
+generator: k3.1-pro-highspeed
+batch_id: d515e081bde6a9cdc3ea
+source_anchor: Seedream 2.0 directly utilizes CLIP embedding space distance as a fundamental
+  reward value
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:03+00:00'
-  source_content_hash: b67140d5cdebc8de9250c28f7a39d55918f14ab7ff778508bf0e47b8c2a59947
+  checked_at: '2026-12-17T05:37:33+00:00'
+  source_content_hash: d515e081bde6a9cdc3ea486658b906088786bc2aebae60554d106572e3db561b
   reading_scope: full_text
 ---
 
-# 豆包文生图技术报告发布：Seedream 2.0 数据、预训练与 RLHF 全流程
+# Seedream 2.0 文生图技术报告：双语对齐、文字渲染与 RLHF
 
-豆包（Seed）团队于2025年3月首次公开 Seedream 2.0 文生图模型的技术报告。该模型2024年12月上线豆包 APP 和即梦，报告介绍四维数据架构、基于 LLM 的双语对齐、LLM 与 ByT5 双模态编码融合用于文本渲染、Scaling RoPE，以及包含三个专用奖励模型的 RLHF 后训练流程。中文任务中生成与渲染文本可用率达78%、完全正确率63%。
+Seedream 2.0 报告披露四层数据架构、分层标注与并行 ETL，并以 Decoder-Only LLM 对齐中英双语语义，融合 LLM 和 ByT5 分别处理文字含义与字形。其 DiT 预训练加入 QK-Norm 和 Scaling RoPE，后训练结合 CT、SFT、提示工程、超分辨率及三类奖励模型的 RLHF。团队自建 Bench-240 测试，报告中文生成文字可用率78%、文字完全正确响应率63%，数据打包速度提升8倍。
 
-**阅读价值：**可了解双语（中英）文生图模型的数据构建、预训练与 RLHF 实现细节，供图像生成模型研发与数据工程参考。
+**阅读价值：**可供研究中英文语义与文化数据构造、端到端文字渲染、多分辨率 DiT 训练，以及文图对齐、美学和文字奖励模型的联合优化。
 
-**证据与限制：**各项指标为团队自建 Bench-240 及自报评测结果，与其他模型的对比属当时报告数据，非第三方独立验证。
+**证据与限制：**比较、效率与生成质量多为团队自测，Bench-240 为自建基准且部分图表经过归一化，未证明对所有提示或商业设计任务的优势；模型于2024年12月上线是当时表述。
 
 [原文](https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow)

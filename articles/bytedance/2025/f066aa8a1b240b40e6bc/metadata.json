@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Through large-scale Agentic Reinforcement Learning (RL) training, its reasoning capability and efficiency have advanced significantly"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:45+00:00",
   "content_updated_at": "2026-12-16T10:17:38+00:00",
   "path": "articles/bytedance/2025/f066aa8a1b240b40e6bc",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/seed-prover-1-5-全新-agentic-架构-更强数学推理表现"
   ],
   "source_identity": "seed:1766549460878",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "44fec7da33fceee3b0902a983ab6f134cac8ee57301d0258d2eccbf3afe1a931"
 }

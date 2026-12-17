@@ -94,13 +94,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "these models are specifically engineered for multimodal information retrieval and cross-modal understanding"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/3c28a2ca192e67796db8",
   "aliases": [],
   "source_identity": "qwen:qwen3-vl-embedding",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "8129836ef1cfd353c9989b97feea28f2bc45484dd16c23dd20ad28524aa14f2a"
 }

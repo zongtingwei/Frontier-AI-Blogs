@@ -4,14 +4,14 @@
 
 Published: 2009-08-21
 
-The blog introduces Google Apps Connector for BlackBerry Enterprise Server, allowing users to access Gmail, Google Calendar, and Contacts through built-in BlackBerry applications. The connector installs on BlackBerry Enterprise Server, connects it to Google Apps servers, and synchronizes email, calendars, and contacts for BlackBerry users.
+The Google Apps Connector for BlackBerry Enterprise Server installs on the BlackBerry Enterprise Server and connects it to Google Apps servers, letting BlackBerry users access Gmail, Google Calendar, and Contacts with their built-in apps and sync mail, calendar, and contacts. At the time, it was available only to Premier and Education edition customers, and only US English was supported.
 
 ## Practical use
 
-It is intended for administrators and users of Premier and Education Editions who need Google Apps email, calendar, and contact access through built-in BlackBerry applications.
+Administrators can learn the connector's features, applicable editions, and language support, and use the blog's links to find installation access and instructions for upgrading to Premier Edition.
 
 ## Evidence and limitations
 
-The blog lists US English and the then-supported Premier and Education Editions. It provides no data on synchronization latency, capacity, or reliability.
+The information comes from an official product announcement from 2009 and describes only the functionality, editions, and language support available at that time, not the product's current state.
 
 [Source](https://workspaceupdates.googleblog.com/2009/05/google-apps-connector-for-blackberry.html)

@@ -1,17 +1,17 @@
-# EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law
+# EdgeBench: Long-Horizon Environment Learning and an Empirical Scaling Pattern
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-07
 
-ByteDance Seed released EdgeBench, an ultra-long-horizon benchmark for real-world environment learning with 134 tasks across six capability areas, each supporting at least 12 hours of continuous interaction. Based on roughly 38,000 hours of interaction, the company reports that agent environment-learning performance overall follows a log-sigmoid curve (mean R² = 0.998) and that learning speed for successive generations of frontier models roughly doubles every three months. At the time of writing, 51 tasks and the full evaluation framework had been open-sourced.
+EdgeBench evaluates agents' ability to learn continuously from environmental feedback using 134 realistic tasks across six domains. Each task supports at least 12 hours of operation, and 51 tasks plus the full evaluation framework were open-sourced. Approximately 38,000 interaction hours showed that aggregate performance followed a log-sigmoid curve with mean R² of 0.998. A separate two-hour evaluation on 18 tasks with similar initial performance, covering models released from September 2025 to May 2026, reported learning speed approaching a doubling every three months among then-frontier models.
 
 ## Practical use
 
-Useful for understanding how to evaluate agents' ability to learn continuously from environment feedback, and the trend of environment-learning speed across model generations; the open-sourced tasks and framework support reproduction and further research.
+Researchers can distinguish one-shot problem solving from feedback absorption and strategy revision, and use the open tasks and framework to study learning curves in long-horizon, open-ended environments.
 
 ## Evidence and limitations
 
-The learning-speed finding comes from 2-hour evaluations on 18 initially similar-performing tasks using models released between September 2025 and May 2026, and is a vendor-reported fitted result. The log-sigmoid fit reflects aggregate average trajectories with large per-task variation, so the conclusion does not directly generalize to all tasks or models.
+The close fit describes averaged empirical results across repeated runs of 134 tasks; it does not establish that every task or environment follows the same law. The doubling trend is limited by the 18 selected tasks, two-hour window, and tested model generations, and should not be directly extrapolated.
 
 [Source](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law)

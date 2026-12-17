@@ -1,30 +1,30 @@
 ---
 article_id: 11ae318b71577c393946
-source_content_hash: 72e6d90338bfcd2caec2aa4d4b85aee8400f791e31572578ade36f97998af3c9
-source_summary_hash: b51771f83c696fade7331e34d298cdeb33d0a708865bfa18c5a72d60659a902f
-generated_at: '2026-11-16T07:28:10+00:00'
+source_content_hash: d623e3901347a9c8e92b3c5dc32aed42df64d03bb224f35ca289a4bed39a4447
+source_summary_hash: 4f2ac47d5bb552aee5025db56734b76619223d83331facb71ca2e8750a9a0d89
+generated_at: '2026-12-16T12:54:06+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: false response rate and false interruption rate have been reduced by
-  half
+model: k3.1-pro-highspeed
+source_anchor: Compared with the previous-generation Doubao end-to-end speech model
+  based on a half-duplex paradigm
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:28:38+00:00'
-  input_hash: 356db7c1cc3dec7c3950ee98c8b7303f48a52a412de5c33876d99e88806eff52
+  checked_at: '2026-12-16T12:54:06+00:00'
+  input_hash: 0e933588992106986a3b1cb23d6364edb3176aef8dd57853778f588375179903
 ---
 
-# Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction
+# Seeduplex: Native Full-Duplex Speech Interaction and Interference Suppression
 
-ByteDance Seed announced Seeduplex on April 9, 2026, a natively full-duplex speech LLM that can speak while listening. Unlike the previous half-duplex architecture, it continuously receives user audio and jointly uses speech and semantic features to judge conversation state; the company reports halved false response and false interruption rates in complex scenarios, roughly 250ms lower endpoint latency, a 40% drop in premature responses, and endpoint/dialogue-fluency MOS improvements of 8% and 12%. To support deployment in the Doubao App, the team optimized model architecture, speech-data pretraining and multi-task post-training, inference performance (speculative decoding and quantization), and high-concurrency stability; large-scale A/B testing showed overall call satisfaction up 8.34 percentage points.
+Seeduplex uses a full-duplex listen-while-speaking framework, jointly modeling speech and semantics to decide whether to reply, wait, or handle interruptions. Relative to Doubao's previous half-duplex model, the official report says false responses and false interruptions in complex scenarios were halved, premature responses fell 40%, endpoint latency dropped about 250 ms, and interruption-response latency fell about 300 ms. Endpoint MOS and dialogue-fluency MOS rose 8% and 12%, respectively. It had fully rolled out on the Doubao App at the time, and A/B testing showed an absolute 8.34% increase in call satisfaction.
 
 ## Practical use
 
-Useful for understanding the technical differences between full-duplex and half-duplex voice interaction and the official metrics (false responses, interruption handling, endpoint detection, latency), as reference for voice interaction design, and for the engineering optimizations needed to go from demo to large-scale deployment.
+The article informs the design of turn-taking, suppression of noise and irrelevant speech, handling of pauses and interruptions, and evaluation of streaming models, training, and high-concurrency engineering.
 
 ## Evidence and limitations
 
-The performance figures are company-reported and partly subjective evaluation results, compared against the company's own previous half-duplex model and anonymized industry products, with evaluation details not fully disclosed. Per the April 9, 2026 announcement, the model was fully launched in the Doubao App at that time, but this historical announcement does not prove it remains available; the company also acknowledged overall conversational fluency still lags real human dialogue.
+The metrics are primarily official self-reports with limited detail on baselines and subjective evaluation, and the A/B result is not a universal causal guarantee. Interruption response slightly exceeded the tested average human-to-human baseline, but overall dialogue fluency remained substantially below real human conversation.
 
 [Source](https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction)

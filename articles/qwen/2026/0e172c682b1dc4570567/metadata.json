@@ -48,11 +48,12 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:02+00:00",
   "content_updated_at": "2026-11-16T08:39:02+00:00",
   "path": "articles/qwen/2026/0e172c682b1dc4570567",
   "aliases": [],
   "source_identity": "qwen:qwenvla",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "36e59c645b10cb29473ae0c84ab5c75f5950afb24b628c795ba22410ea9e321e"
 }

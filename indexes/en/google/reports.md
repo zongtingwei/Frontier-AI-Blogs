@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**321 reports** · PDFs, original text and bilingual summaries
+**323 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deepmind.google/models/model-cards/)
 
@@ -35,8 +35,8 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/original.md) | Other | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
-| 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/original.md) | Other | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/README.en.md) | LLMs | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
+| 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 Model Card: Multimodal Image Generation and Editing Model Report](../../../articles/google/2026/ab95a9724d1ed40d9332/README.en.md) | LLMs | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
@@ -134,11 +134,12 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 31 reports</summary>
+<summary><strong>2026</strong> · 32 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-16 | [WeatherNext 3: Increasing resolution and performance of global weather models with raw observations](../../../articles/google/2026/52447a2c498a8f79bc11/README.en.md) | Other | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/7479547d24ff3f804165eaa1411c4540309da69698b445b1dc452090c59fb4c3.pdf?raw=1) |
+| 2026-12-16 | [LiveAV-Bench: Evaluating Real-Time Audio-Visual Full-Duplex Assistants](../../../articles/google/2026/4b83f523298cff150687/README.en.md) | LLMs | [PDF](../../../articles/google/2026/4b83f523298cff150687/files/eb695496f3e6446b6c8638ad5c755dbba97206386c54d9bfcb93dc201890de95.pdf?raw=1) |
 | 2026-12-14 | [Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/README.en.md) | Other | [PDF](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf?raw=1) |
 | 2026-12-01 | [Accurate Scientific Dataset Curation with Gemini](../../../articles/google/2026/e9a4516e037d30eae17e/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
 | 2026-12-01 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](../../../articles/google/2026/62505e48c8fee93544ca/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
@@ -412,7 +413,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 68 reports</summary>
+<summary><strong>Undated</strong> · 69 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -478,6 +479,7 @@
 | Undated | [The Kanerva Machine: A Generative Distributed Memory](../../../articles/google/undated/21e8906f4df615413737/README.en.md) | LLMs | [PDF](../../../articles/google/undated/21e8906f4df615413737/files/d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a.pdf?raw=1) |
 | Undated | [Noisy Networks for Exploration](../../../articles/google/undated/1f48b9e472f1b3e0563e/README.en.md) | Other | [PDF](../../../articles/google/undated/1f48b9e472f1b3e0563e/files/583638121c46ec864d94be8373175aadf429c402508efcccbb762afd27ac76dd.pdf?raw=1) |
 | Undated | [AI System for Fetal Ultrasound in Low-Resource Settings](../../../articles/google/undated/1c6027a5b0a8c4406080/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/1c6027a5b0a8c4406080/files/d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99.pdf?raw=1) |
+| Undated | [Application and Validation of Geospatial Foundation Model Data for the Prediction of Health Facility Programmatic Outputs - A Case Study in Malawi](../../../articles/google/undated/10834dbb8da00ef2aabc/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/10834dbb8da00ef2aabc/files/ff29f35f2e6339aa8e3403c52c579cd2c5e723e4d3c18d73cef2aee9736cec06.pdf?raw=1) |
 | Undated | [SC2LE: DeepMind and Blizzard open StarCraft II as a deep reinforcement learning research environment](../../../articles/google/undated/0e6ab39b984011e021fd/README.en.md) | Other | [PDF](../../../articles/google/undated/0e6ab39b984011e021fd/files/59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9.pdf?raw=1) |
 | Undated | [AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants](../../../articles/google/undated/0a83405dcbd0313f2567/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/0a83405dcbd0313f2567/files/07011853872613cb7bd3ce8ca62cd2621ad50b0a16e6f5dec3e480b3d190af2c.pdf?raw=1) |
 | Undated | [Deep Reinforcement Learning from Human Preferences](../../../articles/google/undated/06487c88cb70eb4ab099/README.en.md) | LLMs | [PDF](../../../articles/google/undated/06487c88cb70eb4ab099/files/4c2b5a0ff6f9cd6696d3e9c8263efbbe701123d4fa09f22bf28d6ef861b73a2a.pdf?raw=1) |

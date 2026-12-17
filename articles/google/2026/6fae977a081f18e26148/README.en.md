@@ -1,17 +1,17 @@
-# Fill with Gemini now provides cell-level citations for web sources and supports larger requests
+# Fill with Gemini adds cell-level source citations in Sheets
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-28
 
-Google Sheets' Fill with Gemini update adds cell-level citations showing the web source behind each AI-generated cell, making it easier to audit and verify generated data. Processing speed and consistency improve, and single-request capacity expands to up to 3,000 cells; per internal research, the feature is up to 55 times faster than manual entry on 500-cell tasks. The feature rolls out gradually starting October 20, 2026, for Business, Enterprise, and Google AI Pro/Ultra subscribers.
+The blog reported that when the AI function generated cell values in Google Sheets, Gemini would place the exact referenced web sources within each individual cell on the web, enabling output-level review. Upgraded processing also improved response times and cell-to-cell consistency and supported up to 3,000 cells per request. An internal study reported performance up to 55 times faster than manual entry for 500-cell tasks.
 
 ## Practical use
 
-Helps Sheets users verify the accuracy of AI-generated data via cell-level source citations and plan bulk tasks like summarization and classification using the new cell limit and speed figures.
+Users could summarize, categorize, and process larger batches of spreadsheet data while tracing each generated value to its web sources before relying on the output.
 
 ## Evidence and limitations
 
-The 55x speedup figure comes from an internal study with 95 participants, comparing against manual entry only on 500-cell tasks, in English, with English-speaking users only. Cell-level citations are currently limited to Sheets on the web, and availability depends on subscription tier.
+The 55-fold figure came from a 95-participant internal study comparing manual entry with Fill with Gemini on a 500-cell task using English prompts for English-language users, so it does not generalize to every workload. Citations improve auditability but do not guarantee accuracy. Gradual rollout of up to 15 days began October 20, 2026, and access was limited to the specified Business, Enterprise, Google AI, Education, and AI Expanded Access plans.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html)

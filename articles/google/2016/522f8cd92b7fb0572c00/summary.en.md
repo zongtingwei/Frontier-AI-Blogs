@@ -1,29 +1,29 @@
 ---
 article_id: 522f8cd92b7fb0572c00
 source_content_hash: 5e70352844d36b9f877b6271789c04c4706327e04a9c8a671726a31af5c8fcf2
-source_summary_hash: afe205eeb9f03aaf3eaa2e98dc3338e5b597fb0d2a3dabadf63173b988759e37
-generated_at: '2026-11-16T12:54:06+00:00'
+source_summary_hash: 5fadbc277d951b450218583843a4e9557c58191f8f992748af0b706ae2c33f5d
+generated_at: '2026-12-17T05:36:38+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: event locations will now appear in the day and week views
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:54:06+00:00'
-  input_hash: bbea1e6398a1964518859c8150a03c6359f6e0272bb0fc2c3ad67b18b1fb2f03
+  checked_at: '2026-12-17T05:36:38+00:00'
+  input_hash: eedb62b233b8f222475ceb58a30b3b5141550cd6156041c49617003ad550e5fe
 ---
 
-# Google Calendar on the Web Shows Event Locations Directly
+# Google Calendar on the Web Shows Event Locations in Day and Week Views
 
-The blog introduced event locations in Google Calendar’s day and week views on the web. When enough space was available, users could see a location without opening event details; for example, Global Sales Training displayed Building 43-1-R45.
+The blog introduced direct display of event locations in day and week views in Google Calendar on the web. When enough space was available, users no longer needed to open event details to see the location. The example showed Global Sales Training at Building 43-1-R45. The feature launched first to Rapid release, with Scheduled release planned two weeks later.
 
 ## Practical use
 
-It helps users confirm meeting locations quickly and reduces the need to open each event’s details.
+It explains how the calendar display then reduced the steps needed to check locations and supplies a concrete example for interface documentation or administrator change notices.
 
 ## Evidence and limitations
 
-Locations appeared only when the view had enough space; the article described a web update from that period.
+Locations appeared only when sufficient space was available. The announcement did not cover month view, mobile apps, or other location-field behavior, and its rollout schedule does not describe current functionality.
 
 [Source](https://workspaceupdates.googleblog.com/2016/05/see-event-locations-at-glance-with.html)

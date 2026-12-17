@@ -1,28 +1,28 @@
 ---
 article_id: 00c7711a511fc899767e
-source_content_hash: 793f5f0427f37923bd48783ab2e76e1e539ff689227b82f710c2ae9134ba9c1d
-generated_at: '2026-11-16T13:05:19+00:00'
+source_content_hash: 682aaa8706e30fdcb27c368c093a476e459c4485881dfb336648d32800efcd94
+generated_at: '2026-12-17T05:37:25+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: 793f5f0427f37923bd48
-source_anchor: UltraMem effectively addresses high inference costs and memory access
-  issues during MoE inference
+generator: k3.1-pro-highspeed
+batch_id: 682aaa8706e30fdcb27c
+source_anchor: under the same conditions of parameters and activations, UltraMem outperforms
+  MoE in terms
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:19+00:00'
-  source_content_hash: 793f5f0427f37923bd48783ab2e76e1e539ff689227b82f710c2ae9134ba9c1d
+  checked_at: '2026-12-17T05:37:25+00:00'
+  source_content_hash: 682aaa8706e30fdcb27c368c093a476e459c4485881dfb336648d32800efcd94
   reading_scope: full_text
 ---
 
-# UltraMem超稀疏架构降低MoE推理成本
+# UltraMem：降低显存访问开销的超稀疏模型架构
 
-ByteDance Doubao团队介绍UltraMem，一种结合PKM稀疏记忆设计并改进架构、值检索和隐式参数扩展的超稀疏模型。博客称在相同参数和激活条件下，UltraMem相较MoE推理速度提升2至6倍、推理成本最高降低83%，并在部分规模的模型性能上优于MoE；论文已被ICLR 2025接收。
+博客介绍字节跳动豆包团队的 UltraMem：借鉴 PKM，将单层大记忆层拆为分布式的多个小记忆层并加入跨层连接，采用 TDQKR 改进值检索，再以 IVE 隐式扩展稀疏参数。官方实验称，在参数与激活量相同时，其性能优于 MoE，推理速度提升 2 至 6 倍、成本最高降低 83%；在常见批量下，访存成本接近同计算量的 Dense 模型，论文当时已被 ICLR 2025 接收。
 
-**阅读价值：**可作为低延迟推理、代码补全和稀疏模型扩展的架构参考，重点关注多层记忆、TDQKR检索和Implicit Value Expansion。
+**阅读价值：**适合用于比较小批量推理中 MoE、PKM 与超稀疏记忆网络的访存和扩展特性，也可为记忆层并行、检索评分及虚拟到物理内存映射的架构设计提供参考。
 
-**证据与限制：**结果来自博客所述实验规模和比较设置，性能与速度不能直接外推到所有批大小、硬件或任务；文章也承认超大批量场景及参数优化、激活策略仍需研究。
+**证据与限制：**速度与成本数字是特定实验条件下的团队自报结果；性能优势主要在 680M 和 1.6B 激活参数实验中体现，低稀疏度收益会趋于饱和，且批量达到数万时未保持通用速度优势。
 
 [原文](https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe)

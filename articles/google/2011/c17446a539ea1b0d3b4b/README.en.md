@@ -1,17 +1,17 @@
-# Scheduled Release track features update 6/7/11: Google Sites improvements
+# Scheduled Release Track Feature Update for June 7, 2011
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-06-07
 
-This blog announces Google Sites features now available on the Scheduled Release track: Chrome Frame support, an improved dialog UI when inserting Docs and images, Apps Scripts in Sites publishable to anonymous users, and more webfonts. Three Gmail Labs (Advanced IMAP controls, Nested labels, Superstars) were planned for release on June 14.
+The blog reported that Google Sites already supported Chrome Frame, had an improved dialog for inserting Docs, images, and other items, allowed Apps Scripts in Sites to be published to anonymous users, and offered more web fonts. Gmail's Advanced IMAP Controls, Nested Labels, and Superstars Labs features were intended to graduate on June 14. The update applied to the Scheduled Release track and included Google Apps, Google Apps for Business, Government, and Education.
 
 ## Practical use
 
-Helps Google Apps administrators on the Scheduled Release track know when Sites features go live and when the Gmail Labs graduate, useful for internal notifications and training planning.
+Provides administrators with a dated checklist of available Google Sites features, planned Gmail releases, and the editions covered at the time.
 
 ## Evidence and limitations
 
-Applies only to the Google Apps editions of the time and reflects 2011 release plans; not representative of current product state, and scheduled dates could change.
+This is a historical 2011 release notice. The June 14 items were planned rather than confirmed as completed, and no performance or adoption results were provided.
 
 [Source](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_07.html)

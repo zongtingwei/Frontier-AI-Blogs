@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed1.8 integrates search, code, and GUI Agent capabilities, and its native foundational vision capabilities enable it to \"see\" and directly interact with interfaces"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:46+00:00",
   "content_updated_at": "2026-12-16T10:17:39+00:00",
   "path": "articles/bytedance/2025/7a407cfc116fabba7dbc",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/通用-agent-模型-seed1-8-正式发布"
   ],
   "source_identity": "seed:1766032379596",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "6d5105be4884b866dfa2ff105c295c0c2157f653ae59cbc721b700ee46a1f06c"
 }

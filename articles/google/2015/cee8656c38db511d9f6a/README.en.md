@@ -1,17 +1,17 @@
-# Mobile Google Docs and Slides Add Image and Table Features
+# Google Docs and Slides Mobile Apps Added Image and Table Editing
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2015.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2015-05-13
 
-New Android and iOS versions of the Google Docs and Slides apps added mobile editing capabilities. Docs can insert images, while Slides can insert, crop, and mask images and insert and manipulate tables. These improvements remain available offline after the apps are updated.
+The blog announces then-new Google Docs and Slides apps for Android and iOS. Docs could insert images; Slides could insert, crop, and mask images and insert and manipulate tables. All of these improvements remained available offline, provided the updated mobile apps were installed.
 
 ## Practical use
 
-Useful for users who need to edit documents, prepare presentations, and work with images and tables on phones or tablets.
+It clarifies the editing capabilities of each mobile app at the time and confirms that these image and table operations could be used without a continuous internet connection.
 
 ## Evidence and limitations
 
-The blog only states that the features are available in the Android and iOS apps and support offline use. It does not provide specific version numbers, device compatibility details, or more detailed editing limitations.
+The announcement covers only the Android and iOS app updates of that period. It does not specify supported image formats, the full range of table operations, or performance, and it does not describe web or desktop behavior.
 
 [Source](https://workspaceupdates.googleblog.com/2015/05/mobile-image-and-table-insertion-on.html)

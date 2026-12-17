@@ -1,17 +1,17 @@
-# 管理员可强制启用两步验证
+# 管理员可强制用户启用两步验证
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-06-20
 
-博客介绍域管理员可通过控制台为域内用户强制启用两步验证。该策略既可应用于整个域，也可仅应用于某个组织单位中的用户。
+博客当时介绍，域管理员可通过控制面板，对域内全部用户或某个组织单元中的部分用户强制执行两步验证。功能涵盖 Google Apps 及 Business、Government、Education 版本，但当时仅支持美式英语，且仅限 Next Generation 版本。
 
 ### 用途
 
-管理员可按域或组织单位制定两步验证强制策略，用于统一推进账户登录安全要求。
+供当时的管理员确定强制两步验证的适用范围，既可覆盖全域，也可按组织单元选择部分用户。
 
 ### 证据与限制
 
-原文标注适用于 Google Apps、Google Apps for Business、Government 和 Education；语言为仅美国英语，且仅限 Next Generation release，未说明实施细节或例外流程。
+公告未提供配置流程、恢复方式或实际安全效果评估；语言和 Next Generation 限制仅反映当时版本。
 
 [原文](https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html)

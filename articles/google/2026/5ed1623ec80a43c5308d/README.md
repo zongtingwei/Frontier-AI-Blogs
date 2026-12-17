@@ -1,17 +1,17 @@
-# Google Drive、Docs、Sheets 和 Slides 快速确认系统自动应用的分类标签
+# Google Drive 与文档应用简化自动分类标签确认
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-09
 
-博客介绍 Google Workspace 更新：当 AI 分类或默认分类规则自动为文件应用单个标签时，拥有修改权限的用户可在顶部横幅直接看到 Accept 和 Edit 按钮，一键确认或进入 Labels 侧边栏修改；侧边栏也新增 Accept label 按钮。此前只显示 Review 按钮，需多步操作。若自动应用多个标签，横幅仍显示 Review。
+博客介绍，Google Drive、Docs、Sheets 和 Slides 当时简化了 AI 或默认规则自动分类标签的确认。仅有单个自动标签且用户有权修改时，顶部横幅直接显示 Accept 和 Edit，侧栏也新增 Accept label；若自动应用多个标签，仍显示 Review，需到侧栏检查。该变化默认开启，无新增管理员或用户设置。
 
 ### 用途
 
-管理员和用户可了解该标签确认交互变化：无需新增管理或用户设置，默认开启；可用于更新组织内部的数据分类操作指引和培训材料。
+减少确认自动分类的点击步骤，帮助组织维护准确的标签元数据，同时保留修改和逐项复核入口。
 
 ### 证据与限制
 
-适用于 Business、Enterprise、Education 等特定版本；AI 分类仅限 Enterprise Plus、Frontline Plus 及指定 AI add-on。逐步推出自 2026 年 11 月 9 日起，功能可见最长需 15 天。
+仅改善确认交互，不证明自动分类准确率提升。2026年11月9日起分批推出；默认分类覆盖公告所列版本，AI 分类仅覆盖 Enterprise Plus、Frontline Plus 及指定附加服务。
 
 [原文](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html)

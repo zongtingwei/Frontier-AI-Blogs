@@ -42,10 +42,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:53+00:00",
   "content_updated_at": "2026-12-17T03:21:46+00:00",
-  "path": "articles/openai/2026/062ab09e0119b326dbd6"
+  "path": "articles/openai/2026/062ab09e0119b326dbd6",
+  "classification_input_hash": "55e60fb548f15b71821f3c4f5272185f22f7d0ca5a113bb2538df5f7a4fff5cf"
 }

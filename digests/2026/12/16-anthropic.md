@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;15 | [Design and Slides are now generally available in Claude Desktop on 3P](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) | [↗](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) |
+| 2026&#8209;12&#8209;15 | [Claude Desktop 3P 正式开放 Design 与 Slides](../../../articles/anthropic/2026/f4292cfaff6880e0e600/README.md) | [↗](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) |
 | 2026&#8209;12&#8209;15 | [Claude Desktop 的 SSH 会话正式发布](../../../articles/anthropic/2026/e51626a89019671c6737/README.md) | [↗](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available) |
 | 2026&#8209;12&#8209;15 | [Claude Code 推出 MCP 事件订阅测试版](../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.md) | [↗](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code) |
 | 2026&#8209;12&#8209;15 | [Anthropic Economic Index 2026年12月数据发布](../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.md) | [↗](https://www.anthropic.com/research/economic-index-data-release-december-2026) |
@@ -23,7 +23,7 @@
 | 2026&#8209;12&#8209;15 | [Anthropic威胁情报报告：解散利用Claude为俄军欺骗性招募外国人的行动GTG-23003](../../../articles/anthropic/2026/8613b98d30c20058ed6a/README.md) | [↗](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) |
 | 2026&#8209;12&#8209;15 | [Claude Max 计划上线个人资料与用户名测试功能](../../../articles/anthropic/2026/6a3eaecacc623739442c/README.md) | [↗](https://claude.com/changelog/claude-profiles-on-max-plans) |
 | 2026&#8209;12&#8209;15 | [Claude Code 网页与桌面版加入语音对话](../../../articles/anthropic/2026/40246fadd0184db6970b/README.md) | [↗](https://claude.com/changelog/voice-conversations-in-claude-code) |
-| 2026&#8209;12&#8209;15 | [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
+| 2026&#8209;12&#8209;15 | [Anthropic 提出前沿 AI 公司嵌入式独立评估的政策原则](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
 | 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
 | 2026&#8209;12&#8209;10 | [Claude Desktop 第三方版本新增记忆关闭控制](../../../articles/anthropic/2026/2bda5af3cc6b4e0846a7/README.md) | [↗](https://claude.com/changelog/desktop-turn-off-memory) |
 

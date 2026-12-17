@@ -1,17 +1,17 @@
-# Dark Mode Available for Google Tasks on iOS
+# Google Tasks for iOS Gains Dark Mode
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-12-03
 
-The blog says Google Tasks on iOS 13 will automatically follow the system setting when it is set to Dark. Dark theme was described as improving viewing in low-light conditions and preserving battery life; the feature was already available on Android at the time.
+The blog announced that Google Tasks would automatically respect the system default setting when it was set to Dark on iOS 13, while the feature was already available on Android. Google described dark theme as providing a better viewing experience in low-light conditions and preserving battery life. Both Rapid and Scheduled Release domains began a gradual rollout on December 3, 2019, taking up to 15 days for feature visibility, across all G Suite editions.
 
 ## Practical use
 
-Users on iOS 13 can enable the system dark appearance and have Google Tasks follow it without a separate in-app switch.
+This confirms the system-driven behavior on iOS 13 at the time, along with the rollout date and edition coverage, without requiring a separate in-app switch.
 
 ## Evidence and limitations
 
-The announcement concerns iOS 13 system settings and the rollout described at the time. It provides no independent battery measurements.
+The viewing and battery benefits are product claims without quantified testing in the announcement. It describes historical behavior and does not establish how current clients operate.
 
 [Source](https://workspaceupdates.googleblog.com/2019/12/dark-mode-google-tasks.html)

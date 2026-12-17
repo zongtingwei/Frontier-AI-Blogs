@@ -1,17 +1,17 @@
-# Gmail: Contacts Auto-Add Preference
+# Gmail Contacts Auto-Add Preference
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-04-07
 
-The blog announces that Gmail users can now choose whether to auto-add contacts after messaging them, via the Create contacts for auto-complete section on the Gmail settings page. The feature targets domains on the Rapid release track and supports all languages Gmail supports.
+The blog reported that Gmail users could then choose whether contacts were automatically added after messaging them. The feature applied to the Rapid Release track, covered Google Apps, Google Apps for Business, Government, and Education, and supported all Gmail languages. Users could access it by opening Gmail settings and scrolling to the Create contacts for auto-complete section.
 
 ## Practical use
 
-Users can turn off automatic contact addition to keep their contact lists free of redundant entries.
+Gives a precise location for the historical contact preference and identifies its release track, supported editions, and language coverage.
 
 ## Evidence and limitations
 
-The Rapid track refers to domains with the Enable scheduled releases checkbox disabled; the blog does not state whether administrators can control this option centrally.
+This short 2011 notice did not state the default preference or provide contact-management outcomes, adoption data, or information about later changes.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/gmail-contacts-auto-add-preference.html)

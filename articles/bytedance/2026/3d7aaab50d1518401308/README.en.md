@@ -1,17 +1,17 @@
-# More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5
+# Seedream 5.5 Introduces More Realistic Images and Stable Editing Across 100 Rounds
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-09
 
-ByteDance introduces Seedream 5.5, its new image generation model, with three headline upgrades: pixel-level preservation of unedited regions supporting around 100 rounds of continuous editing; native RGBA image generation with alpha channels for transparent-background assets usable directly in layout compositing; and improved realism in lighting, materials, and skin texture, plus better rendering of small Chinese and English text. Official evaluations show usability improvements over Seedream 5.0 Pro across six scenarios, with severe text error rates reduced to 0.4% and minor error rates to 1.7%, and leading results versus GPT Image 2.5 Sunburst and Nano Banana 2.1 on text structure and text-to-image realism comparisons.
+Seedream 5.5 was introduced with pixel-level preservation of unedited regions, support for 100 editing rounds on the same image, native alpha-channel assets with full or partial transparency, and improved realism and dense small-text rendering. Official MagicArena evaluations across six scenarios reported higher quality and usability than Seedream 5.0 Pro, a +55.62% GSB score for image-to-image realism, and severe and minor text corruption rates of 0.4% and 1.7%.
 
 ## Practical use
 
-Helps visual creators assess the model's capabilities in multi-round iterative editing, cutout-free asset production, and dense small-text rendering, for deciding whether to adopt it in image generation workflows for e-commerce, film, and design.
+It provides functional and evaluation reference points for continuous refinement, complex occlusion handling, reusable transparent assets, and Chinese and English text-image generation in professional production.
 
 ## Evidence and limitations
 
-Data comes from ByteDance's own MagicArena evaluations and GSB expert comparisons, i.e., vendor-reported results; demos such as the 100-round editing were officially selected with no third-party reproduction; the Pro version was not yet released at the time.
+The examples, MOS, GSB, and corruption rates are vendor-reported, without a complete evaluation set or independent replication, so leadership cannot be assumed across all scenarios. The later Pro version was only a stated plan.
 
 [Source](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)

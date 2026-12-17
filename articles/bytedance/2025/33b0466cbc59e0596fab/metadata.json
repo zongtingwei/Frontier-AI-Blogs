@@ -42,7 +42,7 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:16+00:00",
   "content_updated_at": "2026-12-16T10:17:49+00:00",
   "path": "articles/bytedance/2025/33b0466cbc59e0596fab",
@@ -50,5 +50,6 @@
     "https://seed.bytedance.com/zh/blog/seed-research-通用机器人模型-gr-3-发布-支持高泛化-长程任务-柔性物体双臂操作"
   ],
   "source_identity": "seed:1788419707282",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "705513e2c97a4d622cfd95003247789ec52377201705a397984caa66c8399198"
 }

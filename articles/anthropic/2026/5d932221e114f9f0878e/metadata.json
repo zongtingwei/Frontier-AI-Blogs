@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "you can now have Claude send a session's files to the `http` servers in `managedMcpServers` and save the files those servers send back"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:39+00:00",
   "content_updated_at": "2026-12-17T03:21:39+00:00",
-  "path": "articles/anthropic/2026/5d932221e114f9f0878e"
+  "path": "articles/anthropic/2026/5d932221e114f9f0878e",
+  "classification_input_hash": "c297756e2a299a2c963697796748f07bac97eade642843bebe57288912455f3d"
 }

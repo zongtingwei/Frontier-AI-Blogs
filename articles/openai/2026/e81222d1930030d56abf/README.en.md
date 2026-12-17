@@ -4,14 +4,14 @@
 
 Published: 2026-12-11
 
-A customer story describes how Mozilla built a multi-agent security testing pipeline around GPT-6 Cyber: Python wrappers around the Codex SDK handle orchestration, an agent in an independent VM per target proposes vulnerability hypotheses and validates them with Mozilla's own fuzzing tools, then a second agent reviews authenticity (e.g., whether crashes were caused by artificially altered code) and severity. In roughly three weeks of testing, 146 vulnerabilities were found, 17 of them high-severity; Mozilla also reports its 2026 security program found and fixed about 8x as many bugs as in 2025. A variant scan based on 198 high-severity bugs fixed in 2023 found 14 new vulnerabilities, 3 of them high-severity.
+The blog describes how Mozilla built an agentic workflow with GPT-6 Cyber and found 146 Firefox vulnerabilities in roughly three weeks of live-code testing, 17 of them high-severity. The pipeline, orchestrated in Python via the Codex SDK, ran each target in an isolated VM, required findings to pass deterministic checks such as crash test cases, then had a second agent validate them and rate them against Mozilla's threat model before engineer review and patch submission. Mozilla also used GPT-6 Cyber for variant scanning: one run over 198 targets derived from a high-severity 2023 fixed bug found 14 new vulnerabilities, 3 of them high-severity.
 
 ## Practical use
 
-Shows how to build an agent-based vulnerability discovery workflow on top of existing security tooling (fuzzing, threat models, Bugzilla feedback), including dual verification gates to reduce false positives, deterministic crash testing, engineer review of patches, and iterating agent instructions using reviewer feedback.
+Shows how to combine LLM agents with existing fuzzing tools, threat-model documentation, and dual-stage validation to cut false positives while producing reproducible test cases and patch suggestions; also useful as a reference for a feedback loop that continuously improves agent instructions using engineer input from Bugzilla, Slack, and code reviews.
 
 ## Evidence and limitations
 
-The bug counts, the 8x improvement, and Pwn2Own performance are Mozilla's self-reported figures and claims from around October 2026, with no independent audit attached to the blog. The causal link between vulnerability discovery, fix speed, and actual security improvement is unverified.
+The data is self-reported in a Mozilla-OpenAI customer case study, including claims that 2026 discoveries and fixes were roughly eight times 2025's, and has not been independently verified. Findings depend on Mozilla's toolchain and threat model, so conclusions do not necessarily transfer to other codebases; fix outcomes and Pwn2Own 2026 results are company-reported.
 
 [Source](https://openai.com/business/customer-stories/mozilla-firefox-security)

@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "uses Gemini to analyze your form responses, uncover key trends, and recommend next steps"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:50+00:00",
   "content_updated_at": "2026-12-16T10:17:16+00:00",
   "path": "articles/google/2026/9e323c37109d16218f2c",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4134091257092678721",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "e118c31a413d0e9c60679992f7c4380aa91a14080b9a03f74180140f10a00e16"
 }

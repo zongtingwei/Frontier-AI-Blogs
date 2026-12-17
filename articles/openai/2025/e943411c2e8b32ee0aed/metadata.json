@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "f4efa30e3bfef29fcabfba17b40df8e4a1c21507c8d45ab2db5f142bcdbe0aa1",
   "word_count": 375,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "two open-weight reasoning models post-trained from the gpt-oss models and trained to reason from a provided policy in order to label content under that policy"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
   "last_checked_at": "2026-12-17T03:25:49+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2025-10-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "50fbe102d7b5c80788a317acf66a20ea6c0452af14b1c01c3840531692320cb4"
 }

@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we rely on proxies: evaluations and observations in more constrained settings"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-04T02:16:54+00:00",
   "content_updated_at": "2026-12-17T03:21:54+00:00",
-  "path": "articles/openai/2026/945434b71ed25cba0649"
+  "path": "articles/openai/2026/945434b71ed25cba0649",
+  "classification_input_hash": "b99cfa86d7f16825424e0071606be26af0e8e5db7988aca5c3fe6382e2a16fca"
 }

@@ -34,13 +34,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen-Image-3.0, the third-generation foundational image generation model in the Qwen-Image series."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:59+00:00",
   "content_updated_at": "2026-11-16T08:38:59+00:00",
   "path": "articles/qwen/2026/20f3adc106bb4630636a",
   "aliases": [],
   "source_identity": "qwen:qwen-image-3.0",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "9cb1c6ce48def6e834def5ab072326eb7f4c38895f036da7a0fcd0bfa7789522"
 }

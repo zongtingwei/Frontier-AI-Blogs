@@ -33,10 +33,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences",
+    "productivity": "Live progress and steps: Show a real-time status label (such as \"Thinking…\" or \"Searching documentation…\") with a list of intermediate steps."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/google/2026/54821588c30fdc9d0d64"
+  "path": "articles/google/2026/54821588c30fdc9d0d64",
+  "classification_input_hash": "9695a3d8717d24ed15cf6a7811afa1378521f37f7bb3898d2263ff804440e009"
 }

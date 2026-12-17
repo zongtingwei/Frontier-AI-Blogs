@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an insurer would need a detailed understanding of that developer’s testing practices, the security of their internal testing infrastructure, the model’s alignment properties"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:53+00:00",
   "content_updated_at": "2026-12-17T03:21:46+00:00",
-  "path": "articles/openai/2026/07658956d3a447949aaa"
+  "path": "articles/openai/2026/07658956d3a447949aaa",
+  "classification_input_hash": "51077c03230f53a383c76e8f0fa46bf63d0572401116631f5284e007c30230ce"
 }

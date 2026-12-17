@@ -57,8 +57,13 @@
     "checked_at": "2026-12-17T03:37:29+00:00"
   },
   "content_updated_at": "2026-12-17T03:37:29+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-17T03:37:29+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Live 1 advances real-time speech and interactive audio capabilities to the Gemini model family."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T03:37:29+00:00",
+  "classification_input_hash": "1d49eb79285398d51b3fd5e5328bb85b47f9a547f7fc59f1a30a5ffce56541c0"
 }

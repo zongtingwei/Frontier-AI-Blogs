@@ -4,14 +4,14 @@
 
 Published: 2025-08-07
 
-The article describes GPT-5's safe-completions method, which shifts safety training from deciding whether to comply with or refuse a user's input toward constraining the output itself: unsafe responses are penalized by severity, and helpfulness is rewarded within safe responses. For ambiguous dual-use questions, the model can offer high-level explanations, partial answers, or safe alternatives. The official report says both safety and helpfulness improved in production-model comparisons and controlled experiments, with lower harm severity from erroneous outputs.
+OpenAI introduced a safe-completion training method in GPT-5 that shifts safety training from setting refusal boundaries based on user input toward focusing on the safety of model outputs. It uses two training parameters: a safety constraint that penalizes responses violating safety policies more heavily as severity increases, and helpfulness maximization that rewards safe responses aligned with user goals or provides informative refusals with safe alternative suggestions. Official reports state that compared with refusal-based training, the method improves both safety and helpfulness on dual-use questions (e.g., fireworks, biology, and cybersecurity) and produces lower severity when errors occur.
 
 ## Practical use
 
-It offers a reference for designing training objectives and evaluations for dual-use tasks, allowing simultaneous assessment of whether outputs are safe, whether safe responses are helpful, and how severe mistakes are.
+Helps readers understand the shift in handling dual-use prompts: from input-level binary refusal to output-level safety control, useful for comparing behavioral differences between safety training approaches (refusal vs. safe-completion).
 
 ## Evidence and limitations
 
-The article does not present specific figures from charts or full experimental methods; differences between production models cannot be attributed solely to this training method, and helpfulness metrics are limited to safe responses. The results do not mean all dangerous outputs are eliminated.
+Data come from OpenAI's own comparative report (GPT-5 Thinking vs. OpenAI o3), including production model comparisons and controlled experiments, all self-reported; the blog gives no specific scoring numbers and does not cover all risk areas.
 
 [Source](https://openai.com/index/gpt-5-safe-completions)

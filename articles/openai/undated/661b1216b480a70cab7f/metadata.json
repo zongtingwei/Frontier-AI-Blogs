@@ -23,9 +23,13 @@
   "language": "en-US",
   "content_hash": "a7474f4866b411b34de096fb9d3ebe75d8064c6d4c76c6b77e3890b4b66ae577",
   "word_count": 377,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "human reviewers play an integral role in identifying and disrupting malicious uses of AI"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
   "last_checked_at": "2026-12-17T03:21:38+00:00",
   "last_error": null,
@@ -42,5 +46,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bdf363ec97a0582a59fc402bb7c367cf7bd9b69b5b67a687d98c85ed841061bd"
 }

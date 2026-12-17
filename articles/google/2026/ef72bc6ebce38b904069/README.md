@@ -1,17 +1,17 @@
-# Google Vids 支持上传图片创建自定义头像
+# Google Vids自定义头像图片上传功能暂停发布
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-02
 
-博客介绍 Google Vids 新增通过上传图片创建自定义头像的功能，用户可从本地、Drive 或 Photos 选择图片，并在 Vids 内清理背景、调整光线或添加装饰，头像保存到项目中以便在视频内复用。2026年11月3日更新说明该功能推出已暂停，恢复时间待定，原发布时间表相应调整。
+博客介绍Google Vids可从本机、Drive或Photos上传图片制作自定义头像，并在Vids内清理背景、调整光照或添加节日装饰。头像保存在项目中，可在同一视频内重复使用；该功能没有管理员控制，原计划适用于多类Workspace、个人账号及附加许可。
 
 ### 用途
 
-帮助 Google Workspace 管理员和用户了解该头像上传功能的用途、无管理控制项的设置说明，以及适用的各版本和附加订阅范围。
+发布后可让创作者用自有形象统一视频中的头像外观，并在项目内复用，减少重复制作和保持视觉一致。
 
 ### 证据与限制
 
-博客发布时功能推出处于暂停状态，Rapid 与 Scheduled Release 域的上线时间均为 TBD，实际可用性以官方后续更新为准。
+2026年11月3日更新明确暂停发布，Rapid和Scheduled Release时间均为待定，恢复时间未给出，因此套餐列表不代表当时已可使用。原文开头还存在内容截断，未提供生成质量或审核限制等细节。
 
 [原文](https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html)

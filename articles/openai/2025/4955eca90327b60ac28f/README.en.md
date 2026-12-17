@@ -4,14 +4,14 @@
 
 Published: 2025-09-02
 
-The article previews OpenAI's 120-day plan for improvements around psychological distress response and teen protection, advised by a council of wellbeing and AI experts and a global physician network. Plans include routing some conversations with detected acute distress to reasoning models, linking parent and teen accounts, default age-appropriate rules, disabling some features, and distress notifications; emergency help and connections to trusted contacts are also directions.
+OpenAI outlines planned ChatGPT safety improvements over the next 120 days: conversations showing signs of acute psychological distress will be routed to reasoning models such as GPT-5-thinking, and parental controls will launch within a month, including account linking, age-appropriate model behavior rules, disabling memory and chat history, and parent notifications when teens show acute distress. The work is guided by the Well-Being and AI expert council and a Global Physician Network spanning 60 countries with over 250 doctors, of whom more than 90 have participated in research on model behavior in mental health contexts.
 
 ## Practical use
 
-Useful for understanding how sensitive-scenario product design combines expert input, model routing, and family controls, and for distinguishing deployed measures from features still to come.
+Provides a concrete roadmap of ChatGPT's mental health and teen protection features, including the expert consultation mechanism, the design of real-time routing to reasoning models, and the specific parental control feature list—useful as a reference framework for evaluating AI product safety design.
 
 ## Evidence and limitations
 
-The article mostly describes plans at the time and does not prove the features were all live. Safety rule adherence and adversarial robustness testing are not evidence of clinical mental health effectiveness, and no data is given on distress-detection accuracy or the real-world effect of parent notifications.
+This is an official announcement of plans; parental controls and routing features were not all live at the time. Claims of improved model safety compliance are based on OpenAI's own testing (GPT-5 system card) without independent verification, and the post offers no evaluation data or clinical results.
 
 [Source](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone)

@@ -4,14 +4,14 @@
 
 Published: 2026-03-25
 
-OpenAI announced a public Safety Bug Bounty program focused on identifying AI abuse and safety risks across its products, complementing its existing Security Bug Bounty program. The scope covers agentic risks (such as third-party prompt injection and data exfiltration, requiring at least 50% reproducibility), MCP-related risks, leakage of inference-related proprietary information, and account and platform integrity bypasses. Jailbreaks themselves are out of scope, but OpenAI will occasionally run private bounty campaigns targeting specific harm categories such as Biorisk.
+OpenAI announced a public Safety Bug Bounty program focused on identifying AI abuse and safety risks in its products, complementing its existing Security Bug Bounty. It covers three categories: agent-related risks (third-party prompt injection and data exfiltration requiring at least 50% reproducibility, agent products performing forbidden actions at scale on OpenAI sites, and MCP testing that must comply with third-party service terms), leakage of OpenAI proprietary information through model outputs and inference, and account/platform integrity issues such as bypassing anti-automation controls, manipulating account trust signals, or evading restrictions and bans. Submissions are triaged by the Safety and Security Bug Bounty teams and may be reassigned between the two programs; jailbreaks are out of scope, private bounty campaigns targeting specific harms (e.g., Biorisk content for ChatGPT Agent and GPT-5) run periodically, and generic content-policy bypasses without demonstrable safety or abuse impact are excluded.
 
 ## Practical use
 
-Readers learn the program's specific reporting scope, judging criteria (e.g., prompt injections require 50%+ reproducibility), and exclusions, helping security researchers decide which findings are submittable and how to apply to participate.
+Helps security researchers understand the program's accepted scope, concrete submittable scenarios (prompt injection, data exfiltration, account integrity bypasses), and clear exclusions, so they can judge which findings are worth submitting and to which program.
 
 ## Evidence and limitations
 
-The content is an official program announcement describing only scope and submission rules; it includes no discovered vulnerabilities, reward amounts, or actual results. Generic content-policy bypasses outside scope are not accepted.
+The program covers the AI-specific safety scenarios listed in the blog; out-of-scope findings are considered case by case only when they cause direct user harm with actionable fix steps. Jailbreaks and generic content-policy bypasses are explicitly excluded, and specific harm types such as Biorisk are handled via separate, application-based private campaigns.
 
 [Source](https://openai.com/index/safety-bug-bounty)

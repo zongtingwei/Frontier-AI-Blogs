@@ -1,0 +1,69 @@
+{
+  "id": "b658d3f9fbdc15ba9273",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2605.30280",
+  "canonical_url": "https://arxiv.org/pdf/2605.30280",
+  "final_url": "https://arxiv.org/pdf/2605.30280",
+  "aliases": [
+    "https://arxiv.org/pdf/2605.30280"
+  ],
+  "published_at": "2026-06-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/b658d3f9fbdc15ba9273",
+  "content_hash": "e82336bba924ad39fb5544cdc629460b64c1def3fe2541129e4cbb5d0331e0b7",
+  "file_hash": "f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d",
+  "file_path": "files/f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d",
+      "content_hash": "e82336bba924ad39fb5544cdc629460b64c1def3fe2541129e4cbb5d0331e0b7",
+      "path": "files/f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d.pdf",
+      "archived_at": "2026-12-17T05:49:32+00:00"
+    }
+  ],
+  "word_count": 19832,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T10:19:19+00:00",
+  "first_archived_at": "2026-12-17T05:49:32+00:00",
+  "last_checked_at": "2026-12-17T05:49:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwenvla"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments Qwen Team",
+    "reason": "Authored by the Qwen Team (Alibaba).",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-16T13:01:15+00:00"
+  },
+  "content_updated_at": "2026-12-17T05:49:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a unified vision-language-action model for heterogeneous embodied decision-making"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T05:49:32+00:00",
+  "classification_input_hash": "c7c431bdc62372c8db14335bec5cc34189149edf4d63f63578e9caf94eedc186"
+}

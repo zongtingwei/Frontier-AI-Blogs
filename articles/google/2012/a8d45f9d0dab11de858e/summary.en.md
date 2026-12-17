@@ -1,30 +1,30 @@
 ---
 article_id: a8d45f9d0dab11de858e
 source_content_hash: 2b758f151f3465f77c5e73541cb4c45c0680286c4b03be6ee615db97b39dc2e3
-source_summary_hash: 48f8ce72fbf89035d2edb90fe4c03947fcb754bc48cb3c907cf85de900143a3d
-generated_at: '2026-11-16T12:58:10+00:00'
+source_summary_hash: a97f87db2048e19cabffff63c07d3426c9c757b66d32e3be21463f281b162a0b
+generated_at: '2026-12-17T05:41:39+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: glm-5.3-flash
 source_anchor: The following features are now available to domains following the Scheduled
   Release track
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T12:58:10+00:00'
-  input_hash: 23133960278e8da835bba33c972899eb3dc19713789041183d082971d6f2f766
+  checked_at: '2026-12-17T05:42:40+00:00'
+  input_hash: 5f47a07eef91fd9929206a13318bcd6b9e086e8dfe32061f91b1cb88233f987c
 ---
 
-# Scheduled Release Adds a New Sites Upload Interface
+# Scheduled Release track features update 2/21/12
 
-The blog states that domains on the Scheduled Release track now have a new interface for uploading images and attachments in Sites. It also says there were no new features to announce for the items intended for release on February 28.
+This Google Apps update announcement states that domains on the Scheduled Release track now have the new interface for uploading images and attachments in Sites. No new features are announced for the February 28 release to that track. The update applies to Google Apps, Google Apps for Business, Government, and Education editions.
 
 ## Practical use
 
-It helps administrators identify the Sites interface update available to Scheduled Release domains and plan user guidance accordingly.
+Helps Google Apps administrators on domains with the Scheduled Release option know that the Sites upload interface update is live and that nothing new ships on February 28, so they can plan internal notifications.
 
 ## Evidence and limitations
 
-The post only identifies an upload-interface change and gives no interaction details. The February 28 item was a planned release date, not confirmation of completion, and the update applied only to domains with Scheduled Release enabled.
+Applies only to domains with the Scheduled Release option enabled in the admin control panel; the post reflects the product state at the time and not later changes.
 
 [Source](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_21.html)

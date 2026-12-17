@@ -1,30 +1,30 @@
 ---
 article_id: b9c802eed4d0e6598329
-source_content_hash: 20731802078cc5b1b619762f89f9887e3bc2e01475c7c4f8693e1a7fe99ab17c
-source_summary_hash: 22578d4fbf06db60f152d43e423e0d25e2747922090bbe88af190d7ca245dede
-generated_at: '2026-11-16T12:54:09+00:00'
+source_content_hash: 27b664c515c1b37df8303273295fce7d6eba957debc3adcaf8358a786f98e5c0
+source_summary_hash: 57f717ecc23e6c3b2eb22d8b178d22366e0c737c8a599c9ce6766aa972fb4a0f
+generated_at: '2026-12-17T05:37:35+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: This victory marks the first time a Chinese robot soccer team has won
-  in the AdultSize league
+model: k3.1-pro-highspeed
+source_anchor: This key technology was co-developed by the ByteDance Seed team and
+  Professor Zhao Mingguo's research team at Tsinghua
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:54:09+00:00'
-  input_hash: ca495568edef8d6edeae7b35aa78ed7aba78f38949cc9cc454422f611f4f4dfa
+  checked_at: '2026-12-17T05:37:35+00:00'
+  input_hash: 11f9b20e74fc74c7673863510398f40752af59b3c45231d2fa572f12d598d72b
 ---
 
-# ByteDance Seed helps Tsinghua win RoboCup Humanoid AdultSize championship
+# HumanoidKick Helps Tsinghua Win the RoboCup AdultSize Championship
 
-In August 2025, the Tsinghua Hephaestus team won the RoboCup Soccer Humanoid League AdultSize competition in Salvador, Brazil — the first time a Chinese robot soccer team won in that league. The key locomotion technology, HumanoidKick, was co-developed by ByteDance Seed and Professor Zhao Mingguo's team at Tsinghua; it is a vision-based end-to-end deep reinforcement learning algorithm covering ball finding, chasing, and kicking, with precise modeling and domain randomization to bridge the simulation-to-reality gap. Tsinghua won group matches 6-3, 16-0, and 9-0, the semi-final 12-0, and the final 5-2.
+The 2025 RoboCup Humanoid League AdultSize competition concluded in Salvador, Brazil, with Tsinghua Hephaestus winning 12-0 in the semifinal and 5-2 in the final. The blog described this as the first AdultSize title for a Chinese robot soccer team. ByteDance Seed and Professor Zhao Mingguo's Tsinghua team jointly developed and validated HumanoidKick, using vision-based end-to-end deep reinforcement learning to unify ball finding, chasing, and kicking, with precise modeling, domain randomization, and parallel training across thousands of environments for simulation-to-real transfer.
 
 ## Practical use
 
-Shows how end-to-end reinforcement learning was deployed on real humanoid robots, including millisecond-level vision-action coordination, autonomous decision-making, and sim-to-real training strategies — methodological reference for robotics researchers and engineering teams.
+The case illustrates direct visual-to-locomotion control and the integration of fragmented skills into match strategies, offering a reference for real-time humanoid decision-making and simulation transfer. It also highlights decentralized computing, real-time dynamic response, and hardware-algorithm co-optimization.
 
 ## Evidence and limitations
 
-Competition results and algorithm performance are the team's self-reported experience in a specific event; the blog also contains Seed recruiting information and is team-promotional content.
+The evidence came from one specific soccer competition and accounts by the collaborators. The scores and championship establish performance under that ruleset, not general-purpose robot capability or performance in other dynamic tasks. No independent baseline, ablation, or numerical response-speed comparison was provided, and transfer to practical general-purpose applications remained an aspiration.
 
 [Source](https://seed.bytedance.com/en/blog/bytedance-seed-helps-tsinghua-win-robocup-championship)

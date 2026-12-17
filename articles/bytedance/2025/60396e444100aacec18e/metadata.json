@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Powered by just a single transformer—without any bespoke architecture, the model delivers strong visual pretraining capability."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:14+00:00",
   "content_updated_at": "2026-12-16T10:17:41+00:00",
   "path": "articles/bytedance/2025/60396e444100aacec18e",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/depth-anything-3-单一-transformer-架构实现任意视角空间重建"
   ],
   "source_identity": "seed:1764215765565",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "a4da1fc93dc7fa46cd659080c75af2f9e2bb7468347699fd32dd51f7e323735a"
 }

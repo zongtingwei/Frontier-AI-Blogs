@@ -15,6 +15,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;04 | [Introducing Hy4](../../../../articles/tencent/2026/28ee44f671f2b5ae5145/original.md) | [↗](https://hunyuan.tencent.com/hy4) | — |
+| 2026&#8209;11&#8209;04 | [Tencent Releases Open-Weight Hy4 with Vision and Long-Horizon Capabilities](../../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.en.md) | [↗](https://hunyuan.tencent.com/hy4) | [Chinese](../../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) |
 
 </details>

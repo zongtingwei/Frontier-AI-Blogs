@@ -44,10 +44,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The model adopts the MoE architecture, with a total parameter of 200B and an activation parameter of 20B"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:38+00:00",
   "content_updated_at": "2026-12-17T03:27:30+00:00",
-  "path": "articles/bytedance/2025/fbe3321003c6dd4770aa"
+  "path": "articles/bytedance/2025/fbe3321003c6dd4770aa",
+  "classification_input_hash": "beab6bf50e70751de065cff36a07b529459b4596bc72006ffff0d9a6112c8baa"
 }

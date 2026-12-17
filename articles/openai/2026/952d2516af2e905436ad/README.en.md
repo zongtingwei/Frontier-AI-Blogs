@@ -1,17 +1,17 @@
-# Control Room: a centralized stop system for research model workloads
+# Control Room
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-09
 
-The article describes Control Room in OpenAI's research infrastructure: once workloads receive a task identifier, every inference request is checked for authorization by the inference layer, allowing monitoring systems to halt tasks across models and engines. OpenAI states that after receiving a stop command, further model output is blocked within up to 35 seconds, with the delay attributable to authorization caching; at the time, the fail-closed mechanism that rejects inference on failure covered frontier-model research tasks, with rollout to remaining research tasks still in progress.
+OpenAI introduces Control Room, a central system for tracking model workloads across its research infrastructure and quickly halting them when safety or security issues arise. Workloads request a job_id at startup, and inference engines verify with Control Room before each response, rejecting requests for terminated jobs; the maximum time from an intervention decision to stopping model output is 35 seconds (attributed to the authorization cache layer). The system is fail-closed: if Control Room is down or disabled, all inference requests are rejected until the service recovers.
 
 ## Practical use
 
-Provides an architecture reference for training and evaluation platforms on centralizing stop authority at the inference layer, avoiding reliance on frequently changing task codes, and adopting fail-closed behavior.
+Offers a reference design for centralized kill-switch mechanisms over training and evaluation inference workloads: the division of responsibilities between the workload layer and the inference layer, job_id-based authorization, the fail-closed principle, and tolerance for anomalous workload code.
 
 ## Evidence and limitations
 
-The 35 seconds is counted from receipt of the stop command and excludes the time needed to detect a risk; the mechanism targets further inference output, and the article does not state that it can revoke completed actions or terminate all external tool activity, nor does it provide independent reliability verification.
+The post describes OpenAI's internal deployment for research-side workloads at the time; the external model-serving stack, being already centralized, did not use the system. The 35-second figure is an officially reported upper bound being optimized toward zero, fail-closed coverage then applied to frontier-model research workloads with rollout to the rest ongoing within days, and descriptions of monitoring integration and a DNS incident come from OpenAI's own reporting as background links.
 
 [Source](https://openai.com/index/control-room)

@@ -74,10 +74,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed1.5-VL is a state-of-the-art vision-language multimodal large model developed by Seed. Pre-trained on over 3T multimodal tokens"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:33+00:00",
   "content_updated_at": "2026-12-17T03:27:00+00:00",
-  "path": "articles/bytedance/2025/103fdba8be0188a7464b"
+  "path": "articles/bytedance/2025/103fdba8be0188a7464b",
+  "classification_input_hash": "2a369ac43233ac5f349a5b8533cd49b9a78a1bdd84cef7a4561cc472b782c26a"
 }

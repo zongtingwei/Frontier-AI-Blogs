@@ -43,11 +43,12 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/2ebc386c8531a478e075",
   "aliases": [],
   "source_identity": "qwen:qwen-robotworld",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "f310928bc7faefd18b6126e1e62afe22ef94450369d7c6f9ad574f1ab8582e12"
 }

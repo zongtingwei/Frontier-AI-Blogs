@@ -1,29 +1,29 @@
 ---
 article_id: 6023f76c84c69ab1d358
-source_content_hash: aa868633b4b9342c06ed892f7da8f2ae2b3564306a453de04653f173a39298c9
-source_summary_hash: 691ae8ef47f7649b2a2e7e496f399b5510eb094d5fa6d598ef55d79f10fe7936
-generated_at: '2026-11-16T08:45:06+00:00'
+source_content_hash: 6966ba6926f438b10b15f24f2ee4991d867f00d8c4a0138dc24cb35756f5c7f2
+source_summary_hash: d83dfdd42f438ec5554f4e99249e9f68bddafac985fa4861d0865e558977316b
+generated_at: '2026-12-16T12:53:51+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: adjust the playback speed of individual video clips directly within
+model: k3.1-pro-highspeed
+source_anchor: This update gives creators precise control over pacing and scene timing
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:42+00:00'
-  input_hash: 8f2ab02b8a0dc0f34d82cbdd0e535278221199ca9116e4483afa386c17736b95
+  checked_at: '2026-12-16T12:53:51+00:00'
+  input_hash: 81d1cf6513642e8d25455533b21838238eb1a4d26fa4a9b1040e2828e969bdc7
 ---
 
-# Adjust video clip playback speed directly in Google Vids
+# Adjust individual video clip speed in Google Vids
 
-Google's official Workspace update blog announced that Google Vids now lets users adjust the playback speed of individual video clips without third-party editing software. Speeds can be increased up to 2x to compress lengthy presentations or slowed to 0.25x to highlight technical steps and interface actions. The feature requires no admin or end-user settings and rolls out gradually to Rapid Release and Scheduled Release domains starting October 16, 2026, with visibility taking up to 15 days.
+Google Vids added playback speed controls for individual video clips, allowing creators to adjust pacing and scene timing directly in the editor. Footage could be accelerated up to 2x to condense long demonstrations, or slowed to 0.25x to emphasize interface steps and details in technical tutorials.
 
 ## Practical use
 
-Teams using Google Vids gain precise control over video pacing, such as speeding up software demos or slowing down technical tutorial steps. Availability covers Workspace customers, Workspace Individual subscribers, and personal Google accounts.
+Creators could set different speeds for software demonstrations, procedural steps, and key visuals without third-party editing software, controlling the pace and information density of each scene.
 
 ## Evidence and limitations
 
-The post describes the feature and rollout plan as of publication, and gradual rollout may take up to 15 days to become visible. It does not mention mobile performance or other advanced editing capabilities.
+The announced speed range was 0.25x to 2x, and no additional editing capabilities were specified. There were no admin or end-user settings. Gradual rollout of up to 15 days began October 16, 2026 for Workspace, Workspace Individual, and personal account users.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html)

@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "96cbba2543eed33ce86302f7273b9524aa361a5ea752abd6ef1b238021ceaac9",
   "word_count": 1737,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑Red is trained using self-play reinforcement learning, where the model and a collection of diverse defender LLMs are trained simultaneously on a broad set of red-teaming scenarios."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
   "last_checked_at": "2026-12-17T03:23:09+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   "page_published_at": "2026-07-15",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ed7b8a9a396253cfc1e610b7bb31fb1f6733ce342972c28c3be8da537ae128c2"
 }

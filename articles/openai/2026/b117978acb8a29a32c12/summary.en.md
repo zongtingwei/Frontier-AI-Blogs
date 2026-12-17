@@ -1,30 +1,30 @@
 ---
 article_id: b117978acb8a29a32c12
-source_content_hash: 5ee2ee03244aeede21a449558e072e5648d37617d2b38658559b1eea98b7a7f3
-source_summary_hash: 4d75c7cda341fda7fa58f61785995afc889e54d20e954d5551aca30d8c5bd982
-generated_at: '2026-12-03T01:54:43+00:00'
+source_content_hash: c05d35ba2921e5dd825e8a6b2c3afc672c55bd45a01517bebac558658ffbbded
+source_summary_hash: 266bd7bba2381b8e2ccb40edf2848f12c479b3924e238604b503f46f40041685
+generated_at: '2026-12-17T05:41:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Lockdown Mode deterministically disables certain tools and capabilities
-  in ChatGPT that an adversary could attempt to exploit
+source_anchor: it limits or turns off certain features that connect ChatGPT to the
+  web or external services
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:38+00:00'
-  input_hash: 62c2abf1135ce6ec14b5b554156f15c310cf14e03cc6f1e2d84eaa0f452c423b
+  checked_at: '2026-12-17T05:42:30+00:00'
+  input_hash: 7d34612e1832b16411f87cfe2ef80f4cf55697e8586441f47d0810c9e66adccb
 ---
 
 # Introducing Lockdown Mode and Elevated Risk labels in ChatGPT
 
-OpenAI introduced two protections against prompt injection attacks in ChatGPT. An optional Lockdown Mode deterministically disables or restricts externally connected features—web browsing, image support, Deep Research, Agent Mode, file downloads—to reduce data exfiltration risk, with browsing limited to cached content. A unified 'Elevated Risk' label for ChatGPT, ChatGPT Atlas, and Codex flags features that may carry additional risk. The mode initially rolled out to Enterprise, Edu, Healthcare, and Teachers plans; a June 4, 2026 update extended it to individual accounts and self-serve Business accounts.
+OpenAI announced two prompt-injection protections for ChatGPT: an optional Lockdown Mode security setting and Elevated Risk labels in ChatGPT, ChatGPT Atlas, and Codex. When enabled, Lockdown Mode restricts or disables features such as web access, image responses, Deep Research, Agent Mode, Canvas web browsing, live connectors, and file downloads, and web browsing is limited to cached content to reduce data-exfiltration risk; enterprise admins can enable it per role in Workspace Settings while keeping app-level fine-grained controls. A June 2026 update notes the mode has rolled out to personal accounts and self-serve ChatGPT Business accounts.
 
 ## Practical use
 
-Helps evaluate whether to enable Lockdown Mode in high-security scenarios, understand which features are restricted or disabled, and how admins can enable it per workspace via role settings; the Elevated Risk label also informs developers configuring features like Codex web access.
+Helps security-conscious users and admins understand the specific feature trade-offs of Lockdown Mode and how to enable it (individuals via Settings > Security; enterprise admins by creating new roles in Workspace Settings), plus how Elevated Risk labels flag risks of web-connected features, supporting configuration decisions between security and functionality.
 
 ## Evidence and limitations
 
-This is an official OpenAI product announcement, so protection effectiveness is vendor-reported with no quantitative evaluations or attack-test data; feature availability and settings paths may change over time, so official docs should be consulted.
+The content is an official OpenAI product description of its own security measures, with no third-party security validation or attack success-rate data. Lockdown Mode sacrifices some functionality and is not necessary for most ordinary users; applicability is limited to the account versions and feature list stated in the article.
 
 [Source](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt)

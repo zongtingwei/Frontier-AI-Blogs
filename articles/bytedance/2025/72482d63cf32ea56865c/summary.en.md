@@ -1,30 +1,30 @@
 ---
 article_id: 72482d63cf32ea56865c
-source_content_hash: 81eae3b0bc27746e56b03b9c7defae23811d603d13e271afeaa5d9d924105c7b
-source_summary_hash: f9572a381347b5e110751e3b353d80f6f9a9e30abfa1bad9c47abda8a6bede1c
-generated_at: '2026-11-16T08:45:45+00:00'
+source_content_hash: a348a6c5674017d5efa1a5cd624fc500f6fb6366c56446de67c998a08ede1ad5
+source_summary_hash: ea22a856aa657fb1cdfc3e4f1619e46d5975239049b798b5834e65c2d211f455
+generated_at: '2026-12-16T12:54:18+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: the current most advanced model DeepSeek-R1 is only 61.82% accurate
-  on SuperGPQA
+model: k3.1-pro-highspeed
+source_anchor: The dataset constructed an evaluation system covering 285 graduate-level
+  disciplines and 26,529 professional questions
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:57+00:00'
-  input_hash: 5ef39f5599bc68228e1bd7864a5173e8007c707132bf24bb51833514dfb67a7c
+  checked_at: '2026-12-16T12:54:18+00:00'
+  input_hash: be12d61be0c406c19bf25cd6b81c7ea57af9f4b75c8d185e8d9d5e6d68021aed
 ---
 
-# ByteDance Doubao (Seed) Team Releases SuperGPQA, an Open-Source Benchmark Covering 285 Disciplines
+# SuperGPQA: A Knowledge and Reasoning Benchmark Covering 285 Disciplines
 
-The Doubao (Seed) team, together with the M-A-P open-source community, released SuperGPQA, an open benchmark spanning 13 major disciplines, 72 fields, and 285 graduate-level disciplines, with 26,529 multiple-choice questions averaging 9.67 options each; 42.33% of questions require mathematical calculation or rigorous reasoning. The dataset was built by over 80 expert annotators through a three-stage expert-LLM collaborative pipeline of source screening, transcription, and quality checking. Evaluations show the strongest reasoning model, DeepSeek-R1, achieving only 61.82% accuracy, while Doubao-1.5-pro ranked first among chat models at 55.09%.
+Built by Doubao Seed and M-A-P, SuperGPQA contains 26,529 multiple-choice questions across 285 graduate-level disciplines, averaging 9.67 options per question, with 42.33% requiring mathematical calculation or formal reasoning. Questions underwent source screening, expert transcription, and three-level quality inspection using rules, LLMs, and experts. Under a common evaluation setup, the team tested 51 models; DeepSeek-R1 reached 61.82% accuracy, while the results indicated substantial gains from instruction tuning and persistent weaknesses on difficult questions and long-tail domains.
 
 ## Practical use
 
-The benchmark can be used to assess LLM knowledge and reasoning limits in long-tail disciplines such as light industry, agriculture, and services; data, code, and the paper are all open for reproducible evaluation or building similar benchmarks, and the disclosed per-discipline model scores can inform model selection.
+It supports analysis of model differences across mainstream and long-tail disciplines, difficulty levels, knowledge recall, and reasoning, with public data, code, and an interdisciplinary comparison framework.
 
 ## Evidence and limitations
 
-Results are model evaluations as of the blog's publication and will change with model updates; the multiple-choice format, temperature 0, and 32K token limit for reasoning models affect comparability with other benchmarks, and benchmark performance does not directly equal real-world professional capability.
+Scores depend on the stated zero-shot or five-shot protocols, temperature, and token limits and should not be directly compared with other setups. Multiple-choice accuracy is not equivalent to real professional competence, and no independent retesting is supplied.
 
 [Source](https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines)

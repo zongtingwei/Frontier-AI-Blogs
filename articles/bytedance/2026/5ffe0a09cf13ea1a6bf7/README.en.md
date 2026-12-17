@@ -1,17 +1,17 @@
-# Seed-2.1-Preview Model Release on Arena
+# Seed-2.1-Pro-Preview Released on Arena's Code Arena
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-06-19
 
-ByteDance's Seed team announced on June 19, 2026 that Seed-2.1-Pro-Preview is now available on Arena AI's Code arena, giving the community early access. At the time, the team expected the model to launch on Feishu Spark and Coze within two weeks of the announcement. This is a brief product release page with no performance data or technical details.
+The blog announced early community access to Seed-2.1-Pro-Preview on Arena AI's Code arena and said at the time that the model would become available in Feishu Spark and Coze within the following two weeks.
 
 ## Practical use
 
-It documents the release channels and launch plan for Seed-2.1-Pro-Preview at the time; readers can check arena.ai's Code arena to see whether it is still available to try.
+It provided contemporary readers with an access destination and the planned platforms for subsequent availability.
 
 ## Evidence and limitations
 
-The notice contains no evaluation results, capability descriptions, or comparisons with other models. The launch timeline and channels reflect the plan as of the announcement and current availability needs separate verification.
+This is only a brief release notice, with no architecture, evaluation, pricing, or performance information. Later availability was a plan at the time and cannot be treated as confirmed fulfillment.
 
 [Source](https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena)

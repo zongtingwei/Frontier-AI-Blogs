@@ -40,10 +40,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A Brex engineer would use Daybreak’s findings to decide whether the code needed a fix"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/openai/2026/620dd4cd8a62a45fc010"
+  "path": "articles/openai/2026/620dd4cd8a62a45fc010",
+  "classification_input_hash": "b059964c39588cd94ae4fc7a1b965eee8cc5d4454d6c96fa0d47e825792f2530"
 }

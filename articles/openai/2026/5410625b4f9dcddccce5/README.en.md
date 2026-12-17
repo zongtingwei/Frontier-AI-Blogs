@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-CodeRabbit product designer Isabella Wang uses Codex to change her workflow: starting from Figma designs, she generates interactive previews with Codex and opens PRs herself, shipping her first production change on her first day of work. While redesigning review comments, she explored roughly 30 directions before choosing an ASCII rabbit-eating-a-carrot loading animation; she estimates the direction exploration and animation took about 2 hours total, with roughly 20 minutes on the final ASCII version, versus more than a week estimated for manual creation. The animation shipped as a GIF in GitHub Markdown and received positive feedback on social media after launch.
+This OpenAI customer story follows CodeRabbit product designer Isabella Wang, who used Codex to carry work from design to production. She landed her first PR and shipped on her first day, and her routine starts from Figma designs, using Codex to generate interactive previews and open PRs. When redesigning the comments UI, she explored about 30 directions before settling on an ASCII rabbit animation: exploration and production took roughly 2 hours, with the final ASCII version taking about 20 minutes—she estimates hand-crafting would have taken a week or more—and the animation ships as a GIF in GitHub Markdown.
 
 ## Practical use
 
-Shows a designer's end-to-end path from concept to implementation to production using Codex, serving as a reference for design-engineering collaboration transformation and AI-assisted creation of small animations.
+Shows how a designer can bypass the engineering handoff and ship production changes themselves with Codex, with a concrete workflow (Figma design, Codex preview, PR, launch) and time estimates useful for improving design-engineering collaboration.
 
 ## Evidence and limitations
 
-The content is a personal and company self-account within an OpenAI customer story; the time and efficiency figures are the author's own estimates and were not independently verified. Product feature descriptions reflect the state at the blog's publication.
+This is an official OpenAI customer story; the efficiency figures (2 hours, 20 minutes, a week or more by hand) are the interviewee's personal estimates, and the results depend on her team's culture and tooling, so they may not generalize.
 
 [Source](https://openai.com/business/customer-stories/coderabbit-design-production-codex)

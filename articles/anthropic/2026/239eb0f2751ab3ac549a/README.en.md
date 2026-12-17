@@ -4,14 +4,14 @@
 
 Published: 2026-12-10
 
-The blog describes an AI R&D acceleration model built by Charles I. Jones and coauthors in collaboration with Anthropic, featuring four channels: diminishing returns to research effort, ideas becoming harder to find, an automation feedback loop, and weak linkage. Using the Anthropic Epoch Capabilities Index (AECI) as the metric, simulations across 219 scenarios show that in most scenarios the AECI exceeds 300 by the end of December 2028, more than 110 points above the current frontier; the authors subjectively estimate that by the end of 2028 AI may far exceed the strongest humans on most cognitive tasks.
+This research blog presents an economic model of AI and R&D with four channels: diminishing returns to research effort, increasingly hard-to-find ideas, positive feedback from AI automating research, and 'weakest link' task constraints. Across 219 scenario simulations, most scenarios show AECI (Anthropic's Epoch Capabilities Index) exceeding 300 by end of 2028, over 110 points above the current frontier—equivalent to software tasks at 50% success rate rising from about a week to over 100,000 years in duration. The authors' subjective judgment is that, absent measures to pace the frontier, AI will exceed the strongest humans on most cognitive tasks by end of 2028 with more than even odds.
 
 ## Practical use
 
-The post helps readers understand the key variables affecting AI progress speed (diminishing returns, weak linkage, automation feedback) and scenario-based analysis. Its two interpretations of AECI=300 (the gap relative to GPT-2, and an extrapolation from 50%-success-rate software task durations) provide a reference framework for evaluating capability indices.
+Explains the modeling approach to AI capability acceleration, the four key channels, how to read the AECI metric (roughly 5 points doubling task duration), and the authors' stated limitations and effects of 'pacing the frontier' measures—useful for assessing the basis and uncertainty of such capability forecasts.
 
 ## Evidence and limitations
 
-All figures are uncertain and the model may be wrong; the AECI is a composite of multiple benchmarks and may not accurately measure overall capability, and progress in coding and math may not generalize to other domains. The analysis assumes no speed-limit interventions, whereas Anthropic has announced a delay to pretraining of its next-generation frontier model; capability gains do not imply near-term improvements in economic output or real-world outcomes like clinical results, since wet-lab experiments and regulation remain bottlenecks.
+The authors state all numbers are uncertain and the model may be wrong; AECI is a composite of benchmarks that may not measure overall capability well, gains in coding and math may not transfer elsewhere, and intelligence does not equal GDP—AI improvements need not yield near-term productivity or lifespan gains since medical outcomes still require real-world trials and regulatory approval. The analysis assumes no frontier-pacing interventions, the blog represents the authors' personal views, and the simulations are scenario extrapolations for reference, not factual conclusions.
 
 [Source](https://www.anthropic.com/research/acceleration-in-ai-capabilities)

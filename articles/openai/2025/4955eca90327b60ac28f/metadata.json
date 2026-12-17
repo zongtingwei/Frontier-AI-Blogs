@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "4125f0e7e6b928be65b2e48118ec95f74b3cec7a53f77ae2f70cf50abb023204",
   "word_count": 973,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our reasoning models—like GPT‑5‑thinking and o3—are built to spend more time thinking for longer and reasoning through context before answering."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
   "last_checked_at": "2026-12-16T10:17:48+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2025-09-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "84a0b449e50416c44eb209bf1f1922e19ee91ddee71bc6716fa1198c4b160cde"
 }

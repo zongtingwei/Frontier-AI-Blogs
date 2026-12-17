@@ -1,29 +1,29 @@
 ---
 article_id: 5c432bcc4d4dfc9fa3c2
 source_content_hash: 37affb71bfd735f8465cd62f51e7d3ba19a73ec25d30ed6f64556bea3b620ea9
-source_summary_hash: 5e62b6c35171b4aaac41a9b48301c962722ec029f1c97d06b662784d0aecb843
-generated_at: '2026-11-16T12:58:56+00:00'
+source_summary_hash: febe317694aa724f7e71a6d7f6c8031023cfc4bacbacf7470e8c09ff7b4914f2
+generated_at: '2026-12-17T05:40:40+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Google Apps Migration for Lotus Notes R3.1.2 is now available for download
+model: glm-5.3-flash
+source_anchor: Improved calendar coexistence during pilots/migrations
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T12:58:56+00:00'
-  input_hash: 511db1b7d6959f7f30d1f2a6d18fbd4257be573d4e3f50517955e1ca8e59f393
+  checked_at: '2026-12-17T05:42:41+00:00'
+  input_hash: 02142bae9149766b16fa3c609693000902281ed81d3b6bcd40b2d442afa032a3
 ---
 
-# Google Apps Migration for Lotus Notes Updated to R3.1.2
+# New version of Google Apps Migration for Lotus Notes now available
 
-Google Apps Migration for Lotus Notes R3.1.2 became available for download. The release improved calendar coexistence during pilots and migrations and added the ability to override out of office agent checks, which the blog identified as useful when migrating calendars or contacts only. It was offered for the Business, Government, and Education editions.
+Google Apps Migration for Lotus Notes R3.1.2 is available for download. The update improves calendar coexistence during pilots and migrations and adds an option to override out-of-office agent checks, which the post notes is useful when migrating only calendars and contacts. The release applies to Google Apps for Business, Government, and Education editions.
 
 ## Practical use
 
-Lotus Notes migration projects could use this version to improve calendar coexistence and bypass the relevant automatic-reply check when migrating only calendars or contacts.
+Admins migrating from Lotus Notes to Google Apps can learn the two R3.1.2 changes and use the post's links to download the new version or find the support page for more information.
 
 ## Evidence and limitations
 
-The blog lists only two enhancements and provides no compatibility matrix, migration performance data, error rate, or later maintenance status.
+This is a brief 2011 product-update notice listing only two changes, with no step-by-step instructions or measured migration results; the product reflects its era, so current status needs separate verification.
 
 [Source](https://workspaceupdates.googleblog.com/2011/07/new-version-of-google-apps-migration.html)

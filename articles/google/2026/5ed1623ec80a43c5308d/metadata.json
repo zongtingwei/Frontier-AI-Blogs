@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Eliminating extra steps removes friction for users, making it easier to confirm automated classifications and maintain accurate label metadata across your organization."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:34+00:00",
   "content_updated_at": "2026-12-16T10:17:15+00:00",
   "path": "articles/google/2026/5ed1623ec80a43c5308d",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8262551923046945094",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "e2269991bfa72531277fe96266b538ce7c8e68efd803bfa3355ed0660f4f17c0"
 }

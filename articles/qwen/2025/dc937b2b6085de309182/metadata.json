@@ -46,13 +46,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Key enhancements in Qwen-Image-Edit-2511 include: mitigate image drift, improved character consistency，integrated LoRA capabilities， enhanced industrial design generation, and strengthened geometric reasoning ability."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/dc937b2b6085de309182",
   "aliases": [],
   "source_identity": "qwen:qwen-image-edit-2511",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "55988f210704fa96853944aeba76f7292e5db371eee88a5d33c3149e0b0b76c3"
 }

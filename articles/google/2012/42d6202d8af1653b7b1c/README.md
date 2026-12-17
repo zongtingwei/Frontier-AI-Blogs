@@ -1,17 +1,17 @@
-# Gmail 新增威尔士语和拉丁美洲西班牙语
+# Gmail 新增威尔士语与拉丁美洲西班牙语界面语言支持
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-05-30
 
-博客介绍，用户现在可以在 Gmail 设置中将威尔士语或拉丁美洲西班牙语选为默认语言。该功能按 Rapid 发布轨道提供，覆盖 Google Apps、Business、Government 和 Education 版本。
+博客介绍终端用户已可在 Gmail 设置中选择威尔士语和拉丁美洲西班牙语作为默认语言。该更新属于 Rapid 发布轨道，适用于 Google Apps、Google Apps for Business、Government 及 Education 各版本，且涵盖所有受支持的语言。
 
 ### 用途
 
-适合多语言组织为用户提供威尔士语或拉丁美洲西班牙语界面，并核对 Rapid 轨道更新。
+需要使用威尔士语或拉丁美洲西班牙语界面的 Google Apps 用户可据此在 Gmail 设置中切换默认语言，管理员也可了解该更新所覆盖的版本范围。
 
 ### 证据与限制
 
-公告未说明翻译覆盖细节、启用比例、用户反馈或后续维护情况；“现在”仅指当时发布。
+该内容为 2012 年 Google Apps 官方更新公告，仅说明语言选项的添加与适用版本，未提供功能细节或后续支持情况。
 
 [原文](https://workspaceupdates.googleblog.com/2012/05/gmail-is-now-available-in-welsh-and.html)

@@ -1,17 +1,17 @@
-# Seed Research | New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced
+# BFS-Prover Achieves New Formal-Proving Results with Simplified Search
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-02-25
 
-ByteDance's Doubao (Seed) team introduces BFS-Prover, an automated formal theorem-proving system combining large language models with best-first tree search. It uses three techniques: expert iteration with adaptive data filtering, direct preference optimization (DPO) based on Lean4 compiler feedback, and length-normalized scoring in BFS. On the MiniF2F test set it achieves 70.83% accuracy at a fixed budget (2048×2×600 inference calls) and 72.95% cumulative, surpassing MCTS- or value-function-based InternLM2.5-StepProver, HunyuanProver, and DeepSeek-Prover-V1.5, and proving several IMO problems. The paper is public and the model was open-sourced on HuggingFace.
+BFS-Prover combines an LLM with best-first tree search, using expert iteration with adaptive filtering, DPO based on Lean4 error feedback, and length normalization, without relying on MCTS or value functions. LeanDojo connects data generation, training, and search in a closed loop. It reached 70.83% accuracy on MiniF2F under a fixed budget and 72.95% in cumulative evaluation, surpassing the systems compared in the article; it also proved five IMO problems in the test set, with the model and paper publicly released at publication.
 
 ## Practical use
 
-Useful for understanding how to build a theorem-proving system without MCTS or value functions, with concrete details on data filtering, negative-feedback DPO, and length normalization. The post links to the paper (arXiv:2502.03438) and open-source model, enabling reproduction or further research in formal mathematical reasoning.
+It provides a relatively simple search baseline for automated theorem proving and shows how compiler negative feedback can become preference data and how path scoring can balance exploitation of likely paths with deeper exploration.
 
 ## Evidence and limitations
 
-Results are self-reported MiniF2F evaluations of competition-level formal proofs and do not cover harder theorems; the team planned to extend to undergraduate- and graduate-level theorems but had no results at the time. Accuracy comparisons across methods depend on each method's compute budget settings.
+Results are limited to MiniF2F, the specified search budgets, and the cumulative evaluation protocol, and cannot be extrapolated to undergraduate, graduate, or open mathematical problems. The reported SOTA is relative to the listed systems and is not evidence of general mathematical ability.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced)

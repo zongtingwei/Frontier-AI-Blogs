@@ -1,17 +1,17 @@
-# Scheduled Release 轨道功能更新（2012年2月7日）
+# Calendar新界面转正与Docs自定义样式发布
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-02-07
 
-博客列出 Scheduled Release 轨道已上线功能：日历新界面成为永久界面，Docs 支持自定义样式，可一键重设段落、标题和标题样式。2月7日当期无新功能发布。
+该公告称，Calendar新外观当时已成为Scheduled Release域名上的永久界面；Docs新增可自定义样式，用户只需几次点击即可重新设置普通段落、标题或大标题的样式。公告在2月7日没有计划新增的其他功能，范围覆盖Google Apps及其Business、Government和Education版本。
 
 ### 用途
 
-管理员可确认日历界面切换已完成及 Docs 样式自定义的上线时间，指导用户适应新界面。
+可用于追溯Calendar界面切换和Docs批量调整文档样式功能的发布节点。
 
 ### 证据与限制
 
-仅适用于启用 Scheduled Release 的域名；内容为简要公告，未含样式功能的详细说明。
+原文未给出样式配置细节、兼容性说明或后续发布验证，不能据此判断当前产品状态。
 
 [原文](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update.html)

@@ -1,29 +1,29 @@
 ---
 article_id: b7441a4969808db0fbc4
 source_content_hash: b7aeae2242eeed7a047fcfff8763a076f2148c83c59924af6f63533897295da1
-source_summary_hash: c5fde81698d0d16e5a03f7ff4f8334aaa0f323d8a91c57e300f86c098f92dd3f
-generated_at: '2026-11-16T12:59:20+00:00'
+source_summary_hash: 84685dd4c8d6b522897e872dd8f13c552c2127d1f517a4939b63c04b54c34cda
+generated_at: '2026-12-17T05:36:35+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: You can now create labels in Gmail with up to 225 characters
+model: k3.1-pro-highspeed
+source_anchor: You can now create labels in Gmail with up to 225 characters.
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:59:20+00:00'
-  input_hash: de4e465d3407009dcec2d3fb162118278173327438d1eec5246e59ff89765b7e
+  checked_at: '2026-12-17T05:36:35+00:00'
+  input_hash: 0e7d135a055d472d9783ced1c8ac256bcaa56014e972ebc5da9381a2ef897ad5
 ---
 
-# Longer Gmail Labels Available
+# Gmail Label Limit Increased to 225 Characters
 
-The blog introduces a Gmail label limit of up to 225 characters, increased from 40, to support users moving from Outlook or using complex folder structures through IMAP. When the Nested Labels Lab is also used, Gmail shortens the label name to reduce interface clutter.
+The blog announced that Gmail’s label-length limit had increased from 40 to 225 characters, addressing some users who had switched from Outlook or accessed Gmail through IMAP with complex folder structures. When the Nested Labels Lab was also used, Gmail shortened label names to avoid cluttering the interface; label creation remained unchanged, and the feature was on Rapid Release for the four listed Apps editions and all languages supported by Gmail.
 
 ## Practical use
 
-Users can represent complex mail categories or folder hierarchies with longer labels while keeping nested-label displays manageable.
+It explains the use of longer labels for migration and complex folder mappings and documents the display behavior for nested labels and the historical rollout scope.
 
 ## Evidence and limitations
 
-The notice covers only the label length limit and Nested Labels display handling; it does not describe other label behavior or differences between versions.
+Names were shortened with the Nested Labels Lab, so the announcement does not imply that long labels were always displayed in full; it describes only the Rapid Release feature at the time and does not confirm current limits.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html)

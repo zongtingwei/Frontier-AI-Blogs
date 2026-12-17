@@ -1,17 +1,17 @@
-# Gmail 发送前可加星标和标签
+# Gmail支持发送前为邮件加星和添加标签
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-03-15
 
-博客介绍 Gmail 新功能：用户可在发送邮件前为其加星标或添加标签，便于追踪已发送邮件。该功能当时在 Rapid 发布轨道推出，支持 Gmail 所有语言。
+博客介绍，Gmail当时允许用户在发送邮件前为其加星或添加标签，以便整理并追踪已发送邮件。该更新面向Rapid Release track，覆盖Google Apps及其Business、Government和Education版本，并支持Gmail当时支持的所有语言。
 
 ### 用途
 
-用户可利用发送前分类提高已发邮件的可检索性和整理效率。
+可用于查阅早期Gmail已发送邮件的组织方式及该功能的发布范围。
 
 ### 证据与限制
 
-功能描述以当时 Rapid 轨道发布公告为准，不涉及后续轨道变化。
+原文仅是简短发布说明，未提供操作步骤、使用效果数据或当前可用性信息。
 
 [原文](https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html)

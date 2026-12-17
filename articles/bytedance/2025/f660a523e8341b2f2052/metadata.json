@@ -34,10 +34,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Pretraining strategies including data scaling, model architecture, multi-modal and multi-task pretraining"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:30:45+00:00",
   "content_updated_at": "2026-12-17T03:28:11+00:00",
-  "path": "articles/bytedance/2025/f660a523e8341b2f2052"
+  "path": "articles/bytedance/2025/f660a523e8341b2f2052",
+  "classification_input_hash": "dda5a1e2e4bd1b8253725689c6ae3476be26b4fdb1d09da58b6fb6f1d722a694"
 }

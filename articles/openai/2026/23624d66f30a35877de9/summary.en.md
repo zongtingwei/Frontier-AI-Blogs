@@ -1,30 +1,30 @@
 ---
 article_id: 23624d66f30a35877de9
-source_content_hash: 13812e339b6e7ce31507984710ab9e21b93c44da5af9a2ea3a13bfa032aaa102
-source_summary_hash: bd9f58a2846863ebb1a4869d3b9030d089935981e98605b1cd4053205eea4c44
-generated_at: '2026-12-03T01:54:40+00:00'
+source_content_hash: baf8c952393001086ea3c4f52cf30d86544fc0174c632788219b8f1be4963a2e
+source_summary_hash: 599e6d2535a7acd2760d014befd7adab08bfa3c06dc64878d6b4cad82526dfb6
+generated_at: '2026-12-17T05:41:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we’ve committed $10 million in API credits through our Cybersecurity
-  Grant Program
+source_anchor: advanced cyber capabilities should reach defenders broadly, but access
+  should scale with trust
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:40+00:00'
-  input_hash: 2e0ecf20540237997eb76644af55383e9770ea99ac8140de4e816a9540eaa0d9
+  checked_at: '2026-12-17T05:42:37+00:00'
+  input_hash: 2dcd7516563453165dbc0863011e22ee427abb22387b92be9b7473bc7254bea3
 ---
 
 # Accelerating the cyber defense ecosystem that protects us all
 
-The blog introduces the Trusted Access for Cyber program, which aims to broadly extend advanced cyber defense capabilities to defenders, with access scaled in line with trust, verification, and safeguards. It announces $10 million in API credits through the Cybersecurity Grant Program, with initial recipients including Socket, Semgrep, Calif, and Trail of Bits, and participation from companies such as Bank of America, Cisco, Cloudflare, and CrowdStrike. The blog also states that GPT-5.4-Cyber access has been provided to the US CAISI and the UK AISI for evaluating the model's cyber capabilities and safeguards.
+OpenAI introduces the Trusted Access for Cyber program, premised on the idea that advanced cyber capabilities should reach defenders broadly while access scales with trust, verification, and safeguards. The company commits $10 million in API credits through its Cybersecurity Grant Program, with initial recipients including Socket, Semgrep, Calif, and Trail of Bits. First participating organizations include Bank of America, CrowdStrike, and Cloudflare, and the program grants GPT-5.4-Cyber access to the US CAISI and UK AISI to evaluate the model's cyber capabilities and safeguards.
 
 ## Practical use
 
-Useful for understanding the program's access criteria, the list of initial recipient organizations, the funding scope (open-source supply chain security and vulnerability research), application channels, and third-party evaluation arrangements.
+Readers can learn which groups the program targets (open-source security teams, vulnerability researchers, enterprises, etc.), how to apply for API credit funding, and the framework for expanding access in trust tiers.
 
 ## Evidence and limitations
 
-This is an official announcement describing program goals and participants; it provides no concrete data or case results on defensive effectiveness. The program is still expanding, and its actual outcomes remain to be verified.
+The content is an official announcement with no concrete data on defensive outcomes; listed recipients, participating organizations, and evaluation arrangements reflect information published at the time, and actual implementation depends on future official updates.
 
 [Source](https://openai.com/index/accelerating-cyber-defense-ecosystem)

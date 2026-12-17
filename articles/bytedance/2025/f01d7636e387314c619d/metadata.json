@@ -50,9 +50,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "BAGEL is a Unified Multimodal Model for both understanding and generation with 7B activated parameters (14B total parameters)."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:19+00:00",
   "content_updated_at": "2026-12-16T10:17:53+00:00",
   "path": "articles/bytedance/2025/f01d7636e387314c619d",
@@ -60,5 +64,6 @@
     "https://seed.bytedance.com/zh/blog/seed-research-理解与生成统一模型-bagel-开源-all-in-one-model"
   ],
   "source_identity": "seed:1763522006448",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "82db568c75f3c0d41318bc8bcc725ba7505a1abcdb0277f4de125b3a15842dd8"
 }

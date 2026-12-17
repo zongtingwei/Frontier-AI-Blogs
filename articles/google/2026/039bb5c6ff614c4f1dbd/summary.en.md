@@ -1,30 +1,30 @@
 ---
 article_id: 039bb5c6ff614c4f1dbd
-source_content_hash: d846356084dcf211dc5886d6b2cdd96aa196b29ccb873c016f3da06c93800d43
-source_summary_hash: e09c54b967af5f767d0dde5b15cd2af1e1ee88b42df04d0600b403c9308bc0f7
-generated_at: '2026-11-16T08:44:50+00:00'
+source_content_hash: 908394669813d98a605d8e0620b2d8e8e45f25c2e7f48bed8bd3fe00e87b464b
+source_summary_hash: f14080aea0f6ff356929812eaacc35f17b25d454ce1c11e58f0bcee829aeb46c
+generated_at: '2026-12-16T12:54:05+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: We are making it easier to verify your AI-generated data and scale
-  your workflows
+model: k3.1-pro-highspeed
+source_anchor: The announcements above were published on the Workspace Updates blog
+  over the last week
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:35+00:00'
-  input_hash: 68e2e0bbf947d56159ffb66bed9bee743ab402b55977e85325b2e4ba15b84156
+  checked_at: '2026-12-16T12:54:05+00:00'
+  input_hash: 44a7eed68fd34c435802afee4fdb81c03a24e99428d1e5e8a419c5160824ac93
 ---
 
-# Google Workspace Weekly Recap - October 30, 2026
+# Google Workspace Weekly Recap for October 30, 2026
 
-The post covers five feature announcements from that week's Workspace Updates: Google Sheets' Fill with Gemini now supports cell-level web source citations and larger requests; Sheets pivot tables gain a compact layout; the Gemini app adds an immersive exploration library; files can be created, previewed, and edited directly in Gemini app chats; and Gemini in Google Slides can edit multiple slides or an entire deck at once.
+This recap lists five updates: the Sheets AI function adds exact web sources within cells and pivot tables support compact layouts; the Gemini app adds an interactive library for layered exploration from microscopic systems to deep space and supports creating, previewing, and editing files and code in chat; and Slides allows Gemini to edit multiple slides or an entire presentation at once.
 
 ## Practical use
 
-Helps Workspace users quickly catch up on the week's updates and decide whether to adjust how they use Sheets, Slides, or the Gemini app, with links to each announcement for full details.
+It serves as an index to that week's Workspace announcements, helping admins and users locate original posts on spreadsheet verification, interactive learning, file editing, and bulk presentation changes.
 
 ## Evidence and limitations
 
-It is only a brief summary of each announcement and omits configuration steps, availability tiers, and regional restrictions; the original post notes that full details require reading each source blog article.
+As a recap, it omits complete rollout schedules, edition requirements, languages, limits, and admin settings, which require the linked posts. Direct access to immersive explorations within Gemini chats was still described as forthcoming.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html)

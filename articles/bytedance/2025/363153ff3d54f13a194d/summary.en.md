@@ -1,29 +1,29 @@
 ---
 article_id: 363153ff3d54f13a194d
-source_content_hash: 59bc2bf54d25dd6e40509a12dc27ba5ebf852762159533f9ce1e68fa2d9d4695
-source_summary_hash: 83eb8205c6b6ff0fc123cc41cd4d83bd8e6a83fce72f0d73905f341d1ab24b4f
-generated_at: '2026-11-16T12:49:05+00:00'
+source_content_hash: c9342b81790251ea8018519b4d765fb0045f4fa0c5f0cb865e7d0d97f4eb780b
+source_summary_hash: 9a0a388f115ea766214713bcef45d46ce9553cb1503da5662b63e4f48b13c740
+generated_at: '2026-12-17T05:37:32+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: 所有被接受论文都将以海报形式呈现，同时，我们将选择约 3 篇论文进行简短的口头报告
+model: k3.1-pro-highspeed
+source_anchor: 所有被接受论文都将以海报形式呈现，同时，我们将选择约 3 篇论文进行简短的口头报告，另授予 2 篇投稿优秀论文奖。
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:05+00:00'
-  input_hash: fc6179e4090f37e5f28c71a7420c95dd2bbf2f4be955547d11cb9f6f7f124a5e
+  checked_at: '2026-12-17T05:37:32+00:00'
+  input_hash: a8acefb848b6edb58f56ffed7655a5912428b9089d26cc059bbd36c75d59f213
 ---
 
-# ICLR 2025 SCI-FM Workshop Call for Papers: Open, Reproducible Foundation Models
+# Submission Requirements and Schedule for the First SCI-FM Workshop
 
-The first Open Science for Foundation Models (SCI-FM) Workshop will be held during ICLR 2025 (April 24-28, Singapore), with submissions opening January 6, 2025 and closing February 10, 2025, sponsored by ByteDance. Topics include open datasets, open foundation models, training protocols, evaluation benchmarks, compute efficiency, multimodality, agent systems, and replication of proprietary systems. Accepted papers will be presented as posters, with about 3 oral talks and 2 outstanding paper awards.
+The blog announces the call for papers for the first SCI-FM Workshop alongside ICLR 2025, promoting open-source, open, and reproducible foundation models. Topics include open data and models, training protocols, evaluation, efficiency, multimodality, interactive agents, and replication of proprietary systems. Short and regular papers had main-text limits of 6 and 9 pages. Submissions opened January 6, 2025, closed February 10, and decisions were scheduled for March 5; all accepted papers would be presented as posters.
 
 ## Practical use
 
-Gives foundation model researchers concrete submission topics, format requirements (short papers 6 pages, long papers 9 pages), and deadlines.
+It records the historical call's topic scope, formatting requirements, key dates, and presentation format, and offers a useful categorization of reproducibility issues for foundation models.
 
 ## Evidence and limitations
 
-This is a call-for-papers notice from the time; schedules and speaker information are subject to the Workshop homepage, and the event was a 2025 activity.
+This is solely a historical event announcement, and its submission and reviewer-registration dates belong to that context. Speaker and organizing-committee details appear mainly as images in the Chinese text, so no specific names or subsequent changes can be added from the article.
 
 [Source](https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0)

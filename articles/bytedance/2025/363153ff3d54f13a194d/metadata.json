@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "该 Workshop 致力于推动基础模型的开源、开放、可复现"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:45+00:00",
   "content_updated_at": "2026-12-17T03:28:10+00:00",
-  "path": "articles/bytedance/2025/363153ff3d54f13a194d"
+  "path": "articles/bytedance/2025/363153ff3d54f13a194d",
+  "classification_input_hash": "f92a4d532f16c3a2dcdf935d93e9872b7292308bca266bfadcba659cecc869ae"
 }

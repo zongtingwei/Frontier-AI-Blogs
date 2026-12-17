@@ -4,14 +4,14 @@
 
 Published: 2009-03-31
 
-The blog introduced themes for personalizing the appearance of the Gmail inbox. Administrators had to enable “Turn on new features” under “Domain settings” in the administrative control panel, after which users could choose a theme under “Settings” and “Themes.”
+The blog reported that users could apply themes to personalize the appearance of their Gmail inboxes. Rollout had begun and was expected to reach all domains over the next few days; all Gmail languages and Standard, Premier, Education, and Partner Editions were included. Administrators first had to select Turn on new features under Domain settings in the administrative control panel, after which end users could choose Themes under Settings.
 
 ## Practical use
 
-Useful for historical Gmail domain administration, enabling themes and allowing end users to customize the inbox appearance.
+Documents the two-level administrator and end-user activation process and shows that domain-level enablement was required before themes could be applied.
 
 ## Evidence and limitations
 
-Themes were rolling out to all domains over several days at that time. The notice applied to Standard, Premier, Education, and Partner Editions and to languages supported by Gmail.
+This was a 2009 staged-rollout notice. Availability within a few days was an expectation, and the notice did not list theme names, browser requirements, or a confirmed completion date.
 
 [Source](https://workspaceupdates.googleblog.com/2009/03/themes-for-your-gmail-inbox.html)

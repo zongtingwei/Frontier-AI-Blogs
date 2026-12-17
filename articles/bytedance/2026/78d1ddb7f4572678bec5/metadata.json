@@ -31,9 +31,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Building on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, Seedance 2.5 centers on foundational generation and reference-based generation"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:40+00:00",
   "content_updated_at": "2026-12-16T10:17:26+00:00",
   "path": "articles/bytedance/2026/78d1ddb7f4572678bec5",
@@ -43,5 +47,6 @@
   ],
   "source_identity": "seed:1785461671473",
   "source_language": "en",
-  "page_published_at": "2026-07-31"
+  "page_published_at": "2026-07-31",
+  "classification_input_hash": "065303aa6a12edadb7d165dc4e3bc16c001d6bad902171483b60995eaedcfd44"
 }

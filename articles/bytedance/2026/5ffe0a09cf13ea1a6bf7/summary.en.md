@@ -1,29 +1,30 @@
 ---
 article_id: 5ffe0a09cf13ea1a6bf7
-source_content_hash: b375e1913a39ac5d2b369d418100c86ec7d73bb4600c7848b0cf7d15d87ecee5
-source_summary_hash: 20ca28952109cf04e9f8727d22fe39f1896f89660adc9fce5dd3491b2bcd74b6
-generated_at: '2026-11-16T07:27:59+00:00'
+source_content_hash: 9270c33d67c0054797fe1b9244219f497550b5731a430175f98644bb4d2e9467
+source_summary_hash: cf595c2cf84b6e8bb7dc1a7a9a9d6dcda097a0d58a3aaefce9eb3b036c03b031
+generated_at: '2026-12-16T12:54:00+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: We have released Seed-2.1-Pro-Preview on Arena AI's Code arena
+model: k3.1-pro-highspeed
+source_anchor: This model will be available in Feishu Spark and Coze within the next
+  two weeks.
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:28:39+00:00'
-  input_hash: 3b3436c8e975e2e76a08afa5348bfe31cda564cf1d9203aea134068d56e518d7
+  checked_at: '2026-12-16T12:54:01+00:00'
+  input_hash: 0a3881c697a45916f97891a3136e2aac35f90074b80eeb250d19f490184f346d
 ---
 
-# Seed-2.1-Preview Model Release on Arena
+# Seed-2.1-Pro-Preview Released on Arena's Code Arena
 
-ByteDance's Seed team announced on June 19, 2026 that Seed-2.1-Pro-Preview is now available on Arena AI's Code arena, giving the community early access. At the time, the team expected the model to launch on Feishu Spark and Coze within two weeks of the announcement. This is a brief product release page with no performance data or technical details.
+The blog announced early community access to Seed-2.1-Pro-Preview on Arena AI's Code arena and said at the time that the model would become available in Feishu Spark and Coze within the following two weeks.
 
 ## Practical use
 
-It documents the release channels and launch plan for Seed-2.1-Pro-Preview at the time; readers can check arena.ai's Code arena to see whether it is still available to try.
+It provided contemporary readers with an access destination and the planned platforms for subsequent availability.
 
 ## Evidence and limitations
 
-The notice contains no evaluation results, capability descriptions, or comparisons with other models. The launch timeline and channels reflect the plan as of the announcement and current availability needs separate verification.
+This is only a brief release notice, with no architecture, evaluation, pricing, or performance information. Later availability was a plan at the time and cannot be treated as confirmed fulfillment.
 
 [Source](https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena)

@@ -1,30 +1,30 @@
 ---
 article_id: 432ecdfd1dfa40bfc596
 source_content_hash: a63a021952758391042cabd479549153c34e18fdca5129235b02e4a1a77fabc8
-source_summary_hash: b45c5b17930751246a47c166822781ee8301f73832e19ecc59c78862919cd8a1
-generated_at: '2026-11-16T12:56:46+00:00'
+source_summary_hash: 75cee85744f2d6b4c672c92d8d97acc64353ae53fa9335a06b3bdfaba54a1283
+generated_at: '2026-12-17T05:36:31+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: Google Calendar will automatically add video call links to new Calendar
   events
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:56:46+00:00'
-  input_hash: c6732abc7a97469c858cf3cff7437ff3d94dcb6de0041c9590c8ada7f875da49
+  checked_at: '2026-12-17T05:36:31+00:00'
+  input_hash: 466bddd1fa3bf06bf425b68c2b38dba3852956c13d89ec7238665133f7c26909
 ---
 
-# Automatic Video Call Links in Google Apps for Government Calendar Events
+# Calendar Automatically Added Video Call Links for Google Apps for Government
 
-Google Calendar will automatically add video call links to new calendar events for all Google Apps for Government domains. Administrators can still disable the functionality for specific organizational units; the feature had previously launched for other Apps customers.
+The blog states that Google Calendar would automatically add video call links to new events for all Google Apps for Government domains. This followed the August launch for other Apps customers, and administrators could disable the functionality for specific organizational units.
 
 ## Practical use
 
-This helps government organizations enter video meetings directly from calendar events, reducing manual creation and copying of meeting links.
+It tells government-domain administrators the default behavior for new events and how the automatic links could be controlled by organizational unit.
 
 ## Evidence and limitations
 
-This is a 2014 launch note describing the feature and release track at that time; current availability requires separate verification.
+The announcement applies to new events in government domains at that time and does not say existing events were changed. Rapid release came first, with Scheduled release planned two weeks later.
 
 [Source](https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html)

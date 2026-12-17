@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版发布](https://hunyuan.tencent.com/hy-image35) | [↗](https://hunyuan.tencent.com/hy-image35) |
+| 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版：图像生成、编辑与图层拆分升级](../../../articles/tencent/2026/0ab22f6da2153bd30786/README.md) | [↗](https://hunyuan.tencent.com/hy-image35) |
 
 </details>
 

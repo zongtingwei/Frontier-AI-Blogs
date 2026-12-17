@@ -1,30 +1,30 @@
 ---
 article_id: edc9a3f71c813c8acf24
 source_content_hash: e5bb09ddd25b0a81705acd32dfdc70cb36280062de78000fee0afbb4ffe5254e
-source_summary_hash: 20646f78572a22b824d1c9ad32edd1635ee5fb997875bbc6481e6325359ff9d0
-generated_at: '2026-11-16T12:57:00+00:00'
+source_summary_hash: a2933bda0d643210da2f0d56448abc4e00d235d2ae194af492144487b0b6fabf
+generated_at: '2026-12-17T05:40:39+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Quickoffice will be integrated into the Google Docs app, allowing for
-  seamless editing of Microsoft Word files
+model: glm-5.3-flash
+source_anchor: allowing for seamless editing of Microsoft Word files. This is available
+  now on Android and is coming soon on iOS
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T12:57:00+00:00'
-  input_hash: bf97447a55dea1379263a60ad2bcbfbac4e6edec08d99d624c1be697a5f795f9
+  checked_at: '2026-12-17T05:42:40+00:00'
+  input_hash: bcb2748b44a69272cdb6d50e377c90297da1289539ac763a15fdce6c55a52937
 ---
 
-# Quickoffice Integration into Google Docs Mobile Apps for Android and iOS
+# Integration of Quickoffice into Google Docs mobile apps for Android and iOS
 
-The blog announced that Quickoffice would be integrated into the Google Docs mobile app to enable editing of Microsoft Word files. It was available on Android at the time, was coming soon to iOS, and would roll out gradually through the Rapid and Scheduled release tracks.
+Google officially announced that Quickoffice was being integrated into the Google Docs mobile apps, letting users seamlessly edit Microsoft Word files directly in the app. The feature was available on Android at the time, with iOS coming soon. The rollout covered both Rapid release and Scheduled release tracks and would reach users gradually over the following days.
 
 ## Practical use
 
-It allowed users to edit Word files directly in mobile Google Docs and reduced switching between document applications.
+Helps Workspace/Google Apps admins and users understand the newly added Word editing capability in the mobile Docs apps and the release track and rollout schedule, so they can assess the impact on mobile workflows.
 
 ## Evidence and limitations
 
-The blog gives no specific iOS launch date and does not define Word-format compatibility or current product status.
+It is only a short announcement with no feature details or version information. iOS was still listed as coming soon, the update rolled out gradually rather than to everyone at once, and the information reflects official plans as of 2014.
 
 [Source](https://workspaceupdates.googleblog.com/2014/06/integration-of-quickoffice-into-google.html)

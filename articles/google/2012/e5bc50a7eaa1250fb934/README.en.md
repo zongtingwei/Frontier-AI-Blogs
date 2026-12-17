@@ -1,17 +1,17 @@
-# Google Calendar Events Can Include Hangouts
+# Hangouts in Google Calendar Events
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2012.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2012-08-29
 
-The blog introduced adding a Google+ Hangout to calendar events for users with an active Google+ profile. Invitees could join by clicking “Join hangout” on the event details page, and the Hangouts respected restrictions in the administrator control panel.
+The blog stated that users with an active Google+ profile could add a Google+ Hangout to calendar events, and invited guests could join by clicking “Join hangout” on the event details page. The hangouts respected administrator control-panel restrictions, and the feature was offered on the Rapid release track for Business, Government, and Education editions.
 
 ## Practical use
 
-This places a video meeting entry directly in calendar invitations, reducing the steps attendees need to find the meeting link.
+Identifies the historical steps and prerequisites for adding and joining calendar hangouts, including the role of administrator restrictions.
 
 ## Evidence and limitations
 
-The feature required an active Google+ profile and was listed for Business, Government, and Education editions. The blog does not describe capacity, recording, or cross-domain details.
+The announcement did not specify participant limits, device or browser requirements, or individual administrative restrictions. Its references to Google+ and the release arrangement are historical.
 
 [Source](https://workspaceupdates.googleblog.com/2012/08/hangouts-in-google-calendar-events.html)

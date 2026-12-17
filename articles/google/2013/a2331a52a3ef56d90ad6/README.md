@@ -1,17 +1,17 @@
-# Google Apps Vault 域启用新版 Hangouts
+# 使用 Vault 的网域可启用 Hangouts 但保留清除受限
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2013.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2013-10-21
 
-使用 Google Apps Vault 的客户可在 Admin console 中接受条款并启用新版 Hangouts。完整兼容性推出前，保留有记录或历史聊天的电子取证与法律保留能力，但暂不提供 retention-purge 功能。
+博客介绍，使用 Google Apps Vault 的客户当时可在管理控制台接受修订条款后启用新版 Hangouts；在完全兼容前，记录在案或开启历史记录的聊天仍支持电子取证和法律保全，但保留期清除功能不可用。启用路径为 Apps > Talk/Hangouts > Advanced Settings > Enable Hangouts，适用于商业和教育版。
 
 ### 用途
 
-管理员可在 Apps > Talk/Hangouts > Advanced Settings 中启用 Hangouts，并继续处理相关取证和法律保留需求。
+为当时的管理员评估启用 Hangouts 的合规取舍，并按指定路径完成配置提供依据。
 
 ### 证据与限制
 
-这是当时的过渡性功能说明，仅适用于 Google Apps for Business 和 Education；博客未说明完整兼容性的完成时间。
+该公告明确描述的是完全兼容前的临时限制，不能理解为完整 Vault 支持或当前状态；保留期清除不可用，且未列政府版。
 
 [原文](https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html)

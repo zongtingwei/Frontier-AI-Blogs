@@ -14,7 +14,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;04 | [Introducing Hy4](https://hunyuan.tencent.com/hy4) | [↗](https://hunyuan.tencent.com/hy4) |
+| 2026&#8209;11&#8209;04 | [腾讯发布开放权重模型Hy4并扩展视觉与长任务能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 
 </details>
 

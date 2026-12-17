@@ -49,13 +49,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "surpassing the previous-generation open-source flagship Qwen3.5-397B-A17B (397B total / 17B active MoE) across all major coding benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/d15d82b7347c62a3623b",
   "aliases": [],
   "source_identity": "qwen:qwen3.6-27b",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "e280626cb212398d694c9e3f4b0b440c706cc4152c569c567910b06eda082e16"
 }

@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "07ea2aaf37312b06455c20138f6b45ad0d4a0af4810a40eecfc6fdd3c70afa62",
   "word_count": 1071,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Control Room is a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/control-room",
   "last_checked_at": "2026-12-17T03:21:58+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": null,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "8d7c21f796abb29259115240227fb87488473c32410cadce6982d644b4df2f58"
 }

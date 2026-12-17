@@ -64,13 +64,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3.8-Flash-Next upgrades the model systematically along four aspects — **attention, residual, embedding and optimization**",
+    "productivity": "tool-driven workflows, and coding & coworking assistants"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:36+00:00",
   "content_updated_at": "2026-11-16T07:13:36+00:00",
   "path": "articles/qwen/2026/b90ce025dc5cb9815d0d",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-flash-next",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "65b82873e635b2ec8a802f82e41343ce147c71638aa39272d652cdf14eede505"
 }

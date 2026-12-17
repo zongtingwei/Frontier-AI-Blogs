@@ -40,10 +40,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Ollive employs its formally verified CARE spec using OpenAI's Decisions API to check what happened in a session against those requirements.",
+    "productivity": "The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
   "content_updated_at": "2026-12-17T03:21:44+00:00",
-  "path": "articles/openai/2026/cf43bdf1328935a67eb6"
+  "path": "articles/openai/2026/cf43bdf1328935a67eb6",
+  "classification_input_hash": "c177823e18432bd12a9610707b0d6cfff0901f56cfcb1df88a70453daec7a13f"
 }

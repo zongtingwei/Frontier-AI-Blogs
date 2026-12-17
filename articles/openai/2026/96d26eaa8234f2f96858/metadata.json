@@ -27,7 +27,7 @@
   "word_count": 925,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-feed-philosophy",
   "last_checked_at": "2026-12-17T03:24:49+00:00",
   "last_error": null,
@@ -46,5 +46,6 @@
   "page_published_at": "2026-02-03",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "d10f282f853425bbddb9b7dd325cbc162ffcdddfec464484fe31f3aa515b3495"
 }

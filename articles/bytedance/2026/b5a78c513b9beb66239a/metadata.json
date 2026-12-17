@@ -49,9 +49,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "EdgeBench, an ultra-long-horizon benchmark built to measure learning from real-world environments. The benchmark comprises 134 realistic and diverse tasks"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:41+00:00",
   "content_updated_at": "2026-12-16T10:17:29+00:00",
   "path": "articles/bytedance/2026/b5a78c513b9beb66239a",
@@ -61,5 +65,6 @@
   ],
   "source_identity": "seed:1783331213945",
   "source_language": "en",
-  "page_published_at": "2026-07-07"
+  "page_published_at": "2026-07-07",
+  "classification_input_hash": "cc8665c8b242009323e17206df19e0569ebdf317064f9bd34cd958fd166c2e76"
 }

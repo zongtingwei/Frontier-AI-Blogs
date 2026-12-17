@@ -1,17 +1,17 @@
-# New Google Calendar Interface Is Now the Default for All Domains
+# New Google Calendar Interface Becomes Default for All Domains
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2010.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2010-06-25
 
-The blog announced in June 2010 that the updated Google Calendar interface became the default for all Google Apps domains. Changes included color adjustments, less white space, the 'Create event' link becoming a button, and the 'Tasks' link being removed and replaced by a Tasks calendar.
+The post states that the updated Google Calendar interface had become the default for all Google Apps domains, regardless of whether administrators had enabled pre-release features. Changes included revised colors, less white space, a button replacing the “Create event” link, and removal of the “Tasks” link, with Tasks becoming a calendar. It applied to Standard, Premier, Education, Team, and Partner Editions in all languages supported by Google Calendar.
 
 ## Practical use
 
-Helps Google Apps administrators at the time understand that the new interface was enabled by default, no longer requiring the 'Enable pre-release features' checkbox in the administrator control panel.
+Helps historical users identify the specific interface changes and explains that the former pre-release setting no longer controlled the default display.
 
 ## Evidence and limitations
 
-Content is a 2010 interface update note describing only the default change and appearance adjustments at that time; the listed editions exclude Google Apps for Government.
+It lists only selected interface changes and the default rollout scope, without a complete feature inventory or user feedback.
 
 [Source](https://workspaceupdates.googleblog.com/2010/06/new-google-calendar-interface-is-now.html)

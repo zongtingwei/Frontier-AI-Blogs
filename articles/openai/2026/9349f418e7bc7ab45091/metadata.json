@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "3fa8c40fd33a04d80cb351b7a3cd7c4f9047788263a05758805697252d7f89bd",
   "word_count": 1425,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we've been exploring new training methods to help our models learn these core values and better understand and follow the Spec's specific behavioral principles"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updated-model-spec",
   "last_checked_at": "2026-12-17T03:21:59+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   "page_published_at": "2026-10-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "68f2a592d61609d4b790ec4dd9f3880a25a77c2371756c724d8e2df8704621eb"
 }

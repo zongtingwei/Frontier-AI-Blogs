@@ -1,0 +1,69 @@
+{
+  "id": "9777ce71484fd042aa9c",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3-TTS Technical Report",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3-TTS/blob/main/assets/Qwen3_TTS.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/assets/Qwen3_TTS.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/assets/Qwen3_TTS.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3-TTS/blob/main/assets/Qwen3_TTS.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/assets/Qwen3_TTS.pdf"
+  ],
+  "published_at": "2026-01-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/9777ce71484fd042aa9c",
+  "content_hash": "d2fa214824e4a6133a2a16542c0d031d0564423dcb2f0c08a4b217779d37e176",
+  "file_hash": "b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb",
+  "file_path": "files/b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb",
+      "content_hash": "d2fa214824e4a6133a2a16542c0d031d0564423dcb2f0c08a4b217779d37e176",
+      "path": "files/b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb.pdf",
+      "archived_at": "2026-12-17T05:49:32+00:00"
+    }
+  ],
+  "word_count": 6825,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-16T10:19:19+00:00",
+  "first_archived_at": "2026-12-17T05:49:32+00:00",
+  "last_checked_at": "2026-12-17T05:49:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen3tts-0115"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/assets/Qwen3_TTS.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-16T13:01:15+00:00"
+  },
+  "content_updated_at": "2026-12-17T05:49:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we present the Qwen3-TTS series, a family of advanced multilingual, controllable, robust, and streaming text-to-speech models"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-17T05:49:32+00:00",
+  "classification_input_hash": "8f884bca004d4e11f73e5e8d4cf768d17577481fac7faab7c5c069c085eb80e7"
+}

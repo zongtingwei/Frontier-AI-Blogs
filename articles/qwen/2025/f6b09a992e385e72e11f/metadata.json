@@ -46,13 +46,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3-TTS-VD-Flash supports complex natural language instructions, enabling fine-grained control over timbre, prosody, emotion, persona"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/f6b09a992e385e72e11f",
   "aliases": [],
   "source_identity": "qwen:qwen3-tts-vc-voicedesign",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "f74c60758108774e2460cf8f75d25167acbb108b16294c7d87ff26107b10a2dc"
 }

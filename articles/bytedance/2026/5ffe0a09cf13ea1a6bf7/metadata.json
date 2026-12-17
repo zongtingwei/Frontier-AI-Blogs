@@ -34,11 +34,12 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:42+00:00",
   "content_updated_at": "2026-12-16T10:17:30+00:00",
   "path": "articles/bytedance/2026/5ffe0a09cf13ea1a6bf7",
   "aliases": [],
   "source_identity": "seed:1781842905289",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "2928c1e0d7aa3931b5fc35b264e09b1616e4447544a433d7a30dc30b5e18b8c5"
 }

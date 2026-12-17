@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-This official customer story describes Japanese company MIXI's adoption of ChatGPT Enterprise in March 2025 and rollout of Codex in spring 2026. The QA team connects Codex via MCP to real Android/iOS devices for automated game testing, and an employee with no programming experience used Codex and the RomiCore SDK to prototype a heatstroke alert system for eldercare trials in one day, testable in about a week. The company reports AI assisting at least 80% of coding work as of October 2026, and its Small Pods group cut new service validation cycles from roughly 18 months to a few months.
+The blog describes how Japan's MIXI uses Codex across multiple departments. The QA team connects Codex via MCP to physical Android and iOS devices so the AI can read screens and play games to find blockers and bugs. A business employee who had never written code built a prototype of Romi, a talking robot that reminds users to turn on the air conditioner, using Codex and the RomiCore SDK in one day, with hardware and software assembly completed in about a week pending testing; the four-to-six-person Small Pods team cut new service validation cycles from roughly 18 months to a few months.
 
 ## Practical use
 
-Shows concrete deployment patterns for enterprise AI coding tools in game QA on real devices, non-engineer tool-building, and cross-department legal workflows, including security and ROI management practices useful as an organizational reference.
+Shows concrete uses of conversational AI coding tools in non-engineering departments (QA, legal, executive office, etc.), including automated testing on physical devices, a zero-code path for employees to build software-hardware prototypes, and organizational rollout mechanisms such as an AI promotion committee, AI ambassadors, and skills sharing—useful for companies planning adoption.
 
 ## Evidence and limitations
 
-All figures are MIXI self-reported company claims without independent evaluation, including the 80% coding-assistance figure; the Romi heatstroke alert trial is still in a pilot phase with unverified results, and the timeline and outcomes reflect the official narrative.
+The content is MIXI's self-reported customer story; the claim that 'AI assists at least 80% of coding work' is company-reported and current as of October 2026. Romi's heatstroke-prevention trial in elderly housing is still in testing with no clinical outcomes reported, and the account of Codex's rollout in spring 2026 reflects the blog's description at the time.
 
 [Source](https://openai.com/business/customer-stories/mixi-codex)

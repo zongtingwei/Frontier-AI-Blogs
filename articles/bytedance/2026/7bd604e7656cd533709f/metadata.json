@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we are officially releasing Seed3D 2.0, our next-generation 3D generative model with even higher precision"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:42+00:00",
   "content_updated_at": "2026-12-16T10:17:32+00:00",
   "path": "articles/bytedance/2026/7bd604e7656cd533709f",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/seed3d-2-0-发布-更高精度-更强可用性"
   ],
   "source_identity": "seed:1776683179376",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "2af704d524b120193868ee6d4ef8a841794ddcd6557ed75ebbf2d03f052a8fb4"
 }

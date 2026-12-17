@@ -43,10 +43,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "recursive self-improvement” (RSI), in which AI models autonomously build their own successors"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:39+00:00",
   "content_updated_at": "2026-12-17T03:21:53+00:00",
-  "path": "articles/anthropic/2026/239eb0f2751ab3ac549a"
+  "path": "articles/anthropic/2026/239eb0f2751ab3ac549a",
+  "classification_input_hash": "4598032f1a2319540a0f5c75c2b7076858eb48aa91f91546b4e4b42580519382"
 }

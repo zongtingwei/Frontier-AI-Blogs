@@ -1,17 +1,17 @@
-# Gmail 新界面自 3 月 27 日起面向所有用户推出
+# Gmail New Look 开始向全部用户强制迁移
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-03-20
 
-博客宣布 Gmail 新界面的退出（opt-out）链接将于 3 月 27 日（周二）开始移除，并持续该周；此前选择退出的所有用户将被切换到新界面。适用于 Rapid 和 Scheduled 发布轨道。
+博客介绍，当时 Gmail 将从 March 27th 起移除 New Look 的退出链接，并在该周持续推进；此前选择退出新版界面的所有用户也会被迁移到新版。更新覆盖 Rapid 与 Scheduled 发布轨道、Google Apps 各所列版本及所有支持语言。
 
 ### 用途
 
-管理员可据此通知用户界面切换时间，提前准备用户支持或培训。
+帮助历史管理员确认界面迁移的启动时间、受影响用户和版本范围，用于准备变更通知与支持。
 
 ### 证据与限制
 
-仅为当时发布计划公告，适用版本为 Google Apps 各版本；不涉及界面后续变化。
+原文只说明迁移安排，没有给出各域完成时间、界面功能细节或后续政策，不能用于描述当前 Gmail 界面。
 
 [原文](https://workspaceupdates.googleblog.com/2012/03/gmail-new-look-will-be-released-to-all.html)

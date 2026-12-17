@@ -61,13 +61,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "As a native vision-language model, Qwen3.5-397B-A17B demonstrates outstanding results across a full range of benchmark evaluations, including reasoning, coding, agent capabilities, and multimodal understanding"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/17ee9f8ee43584f2a545",
   "aliases": [],
   "source_identity": "qwen:qwen3.5",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "0ead3d0ac1cff3a296ee4255870a6b4344a8f3c078d0bafdf49593d5ba300522"
 }

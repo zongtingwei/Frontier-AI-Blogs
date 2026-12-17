@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "89dbc88152f63d12f3532a2867e968f5a9c8ce3404008dbdeee07e0de18924cb",
   "word_count": 675,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up when people deliberately try to bypass them."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/broad-access-through-consistent-standards",
   "last_checked_at": "2026-12-17T03:22:05+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-10-21",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "deb680506357a6290ad3ced9aa4d0e96f9ed4190e2bcd87eee2c47c3ecd836d5"
 }

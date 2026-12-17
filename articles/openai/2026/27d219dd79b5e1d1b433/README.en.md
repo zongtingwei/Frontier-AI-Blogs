@@ -4,14 +4,14 @@
 
 Published: 2026-01-09
 
-Datadog integrated Codex into real pull-request review to identify cross-module dependencies, cross-service test gaps, and API contract risks beyond code diffs. The team replayed historical pull requests that had contributed to incidents, and incident owners judged that in more than 10 cases—about 22% of incidents examined—Codex's feedback would have been helpful. The article says over 1,000 engineers were using it regularly at the time, as a complement to human review.
+Datadog's AI DevX team integrated Codex into every pull request on its large repository for automated review, and validated it with an incident replay framework. When replaying PRs tied to historical incidents, Codex surfaced more than 10 cases (roughly 22% of reviewed incidents) where engineers confirmed the feedback would have been helpful, more than other tools evaluated. At the time, over 1,000 engineers used it daily, and Codex could catch interactions with unchanged modules, test gaps from cross-service coupling, and API contract changes with downstream risk.
 
 ## Practical use
 
-Provides a concrete method for evaluating code-review tools via historical incident replay, shifting evaluation focus from comment counts and time savings to system-level risk identification.
+Offers a method for deploying AI review agents in large distributed-system codebases: pilot first to gather engineer feedback, then objectively validate with historical incident replay—a useful reference for designing AI code review and evaluation workflows.
 
 ## Evidence and limitations
 
-The 22% figure comes from historical replay and engineers' counterfactual judgments, not the actual post-deployment reduction in incidents. The article gives no full sample composition, control design, or formal long-term efficiency statistics.
+The data comes from Datadog's own corporate account and internal evaluation of OpenAI Codex; incident replay results rest on a small sample of historical incidents from a single company, so this is not independent third-party verification.
 
 [Source](https://openai.com/index/datadog)

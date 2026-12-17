@@ -1,30 +1,29 @@
 ---
 article_id: 90be7f074ef93abb6cee
 source_content_hash: 83aabe57a8329162d0443c46064899350ac09fc698f4b7b83c950d32a173d06f
-source_summary_hash: 4117301dd69916e1ddbe0975345467fac15f6f8db44c210af6365caca16f282e
-generated_at: '2026-11-16T12:56:28+00:00'
+source_summary_hash: b20bd4bf74f1be80c169cd1f27b5e9e5dac8c17a29f18c53230202879cbd3e8a
+generated_at: '2026-12-17T05:36:29+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: In Gmail, with a single click on the pencil icon in the attachment
-  card
+model: k3.1-pro-highspeed
+source_anchor: with a single click on the pencil icon in the attachment card
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:56:28+00:00'
-  input_hash: b6859e22944141ba843d8ae7118c8f5561ba924f16610a03655ab9ddfcae9c9c
+  checked_at: '2026-12-17T05:36:29+00:00'
+  input_hash: f73027990bbb888716f321b3edaf8084d85d8bf446d64c92d1512f612ab03a8e
 ---
 
-# Edit Icons for Office Files in Gmail Desktop Attachments
+# Gmail Desktop Attachments Added Edit Icons for Office Files
 
-The blog introduces a pencil icon on Gmail desktop attachment cards that lets users convert Office attachments to Docs, Sheets, or Slides with one click. After conversion, users can edit the file and use a single document with centralized access and full revision history.
+The blog explains that clicking the pencil icon on a Gmail attachment card could convert an Office attachment to Docs, Sheets, or Slides for editing. Users could then maintain a single document, access it from anywhere, and use its full revision history.
 
 ## Practical use
 
-Useful for starting online editing, collaboration, and revision tracking directly from an Office attachment without first downloading and converting it manually.
+It documents a direct historical workflow for turning email attachments into online documents without a separate upload step.
 
 ## Evidence and limitations
 
-The blog does not specify the supported Office formats or how macros and complex formatting are handled during conversion. Scheduled release was planned for two weeks later at the time.
+The feature initially rolled out to Rapid release, with Scheduled release planned two weeks later. The announcement does not enumerate supported Office formats or guarantee conversion fidelity for complex attachments.
 
 [Source](https://workspaceupdates.googleblog.com/2014/12/edit-icons-for-office-files-in-gmail.html)

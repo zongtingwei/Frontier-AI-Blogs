@@ -37,10 +37,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built upon the Seed1.5 pre-trained large language model (LLM), the model shifts from unidirectional attention to bidirectional attention"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:40+00:00",
   "content_updated_at": "2026-12-17T03:27:20+00:00",
-  "path": "articles/bytedance/2025/69aa57d81ee83bf6c668"
+  "path": "articles/bytedance/2025/69aa57d81ee83bf6c668",
+  "classification_input_hash": "43119637d8e01af7b2f7b49a4160315f59d8e44e3f79374cce9e21c1af460032"
 }

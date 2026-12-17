@@ -29,9 +29,13 @@
   "language": "en-US",
   "content_hash": "15b88f9b9ef230dd013aaaf960a89faf4a52a4abee64c5509c231124833252fc",
   "word_count": 1752,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we've built and refined a monitoring system for coding agents we use internally as one part of our broader safety approach"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
   "last_checked_at": "2026-12-17T03:24:21+00:00",
   "last_error": null,
@@ -66,5 +70,6 @@
   "page_published_at": "2026-03-19",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "4dd65caf15fa6191a5c8fca239a8b8f5c8240738e42ec10eec697a35fb47b86b"
 }

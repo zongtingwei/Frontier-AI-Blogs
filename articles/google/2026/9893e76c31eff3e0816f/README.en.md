@@ -1,17 +1,17 @@
-# Google Workspace guest accounts: Invite external collaborators through Chat and centrally manage access
+# Google Workspace Guest Accounts for Collaboration with Non-Workspace Users
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-03-30
 
-The blog announced guest accounts: when organization members invite external non-Workspace users through Chat direct messages or spaces, the system creates accounts within the host domain and automatically places them in a dedicated Workspace Guests organizational unit. Guests can collaborate in Chat, Drive, Docs, Slides, Sheets, and Meet; administrators can control invitations, manage account lifecycles, and configure security policies, while the organization retains ownership of collaboration data within its domain.
+The blog announced the general availability of guest accounts, allowing organizations to invite external non-Workspace users through Chat and apply security and data-protection policies across collaboration in Docs, Slides, Drive, Sheets, and Meet. Each guest received a unique account in the host domain and was placed in a dedicated Workspace Guests organizational unit; administrators controlled invitations, lifecycle, and policies such as two-step verification. The organization retained ownership of domain data, while guests could not create or own new Drive files. A November 17, 2026 update stated that the guest-creation API had moved from Beta to general availability.
 
 ## Practical use
 
-Useful for planning collaboration permissions for customers, vendors, and partners, particularly by reviewing external chat settings, invitation permissions enabled by default, and the guest organizational unit’s separate security policies.
+Administrators could use the post to configure external chat, guest invitations, the dedicated organizational unit, and trusted domains, and to identify guests through the Directory API field is_guest_user; user.list included guests by default. Eligible users invited guests through direct messages or Chat Spaces, and guests registered through an email invitation.
 
 ## Evidence and limitations
 
-The announced phased rollout covered Business and Enterprise Starter, Standard, and Plus editions. Guests cannot create or own new Drive files; collaboration with existing external Workspace users and personal Google accounts remains unchanged. The guest creation API was only announced for an open beta by May 2026; trusted-domain settings block collaboration with personal Google accounts, including those created using work email addresses.
+Availability was limited to the listed Business and Enterprise Starter, Standard, and Plus editions, and guests had limited capabilities. Collaboration with external Workspace users and consumer Google accounts remained unchanged. Trusted domains prevented collaboration with consumer Google accounts, and guests were not automatically provisioned to third-party SAML applications supporting automated user provisioning.
 
 [Source](https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html)

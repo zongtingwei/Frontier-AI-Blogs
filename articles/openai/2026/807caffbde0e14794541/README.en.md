@@ -4,14 +4,14 @@
 
 Published: 2026-02-27
 
-OpenAI described ongoing work on parental controls and a planned feature letting adult users designate a trusted contact who can be notified when the user may need additional support. Model safety work includes new evaluation methods simulating extended mental health conversations, plus training to recognize emotional distress, de-escalate sensitive conversations, and guide users toward real-world support. The article also covers developments in the consolidated California litigation, stating the company's stance on facts, privacy, and the parties involved.
+OpenAI reports that over 900 million people use ChatGPT weekly and gives an update on its mental health work. After parental controls launched in September 2025, a trusted contacts feature is planned, letting adult users designate someone to be notified when they may need support, alongside improved evaluations of how models recognize and respond to signs of emotional distress. A California court has coordinated multiple mental health-related lawsuits involving ChatGPT into a single proceeding with a coordination judge to be appointed; plaintiffs' attorneys say they will file new cases, and OpenAI says it will proceed transparently and with respect for the facts.
 
 ## Practical use
 
-Helps distinguish product safeguards, model evaluation improvements, and litigation statements, and clarifies the company's stated direction on long, sensitive conversations and connections to real-world support at the time.
+Useful for tracking the status of ChatGPT mental health safety features (parental controls, trusted contacts) and the consolidated litigation and OpenAI's stated approach, for following product safety updates and legal developments.
 
 ## Evidence and limitations
 
-The trusted-contact feature remained a plan in the article, and the new evaluation methods come without quantitative results; the article offers no clinical efficacy evidence, and its litigation stance cannot establish causation or legal liability in individual cases.
+This is OpenAI's official self-description; feature details depend on later official announcements. The litigation is at an early stage, and OpenAI cautions against drawing conclusions from initial filings, with facts to emerge through court proceedings; the summary reflects the state at that time and does not guarantee the features remain available.
 
 [Source](https://openai.com/index/update-on-mental-health-related-work)

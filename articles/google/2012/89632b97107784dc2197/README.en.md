@@ -1,17 +1,17 @@
-# Delivery Manager: A New Way to Manage Email Routing
+# Delivery Manager for Email Routing and Basic Filtering
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2012.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2012-08-22
 
-The blog introduces Delivery Manager, a new feature in the administrator control panel that lets Google Apps administrators manage routing and basic filtering of email to on-premise systems as well as to Google Apps users. The changes are part of the integration of Postini and Google Apps.
+The blog described a new administrator control-panel feature for managing routing and basic filtering of email sent to on-premise systems and to Google Apps users. The changes were part of the integration of Postini and Google Apps, supported all languages, and covered Google Apps plus its Business, Government, and Education editions.
 
 ## Practical use
 
-Administrators can learn to configure email routing and basic filtering rules in one place in the control panel; applicable to Google Apps, Business, Government and Education editions.
+Helps administrators reviewing the historical release locate the unified control-panel entry point for mail delivery to on-premise systems and Google Apps users.
 
 ## Evidence and limitations
 
-The blog only outlines the feature and edition applicability, without configuration steps or filtering details; the description reflects a 2012 official update.
+The announcement did not describe specific routing rules, filtering conditions, migration steps, or compatible on-premise systems, and it does not establish more advanced email-security capabilities.
 
 [Source](https://workspaceupdates.googleblog.com/2012/08/delivery-manager-new-way-to-manage.html)

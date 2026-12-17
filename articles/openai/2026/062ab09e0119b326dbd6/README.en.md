@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-OpenAI's blog argues that increased AI capabilities and delegation can become dependence that erodes independent human judgment, and proposes setting human understanding and effective oversight as explicit research goals. It outlines five research directions: training with weak supervision, human-readable communication, transparently scaling test-time compute, interpretability monitoring, and research on oversight tools, sustained through incentives like human authorship and safety case review. The blog states OpenAI is not pursuing full recursive self-improvement, and that large training runs require review of evidence by a human research lead.
+OpenAI argues that as model capabilities grow, human delegation to AI can become dependence, eroding independent judgment. The article proposes three measures: investing in research directions such as weak-supervision training, interpretability, and research oversight tools; maintaining human accountability through human attribution of safety cases and explicit review; and stating that OpenAI does not pursue full recursive self-improvement (RSI), with key decisions made by human research leads based on evidence. It also raises open questions, such as how to sustain expert talent development and the relationship between individual understanding and collective governance.
 
 ## Practical use
 
-Useful for research governance and AI policy discussions, documenting OpenAI's research agenda on human understanding and oversight, including the five research directions, the original safety case owner commitment, and internal practices for retaining human review in AI-assisted research.
+Useful for understanding OpenAI's official position on human understanding and AI oversight, including its three concrete work directions and the original wording of responsibility statements for safety case review, helping assess how a frontier AI lab frames self-constraints on governance and development pace.
 
 ## Evidence and limitations
 
-This is an official position piece rather than empirical research; the five research directions are mostly planned or ongoing investments with no effectiveness data. Quantitative understanding metrics are still under development, translating measurements into concrete development constraints remains an open question, and the commitment against full recursive self-improvement reflects the time of writing.
+The proposals are largely directional commitments and descriptions of internal practice; reliable metrics for measuring human understanding and specific criteria for when to slow development are still being established. The framing of RSI risk reflects OpenAI's statements at the time, without external validation data.
 
 [Source](https://openai.com/index/preserving-human-understanding)

@@ -1,17 +1,17 @@
-# ByteDance Seed Releases Seed3D 1.0: High-Fidelity 3D Models with Textures from Single Images
+# Seed3D 1.0: High-Fidelity, Simulation-Ready 3D Assets from Single Images
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-23
 
-ByteDance's Seed team introduced Seed3D 1.0, a Diffusion Transformer-based 3D generation model that produces 3D assets end-to-end from a single image, with fine geometry, realistic textures, and PBR materials. It uses a VAE encoder plus DiT for geometry, an MMDiT multi-view model for texture consistency, and an estimation paradigm to decompose PBR materials from multi-view images. The company reports that its 1.5B-parameter geometry generation outperforms the 3B-parameter Hunyuan3D-2.1, that texture and material generation beat existing open- and closed-source models, and that it received the highest scores across dimensions in a human evaluation by 14 raters on 43 input images. The models can be imported into Isaac Sim for physics simulation and robot manipulation experiments, and scene layouts can be built with a VLM to extend from single objects to full 3D scenes.
+Built around DiT and a three-stage data pipeline, Seed3D 1.0 uses a VAE and DiT for closed manifold geometry, MMDiT for multi-view-consistent textures, and multi-view images to estimate PBR materials including albedo, metalness, and roughness. Official comparisons report that the 1.5B-parameter model outperforms the 3B-parameter Hunyuan3D-2.1, while 14 evaluators rating outputs for 43 input images gave it higher scores across all dimensions. Assets can be scale-calibrated and imported into Isaac Sim, and complete scenes can be assembled object by object from a layout.
 
 ## Practical use
 
-Useful for understanding a technical pipeline for simulation-ready 3D asset generation from one image (geometry, multi-view texturing, PBR material modules) and for connecting generative models to Isaac Sim to build data and interactive environments for embodied AI training. The technical report and API are public, so developers can reference its three-stage data processing pipeline and evaluation methodology.
+It can turn reference images into geometry, textures, and PBR materials for simulation, supporting contact and grasping tests, synthetic manipulation data, multi-view VLA evaluation, and a path from individual objects to complete scenes.
 
 ## Evidence and limitations
 
-Performance claims come from official benchmarks and self-organized human evaluations whose sample size and baseline choices are set by the company, with no third-party replication. Robot manipulation experiments were conducted only in Isaac Sim simulation, with no real-world validation, and the company itself acknowledges that generation accuracy, generalization, and large-scale automated scene generation remain at an early exploratory stage.
+The performance and SOTA claims come from official quantitative, qualitative, and human evaluations, and the text does not fully disclose every benchmark setting. Physics and grasping experiments in Isaac Sim are not real-robot validation. The team acknowledges remaining accuracy and generalization problems and describes large-scale automated high-quality scene generation as an early-stage effort.
 
 [Source](https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing)

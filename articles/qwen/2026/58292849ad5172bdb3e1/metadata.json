@@ -46,13 +46,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "KV cache reuse allows input images and editing instructions to serve as static context, computed and cached in the first step to improve inference efficiency"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-12-16T10:17:21+00:00",
   "path": "articles/qwen/2026/58292849ad5172bdb3e1",
   "aliases": [],
   "source_identity": "qwen:qwen-image-2.1",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "7b5c54bfaaab73eed388ad2075c92259b6972bccdbd7bcf4cc06ce0e8bb864ae"
 }

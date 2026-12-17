@@ -1,27 +1,28 @@
 ---
 article_id: 9390d5604c0a9593dc36
-source_content_hash: f01be07ab6c338c9cd0e236c06adf1dc4e8e819a298d0fa5fa65d12bcd58af64
-generated_at: '2026-11-16T08:42:25+00:00'
+source_content_hash: 7a6b909af0656b90fc35d776631cb8dcbb833b86e20871a34eaae4dfbe2b8c7d
+generated_at: '2026-12-16T12:53:57+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: f01be07ab6c338c9cd0e
-source_anchor: a new Google Classroom integration that lets teachers add Guided Learning
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 7a6b909af0656b90fc35
+source_anchor: designed to help students deepen their understanding with step-by-step
+  guidance
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:42:25+00:00'
-  source_content_hash: f01be07ab6c338c9cd0e236c06adf1dc4e8e819a298d0fa5fa65d12bcd58af64
+  checked_at: '2026-12-16T12:53:56+00:00'
+  source_content_hash: 7a6b909af0656b90fc35d776631cb8dcbb833b86e20871a34eaae4dfbe2b8c7d
   reading_scope: full_text
 ---
 
-# Google Classroom 可在作业中添加 Guided Learning 辅导模式
+# Google Classroom作业可加入Guided Learning学习辅导
 
-博客介绍 Google Classroom 于2026年11月3日起在全球分阶段推出新集成，教师可将 Gemini 应用中的 Guided Learning 模式添加到任意作业。该模式通过逐步引导而非直接给答案帮助学生理解，可选用 Classroom 内资料作为上下文，并基于 Google 的 LearnLM 研究，提供脚手架式支持、渐进提示和 productive struggle 设计。教师可在 Classroom 查看班级和个人层面的 AI 洞察摘要及学生对话记录，ChromeOS 上还可配合 Class Tools 锁定单一标签页并远程查看学生屏幕。
+博客介绍教师可把Gemini应用中的Guided Learning加入Classroom作业，以分步提示而非直接给答案的方式辅导学生，并选用课堂资料作为课程上下文。该模式依据Google的LearnLM研究设计；学生端限制新聊天，教师可查看班级及个人AI洞察摘要和个人对话记录，ChromeOS Class Tools还支持受锁定环境与远程屏幕查看。
 
-**阅读价值：**帮助教师了解如何将 AI 引导式学习嵌入作业流程：可用场景包括 STEM 问题求解的分层支持、开放式探究扩展、协作头脑风暴前的练习，以及课后按需辅导；管理员需为师生所在组或 OU 开启 Gemini，该功能适用于 Education Fundamentals、Standard 和 Plus 版本。
+**阅读价值：**可用于STEM解题支架、开放探究、项目头脑风暴及课外辅导，让教师依据对话洞察定位困难，把直接支持集中到需要的学生。
 
-**证据与限制：**信息来自 Google Workspace 官方更新博客，属产品功能介绍，效果描述为官方自述，无独立教学效果评测数据；功能按 Rapid 和 Scheduled Release 域扩展推出（可见性超过15天），需管理员开启 Gemini 后方可使用。
+**证据与限制：**当时仅面向Education Fundamentals、Standard和Plus，管理员须为师生所在群组或OU启用Gemini。2026年11月3日起延长发布，可见可能超过15天。学习收益主要为设计目标和产品说明，不能据此认定实际成绩提升。
 
 [原文](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html)

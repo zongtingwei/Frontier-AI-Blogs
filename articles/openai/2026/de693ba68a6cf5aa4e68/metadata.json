@@ -36,10 +36,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the team reviewed popular travel queries from paid and organic search. It gave those queries to ChatGPT and asked it to suggest related travel topics"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-17T03:21:35+00:00",
-  "path": "articles/openai/2026/de693ba68a6cf5aa4e68"
+  "path": "articles/openai/2026/de693ba68a6cf5aa4e68",
+  "classification_input_hash": "d20b678d8e2fe6d90e0d24e4d444c1eec5dfb52ea8a12e8bfd0e86e9dd2484cc"
 }

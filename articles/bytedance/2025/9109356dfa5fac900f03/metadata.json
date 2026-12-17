@@ -45,10 +45,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seedream 3.0 introduces a flow matching loss to predict conditional velocity fields"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:37+00:00",
   "content_updated_at": "2026-12-17T03:27:29+00:00",
-  "path": "articles/bytedance/2025/9109356dfa5fac900f03"
+  "path": "articles/bytedance/2025/9109356dfa5fac900f03",
+  "classification_input_hash": "4b81a6f9fff3aec6b1dcdd5a33d3c46b124f7f44ad99384e3fd4c0db4427b968"
 }

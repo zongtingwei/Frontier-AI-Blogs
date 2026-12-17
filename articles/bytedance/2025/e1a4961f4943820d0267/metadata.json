@@ -34,9 +34,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We launched Seed-1.6-Embedding, a powerful embedding model built on Seed1.6-Flash."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:17+00:00",
   "content_updated_at": "2026-12-16T10:17:51+00:00",
   "path": "articles/bytedance/2025/e1a4961f4943820d0267",
@@ -44,5 +48,6 @@
     "https://seed.bytedance.com/zh/blog/seed-1-6-embedding-基于-seed1-6-flash-构建的多模态向量化模型"
   ],
   "source_identity": "seed:1788493128340",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "49f8eeef24235c27893cf6b0704590e1c4f58e958079bb1ca83b5136dac5845a"
 }

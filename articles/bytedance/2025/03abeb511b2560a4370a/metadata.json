@@ -34,9 +34,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In Seed1.6, we introduced Adaptive Chain-of-Thought (AdaCoT), a novel technique for initiating thinking processes adaptively based on question difficulty."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:18+00:00",
   "content_updated_at": "2026-12-16T10:17:51+00:00",
   "path": "articles/bytedance/2025/03abeb511b2560a4370a",
@@ -44,5 +48,6 @@
     "https://seed.bytedance.com/zh/blog/seed1-6-系列模型技术介绍"
   ],
   "source_identity": "seed:1788417741632",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "4a1826b2799ea51e2013647e035ef0e905c7714646a18508a2cfb4f92878b74f"
 }

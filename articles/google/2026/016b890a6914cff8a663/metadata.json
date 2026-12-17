@@ -36,10 +36,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "hand off getting tickets, and move on while Gemini handles the legwork behind the scenes"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:51+00:00",
   "content_updated_at": "2026-12-17T03:21:46+00:00",
-  "path": "articles/google/2026/016b890a6914cff8a663"
+  "path": "articles/google/2026/016b890a6914cff8a663",
+  "classification_input_hash": "88134aa9a90a35d945788c8b55f3542462a8b48cb37d634d3f28087a06acc7fc"
 }

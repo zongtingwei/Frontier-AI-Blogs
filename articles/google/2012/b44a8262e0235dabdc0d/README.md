@@ -1,17 +1,17 @@
-# Scheduled Release 轨道功能更新（2012年7月11日）
+# Google Apps 定期发布轨道功能更新（2012年7月11日）
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2012.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2012-07-11
 
-博客介绍本周无新功能发布。计划于7月17日向 Scheduled Release 轨道域名发布的功能为：Groups 新界面将成为用户访问 Google Groups for Business 的默认界面，用户可在有限时间内选择退出该变更。
+本周无新功能上线。官方预告7月17日将向启用 Scheduled Release 的域名发布 Google Groups 新版界面，新版 Groups 将成为访问 Google Groups for Business 所有用户的默认界面，用户可在有限时间内选择退出。适用版本包括 Google Apps、Google Apps for Business、Government 和 Education。
 
 ### 用途
 
-帮助使用 Scheduled Release 轨道的管理员提前了解即将发布的 Groups 新默认界面，并安排是否让用户暂时退出。
+管理员可据此提前了解新版 Groups 界面的默认切换时间和 opt-out 选项，安排域名内的发布与沟通。
 
 ### 证据与限制
 
-适用于 Google Apps 各版本；仅涉及 Scheduled Release 轨道域名，发布日期与退出机制均为当时计划。
+仅涉及当时 Scheduled Release 轨道域名，发布日期为预告，功能细节需参见官方支持链接。
 
 [原文](https://workspaceupdates.googleblog.com/2012/07/scheduled-release-track-features-update_11.html)

@@ -36,8 +36,9 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:21+00:00",
   "content_updated_at": "2026-12-17T03:25:27+00:00",
-  "path": "articles/bytedance/2025/9f4da4e97ee2754d5306"
+  "path": "articles/bytedance/2025/9f4da4e97ee2754d5306",
+  "classification_input_hash": "c93a169b72f299a6bfd11d56c0bb5601a44505339b145d48bafc1d0c4a2786ca"
 }

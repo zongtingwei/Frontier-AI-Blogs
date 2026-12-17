@@ -1,17 +1,17 @@
-# Seedance 2.0 Official Launch: Multimodal Joint Audio-Video Generation
+# Seedance 2.0 Launches Unified Multimodal Audio-Video Generation
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-02-12
 
-ByteDance's Seed team released Seedance 2.0 on 2026-02-12, built on a unified multimodal audio-video joint generation architecture supporting mixed text, image, audio, and video inputs — up to 9 images, 3 videos, and 3 audio clips per prompt. The blog says it can generate 15-second multi-shot stereo audio-video with multi-subject interaction, complex motion, video editing and continuation, and reference-storyboard generation, and claims top-tier results in motion stability, instruction following, and multimodal-reference generation in its own evaluations.
+The blog introduced Seedance 2.0 with a unified audio-video joint generation architecture supporting mixed text, image, audio, and video inputs, including up to nine images, three video clips, and three audio clips simultaneously. It could generate 15-second multi-shot audio-video output with two-channel audio and supported prompt-based continuation, targeted editing, camera planning, and multi-track sound. The developer’s expert-based evaluation reported industry-leading performance in complex motion, reference generation, consistency, and audio-visual coordination.
 
 ## Practical use
 
-Documents the model's stated input-modality limits, duration, and audio capabilities, plus the official evaluation dimensions for complex motion, editing, and consistency, helping assess suitable use cases.
+Creators could combine storyboards, characters, scenes, props, camera movement, and sound references for advertising, explainer videos, and complex action scenes, while editing and continuation features could reduce regeneration work. The post required identity verification or prior legal authorization when using real human portraits as subject references.
 
 ## Evidence and limitations
 
-Generation quality and SOTA claims are official self-reported results from in-house expert evaluations, including unquantified metrics; the blog acknowledges remaining weaknesses in detail stability, hyper-realism, audio distortion, multi-subject consistency, and text rendering. Person references require identity verification or authorization.
+The evaluation dataset and standards were built by the team with experts, and the body text did not provide complete independently verifiable scores. The developer acknowledged remaining issues in detail stability, hyper-realism, dynamic vitality, multi-subject consistency, text rendering, and complex editing, as well as occasional audio distortion. Demonstrations did not guarantee professional production results.
 
 [Source](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch)

@@ -1,27 +1,27 @@
 ---
 article_id: 0bfd1e7b0e2a300e6b76
-source_content_hash: 595ed852ddde8c7eceb878d36104d1975de53827bfb16973e31f67b9c1ddf65e
-generated_at: '2026-11-16T13:05:12+00:00'
+source_content_hash: 0fd86d5ba41492e2505af5271bff6fdf6cad80c9038414a80a7d00a77f626ed3
+generated_at: '2026-12-17T05:37:35+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: 595ed852ddde8c7eceb8
+generator: k3.1-pro-highspeed
+batch_id: 0fd86d5ba41492e2505a
 source_anchor: By official invitation, the ByteDance Seed team participated in IMO
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:12+00:00'
-  source_content_hash: 595ed852ddde8c7eceb878d36104d1975de53827bfb16973e31f67b9c1ddf65e
+  checked_at: '2026-12-17T05:37:35+00:00'
+  source_content_hash: 0fd86d5ba41492e2505af5271bff6fdf6cad80c9038414a80a7d00a77f626ed3
   reading_scope: full_text
 ---
 
-# ByteDance Seed Prover在2025国际数学奥林匹克取得银牌水平成绩
+# Seed Prover 获 IMO 2025 认证银牌分数
 
-Seed Prover基于Lean证明助手和多阶段强化学习，在IMO 2025比赛中正式解出6题中的4题、部分解出1题，获得经IMO认证的30分银牌水平成绩；赛后通过延长搜索完成前5题证明。博客还介绍轻量、中等和重量级测试时扩展策略，以及在形式化IMO题、MiniF2F、Putnam等基准上的官方评测结果。
+字节跳动 Seed 受官方邀请参加 IMO 2025，形式数学推理模型 Seed Prover 三天内完整解出 4 题、部分解出 1 题，各题得分 2/7/7/7/7/0，总计 30 分，经 IMO 确认相当于银牌表现；赛后扩展搜索又完成第 1 题证明。系统基于 Lean 和多阶段强化学习，以轻量、中等、重量三级测试时计算扩展进行迭代修正、难题引理优化及猜想池搜索，官方还报告其证明了 79% 的已形式化 IMO 题。
 
-**阅读价值：**可用于了解自然语言推理与Lean形式验证结合的数学推理系统，以及通过编译器反馈、多智能体交互和不同推理预算扩大搜索的做法。
+**阅读价值：**公开的 Lean 证明和分级推理预算方案可用于研究自然语言推理与形式验证结合、编译器反馈及多智能体长时间搜索。第 2 题由几何子系统两秒内生成并验证，第 3、4 题采用重量模式，展示了不同计算投入的任务差异。
 
-**证据与限制：**成绩和基准数字是ByteDance官方报告，且题目在尝试前经过人工形式化；这些结果属于竞赛和形式数学评测，不能直接代表一般数学能力。文章未提供独立复现、完整基准协议或资源成本的系统比较，长时间计算需求也限制实际适用范围。
+**证据与限制：**题目在证明前由人工形式化，赛时部分问题耗时三天，第 1 题赛后另搜索四天并产生 4000 行证明，因此成绩不等同于低预算或实时求解。MiniF2F、Putnam 等结果为截至 7 月 22 日的模型基准测试，且竞赛数学只是数学的一部分，不能外推到广泛数学研究能力。
 
 [原文](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025)

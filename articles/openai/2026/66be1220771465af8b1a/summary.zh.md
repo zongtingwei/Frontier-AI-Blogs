@@ -1,28 +1,28 @@
 ---
 article_id: 66be1220771465af8b1a
-source_content_hash: c6d4f777bc9f211fffe3fd1be7f5763cc27ebafb44f86aa4d25f8874707d7e02
-generated_at: '2026-12-03T01:53:16+00:00'
+source_content_hash: a9445092e4d52eb3441a8d84cbafb545a52e2b6035bf2690367e2e40cbf201ae
+generated_at: '2026-12-17T05:39:26+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: c6d4f777bc9f211fffe3
+batch_id: a9445092e4d52eb3441a
 source_anchor: keep the agent inside clear technical boundaries, let developers move
   quickly on low-risk actions
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:53:16+00:00'
-  source_content_hash: c6d4f777bc9f211fffe3fd1be7f5763cc27ebafb44f86aa4d25f8874707d7e02
+  checked_at: '2026-12-17T05:39:25+00:00'
+  source_content_hash: a9445092e4d52eb3441a8d84cbafb545a52e2b6035bf2690367e2e40cbf201ae
   reading_scope: full_text
 ---
 
-# OpenAI 介绍其在内部安全部署 Codex 编码代理的治理方式
+# OpenAI 如何在内部安全部署 Codex 编码代理
 
-该博客介绍 OpenAI 如何在内部部署 Codex 编码代理：通过沙箱界定写入和网络边界，结合审批策略对越界或高风险操作要求人工确认，并使用 Auto-review 模式自动批准低风险请求。网络访问由受管策略限制到预期目标，凭证存于系统钥匙串并绑定企业工作区，同时通过 OpenTelemetry 日志导出提示、审批决策、工具执行和网络代理事件，供合规平台与内部 AI 安全分诊代理分析。
+博客介绍 OpenAI 在内部部署 Codex 编码代理的安全控制方式：通过沙箱定义执行边界，配合审批策略决定何时需要人工确认；网络策略只允许预期目标、拦截陌生域名；凭证存入 OS keyring 并绑定 ChatGPT 企业工作区。此外通过云托管配置、macOS 托管偏好和本地 requirements 文件强制统一基线，并利用 OpenTelemetry 导出代理日志供合规平台和 AI 安全分诊代理分析。
 
-**阅读价值：**可了解在企业环境中管理编码代理的具体控制手段——沙箱、审批策略、网络白名单、凭证管理与代理原生遥测——以及如何用日志区分预期行为、误操作与需升级的安全事件。
+**阅读价值：**帮助安全团队和企业参考代理类工具的部署治理模式，包括沙箱与审批组合、网络访问限制、身份凭证管理和代理原生日志的审计用法。
 
-**证据与限制：**内容为 OpenAI 自述的内部部署实践，属于官方报告而非独立审计；具体配置细节以官方配置文档为准，不构成通用安全方案。
+**证据与限制：**内容为 OpenAI 介绍其自身部署实践，部分能力（如 Auto-review 模式、合规平台日志）的可用性随产品和订阅版本而异；博客未提供安全效果的量化评估数据。
 
 [原文](https://openai.com/index/running-codex-safely)

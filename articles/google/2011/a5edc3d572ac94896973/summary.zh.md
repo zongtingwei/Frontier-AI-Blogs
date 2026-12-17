@@ -1,28 +1,28 @@
 ---
 article_id: a5edc3d572ac94896973
 source_content_hash: 3ab05038b7f7be016b345bb34c6ed08c0b4d03e6afe568fe6d41d2ca6ff28653
-generated_at: '2026-11-16T12:46:00+00:00'
+generated_at: '2026-12-17T05:44:32+00:00'
 language: zh-CN
-method: batch_source_review
-generator: glm-5.3-flash
+method: api_reading
+generator: k3.1-pro-highspeed
 batch_id: 3ab05038b7f7be016b34
-source_anchor: Google Apps will stop supporting these BES versions starting July 2,
-  2011
+source_anchor: As a result, Google Apps will stop supporting these BES versions starting
+  July 2, 2011.
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:46:00+00:00'
+  checked_at: '2026-12-17T05:44:32+00:00'
   source_content_hash: 3ab05038b7f7be016b345bb34c6ed08c0b4d03e6afe568fe6d41d2ca6ff28653
   reading_scope: full_text
 ---
 
-# Google Apps 宣布停止支持 Blackberry Enterprise Server 4.1.7
+# Google Apps 停止支持 BES 4.1.6 和 4.1.7
 
-博客宣布自2011年7月2日起，RIM 将停止支持 BES 4.1.6 和 4.1.7，Google Apps 因此也自同日起停止支持这些版本。Google Apps Connector 3.x 仍支持 BES 5.x，官方建议客户升级到 BES 5.x 及 Connector 3.x 版本，并可从 tools.google.com/dlpage/appsconnector 下载最新版 Connector。
+博客介绍，自2011年7月2日起，因RIM停止支持BES 4.1.6和4.1.7，Google Apps同步停止支持这两个版本，涉及商业、政府和教育版。Google Apps Connector for BES 3.x当时仍支持BES 5.x，官方建议客户升级至BES 5.x和Connector 3.x，并可从公告所列页面下载最新版Connector。
 
-**阅读价值：**帮助当时使用 Google Apps for Business、Government 和 Education 且依赖 BES 的管理员了解支持终止日期和升级路径，及时安排 BES 与 Connector 的升级。
+**阅读价值：**供当时使用旧版BES的Google Apps管理员核对受影响版本、适用产品范围和升级目标，并据此安排Connector下载与版本迁移。
 
-**证据与限制：**为当时的支持政策公告，涉及版本支持和截止日期，不描述后续其他 BES 版本的政策变化。
+**证据与限制：**这只是当时的版本支持政策公告，未提供具体升级步骤、功能变化或迁移效果验证；所列链接和产品支持状态不代表现今仍然有效。
 
 [原文](https://workspaceupdates.googleblog.com/2011/03/deprecating-support-for-blackberry.html)

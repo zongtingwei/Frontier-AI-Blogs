@@ -47,10 +47,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences",
+    "life-sciences": "Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:41+00:00",
   "content_updated_at": "2026-12-17T03:21:52+00:00",
-  "path": "articles/openai/2026/4009cd96dd7293702503"
+  "path": "articles/openai/2026/4009cd96dd7293702503",
+  "classification_input_hash": "18e9d8d828865f219b6abf4690a9b3918e13a9e22cd897c9bb9490e2e959d469"
 }

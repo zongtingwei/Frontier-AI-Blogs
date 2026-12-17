@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude also follows the look and conventions of the deck or template you add to, starts from your templates"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:40+00:00",
   "content_updated_at": "2026-12-17T03:21:40+00:00",
-  "path": "articles/anthropic/2026/4fbc51d8084f86424dfe"
+  "path": "articles/anthropic/2026/4fbc51d8084f86424dfe",
+  "classification_input_hash": "2462c4a097bef9a4cdbb76ec5c34a66b2764cb94dbd1694605af68c38812dbfe"
 }

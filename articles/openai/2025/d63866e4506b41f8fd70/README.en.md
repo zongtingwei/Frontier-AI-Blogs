@@ -4,14 +4,14 @@
 
 Published: 2025-09-16
 
-The article describes the age-prediction system OpenAI was then building, aiming to identify users under 18 and automatically apply corresponding content policies. When age information is insufficient, the plan is to default to the teen experience, while adults can unlock adult features by proving their age. As a transition, OpenAI previewed parental controls at month-end—account linking, feature restrictions, disable hours, and acute-crisis notifications—and noted that in rare emergencies it may contact law enforcement.
+OpenAI describes plans for an age-prediction system to determine whether users are 18 or older. Users identified as under 18 would automatically be routed to an age-appropriate ChatGPT experience, including blocking of explicit sexual content; when age is uncertain, the system defaults to treating users as minors, and adults can verify to unlock adult features. The post also previews parental controls launching by the end of the month, including account linking, notifications for acute distress, disabling of memory and chat history, new usage time limits (blackout hours), and possible contact with law enforcement in emergencies.
 
 ## Practical use
 
-Clarifies the default strategy under age uncertainty and how age prediction connects with parental controls.
+Provides OpenAI's official stance at the time on balancing teen safety and privacy, the age-prediction principle of defaulting to minor status when uncertain, and a concrete list of parental control features, useful as a reference for studying platform minor-protection mechanisms.
 
 ## Evidence and limitations
 
-This is a development direction and feature preview, with no accuracy figures or full validation process for age prediction. The article concedes even advanced systems may struggle, so it should not be read as reliably identifying all minors.
+This is an official announcement blog: parental controls were only planned for launch at the end of the month, and the age-prediction system was still under construction, with no accuracy data or test results. Actual deployment outcomes and later changes are not described in the post.
 
 [Source](https://openai.com/index/building-towards-age-prediction)

@@ -46,9 +46,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a multimodal intelligent agent built from vision-language models, capable of executing diverse tasks efficiently in a virtual context"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:20+00:00",
   "content_updated_at": "2026-12-16T10:17:54+00:00",
   "path": "articles/bytedance/2025/f5e6b06d3ce755631ba3",
@@ -56,5 +60,6 @@
     "https://seed.bytedance.com/zh/blog/字节-seed-智能体模型-ui-tars-1-5-开源-多项-benchmark-取得-sota-表现"
   ],
   "source_identity": "seed:1763521951994",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "b0940378bd995076a531e80a84d8934ee30068ae52e1f091d9577a7d9a162534"
 }

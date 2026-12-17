@@ -2,13 +2,13 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/llm.md)
 
-共 28 篇中文摘要。
+共 30 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 23 |
+| [2026](#2026) | 25 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 1 |
 | [2023](#2023) | 2 |
@@ -16,20 +16,21 @@
 ## 2026
 
 <details>
-<summary>查看 23 篇博客</summary>
+<summary>查看 25 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 2 篇</summary>
+<summary><strong>2026-12</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版：图像生成、编辑与图层拆分升级](../../../articles/tencent/2026/0ab22f6da2153bd30786/README.md) | [↗](https://hunyuan.tencent.com/hy-image35) |
 | 2026&#8209;12&#8209;03 | [腾讯混元 Hy4：用140个未解数学问题评测开源模型并给出证明结果](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) | [↗](https://hunyuan.tencent.com/hymath) |
 | 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
 
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 5 篇</summary>
+<summary><strong>2026-11</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -37,6 +38,7 @@
 | 2026&#8209;11&#8209;16 | [腾讯 Hy4 flash 发布：主打性价比的日常生产力多模态模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 | 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常办公的高速低成本模型](../../../articles/tencent/2026/19db43d163782f109961/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) |
 | 2026&#8209;11&#8209;04 | [腾讯发布开源大模型 Tencent Hy4](../../../articles/tencent/2026/b537afdfa7640c368142/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models) |
+| 2026&#8209;11&#8209;04 | [腾讯发布开放权重模型Hy4并扩展视觉与长任务能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 
 </details>

@@ -1,28 +1,28 @@
 ---
 article_id: 9b3106bb3d0b94876c6d
-source_content_hash: 7fe66487eba8166ea0da9fc17ec00b78380ca809c95316305efc5534265676c2
-generated_at: '2026-11-16T08:44:14+00:00'
+source_content_hash: e3e33cbcc493fb568be3d7417c508060753d92623b794407ab042d7eaacaa27b
+generated_at: '2026-12-16T12:54:18+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 7fe66487eba8166ea0da
-source_anchor: BFS-Prover achieved a 72.95% accuracy on the benchmark MiniF2F test
-  set
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: e3e33cbcc493fb568be3
+source_anchor: The team found that the simple BFS method, after systematic optimization,
+  can deliver superior performance and efficiency
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:44:14+00:00'
-  source_content_hash: 7fe66487eba8166ea0da9fc17ec00b78380ca809c95316305efc5534265676c2
+  checked_at: '2026-12-16T12:54:18+00:00'
+  source_content_hash: e3e33cbcc493fb568be3d7417c508060753d92623b794407ab042d7eaacaa27b
   reading_scope: full_text
 ---
 
-# BFS-Prover：基于最优优先搜索的形式化定理证明开源模型
+# BFS-Prover 简化搜索实现形式化证明新结果
 
-字节跳动豆包（Seed）团队介绍 BFS-Prover，一个结合大语言模型与最优优先树搜索（BFS）的自动形式化定理证明系统。系统采用三项技术：带自适应数据过滤的专家迭代、基于 Lean4 编译器反馈的直接偏好优化（DPO），以及 BFS 中的长度归一化评分。在 MiniF2F 测试集上，固定预算（2048×2×600 次推理调用）下达到 70.83% 准确率，累计评测达 72.95%，超过基于 MCTS 或价值函数的 InternLM2.5-StepProver、HunyuanProver 和 DeepSeek-Prover-V1.5，并证明了多个 IMO 题目。论文已公开，模型当时已在 HuggingFace 开源。
+BFS-Prover 将 LLM 与最优先树搜索结合，通过专家迭代和自适应过滤、利用 Lean4 错误反馈的 DPO、长度归一化，避免依赖 MCTS 或价值函数，并以 LeanDojo 形成数据—训练—搜索闭环。固定预算下 MiniF2F 准确率 70.83%，累积评估达 72.95%，超过文中对比系统；还证明了测试集内五道 IMO 题，模型与论文当时已公开。
 
-**阅读价值：**可用于了解无需 MCTS 和价值函数的定理证明系统设计思路，包括数据过滤、负反馈 DPO 和长度归一化的具体做法；文中给出论文（arXiv:2502.03438）和模型开源链接，便于复现或在此基础上做形式化数学推理研究。
+**阅读价值：**为自动定理证明提供较简洁的搜索基线，展示如何将编译器负反馈转为偏好数据，并用路径评分平衡高概率利用与深层探索。
 
-**证据与限制：**结果基于博客自报的 MiniF2F 测试集评测，为竞赛级数学题形式化证明，不涉及更高等难度定理的验证；团队计划扩展到本科及研究生级定理但当时尚未有结果；不同方法的准确率对比依赖各自的计算预算设置。
+**证据与限制：**结果限于 MiniF2F、指定搜索预算及累积评估协议，不能外推到本科、研究生或开放数学问题；SOTA 为团队相对文中所列系统的报告，并非普遍数学能力证明。
 
 [原文](https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced)

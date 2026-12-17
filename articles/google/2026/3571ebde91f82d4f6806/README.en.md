@@ -4,14 +4,14 @@
 
 Published: 2026-10-29
 
-Google announced that the Gemini app now lets users generate, preview, and edit files and code within a chat, with full-screen editing, highlighting to ask questions, or asking Gemini to refine content. PDF preview and editing are supported on both web and mobile, while documents, spreadsheets, slides, Markdown, TXT, and code are web-only. Files can be exported as PPTX or PDF, opened in Google Slides or Sheets, and uploaded to Drive.
+The blog introduced file and code generation, preview, and editing within Gemini app chats, including full-screen manual edits, questions about highlighted text, and Gemini-assisted revisions. Slide decks could be opened in Google Slides or downloaded as PPTX or PDF, spreadsheets opened in Google Sheets, and documents and PDFs uploaded to Drive. At the time, the capabilities were available in all languages and to all users where the Gemini app was available.
 
 ## Practical use
 
-Helps Gemini users create presentations, structured spreadsheets, and various documents directly in conversation and edit them in place, reducing switching between apps; admins can confirm there is no separate admin control and understand the feature's scope.
+Users could turn chat-based outlines, tables, presentations, and document drafts into editable, exportable files without repeatedly copying content between Gemini and productivity apps.
 
 ## Evidence and limitations
 
-Most file formats are limited to the web version; the description reflects the official announcement as of October 29, 2026, and actual availability may differ from the product's current state.
+PDF preview and editing supported web and mobile, while documents, spreadsheets, slide decks, Markdown, TXT, and code were web-only. There was no admin control; file generation applied to users of all ages who already had access to the Gemini app.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html)

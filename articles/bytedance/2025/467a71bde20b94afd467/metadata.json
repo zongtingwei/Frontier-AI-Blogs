@@ -50,9 +50,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed-Coder, a family of open-source code models of 8B size trained on the pipeline, excels in code generation and code completion tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:19+00:00",
   "content_updated_at": "2026-12-16T10:17:53+00:00",
   "path": "articles/bytedance/2025/467a71bde20b94afd467",
@@ -60,5 +64,6 @@
     "https://seed.bytedance.com/zh/blog/seed-coder-开源代码模型发布-依托-llm-构建代码数据"
   ],
   "source_identity": "seed:1788415728232",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "98ec1b5c3b67cb4097a8247fe49a3835096c4a154eeb887d52facb50cdc0f834"
 }

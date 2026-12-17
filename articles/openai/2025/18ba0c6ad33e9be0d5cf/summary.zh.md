@@ -1,28 +1,28 @@
 ---
 article_id: 18ba0c6ad33e9be0d5cf
-source_content_hash: f133ba57c0153c81b35d2da114b8dfb0aa5c4376ebb9348f2231745031660a57
-generated_at: '2026-12-03T01:53:30+00:00'
+source_content_hash: 60964eb2cac5fb4f31f461d41c20f2dcdae6a1ebdf1e5f3d0785b37d3b75721d
+generated_at: '2026-12-17T05:39:40+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: f133ba57c0153c81b35d
+batch_id: 60964eb2cac5fb4f31f4
 source_anchor: The comprehensive safety mitigation approach for these models is largely
-  the same
+  the same as that described
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:53:29+00:00'
-  source_content_hash: f133ba57c0153c81b35d2da114b8dfb0aa5c4376ebb9348f2231745031660a57
+  checked_at: '2026-12-17T05:39:40+00:00'
+  source_content_hash: 60964eb2cac5fb4f31f461d41c20f2dcdae6a1ebdf1e5f3d0785b37d3b75721d
   reading_scope: full_text
 ---
 
-# GPT-5 系统卡更新：GPT-5.2
+# GPT-5 系统卡更新：介绍 GPT-5.2
 
-博客介绍 GPT‑5.2 是 GPT‑5 系列的最新模型家族，包括 GPT‑5.2 Instant（gpt-5.2-instant）和 GPT‑5.2 Thinking（gpt-5.2-thinking）。官方说明这些模型的安全缓解方法与此前 GPT‑5 系统卡和 GPT‑5.1 系统卡中描述的大体相同，本更新未详细展开具体评测数据。
+该页面是 OpenAI GPT-5 系统卡的更新说明，介绍 GPT-5.2 系列模型，并区分 GPT-5.2 Instant（gpt-5.2-instant）与 GPT-5.2 Thinking（gpt-5.2-thinking）。官方说明其安全缓解方法与此前 GPT-5 和 GPT-5.1 系统卡中描述的方法大体相同，详细模型介绍另见官方博客。
 
-**阅读价值：**可快速了解 GPT‑5.2 的命名构成（Instant 与 Thinking 两个版本）以及其安全方案沿用此前系统卡这一官方定位，便于决定是否需要进一步查阅原系统卡内容。
+**阅读价值：**用于快速确认 GPT-5.2 的官方命名、两个变体及安全评估文档的索引位置，便于查找对应系统卡原文。
 
-**证据与限制：**本文为简短更新说明，未提供 GPT‑5.2 的具体能力评测、基准数据或新增安全措施细节；相关内容需参考其链接的 GPT‑5 与 GPT‑5.1 系统卡。
+**证据与限制：**仅为简短的指引性更新页，未包含具体安全评测数据或模型性能结果，细节需参考所链接的各版系统卡。
 
 [原文](https://openai.com/index/gpt-5-system-card-update-gpt-5-2)

@@ -50,9 +50,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To comprehensively measure LLMs' abilities to generalize and the upper limit of their inference capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:21+00:00",
   "content_updated_at": "2026-12-16T10:17:55+00:00",
   "path": "articles/bytedance/2025/72482d63cf32ea56865c",
@@ -60,5 +64,6 @@
     "https://seed.bytedance.com/zh/blog/285-学科全覆盖-豆包大模型团队开源基准测试集-supergpqa"
   ],
   "source_identity": "seed:1763522447835",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "6c3ddab87bb69af7069537a66668584a0858de672f52a367df5a909443aea76f"
 }

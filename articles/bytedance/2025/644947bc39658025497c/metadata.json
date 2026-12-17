@@ -56,9 +56,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "used to evaluate and improve \"self-debugging\" capabilities of the large model",
+    "productivity": "requires models to automatically locate and fix bugs, with challenges such as cross-file modifications, complex semantic inference, and contextual understanding"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:21+00:00",
   "content_updated_at": "2026-12-16T10:17:54+00:00",
   "path": "articles/bytedance/2025/644947bc39658025497c",
@@ -66,5 +72,6 @@
     "https://seed.bytedance.com/zh/blog/multi-swe-bench-首个多语言代码修复基准开源"
   ],
   "source_identity": "seed:1763522274426",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "261bd6131b5df12a1f2285050999613740011d945f9e0d974f0622cda4ca87ea"
 }

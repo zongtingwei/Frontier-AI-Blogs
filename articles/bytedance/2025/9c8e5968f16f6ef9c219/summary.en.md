@@ -1,30 +1,30 @@
 ---
 article_id: 9c8e5968f16f6ef9c219
-source_content_hash: 2b050e55ed8d6830bcbc325d603611237747839b2b0c30d362ea7029838f85a6
-source_summary_hash: 86694fc52da9397b653ff6e69e08b0ac3bc38ece0fa283d75cfff2c98202d1e5
-generated_at: '2026-11-16T12:49:00+00:00'
+source_content_hash: 7c652e79bf075c20b7225ec54edc85d7221966baa4caf221fe09364a77154736
+source_summary_hash: 17cce748d8f6f898abcacb6e431a8011c3c6141e8d020e3cd7c217c460becc92
+generated_at: '2026-12-17T05:37:36+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
+model: k3.1-pro-highspeed
 source_anchor: the ByteDance Seed team had 25 papers accepted, 3 of which were selected
   as Spotlight papers
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:00+00:00'
-  input_hash: 76a470acc29b4fb4d2b7d912b9088d409e7e207a4b782d151d6328a757725ff7
+  checked_at: '2026-12-17T05:37:36+00:00'
+  input_hash: 47e638d4cf58b6f903de392951ad3b07c71916290b5807319ea2f13b4987a043
 ---
 
-# ByteDance Seed Has 25 Papers Accepted at ICML 2025
+# Seed Presents 25 Accepted Papers and Six Research Highlights at ICML 2025
 
-This blog covers ICML 2025 (July 13–19, 2025, Vancouver), where the ByteDance Seed team had 25 papers accepted, 3 as Spotlights, spanning LLM inference optimization, speech, image and video generation, world models, and AI for Science, with detailed write-ups of 6 papers: DPLM-2 multimodal diffusion protein language model (folding RMSD reduced from 5.52 to 2.36 with 0.65B parameters vs ESMFold's 3B; ~30% higher unconditional generation diversity); ShadowKV long-context inference system (up to 3.04× throughput and 6× batch size on A100); an evaluation of video generation against physical laws (failure in out-of-distribution scenarios, case-based generalization); FlowAR next-scale autoregressive image generation; Adversarial Post-Training (APT) enabling one-step 2-second 1280×720 24fps video generation (possibly the largest 16B GAN reported); and DiTAR diffusion-transformer autoregressive speech generation. verl, BAGEL, and the DPLM family were presented at Booth 321, with a verl Happy Hour on July 16.
+The blog stated that ICML 2025 would take place in Vancouver from July 13 to 19 and that Seed had 25 accepted papers, including three Spotlights. It detailed six: DPLM-2 for protein-structure generation, ShadowKV for long-context KV-cache reduction, Phyworld for physical generalization in video models, FlowAR for simplified scale-wise image generation, APT for one-step video generation, and DiTAR for speech generation using a language model and diffusion decoder. Reported results included DPLM-2 reducing folding RMSD from 5.52 to 2.36 and ShadowKV supporting up to sixfold larger batches and 3.04-fold throughput on an A100.
 
 ## Practical use
 
-Readers can quickly locate the core methods and vendor-reported key results across protein modeling, long-context inference, video world models, and image/speech generation, with arXiv and project page links provided.
+The arXiv links, project pages, and historical booth details supported closer examination of the methods. Phyworld found failure in out-of-distribution generalization, FlowAR supported off-the-shelf VAEs, APT1 reported real-time generation of a two-second 720p video on eight H100 GPUs, and DiTAR reported then-state-of-the-art voice-cloning robustness, speaker similarity, and naturalness.
 
 ## Evidence and limitations
 
-Paper results are author-reported evaluations without reproduction details; the blog is summary-level, and full details require reading the original papers.
+These were team summaries of six papers, not all 25, and did not constitute independent replication. Protein metrics were computational results, not wet-lab or clinical validation. Video speed, image quality, and speech findings depended on their respective models, datasets, and hardware, and APT also exhibited quality degradation in one-step generation. The verl booth and July 16 meetup were historical arrangements.
 
 [Source](https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted)

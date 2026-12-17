@@ -1,28 +1,27 @@
 ---
 article_id: 8211ecbb19b9c354c9fa
-source_content_hash: 284c8f9feb1442e646245f0b827fe25a03f8b86ce37a0f09a80799c1cbf6d5fd
-generated_at: '2026-11-16T13:06:10+00:00'
+source_content_hash: 5e853c6e04482e9c037f18ef248259becfcce8092903a3017a592803f11399aa
+generated_at: '2026-12-17T05:37:21+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: 284c8f9feb1442e64624
-source_anchor: the establishment of the joint laboratory marks a new stage of deeper,
-  more specialized and closer cooperation
+generator: k3.1-pro-highspeed
+batch_id: 5e853c6e04482e9c037f
+source_anchor: On December 12, the signing ceremony of the Peking University-ByteDance
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:06:10+00:00'
-  source_content_hash: 284c8f9feb1442e646245f0b827fe25a03f8b86ce37a0f09a80799c1cbf6d5fd
+  checked_at: '2026-12-17T05:37:21+00:00'
+  source_content_hash: 5e853c6e04482e9c037f18ef248259becfcce8092903a3017a592803f11399aa
   reading_scope: full_text
 ---
 
-# 北大与字节跳动成立豆包大模型系统软件联合实验室
+# 北京大学与字节跳动成立豆包大模型系统软件联合实验室
 
-2024年12月12日，北京大学计算机学院与字节跳动豆包（Seed）团队签署协议，成立“豆包大模型系统软件联合实验室”。实验室将围绕大模型系统软件的基础科学、关键技术、模型架构、训练框架和推理优化开展研究，并结合企业真实场景推进成果转化与人才培养。博客还介绍了双方此前在超大规模集群资源管理和生产环境部署方面的合作，以及配套学术研讨会。
+博客介绍，12月12日，北京大学与字节跳动成立“豆包大模型系统软件联合实验室”，并举办大模型智能软件研讨会。实验室将结合北大软件团队的基础研究与豆包的基础设施、应用场景，研究模型架构、训练框架、推理优化及系统软件关键问题，同时培养软件人才。双方此前公开介绍过万卡级GPU训练系统MegaScale，相关集群资源管理研究已用于豆包生产环境。
 
-**阅读价值：**可作为了解高校与企业围绕大模型系统软件开展联合研究、产业场景反馈和高层次人才培养机制的案例参考。
+**阅读价值：**可用于了解该联合实验室的研究范围、校企分工、既有合作基础及人才培养安排，为跟踪大模型训练与推理系统研究提供背景。
 
-**证据与限制：**内容主要来自签约仪式、发言和机构介绍，未给出联合实验室具体项目、实验数据、论文清单或后续技术成果；关于豆包应用规模和能力的表述属于官方团队介绍，不能据此独立验证性能或产业影响。
+**证据与限制：**这是成立活动报道，研究目标和预期影响主要是参会方表述，未给出新实验结果或独立评估；团队成果与当时产品规模均为官方介绍，不代表当前状态。
 
 [原文](https://seed.bytedance.com/en/blog/peking-university-bytedance-doubao-large-model-system-software-joint-laboratory-established-focusing-on-key-issues-in-ai-system-software)

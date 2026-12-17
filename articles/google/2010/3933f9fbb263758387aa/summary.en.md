@@ -1,29 +1,30 @@
 ---
 article_id: 3933f9fbb263758387aa
 source_content_hash: 8b46dff1ebc92e14fffaab1348f42d47114fa46045fc17a4264a829f6f9633f4
-source_summary_hash: 878309532d68a5dd8de1440dc88e77997c79d6f13de104b409b6279a28d37928
-generated_at: '2026-11-16T13:00:12+00:00'
+source_summary_hash: fd5a21dcb4930065be1234c07b7662710ab9b24a67f8457a17c1115aa88d5849
+generated_at: '2026-12-17T05:45:05+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Five new themes have now been been added to Gmail
+model: k3.1-pro-highspeed
+source_anchor: In Gmail settings, select the ‘Themes’ tab to view and select the new
+  themes.
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:00:12+00:00'
-  input_hash: 366598f834dcbbcd8aaf110918a46e8004dba66fb5f62dba520d270f376102e2
+  checked_at: '2026-12-17T05:45:54+00:00'
+  input_hash: c74f9c8b0e7d3983b79e50165ccc9410ab57da8845217255f4a810b5a70a0ec5
 ---
 
-# Five New Themes Available in Gmail
+# Five New Themes Now Available in Gmail
 
-The blog announced five Gmail themes: Basic Black, Basic White, Android, Tree Tops, and Marker. Users could view and select them from the Themes tab in Gmail settings. The tab required a newer Gmail version and Internet Explorer 7 or later, Firefox 2, Safari 3, or Google Chrome; Internet Explorer 6 was unsupported.
+The post introduces five new Gmail themes: Basic Black, Basic White, Android, Tree Tops, and Marker. They are available for Standard, Premier, Education, Partner Edition, and Google Apps for Government, in all languages supported by Gmail. Users can view and select them via the “Themes” tab in Gmail settings; they support Internet Explorer 7.0 or later, Firefox 2.0 or later, Safari 3.0 or later, and Google Chrome, but not Internet Explorer 6.0.
 
 ## Practical use
 
-Useful for changing Gmail’s interface appearance and checking browser requirements before using theme settings.
+Useful for checking the historical names, supported editions, and activation path of these Gmail themes. It also helps troubleshoot missing theme settings in older browser environments.
 
 ## Evidence and limitations
 
-Themes depended on the browser and Gmail version, and were unavailable in Internet Explorer 6. The blog does not describe any effect on functionality or performance.
+This is a 2010 product update announcement, so it does not establish that these themes or browser requirements remain valid today. It covers only the new themes and access requirements, without visual design details, usage data, or other feature changes.
 
 [Source](https://workspaceupdates.googleblog.com/2010/11/five-new-themes-now-available-in-gmail.html)

@@ -1,17 +1,17 @@
-# Gemini 2.5 Pro enters public preview with higher rate limits
+# Gemini 2.5 Pro Enters Public Preview in the Gemini API
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-04-04
 
-The blog announced that Gemini 2.5 Pro was entering public preview in the Gemini API through Google AI Studio, with Vertex AI to follow shortly. Paid access offered higher rate limits, while the experimental version remained free with lower limits.
+Google announced at the time that Gemini 2.5 Pro was entering public preview in the Gemini API in Google AI Studio, with Vertex AI rolling out shortly afterward and paid access offering higher rate limits. The experimental version remained free with lower rate limits; the post links to a pricing page and presents input and output prices per million tokens only in an image.
 
 ## Practical use
 
-The announcement helps developers compare rate-limit arrangements for paid preview access and the free experimental version, and identify access channels.
+The announcement documents the then-current distinction between paid public-preview access and the lower-limit free experimental version; actual costs require the original pricing material.
 
 ## Evidence and limitations
 
-This is a brief release announcement. The supplied text and image description do not specify prices or quotas or provide model evaluations, and cannot establish current billing or availability.
+This brief historical product announcement provides no context-window, performance, or numerical pricing details and cannot establish current availability or rates.
 
 [Source](https://blog.google/products-and-platforms/products/gemini/gemini-preview-model-billing-update)

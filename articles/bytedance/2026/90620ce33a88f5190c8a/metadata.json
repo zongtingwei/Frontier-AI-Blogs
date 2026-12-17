@@ -32,9 +32,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed2.0 has enhanced its visual perception and reasoning capabilities. It can now parse complex documents, tables, graphs, and video content"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:44+00:00",
   "content_updated_at": "2026-12-16T10:17:37+00:00",
   "path": "articles/bytedance/2026/90620ce33a88f5190c8a",
@@ -42,5 +46,6 @@
     "https://seed.bytedance.com/zh/blog/seed2-0-正式发布"
   ],
   "source_identity": "seed:1771041810188",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "0e9ef3e4c0174559d2a8db73885ff0cda19f60f690cf043d0a65a6fee02b5e2a"
 }

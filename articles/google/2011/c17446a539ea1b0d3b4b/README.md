@@ -1,17 +1,17 @@
-# Scheduled Release 轨道功能更新（2011年6月7日）：Google Sites 多项改进
+# 2011年6月7日计划发布轨道功能更新
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2011.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2011-06-07
 
-博客介绍 Scheduled Release 轨道现已可用的 Google Sites 功能：Chrome Frame 支持、插入文档和图片时的对话框界面改进、Sites 中的 Apps Scripts 可发布给匿名用户、更多网页字体。Gmail 的三项 Lab（Advanced IMAP controls、Nested labels、Superstars）计划于6月14日发布。
+博客介绍，Google Sites 当时已支持 Chrome Frame，改进插入 Docs、图片等内容的对话框，允许将 Sites 中的 Apps Scripts 发布给匿名用户，并增加网页字体。Gmail 的高级 IMAP 控制、嵌套标签和 Superstars 三项 Labs 功能计划于6月14日毕业；更新面向计划发布轨道，涵盖 Google Apps 及其商务、政府和教育版。
 
 ### 用途
 
-帮助使用 Scheduled Release 轨道的 Google Apps 管理员了解 Sites 功能上线时间和 Gmail Lab 毕业时间，便于安排内部通知和培训。
+可供管理员按日期核对 Google Sites 已上线功能与 Gmail 计划发布项目，并确认当时适用的版本范围。
 
 ### 证据与限制
 
-内容仅适用于当时 Google Apps 各版本，反映2011年发布计划，不代表当前产品状态；计划发布日期可能变动。
+这是2011年的历史发布通知；6月14日项目仅为计划，原文未确认实际发布结果，也未提供功能性能或采用效果数据。
 
 [原文](https://workspaceupdates.googleblog.com/2011/06/scheduled-release-track-features-update_07.html)

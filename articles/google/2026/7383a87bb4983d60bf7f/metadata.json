@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sheets now supports compact form layout for pivot tables, which keeps multi-level pivot tables readable"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:55+00:00",
   "content_updated_at": "2026-12-16T10:17:17+00:00",
   "path": "articles/google/2026/7383a87bb4983d60bf7f",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5920048932484556623",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "0b7adb19db5e8316dbc1d9a85f925594ccc80da2f51f92c1b5b48cb2ea009c1e"
 }

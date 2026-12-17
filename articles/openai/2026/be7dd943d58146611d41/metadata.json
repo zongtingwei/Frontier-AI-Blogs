@@ -40,10 +40,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
   "content_updated_at": "2026-12-17T03:21:44+00:00",
-  "path": "articles/openai/2026/be7dd943d58146611d41"
+  "path": "articles/openai/2026/be7dd943d58146611d41",
+  "classification_input_hash": "56318d6a11856648dcdb546e0312be20bf717f35858b04ce0678d566af767ad6"
 }

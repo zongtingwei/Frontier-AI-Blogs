@@ -1,27 +1,27 @@
 ---
 article_id: 6023f76c84c69ab1d358
-source_content_hash: aa868633b4b9342c06ed892f7da8f2ae2b3564306a453de04653f173a39298c9
-generated_at: '2026-11-16T08:42:40+00:00'
+source_content_hash: 6966ba6926f438b10b15f24f2ee4991d867f00d8c4a0138dc24cb35756f5c7f2
+generated_at: '2026-12-16T12:53:50+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: aa868633b4b9342c06ed
-source_anchor: adjust the playback speed of individual video clips directly within
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 6966ba6926f438b10b15
+source_anchor: This update gives creators precise control over pacing and scene timing
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:42:40+00:00'
-  source_content_hash: aa868633b4b9342c06ed892f7da8f2ae2b3564306a453de04653f173a39298c9
+  checked_at: '2026-12-16T12:53:50+00:00'
+  source_content_hash: 6966ba6926f438b10b15f24f2ee4991d867f00d8c4a0138dc24cb35756f5c7f2
   reading_scope: full_text
 ---
 
-# Google Vids 支持直接调整视频片段播放速度
+# Google Vids 支持调整单个视频片段速度
 
-官方 Workspace 更新博客介绍 Google Vids 新增调整单个视频片段播放速度的功能，无需第三方剪辑软件。速度可加快至 2 倍，用于压缩冗长演示；可放慢至 0.25 倍，用于突出技术步骤和界面操作。该功能无管理员或最终用户设置，2026 年 10 月 16 日起在 Rapid Release 和 Scheduled Release 域逐步推出（最长 15 天可见）。
+Google Vids 当时新增单个视频片段的播放速度控制，可直接在时间线编辑中调整节奏和场景时长。 footage 最快可加速至 2 倍，用于压缩冗长演示；最慢可降至 0.25 倍，用于突出界面操作和技术教程中的细节。
 
-**阅读价值：**帮助使用 Google Vids 的团队精确控制视频节奏，如加速软件演示、放慢技术教程步骤；发布对象涵盖 Workspace 客户、Workspace Individual 订阅者及个人 Google 账号用户。
+**阅读价值：**可在不依赖第三方剪辑软件的情况下，分别为软件演示、操作步骤和关键画面调速，控制各场景的信息密度与观看节奏。
 
-**证据与限制：**博客介绍当时的功能与发布计划，逐步推出最长需 15 天可见；未提及移动端表现或其他高级剪辑能力。
+**证据与限制：**速度范围仅限博客所述的 0.25 至 2 倍，公告未提及其他剪辑能力。该功能无管理员或终端用户设置，自 2026 年 10 月 16 日起最长 15 天渐进发布，面向 Workspace、Workspace Individual 和个人账号用户。
 
 [原文](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html)

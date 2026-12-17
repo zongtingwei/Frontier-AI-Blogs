@@ -1,17 +1,17 @@
-# Seedream 3.0 Text-to-Image Model Technical Report Released
+# Seedream 3.0 Text-to-Image Technical Report: Data, Training, and Inference Acceleration
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-04-16
 
-ByteDance's Seed team released the technical report for Seedream 3.0 in April 2025, a high-resolution bilingual (Chinese-English) text-to-image foundation model. Key techniques include a defect-aware data strategy (expanding effective data by over 20%), Cross-Modality RoPE, multi-resolution hybrid training enabling native 2K output, a VLM-based reward model scaled from 0.8B to over 20B parameters, and sampling-step distillation that brings 1K image generation to around 3 seconds end-to-end. On the Artificial Analysis leaderboard it at one point held the top position.
+The technical report introduces the bilingual Chinese-English text-to-image model Seedream 3.0: defect-aware data retention with latent-space masking expanded the effective dataset by more than 20%, while visuo-semantic joint sampling improved its distribution. Cross-modality RoPE, multi-resolution hybrid training, flow matching, and REPA support native 2K output. Post-training uses multi-granularity aesthetic descriptions and a VLM reward model exceeding 20B parameters, while inference combines consistent noise prediction, important-timestep sampling, and quantization; the team reports roughly three-second end-to-end 1K image generation and a temporary top position on Artificial Analysis.
 
 ## Practical use
 
-Useful reference for building industrial-scale text-to-image systems, covering data strategy, text rendering, native high-resolution generation, and inference acceleration.
+The report offers an end-to-end engineering reference for data cleaning, high-resolution training, text rendering, RLHF reward modeling, and sampling distillation in text-to-image systems.
 
 ## Evidence and limitations
 
-Evaluations such as Elo scores and the Artificial Analysis ranking (as of April 15, 2025) are subjective or third-party indicators from the official report at the time, not independently reproduced verification.
+Claims about performance, acceleration, and lossless speedup are team-reported. The leaderboard image was current as of the afternoon of April 15, subjective and objective evaluations do not establish superiority in every scenario, and the main text does not specify the full hardware setup behind the three-second result.
 
 [Source](https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released)

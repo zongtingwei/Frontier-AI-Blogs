@@ -31,9 +31,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A language model helps structure the creative intent into scene-level controls, while a diffusion-based acoustic generator produces the final audio in a high-fidelity latent space"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:40+00:00",
   "content_updated_at": "2026-12-16T10:17:27+00:00",
   "path": "articles/bytedance/2026/f2216746044e84e66614",
@@ -43,5 +47,6 @@
   ],
   "source_identity": "seed:1784511163128",
   "source_language": "en",
-  "page_published_at": "2026-07-20"
+  "page_published_at": "2026-07-20",
+  "classification_input_hash": "460d9d3846387d61e4bc85dbfff98c425a03d67ee51ada2812178e57bf7b45b0"
 }

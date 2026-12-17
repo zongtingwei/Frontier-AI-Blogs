@@ -40,9 +40,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "ByteDance Seed conducted supervised fine-tuning (SFT) on high-quality, human-annotated data to activate crucial capabilities in terms of timing and accuracy for simultaneous speech interpretation."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:16+00:00",
   "content_updated_at": "2026-12-16T10:17:49+00:00",
   "path": "articles/bytedance/2025/d360ec57435cd2eade9b",
@@ -50,5 +54,6 @@
     "https://seed.bytedance.com/zh/blog/seed-端到端同声传译大模型发布-准确率接近真人-3s-延迟-实时声音复刻"
   ],
   "source_identity": "seed:1788419581050",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "e41d2284ef3537d067ff2dc9a58126f01d44f90af5411ef548ef37148d5202ed"
 }

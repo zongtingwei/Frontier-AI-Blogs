@@ -1,28 +1,28 @@
 ---
 article_id: 69aa57d81ee83bf6c668
-source_content_hash: 916899e6348b794f27ea929eef27f6c782b1f9102b18dc182d9d36eac2246b31
-generated_at: '2026-11-16T13:19:38+00:00'
+source_content_hash: b448099c049e415d28d8e1449a6e672ea98fef7ec9835f3ea8f14eaecedeb20b
+generated_at: '2026-12-17T05:37:27+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: 916899e6348b794f27ea
-source_anchor: Seed1.5-Embedding has achieved state-of-the-art (SOTA) performance
-  in both Chinese and English tasks
+generator: k3.1-pro-highspeed
+batch_id: b448099c049e415d28d8
+source_anchor: Designed a two-stage contrastive learning training pipeline with meticulously
+  constructed training data
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:19:38+00:00'
-  source_content_hash: 916899e6348b794f27ea929eef27f6c782b1f9102b18dc182d9d36eac2246b31
+  checked_at: '2026-12-17T05:37:27+00:00'
+  source_content_hash: b448099c049e415d28d8e1449a6e672ea98fef7ec9835f3ea8f14eaecedeb20b
   reading_scope: full_text
 ---
 
-# ByteDance Seed1.5-Embedding：面向通用与推理检索的嵌入模型
+# Seed1.5-Embedding 检索模型的训练方法与榜单结果
 
-ByteDance Seed 团队介绍了 Seed1.5-Embedding 的训练方法：两阶段对比学习、推理密集型检索数据、MoE 架构和 Matryoshka Representation Learning，并通过硬负样本挖掘、假负样本过滤与合成数据优化检索。博客报告该模型在中文和英文 MTEB 任务，以及英文 BRIGHT 推理密集型检索榜单上达到 SOTA；API 当时已在 Volcano Ark 提供。
+字节跳动 Seed 团队介绍基于 Seed1.5 的 MoE 双塔嵌入模型，通过双向注意力、两阶段对比学习、难负例迭代挖掘与假负例过滤，并分别构造通用和推理密集型检索数据。MRL 支持256至2048维向量，文档塔不使用提示词以复用向量。官方报告其在 MTEB、CMTEB 和 BRIGHT 上取得当时 SOTA，消融显示预微调、负例处理和合成数据改善不同检索任务。
 
-**阅读价值：**可用于搜索、RAG、推荐、分类和聚类等向量检索系统；MRL 支持 256、512、1024、2048 维表示，以在效果和存储之间取舍。
+**阅读价值：**可用于设计检索或 RAG 嵌入模型的训练流程，具体参考损失函数、负例处理、推理检索数据构造及向量维度与存储开销的权衡。
 
-**证据与限制：**SOTA、领先幅度和效率结论来自团队在 MTEB 与英文 BRIGHT 上的报告；BRIGHT 不是中文榜单，博客未提供完整可复现实验配置或独立评测。
+**证据与限制：**榜单与消融结果均为团队报告，部分具体数值仅以图片呈现；中文检索未使用合成数据，榜单提升也不能直接等同实际搜索收益。火山方舟 API 可用是当时的产品表述。
 
 [原文](https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled)

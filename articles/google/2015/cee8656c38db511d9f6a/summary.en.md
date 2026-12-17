@@ -1,30 +1,30 @@
 ---
 article_id: cee8656c38db511d9f6a
 source_content_hash: abef69e14d2659a8357eabcb8f3beb945e24992087963fb4e84898ea7826fec7
-source_summary_hash: b6b412ce5c34f4faaeed5ec37f7bc19a025e0d3b97781b49cd661edaf68364ca
-generated_at: '2026-11-16T12:55:28+00:00'
+source_summary_hash: 9b7ffc79c15c692ccc026e7b983d73792c4f029e8100c0b63e4ef1edbf88f41a
+generated_at: '2026-12-17T05:36:26+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: New features include Docs Insert images Slides Insert crop and mask
-  images
+model: k3.1-pro-highspeed
+source_anchor: All of today’s improvements to Docs and Slides will remain available
+  when you’re offline
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:55:28+00:00'
-  input_hash: 38b9748fe107771a8d03270e63d6e0a4a687384f96f2d05675e34288f1409f82
+  checked_at: '2026-12-17T05:36:27+00:00'
+  input_hash: c79ddc7d0df07e8cb1c5fce7b94b7060cdd17b0282fe83b42f2ae3e090c14e04
 ---
 
-# Mobile Google Docs and Slides Add Image and Table Features
+# Google Docs and Slides Mobile Apps Added Image and Table Editing
 
-New Android and iOS versions of the Google Docs and Slides apps added mobile editing capabilities. Docs can insert images, while Slides can insert, crop, and mask images and insert and manipulate tables. These improvements remain available offline after the apps are updated.
+The blog announces then-new Google Docs and Slides apps for Android and iOS. Docs could insert images; Slides could insert, crop, and mask images and insert and manipulate tables. All of these improvements remained available offline, provided the updated mobile apps were installed.
 
 ## Practical use
 
-Useful for users who need to edit documents, prepare presentations, and work with images and tables on phones or tablets.
+It clarifies the editing capabilities of each mobile app at the time and confirms that these image and table operations could be used without a continuous internet connection.
 
 ## Evidence and limitations
 
-The blog only states that the features are available in the Android and iOS apps and support offline use. It does not provide specific version numbers, device compatibility details, or more detailed editing limitations.
+The announcement covers only the Android and iOS app updates of that period. It does not specify supported image formats, the full range of table operations, or performance, and it does not describe web or desktop behavior.
 
 [Source](https://workspaceupdates.googleblog.com/2015/05/mobile-image-and-table-insertion-on.html)

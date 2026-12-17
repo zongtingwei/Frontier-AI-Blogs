@@ -1,30 +1,30 @@
 ---
 article_id: 904a3f21408799bc73c6
-source_content_hash: db9962d35269225cfe19ebf517ea994d09e2078502398b091842051017f7c46b
-source_summary_hash: b332cfbfa970a06409d49f40cd561aae5493ab911b0cf68810ba93e37e49c9f7
-generated_at: '2026-11-16T12:45:59+00:00'
+source_content_hash: 4519aa475dfb89621c260e2da1bf3a3c5feafc4a0cc2b0c63e40bee863bd50eb
+source_summary_hash: dffdc8fdfe3c735178423e6581c4b5c83fbda7f79e58b30252d55437375d452e
+generated_at: '2026-12-17T05:37:33+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: Gemini LTI™ brings Google AI tools like the Gemini app and NotebookLM
-  directly into third-party Learning Management Systems
+  directly into third-party
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:59+00:00'
-  input_hash: 533649af7d93cc87e1fd3df9e56379416ac499ef3f773588ac06d94a8e97d257
+  checked_at: '2026-12-17T05:37:33+00:00'
+  input_hash: 78f53d40535378072f5820b024e9221d2418097eb7bce86341712f60d3e4dfb7
 ---
 
-# Google Workspace Assignments LTI and Gemini LTI Expand to Moodle
+# Assignments LTI and Gemini LTI expand to Moodle
 
-The blog announces that Assignments LTI™ and Gemini LTI™ are now available for Moodle, alongside existing support for Canvas and Schoology. Gemini LTI™ brings the Gemini app and NotebookLM into third-party learning management systems for course-specific guidance, audio overviews, FAQs, and AI-use training, while Assignments LTI™ supports distribution, analysis, grading, and originality reports. Moodle administrators can register the tools through LTI Dynamic Registration.
+The blog announced Moodle support for Google Workspace Assignments LTI and Gemini LTI, adding to existing Canvas and Schoology support. Assignments LTI supported secure distribution, analysis, and grading of student work with originality reports, while Gemini LTI brought the Gemini app and NotebookLM into the LMS for course-specific guidance, audio overviews, and safe-AI training resources. Moodle administrators could streamline registration through LTI Dynamic Registration, while Workspace and LMS administrators each had to enable the required services. Full rollout to Rapid and Scheduled Release domains began on May 11, 2026, with feature visibility taking one to three days, and only Education editions were listed.
 
 ## Practical use
 
-Educational institutions can centralize Google AI and assignment workflows in Moodle. Teachers can use course guidance, automated FAQs, NotebookLM audio overviews, and originality checks, while administrators can streamline tool registration.
+Educational institutions can use the announcement to plan Moodle integration and administrator setup, centralizing assignment grading, originality checks, and course-related AI assistance in their existing learning management system.
 
 ## Evidence and limitations
 
-Administrators must enable Google Workspace LTI and Gemini services and enable Gemini LTI in the LMS. Availability is listed for Education Fundamentals, Standard, and Plus. The blog says full rollout for Rapid Release and Scheduled Release domains began May 11, 2026, with visibility taking one to three days.
+Availability was listed only for Education Fundamentals, Standard, and Plus, and configuration was required on both sides. Originality reports were an aid rather than a guarantee, and the article provided no validation of learning outcomes, grading accuracy, or detection reliability.
 
 [Source](https://workspaceupdates.googleblog.com/2026/05/workspace-assignments-lti-and-gemini-lti-for-moodle.html)

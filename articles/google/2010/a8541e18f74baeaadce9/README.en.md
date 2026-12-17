@@ -1,17 +1,17 @@
-# Newer Version of Google Apps Directory Sync Tool Available
+# Google Apps Directory Sync 1.6.18 Adds Multiple Organizational Unit Support
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2010.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2010-08-11
 
-The blog announced version 1.6.18 of Google Apps Directory Sync released in 2010, adding support for multiple organizational units in Google Apps. Administrators could specify how to synchronize organizational structures in the General Settings page of Configuration Manager and set up synchronization rules and organization mapping in the new Org Unit section.
+The post introduces version 1.6.18 of Google Apps Directory Sync, which at the time added support for multiple organizational units. Administrators could specify how to synchronize organizational structures on the General Settings page in Configuration Manager, then configure organization synchronization rules and mapping in the new Org Unit section. It applied to Premier, Education, Partner Edition, and Google Apps for Government, in US English.
 
 ## Practical use
 
-Helps administrators understand how to configure org unit synchronization rules and mapping in Configuration Manager as of that release.
+Helps historical directory synchronization administrators locate the settings for organizational unit synchronization, rules, and mapping.
 
 ## Evidence and limitations
 
-Content is a 2010 update note; it applied only to Premier, Education, Partner, and Government editions, with US English as the only supported language at the time.
+It only describes the historical release and its scope, without configuration outcomes, compatibility details, or validation results.
 
 [Source](https://workspaceupdates.googleblog.com/2010/08/newer-version-for-google-apps-directory.html)

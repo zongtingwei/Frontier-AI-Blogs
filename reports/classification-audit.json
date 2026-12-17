@@ -1,155 +1,68 @@
 {
-  "checked_at": "2026-12-16T04:43:24+00:00",
+  "checked_at": "2026-12-17T05:59:55+00:00",
   "scope": "all",
-  "total": 11150,
-  "reviewed": 11150,
+  "total": 11185,
+  "reviewed": 11185,
   "pending": 0,
-  "changed": 35,
+  "changed": 227,
   "topics": {
-    "llm": 3596,
-    "productivity": 6487,
-    "life-sciences": 541
+    "llm": 3619,
+    "productivity": 6499,
+    "life-sciences": 542
   },
   "changes": [
     {
-      "article_id": "773d192eaa4994363ae3",
-      "title": "Seed1.5-VL Technical Report",
+      "article_id": "27d219dd79b5e1d1b433",
+      "title": "Datadog uses Codex for system-level code review",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "50d71cd52400f551c336",
+      "title": "How we will do better for Australia",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "6cb4e633396d6f049c66",
-      "title": "The Search for Squawk: Agile Modeling in Bioacoustics",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b106bd4aff37e8c2f658",
-      "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "article_id": "3f1a11956436b1673800",
+      "title": "Broad access through consistent standards",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "16bf66f0deec3129fae3",
-      "title": "When Do Larger Batches Help Scale LLM Reinforcement Learning?",
+      "article_id": "df8f12302a5b421ac186",
+      "title": "Offering Zero Data Retention for frontier models",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "c08fa7046aa3f4744a1a",
-      "title": "Qwen3 Technical Report",
+      "article_id": "3eec9fb139cb49c35819",
+      "title": "Our approach to age prediction",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "dc5450c2dba06b9aa61f",
-      "title": "Unified Data Selection for LLM Reasoning",
+      "article_id": "020ab4b4b78d46cf764a",
+      "title": "Updating our Model Spec with teen protections",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f5a9eab6deb7675c5a34",
-      "title": "CL-bench: A Benchmark for Context Learning",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f7fe3c5021f7fcbc66e6",
-      "title": "Seed Diffusion: A Large-Scale Diffusion Language Model with High-Speed Inference",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "ce84536d93238d10df41",
-      "title": "Seed LiveInterpret 2.0: End-to-end Simultaneous Speech-to-speech Translation with Your Voice",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "929cfec874d5162d13bc",
-      "title": "BFS-Prover: Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "320e2d020fad198dfb97",
-      "title": "SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "765b3af087dbe7cd7a38",
-      "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "3e2809a57a9e20b44b24",
-      "title": "Qwen2-Audio Technical Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "d5f3cd61361febf3e690",
-      "title": "OFASys: A Multi-Modal Multi-Task Learning System for Building Generalist Models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "869bc2deb973a2f90d07",
-      "title": "Qwen2.5-1M Technical Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "364d5c1179362a13dd66",
-      "title": "HY-MT1.5 Technical Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7e8f22d4b77904705739",
-      "title": "Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f506c3c46b014b52c222",
-      "title": "Elucidating the Design Space of Multimodal Protein Language Models",
+      "article_id": "ef12d7074e94053cd242",
+      "title": "Expert Council on Well-Being and AI",
       "before": [],
       "after": [
         "llm",
@@ -157,128 +70,434 @@
       ]
     },
     {
-      "article_id": "d07575a73f837a184fcc",
-      "title": "ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference",
+      "article_id": "15e34c2e2d89d828b731",
+      "title": "Introducing ChatGPT Health",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "14e90e72d3401ddf817f",
+      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "7cd1da82e7d1c3541012",
-      "title": "How Far is Video Generation from World Model: A Physical Law Perspective",
+      "article_id": "b117978acb8a29a32c12",
+      "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "32f847e23db69322d590",
-      "title": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+      "article_id": "4955eca90327b60ac28f",
+      "title": "Building more helpful ChatGPT experiences for everyone",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "901ca71193318b520555",
-      "title": "Diffusion Adversarial Post-Training for One-Step Video Generation",
+      "article_id": "dd0a7bcfd7cd5ec8e797",
+      "title": "Helping people when they need it most",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "bf70d809f9542eeef4af",
+      "title": "Launching Health in ChatGPT",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "0f01adb2acab0a67ba71",
+      "title": "How we detect frontier model misalignment",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "a0fc2dc8120f49415e6c",
-      "title": "X-Dyna: Expressive Dynamic Human Image Animation",
+      "article_id": "aec54e92a7f337565410",
+      "title": "From hard refusals to safe-completions: toward output-centric safety training",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "93115b27cb252aa5b5e2",
-      "title": "FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference",
+      "article_id": "13d4a9bfec6354847044",
+      "title": "GPT‑5.1‑Codex‑Max System Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "fb5151ed26aacda66e97",
-      "title": "Shot2Story: A New Benchmark for Comprehensive Understanding of Multi-Shot Videos",
+      "article_id": "18ba0c6ad33e9be0d5cf",
+      "title": "Update to GPT‑5 System Card: GPT‑5.2",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "80ca6493133c4f56a8ae",
-      "title": "Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts",
+      "article_id": "f8df3e0d3cc81402169f",
+      "title": "GPT‑Red: Unlocking Self-Improvement for Robustness",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "0218819dfdaddd6a85ef",
-      "title": "Parallelized Autoregressive Visual Generation",
+      "article_id": "dd64fe3084a4f825eb0e",
+      "title": "GPT‑5.3‑Codex System Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "1179a89f61e001e12c9c",
-      "title": "Ultra-Sparse Memory Network",
+      "article_id": "1c46fdf17c79a2f2fd2b",
+      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "63b47b5a2ac101fd786d",
-      "title": "VideoWorld: Exploring Knowledge Learning from Unlabeled Videos",
+      "article_id": "c8672ece69756dddd23a",
+      "title": "GPT‑5.1 Instant and GPT‑5.1 Thinking System Card Addendum",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "4aee792b1068f8b1dc4c",
-      "title": "Seedream 3.0 Technical Report",
+      "article_id": "b4b340379768876cac65",
+      "title": "How we monitor internal coding agents for misalignment",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "1a0a75b5b53873a3c2b2",
-      "title": "Erasing Conceptual Knowledge from Language Models",
+      "article_id": "3784d7aba9718af9aa19",
+      "title": "Research acceleration: The view inside OpenAI",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e04900f4f3c13a6961d4",
-      "title": "Seedream 2.0: A Native Chinese-English Bilingual Image Generation Foundation Model",
+      "article_id": "287a6bf6715408113f4b",
+      "title": "Reasoning models struggle to control their chains of thought, and that’s good",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "b23d25212a65143bbcdb",
-      "title": "Dora: Sampling and Benchmarking for 3D Shape Variational Auto-Encoders",
+      "article_id": "a51b48a9155ccfe70ab4",
+      "title": "Sora System Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "ccb1dd7c618fa94c55c7",
-      "title": "Evidence from scaling agents at Anthropic",
+      "article_id": "e943411c2e8b32ee0aed",
+      "title": "gpt-oss-safeguard technical report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e0f75446731d598ce3aa",
+      "title": "An Alien Mind",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f3899afd4d6a0a2de479",
+      "title": "Our framework for reporting model misalignment",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d1406200c99ecf17fe68",
+      "title": "Introducing the Model Spec",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a86d24c59c826150d16d",
+      "title": "Community safety report and new protections for teens",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "952d2516af2e905436ad",
+      "title": "Control Room",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f2694bfa96c49e91da59",
+      "title": "Path to Astra: critical capabilities and frontier safeguards",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "60efaf744a4d6c2c20e9",
+      "title": "Priorities and principles for effective third party assessments",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "661b1216b480a70cab7f",
+      "title": "Disrupting malicious uses of AI",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a907415b440a72c97ae1",
+      "title": "Why teens deserve access to safe AI",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "807caffbde0e14794541",
+      "title": "An update on our mental health-related work",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "66be1220771465af8b1a",
+      "title": "Running Codex safely at OpenAI",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d2b5b29b4c8155256199",
+      "title": "Our approach to EU text provenance rules",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "23624d66f30a35877de9",
+      "title": "Accelerating the cyber defense ecosystem that protects us all",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a6fcbba288389a6bed07",
+      "title": "Introducing Trusted Contact in ChatGPT",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "a5ab872c216c2f944ec7",
+      "title": "Safety and alignment in an era of long-horizon models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fb38dfafd80a435f42a8",
+      "title": "Introducing the OpenAI Safety Bug Bounty program",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "087387dbcb427fbcaeda",
+      "title": "Strengthening ChatGPT’s responses in sensitive conversations",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "8dbcc33d5213ce3c0615",
+      "title": "Strengthening our safety ecosystem with external testing",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d12899870b4cc2cc4871",
+      "title": "Introducing Trusted Access for Cyber",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8c84b8422093501f7094",
+      "title": "A shared playbook for trustworthy third party evaluations",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9349f418e7bc7ab45091",
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "931159437ec9ef5a3472",
+      "title": "Expanding on how Voice Engine works and our safety research",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "35305757066a6f711440",
+      "title": "Previewing the Model Hardware Standard",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5fa4783d27351b91a513",
+      "title": "Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8633c1064be4e4bf4d2a",
+      "title": "Scale customized AI across your team with skills in Google Workspace and Workspace Studio ",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5ed1623ec80a43c5308d",
+      "title": "Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "58292849ad5172bdb3e1",
+      "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "13ef434401cf612b69bb",
+      "title": "Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f85b577ab6aee0260a32",
+      "title": "Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7b407445d69b4fc897ac",
+      "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "33577d137c27eff9e7ac",
+      "title": "E-Commerce Bench: Long-Horizon Operations, Multi-Dimensional Evaluation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b90ce025dc5cb9815d0d",
+      "title": "Qwen3.8-Flash-Next: A New Architecture, Towards Ultimate Cost-Efficiency",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "29578a85932db50f83bd",
+      "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "28ee44f671f2b5ae5145",
+      "title": "Introducing Hy4",
       "before": [],
       "after": [
         "llm",
@@ -287,11 +506,1364 @@
       ]
     },
     {
-      "article_id": "d5ff3d78551fd5fa3447",
-      "title": "Lyria 4 Model Card",
+      "article_id": "3d7aaab50d1518401308",
+      "title": "More Realistic Images, More Stable Editing\n Across 100 Rounds | Introducing Seedream 5.5",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "224e4317fdc621e9f6a5",
+      "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
       "before": [],
       "after": [
         "llm"
+      ]
+    },
+    {
+      "article_id": "78d1ddb7f4572678bec5",
+      "title": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f2216746044e84e66614",
+      "title": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b5a78c513b9beb66239a",
+      "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fbaad63d3a07d36c29f5",
+      "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3dca707bb39947f4b312",
+      "title": "Seed2.1 Officially Released: Advancing AI Productivity",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7bd604e7656cd533709f",
+      "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "11ae318b71577c393946",
+      "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f848729f229f19b9462d",
+      "title": "Dola-Seed-2.0-Preview Model Release on Arena",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "90620ce33a88f5190c8a",
+      "title": "Seed 2.0 Official Launch",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "38a46264aa70693fb5e3",
+      "title": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "724cb3e9025c287db24b",
+      "title": "Seedance 2.0 Official Launch",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f066aa8a1b240b40e6bc",
+      "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7a407cfc116fabba7dbc",
+      "title": "Official Release of Seed1.8: A Generalized Agentic Model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4fbdd2e8bf75634d9ab3",
+      "title": "New Gemini tools for small business owners",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0ad0cdda433d9b3ba018",
+      "title": "Google Workspace Weekly Recap - November 6, 2026",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6aa8935159471a507c5c",
+      "title": "Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9e323c37109d16218f2c",
+      "title": "Get actionable insights with Gemini in Google Forms",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c56fa4766921b68d7290",
+      "title": "Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9390d5604c0a9593dc36",
+      "title": "Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "14e418fb528dc0154373",
+      "title": "Display Custom Policy in the Green Room before Google Meet Calls",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ef72bc6ebce38b904069",
+      "title": "Upload an image to create a custom avatar in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "039bb5c6ff614c4f1dbd",
+      "title": "Google Workspace Weekly Recap - October 30, 2026",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a3988ff6e2f31db4ea67",
+      "title": "Edit entire presentations with Gemini in Google Slides",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3571ebde91f82d4f6806",
+      "title": "Create, preview, and edit files directly in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9bba06d3fe80d8d017a6",
+      "title": "Immersive explorations now available in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7383a87bb4983d60bf7f",
+      "title": "Apply compact form layout for pivot tables in Google Sheets",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6fae977a081f18e26148",
+      "title": "Fill with Gemini now provides cell-level citations for web sources and supports larger requests",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ccc9c6e896b02ca704bb",
+      "title": "Google Workspace Weekly Recap - October 23, 2026",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ec8d5622decca3bc0a95",
+      "title": "Take actions on your notebooks from Gemini Notebook directly in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "969a7c2b77873a8f1c85",
+      "title": "Extract audio tracks in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6023f76c84c69ab1d358",
+      "title": "Adjust video clip playback speed directly in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "55be72522c0f6fcbae11",
+      "title": "Qwen DeepResearch: When Inspiration Becomes Its Own Reason",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "972b881527e9ac1670ae",
+      "title": "SAPO: A Stable and Performant Reinforcement Learning Method for Training Large Language Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "dc937b2b6085de309182",
+      "title": "Qwen-Image-Edit-2511: Improve Consistency",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "324598de202cc4f25d51",
+      "title": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f6b09a992e385e72e11f",
+      "title": "Qwen3-TTS Steps Up: Voice Cloning and Voice Design!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ccb557a5988c76e2a324",
+      "title": "Qwen3-TTS Update! 49 Timbres + 10 Languages + 9 Dialects",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0868c42cc3e918661549",
+      "title": "Qwen3-Omni-Flash-2025-12-01：Hear You. See You. Follow Smarter!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3c28a2ca192e67796db8",
+      "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: For the Next Generation of Multimodal Retrieval",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "50bd4ddf12f9e1570ecf",
+      "title": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bdd68b80c0137628a023",
+      "title": "Qwen-Image-2512: Finer Details, Greater Realism",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b8c552fd350a2b9141ee",
+      "title": "Qwen3-ASR & Qwen3-ForcedAligner is Now Open Sourced: Robust, Streaming and Multilingual!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1d7badf5342ce1caa8f2",
+      "title": "Pushing Qwen3-Max-Thinking Beyond its Limits",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "652ef59c836640dae721",
+      "title": "Qwen3-Coder-Next: Pushing Small Hybrid Models on Agentic Coding",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b2e8cac498d3c775d996",
+      "title": "Qwen3.5-Omni: Scaling Up, Toward Native Omni-Modal AGI",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c41f396cf5407f29396f",
+      "title": "Qwen-Image-2.0: Professional infographics, exquisite photorealism",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b733f7d9a8589648482c",
+      "title": "Qwen3.6-Plus: Towards Real World Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "068eb427302c0a7c73a9",
+      "title": "Qwen3.6-Max-Preview: Smarter, Sharper, Still Evolving",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "763fc5b73a10c4ae65ef",
+      "title": "Qwen3.6-35B-A3B: Agentic Coding Power, Now Open to All",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d15d82b7347c62a3623b",
+      "title": "Qwen3.6-27B: Flagship-Level Coding in a 27B Dense Model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "305f9f64dcb373584632",
+      "title": "FlashQLA: CP-/Bwd-Friendly Fused Linear Attention Kernels for GDN",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "efe28af572709552f13e",
+      "title": "Qwen-Scope: Decoding Intelligence, Unleashing Potential",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1809664d20064a1ba891",
+      "title": "Qwen3.7-Plus: Multimodal Agent Intelligence",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f21a8cb9b9ce5abde972",
+      "title": "Qwen3.5-LiveTranslate: From Sound to Sight, From Word to Right",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1c2f4e3b793a65d05a04",
+      "title": "Qwen3.7: The Agent Frontier",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c95c66e90efeaf3c7cb1",
+      "title": "Qwen-AgentWorld: Language World Models for General Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "20f3adc106bb4630636a",
+      "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "17ee9f8ee43584f2a545",
+      "title": "Qwen3.5: Towards Native Multimodal Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3b62da45e2dc94f7a646",
+      "title": "Seed-OSS Open-Source Models Release",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "76fc92e539f26f5b10df",
+      "title": "Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e1a4961f4943820d0267",
+      "title": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "03abeb511b2560a4370a",
+      "title": "Introduction to Techniques Used in Seed1.6",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "467a71bde20b94afd467",
+      "title": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "28f10a2ec778051bfb1a",
+      "title": "First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "930c7c11ae0831ddfbc2",
+      "title": "Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "60396e444100aacec18e",
+      "title": "Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0f108be293ea591bf0d9",
+      "title": "Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6a6d7de7830eed894be2",
+      "title": "Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fb8d15c1551ad250064d",
+      "title": "Tech Report of Seedance 1.0 Is Now Publicly Available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5e13d89f61cf93cbcc43",
+      "title": "ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d360ec57435cd2eade9b",
+      "title": "Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "898fff17fd86521c01e5",
+      "title": "Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bd6a455634bb9563f62b",
+      "title": "Seed's Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f01d7636e387314c619d",
+      "title": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f5e6b06d3ce755631ba3",
+      "title": "ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "644947bc39658025497c",
+      "title": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "72482d63cf32ea56865c",
+      "title": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9b3106bb3d0b94876c6d",
+      "title": "Seed Research | New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "040084fee8141ae351ab",
+      "title": "How well do you know our I/O 2025 announcements?",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d9873729b01d9ab6933e",
+      "title": "Take our pop quiz for Gemini’s first anniversary",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "904a3f21408799bc73c6",
+      "title": "Google Workspace Assignments LTI™ and Gemini LTI™ are now available for Moodle",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9893e76c31eff3e0816f",
+      "title": "Introducing guest accounts: Collaborate securely and communicate with non-Workspace users in Google Chat",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "dee9439f64a024c1940b",
+      "title": "生成更真实，百轮编辑更稳定\nSeedream 5.5 发布",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e929547494fcd779e080",
+      "title": "Seed Alignment & Preparedness team looking for global talents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6dbe0ad2e9bf075d4220",
+      "title": "字节跳动 Seed 2027 届大模型人才校招启动（含实习）",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fccc26c9358c3bee8ed5",
+      "title": "ByteDance Seed Open-Sources VeOmni\nUnlocking Any Modality Model Training",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0bfd1e7b0e2a300e6b76",
+      "title": "ByteDance Seed Prover Achieves Silver Medal Score in IMO 2025",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9c8e5968f16f6ef9c219",
+      "title": "Meet Seed at ICML 2025: 25 Papers Accepted",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "103fdba8be0188a7464b",
+      "title": "Meet Seed at CVPR 2025: 12 Papers Accepted and 2 Talks",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "69aa57d81ee83bf6c668",
+      "title": "ByteDance's Seed1.5-Embedding Model Achieves SOTA in Retrieval: Training Details Unveiled",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "aae69381eed8844853ae",
+      "title": "23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9109356dfa5fac900f03",
+      "title": "Seedream 3.0 Text-to-Image Model Technical Report Released",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fbe3321003c6dd4770aa",
+      "title": "ByteDance's Latest Thinking Model, Seed-Thinking-v1.5 Technical Details Disclosed",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9446ae2c30ecd77ae19d",
+      "title": "Doubao Text-to-Image Technical Report Released! Full Disclosure of Data Processing, Pre-training, and RLHF Workflow",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6063978df90688894b3a",
+      "title": "Comet has been deployed in large-scale clusters, saving millions of GPU hours! MoE communication optimization technology COMET is now open-source!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "77b84641aca1f367845d",
+      "title": "Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "00c7711a511fc899767e",
+      "title": "Seed Research | New ultra-sparse architecture reduces inference costs by up to 83% compared to MoE!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "c28a78f44544d261da4c",
+      "title": "Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "52bf9137bd3cef3c25f6",
+      "title": "向 AI 未知之境出发，字节跳动启动 Seed Edge 研究计划！",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "14f72d5309838826178b",
+      "title": "豆包实时语音大模型上线即开放！情商智商双高",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "363153ff3d54f13a194d",
+      "title": "ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "17ca380b177970f80564",
+      "title": "北京大学-字节跳动“豆包大模型系统软件联合实验室”成立，聚焦AI系统软件关键问题",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bfd1eaf8468328e789ab",
+      "title": "字节跳动与清华 AIR 成立联合研究中心，推动大模型产学研合作",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f6ab5d74e336a308925c",
+      "title": "隆重介紹 Gemini Spark：你全天候的個人 AI 代理",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "621c3b94a192ec1e697e",
+      "title": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f660a523e8341b2f2052",
+      "title": "Call for Papers for ICLR 2025 Workshop: Promoting Open-source, Sharing, and Reproducibility of Foundation Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8211ecbb19b9c354c9fa",
+      "title": "Peking University-ByteDance \"Doubao Large Model System Software Joint Laboratory\" established, focusing on key issues in AI system software",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ae6190f69bf6160ddf02",
+      "title": "ByteDance and Tsinghua AIR Establish Joint Research Center to Advance Industry-Academia-Research Collaboration on Large Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9fe6d2ae73e55f52b807",
+      "title": "Our first phase of embedded assessments",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b43ef08ac3ed4f7af6f4",
+      "title": "Astra for Law leads in legal intelligence",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "99be0c0a7e074380d1a5",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "02aec8b53abe4b2322f6",
+      "title": "Bringing dots to more people in ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7ea5836a532571bd4db4",
+      "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "945434b71ed25cba0649",
+      "title": "How we measure alignment",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a01aee818330be8c2154",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "cf030aa2cfc262793e89",
+      "title": "Honoring human rights defenders",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4009cd96dd7293702503",
+      "title": "Reconstructing molecular structures with AI",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "239eb0f2751ab3ac549a",
+      "title": "Understanding the acceleration in AI capabilities",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3240bd57fb297d124806",
+      "title": "Accept artifact invites with your existing Claude account",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c530ccf1893932c2fbed",
+      "title": "GPT-6.3 Astra",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1e10e10c313e79d0c3dd",
+      "title": "More filter and search options for meeting rooms in Google Calendar",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "be7dd943d58146611d41",
+      "title": "How teams across MIXI build software with Codex",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "062ab09e0119b326dbd6",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "07658956d3a447949aaa",
+      "title": "Is insurance the answer?",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "db0dc8bb8f4891559202",
+      "title": "Meet Skydive",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "016b890a6914cff8a663",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "297804c941d40c1c012f",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e86aae62215a24bc76a7",
+      "title": "Dynamic Weird Machine Programming",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f4292cfaff6880e0e600",
+      "title": "Design and Slides are now generally available in Claude Desktop on 3P",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "620dd4cd8a62a45fc010",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "de693ba68a6cf5aa4e68",
+      "title": "How Luxury Escapes optimizes ChatGPT Ads for bookings",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d253a1250989e2b9ed4c",
+      "title": "Long Lake ships specialized agents in a day with the Agents API",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cf141fdc12f8c7b19cbc",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "574cd6ecb945e793f557",
+      "title": "Claude Docs links can now open without an account",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4fbc51d8084f86424dfe",
+      "title": "Claude for PowerPoint now builds slides in parallel",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "edc139bf73dc797804fd",
+      "title": "Claude for Word now lists its redlines in one place",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5d932221e114f9f0878e",
+      "title": "You can now send and save files with managed MCP servers",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8ea281e59384e48dc265",
+      "title": "MCP tunnels are now generally available on Claude Enterprise",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "896d0c6affc8dc186e40",
+      "title": "OpenTelemetry for the Claude Platform is generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6780146caf69b316b600",
+      "title": "Rust SDK for the Claude API is now available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8562198e480fc0cae69f",
+      "title": "Security center now covers Claude for Microsoft 365",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "baf5e9e877884a39e958",
+      "title": "Advancing Claude for Microsoft 365",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6975bd1651651b32638c",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a7700370014aade4c01c",
+      "title": "How the Claude Code team uses Artifacts",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8a87dc44398f8e832463",
+      "title": "Rethinking Claude Code best practices",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fed14bfe299e1d191b50",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "624afa75f327c5f9ad8d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "aca19848d698d837b3fd",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "11371d5175f359ec60c7",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "before": [],
+      "after": [
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "592d887a7025613daac6",
+      "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "54821588c30fdc9d0d64",
+      "title": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0ab22f6da2153bd30786",
+      "title": "Hy Image3.5 正式版发布",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "37db39016347584da83a",
+      "title": "Gemini Live 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9d4a7b03c9b0f4c71eb2",
+      "title": "Gemini Live Duplex 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1f8b772d297f55630f55",
+      "title": "E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b658d3f9fbdc15ba9273",
+      "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0ae7129d131617821ef9",
+      "title": "Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9777ce71484fd042aa9c",
+      "title": "Qwen3-TTS Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4b83f523298cff150687",
+      "title": "LiveAV-Bench: Evaluating Real-Time Audio-Visual Full-Duplex Assistants",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "10834dbb8da00ef2aabc",
+      "title": "Application and Validation of Geospatial Foundation Model Data for the Prediction of Health Facility Programmatic Outputs - A Case Study in Malawi",
+      "before": [],
+      "after": [
+        "life-sciences"
       ]
     }
   ]

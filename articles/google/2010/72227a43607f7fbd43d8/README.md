@@ -1,17 +1,17 @@
-# Google Apps BlackBerry Connector 发布修复版本
+# Google Apps Connector for BlackBerry 企业服务器 1.5.71.1550 更新发布
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2010.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2010-01-12
 
-Google Apps Connector for BlackBerry Enterprise Server 发布新版本，修复可能导致 BlackBerryMessageAgent.exe 崩溃并影响消息送达 BlackBerry 设备的问题。官方建议仍在运行 1.0 或 1.5 的客户升级到包含该修复的 1.5.71.1550；适用版本为 Premier 和 Education Editions。
+博客宣布发布新版 Google Apps Connector for Blackberry Enterprise Server，修复了一个可能导致 BlackBerryMessageAgent.exe 进程崩溃、进而影响 BlackBerry 设备邮件送达的问题。官方建议正在运行 1.0 或 1.5 版本的客户升级到最新版本 1.5.71.1550，该版本包含防止此问题的修复。
 
 ### 用途
 
-使用相关 BlackBerry Connector 的管理员可据此确定需要升级的旧版本和目标版本。
+运维人员可据此确认是否需要升级到 1.5.71.1550 版本以避免 BlackBerryMessageAgent.exe 崩溃导致的邮件送达故障；Premier 和 Education 版用户可通过官方下载页获取新版。
 
 ### 证据与限制
 
-博客只说明该问题可能导致进程崩溃及设备送达受影响，没有给出故障触发条件、修复范围之外的变更或后续支持状态。
+适用范围仅限当时使用 Premier 和 Education Edition 的 Google Apps 客户；这是博客发布时的产品更新说明，下载页和链接的可用性以当前官方信息为准。
 
 [原文](https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html)

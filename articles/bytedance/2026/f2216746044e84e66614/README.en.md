@@ -1,17 +1,17 @@
-# Seed Audio 1.0: Scene-Level Audio Creation Model Released by ByteDance Seed
+# Seed Audio 1.0 Unifies Generation of Complete Sound Scenes
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-20
 
-ByteDance's Seed team introduced Seed Audio 1.0, a unified audio creation model that generates speech, sound effects, and ambience within one scene based on prompts. It supports 100-millisecond-level timing control for dialogue, timbre shaping via text descriptions or authorized reference samples, and generation up to two minutes per run. It covers 20+ languages while keeping timbre consistent across them, using a language model to organize scene semantics and a diffusion-based acoustic generator producing audio in a high-fidelity latent space. Official evaluations report over 90% usable audio rate in most scenes and naturalness MOS above 4.0 for most languages.
+The blog introduced Seed Audio 1.0, which jointly generates speech, sound effects, and ambience in a unified framework while coordinating character performance, timing, and acoustic space by scene. Dialogue timing was controllable at 100-millisecond intervals, with up to two minutes of audio per generation and continuation support, more than 20 languages, and voice shaping from text descriptions or authorized reference samples. Official evaluations reported usable audio rates above 90% in most scenarios and naturalness MOS scores above 4.0 for most languages; it was available through BytePlus at publication.
 
 ## Practical use
 
-Useful for audio/video creators and game or advertising teams to gauge the boundaries of scene-level audio generation: applications include dubbing and lip-sync, multilingual localization, and podcast or short-drama audio production; the unified language-model-plus-diffusion architecture is also a reference point. The model was available for trial via BytePlus at the time.
+It supports designing dialogue, background, action, and emotion as one sound scene for short-video dubbing, advertising, games, and podcasts, with 100-millisecond dialogue control suited to scripted audio requiring specific line-entry times.
 
 ## Evidence and limitations
 
-Evaluation figures come from the company's own A/B subjective tests, human-rated MOS, and usability statistics, with no third-party reproduction. Fine-grained timing control applies only to character dialogue (sound effects, ambience, and music are not yet supported), and as a product introduction, real quality requires hands-on verification.
+The evaluations are official subjective A/B tests, human ratings, and scenario statistics without sample sizes, rater counts, or complete comparison details. Fine-grained timing then focused mainly on dialogue; sound effects, ambience, music, multitrack support, and video references were largely future plans.
 
 [Source](https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model)

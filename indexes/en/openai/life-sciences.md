@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**68 blog posts** · English summaries and archived originals
+**76 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 39 |
-| [2025](#2025) | 11 |
+| [2026](#2026) | 44 |
+| [2025](#2025) | 14 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 2 |
@@ -17,7 +17,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 39 blog posts</summary>
+<summary>View 44 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 7 blog posts</summary>
@@ -69,12 +78,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 blog posts</summary>
+<summary><strong>2026-07</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;28 | [Scientific Computing in the Age of Agentic AI](../../../articles/openai/2026/824b5ba22f1e74f57103/README.en.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) | [Chinese](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) |
+| 2026&#8209;07&#8209;23 | [Launching Health in ChatGPT](../../../articles/openai/2026/bf70d809f9542eeef4af/README.en.md) | [↗](https://openai.com/index/health-in-chatgpt) | [Chinese](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty: Reward Program for Universal Biological-Risk Jailbreaks](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
 
 </details>
@@ -97,12 +107,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-05</strong> · 2 blog posts</summary>
+<summary><strong>2026-05</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;05&#8209;29 | [Boston Children&#x27;s uses AI to unlock new diagnoses](../../../articles/openai/2026/e62972f402e43362a660/README.en.md) | [↗](https://openai.com/index/boston-childrens-hospital) | [Chinese](../../../articles/openai/2026/e62972f402e43362a660/README.md) |
 | 2026&#8209;05&#8209;29 | [Strengthening societal resilience with Rosalind Biodefense](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.en.md) | [↗](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) | [Chinese](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.md) |
+| 2026&#8209;05&#8209;07 | [Introducing Trusted Contact in ChatGPT](../../../articles/openai/2026/a6fcbba288389a6bed07/README.en.md) | [↗](https://openai.com/index/introducing-trusted-contact-in-chatgpt) | [Chinese](../../../articles/openai/2026/a6fcbba288389a6bed07/README.md) |
 
 </details>
 
@@ -128,21 +139,23 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02</strong> · 1 blog post</summary>
+<summary><strong>2026-02</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;02&#8209;27 | [An update on our mental health-related work](../../../articles/openai/2026/807caffbde0e14794541/README.en.md) | [↗](https://openai.com/index/update-on-mental-health-related-work) | [Chinese](../../../articles/openai/2026/807caffbde0e14794541/README.md) |
 | 2026&#8209;02&#8209;05 | [GPT‑5 lowers the cost of cell-free protein synthesis](../../../articles/openai/2026/aec434a838fad6164b10/README.en.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) | [Chinese](../../../articles/openai/2026/aec434a838fad6164b10/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 2 blog posts</summary>
+<summary><strong>2026-01</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;01&#8209;20 | [Horizon 1000: Advancing AI for primary healthcare](../../../articles/openai/2026/b857161094218dbbb5f8/README.en.md) | [↗](https://openai.com/index/horizon-1000) | [Chinese](../../../articles/openai/2026/b857161094218dbbb5f8/README.md) |
 | 2026&#8209;01&#8209;08 | [Introducing OpenAI for Healthcare](../../../articles/openai/2026/bedda3a88515a4926f18/README.en.md) | [↗](https://openai.com/index/openai-for-healthcare) | [Chinese](../../../articles/openai/2026/bedda3a88515a4926f18/README.md) |
+| 2026&#8209;01&#8209;07 | [Introducing ChatGPT Health](../../../articles/openai/2026/15e34c2e2d89d828b731/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-health) | [Chinese](../../../articles/openai/2026/15e34c2e2d89d828b731/README.md) |
 
 </details>
 
@@ -152,7 +165,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 11 blog posts</summary>
+<summary>View 14 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 blog posts</summary>
@@ -166,10 +179,21 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 4 blog posts</summary>
+<summary><strong>2025-10</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2025&#8209;10&#8209;27 | [Strengthening ChatGPT&#x27;s responses in sensitive conversations](../../../articles/openai/2025/087387dbcb427fbcaeda/README.en.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) | [Chinese](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) |
+| 2025&#8209;10&#8209;14 | [Expert Council on Well-Being and AI](../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2025-08</strong> · 5 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2025&#8209;08&#8209;26 | [Helping people when they need it most](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.en.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) | [Chinese](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) |
 | 2025&#8209;08&#8209;22 | [Accelerating life sciences research](../../../articles/openai/2025/92e917d72f8b5e58437f/README.en.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) | [Chinese](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) |
 | 2025&#8209;08&#8209;07 | [GPT-5: Medical Research](../../../articles/openai/2025/a315f70061d32781b3fc/README.en.md) | [↗](https://openai.com/index/gpt-5-medical-research) | [Chinese](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) |
 | 2025&#8209;08&#8209;07 | [Introducing GPT-5](../../../articles/openai/2025/05738f6c55b714788050/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5) | [Chinese](../../../articles/openai/2025/05738f6c55b714788050/README.md) |

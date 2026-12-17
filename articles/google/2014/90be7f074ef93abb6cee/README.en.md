@@ -1,17 +1,17 @@
-# Edit Icons for Office Files in Gmail Desktop Attachments
+# Gmail Desktop Attachments Added Edit Icons for Office Files
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2014.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2014-12-02
 
-The blog introduces a pencil icon on Gmail desktop attachment cards that lets users convert Office attachments to Docs, Sheets, or Slides with one click. After conversion, users can edit the file and use a single document with centralized access and full revision history.
+The blog explains that clicking the pencil icon on a Gmail attachment card could convert an Office attachment to Docs, Sheets, or Slides for editing. Users could then maintain a single document, access it from anywhere, and use its full revision history.
 
 ## Practical use
 
-Useful for starting online editing, collaboration, and revision tracking directly from an Office attachment without first downloading and converting it manually.
+It documents a direct historical workflow for turning email attachments into online documents without a separate upload step.
 
 ## Evidence and limitations
 
-The blog does not specify the supported Office formats or how macros and complex formatting are handled during conversion. Scheduled release was planned for two weeks later at the time.
+The feature initially rolled out to Rapid release, with Scheduled release planned two weeks later. The announcement does not enumerate supported Office formats or guarantee conversion fidelity for complex attachments.
 
 [Source](https://workspaceupdates.googleblog.com/2014/12/edit-icons-for-office-files-in-gmail.html)

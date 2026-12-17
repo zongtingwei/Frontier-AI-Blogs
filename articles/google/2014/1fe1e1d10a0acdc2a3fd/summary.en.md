@@ -1,29 +1,29 @@
 ---
 article_id: 1fe1e1d10a0acdc2a3fd
 source_content_hash: 95f444311d488cb5fac5de47e95b08dab32ece7550adeda6bc379ee7db927687
-source_summary_hash: 43c0a4c375dfa2da613fc834fd538ea657deddeeaa8b7b2ef537048834a92ca6
-generated_at: '2026-11-16T12:45:13+00:00'
+source_summary_hash: 581cef60bfb6d08ca5c4d6b894cb67c0a7a2b9822de33008cde0fb48eef7dd75
+generated_at: '2026-12-17T05:37:22+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: We'll now be shutting down these older versions on November 17, 2014
+model: k3.1-pro-highspeed
+source_anchor: Any service dependent on the Calendar GData API
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:14+00:00'
-  input_hash: 6155ae369e65133a1f2f5770d153db086cfe15f65241101311013f1ec3e53f8e
+  checked_at: '2026-12-17T05:37:22+00:00'
+  input_hash: 6abb2ab64866fca59fbae2db8b5b5f94427273b6003e5ce5e55e7414b5cb4a04
 ---
 
-# Calendar GData API / Google Calendar Connectors deprecation
+# Deprecation schedule for the Calendar GData API and Google Calendar Connectors
 
-The blog announced that Calendar GData API (v1, v2) would be shut down on November 17, 2014, following the deprecation announced in November 2011 when API v3 was released. Services depending on the older versions, such as Google Calendar Connectors (GCC), would no longer work as intended; GCC users should migrate to Calendar Interop or their own custom connectors built on API v3.
+The blog stated that Calendar GData API v1 and v2 had been deprecated when API v3 became available in November 2011 and were then scheduled to shut down on November 17, 2014. Services depending on the older API, including Google Calendar Connectors (GCC), would no longer work as intended. GCC users were instructed to adopt Calendar Interop or build their own connectors that synchronize with API v3.
 
 ## Practical use
 
-Helps administrators who used GCC or the older Calendar API confirm the shutdown date and plan migration.
+It identifies the shutdown deadline and two replacement paths for GCC and legacy API users, helping define migration targets and development options.
 
 ## Evidence and limitations
 
-The blog does not provide migration steps, which require the official support documentation; timing is as stated in the announcement.
+The announcement does not include Calendar Interop setup instructions, custom connector implementation details, a compatibility inventory, or confirmation of the shutdown's execution.
 
 [Source](https://workspaceupdates.googleblog.com/2014/06/calendar-gdata-api-google-calendar.html)

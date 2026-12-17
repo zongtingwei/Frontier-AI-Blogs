@@ -1,17 +1,17 @@
-# Anthropic Proposes Seven Policy Principles for Embedding Independent Evaluators in Frontier AI Companies
+# Policy principles for embedding independent evaluators in frontier AI companies
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-15
 
-Building on its earlier calls for independent evaluation and its experience embedding the METR team internally, Anthropic proposes seven principles for legislation on embedded evaluation. Evaluations should focus on catastrophic risks including loss of control, automated AI R&D, biological weapons, offensive cyber operations, and model weights security; independent verification organizations (IVOs) should get access comparable to internal safety teams with sensitive-information protections, publish neutral public reports, and be independent of the developers they evaluate. The blog suggests the law apply to models above revenue or spending thresholds trained with more than 10^25 FLOPs, and urges lawmakers to pass such legislation by 2027.
+Anthropic proposes seven legislative principles for embedded evaluations, in which independent verification organizations (IVOs) are based inside frontier AI developers to assess catastrophic risks—loss of control, automated AI R&D, bioweapons, offensive cyber operations, and model weights security—and to review developers' safety practices. The principles require IVOs to have data, model, and personnel access comparable to internal safety staff (with sensitive information protections), publicly neutral reporting, IVO independence from the developer, and policies supporting an IVO industry. The blog notes Anthropic has already embedded a METR team and calls for governments to pass relevant laws by 2027, with applicability thresholds based on AI revenue or development spending and models trained with more than 10²⁵ FLOPs.
 
 ## Practical use
 
-Offers policymakers and evaluation bodies a concrete design reference for embedded-evaluation legislation, covering operational details such as access rights, confidentiality, funding independence, public reporting, and information deletion, useful for discussing feasible third-party evaluation frameworks.
+Offers policymakers concrete design references for embedded-evaluation legislation, including IVO access scope, government intervention mechanisms, independence safeguards, and licensing; also helps other developers understand roughly what evaluation cooperation practices look like.
 
 ## Evidence and limitations
 
-The seven principles reflect only Anthropic's position at the time; its own embedded-evaluation program was just starting, provisions and recommendations were not fully consistent, and the authors explicitly note views may evolve significantly with practice. No actual evaluation results data are provided, embedded evaluation is experimental, and the number of qualified IVOs is currently limited.
+These are Anthropic's policy proposals rather than implemented law; the blog itself says the practice is experimental, its METR embedding terms do not fully match the recommendations, and views may evolve significantly with experience. The 10²⁵ FLOPs threshold is officially acknowledged as an imperfect metric, and the number of qualified IVOs is currently limited.
 
 [Source](https://www.anthropic.com/news/policy-principles-embedded-evaluators)

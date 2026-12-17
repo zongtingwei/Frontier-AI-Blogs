@@ -47,10 +47,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "BFS-Prover，一个基于大语言模型 (LLM) 和最优先树搜索 (BFS) 的高效自动形式化定理证明系统"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:43+00:00",
   "content_updated_at": "2026-12-17T03:27:54+00:00",
-  "path": "articles/bytedance/2025/77b84641aca1f367845d"
+  "path": "articles/bytedance/2025/77b84641aca1f367845d",
+  "classification_input_hash": "fb0c036517ca4def3f5d4326daaa5bcf5d5fc61b503233bf02f21c94c844194c"
 }

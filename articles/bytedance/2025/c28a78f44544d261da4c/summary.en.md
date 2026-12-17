@@ -1,30 +1,30 @@
 ---
 article_id: c28a78f44544d261da4c
-source_content_hash: 933fe35dfa22d4acc08a3bf7eb352cdf9449d1025467d111c70e8d0d82ce70fc
-source_summary_hash: 908a834ef5722c12569f053807638619686ea5aa074e5064726379d2281d74c6
-generated_at: '2026-11-16T13:05:20+00:00'
+source_content_hash: b790a50cb842e69cd401e7f1f4d69acf8250b1117a8279f3fb9cd9c412d8b38f
+source_summary_hash: 62eda6a22ec7fb5208e0476adfd53d8dc5801c6d49608b1e93540f8f8d348a68
+generated_at: '2026-12-17T05:37:26+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: VideoWorld enables machines to master complex capabilities such as
-  reasoning, planning, and decision-making solely through visual information
+model: k3.1-pro-highspeed
+source_anchor: The raw task execution videos, collected from the environments described
+  above, serve as the sole source
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:20+00:00'
-  input_hash: c516420b0bb5015d020a3d1f6aa3c5dfc27f8c2d963cacd4e9d67a653f325ba1
+  checked_at: '2026-12-17T05:37:26+00:00'
+  input_hash: 8905296514f832c0172eefb127d6e8b1c7213188545d298a516a4a49c78a0d34
 ---
 
-# VideoWorld: Learning Reasoning and Planning from Vision Alone
+# VideoWorld: An Experimental Model Learning Reasoning and Planning from Video Alone
 
-The Doubao (Seed) team, Beijing Jiaotong University, and the University of Science and Technology of China present VideoWorld, which attempts to learn rules, reasoning, planning, and decision-making from video without relying on a language model. Its Latent Dynamic Model compresses multi-frame visual changes into compact dynamic representations; the blog reports that a 300M-parameter model reached professional 5-dan level in 9×9 Go and generalized across several simulated robotic environments.
+VideoWorld was jointly proposed by the Doubao team, Beijing Jiaotong University, and the University of Science and Technology of China. Raw task videos are its only knowledge source: VQ-VAE and an autoregressive Transformer learn next-frame prediction, while a latent dynamics model compresses changes across frames into compact codes. The blog reports that a 300M-parameter model reached professional 5-dan level in 9×9 Go without reinforcement-learning search or rewards and generalized across tasks and environments in simulated robotics; its code and models were open-sourced at the time.
 
 ## Practical use
 
-It can support research on visual world models, video prediction, long-horizon planning, and learning without action annotations; the blog provides code, models, a paper, and a project homepage.
+It offers a research example of video learning without action annotations, compact dynamics representation, and long-horizon planning. Its Go and CALVIN latent-code visualizations and intervention experiments also support analysis of learned temporal dependencies.
 
 ## Evidence and limitations
 
-The reported results mainly come from Go and simulated robotic tasks. The blog explicitly notes remaining challenges in real-world video generation quality and cross-environment generalization, so the results do not establish real-world robotics or general intelligence capabilities.
+The main evidence comes from Go and simulated robotic manipulation, while high-quality real-world video generation and generalization across environments remain challenges. Latent-code clustering and interventions support the team's causal interpretation but do not prove general understanding of real-world causality.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source)

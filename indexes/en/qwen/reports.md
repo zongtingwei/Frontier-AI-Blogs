@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/qwen/reports.md)
 
-**24 reports** · PDFs, original text and bilingual summaries
+**29 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://qwen.ai/)
 
@@ -23,19 +23,24 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 10 reports</summary>
+<summary><strong>2026</strong> · 15 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-09-02 | [Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving](../../../articles/qwen/2026/794c8e2fd8b8f89cddaf/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/794c8e2fd8b8f89cddaf/files/b53c66b6797c053dc6238944ec38080acc9efd7ef9712395b85e083573fbc4aa.pdf?raw=1) |
+| 2026-09-01 | [E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation](../../../articles/qwen/2026/1f8b772d297f55630f55/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2026/1f8b772d297f55630f55/files/9346945b62a43a4cc4f83e653a85bb0f649f9d6967e57bdb3ffca44ce62acd82.pdf?raw=1) |
 | 2026-08-26 | [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](../../../articles/qwen/2026/c46c6229b0082d5d9c83/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/c46c6229b0082d5d9c83/files/04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d.pdf?raw=1) |
 | 2026-06-24 | [Qwen-AgentWorld: Language World Models for General Agents](../../../articles/qwen/2026/0b6bcf230e75c7172c55/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/0b6bcf230e75c7172c55/files/1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe.pdf?raw=1) |
+| 2026-06-17 | [Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System](../../../articles/qwen/2026/0ae7129d131617821ef9/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/0ae7129d131617821ef9/files/b67a9ae7e71c58e435fd5658b0185aaaf149a62fb9408e45de0dc6f68d885a1d.pdf?raw=1) |
 | 2026-06-16 | [Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation](../../../articles/qwen/2026/81d0c85c06049176cc9f/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/81d0c85c06049176cc9f/files/d82168b10443bc29d72fc546dc1bc5f1b08be6c9e3fa8c06d1685ef0aa00f2b1.pdf?raw=1) |
+| 2026-06-16 | [Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](../../../articles/qwen/2026/0d0828fe342b373805a9/README.en.md) | Other | [PDF](../../../articles/qwen/2026/0d0828fe342b373805a9/files/857261ad70014db2ecd485a706346ced90000652ed6ef9dcc183a235fc80f408.pdf?raw=1) |
+| 2026-06-02 | [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](../../../articles/qwen/2026/b658d3f9fbdc15ba9273/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/b658d3f9fbdc15ba9273/files/f6aabca8b80fab2605050749cc2e2c4c02d888c11dce6729310f030072a82b0d.pdf?raw=1) |
 | 2026-05-21 | [Unified Data Selection for LLM Reasoning](../../../articles/qwen/2026/dc5450c2dba06b9aa61f/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/dc5450c2dba06b9aa61f/files/3d3bea645402c7bfb058f2f9b9f7403604ed197348bc2d6dad8f976dbc5952d1.pdf?raw=1) |
 | 2026-05-13 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](../../../articles/qwen/2026/a2451e72f1568538d88c/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/a2451e72f1568538d88c/files/0dc04335f4d2c8a742d4672307986d7cdba488f57754163f423ec1167692f6ba.pdf?raw=1) |
 | 2026-04-30 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](../../../articles/qwen/2026/6e2ed369e6496bb05919/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/6e2ed369e6496bb05919/files/7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad.pdf?raw=1) |
 | 2026-02-03 | [Qwen3-Coder-Next Technical Report](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/files/a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252.pdf?raw=1) |
 | 2026-01-29 | [Qwen3-ASR Technical Report](../../../articles/qwen/2026/3ea6d60cd43b1c2471ae/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/3ea6d60cd43b1c2471ae/files/492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661.pdf?raw=1) |
+| 2026-01-22 | [Qwen3-TTS Technical Report](../../../articles/qwen/2026/9777ce71484fd042aa9c/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/9777ce71484fd042aa9c/files/b818867cf8f190185eae83238bde3adfc0c47c1864e587efdc59ee8ab5c7d0cb.pdf?raw=1) |
 | 2026-01-08 | [Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking](../../../articles/qwen/2026/e406883ab1442733f548/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/e406883ab1442733f548/files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf?raw=1) |
 
 </details>

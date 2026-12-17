@@ -4,14 +4,14 @@
 
 Published: 2025-10-29
 
-The article introduces gpt-oss-safeguard-120b and 20b, two open-weight reasoning models post-trained from gpt-oss to classify text according to developer-provided policies, covering licensing, reasoning-effort options, and structured output support. The page outlines the report's safety evaluations with the base models as baselines, noting that chat safety and multilingual tests do not directly measure policy-classification performance, and that these models are not recommended as core end-user conversational models.
+The blog introduces two open-weight reasoning models, gpt-oss-safeguard-120b and gpt-oss-safeguard-20b, fine-tuned from gpt-oss and released under Apache 2.0, designed to label content according to a user-provided policy. The models are text-only, compatible with the Responses API, and support full chain-of-thought, three reasoning effort levels (low, medium, high), and Structured Outputs. OpenAI recommends using them for policy-based content classification rather than directly facing end users, and reports baseline safety evaluations in chat scenarios against the underlying gpt-oss models plus preliminary multilingual chat performance results.
 
 ## Practical use
 
-Helps assess whether policy-driven content classification fits the models' positioning, and to distinguish classification capability from chat-safety metrics when reading the technical report.
+Readers learn the models' design purpose (policy-based content classification), licensing, available features (full chain-of-thought, adjustable reasoning effort, structured outputs), and the scope and conclusions of the official baseline safety evaluations and preliminary multilingual assessments.
 
 ## Evidence and limitations
 
-The page is only a report overview without concrete benchmark scores or experimental details. The absence of new bio/cyber training data and the reuse of the original model's risk analysis are official statements, not new experimental evidence presented here.
+The safety metrics describe chat-scenario performance for a use case OpenAI explicitly says the models are not intended for, and the multilingual evaluation was run in a chat setting, so it does not directly reflect policy-classification performance. The models were trained without additional biological or cybersecurity data, with OpenAI judging that prior worst-case estimates for gpt-oss carry over; the blog provides no specific benchmark numbers.
 
 [Source](https://openai.com/index/gpt-oss-safeguard-technical-report)

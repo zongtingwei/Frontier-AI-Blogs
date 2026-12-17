@@ -1,29 +1,30 @@
 ---
 article_id: 4955eca90327b60ac28f
-source_content_hash: 64d4bea8bbe0d9aeb7b980216705249b4dc849c0fe9ac04f751071de45bf2f90
-source_summary_hash: 756cb600419a21d0261d4e2a73dbd416f49143e70c1669b642105a2d4558ebac
-generated_at: '2026-11-13T10:49:39+00:00'
+source_content_hash: 4125f0e7e6b928be65b2e48118ec95f74b3cec7a53f77ae2f70cf50abb023204
+source_summary_hash: a3aef358a3efdbe9c483fa39a8fc90e56cee8cfd9f4ee1aa080cf543ee3940da
+generated_at: '2026-12-16T12:55:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’ll soon begin to route some sensitive conversations
+source_anchor: route some sensitive conversations—like when our system detects signs
+  of acute distress—to a reasoning model
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:02+00:00'
-  input_hash: 6990716551a3a163b3861e3a07c8a2697f27416d5df82bdb1db72566bb5f5200
+  checked_at: '2026-12-16T12:56:20+00:00'
+  input_hash: 9ff406ad21b1d052ab918be116dc2ad5ed948d382d66780c1b75a02f52dca3ff
 ---
 
 # Building more helpful ChatGPT experiences for everyone
 
-The article previews OpenAI's 120-day plan for improvements around psychological distress response and teen protection, advised by a council of wellbeing and AI experts and a global physician network. Plans include routing some conversations with detected acute distress to reasoning models, linking parent and teen accounts, default age-appropriate rules, disabling some features, and distress notifications; emergency help and connections to trusted contacts are also directions.
+OpenAI outlines planned ChatGPT safety improvements over the next 120 days: conversations showing signs of acute psychological distress will be routed to reasoning models such as GPT-5-thinking, and parental controls will launch within a month, including account linking, age-appropriate model behavior rules, disabling memory and chat history, and parent notifications when teens show acute distress. The work is guided by the Well-Being and AI expert council and a Global Physician Network spanning 60 countries with over 250 doctors, of whom more than 90 have participated in research on model behavior in mental health contexts.
 
 ## Practical use
 
-Useful for understanding how sensitive-scenario product design combines expert input, model routing, and family controls, and for distinguishing deployed measures from features still to come.
+Provides a concrete roadmap of ChatGPT's mental health and teen protection features, including the expert consultation mechanism, the design of real-time routing to reasoning models, and the specific parental control feature list—useful as a reference framework for evaluating AI product safety design.
 
 ## Evidence and limitations
 
-The article mostly describes plans at the time and does not prove the features were all live. Safety rule adherence and adversarial robustness testing are not evidence of clinical mental health effectiveness, and no data is given on distress-detection accuracy or the real-world effect of parent notifications.
+This is an official announcement of plans; parental controls and routing features were not all live at the time. Claims of improved model safety compliance are based on OpenAI's own testing (GPT-5 system card) without independent verification, and the post offers no evaluation data or clinical results.
 
 [Source](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone)

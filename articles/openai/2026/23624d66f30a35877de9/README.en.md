@@ -4,14 +4,14 @@
 
 Published: 2026-04-16
 
-The blog introduces the Trusted Access for Cyber program, which aims to broadly extend advanced cyber defense capabilities to defenders, with access scaled in line with trust, verification, and safeguards. It announces $10 million in API credits through the Cybersecurity Grant Program, with initial recipients including Socket, Semgrep, Calif, and Trail of Bits, and participation from companies such as Bank of America, Cisco, Cloudflare, and CrowdStrike. The blog also states that GPT-5.4-Cyber access has been provided to the US CAISI and the UK AISI for evaluating the model's cyber capabilities and safeguards.
+OpenAI introduces the Trusted Access for Cyber program, premised on the idea that advanced cyber capabilities should reach defenders broadly while access scales with trust, verification, and safeguards. The company commits $10 million in API credits through its Cybersecurity Grant Program, with initial recipients including Socket, Semgrep, Calif, and Trail of Bits. First participating organizations include Bank of America, CrowdStrike, and Cloudflare, and the program grants GPT-5.4-Cyber access to the US CAISI and UK AISI to evaluate the model's cyber capabilities and safeguards.
 
 ## Practical use
 
-Useful for understanding the program's access criteria, the list of initial recipient organizations, the funding scope (open-source supply chain security and vulnerability research), application channels, and third-party evaluation arrangements.
+Readers can learn which groups the program targets (open-source security teams, vulnerability researchers, enterprises, etc.), how to apply for API credit funding, and the framework for expanding access in trust tiers.
 
 ## Evidence and limitations
 
-This is an official announcement describing program goals and participants; it provides no concrete data or case results on defensive effectiveness. The program is still expanding, and its actual outcomes remain to be verified.
+The content is an official announcement with no concrete data on defensive outcomes; listed recipients, participating organizations, and evaluation arrangements reflect information published at the time, and actual implementation depends on future official updates.
 
 [Source](https://openai.com/index/accelerating-cyber-defense-ecosystem)

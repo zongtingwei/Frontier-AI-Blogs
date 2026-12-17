@@ -1,17 +1,17 @@
-# Gmail and Gmail for Mobile Available in Persian
+# Going global: Gmail and Gmail for mobile now available in Persian
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-09-23
 
-The blog announced that Gmail and Gmail for mobile were available in Persian, written as Farsi (فارسی), bringing the stated total number of Gmail languages to 54. Users could select the language from the language dropdown in Gmail settings; the update targeted Rapid Release domains and the listed Google Apps editions.
+Gmail and Gmail for mobile added Persian (Farsi) support, bringing Gmail's total number of supported languages to 54. The feature applies to Google Apps, Google Apps for Business, Government, and Education editions on the Rapid release track. It is enabled by selecting the new option in the language dropdown on the Gmail settings page.
 
 ## Practical use
 
-Persian-speaking users could switch the display language in Gmail and its mobile version, while administrators could use the note to understand the language coverage reported at that time.
+Shows 2011-era Google Apps administrators and users how to enable the Persian interface language for their users and where to find information on multilingual support.
 
 ## Evidence and limitations
 
-This was a historical 2011 release note, and 54 was the total stated by the blog at that time. It did not specify the detailed feature coverage of the translation or later maintenance.
+This is an official 2011 update announcement covering only language support available at that time; the Rapid track applies only to domains with Rapid release enabled in the admin console.
 
 [Source](https://workspaceupdates.googleblog.com/2011/09/going-global-gmail-and-gmail-for-mobile.html)

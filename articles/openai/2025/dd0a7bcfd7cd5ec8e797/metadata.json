@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "9ffcd22353453c58d43942f4b0d1543f219b6b4224ea944666589e7def48bf2e",
   "word_count": 1525,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "reducing the prevalence of non-ideal model responses in mental health emergencies by more than 25% compared to 4o",
+    "life-sciences": "If someone expresses suicidal intent, ChatGPT is trained to direct people to seek professional help."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-people-when-they-need-it-most",
   "last_checked_at": "2026-12-17T03:26:26+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   "page_published_at": "2025-08-26",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "21332d65d4f819185054547fb8e5c1e420d2c86eb1e5fee9e146fd8474499072"
 }

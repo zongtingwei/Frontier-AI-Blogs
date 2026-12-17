@@ -1,29 +1,30 @@
 ---
 article_id: 404e0fb3c901af55beff
 source_content_hash: 47708ced1a26fb39c48c9567fbf63efdbb541cf4d82544fbe1222aad56729c17
-source_summary_hash: 278d4c61a82d9b273e81c6594462423c351ba38f15a1b548fe92d59d25a3928b
-generated_at: '2026-11-16T12:46:03+00:00'
+source_summary_hash: 3158b7edb9f0c564e21d013bca7bcc676523f81913f525c4fccea14864996678
+generated_at: '2026-12-17T05:37:15+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: take pictures with your phone and insert them into a Google document
+model: k3.1-pro-highspeed
+source_anchor: The Google Docs app for Android now allows you to take pictures with
+  your phone
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:46:04+00:00'
-  input_hash: b53bf39512febfd8311a08292cbd72dbbeda4c0379f4a25fa851702ff6fc727d
+  checked_at: '2026-12-17T05:37:15+00:00'
+  input_hash: 24a098bd74460936f2706b59ecf0315ec2aae7d2f5306445fd98f2be5f8a8688
 ---
 
-# Google Docs App for Android with Web Clipboard in 46 Languages
+# Google Docs for Android Adds Web Clipboard and Support for 46 Languages
 
-The blog announced updates to the Google Docs app for Android: a new Web Clipboard feature letting users take pictures with their phone and insert them into a Google document, plus availability in 45 additional languages for a total of 46. It covered Google Apps, Business, Government and Education editions.
+The blog announced that the Google Docs app for Android could use the new Web Clipboard feature to insert pictures taken with a phone into a Google document. It also added 45 languages, for the total of 46 stated in the title, and applied to Google Apps, Google Apps for Business, Government, and Education in all languages supported by Google Docs.
 
 ## Practical use
 
-Mobile users can use Web Clipboard to insert photos taken on-site directly into documents, and the language expansion makes the app usable for non-English speakers.
+It helps historical mobile productivity users and administrators confirm the purpose of photo insertion, the scale of language expansion, and the eligible editions.
 
 ## Evidence and limitations
 
-An August 2011 announcement without device requirements or other feature details.
+The original gives no app version number, device or Android requirements, operating steps, or language list, and does not test the reliability of photo insertion. It does not represent current app capabilities.
 
 [Source](https://workspaceupdates.googleblog.com/2011/08/google-docs-app-for-android-now-with.html)

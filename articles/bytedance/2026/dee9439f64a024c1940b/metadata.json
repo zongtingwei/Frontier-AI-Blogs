@@ -34,10 +34,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seedream 5.5 通过专项训练，实现了非编辑区域的像素级保持，支持创作团队在持续推敲中深入打磨画面。"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:17:29+00:00",
   "content_updated_at": "2026-12-17T03:21:56+00:00",
-  "path": "articles/bytedance/2026/dee9439f64a024c1940b"
+  "path": "articles/bytedance/2026/dee9439f64a024c1940b",
+  "classification_input_hash": "dfcef3a91782c03bcaa0b13fea3b67fd4259617ee767fd179f154e12b6f1d2af"
 }

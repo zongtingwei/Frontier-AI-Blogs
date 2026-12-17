@@ -51,13 +51,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "agentically trained at scale on large-scale executable task synthesis, environment interaction, and reinforcement learning",
+    "productivity": "designed specifically for coding agents and local development"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/652ef59c836640dae721",
   "aliases": [],
   "source_identity": "qwen:qwen3-coder-next",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "91e629bc2bac6fe8d6fad3a76e9b68bf01828f52bdf331355f4db59c2162212a"
 }

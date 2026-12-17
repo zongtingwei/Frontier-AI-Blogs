@@ -1,17 +1,17 @@
-# Google Drive 移动网页体验简化
+# Google Drive 移动网页版当时简化界面并加快访问
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2014.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2014-09-25
 
-Google 简化了 Google Drive 移动网页版本的界面，使用户更快访问文件。新版本支持查看、下载和打印文件；创建或编辑文档时，会引导用户下载新的 Drive 和 Docs 编辑器应用。
+博客介绍，当时 Google Drive 移动网页版简化了界面，以便更快访问文件；用户可查看、下载和打印文件。为优化功能体验，创建和编辑文档会被引导至新版 Drive 与 Docs 编辑器应用。新版计划数日内逐步推出，可从移动浏览器访问 drive.google.com。
 
 ### 用途
 
-适合在手机浏览器中快速处理文件，并明确将编辑任务转移到移动应用。
+可据此区分当时移动网页端与应用的职责：网页端侧重查看、下载和打印，内容创建与编辑则使用专门应用。
 
 ### 证据与限制
 
-文章只说明逐步发布和支持的操作，不提供性能数据；功能描述属于2014年的产品状态。
+仅涉及当时逐步发布的移动网页版，不代表桌面网页或当前服务；创建和编辑并未保留在该移动网页体验中。
 
 [原文](https://workspaceupdates.googleblog.com/2014/09/simpler-faster-experience-for-mobile.html)

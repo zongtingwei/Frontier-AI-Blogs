@@ -40,9 +40,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built upon the text-to-image (T2I) model Seedream 3.0, SeedEdit 3.0 employs diverse data merging methods and a set of specialized reward models."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:19+00:00",
   "content_updated_at": "2026-12-16T10:17:52+00:00",
   "path": "articles/bytedance/2025/5e13d89f61cf93cbcc43",
@@ -50,5 +54,6 @@
     "https://seed.bytedance.com/zh/blog/图像编辑模型-seededit-3-0-发布-更强保持力-更高可用率"
   ],
   "source_identity": "seed:1763521760161",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "0cc9fbc941a6571faec122db7947d1fd4111f31dbbf26e9fd995044154f3d8f3"
 }

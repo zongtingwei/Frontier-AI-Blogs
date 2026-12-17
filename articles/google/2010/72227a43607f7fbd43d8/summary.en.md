@@ -1,30 +1,30 @@
 ---
 article_id: 72227a43607f7fbd43d8
 source_content_hash: 68e60178803e28dd6e57ebc93741bf2e779199ac85fb675ca441747185c9d599
-source_summary_hash: 477a6eefac704670b71f8821dd041b2094beab13037dc997961ec5a6564fcfbc
-generated_at: '2026-11-16T13:00:45+00:00'
+source_summary_hash: 112c1fd83b7ce5c26cd5dd2dcf692118b9815b47197db6d70c970b2fd270e67b
+generated_at: '2026-12-17T05:40:47+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: This release contains improvements that resolve a recent issue that
-  may lead to a crash
+model: glm-5.3-flash
+source_anchor: may lead to a crash in the BlackBerryMessageAgent.exe process and in
+  turn, affect delivery to Blackberry devices
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T13:00:45+00:00'
-  input_hash: 83281e16c19ad249fd434c98ac58f9f69da1cdde1af5c675a624664c3d8d0d1a
+  checked_at: '2026-12-17T05:42:43+00:00'
+  input_hash: 05ac7a85280518487484c010a6a8b0f7f1d9944c9de9ef275b72b821355cbd70
 ---
 
-# Google Apps BlackBerry Connector Fix Release
+# Update to the Google Apps Connector for Blackberry Enterprise Services released
 
-A new Google Apps Connector for BlackBerry Enterprise Server version was released to address an issue that could cause the BlackBerryMessageAgent.exe process to crash and affect delivery to BlackBerry devices. The blog recommended that customers running 1.0 or 1.5 upgrade to release 1.5.71.1550, which contained the fix. It applied to Premier and Education Editions.
+Google released version 1.5.71.1550 of the Google Apps Connector for Blackberry Enterprise Server, fixing an issue that could crash the BlackBerryMessageAgent.exe process and affect email delivery to Blackberry devices. Customers running version 1.0 or 1.5 are advised to upgrade. Premier and Education Edition users can download the new version from the official page.
 
 ## Practical use
 
-Administrators using the connector can identify the affected older versions and the recommended upgrade target.
+Administrators can confirm whether they need to upgrade to 1.5.71.1550 to avoid email delivery failures caused by BlackBerryMessageAgent.exe crashes; Premier and Education Edition users can obtain the new version from the official download page.
 
 ## Evidence and limitations
 
-The blog says the issue could cause a process crash and affect delivery but gives no trigger conditions, details beyond this fix, or later support status.
+The update applies only to Google Apps Premier and Education Edition customers at the time of the post; this is a product update announcement from the blog's publication date, and the availability of the download page and links should be verified against current official information.
 
 [Source](https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html)

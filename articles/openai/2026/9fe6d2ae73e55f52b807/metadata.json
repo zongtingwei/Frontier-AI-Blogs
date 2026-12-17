@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "assess model alignment and the effectiveness of safeguards over an extended period of time"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:54+00:00",
   "content_updated_at": "2026-12-17T03:21:57+00:00",
-  "path": "articles/openai/2026/9fe6d2ae73e55f52b807"
+  "path": "articles/openai/2026/9fe6d2ae73e55f52b807",
+  "classification_input_hash": "5a76d86b654f679486ce71ee549298d6bbf81ad757f0604d4a2f3856a59bade5"
 }

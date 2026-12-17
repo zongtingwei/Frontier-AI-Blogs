@@ -49,10 +49,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "COMET is a communication optimization system for MoE models that enhances large-scale model training through fine-grained computation-communication overlapping"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:42+00:00",
   "content_updated_at": "2026-12-17T03:27:51+00:00",
-  "path": "articles/bytedance/2025/6063978df90688894b3a"
+  "path": "articles/bytedance/2025/6063978df90688894b3a",
+  "classification_input_hash": "1d91d998bedf7fea2b10872b293a473d494e35d77721d009cdf041c3b10ace9e"
 }

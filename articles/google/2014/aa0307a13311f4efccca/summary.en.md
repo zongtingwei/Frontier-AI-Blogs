@@ -1,30 +1,30 @@
 ---
 article_id: aa0307a13311f4efccca
 source_content_hash: 619f06157ef3210b0479a9fbf82bbddd90486cc816a28f008b560b849cb2f39f
-source_summary_hash: 371d155af5276ab91be60708b8273664365344414bfc392ed39d1b6614e820aa
-generated_at: '2026-11-16T12:57:02+00:00'
+source_summary_hash: c46239f12efe24134f908a1a29372e0bbc2e79ff8780cbfee0b79843c8a5e937
+generated_at: '2026-12-17T05:41:36+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: the older versions (v1, v2) of the Google Calendar API will be shut
-  down on November 17, 2014.
+model: glm-5.3-flash
+source_anchor: Any service dependent on v1 or v2 of the Google Calendar API will no
+  longer work as intended
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T12:57:02+00:00'
-  input_hash: 76748199a9512c1acbfb3e5b158c90f0a4d816aa46589c1a63872811a2b1a872
+  checked_at: '2026-12-17T05:42:39+00:00'
+  input_hash: b82395de6aef05ddcc2fb0666a7e7bfadbc4306973f4d272639bf75bd85ffedf
 ---
 
-# Google Calendar API v1 and v2 Shutdown
+# Deprecated Google Calendar APIs (v1, v2) shutting down on November 17th, 2014
 
-The blog reiterates that Google Calendar API v1 and v2 would be shut down on November 17, 2014. Services depending on either version would no longer work as intended, and developers were asked to ensure that relevant services used Google Calendar API v3 before the shutdown.
+The blog announces that the deprecated Google Calendar API v1 and v2 will stop working on November 17, 2014. This decision was first announced in November 2011 and reiterated in June 2014. After the shutdown, any service depending on v1 or v2 will no longer work, so developers must migrate to Google Calendar API v3 beforehand.
 
 ## Practical use
 
-It served as a migration checkpoint for identifying integrations tied to API v1 or v2 and upgrading them to v3.
+Reminds developers still relying on the old Calendar APIs to check their services and migrate to v3 before the deadline to avoid breakage.
 
 ## Evidence and limitations
 
-This is a historical notice about the 2014 shutdown; it provides no migration procedure, compatibility details, or current service status.
+This is only an official shutdown announcement from that time, applicable to the period before November 17, 2014. It does not cover migration details, and v3's specific features require consulting the documentation separately.
 
 [Source](https://workspaceupdates.googleblog.com/2014/10/deprecated-google-calendar-apis-v1-v2.html)

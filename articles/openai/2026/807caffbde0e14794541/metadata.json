@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "6c1f2abddd3672deb7507a1bec27b30968773d65ac24bf7a6068d0ed50d2e5f6",
   "word_count": 626,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "new evaluation methods that simulate extended mental health-related conversations, helping us better identify potential risks",
+    "life-sciences": "We continue to improve ChatGPT’s training to recognize and respond to signs of distress"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/update-on-mental-health-related-work",
   "last_checked_at": "2026-12-17T03:24:35+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-02-27",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "04795c2e7644d94d580fd2bc3d0b716ba8aa47efa23bb8be82923f14c58300a3"
 }

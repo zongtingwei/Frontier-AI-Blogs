@@ -1,30 +1,30 @@
 ---
 article_id: a01aee818330be8c2154
-source_content_hash: e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea
-source_summary_hash: 818455eeb4e64205d049a2e1f53753ca6abd0829bb5b68c63a68560d5040196c
-generated_at: '2026-12-06T00:41:16+00:00'
+source_content_hash: b0f54a0a1a1bfdfa71df4fffa5794d17b63787e23a3df9f013a10a0aa37bd114
+source_summary_hash: 57e9e9d7de6c0c7a40892781427a449a3be85aac437ce42c5172961e48cb0910
+generated_at: '2026-12-17T05:45:05+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: In practice, any limit may need a few metrics together, as well as
-  independent evaluators
+model: k3.1-pro-highspeed
+source_anchor: Labs rarely share this kind of data, and Jakub’s article is a valuable
+  contribution
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-12-06T00:47:58+00:00'
-  input_hash: 33643792547ca4a9b5bd1749786f6218172bf9958215877eeca46d86f7cb78e4
+  checked_at: '2026-12-17T05:45:55+00:00'
+  input_hash: 139a73508e9cabf33b4e069b142fa869b12503a3dd815a87c31e3f7b8e73fa23
 ---
 
-# Combining capability and safety metrics to pace frontier AI development
+# Measuring model capabilities for pacing the frontier
 
-The blog publishes Anthropic’s pretraining loss curves, noting that loss predicts capabilities after pretraining but does not adequately capture reinforcement learning gains, is sensitive to training choices, and could push labs toward more reinforcement learning if used alone to set limits. Anthropic reports nearly identical pretraining losses for Claude 3.5, 3.6, and 3.7 Sonnet, despite respective scores of 130, 133, and 140 on its internal aggregate capability index, AECI. The authors recommend combining post-training capabilities, monitoring evasion capabilities, the extent of AI acceleration of research and development, and human involvement, alongside audits by independent evaluators.
+Anthropic chief scientist Jared Kaplan responds to OpenAI chief scientist Jakub Pachocki’s proposal to use pretraining loss (perplexity) as a common frontier-pacing metric, publishing Anthropic’s pretraining-loss curves and internal AECI capability-index data. Kaplan identifies three drawbacks: loss misses capability gains from large-scale RL (o3 has a loss of 0.902 but an AECI of 149, above GPT-4.5’s 137 despite GPT-4.5’s lower loss); legitimate training choices can raise loss without weakening the model; and limiting only pretraining could push labs toward greater RL dependence. He says most Claude models trained this year used less than 1e26 FLOPs and recommends combining multiple metrics with embedded independent evaluators.
 
 ## Practical use
 
-The article offers guidance for designing model capability assessments and mechanisms to pace development: track capability changes from both pretraining and reinforcement learning, and include monitoring evasion tests, evaluator access to internal research and development models, and independent audits.
+The article provides concrete examples of loss diverging from capability and discusses three strands of preliminary evidence suggesting that more pretraining and less RL may be safer, including CoT monitorability. This is useful for assessing the design of AI frontier-pacing policies.
 
 ## Evidence and limitations
 
-The two labs’ loss values use different datasets and units and cannot be directly compared; AECI also compares Claude’s best internal configurations with OpenAI’s public configurations, while aggregate benchmarks risk saturation and manipulation. The suggestion that more pretraining may be safer than more reinforcement learning rests only on preliminary, indirect evidence: the experiments were not strictly controlled, and evaluation awareness may affect results, so they do not establish causality.
+Capability comparisons rely on Anthropic’s internal AECI and public ECI, while the two labs’ loss datasets and units differ and cannot be directly compared. Alignment claims, including RL optimization producing score-seeking and changes in CoT readability, rest on preliminary, indirect evidence; Kaplan says a mature science of alignment does not yet exist.
 
 [Source](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)

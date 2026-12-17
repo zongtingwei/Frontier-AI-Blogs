@@ -4,14 +4,14 @@
 
 Published: 2013-12-05
 
-The Google Admin console added a Device management icon for Google Apps and Chrome for Business administrators. Administrators can open Mobile management and Chrome management to manage mobile and Chrome devices in their domain, while Mobile management remains available through Google Apps > Mobile.
+The blog says Google Apps and Chrome for Business administrators would see a new Device management icon on the Admin console dashboard. It provided separate Mobile management and Chrome management pages for domain devices, while Mobile management remained accessible through the old Google Apps > Mobile path; Business, Education, and Government editions were included.
 
 ## Practical use
 
-This gives administrators a more direct way to find and manage mobile and Chrome device settings in one console.
+This helps administrators understand the consolidated device-management entry of the period while retaining the legacy navigation path.
 
 ## Evidence and limitations
 
-The post describes a change for Google Apps for Business, Education, and Government at that time; it does not specify detailed device policies or later interface changes.
+This 2013 interface notice covers only the listed editions and describes neither specific device policies nor management outcomes. It cannot be used to infer the current console interface or navigation paths.
 
 [Source](https://workspaceupdates.googleblog.com/2013/12/update-to-device-management-setting-in.html)

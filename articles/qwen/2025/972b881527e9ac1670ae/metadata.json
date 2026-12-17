@@ -45,13 +45,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A critical challenge lies in the variance of token‑level importance ratios, especially in large Mixture‑of‑Experts (MoE) models."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-11-16T08:39:13+00:00",
   "path": "articles/qwen/2025/972b881527e9ac1670ae",
   "aliases": [],
   "source_identity": "qwen:sapo",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "08f38283cbe82e58fcf07901801470073b00239da995cb065be10106db7b72dc"
 }

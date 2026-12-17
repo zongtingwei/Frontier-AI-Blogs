@@ -1,30 +1,29 @@
 ---
 article_id: 54dba6f2f7fe17a323be
 source_content_hash: abe5c458e6b44975a06fa15a728f4020018a643afe5341d16215d4c6869e11e8
-source_summary_hash: 79cb9c3feda2dacbb5b1f0f50dc487dfecd156d6e9650bf851ebc2f491f19b1c
-generated_at: '2026-11-16T12:59:22+00:00'
+source_summary_hash: 597eb60a7b9e6e005cffad0bdab5749be87a2b919f41c2004ecfa0047f299a32
+generated_at: '2026-12-17T05:36:37+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: admins to control a user’s ability to install the Google Cloud Connect
-  for Microsoft Office plugin
+model: k3.1-pro-highspeed
+source_anchor: For domains that have the new interface for the Settings section
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:59:22+00:00'
-  input_hash: 0cf14847b907be9888006ae41d5e9bdb341f01a25b402e607822fcf9fc5f9aef
+  checked_at: '2026-12-17T05:36:37+00:00'
+  input_hash: 13aaaeabb65aa3a4305ba4b2fbf11b02eb869ccda2aa886551db0041ec203588
 ---
 
-# Administrators Can Control Google Cloud Connect Installation
+# Administrator Control over Google Cloud Connect Plugin Installation
 
-The blog introduces an administrator control for users’ ability to install the Google Cloud Connect for Microsoft Office plugin in the new Settings interface. Administrators can go to Settings > Docs and enable or disable “Allow users to use Google Cloud Connect in my Organization.”
+The blog announced that, in domains with the new Settings interface in the administrator control panel, administrators could then control whether users could install the Google Cloud Connect for Microsoft Office plugin. Under Settings and then Docs, they enabled or disabled the “Allow users to use Google Cloud Connect in my Organization” checkbox; the feature covered the four listed Apps editions and was available only in US English for the Next Generation Control Panel. Google then expected the new interface to reach all domains using that control panel by the end of the following week.
 
 ## Practical use
 
-Organization administrators can centrally restrict or allow installation of the Cloud Connect plugin and manage how Office connects with Google Docs.
+It provides the historical administrator configuration path and exact checkbox name for checking organizational plugin-installation permissions and the new-interface rollout conditions.
 
 ## Evidence and limitations
 
-The option is available only in the new Settings interface being rolled out and is listed as US English only. The blog said coverage for next-generation control-panel domains was expected by the end of the following week.
+The feature was limited to the new Settings interface then being rolled out; “by the end of next week” was an expectation, not evidence that all domains had received it, and the announcement does not describe current status.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html)

@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/anthropic/2026/cf141fdc12f8c7b19cbc"
+  "path": "articles/anthropic/2026/cf141fdc12f8c7b19cbc",
+  "classification_input_hash": "0193edc70d3e23fdb131dc139f3a3290aa4e46d59d2d3591390f7bcc8776a92c"
 }

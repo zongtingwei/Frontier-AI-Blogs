@@ -2,18 +2,18 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/life-sciences.md)
 
-共 3 篇中文摘要。
+共 4 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 3 |
+| [2026](#2026) | 4 |
 
 ## 2026
 
 <details>
-<summary>查看 3 篇博客</summary>
+<summary>查看 4 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -25,10 +25,11 @@
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 1 篇</summary>
+<summary><strong>2026-11</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;04 | [腾讯发布开放权重模型Hy4并扩展视觉与长任务能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 
 </details>

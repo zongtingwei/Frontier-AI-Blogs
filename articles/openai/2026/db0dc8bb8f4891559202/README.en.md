@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-Skydive is a real-time computer control interface available with the ChatGPT macOS desktop app, converting voice or text commands into live actions. OpenAI reports it is 17x faster (Default) to 26x faster (Fastest) than the previous ChatGPT computer use, completing OSWorld 2.1 tasks in about 2 minutes versus roughly 11 minutes previously, with a human median around 1.6 hours. Technically, it streams desktop video and audio continuously to the model instead of using screenshot loops; screen images and audio are not stored.
+Skydive is a computer-use interface in the ChatGPT macOS desktop app that turns voice or text instructions into real-time screen actions. It replaces the traditional screenshot loop with a continuous video stream; OpenAI's tests report about 2 minutes per task on the OSWorld 2.1 benchmark, roughly 5x faster than the previous ChatGPT computer use, versus a human median of 1.6 hours per task. Users can take over by moving the mouse at any time, and the system pauses for confirmation before actions like sending messages or permanently deleting files.
 
 ## Practical use
 
-Shows how real-time video streaming replaces screenshot loops to speed up computer-use agents, with details on usage allowances per tier (e.g., Pro 100 gets 5 hours/week), available regions, and safety features like interruptions and confirmations.
+Readers can learn how to access Skydive, how voice and text input work together, the weekly usage-hour limits across subscription plans, and the official privacy and security measures (screen images and audio are not retained), helping them decide whether to enable the feature.
 
 ## Evidence and limitations
 
-Speed and completion figures are OpenAI's self-reported benchmarks, and OSWorld 2.1 covers desktop software tasks, not all real-world scenarios. Availability is limited to Pro users outside the EEA, UK, and Switzerland plus Business Premium users globally; Windows is not yet supported, and speed remains constrained by app and web responsiveness.
+The speed figures come from OpenAI's self-reported tests. Availability is limited to macOS Pro users outside the EEA, UK, and Switzerland and Business Premium users globally; speed is still constrained by app or web responsiveness, and there is no Windows version yet.
 
 [Source](https://openai.com/index/meet-skydive)

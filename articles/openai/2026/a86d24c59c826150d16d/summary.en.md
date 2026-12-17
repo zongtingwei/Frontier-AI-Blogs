@@ -1,30 +1,29 @@
 ---
 article_id: a86d24c59c826150d16d
-source_content_hash: 477e2583f08265cde1a221ebc6cf6280902bf4b5845658e4246a39915b06511a
-source_summary_hash: cfb65874c4bc936bf277624c12a21c6f04925c95db7ba5e8038578316f949f64
-generated_at: '2026-11-13T10:41:09+00:00'
+source_content_hash: 367f632c2e879edb156f298de09fede78dde3590d5a2426ff6ed737e598f1814
+source_summary_hash: 195501c81ca94965bf9bc16d7aabffe2902e5400eff338116f4e7e8033c1d89f
+generated_at: '2026-12-17T05:41:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We will publish our first report in early 2027, covering the second
-  half of 2026
+source_anchor: we made over 200 law enforcement referrals in Q3 2026
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:07+00:00'
-  input_hash: c4cfe9eb82ae1a7027429165cf6ff33d7e88631fec4e5a8fcf91211ef76f2710
+  checked_at: '2026-12-17T05:42:34+00:00'
+  input_hash: 766c0caaf4749e3c55192d567b34ce09c819d5faa51c4d999ea449ebac0f1667
 ---
 
 # Community safety report and new protections for teens
 
-The article announces a first community safety report to be published in early 2027 covering the second half of 2026, with semiannual updates thereafter, and reports over 200 referrals to law enforcement in the third quarter of that year. New measures limit all users' access to detailed reconstructions of mass attacks and further tighten practical weapons information available to teens. The company is also advancing conservative responses informed by recent chat warnings, automatically ending high-risk conversations, account suspension after repeated triggers, and age prediction and parental notification mechanisms.
+OpenAI announced two safety measures: a commitment to publish community safety reports every six months starting in early 2027, describing how its systems detect and respond to community safety issues such as violence; and a tightened policy for all users restricting details of past mass attacks, such as weapon sourcing and comparisons of casualty scale, that could amplify attackers' notoriety. The blog states OpenAI made over 200 law enforcement referrals in Q3 2026, and plans to restrict practical information about weapons and security systems for users predicted to be under 18, even when conversations show no signs of violence. When a conversation shows sustained focus on violence, ChatGPT may automatically end it; repeated triggers may pause the account, and OpenAI plans to notify parents in such cases.
 
 ## Practical use
 
-Helps readers understand how the platform combines content restrictions, cross-session risk identification, human review, and real-world support for violence prevention, and how general rules differ from additional teen protections.
+Readers can learn the specific policy boundaries and intervention mechanisms around violent content, teen age prediction, parental controls, and safety alerts, useful for evaluating AI product safety disclosure practices or comparing minors' protection across platforms.
 
 ## Evidence and limitations
 
-Several measures were still in development or slated to roll out in the following weeks. Referral counts do not equal successfully prevented violence, and the article provides no false-positive or false-negative rates or independent assessment of overall effectiveness.
+The content is OpenAI's own account; referral numbers and the effectiveness of the measures are company-reported and not independently verified. The new protections were only planned for gradual rollout in the coming weeks, and some features, such as parent notifications, were still in development and not yet live.
 
 [Source](https://openai.com/index/community-safety-report-and-new-protections-for-teens)

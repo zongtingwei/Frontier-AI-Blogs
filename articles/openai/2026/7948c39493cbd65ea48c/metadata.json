@@ -26,7 +26,7 @@
   "word_count": 1426,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teen-development-research-grants",
   "last_checked_at": "2026-12-17T03:22:41+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   "page_published_at": "2026-09-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "7ff7ae04c890be35c7529bd2304b3938e01305dc0221afd28cef732161845021"
 }

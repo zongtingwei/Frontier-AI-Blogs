@@ -4,14 +4,14 @@
 
 Published: 2026-10-21
 
-OpenAI describes working with customers and partners to align safety policies across services and updating its Usage Policies, effective November 20, 2026. The new policies require services offering direct model access (such as model routers or AI gateways) to first obtain OpenAI review and approval, and require partners to maintain consistent safeguards, investigate violations, and coordinate enforcement. The post also mentions pre-deployment evaluation of capabilities and risks, post-deployment abuse monitoring, and the introduction of SafetyIDs, which allow distinguishing individual end users during investigations without OpenAI learning their identities.
+OpenAI describes working with customers and partners to align safety policies across all services offering its models, including direct access, hosted partners, and resellers. Partners are required to maintain consistent safeguards, investigate violations, and coordinate with law enforcement. OpenAI also updated its Usage Policies (effective November 20, 2026) to require review approval before direct-access services such as model routers or AI gateways provide access, and introduced SafetyIDs to distinguish end users during investigations without learning their identities.
 
 ## Practical use
 
-Helps developers and partners understand compliance requirements for accessing OpenAI models, the approval process, and how abuse-investigation mechanisms like SafetyIDs work.
+Helps developers and enterprises understand the unified safety requirements applying to each channel for accessing OpenAI models (such as the GPT-6 Astra mentioned at the time), partners' compliance obligations, and the new policy's effective date, aiding compliance planning and choice of access channels.
 
 ## Evidence and limitations
 
-This is a company-authored description of policies and safety measures; no data or verification is provided on enforcement details, review criteria, or the actual deployment of SafetyIDs.
+The content is OpenAI's own description of its policies and safety practices; actual partner enforcement relies on official reporting. Mechanisms like SafetyIDs are, per the original text, in the process of being introduced, and implementation details are not provided.
 
 [Source](https://openai.com/index/broad-access-through-consistent-standards)

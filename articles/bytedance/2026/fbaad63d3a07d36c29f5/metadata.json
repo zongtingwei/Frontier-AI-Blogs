@@ -32,9 +32,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we are officially launching our multimodal image creation model, Seedream 5.0 Pro",
+    "productivity": "effectively boosting professional productivity"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:41+00:00",
   "content_updated_at": "2026-12-16T10:17:28+00:00",
   "path": "articles/bytedance/2026/fbaad63d3a07d36c29f5",
@@ -42,5 +48,6 @@
     "https://seed.bytedance.com/zh/blog/不止-生成-更懂-设计-seedream-5-0-pro-发布"
   ],
   "source_identity": "seed:1783417209913",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "f7ca52abd7261a993c7a5287e442c324e04c90de5899999170a02a571161ffd7"
 }

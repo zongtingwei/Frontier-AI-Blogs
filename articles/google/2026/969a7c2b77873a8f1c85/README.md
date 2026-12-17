@@ -1,17 +1,17 @@
-# Google Vids 新增视频音频轨道提取功能
+# Google Vids 支持从视频提取独立音轨
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-10-23
 
-博客介绍 Google Vids 支持将视频片段中的音频轨道一键分离为独立音频剪辑。此前音视频只能整体静音且绑定场景，更新后音频可单独修剪、移动或删除，并能跨多个场景播放。该功能自 2026 年 10 月 19 日起逐步推出，无管理员或用户设置项。
+Google Vids 当时新增一键提取音轨功能，可把视频声音分离为时间线上的独立音频片段，在其他视频下方播放或自由跨越多个场景。分离后的音频可独立裁剪、移动或删除，不再受原视频片段和场景边界约束，便于调整旁白及跨场景对齐。
 
 ### 用途
 
-使用 Google Vids 的用户可据此分离音频以定制配音、去除背景噪音或跨场景对齐音轨，独立编辑不影响视频片段时间轴。
+适合重配旁白、清理干扰性背景声及重新组织音视频时间关系，同时避免破坏原视频片段的时序。
 
 ### 证据与限制
 
-功能逐步推出，最多需 15 天对所有用户可见；适用于所有 Google Workspace 客户、Workspace Individual 订阅者及个人 Google 账户用户。
+公告列出的独立编辑操作是裁剪、移动和删除，并未说明自动降噪能力。该功能无管理员或终端用户设置，自 2026 年 10 月 19 日起最长 15 天渐进发布，面向 Workspace、Workspace Individual 和个人账号用户。
 
 [原文](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html)

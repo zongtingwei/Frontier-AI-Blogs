@@ -1,29 +1,30 @@
 ---
 article_id: c9646636819b9522a756
 source_content_hash: d31ca27498d1919b58e842ffa03e5c7a0a82f3ee3cdddcdd9af048e7f1422359
-source_summary_hash: 74774f2365a0d9b6a7e9e88562c619d14f26960cb1a156da770e72b42ea8d0a6
-generated_at: '2026-11-16T13:00:24+00:00'
+source_summary_hash: 00406d0e84deb6a33be78e6767c19c6155388e042c9b277277d093de7d248957
+generated_at: '2026-12-17T05:40:46+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: You can now specify the column width and row height in the new editor
+model: glm-5.3-flash
+source_anchor: select the column or row you want to adjust. Right-click and select
+  ‘Resize row’ or ‘Resize column’
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T13:00:24+00:00'
-  input_hash: a6debe8c87cb815bb3b986efc1fdf313c4d665fbbbcaaa7c70a65bded87f0a1f
+  checked_at: '2026-12-17T05:42:43+00:00'
+  input_hash: e912f4627ab127e03403d6acbda2e073afcb406d036c433f833870df836dec9b
 ---
 
-# New Google Spreadsheets Editor Supports Resizing Rows and Columns
+# Resize columns and rows in new Google Spreadsheets editor
 
-The new Google Spreadsheets editor allows users to specify column widths and row heights. After selecting a row or column, users can choose Resize row or Resize column, enter a pixel value, and confirm the change.
+The new Google Spreadsheets editor adds the ability to set exact column widths and row heights in pixels. To do this, select the column or row, right-click and choose "Resize row" or "Resize column," enter a pixel value, and click OK. The feature applies to Standard, Premier, Education, Team, and Partner Editions and supports all languages supported by Google Docs.
 
 ## Practical use
 
-Useful for precise table layout control, clearer data presentation, and consistent row and column sizing.
+Helps users of the new Google Spreadsheets editor precisely adjust column widths and row heights in pixels and learn the specific right-click menu steps.
 
 ## Evidence and limitations
 
-The feature applies to the new editor described in the blog. The blog does not state whether the old editor supported it or specify size limits or other units.
+The post dates from 2010 and describes only the new editor as it existed then and its applicable editions; it does not cover the old editor's behavior or other resizing methods.
 
 [Source](https://workspaceupdates.googleblog.com/2010/06/resize-columns-and-rows-in-new-google.html)

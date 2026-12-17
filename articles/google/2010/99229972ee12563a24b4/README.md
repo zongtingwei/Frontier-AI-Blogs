@@ -4,14 +4,14 @@
 
 发布日期：2010-10-22
 
-用户现在可以直接从任意 Google Site 创建、编辑并运行 Google Apps Scripts，用于自动化涉及多个应用的业务流程。编辑网站时，进入“更多操作”>“管理网站”>“Apps Scripts”即可创建脚本。
+2010年10月的官方更新公告介绍，用户可在任意 Google Site 中创建、编辑并启动 Google Apps Scripts，用于自动化跨多个应用的业务流程。操作方式为编辑站点时依次点击“More actions”“Manage site”“Apps Scripts”来构建脚本。该功能适用于 Standard、Premier、Education、Team、Partner Edition 及 Google Apps for Government 版本。
 
 ### 用途
 
-适合把网站内容与其他 Google Apps 操作串联，减少跨应用业务流程中的手工步骤。
+帮助 Google Apps 管理员和站点编辑者了解如何在站点内直接编写脚本以自动化业务流程，并按公告给出的菜单路径操作。
 
 ### 证据与限制
 
-博客未提供脚本语言细节、执行限制、示例结果或自动化效果数据；适用版本包括 Standard、Premier、Education、Team、Partner Edition 和 Google Apps for Government。
+为简短的产品更新公告，仅说明功能入口和适用版本，未包含脚本编写示例、具体流程案例或功能细节，且内容反映当时产品状态。
 
 [原文](https://workspaceupdates.googleblog.com/2010/10/google-apps-scripts-now-available-in.html)

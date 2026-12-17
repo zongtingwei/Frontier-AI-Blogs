@@ -1,30 +1,30 @@
 ---
 article_id: aae69381eed8844853ae
-source_content_hash: 6a0642257fcacea900cb424fe9b0a26a6d861a549077ff066fd7e58cad3e0336
-source_summary_hash: 7ce09572caf81fcbe2700170f25843132bbf306d798c9ef1fb31d6201d84bbc3
-generated_at: '2026-11-16T13:19:39+00:00'
+source_content_hash: ae9337707bf5f7a22dec41e86657d354e4747e17ebba0170796136284ff4b5ce
+source_summary_hash: c501dd15f02a4dba41103b24e301f7e29868cfd5233802a4c2ce6cb82d3e0a32
+generated_at: '2026-12-17T05:37:29+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: the ByteDance Seed team has 23 contributions accepted or invited for
-  presentation
+model: k3.1-pro-highspeed
+source_anchor: Co-organized by ByteDance Seed, the inaugural SCI-FM Workshop focuses
+  on open-source research and transparency
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:19:39+00:00'
-  input_hash: 944cf8f0211012c2f7813ca9717b0dc449b20258e97eff9a5693458ce60a29e4
+  checked_at: '2026-12-17T05:37:29+00:00'
+  input_hash: 45255365a93c630334a726ae195a39667679286e31b3b4bc3545c4fd32b5ce87
 ---
 
-# ByteDance Seed at ICLR 2025: 23 Papers and Two On-Site Sessions
+# ByteDance Seed Papers and On-Site Events at ICLR 2025
 
-The blog presents 23 ByteDance Seed contributions accepted or invited for presentation at ICLR 2025, including one Oral and one Spotlight, covering LLM inference optimization, image generation, vision-language alignment, and visual autoregression. It also lists featured work such as FlexPrefill, Bitwise, Shot2Story, STRING, ARM, and 3DitScene, along with a booth, a verl talk, and an open-science workshop.
+The blog announces 23 ByteDance Seed contributions accepted or invited for presentation at ICLR 2025, including one Oral and one Spotlight, and previews a verl technical talk, the SCI-FM workshop, and booth L07. Six featured works cover FlexPrefill dynamic sparse pre-filling, a modernized VQGAN and bit-token image generation, Shot2Story multi-shot video understanding, STRING long-context position encoding, ARM visual pretraining, and 3DitScene 3D scene editing. Reported results include an ImageNet 256×256 FID of 1.52 from bit-token generation with a 305M-parameter model, and gains of more than 10 points for STRING on some long-context tests without additional training.
 
 ## Practical use
 
-It serves as an index to the team’s ICLR 2025 research, helping readers locate work on long-context inference, image generation, video understanding, visual pretraining, and 3D scene editing, including papers and code.
+Readers can use the paper links, code repositories, and schedules to examine the six featured studies or reconstruct the planned verl talk and SCI-FM workshop.
 
 ## Evidence and limitations
 
-The post is a team-produced overview of research and event plans; performance numbers and comparisons come from the respective papers or team experiments and do not establish stable real-world performance for every method.
+This is a conference preview and collection of paper summaries, leaving the other 17 contributions undetailed. Performance figures come from the authors' experiments, and the April 2025 event schedules do not imply that the on-site activities remain available.
 
 [Source](https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025)

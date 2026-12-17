@@ -1,30 +1,29 @@
 ---
 article_id: 2cd166530bc83dd47b63
 source_content_hash: 6f12198c8a70a600c1b5a643da0b440a617ae1829bb2f19b2fd9e27168c943a3
-source_summary_hash: 4f0871b977b7497903d2d688ce299b8bac026af1d6d146a265adfd22b1717472
-generated_at: '2026-11-16T11:47:56+00:00'
+source_summary_hash: 73e537c07038be3f7bbb657f155b21c11720965a410d0ebc592538e5ec3eb24d
+generated_at: '2026-12-17T05:36:37+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: you can now make multiple text selections at once, and apply actions
-  such as delete, copy, paste
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T11:47:56+00:00'
-  input_hash: 7207602d6f727f290d84e3779042e012586f2f543fb8d81cd9a94ccfd66335fc
+  checked_at: '2026-12-17T05:36:37+00:00'
+  input_hash: a93123cdf0a17d0e897cf4673bbcde6c04bc8a3dcf6d68cd8f99f95ce2d25a21
 ---
 
-# Google Docs supports actions on multiple text selections
+# Act on multiple text selections in Google Docs
 
-Google Docs now lets users select multiple pieces of text at once and apply actions such as delete, copy, paste, or formatting to all selections. The feature is enabled by default and is being rolled out to all Google Workspace customers and legacy G Suite Basic and Business customers.
+The blog explained that Google Docs could then select multiple pieces of text at once and apply delete, copy, paste, or formatting actions to every selection, reducing repetitive edits. The feature was on by default and had no admin impact. Gradual rollout to Rapid Release and Scheduled Release domains began on May 25, 2022, with visibility taking up to 15 days. It covered all Google Workspace customers and legacy G Suite Basic and Business customers.
 
 ## Practical use
 
-It is useful for making the same edit or formatting change in several non-contiguous locations without repeating the operation.
+The feature supports formatting scattered headings, words, or paragraphs in one pass and deleting or copying multiple selections together. The rollout information also helps determine whether an account was covered at the time.
 
 ## Evidence and limitations
 
-The blog says the rollout began on May 25, 2022 and could take up to 15 days for visibility. No administrator configuration is required, and specific keyboard operations are covered in the Help Center.
+Faster editing and increased productivity are the official descriptions of its purpose, not measured results. Instructions require the referenced keyboard-shortcut help, and this record does not guarantee the current interface or release status.
 
 [Source](https://workspaceupdates.googleblog.com/2022/05/multiple-text-selections-in-google-docs.html)

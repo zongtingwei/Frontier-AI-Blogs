@@ -8,10 +8,10 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](#llm) | 10 |
-| [💼 Work & productivity](#productivity) | 31 |
+| [🧠 LLM research & capabilities](#llm) | 12 |
+| [💼 Work & productivity](#productivity) | 32 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
-| [📁 Other blog posts](#other) | 9 |
+| [📁 Other blog posts](#other) | 7 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -20,15 +20,17 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 🧠 LLM research & capabilities
 
 <details>
-<summary><strong>Undated</strong> · 10 blog posts</summary>
+<summary><strong>Undated</strong> · 12 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Intelligence at Work: Cyber](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) | [Chinese](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) |
 | — | [GPT-4o System Card External Testers Acknowledgements](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) | [Chinese](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) |
+| — | [Long Lake ships specialized agents in a day with the Agents API](../../../../articles/openai/undated/d253a1250989e2b9ed4c/README.en.md) | [↗](https://openai.com/business/customer-stories/long-lake-agents-api) | [Chinese](../../../../articles/openai/undated/d253a1250989e2b9ed4c/README.md) |
 | — | [DALL·E 3](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.en.md) | [↗](https://openai.com/index/dall-e-3) | [Chinese](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) |
 | — | [Agent security in the enterprise](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.en.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) | [Chinese](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) |
+| — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
 | — | [DALL·E 2](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.en.md) | [↗](https://openai.com/index/dall-e-2) | [Chinese](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) |
 | — | [Creating video from text](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.en.md) | [↗](https://openai.com/index/sora) | [Chinese](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) |
 | — | [Building with GPT-Live-1 and Cognition](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.en.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) | [Chinese](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) |
@@ -46,12 +48,13 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 💼 Work & productivity
 
 <details>
-<summary><strong>Undated (1–25 / 31)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 32)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Creating new simulations of black holes with Codex](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.en.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) | [Chinese](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) |
+| — | [Long Lake ships specialized agents in a day with the Agents API](../../../../articles/openai/undated/d253a1250989e2b9ed4c/README.en.md) | [↗](https://openai.com/business/customer-stories/long-lake-agents-api) | [Chinese](../../../../articles/openai/undated/d253a1250989e2b9ed4c/README.md) |
 | — | [How our data analytics team uses ChatGPT](../../../../articles/openai/undated/cfd226953df4f787fc5b/README.en.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) | [Chinese](../../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) |
 | — | [Using ChatGPT to navigate the world and run a nonprofit while blind](../../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.en.md) | [↗](https://openai.com/index/two-blind-brothers) | [Chinese](../../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.md) |
 | — | [Using ChatGPT to accelerate a charity&#x27;s growth](../../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.en.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) | [Chinese](../../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) |
@@ -74,15 +77,15 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [Building with AI](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.en.md) | [↗](https://openai.com/academy/building-with-ai) | [Chinese](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.md) |
 | — | [Download the ChatGPT guide for marketing teams](../../../../articles/openai/undated/263bb20ab847d00a475d/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) | [Chinese](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) |
 | — | [Frontier Builders](../../../../articles/openai/undated/258410d92c940e824782/README.en.md) | [↗](https://openai.com/index/frontier-builders) | [Chinese](../../../../articles/openai/undated/258410d92c940e824782/README.md) |
-| — | [Intelligence at Work: Financial Services](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) | [Chinese](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (26–31 / 31)</strong> · 6 blog posts</summary>
+<summary><strong>Undated (26–32 / 32)</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [Intelligence at Work: Financial Services](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) | [Chinese](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) |
 | — | [Lessons from Nubank and what&#x27;s next in banking](../../../../articles/openai/undated/194978d529b0cab0f95c/README.en.md) | [↗](https://openai.com/business/learn/ai-in-banking-nubank-webinar) | [Chinese](../../../../articles/openai/undated/194978d529b0cab0f95c/README.md) |
 | — | [How Our Sales Team Uses ChatGPT Work](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.en.md) | [↗](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) | [Chinese](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.md) |
 | — | [Building with GPT-Live-1 and Cognition](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.en.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) | [Chinese](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) |
@@ -119,16 +122,14 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 9 blog posts</summary>
+<summary><strong>Undated</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [Long Lake ships specialized agents in a day with the Agents API](../../../../articles/openai/undated/d253a1250989e2b9ed4c/original.md) | [↗](https://openai.com/business/customer-stories/long-lake-agents-api) | — |
 | — | [ChatGPT for work](../../../../articles/openai/undated/cdd8a058842867703cad/README.en.md) | [↗](https://openai.com/academy/chatgpt-for-work) | [Chinese](../../../../articles/openai/undated/cdd8a058842867703cad/README.md) |
 | — | [The Deployment Gap](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.en.md) | [↗](https://openai.com/business/learn/the-deployment-gap) | [Chinese](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) |
 | — | [OpenAI Named a Leader in the 2026 Gartner Magic Quadrant for Enterprise AI Assistants](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) | [Chinese](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) |
 | — | [Get access to OpenAI on AWS](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) | [Chinese](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) |
-| — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/original.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | — |
 | — | [Download the board guide to cybersecurity and AI](../../../../articles/openai/undated/4b7e171af05715ebe699/README.en.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) | [Chinese](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) |
 | — | [Breaking world records with ChatGPT](../../../../articles/openai/undated/45bf868029df54c3191c/README.en.md) | [↗](https://openai.com/index/transforming-athlete-training) | [Chinese](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) |
 | — | [Announcing OpenAI DevDay 2026](../../../../articles/openai/undated/310a679aab34e351a6d5/README.en.md) | [↗](https://openai.com/index/devday-2026) | [Chinese](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) |

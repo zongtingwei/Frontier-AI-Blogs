@@ -1,28 +1,28 @@
 ---
 article_id: ccc9c6e896b02ca704bb
-source_content_hash: 99374e33066ac3dab5b50e2b921a7c2346fe4dd4a4ac147b18a72c618a1efc17
-generated_at: '2026-11-16T08:42:38+00:00'
+source_content_hash: c8508b79a8fb9483f3098948ea28a67a35bc14c8a328d05d2ee0df9d89496f02
+generated_at: '2026-12-16T12:53:49+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 99374e33066ac3dab5b5
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: c8508b79a8fb9483f309
 source_anchor: The announcements above were published on the Workspace Updates blog
   over the last week
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:42:38+00:00'
-  source_content_hash: 99374e33066ac3dab5b50e2b921a7c2346fe4dd4a4ac147b18a72c618a1efc17
+  checked_at: '2026-12-16T12:53:49+00:00'
+  source_content_hash: c8508b79a8fb9483f3098948ea28a67a35bc14c8a328d05d2ee0df9d89496f02
   reading_scope: full_text
 ---
 
-# Google Workspace 每周更新汇总（2026年10月23日）
+# Google Workspace 2026 年 10 月 23 日更新周报
 
-本期汇总了 Workspace Updates 博客一周内的多项公告，包括 Google Chat 会议纪要、Sheets 中 Gemini 支持 iOS 及以自然语言分析 BigQuery 数据、Gemini 应用可发布交互应用到 Google Sites、Classroom 教师洞察摘要、Meet 移动端视频平铺配对与扩展至 63 种语言的实时语音翻译、Docs Live 语音创建文档、Sheets 原生箱线图、Vids 剪辑播放速度与音轨提取，以及 Vault 对 Gemini 对话的过滤导出等。
+本期周报汇总 15 项更新：Chat 会议摘要、Sheets 的 iOS 版 Gemini、Gemini 互动应用一键导出为 Sites 私密草稿、Connected Sheets 中用自然语言分析 BigQuery 全量数据、Classroom 教师版 Gemini Notebook 学习洞察与可信域分享设置，以及 Gemini 集中式自定义中心。Meet 移动端支持视频画面配对，Notebook 增加幻灯片和视频概览分步创作，移动端 Docs Live 支持语音生成结构化文档，Sheets 新增箱线图，Meet 语音翻译扩至 63 种语言并自动检测语言。Vault 可筛选导出多应用中的 Gemini 对话，Vids 支持片段变速和提取音轨，Gemini Notebook 也可作为 Connected App 在聊天中管理。
 
-**阅读价值：**可快速了解该周 Workspace 各产品功能更新清单，用于管理员评估部署影响或用户了解新功能；各条目附原文链接可查完整细节。
+**阅读价值：**可作为当周 Workspace 更新索引，按协作、教学、数据分析、无障碍、合规和内容制作场景定位功能，再进入原文查看开通条件与操作细节。
 
-**证据与限制：**仅为一周公告的简要汇总，各项功能细节、适用版本和推出范围需参阅对应原始公告；具体可用性以官方博客当时发布信息为准。
+**证据与限制：**周报仅提供各项公告摘要，未完整列出套餐、地区、发布日期、管理员设置或使用限制；其中 Docs Live 等仅面向符合条件的用户，具体范围须查对应原始公告。
 
 [原文](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html)

@@ -1,17 +1,17 @@
-# 新版 Google Spreadsheets 支持调整行高和列宽
+# 新版 Google Spreadsheets 编辑器支持自定义列宽和行高
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2010.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2010-06-08
 
-新版 Google Spreadsheets 编辑器允许用户直接指定列宽和行高。选择行或列后右键点击“Resize row”或“Resize column”，输入像素值并确认即可调整尺寸。
+博客介绍新版 Google Spreadsheets 编辑器新增了指定列宽和行高的功能。操作步骤为：选中要调整的列或行，右键选择“Resize row”或“Resize column”，输入像素值并点击“OK”。该功能适用于 Standard、Premier、Education、Team 和 Partner Edition，并支持 Google Docs 支持的所有语言。
 
 ### 用途
 
-可用于精确控制表格布局、改善数据展示，并统一行列尺寸。
+帮助新版 Google Spreadsheets 用户了解如何以像素为单位精确调整列宽和行高，掌握右键菜单中的具体操作路径。
 
 ### 证据与限制
 
-功能针对博客所称的新版编辑器；博客没有说明旧版编辑器是否支持，也未给出尺寸范围或其他单位。
+博客发布于2010年，描述的是当时新版编辑器的功能与适用版本；未提及旧版编辑器的行为或其他调整方式。
 
 [原文](https://workspaceupdates.googleblog.com/2010/06/resize-columns-and-rows-in-new-google.html)

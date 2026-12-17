@@ -33,9 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The model uses a unified multimodal architecture that further enhances cross-modal understanding and reasoning",
+    "productivity": "making it suitable for productivity scenarios such as office work, education, and research"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:24:44+00:00",
   "content_updated_at": "2026-12-16T10:17:36+00:00",
   "path": "articles/bytedance/2026/38a46264aa70693fb5e3",
@@ -43,5 +49,6 @@
     "https://seed.bytedance.com/zh/blog/思考-更深-生成更准-seedream-5-0-lite-发布"
   ],
   "source_identity": "seed:1770948788161",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "6b125f339a8d261f6570fa4016c212732af0aaa0fe488567d7da818542b8f5ed"
 }

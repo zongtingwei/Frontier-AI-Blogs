@@ -1,29 +1,30 @@
 ---
 article_id: 33b0466cbc59e0596fab
-source_content_hash: 9be447ee250e2d262ec38be4f8f129f120cbf661c852248f085ff8f5a55b45d5
-source_summary_hash: 04b00f618c7ac5a5131d9dcdeef781888a8190950b5d1da16e37bd9a4a06f102
-generated_at: '2026-11-16T08:48:17+00:00'
+source_content_hash: 3abd92abe2cff63f0d2d2dd2fb6143a1d29458419da692ed9151c757a43d37e9
+source_summary_hash: d39f2b2748f64be8ca21d21026aa37708bd469c9bbc6cb9363c1068d1b518b5b
+generated_at: '2026-12-16T12:54:03+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: GR-3 outperforms the baseline model π0 by 17.8% in the success rate
+model: k3.1-pro-highspeed
+source_anchor: Seed GR-3 is a new vision-language-action (VLA) model provided by ByteDance
+  Seed
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:56+00:00'
-  input_hash: 9b0ebdb122616033f104e133806ca0cac0f637f834ec248fbd1255fb75e5d8a7
+  checked_at: '2026-12-16T12:54:03+00:00'
+  input_hash: d557f2a97058b696f6b221b963d39f3e0b08dfe41b3eb49e66aa1367874dba35
 ---
 
-# Seed Research | GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation
+# GR-3: A Generalist Robot Model for Generalization and Long-Horizon Manipulation
 
-ByteDance Seed's official blog introduces GR-3, a 4B-parameter vision-language-action (VLA) model using a mixture-of-transformers architecture and a flow-matching-based diffusion transformer action module. Its training combines teleoperated robot trajectories, human trajectories collected via VR devices (about 450 per hour versus 250 for teleoperation), and public vision-language data, and the model can be fine-tuned to new tasks with only a small number of human trajectories. The companion ByteMini robot has 22 degrees of freedom and a spherical wrist design. In official experiments across 99 objects and 861 pick-and-place trials, GR-3 achieved 98.1% instruction-following and 96.3% success in the basic setting, with 17.8% higher success on unseen objects than the baseline π0; it exceeded 95% average progress on table bussing and reached 86.7% on hanging clothes, and 10 human trajectories per object raised unseen-object success from below 60% to above 80%.
+GR-3 is a 4B vision-language-action model that uses MoT to integrate vision-language processing with DiT action generation. It is trained jointly on web vision-language data, VR-collected human trajectories, and teleoperated robot trajectories, and powers the 22-DoF ByteMini robot. In official experiments, its basic pick-and-place instruction-following and success rates were 98.1% and 96.3%; its success rate on unseen objects exceeded π0 by 17.8%, while average progress exceeded 95% for table bussing and reached 86.7% for cloth hanging.
 
 ## Practical use
 
-Offers a reference for data strategies and evaluation design in robot manipulation models, showing how web-scale vision-language data, VR human trajectories, and robot trajectories are combined in VLA training; the ablations (with/without co-training, π0 baseline) provide quantitative evidence.
+It provides concrete approaches to VLA architecture, co-training on three data types, adapting to new objects with limited VR trajectories, and evaluating long-horizon and bimanual deformable-object tasks.
 
 ## Evidence and limitations
 
-The results are ByteDance Seed's self-reported official tests conducted in their own lab setups and are not independently verified by third parties. The company acknowledges the model still errs on unseen instructions with novel concepts and grasping objects of new shapes, and reinforcement learning remains a future plan rather than completed work.
+Results come from controlled team experiments with specified objects, environments, and tasks, not long-term reliability in open household settings. The team acknowledges errors on unseen instructions involving novel concepts or objects, difficulty grasping unseen shapes, and possible failure in out-of-distribution events such as slipping objects.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation)

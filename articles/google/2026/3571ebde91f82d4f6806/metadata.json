@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Generate structured trackers, tables, and data models from a prompt, preview them in Gemini, and open them directly in Google Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:38:54+00:00",
   "content_updated_at": "2026-12-16T10:17:17+00:00",
   "path": "articles/google/2026/3571ebde91f82d4f6806",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6482268474424484052",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "cc836a6eb9ed9b9fedccf4dd10c3fee45be143862b5cf448bccc63d831d810fb"
 }

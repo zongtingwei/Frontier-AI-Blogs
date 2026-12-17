@@ -56,13 +56,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a next-generation native multimodal large model capable of seamlessly processing multiple input modalities—including text, images, audio, and video—and generating both text and natural-sounding speech outputs"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:12+00:00",
   "content_updated_at": "2026-11-16T08:39:12+00:00",
   "path": "articles/qwen/2025/0868c42cc3e918661549",
   "aliases": [],
   "source_identity": "qwen:qwen3-omni-flash-20251201",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "4d452dd0edd943740d62890140fe4cda099ae6710098ef5a84717f91dcdd540e"
 }

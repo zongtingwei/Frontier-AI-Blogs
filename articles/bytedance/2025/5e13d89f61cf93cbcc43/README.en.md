@@ -1,17 +1,17 @@
-# ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate
+# SeedEdit 3.0: Improving Image-Editing Consistency and Usability
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-06-06
 
-ByteDance's Seed team released SeedEdit 3.0 on June 6, 2025, an image editing model built on Seedream 3.0. It uses an enhanced data merging strategy with joint training on a dedicated reward model, and integrates distillation, CFG distillation, and quantization to keep inference under 10 seconds. In the company's human evaluation it scored 4.07/5 for image consistency and a 56.1% usability rate, a 17.46% improvement over SeedEdit 1.6; it is available for testing on the Jimeng web platform with a technical report published.
+The blog introduces SeedEdit 3.0 from ByteDance's Seed team. Built on Seedream 3.0, it combines multi-source editing data, interleaved training, specialized reward models, and several distillation and quantization acceleration methods to support 4K image editing. The team created 23 subtasks using hundreds of real and synthetic images. Its official human evaluation reported an image-consistency score of 4.07/5 and a usability rate of 56.1%, an increase of 17.46% over SeedEdit 1.6, along with inference within 10 seconds. At publication, the model was open for testing on the Jimeng web page and planned for app integration, while the team acknowledged that instruction following still needed improvement.
 
 ## Practical use
 
-Explains the model architecture, data construction (synthetic pairs, professional edits, video frame sampling), and inference acceleration for instruction-based image editing; the evaluation dimensions and numbers serve as a reference for comparing editing models, with a Jimeng entry point and arXiv report for hands-on testing.
+The article provides a reference for studying data construction, reward models, multi-stage training, and inference acceleration for high-consistency instruction-based image editing, as well as its machine evaluation and five-dimensional human evaluation design.
 
 ## Evidence and limitations
 
-The benchmark was built and scored by ByteDance's own team, with machine evaluation relying on CLIP and third-party VLMs, and comparison figures are company-reported results. The blog acknowledges instruction-following still needs improvement, and the 56.1% usability rate means roughly half of outputs remain unusable.
+The reported performance leadership and usability rate come from the development team's evaluation on a specific test set and set of comparison models, with no independent replication presented. Details on test samples and rater agreement are limited, so the results cannot establish performance across all editing scenarios. The testing availability and integration plans described at publication do not establish current availability.
 
 [Source](https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate)

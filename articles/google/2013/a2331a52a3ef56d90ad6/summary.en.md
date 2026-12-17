@@ -1,30 +1,30 @@
 ---
 article_id: a2331a52a3ef56d90ad6
 source_content_hash: f54669bc7d21cb3791de75e723860cec95d4dbb560124a38399e62f2c33189e4
-source_summary_hash: 49281895d0e535879702c2fe7299eaab5093e43f74bc9e2685af402a5867fbf8
-generated_at: '2026-11-16T12:57:31+00:00'
+source_summary_hash: 72540af76278d614b31efb033dfe712b6b28823f315e663785b610d565c3af44
+generated_at: '2026-12-17T05:36:29+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: You will still have eDiscovery and legal-hold capabilities for your
   on-the-record/history-on chats
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:57:32+00:00'
-  input_hash: 0062013b5cefea3ff4bf9136f8b57022b9591ec376af0b33782ba95151136b2c
+  checked_at: '2026-12-17T05:36:29+00:00'
+  input_hash: 165a8bd2b474bece273844ac256f71166c6d0ab86849c64f2790e90e3eca1900
 ---
 
-# Enable New Hangouts for Google Apps Vault Domains
+# Hangouts Enabled for Vault Domains with Retention-Purge Limits
 
-Customers using Google Apps Vault could accept the terms in the Admin console and enable the new Hangouts. Until full compatibility was rolled out, eDiscovery and legal-hold capabilities remained available for on-the-record or history-on chats, but the retention-purge function was unavailable.
+The blog says Google Apps Vault customers could activate the new Hangouts in the Admin console after accepting an amendment. Until full compatibility was rolled out, on-the-record or history-on chats retained eDiscovery and legal-hold capabilities, but retention-purge was unavailable. The path was Apps > Talk/Hangouts > Advanced Settings > Enable Hangouts, and Business and Education editions were included.
 
 ## Practical use
 
-Administrators could enable Hangouts under Apps > Talk/Hangouts > Advanced Settings and continue handling applicable eDiscovery and legal-hold needs.
+This gave administrators a basis for assessing the compliance trade-off and following the specified activation path.
 
 ## Evidence and limitations
 
-This was a transitional feature described at the time and applied to Google Apps for Business and Education; the blog did not state when full compatibility would be completed.
+The announcement describes a temporary state before full Vault compatibility, not complete support or current behavior. Retention-purge was unavailable, and the Government edition was not listed.
 
 [Source](https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html)

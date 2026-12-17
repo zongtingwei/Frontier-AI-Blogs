@@ -1,27 +1,27 @@
 ---
 article_id: f6ab5d74e336a308925c
-source_content_hash: ad457b720d77233f4acd01d5c91ae84c3050a422372a1920b573cec808f9373d
-generated_at: '2026-11-16T13:05:16+00:00'
+source_content_hash: ff62d274c4f7e758ec7aac2ed4964f53db0cc1b2181431e992bcd2f3153368c4
+generated_at: '2026-12-17T05:37:32+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: ad457b720d77233f4acd
+generator: k3.1-pro-highspeed
+batch_id: ff62d274c4f7e758ec7a
 source_anchor: Gemini Spark 將在未來的幾週內，陸續開放給台灣的 Google AI Pro 訂閱用戶
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:16+00:00'
-  source_content_hash: ad457b720d77233f4acd01d5c91ae84c3050a422372a1920b573cec808f9373d
+  checked_at: '2026-12-17T05:37:32+00:00'
+  source_content_hash: ff62d274c4f7e758ec7aac2ed4964f53db0cc1b2181431e992bcd2f3153368c4
   reading_scope: full_text
 ---
 
-# Gemini Spark：全天候个人AI代理
+# Gemini Spark：面向台湾订阅用户的后台个人 AI 代理
 
-Google介绍Gemini Spark，这是一种在后台持续运行的个人AI代理，计划向台湾Google AI Pro订阅用户逐步开放，并与Gmail、Google文件和试算表整合。文章列举了自动整理学校邮件、记录旅行预订、规划周末活动、查找球场、整理婚礼宾客饮食限制、检查订阅涨价和草拟客户回复等提示词示例；文中称其由Gemini 3.6 Flash驱动。
+博客介绍，Gemini Spark 当时计划数周内陆续向台湾 Google AI Pro 订阅用户开放，Ultra 与 Pro 用户均可用繁体中文或英文体验；由 Gemini 3.6 Flash 驱动，可在云端后台运行，即使用户合上笔电或锁定手机也继续处理任务。它原生连接 Gmail、Google 文件和试算表等 Workspace 工具，可按提示词定时整理邮件、更新行程、查询场地、汇总婚礼饮食限制、检查订阅涨价，以及生成待审核的客户报价草稿和写作风格技能。
 
-**阅读价值：**可用于参考个人代理如何围绕邮件、文档、表格和日历执行定期信息整理与草稿生成任务，并设计相应提示词。
+**阅读价值：**原文给出旅行、周末活动、匹克球场地、婚礼、订阅管理、客户询价和邮件代笔七类提示词，可直接作为拆解触发条件、数据源、执行频率与审核步骤的参考。
 
-**证据与限制：**这是产品介绍和示例提示词，开放范围、实际执行效果、权限控制及错误率未在文中验证；示例中的自动操作不等于已普遍可用。
+**证据与限制：**内容是产品公告与示例提示词，未提供任务成功率、错误或隐私表现的独立验证；数周内开放是当时计划，且自动生成的报价、取消订阅信等仍需用户审核。
 
 [原文](https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai)

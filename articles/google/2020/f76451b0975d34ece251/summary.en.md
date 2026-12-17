@@ -1,30 +1,29 @@
 ---
 article_id: f76451b0975d34ece251
 source_content_hash: d4c2f2706335e022c5d919e1162dce97daecd57f1bd25dea8aa94b5f6ecc0558
-source_summary_hash: c83f507f7e87461050c4caacf7cba0d912b52ded1581fd2404d3130bdeb29fb8
-generated_at: '2026-11-16T12:41:14+00:00'
+source_summary_hash: 835a400570cf5b1d5665c0047996216160bcb52d731f445fb884fd6b548b515c
+generated_at: '2026-12-17T05:37:14+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: The latest Google Voice update for iOS (version 20.36) will adopt the
-  dark or light theme
+model: k3.1-pro-highspeed
+source_anchor: Google Voice will now support dark theme on iOS
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:41:14+00:00'
-  input_hash: 1559f8430803454ac7bc8ab738128db92a63a84aeca0e0de26652e9fd5bba211
+  checked_at: '2026-12-17T05:37:14+00:00'
+  input_hash: 39021289544097ba8b45b04d50320f3636e238428b361616afd146cbb02d6e90
 ---
 
-# Dark Theme Now Available for Google Voice on iOS
+# Google Voice for iOS Gains Dark Theme Support
 
-The blog announced dark theme support for Google Voice on iOS, following its earlier availability on Android. The iOS update (version 20.36) adopts the dark or light theme as set in iOS Settings, with a gradual rollout through the App Store of up to 15 days starting August 31, 2020.
+The blog announced that Google Voice was adding dark theme support on iOS, following its earlier availability on Android. Google Voice for iOS version 20.36 would follow the dark or light theme selected in iOS Settings, with no admin control. Both Rapid and Scheduled Release domains would receive a gradual App Store rollout starting August 31, 2020, with feature visibility taking up to 15 days.
 
 ## Practical use
 
-Confirms how dark theme is enabled (via system settings) and the required iOS version, useful for planning updates and deployments.
+This provides a record of the iOS version requirement, theme behavior, rollout schedule, and eligible account types.
 
 ## Evidence and limitations
 
-Applies only to G Suite customers with Google Voice licenses and personal-account Voice users; the theme follows system settings with no separate in-app toggle.
+This is a historical product announcement and does not establish that the version or related links remain available today. It applied to G Suite customers with Google Voice licenses and Voice users with personal accounts.
 
 [Source](https://workspaceupdates.googleblog.com/2020/08/dark-theme-now-available-for-google.html)

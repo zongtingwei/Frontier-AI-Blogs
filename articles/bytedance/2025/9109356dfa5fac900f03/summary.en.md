@@ -1,30 +1,30 @@
 ---
 article_id: 9109356dfa5fac900f03
-source_content_hash: be90ec859ead25970ff8075b1c8dc5ec0c9298c3f4a76f03219010571c01248d
-source_summary_hash: 07f18d48780e99dde78244ffc8074e4c4b5cdd1ff6ffea33b873a74025dc760c
-generated_at: '2026-11-16T12:49:03+00:00'
+source_content_hash: e63c62a8858be5a5c274b7013c12c6f092649738c8ea11815d451c8afa4b6cff
+source_summary_hash: ebee9a3c7f778365b3acb036e26e34b682cdd844d326a1afb329070f2b8f292c
+generated_at: '2026-12-17T05:37:31+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Seedream 3.0 can generate 1K-resolution images end-to-end in just 3
-  seconds
+model: k3.1-pro-highspeed
+source_anchor: This approach expanded the effective dataset by more than 20% while
+  maintaining stable model training
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:49:03+00:00'
-  input_hash: 6667f9cc7efa7ae4ffbc7b640db4efe5d363a6ad0ac9f79d3c1409c09da94f69
+  checked_at: '2026-12-17T05:37:31+00:00'
+  input_hash: 931f53e0f28fff8531403004d892261bbf7dc591d6109004f95dcd531f906cbe
 ---
 
-# Seedream 3.0 Text-to-Image Model Technical Report Released
+# Seedream 3.0 Text-to-Image Technical Report: Data, Training, and Inference Acceleration
 
-ByteDance's Seed team released the technical report for Seedream 3.0 in April 2025, a high-resolution bilingual (Chinese-English) text-to-image foundation model. Key techniques include a defect-aware data strategy (expanding effective data by over 20%), Cross-Modality RoPE, multi-resolution hybrid training enabling native 2K output, a VLM-based reward model scaled from 0.8B to over 20B parameters, and sampling-step distillation that brings 1K image generation to around 3 seconds end-to-end. On the Artificial Analysis leaderboard it at one point held the top position.
+The technical report introduces the bilingual Chinese-English text-to-image model Seedream 3.0: defect-aware data retention with latent-space masking expanded the effective dataset by more than 20%, while visuo-semantic joint sampling improved its distribution. Cross-modality RoPE, multi-resolution hybrid training, flow matching, and REPA support native 2K output. Post-training uses multi-granularity aesthetic descriptions and a VLM reward model exceeding 20B parameters, while inference combines consistent noise prediction, important-timestep sampling, and quantization; the team reports roughly three-second end-to-end 1K image generation and a temporary top position on Artificial Analysis.
 
 ## Practical use
 
-Useful reference for building industrial-scale text-to-image systems, covering data strategy, text rendering, native high-resolution generation, and inference acceleration.
+The report offers an end-to-end engineering reference for data cleaning, high-resolution training, text rendering, RLHF reward modeling, and sampling distillation in text-to-image systems.
 
 ## Evidence and limitations
 
-Evaluations such as Elo scores and the Artificial Analysis ranking (as of April 15, 2025) are subjective or third-party indicators from the official report at the time, not independently reproduced verification.
+Claims about performance, acceleration, and lossless speedup are team-reported. The leaderboard image was current as of the afternoon of April 15, subjective and objective evaluations do not establish superiority in every scenario, and the main text does not specify the full hardware setup behind the three-second result.
 
 [Source](https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released)

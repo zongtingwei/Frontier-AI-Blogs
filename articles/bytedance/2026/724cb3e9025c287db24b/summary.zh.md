@@ -1,28 +1,28 @@
 ---
 article_id: 724cb3e9025c287db24b
-source_content_hash: fe49d073b0b08dad4e3327965f388dc56ddc1c51f1c18b93428567136009324d
-generated_at: '2026-11-16T07:27:28+00:00'
+source_content_hash: fe7eb28b3513546677a5a37b91ea927dad73cd38e20faf24f8884df38b2e8dd2
+generated_at: '2026-12-16T12:54:32+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: fe49d073b0b08dad4e33
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: fe7eb28b3513546677a5
 source_anchor: Built with a unified multimodal audio-video joint generation architecture,
   Seedance 2.0 supports four input modalities
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:27:28+00:00'
-  source_content_hash: fe49d073b0b08dad4e3327965f388dc56ddc1c51f1c18b93428567136009324d
+  checked_at: '2026-12-16T12:54:32+00:00'
+  source_content_hash: fe7eb28b3513546677a5a37b91ea927dad73cd38e20faf24f8884df38b2e8dd2
   reading_scope: full_text
 ---
 
-# Seedance 2.0 视频生成模型官方发布：多模态音视频联合生成
+# Seedance 2.0 发布统一多模态音视频生成
 
-字节跳动 Seed 团队于博客介绍的 2026-02-12 发布 Seedance 2.0，采用统一多模态音视频联合生成架构，支持文本、图像、音频、视频混合输入，可同时输入最多 9 张图、3 段视频和 3 段音频。博客介绍其可生成 15 秒多镜头双声道音视频，支持多主体交互、复杂动作、视频编辑与续写、参考分镜生成等能力，并称在自建评测中于运动稳定性、指令跟随、多模态参考生成等方面处于行业前列。
+博客介绍 Seedance 2.0 采用统一音视频联合生成架构，支持文本、图像、音频和视频混合输入，最多同时参考9张图片、3段视频和3段音频。它可生成15秒多镜头双声道音视频，并支持按提示续拍、定向编辑、镜头规划和多轨声音；官方自建专家评测称其在复杂运动、参考生成、一致性和音画协同方面处于行业前列。
 
-**阅读价值：**了解该视频生成模型当时宣称的输入模态上限、时长与音频能力，以及官方对复杂运动、编辑、一致性的评测维度和已知不足，可用于评估适用场景。
+**阅读价值：**创作者可把分镜、人物、场景、道具、运镜和声音素材组合为参考，用于广告、讲解视频及复杂动作场景，并用编辑和续写功能减少重做。真人肖像作为主体参考时，文中要求身份验证或事先取得合法授权。
 
-**证据与限制：**生成质量与 SOTA 表述为官方自述及自建专家评测结果，含未量化指标；博客承认在细节稳定性、超写实、音频失真、多主体一致性、文字渲染等方面仍需改进。人物参考需身份验证或授权。
+**证据与限制：**评测数据集和标准由团队与专家建立，正文未提供可独立核验的完整分数。官方承认细节稳定性、超真实感、动态活力、多主体一致性、文字渲染和复杂编辑仍待优化，音频也偶发失真；演示不构成专业制作效果的保证。
 
 [原文](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch)

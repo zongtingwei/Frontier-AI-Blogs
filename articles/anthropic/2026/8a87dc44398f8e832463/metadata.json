@@ -51,10 +51,17 @@
   "last_error": null,
   "etag": "W/\"076bfb7173eeabbf4cec1147d4bafd36\"",
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way",
+    "productivity": "So just by using today's defaults, the model took over most of the steering and auto mode took over most of the approving."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/anthropic/2026/8a87dc44398f8e832463"
+  "path": "articles/anthropic/2026/8a87dc44398f8e832463",
+  "classification_input_hash": "8540372bfec61848595b38314d99d0dc474e445f0e1b0a14e7ee93a8aa7edbac"
 }

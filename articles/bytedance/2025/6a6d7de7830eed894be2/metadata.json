@@ -34,9 +34,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seedream 4.0 features a carefully designed DiT architecture and a high-compression-ratio variational autoencoder (VAE)."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:15+00:00",
   "content_updated_at": "2026-12-16T10:17:47+00:00",
   "path": "articles/bytedance/2025/6a6d7de7830eed894be2",
@@ -44,5 +48,6 @@
     "https://seed.bytedance.com/zh/blog/不止会-画-更会-想-seedream-4-0-图像创作模型正式发布"
   ],
   "source_identity": "seed:1764227642774",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "31435233dedbd8a7834541afca68cc35973fb69325cc867a63155de3eae40232"
 }

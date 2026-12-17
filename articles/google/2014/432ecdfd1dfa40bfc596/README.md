@@ -1,17 +1,17 @@
-# Google Apps 政府版日历自动添加视频通话链接
+# 政府版 Google Apps 日历新事件自动添加视频通话链接
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2014.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2014-09-26
 
-Google Calendar 将为所有 Google Apps for Government 域的新日历活动自动添加视频通话链接。管理员仍可按组织单位关闭此功能；该功能此前已面向其他 Apps 客户推出。
+博客介绍，当时 Google Calendar 会为所有 Google Apps for Government 域的新日历事件自动添加视频通话链接。这是继同年8月向其他 Apps 客户推出后的扩展；管理员仍可针对特定组织单位停用该功能。
 
 ### 用途
 
-便于政府机构用户直接从日历活动进入视频会议，减少手动创建和粘贴会议链接的步骤。
+政府版域管理员可据此了解新事件的默认行为，并按组织单位控制是否自动加入视频通话链接。
 
 ### 证据与限制
 
-这是2014年的发布说明，仅描述当时的功能上线和发布节奏；是否适用于当前产品需另行核实。
+适用于当时政府版域的新事件，不能推定会修改既有事件；Rapid release 先行，Scheduled release 计划两周后推出。
 
 [原文](https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html)

@@ -1,30 +1,30 @@
 ---
 article_id: de314620723ceeb1cafe
 source_content_hash: 0e28972ee6f8da9b9640366afafd49b61d7620aaecbc167ba9aa585b5418f8b1
-source_summary_hash: 8b438d6b60882fb9f843c878a89f0664a3c898500989f9029327461fb3ba491d
-generated_at: '2026-11-16T12:53:57+00:00'
+source_summary_hash: f80fe25e53408936baf981f2d011e548612a8d5a8d78ea787732b5e590ccbcc1
+generated_at: '2026-12-17T05:36:39+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Previously when uploading files to Google Drive, they would be sent
-  to a folder called Uploads, instead of a destination folder
+model: k3.1-pro-highspeed
+source_anchor: when uploading files, you’ll see them appear within the destination
+  folder to which you uploaded the file
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:53:57+00:00'
-  input_hash: 05547e70ca34399fd9ee03ebe837af9303dd3991aa7ba0e24b1594ad4ccf86f2
+  checked_at: '2026-12-17T05:36:39+00:00'
+  input_hash: 3814df6cc938c9c74241ca6b366bffda64a1b956749528ae4816e22c2e90fb64
 ---
 
-# Drive for Android Uploads Directly to the Destination Folder
+# Google Drive for Android Adds Inline Uploads to Destination Folders
 
-The blog announces Inline Uploads in a new version of the Google Drive Android app. Uploaded files now appear directly in the selected destination folder with a clear progress indicator; previously they were sent to a folder named Uploads.
+The blog introduced Inline Uploads in a new Google Drive for Android version coming to Google Play. Previously, uploaded files went to a folder called Uploads rather than the destination folder. After the update, files appeared directly in the destination folder selected for upload, accompanied by a clear upload-progress indicator. The gradual rollout could take longer than three days for feature visibility.
 
 ## Practical use
 
-Useful for preserving folder organization during mobile uploads and avoiding a later file-moving step.
+It distinguishes the old and new upload destinations and progress feedback, helping Android users of that period understand where uploaded files should appear.
 
 ## Evidence and limitations
 
-The post only describes availability through the updated Android app and a gradual rollout; it gives no further platform or compatibility details.
+It describes only Inline Uploads and does not specify supported file types, failure handling, or background-upload behavior. The new version was rolling out gradually rather than becoming visible to everyone immediately.
 
 [Source](https://workspaceupdates.googleblog.com/2016/04/upload-directly-to-folder-with-inline.html)

@@ -1,17 +1,17 @@
-# 可用现有 Claude 账户接受 Artifact 邀请
+# 现有 Claude 账户可接受其他邮箱的 artifact 邀请
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-10
 
-博客介绍，若 Artifact 邀请发往未用于 Claude 的邮箱，用户登录现有 Claude 账户后打开邀请即可接受，不再需要用受邀地址另建账户。
+博客介绍，受邀邮箱并非 Claude 账户所用邮箱时，用户当时可登录现有账户并打开邀请接受 artifact 协作，无需再为该地址另建账户。该功能最初适用于所有者为 Pro、Max 或 Ultra 方案的邀请；12月16日更新后扩展到 Team 和 Enterprise，公司域名限制及管理员的外部邀请控制仍有效。
 
 ### 用途
 
-减少因邀请邮箱与常用账户不一致而产生的注册和切换成本。
+收到非注册邮箱邀请的用户可沿用现有账户，团队管理员也能据此判断不同所有者方案下的邀请适用范围。
 
 ### 证据与限制
 
-仅适用于所有者为 Pro、Max 或 Ultra 套餐的 Artifact 邀请；公司域名限制仍然有效。
+仅说明 artifact 邀请的接受规则，不代表取消组织边界；公司域名限制仍适用，Team 和 Enterprise 成员能否邀请组织外人员仍由管理员决定。
 
 [原文](https://claude.com/changelog/accept-artifact-invites-existing-account)

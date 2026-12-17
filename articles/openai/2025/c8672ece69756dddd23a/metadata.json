@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "bfac7469d1d9f10f26fdfec183d241adffd5a9ced695694f78ff1e173ced9a90",
   "word_count": 294,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.1 Thinking adapts thinking time more precisely to each question. GPT‑5.1 Auto will continue to route each query to the model best suited for it"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
   "last_checked_at": "2026-12-17T03:25:41+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2025-11-12",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "7fd0af5196e005ac22b98036b0bb6308b4014606aa28d6f70205f77834c829f3"
 }

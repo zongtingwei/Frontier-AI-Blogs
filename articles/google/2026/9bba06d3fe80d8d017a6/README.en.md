@@ -1,17 +1,17 @@
-# Immersive explorations now available in the Gemini app
+# Immersive interactive explorations in the Gemini app
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-28
 
-Google announced a new immersive explorations library in the Gemini app, letting users explore topics layer-by-layer by clicking interactive nodes — examples include Silk Road trade routes, the inside of a jet engine, and the physics of lightning, from planetary scale down to molecules and atoms. The feature is accessible via 'Try immersive explorations' in the Gemini student hub, works on web and mobile, and will later be reachable directly in chat, with audio narration planned. It supports English, Indonesian, Hindi, Brazilian Portuguese, French, and Simplified Chinese; other-language users currently see an English interface.
+The blog introduced a library of immersive explorations in the Gemini app, using interactive nodes and guided explanations to examine topics such as the Silk Road, jet engines, and lightning layer by layer, from planetary scales down to molecules and atoms. At the time, the library was accessible through the student hub or a dedicated web page on web and mobile. Direct access within Gemini chats and audio narration for each layer were still planned for later.
 
 ## Practical use
 
-Helps teachers and students understand where to find the feature, its language support, and which accounts can use it (Education versions and personal accounts), making it easier to decide whether to adopt this layered visual learning tool in teaching.
+The feature provided a visual, layered way to inspect complex subjects and progressively move from broad context to detailed components, supporting self-directed exploration and guided teaching.
 
 ## Evidence and limitations
 
-This is an official Google Workspace announcement describing availability at launch, with no independent evaluation data; audio narration and in-chat access were not yet live, and language support may change.
+The initial languages were English, Indonesian, Hindi, Brazilian Portuguese, French, and simplified Chinese; all other language users received an English-only experience. Student hub access was limited to Education Fundamentals, Standard, and Plus, while the dedicated page covered Workspace, Workspace Individual, and personal accounts. There were no admin or end-user settings.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html)

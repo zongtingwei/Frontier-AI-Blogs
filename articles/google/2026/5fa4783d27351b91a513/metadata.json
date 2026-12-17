@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "multi-stage workflows that required time delays—such as sending a follow-up email a few days after a customer meeting, spacing out onboarding reminders"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-12-16T10:17:15+00:00",
   "path": "articles/google/2026/5fa4783d27351b91a513",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7096968399055933858",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "7f1e068b9a2a964594e226196781ca6a3903d9e0cf6533d5f0fece55cede7082"
 }

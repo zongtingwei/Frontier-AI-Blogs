@@ -1,17 +1,17 @@
-# ByteDance Launches the Seed Edge Long-Term AI Research Program
+# Five Long-Term Research Directions in the Seed Edge Program
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-01-23
 
-The Doubao (Seed) team announced Seed Edge, a research program for long-term, uncertain, and high-risk AI research, offering dedicated computing resources for selected topics and long-term evaluation. The post lists five initial directions: reasoning abilities, perception abilities, next-generation model design integrating software and hardware, next-generation learning paradigms, and a new scaling direction beyond pretraining and test-time scaling. This is a research-program and recruitment announcement, with no specific models, experimental results, or breakthroughs reported.
+The blog introduces the Doubao team's Seed Edge program, which encourages long-term, uncertain, and ambitious AI research and cross-direction collaboration, adopts long-term evaluation, and provides dedicated computing resources for selected projects. Its preliminary directions cover reasoning and perception boundaries, software-hardware co-designed models, next-generation learning paradigms, and the next scaling direction after pretraining and test-time scaling.
 
 ## Practical use
 
-Useful for understanding the Seed Edge research scope, resource support, and recruitment routes, and as a reference when considering long-term foundation-model research topics.
+It clarifies how the team categorized long-term general-intelligence research at the time and how interpretability, world modeling, hardware co-design, and new scaling approaches fit into that agenda.
 
 ## Evidence and limitations
 
-The post is a January 2025 recruitment announcement that lists directions and program principles but provides no results, evaluation data, implementation details, or guarantee of success; some wording contains editorial errors.
+This is a research-program and recruitment announcement. It states goals and preliminary directions but provides no project results, technical validation, detailed timetable, or computing-resource scale, and should not be read as evidence of realized capabilities.
 
 [Source](https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program)

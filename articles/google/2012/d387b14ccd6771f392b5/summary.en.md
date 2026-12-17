@@ -1,29 +1,29 @@
 ---
 article_id: d387b14ccd6771f392b5
 source_content_hash: 149f84f8afd6a3573e2dcddbe08354c1c1a176336431081716473f20cbd84bbc
-source_summary_hash: 862ba2fdd8bab23feb732baba38493bcc3dc59d5d0d16b15a0ca60f68354aee2
-generated_at: '2026-11-16T12:45:41+00:00'
+source_summary_hash: adb74d7bf5e7592506671c2321d04e3d4ec37f0da678112fe9cb5a974a9e2434
+generated_at: '2026-12-17T05:36:22+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: New interface when uploading images and attachments
+model: k3.1-pro-highspeed
+source_anchor: The following features are intended for release to these domains on
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:41+00:00'
-  input_hash: 16d63903ee7a9235568ce19abf47df6646154bce2800f5834b6fff2b2b0182ed
+  checked_at: '2026-12-17T05:36:22+00:00'
+  input_hash: d48e5a99eb391359ab4aa48ab91acf170c9ba26df481ebc117afc93a154f7fb2
 ---
 
-# Scheduled Release track features update 2/15/12
+# Scheduled Release Features Update for February 15, 2012
 
-The blog stated there were no new features currently available to Scheduled Release domains and previewed a new Sites interface for uploading images and attachments, planned for February 21.
+The announcement stated that no new features were then available to domains on the Scheduled Release track. A new Sites interface for uploading images and attachments was intended for release on February 21, covering Google Apps and its Business, Government, and Education editions; Scheduled Release domains were those with that option enabled in the administrator control panel.
 
 ## Practical use
 
-Administrators can learn the near-term Scheduled Release schedule and prepare for the changed Sites upload interface for images and attachments.
+It helps verify the planned timing, content, and edition coverage of this Google Sites release.
 
 ## Evidence and limitations
 
-Applies only to domains with the Scheduled Release option enabled in the admin control panel, covering Google Apps, Business, Government and Education editions; content reflects the 2012 release plan.
+February 21 was only the intended release date; the post did not confirm subsequent deployment, describe the interface in detail, or establish its current status.
 
 [Source](https://workspaceupdates.googleblog.com/2012/02/scheduled-release-track-features-update_15.html)

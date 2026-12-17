@@ -1,17 +1,17 @@
-# Simpler Mobile Web Experience for Google Drive
+# Google Drive Simplified Its Mobile Web Experience
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2014.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2014-09-25
 
-Google simplified the mobile web version of Google Drive so people could access files more quickly. The new version supports viewing, downloading, and printing files, while document creation and editing direct users to download the new Drive and Docs editor apps.
+The blog announces a simplified interface for the mobile web version of Google Drive, intended to provide quicker file access. Users could view, download, and print files, while document creation and editing directed them to the new Drive and Docs editor apps. The version was rolling out gradually over several days through drive.google.com in mobile browsers.
 
 ## Practical use
 
-It supports quick file handling in a mobile browser and directs editing tasks to the mobile applications.
+It clarifies the historical division between mobile web access for viewing, downloading, and printing and dedicated apps for creating and editing content.
 
 ## Evidence and limitations
 
-The post describes a gradual rollout and supported actions but provides no performance measurements; the feature description reflects the product state in 2014.
+This concerns only the gradually released mobile web version at that time, not the desktop site or current service. Creation and editing were not retained in that mobile web experience.
 
 [Source](https://workspaceupdates.googleblog.com/2014/09/simpler-faster-experience-for-mobile.html)

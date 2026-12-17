@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The Doubao Realtime Voice Model is an integrated voice understanding and generation model that realizes end-to-end speech dialogues."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:22+00:00",
   "content_updated_at": "2026-12-16T10:17:56+00:00",
   "path": "articles/bytedance/2025/898fff17fd86521c01e5",
   "aliases": [],
   "source_identity": "seed:1763522893058",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "334bb652b572e919c552e2f9a37afc8d3ba6dc9985f5f0d7bebb63f862979d7e"
 }

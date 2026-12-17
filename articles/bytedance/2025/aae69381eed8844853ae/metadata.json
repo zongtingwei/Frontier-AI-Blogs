@@ -84,10 +84,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "FlexPrefill, a Flexible sparse Pre-filling mechanism that dynamically adjusts sparse attention patterns and computational budget"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:41+00:00",
   "content_updated_at": "2026-12-17T03:27:27+00:00",
-  "path": "articles/bytedance/2025/aae69381eed8844853ae"
+  "path": "articles/bytedance/2025/aae69381eed8844853ae",
+  "classification_input_hash": "647c86f4c168d4b80e1c05af9145c5982cd8cf6be88d5d7340ef396cc62a7437"
 }

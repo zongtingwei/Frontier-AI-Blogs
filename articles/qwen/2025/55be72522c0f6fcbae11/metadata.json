@@ -34,13 +34,20 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "multi-agent collaborative mechanism, with joint optimization in areas such as user need analysis, overall strategy planning, search verification strategies, parallel tool calls",
+    "productivity": "It is no longer just a simple information retrieval tool, but your dedicated research assistant"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-11-16T08:39:13+00:00",
   "path": "articles/qwen/2025/55be72522c0f6fcbae11",
   "aliases": [],
   "source_identity": "qwen:qwen-deepresearch",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "242fbb0e5d6544e848923cd3161502fcba5315b0a8263b30c4e8c9aacfc7c4a4"
 }

@@ -1,17 +1,17 @@
-# New Gemini Agent and Agentic Capabilities in Gemini Live
+# New Gemini agent: Continuous conversations, proactive alerts, and cross-app task handling
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-14
 
-Google's post introduced the new Gemini Agent at no cost, initially rolling out in the United States, Canada, Australia, and South Korea. It kept tasks in one continuous conversation, used sources such as inboxes and calendars for morning briefings and selective proactive alerts, and, with permission, handled work across apps and the web, including sign-ins, purchases, and business calls. Users could inspect progress, take over the screen, and approve important actions, while background web work ran in hardware-isolated virtual machines. Gemini Live, powered by Gemini 4 Live, added global voice, camera, and screen-sharing task handoffs that continued in the background.
+The blog announced that the new Gemini agent was initially rolling out free to eligible users in the United States, Canada, Australia, and South Korea. Its Agent tab combined questions, plans, and background tasks in one continuous conversation, with inbox and schedule briefings, proactive alerts, and live status visuals. It could work across apps such as Gmail and Calendar on drafts, scheduling, shopping, and business calls; important actions required approval, and background web work ran in hardware-isolated virtual machines. Gemini Live also gained Gemini 4 Live-powered visual conversation and tasks that continued after a call, rolling out free on mobile in more than 70 languages and dialects.
 
 ## Practical use
 
-Useful for reviewing the product design for continuous agents, proactive alerts, cross-app execution, and human confirmation, as well as the Agent and mobile Live entry points and rollout scope.
+This is useful for examining product patterns for conversational agents, cross-app automation, and voice interaction, and for assessing workflows through progress tracking, manual takeover, action confirmation, and privacy controls.
 
 ## Evidence and limitations
 
-This was an official feature announcement, not an independent effectiveness evaluation. Agent initially rolled out gradually to eligible users in four countries; free Live coverage spanned more than 70 languages and dialects where available. Android message integration was an upcoming beta, while UCP checkout and expansion to more countries were future plans.
+This was a product announcement without task-success rates or independent evaluations. Availability at the time depended on region, eligibility, device permissions, and beta status, while some checkout, messaging, and geographic expansions remained planned.
 
 [Source](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent)

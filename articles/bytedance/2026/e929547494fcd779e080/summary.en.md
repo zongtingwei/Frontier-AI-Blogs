@@ -1,30 +1,29 @@
 ---
 article_id: e929547494fcd779e080
-source_content_hash: e20c5fbd815e6f4036a17071d3a84419626922456e802f281ea5abbfeebb56b5
-source_summary_hash: d6b665dbbc85d355f9e4e363671d6121b39ee7a851c2c2b8b2a83780a72895e9
-generated_at: '2026-11-16T13:05:11+00:00'
+source_content_hash: b845574ebdcff4d5ea24697bdbbf9d06b0598c133a4c412878a113b10d18c8a7
+source_summary_hash: 02aee0562120753d3a0636ce191b622d3be351eab157a792676108f5166bdca6
+generated_at: '2026-12-17T05:37:32+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Seed recently established an Alignment & Preparedness team to further
-  strengthen its models’ safety
+model: k3.1-pro-highspeed
+source_anchor: We plan to initially recruit 10 researchers worldwide
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:11+00:00'
-  input_hash: 881776d06ed6e149b94a53dbb02b1bc37e5e685a2bd8acdb2ba96f3185873916
+  checked_at: '2026-12-17T05:37:32+00:00'
+  input_hash: 77eb4ee433cb41c2b0031c8b4483d18d0cf20d1ab1d9adadbc5c28aa5c5261a4
 ---
 
-# Seed Seeks Global Talent for Its Alignment & Preparedness Team
+# Seed establishes an Alignment & Preparedness team and recruits globally
 
-On October 14, 2026, ByteDance Seed described a newly established Alignment & Preparedness team and said it initially planned to recruit 10 researchers worldwide to advance frontier-model safety and alignment. The work includes model specifications and safety policies, evaluation systems, safety training, automated red teaming, monitorability, guardrails, and collaboration with universities and independent partners. Listed locations are Beijing, Shanghai, and San Jose.
+The blog announced that Seed had established an Alignment & Preparedness team and planned to recruit an initial 10 researchers worldwide for positions in Beijing, Shanghai, and San Jose, with compute for frontier-model research. Its work would cover safety specifications and evaluations, alignment training from pre-training through RL, attacker-defender self-play, automated red teaming, monitorability and interpretability, and attribution and safeguards for unknown risks. The team also planned to advance independent third-party evaluations, collaborate with universities and research institutions, and learn from issues encountered in real-world use.
 
 ## Practical use
 
-Useful for understanding Seed’s stated frontier-AI safety hiring priorities, research areas, resources, and locations at that time, including potential role fit.
+Researchers with experience in model safety, alignment, evaluation, red teaming, reinforcement learning, agents, or systems security can use the listed research areas, locations, and candidate criteria to assess fit.
 
 ## Evidence and limitations
 
-This is recruitment information and team planning, not completed research or a hiring guarantee. It does not provide progress beyond the stated plan, compensation, detailed job-specific requirements, or safety-performance results.
+This was a team-building and recruitment announcement, not a safety-results report. Compute support, partnerships, and risk safeguards were commitments or planned work, with no verified model-safety improvements presented.
 
 [Source](https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents)

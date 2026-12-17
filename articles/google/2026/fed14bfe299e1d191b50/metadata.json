@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Turn your vocabulary notes into a language lesson, a dense report into a crisp explainer, or your class notes into a rich documentary."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/google/2026/fed14bfe299e1d191b50"
+  "path": "articles/google/2026/fed14bfe299e1d191b50",
+  "classification_input_hash": "134287e6393e3eb7e56b03b4bb10782373d4fd347c54ec61e9b7f82ef1c9a0ca"
 }

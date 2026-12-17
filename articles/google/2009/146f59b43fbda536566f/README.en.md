@@ -1,17 +1,17 @@
-# Google Apps Directory Sync: syncing users and groups from LDAP
+# Google Apps Directory Sync Provisions Users and Groups from LDAP
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2009.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2009-04-30
 
-The blog introduces Google Apps Directory Sync, which automatically provisions users and groups in Google Apps based on user data in an LDAP system such as Microsoft Active Directory or Lotus Domino, matching your existing organizational schema. At the time it applied to Premier, Education and Partner Editions and was available in US English only.
+The blog stated that Google Apps Directory Sync could automatically provision users and groups in Google Apps from user data in an LDAP system, matching the existing organizational schema. Microsoft Active Directory and Lotus Domino were given as examples. The feature covered Premier, Education, and Partner Editions, supported US English, and included links to download and installation guidance.
 
 ## Practical use
 
-Helps admins understand how to sync Google Apps users and groups from an LDAP directory automatically; the post points to download and installation instructions and how to upgrade to Premier Edition.
+Directory administrators could use it as a reference for mapping an existing LDAP organizational structure to Google Apps user and group provisioning.
 
 ## Evidence and limitations
 
-A 2009 historical product announcement; edition and language availability at the time does not reflect the present. The post lacks technical detail, referring readers to linked official documentation.
+The post describes LDAP-based provisioning only. It does not establish bidirectional synchronization, password synchronization, or support for other directories, and its editions and language scope are historical.
 
 [Source](https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html)

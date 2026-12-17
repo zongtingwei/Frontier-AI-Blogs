@@ -1,17 +1,17 @@
-# SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction
+# SeedRealtime Native Audio-Visual Full-Duplex Interaction Model
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-05
 
-ByteDance Seed released SeedRealtime on 2026-08-05, a natively audio-visual full-duplex LLM that unifies audio, video, and text in one architecture. It supports joint audio-visual understanding (resolving homophone ambiguity via vision and temporal references), proactive interaction (continuously sensing scene changes to offer reminders and interleave tool calls), and natural conversational pacing (deciding when to interject without external VAD, with noise robustness). The company reports end-to-end human evaluations showing that, versus cascaded models, SeedRealtime halves audio-visual conversational pacing issues and significantly improves the likelihood of completing a conversation in a single session.
+The blog launched SeedRealtime, using a unified end-to-end architecture to fuse audio, video, and text so perception, understanding, decision-making, and expression run in parallel over continuous audio-visual streams. Official demonstrations covered multi-person identity and voice matching, context-aware menu translation, proactive reminders when exhibits appeared, espresso-making corrections, and turn-taking amid noise with tool calls. End-to-end human evaluation reportedly found half as many audio-visual conversational pacing problems as cascaded models and a significantly higher likelihood of completing a conversation smoothly and fully.
 
 ## Practical use
 
-Offers a view into technical approaches for audio-visual full-duplex interaction with real-scenario examples—recognizing faces and voices at a group dinner, proactive reminders based on visual targets in a museum, and filtering irrelevant chatter while keeping key information in a noisy airport—useful for designing real-time multimodal assistants or evaluating interaction pacing and noise-robustness strategies in full-duplex dialogue systems.
+This explains a full-duplex design that does not delegate turn-taking to an external VAD and shows how joint visual disambiguation, continuous scene monitoring, and proactive responses could support tours, learning, and real-time assistance.
 
 ## Evidence and limitations
 
-Performance figures come from vendor-reported end-to-end human evaluations with no third-party benchmarks or comparison details. Capabilities are shown through seven example scenarios without failure rates or scope under extreme noise or overlapping multi-speaker speech, and future directions (lower latency, tool execution) are plans, not implemented features.
+The reported halving and other evaluation claims are official human-evaluation results without sample sizes, baseline details, or statistical intervals. The seven scenarios are official demonstrations and do not establish general reliability in complex multi-person settings; full rollout reflects the announcement date.
 
 [Source](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction)

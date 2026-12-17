@@ -1,28 +1,28 @@
 ---
 article_id: 0f108be293ea591bf0d9
-source_content_hash: 92d3cef50317f9003a5792fb4fc450651db6c7faf1450ba1ae09d4e03501adfc
-generated_at: '2026-11-16T08:43:53+00:00'
+source_content_hash: 43dbc1b9a9ef2043134d80a876e1b40acb97f5455fa6da5fa3017b9464858d72
+generated_at: '2026-12-16T12:54:08+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 92d3cef50317f9003a57
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 43dbc1b9a9ef2043134d
 source_anchor: capable of end-to-end generation of high-fidelity, simulation-ready
   3D models from single images
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:43:53+00:00'
-  source_content_hash: 92d3cef50317f9003a5792fb4fc450651db6c7faf1450ba1ae09d4e03501adfc
+  checked_at: '2026-12-16T12:54:08+00:00'
+  source_content_hash: 43dbc1b9a9ef2043134d80a876e1b40acb97f5455fa6da5fa3017b9464858d72
   reading_scope: full_text
 ---
 
-# 字节Seed发布Seed3D 1.0：单图生成高保真3D模型与纹理
+# Seed3D 1.0：单图生成可用于仿真的高保真3D资产
 
-字节跳动Seed团队介绍Seed3D 1.0，一个基于Diffusion Transformer架构的3D生成模型，可从单张图像端到端生成含精细几何、真实纹理和PBR材质的3D模型。模型采用VAE编码器加DiT生成几何，用MMDiT多视图模型保持纹理一致性，并用估计范式从多视图图像分解PBR材质。评测称其1.5B参数的几何生成超过3B参数的Hunyuan3D-2.1，纹理与材质生成优于已有开源与闭源模型；14名评估者对43张输入图的多维人工评估中各维度评分最高。模型可导入Isaac Sim进行物理仿真和机器人操作实验，并可通过VLM构建场景布局，从单物体扩展到完整3D场景。
+Seed3D 1.0 以 DiT 为基础，经三阶段数据处理，用 VAE 与 DiT 生成闭合流形几何、MMDiT 生成多视图一致纹理，并从多视图图像估计反照率、金属度和粗糙度等 PBR 材质。官方比较中，1.5B参数模型被报告优于3B参数的 Hunyuan3D-2.1；14名评估者基于43张输入图的多维评分也均更高。模型可经尺寸校准导入 Isaac Sim，并按布局逐物生成完整场景。
 
-**阅读价值：**可用于了解从单图生成可仿真3D资产的技术路线（几何、多视图纹理、PBR材质三个模块），以及如何将生成模型接入Isaac Sim为具身AI训练构造数据和交互环境；技术报告与API已公开，开发者可参考其数据处理三阶段流程与评估方法。
+**阅读价值：**可用于从参考图批量构建带几何、纹理和 PBR 材质的仿真资产，支持抓取接触测试、合成操作数据和 VLA 多视图评测，也提供从单物体扩展到场景生成的流程。
 
-**证据与限制：**性能结论来自官方对比基准与自组织的人工评估，样本量与基线选择由官方报告给出，缺乏第三方复现验证。机器人操作实验仅在Isaac Sim仿真环境中进行，未涉及真实世界验证。官方也承认生成精度、泛化能力和大规模自动化场景生成仍处早期探索阶段。
+**证据与限制：**性能和 SOTA 表述来自官方定量、定性及人评，正文未完整披露全部基准设置；Isaac Sim 中的物理与抓取实验不等于真机验证。团队承认生成精度和泛化仍待提高，大规模自动高质量场景生成尚处早期探索。
 
 [原文](https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing)

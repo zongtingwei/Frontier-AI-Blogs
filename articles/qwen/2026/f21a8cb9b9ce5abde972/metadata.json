@@ -34,13 +34,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3.5-LiveTranslate is a translation large model built on the Qwen3.5-Omni Thinker-Talker architecture. The Thinker receives interleaved visual and audio inputs and generates text translations"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:03+00:00",
   "content_updated_at": "2026-11-16T08:39:03+00:00",
   "path": "articles/qwen/2026/f21a8cb9b9ce5abde972",
   "aliases": [],
   "source_identity": "qwen:qwen3.5-livetranslate",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "e2ce8609d5f4147d8c260d28282748d65dc0146c17d16c554f44f4cab44b0b6c"
 }

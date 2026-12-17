@@ -1,28 +1,28 @@
 ---
 article_id: 72227a43607f7fbd43d8
 source_content_hash: 68e60178803e28dd6e57ebc93741bf2e779199ac85fb675ca441747185c9d599
-generated_at: '2026-11-16T13:00:45+00:00'
+generated_at: '2026-12-17T05:38:35+00:00'
 language: zh-CN
-method: batch_source_review
-generator: authorized logged-in Codex CLI
+method: api_reading
+generator: glm-5.3-flash
 batch_id: 68e60178803e28dd6e57
-source_anchor: This release contains improvements that resolve a recent issue that
-  may lead to a crash
+source_anchor: may lead to a crash in the BlackBerryMessageAgent.exe process and in
+  turn, affect delivery to Blackberry devices
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T13:00:45+00:00'
+  checked_at: '2026-12-17T05:38:35+00:00'
   source_content_hash: 68e60178803e28dd6e57ebc93741bf2e779199ac85fb675ca441747185c9d599
   reading_scope: full_text
 ---
 
-# Google Apps BlackBerry Connector 发布修复版本
+# Google Apps Connector for BlackBerry 企业服务器 1.5.71.1550 更新发布
 
-Google Apps Connector for BlackBerry Enterprise Server 发布新版本，修复可能导致 BlackBerryMessageAgent.exe 崩溃并影响消息送达 BlackBerry 设备的问题。官方建议仍在运行 1.0 或 1.5 的客户升级到包含该修复的 1.5.71.1550；适用版本为 Premier 和 Education Editions。
+博客宣布发布新版 Google Apps Connector for Blackberry Enterprise Server，修复了一个可能导致 BlackBerryMessageAgent.exe 进程崩溃、进而影响 BlackBerry 设备邮件送达的问题。官方建议正在运行 1.0 或 1.5 版本的客户升级到最新版本 1.5.71.1550，该版本包含防止此问题的修复。
 
-**阅读价值：**使用相关 BlackBerry Connector 的管理员可据此确定需要升级的旧版本和目标版本。
+**阅读价值：**运维人员可据此确认是否需要升级到 1.5.71.1550 版本以避免 BlackBerryMessageAgent.exe 崩溃导致的邮件送达故障；Premier 和 Education 版用户可通过官方下载页获取新版。
 
-**证据与限制：**博客只说明该问题可能导致进程崩溃及设备送达受影响，没有给出故障触发条件、修复范围之外的变更或后续支持状态。
+**证据与限制：**适用范围仅限当时使用 Premier 和 Education Edition 的 Google Apps 客户；这是博客发布时的产品更新说明，下载页和链接的可用性以当前官方信息为准。
 
 [原文](https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html)

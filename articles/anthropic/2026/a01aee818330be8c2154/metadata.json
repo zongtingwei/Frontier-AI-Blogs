@@ -43,10 +43,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-05T00:38:55+00:00",
   "content_updated_at": "2026-12-17T03:21:54+00:00",
-  "path": "articles/anthropic/2026/a01aee818330be8c2154"
+  "path": "articles/anthropic/2026/a01aee818330be8c2154",
+  "classification_input_hash": "60203c9b44e4855db91951404bd756986345e759f86c53c2fcbbd5860c5b7187"
 }

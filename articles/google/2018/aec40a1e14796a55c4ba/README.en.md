@@ -1,17 +1,17 @@
-# Google+ Will No Longer Support Internet Explorer 10
+# Google+ Ended Internet Explorer 10 Support in October 2018
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-07-19
 
-The blog announces that Internet Explorer 10 would no longer be a supported browser for Google+ beginning October 23, 2018. It recommends consulting the G Suite supported-browser Help Center before that date to maintain uninterrupted access to Google+.
+The blog stated that, beginning October 23, 2018, Internet Explorer 10 would no longer be a supported browser for Google+. Before that date, users were advised to consult the Help Center and ensure they were using a supported browser for uninterrupted access. The change affected all end users on IE10, with change management or notification suggested.
 
 ## Practical use
 
-Useful for auditing browser compatibility, notifying users who still use Internet Explorer 10, and planning migration to a supported browser.
+This records the deprecation date, affected users, and migration expectation for Google+ browser support at the time.
 
 ## Evidence and limitations
 
-The announcement concerns Google+ and Internet Explorer 10 specifically; it does not list replacement browsers or describe detailed changes for other G Suite applications.
+The notice does not list replacement browsers or specify likely failures. It is a historical deprecation announcement and cannot be used to infer current service status.
 
 [Source](https://workspaceupdates.googleblog.com/2018/07/google-will-no-longer-support-ie10.html)

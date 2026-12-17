@@ -33,9 +33,13 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Trained with 12T tokens, Seed-OSS-36B has achieved impressive results on mainstream benchmarks while maintaining good practical performance at a low cost."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T08:39:14+00:00",
   "content_updated_at": "2026-12-16T10:17:48+00:00",
   "path": "articles/bytedance/2025/3b62da45e2dc94f7a646",
@@ -43,5 +47,6 @@
     "https://seed.bytedance.com/zh/blog/字节跳动-seed-开源语言模型-seed-oss-系列"
   ],
   "source_identity": "seed:1769777435866",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "25b4aace3dce98d7f6af18ab0ed460946632096aa12e4d62ed16efff2d9ecd99"
 }

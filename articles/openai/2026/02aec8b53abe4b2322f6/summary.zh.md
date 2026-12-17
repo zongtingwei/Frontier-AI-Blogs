@@ -1,28 +1,28 @@
 ---
 article_id: 02aec8b53abe4b2322f6
-source_content_hash: 0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0
-generated_at: '2026-12-16T03:45:36+00:00'
+source_content_hash: 80a1a5a8fc6f1e3c650708fa2b6a8e35294c099cae2e8fa3a52122f33d498ea3
+generated_at: '2026-12-17T05:38:55+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 0c4c0c45bb535769b674
+batch_id: 80a1a5a8fc6f1e3c6507
 source_anchor: Dots are now available globally on Plus, Pro, Business Standard, and
   Business Premium plans
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:45:36+00:00'
-  source_content_hash: 0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0
+  checked_at: '2026-12-17T05:38:55+00:00'
+  source_content_hash: 80a1a5a8fc6f1e3c650708fa2b6a8e35294c099cae2e8fa3a52122f33d498ea3
   reading_scope: full_text
 ---
 
-# ChatGPT Dots 全面上线：主动式个人助手扩展至全球更多计划
+# ChatGPT 主动助手 Dots 扩大可用范围与功能更新
 
-博客介绍 Dots 主动式个人助手向全球 ChatGPT Plus、Pro、Business Standard/Premium 用户开放，并在 EEA、英国和瑞士扩展可用性，Enterprise 工作区默认启用。Dots 可承担持续性任务，如监控账单涨价、追踪房源、整理日程冲突，工作中可分派 bug 报告、汇总预算差异、跟进销售管道。博客还介绍了登录结账（ChatGPT Wallet 与 1Password）、Slack/iMessage 等多渠道联系、活动视图、10000+ 插件目录及隐私中心等功能。
+博客介绍 Dots 正面向全球 ChatGPT Plus、Pro、Business Standard 及 Business Premium 计划推出，并扩展至欧洲经济区、英国和瑞士，Enterprise 工作区默认启用。Dots 是可承担持续任务的主动式个人助手，可监控账单与价格变化、跨网站找公寓、整理日程，并接入邮件日历、1Password、ChatGPT Wallet 结账及 OpenTable、Instacart 等一万多个插件。新功能包括更顺畅的登录与结账、经 iMessage/RCS 与 CarPlay 等更多渠道联系 dot、在活动视图中查看和删除进行中的任务，并推出 Dots Privacy Center 管理隐私设置。
 
-**阅读价值：**了解 Dots 当时的可用范围、具体使用场景（生活与工作示例）、集成应用列表及 Enterprise 至2027年1月13日的免费试用安排，可据此评估是否为团队部署或规划个人任务自动化。
+**阅读价值：**帮助用户了解 Dots 当前覆盖的订阅计划、地区与联系方式渠道，以及个人和企业场景下的具体用法，如开发者用其分流 bug 报告、财务团队汇总部门预算差异；Enterprise 团队可据此评估 2027 年 1 月 13 日前免费试用期的部署与控制需求。
 
-**证据与限制：**内容由 OpenAI 官方发布，属于产品宣传性描述；生活与商业场景示例为官方列举的设想或自报用例，非独立验证结果。Wallet 仅限美国 Plus 和 Pro 用户，部分功能（如邮件地址、会议辅助）尚在开发中。
+**证据与限制：**文中生活与企业效益均为官方举例或自述观察，非独立评测；ChatGPT Wallet 仅面向美国 Plus 和 Pro 用户；Codex 或 ChatGPT Work 中的任务仍计入订阅用量额度。
 
 [原文](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)

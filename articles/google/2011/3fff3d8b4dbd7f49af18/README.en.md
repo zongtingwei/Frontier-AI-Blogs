@@ -1,17 +1,17 @@
-# Improved Spreadsheet Printing Options and Mobile Printing
+# Improved printing options in Spreadsheets and print from your mobile device
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-04-11
 
-Google Spreadsheets added printing options for titles, sheet names, and page numbers. Spreadsheets could also be printed from mobile devices through Cloud Print, with the post listing HTML5-capable Android 2.1+ and iOS 3+ devices as examples.
+A 2011 Google blog post announced new print options for Google Spreadsheets: the Print Settings dialog now lets users include titles, sheet names, and page numbers when printing. It also described printing via Cloud Print from mobile devices by selecting 'Print' below the spreadsheet title. Mobile printing worked on HTML5-supporting devices (Android 2.1+ and iOS 3+), was available across Google Apps, Business, Government, and Education editions, and covered all languages supported by Google Spreadsheets.
 
 ## Practical use
 
-Useful for producing printed spreadsheets with identifying headers and page numbers and for initiating printing from compatible mobile devices.
+Helps Google Apps users understand how to configure print options and print spreadsheets from qualifying mobile devices, specifying the required Android/iOS versions and where to find the print option.
 
 ## Evidence and limitations
 
-Mobile printing required HTML5 support; the post specifically listed Android 2.1+ and iOS 3+. It did not describe other devices, printer configuration, or printing reliability.
+Content reflects features as described in the 2011 blog post; mobile printing is limited to HTML5-capable Android 2.1+ and iOS 3+ devices and only the listed Google Apps editions, so it may not reflect the product's current state.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/improved-printing-options-in.html)

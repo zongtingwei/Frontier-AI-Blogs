@@ -1,29 +1,29 @@
 ---
 article_id: f6ab5d74e336a308925c
-source_content_hash: ad457b720d77233f4acd01d5c91ae84c3050a422372a1920b573cec808f9373d
-source_summary_hash: ad611cbfddceb3b24e071c05c52256d3dcbc25be85635f46bd38be07b371fbb8
-generated_at: '2026-11-16T13:05:17+00:00'
+source_content_hash: ff62d274c4f7e758ec7aac2ed4964f53db0cc1b2181431e992bcd2f3153368c4
+source_summary_hash: b9cde1e7e251b8e9a802febb07ce52e6467fe01bcf01b9801a37521d3fb8aa8d
+generated_at: '2026-12-17T05:37:32+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: k3.1-pro-highspeed
 source_anchor: Gemini Spark 將在未來的幾週內，陸續開放給台灣的 Google AI Pro 訂閱用戶
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:17+00:00'
-  input_hash: e2bfd8f4407d9c69254596e4735951d7b361fb08b700da5cabf342f7b300a8d9
+  checked_at: '2026-12-17T05:37:32+00:00'
+  input_hash: fb0168f64b71776b199c23d6d5bc946861f28617475de733fe9c16acff79f222
 ---
 
-# Gemini Spark: An Always-On Personal AI Agent
+# Gemini Spark: A background personal AI agent for subscribers in Taiwan
 
-Google introduces Gemini Spark, a personal AI agent designed to work continuously in the background and planned for phased availability to Google AI Pro subscribers in Taiwan. It integrates with Gmail, Google Docs, and Sheets. Examples include organizing school emails, recording travel bookings, planning weekend activities, finding courts, summarizing wedding guests’ dietary restrictions, checking subscription price increases, and drafting customer replies. The post says it is powered by Gemini 3.6 Flash.
+The blog announced that Gemini Spark was planned to roll out to Google AI Pro subscribers in Taiwan over the following weeks, with Ultra and Pro subscribers able to use it in Traditional Chinese or English. Powered by Gemini 3.6 Flash, it could run in the cloud background and continue tasks after a laptop was closed or a phone locked. It integrated natively with Workspace tools such as Gmail, Google Docs, and Sheets, and example prompts covered scheduled email organization, calendar updates, court searches, wedding dietary restrictions, subscription price checks, customer-quote drafts for review, and a reusable writing-style skill.
 
 ## Practical use
 
-Useful as a reference for designing recurring agent tasks across email, documents, spreadsheets, and calendars, and for drafting corresponding prompts.
+The seven example categories—travel, weekend activities, pickleball courts, weddings, subscription management, customer inquiries, and email ghostwriting—provide references for specifying triggers, data sources, schedules, and review steps.
 
 ## Evidence and limitations
 
-This is a product description with example prompts. Availability, execution quality, permission handling, and error rates were not validated; the examples do not establish universal availability.
+This was a product announcement with example prompts, without independent verification of task success, errors, or privacy performance. The multiweek rollout was a plan at the time, and outputs such as quotes and subscription-cancellation drafts still required user review.
 
 [Source](https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai)

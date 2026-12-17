@@ -1,30 +1,30 @@
 ---
 article_id: 69aa57d81ee83bf6c668
-source_content_hash: 916899e6348b794f27ea929eef27f6c782b1f9102b18dc182d9d36eac2246b31
-source_summary_hash: 09328d34ceedbfe50f73efa8a4a97aa74bb1fcd7ae0db57887b054299d70e068
-generated_at: '2026-11-16T13:19:39+00:00'
+source_content_hash: b448099c049e415d28d8e1449a6e672ea98fef7ec9835f3ea8f14eaecedeb20b
+source_summary_hash: 174f5ef4799f8efccd9b7c51e55e3f209e1e2953b8bd9543635eba22b7f9410f
+generated_at: '2026-12-17T05:37:28+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Seed1.5-Embedding has achieved state-of-the-art (SOTA) performance
-  in both Chinese and English tasks
+model: k3.1-pro-highspeed
+source_anchor: Designed a two-stage contrastive learning training pipeline with meticulously
+  constructed training data
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:19:39+00:00'
-  input_hash: 2efbfafdfcada8ed1748b7c3bff16fec489b2921b1356a857bc312c815d96b28
+  checked_at: '2026-12-17T05:37:28+00:00'
+  input_hash: e4f621a65768a819a8f1bd1e003d52659b633c5e6133b2c6d05a5b2b6b194c98
 ---
 
-# ByteDance Seed1.5-Embedding: Training for General and Reasoning Retrieval
+# Training Methods and Leaderboard Results for the Seed1.5-Embedding Retrieval Model
 
-The ByteDance Seed team describes Seed1.5-Embedding’s two-stage contrastive-learning pipeline, reasoning-intensive retrieval data, MoE architecture, and Matryoshka Representation Learning, together with hard-negative mining, false-negative filtering, and synthetic data. The blog reports SOTA results on Chinese and English MTEB tasks and on the English BRIGHT reasoning-intensive retrieval leaderboard; its API was available on Volcano Ark at the time.
+The ByteDance Seed team describes an MoE two-tower embedding model based on Seed1.5, using bidirectional attention, two-stage contrastive learning, iterative hard-negative mining, false-negative filtering, and separately constructed general and reasoning-intensive retrieval data. MRL supports vectors from 256 to 2,048 dimensions, while the document tower uses no prompts so document vectors can be reused. The team reports then-state-of-the-art results on MTEB, CMTEB, and BRIGHT, with ablations showing that pre-finetuning, negative handling, and synthetic data improve different retrieval tasks.
 
 ## Practical use
 
-It can support vector retrieval systems for search, RAG, recommendation, classification, and clustering. MRL provides 256-, 512-, 1024-, and 2048-dimensional representations for trading off quality and storage.
+The article provides a concrete reference for training retrieval or RAG embedding models, including loss functions, negative handling, reasoning-retrieval data construction, and trade-offs between vector dimensions and storage overhead.
 
 ## Evidence and limitations
 
-SOTA, margin, and efficiency claims are the team’s reported results on MTEB and English BRIGHT; BRIGHT is not a Chinese leaderboard, and the blog does not provide a complete independently reproducible evaluation setup.
+The leaderboard and ablation results are reported by the team, and some detailed metrics appear only in images. Synthetic data was not used for Chinese retrieval, and leaderboard gains do not directly establish real-world search improvements; Volcano Ark API availability was a statement about that time.
 
 [Source](https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled)

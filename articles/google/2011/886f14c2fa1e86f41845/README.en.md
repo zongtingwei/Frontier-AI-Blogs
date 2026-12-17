@@ -1,17 +1,17 @@
-# New Version of Google Apps Directory Sync Tool Now Available
+# Google Apps Directory Sync 2.0.1 Released
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2011.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2011-04-07
 
-The blog announces that version 2.0.1 of the Google Apps Directory Sync tool is available for download, with improved sync performance, password-less OAuth support, Calendar resource syncing, better self diagnostics and error reporting, and several bug fixes. It applies to Google Apps for Business, Government, and Education editions.
+The blog announced that Google Apps Directory Sync 2.0.1 was available for download. It included improved synchronization performance, password-less OAuth support, synchronization of Calendar resources, improved self-diagnostics and error reporting, and several bug fixes. It covered Google Apps for Business, Government, and Education, supported US English only, and was accessed through the download page.
 
 ## Practical use
 
-Administrators can decide whether to upgrade the directory sync tool, particularly for Calendar resource syncing or password-less OAuth needs.
+Helps domain administrators identify the historical version's feature set, supported editions, language restriction, and routes to the download and release notes.
 
 ## Evidence and limitations
 
-Limited to Business, Government, and Education editions with US English only; the blog provides no specific performance figures.
+The notice only listed release changes. It did not quantify performance improvements, specify individual bug fixes, or report deployment or operational results.
 
 [Source](https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-apps-directory.html)

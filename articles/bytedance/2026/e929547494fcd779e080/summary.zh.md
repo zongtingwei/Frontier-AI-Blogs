@@ -1,28 +1,27 @@
 ---
 article_id: e929547494fcd779e080
-source_content_hash: e20c5fbd815e6f4036a17071d3a84419626922456e802f281ea5abbfeebb56b5
-generated_at: '2026-11-16T13:05:11+00:00'
+source_content_hash: b845574ebdcff4d5ea24697bdbbf9d06b0598c133a4c412878a113b10d18c8a7
+generated_at: '2026-12-17T05:37:31+00:00'
 language: zh-CN
 method: batch_source_review
-generator: authorized logged-in Codex CLI
-batch_id: e20c5fbd815e6f4036a1
-source_anchor: Seed recently established an Alignment & Preparedness team to further
-  strengthen its models’ safety
+generator: k3.1-pro-highspeed
+batch_id: b845574ebdcff4d5ea24
+source_anchor: We plan to initially recruit 10 researchers worldwide
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T13:05:10+00:00'
-  source_content_hash: e20c5fbd815e6f4036a17071d3a84419626922456e802f281ea5abbfeebb56b5
+  checked_at: '2026-12-17T05:37:30+00:00'
+  source_content_hash: b845574ebdcff4d5ea24697bdbbf9d06b0598c133a4c412878a113b10d18c8a7
   reading_scope: full_text
 ---
 
-# Seed招聘全球Alignment & Preparedness团队成员
+# Seed 成立 Alignment & Preparedness 团队并全球招聘
 
-字节跳动Seed于2026年10月14日介绍新成立的Alignment & Preparedness团队，计划在全球招聘10名研究人员，推进前沿模型的安全与对齐。工作包括制定模型规范和安全政策、建立评测体系、改进安全训练与自动红队、提升可监测性和防护机制，并与高校及第三方合作验证模型安全；招聘地点为北京、上海和圣何塞。
+博客介绍，Seed 当时新成立 Alignment & Preparedness 团队，计划首先在全球招聘10名研究人员，工作地点为北京、上海和圣何塞，并提供前沿模型研究所需算力。工作涵盖安全规范与评测、预训练至 RL 的对齐训练、攻防自博弈、自动化红队、可监测性与可解释性，以及未知风险归因和防护。团队还计划推动独立第三方评测，与高校和研究机构合作，并从真实使用问题中改进安全。
 
-**阅读价值：**可用于了解Seed当时的前沿AI安全招聘方向、研究主题、岗位资源和工作地点，适合评估相关研究岗位匹配度。
+**阅读价值：**具备模型安全、对齐、评测、红队、强化学习、代理或系统安全经验的研究者，可据研究方向、地点和候选人要求判断岗位匹配度。
 
-**证据与限制：**这是招聘信息和团队规划，不是已完成研究成果或岗位录用承诺；文章未提供团队规模之外的实际进展、薪酬、具体职位要求或安全性能结果。
+**证据与限制：**这是团队建设与招聘计划，不是安全成果报告；所述算力支持、合作和风险防护均为承诺或工作方向，未提供已验证的模型安全改进结果。
 
 [原文](https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents)

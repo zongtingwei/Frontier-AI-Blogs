@@ -50,10 +50,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "how we evaluate and manage risk at each stage, from highly sandboxed training environments"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:06+00:00",
   "content_updated_at": "2026-12-17T03:21:56+00:00",
-  "path": "articles/openai/2026/99be0c0a7e074380d1a5"
+  "path": "articles/openai/2026/99be0c0a7e074380d1a5",
+  "classification_input_hash": "81613ed078b88719d8ee9614e49d38fe9dec218b3d608d538cd350b1d9510826"
 }

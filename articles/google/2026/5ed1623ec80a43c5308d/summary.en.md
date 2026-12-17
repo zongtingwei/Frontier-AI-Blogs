@@ -1,30 +1,30 @@
 ---
 article_id: 5ed1623ec80a43c5308d
-source_content_hash: 5014bd696b33c25f50555244c6f14d9ea49ccb37f2282674712e262422150d5c
-source_summary_hash: 1241c3c47150ee4a4c04bfc5bc4ec6f649d5ee3faa0b8347e83d9662c9808f32
-generated_at: '2026-11-16T07:19:06+00:00'
+source_content_hash: 9f699b3743bfd521c0c036f6541dda3613210bf6a914b73d9ff3ba43aaf8c6ff
+source_summary_hash: c31023f6ee8167ba016233d3722f62567e7d01ccc19513ee03a7ea9e7e092039
+generated_at: '2026-12-16T12:53:45+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: when a single label is automatically applied, users with permission
-  to modify it see
+model: k3.1-pro-highspeed
+source_anchor: users with permission to modify it see Accept and Edit buttons directly
+  in the banner
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:20:19+00:00'
-  input_hash: 7ccb94c2bc789a7c09a6d1f6c228a19fd002511e7ae11385c94ef648fdd08fb8
+  checked_at: '2026-12-16T12:53:45+00:00'
+  input_hash: d237ea5aba7a1bce7f016557b096b6ff688756da75085d21d63289143d59105c
 ---
 
-# Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides
+# Google Drive and Editors Simplify Confirmation of Automatic Classification Labels
 
-This Google Workspace update lets users with modification permissions see Accept and Edit buttons directly in a top banner when AI classification or default classification rules automatically apply a single label to a file, allowing one-click confirmation or editing via the Labels side panel; the side panel also gains an Accept label button. Previously only a Review button was shown, requiring multiple steps. When multiple labels are auto-applied, the banner still shows Review.
+The blog described a faster way to confirm labels applied by AI classification or default classification rules in Google Drive, Docs, Sheets, and Slides. When one label was applied automatically and the user had permission to modify it, the banner showed Accept and Edit, while the side panel added Accept label. With multiple automatic labels, the banner continued to show Review for side-panel inspection. The change was on by default, with no new admin or end-user setting.
 
 ## Practical use
 
-Admins and users can learn about this label-confirmation UI change, which requires no new admin or user settings and is on by default; it can be used to update organizational data classification procedures and training materials.
+It reduces steps for confirming automatic classifications while preserving editing and review paths, helping maintain accurate label metadata.
 
 ## Evidence and limitations
 
-Available only in specific editions such as Business, Enterprise, and Education; AI classification is limited to Enterprise Plus, Frontline Plus, and certain AI add-ons. Gradual rollout begins November 9, 2026, with features possibly taking up to 15 days to appear.
+The change improves confirmation workflow but does not demonstrate better classification accuracy. Gradual rollout began November 9, 2026. Default classification covered the listed editions, whereas AI classification was limited to Enterprise Plus, Frontline Plus, and specified add-ons.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html)

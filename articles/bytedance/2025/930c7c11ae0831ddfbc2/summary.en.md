@@ -1,29 +1,30 @@
 ---
 article_id: 930c7c11ae0831ddfbc2
-source_content_hash: 096cd11db38e64fb6df8ea872b39a423b3fd442af6036310394b15401c463e57
-source_summary_hash: 137468990b81278b11456bcade2c1dc89e777750965553cbf8c5f7e1b615fda1
-generated_at: '2026-11-16T08:45:34+00:00'
+source_content_hash: 7c82551528801e1907a9113e608e49d741e0b5b6c21c75f3f86dc5a5ea8c7313
+source_summary_hash: 1e3cd960af7b7f4acd88fc8ccfeff6374a020e16a6aca41b99048c3de6dff775
+generated_at: '2026-12-16T12:54:33+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: joint audio-visual generation, capable of executing a range of tasks
+model: k3.1-pro-highspeed
+source_anchor: Seedance 1.5 pro features joint audio-visual generation, capable of
+  executing a range of tasks
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:54+00:00'
-  input_hash: ea7e3d2177a0da958ecbf5831af7e26a8da2f009009020739b9d15eb91cfc4e1
+  checked_at: '2026-12-16T12:54:33+00:00'
+  input_hash: 01ca6f42e017594154f3d5e0067c20a721b9e11084149dd3d2d5bfe262051909
 ---
 
-# Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro
+# Seedance 1.5 pro Introduces Joint Audio-Visual Generation
 
-ByteDance has released Seedance 1.5 pro, adding joint audio-video generation on top of the vision-only Seedance 1.0, supporting text-to-video and image-to-video with features like audio-visual sync, cinematic camera control (long takes, Hitchcock zoom), multilingual and dialect speech generation (including Sichuanese and Cantonese), and layered environmental sound effects. The architecture uses a unified multimodal MMDiT framework with SFT and audio-video-oriented RLHF post-training, plus multi-stage distillation and quantization parallelism for over 10x end-to-end inference speedup. On the company-built SeedVideoBench 1.5 benchmark, it is claimed to rank among industry leaders in prompt adherence, audio-visual sync, and audio quality.
+The blog introduced Seedance 1.5 pro with text-driven and image-driven joint audio-visual generation, improving synchronization of lip movements, intonation, and performance rhythm across multiple languages, dialects, complex camera movements, and continuous narratives. Its unified MMDiT-based architecture combined a multi-stage data pipeline, SFT, audio-video RLHF, distillation, quantization, and parallel optimization. The developer reported more than 10× end-to-end acceleration while preserving performance, and its SeedVideoBench 1.5 evaluation placed overall performance among the industry leaders.
 
 ## Practical use
 
-Useful for understanding joint audio-video generation model architecture (MMDiT, multi-stage data pipeline, audio-video RLHF, distillation acceleration) and how the official evaluation dimensions are set; the text/image-to-video prompt examples can serve as references for writing video generation prompts, and the model card and homepage links allow further verification.
+Potential uses included multi-shot generation for film, advertising, short dramas, animation, and games, along with dialect dialogue, ambient sound effects, and product-camera design. The post also provided technical reference points for assessing audio-visual synchronization and inference acceleration.
 
 ## Evidence and limitations
 
-The evaluation uses a vendor-built benchmark (SeedVideoBench 1.5) with scoring criteria set by the team together with directors, so results are company-reported and lack third-party validation. The company itself acknowledges remaining weaknesses in motion stability, multi-character dialogue, singing scenes, and physical stability in complex motion; the Peking opera example also shows a clear gap in vocal style, makeup, and traditional standards. Architecture and data details are limited to the model card, and the blog description is fairly general.
+Although directors and technical experts helped define the evaluation standards, the results were self-reported by the developer. Physical stability in complex motion, multi-character dialogue, and singing still required improvement. The Peking opera example deviated substantially from traditional standards in vocal delivery, makeup, costumes, movements, and libretto and was only an exploration, not a demonstration of professional opera quality.
 
 [Source](https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro)

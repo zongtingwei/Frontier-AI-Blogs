@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "8e15cbc589442f9cf3cab6045461de516b8f60912946008ef29b0f3567ad1861",
   "word_count": 3668,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These evaluations are conducted on frontier models to provide additional evidence for claims about critical capabilities and safety mitigations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
   "last_checked_at": "2026-12-17T03:23:33+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   "page_published_at": "2026-05-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "35a5d53381177858568eba3cce2cd6d880f5f882315fdefe80c4b6fe335e17dd"
 }

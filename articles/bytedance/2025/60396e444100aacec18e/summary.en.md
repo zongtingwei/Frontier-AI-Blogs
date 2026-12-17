@@ -1,29 +1,29 @@
 ---
 article_id: 60396e444100aacec18e
-source_content_hash: 9fe2d8592425f81237e64ed646be21237a8db81184e36b7c27b2334f1e1cb94e
-source_summary_hash: 08d0aefb8b33e67aa1ce1bc4db3ededc799be5ffdf6bb9b88305611911051260
-generated_at: '2026-11-16T08:45:31+00:00'
+source_content_hash: 59dfa1d2d83e95de897025b13ca0304af66dce33d46ddeb3a09e469eb0f43d55
+source_summary_hash: 8d51c3c56a2f7f2af8981a215e4ee0b5dae929cc7dc52f97fb45c90d00bec82b
+generated_at: '2026-12-16T12:54:07+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: surpasses prior SOTA VGGT by an average of 35.7% in camera pose accuracy
+model: k3.1-pro-highspeed
+source_anchor: It surpasses prior SOTA VGGT by an average of 35.7%
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:53+00:00'
-  input_hash: 128c9da308df58a265a4b813a999f12c8f4972626f5407fbba3ceb8ecb03de72
+  checked_at: '2026-12-16T12:54:07+00:00'
+  input_hash: 3e59235fe301222e1bfde89af4efe7f2a69975360bd0b3f05d53216903e9fc4c
 ---
 
-# Depth Anything 3: A Single-Transformer Architecture for Spatial Reconstruction from Any Views
+# Depth Anything 3: Single-Transformer Spatial Reconstruction from Multiple Views
 
-ByteDance's blog introduces Depth Anything 3 (DA3), a visual spatial reconstruction model. Using a single Transformer with input-adaptive cross-view self-attention and a dual DPT head, it directly predicts depth and ray maps in a unified depth-ray representation without iterative optimization. The company reports an average 35.7% improvement over the prior SOTA VGGT in camera pose accuracy, a 23.6% gain in geometric reconstruction accuracy, and new benchmarks on monocular depth estimation.
+The blog introduces Depth Anything 3 (DA3), a visual spatial reconstruction model using one transformer, input-adaptive cross-view self-attention, and a dual-DPT head to predict depth and ray maps from visual tokens. Its unified depth-ray representation covers core 3D geometry without task-specific modules. The official report states that DA3 exceeds the previous SOTA model VGGT by an average of 35.7% in camera-pose accuracy and 23.6% in geometric-reconstruction accuracy, while also advancing monocular depth-estimation benchmarks.
 
 ## Practical use
 
-Readers can learn the model's minimalist design philosophy and unified depth-ray representation; the code, technical report (arXiv:2511.10647), and a HuggingFace demo are public, making them useful references for experiments or deployment in multi-view 3D reconstruction and monocular depth estimation.
+It offers a comparatively simple architecture and unified output representation for reconstruction from arbitrary views. At the time of publication, the blog also provided a technical report, code, and demo links for method inspection and reproduction.
 
 ## Evidence and limitations
 
-The performance figures come from the company's self-reported evaluations, and the blog does not detail experimental setups or comparison conditions for each benchmark; reproducibility depends on the original repository.
+This short official introduction does not list datasets, metric definitions, computational costs, or task-level results, so the 35.7% and 23.6% figures must be read under the official comparison framing. The page is incomplete, and no additional capabilities or independent verification can be inferred.
 
 [Source](https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views)

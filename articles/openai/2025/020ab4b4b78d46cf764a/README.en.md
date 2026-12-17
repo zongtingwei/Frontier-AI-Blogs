@@ -4,14 +4,14 @@
 
 Published: 2025-12-18
 
-OpenAI updated its Model Spec to add U18 Principles for users aged 13 to 17, built on four commitments: prioritizing teen safety, promoting real-world support, treating teens as teens, and staying transparent. The principles are grounded in developmental science, were previewed by external experts including the American Psychological Association (APA), and specify stronger protections and referrals to offline help for high-risk topics such as self-harm and sexualized roleplay.
+OpenAI added Under-18 (U18) principles to its Model Spec, defining how ChatGPT should provide a safe, age-appropriate experience for users aged 13 to 17. Based on developmental science, the principles include four commitments: prioritizing teen safety, encouraging real-world support, treating teens as teens, and transparency. High-risk topics include self-harm and suicide, romantic or sexualized roleplay, gore, dangerous activities and substances, body image and eating disorders, and keeping unsafe behavior secret; the model should apply stronger guardrails and safer alternatives, and direct users to emergency services or crisis resources in urgent cases. The draft was reviewed by external experts including the American Psychological Association (APA).
 
 ## Practical use
 
-Useful for understanding the model behavior framework OpenAI set for minors at the time, and how it relates to companion measures like parental controls, an expert council, and age-prediction models.
+Useful for understanding OpenAI's written rules for model behavior with teen users, the four core commitments, and the scope of accompanying measures such as parental controls, a parent resource center, and an age-prediction model—helpful for researching AI teen-safety policy or designing similar specifications.
 
 ## Evidence and limitations
 
-The content reflects OpenAI's self-reported design intent and product measures, not independent evaluation; the blog describes the behaviors as intended, and actual effectiveness and later evolution are not verified in the post.
+The principles describe OpenAI's intended model behavior; the post provides no quantitative data on implementation outcomes. Content protections currently apply to users who state they are under 18 at signup or where parental controls are enabled; the age-prediction model is in early rollout, and age-uncertain users default to the U18 experience.
 
 [Source](https://openai.com/index/updating-model-spec-with-teen-protections)

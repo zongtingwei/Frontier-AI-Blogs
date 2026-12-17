@@ -1,27 +1,28 @@
 ---
 article_id: f848729f229f19b9462d
-source_content_hash: 69659f0833e989dc9d9af1566a336a0471d8edefe20497790c6697aea5766e4a
-generated_at: '2026-11-16T07:27:06+00:00'
+source_content_hash: 8a4518a0c19d848cfe20d24aa60400a33b5ee26ea1f29b2ba8261906ac17372c
+generated_at: '2026-12-16T12:54:31+00:00'
 language: zh-CN
-method: api_reading
-generator: glm-5.3-flash
-batch_id: 69659f0833e989dc9d9a
-source_anchor: released **Dola-Seed-2.0-Preview** on Arena Text and Vision leaderboards
+method: batch_source_review
+generator: k3.1-pro-highspeed
+batch_id: 8a4518a0c19d848cfe20
+source_anchor: We have released Dola-Seed-2.0-Preview on Arena Text and Vision leaderboards
+  and have achieved impressive results
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:27:06+00:00'
-  source_content_hash: 69659f0833e989dc9d9af1566a336a0471d8edefe20497790c6697aea5766e4a
+  checked_at: '2026-12-16T12:54:31+00:00'
+  source_content_hash: 8a4518a0c19d848cfe20d24aa60400a33b5ee26ea1f29b2ba8261906ac17372c
   reading_scope: full_text
 ---
 
-# Dola-Seed-2.0-Preview 多模态模型在 Arena 发布
+# Dola-Seed-2.0-Preview 上线 Arena 榜单
 
-博客宣布于 2026-02-16 在 Arena 的 Text 与 Vision 排行榜上发布 Dola-Seed-2.0-Preview，称其为通用多模态模型，并报告取得了较好成绩。官方说明该模型仍处于试验阶段、尚未最终定版，邀请社区通过 arena.ai 试用。
+博客介绍通用多模态模型 Dola-Seed-2.0-Preview 当时已上线 Arena Text 和 Vision 榜单，开发方称其取得了较好结果。模型仍处于定稿前的试验阶段，并邀请社区通过 arena.ai 体验。
 
-**阅读价值：**了解该预览模型的发布状态与试用入口，可在 Arena 排行榜上体验其文本与视觉能力。
+**阅读价值：**读者可据此找到当时的 Arena 体验入口，了解该预览模型同时覆盖文本与视觉评测。
 
-**证据与限制：**仅为简短发布公告，未给出模型规模、评测方法或具体分数；“取得了较好成绩”为官方自述，未附证据。模型处于预览试验阶段，最终版本可能不同。
+**证据与限制：**原文没有给出榜单名次、分数、评测方法或模型技术细节，“impressive results”只是开发方表述；预览版仍在试验，不能据此推断最终版本能力。
 
 [原文](https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena)

@@ -1,17 +1,17 @@
-# Depth Anything 3: A Single-Transformer Architecture for Spatial Reconstruction from Any Views
+# Depth Anything 3: Single-Transformer Spatial Reconstruction from Multiple Views
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-11-27
 
-ByteDance's blog introduces Depth Anything 3 (DA3), a visual spatial reconstruction model. Using a single Transformer with input-adaptive cross-view self-attention and a dual DPT head, it directly predicts depth and ray maps in a unified depth-ray representation without iterative optimization. The company reports an average 35.7% improvement over the prior SOTA VGGT in camera pose accuracy, a 23.6% gain in geometric reconstruction accuracy, and new benchmarks on monocular depth estimation.
+The blog introduces Depth Anything 3 (DA3), a visual spatial reconstruction model using one transformer, input-adaptive cross-view self-attention, and a dual-DPT head to predict depth and ray maps from visual tokens. Its unified depth-ray representation covers core 3D geometry without task-specific modules. The official report states that DA3 exceeds the previous SOTA model VGGT by an average of 35.7% in camera-pose accuracy and 23.6% in geometric-reconstruction accuracy, while also advancing monocular depth-estimation benchmarks.
 
 ## Practical use
 
-Readers can learn the model's minimalist design philosophy and unified depth-ray representation; the code, technical report (arXiv:2511.10647), and a HuggingFace demo are public, making them useful references for experiments or deployment in multi-view 3D reconstruction and monocular depth estimation.
+It offers a comparatively simple architecture and unified output representation for reconstruction from arbitrary views. At the time of publication, the blog also provided a technical report, code, and demo links for method inspection and reproduction.
 
 ## Evidence and limitations
 
-The performance figures come from the company's self-reported evaluations, and the blog does not detail experimental setups or comparison conditions for each benchmark; reproducibility depends on the original repository.
+This short official introduction does not list datasets, metric definitions, computational costs, or task-level results, so the 35.7% and 23.6% figures must be read under the official comparison framing. The page is incomplete, and no additional capabilities or independent verification can be inferred.
 
 [Source](https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views)

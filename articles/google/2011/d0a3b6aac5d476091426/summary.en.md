@@ -1,30 +1,29 @@
 ---
 article_id: d0a3b6aac5d476091426
 source_content_hash: e3cc3174a41442e39f75dc66931fe28ff35179087dc12ad6ac524d994abbb8d6
-source_summary_hash: b62e25c51b313a5909263940f712a8d8f530c488f4722f59a569e638bb8d7b09
-generated_at: '2026-11-16T13:00:14+00:00'
+source_summary_hash: 8bbb5d606e0397402cd8a1dc2e1a5d72575cf8f6692abbafefe0ed451bfff662
+generated_at: '2026-12-17T05:40:43+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: You can now edit your documents on the go in 45 languages on Android
-  with Froyo
+model: glm-5.3-flash
+source_anchor: edit your documents on the go in 45 languages on Android with Froyo
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T13:00:14+00:00'
-  input_hash: 03ec7dd4c85611267197db8a144be1e913780ea17633b27dcf00fe14edd5b0ac
+  checked_at: '2026-12-17T05:42:43+00:00'
+  input_hash: a858e3d3c3b44700bccd42a448adfcd8b5ffe16a1cfc69088055aac6c3ce6154
 ---
 
-# Mobile Editing in Google Docs Now Available in 45 Languages
+# Not near your computer? Mobile editing in Google Docs now in 45 languages
 
-The blog announces mobile editing in Google Docs for 45 languages. Users can edit documents on Android devices running Froyo 2.2 and on iOS devices running version 3.0 or later, including the iPad. Users access Google Docs from a supported mobile device to edit documents while away from a computer.
+Google Docs mobile editing expanded to 45 languages, including Simplified and Traditional Chinese. Supported devices are Android Froyo (2.2) and iOS 3.0 and above (including iPad). Users can edit documents anywhere by visiting Google Docs on a supported mobile device.
 
 ## Practical use
 
-Useful for teams that need to work on Google Docs from mobile devices across Chinese, English, and the other listed languages.
+Helps Google Apps users (including Business, Government, and Education editions) understand mobile editing language coverage and device version requirements when choosing a device to work on documents while out.
 
 ## Evidence and limitations
 
-The source lists supported platforms and languages but gives no details about offline editing, feature completeness, device coverage, or editing performance.
+This is an official product update brief from March 2011 describing device and language support at that time only; it does not reflect the product's current functionality.
 
 [Source](https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html)

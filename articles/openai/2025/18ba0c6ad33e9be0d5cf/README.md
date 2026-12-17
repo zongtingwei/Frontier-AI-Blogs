@@ -1,17 +1,17 @@
-# GPT-5 系统卡更新：GPT-5.2
+# GPT-5 系统卡更新：介绍 GPT-5.2
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-12-11
 
-博客介绍 GPT‑5.2 是 GPT‑5 系列的最新模型家族，包括 GPT‑5.2 Instant（gpt-5.2-instant）和 GPT‑5.2 Thinking（gpt-5.2-thinking）。官方说明这些模型的安全缓解方法与此前 GPT‑5 系统卡和 GPT‑5.1 系统卡中描述的大体相同，本更新未详细展开具体评测数据。
+该页面是 OpenAI GPT-5 系统卡的更新说明，介绍 GPT-5.2 系列模型，并区分 GPT-5.2 Instant（gpt-5.2-instant）与 GPT-5.2 Thinking（gpt-5.2-thinking）。官方说明其安全缓解方法与此前 GPT-5 和 GPT-5.1 系统卡中描述的方法大体相同，详细模型介绍另见官方博客。
 
 ### 用途
 
-可快速了解 GPT‑5.2 的命名构成（Instant 与 Thinking 两个版本）以及其安全方案沿用此前系统卡这一官方定位，便于决定是否需要进一步查阅原系统卡内容。
+用于快速确认 GPT-5.2 的官方命名、两个变体及安全评估文档的索引位置，便于查找对应系统卡原文。
 
 ### 证据与限制
 
-本文为简短更新说明，未提供 GPT‑5.2 的具体能力评测、基准数据或新增安全措施细节；相关内容需参考其链接的 GPT‑5 与 GPT‑5.1 系统卡。
+仅为简短的指引性更新页，未包含具体安全评测数据或模型性能结果，细节需参考所链接的各版系统卡。
 
 [原文](https://openai.com/index/gpt-5-system-card-update-gpt-5-2)

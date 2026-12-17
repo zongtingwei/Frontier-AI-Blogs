@@ -1,28 +1,28 @@
 ---
 article_id: 661b1216b480a70cab7f
-source_content_hash: fb8a9e4ab7b68796126d69f3a086bcd2d64116632a587a0ee200c9887113d8b9
-generated_at: '2026-12-16T03:46:15+00:00'
+source_content_hash: a7474f4866b411b34de096fb9d3ebe75d8064c6d4c76c6b77e3890b4b66ae577
+generated_at: '2026-12-17T05:40:06+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: fb8a9e4ab7b68796126d
-source_anchor: Automated systems help detect potential violations, while human reviewers
-  play an integral role in identifying and disrupting malicious uses of AI
+batch_id: a7474f4866b411b34de0
+source_anchor: Human investigators review activity, connect related cases, and assess
+  behavior in context
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:46:14+00:00'
-  source_content_hash: fb8a9e4ab7b68796126d69f3a086bcd2d64116632a587a0ee200c9887113d8b9
+  checked_at: '2026-12-17T05:40:06+00:00'
+  source_content_hash: a7474f4866b411b34de096fb9d3ebe75d8064c6d4c76c6b77e3890b4b66ae577
   reading_scope: full_text
 ---
 
-# OpenAI 打击 AI 恶意使用专题页
+# OpenAI 打击 AI 恶意使用专题页：案例研究与报告索引
 
-这是 OpenAI 汇总其检测与打击 AI 恶意使用案例的介绍页。页面说明其流程为：自动系统检测潜在违规信号，人工审查者调查相关案例并评估行为，对违反条款的账户与网络采取处置行动，并在适当时发布报告。页面列出从 2024 年 2 月到 2026 年 6 月的多个恶意使用打击报告链接，包括俄罗斯虚假战争招募等案例。
+该页面汇总 OpenAI 检测与打击 AI 恶意使用的案例和报告，涵盖诈骗、恶意网络活动、隐蔽影响行动等行为，并介绍一个俄罗斯欺骗性战争招募的案例。官方说明其流程为四步：自动系统检测潜在违规信号，人工调查员审查活动并关联相关案件，对违反条款的账号和网络采取处置措施，并在适当时公布调查发现。页面列出自 2024 年 2 月至 2026 年 6 月的多份《Disrupting malicious uses of AI》报告链接。
 
-**阅读价值：**可快速了解 OpenAI 打击骗局、恶意网络活动、隐蔽影响行动等滥用的官方流程框架，并按时间索引各期详细报告原文。
+**阅读价值：**可用于查阅 OpenAI 历次恶意使用调查报告的原始出处，了解其检测、调查、处置与公开披露的工作流程，以及各案例中行为者的手法和平台的应对方式。
 
-**证据与限制：**页面本身仅为简短介绍与链接索引，各案例细节需阅读对应报告；内容以官方自述为准，检测与处置效果无独立验证。
+**证据与限制：**本页仅为索引和流程介绍，未包含各案例的具体技术细节；链接报告内容需另行查阅，页面信息反映发布时点情况。
 
 [原文](https://openai.com/index/disrupting-malicious-uses-of-ai)

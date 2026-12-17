@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SIA Lab focuses on pre-trained large language model technologies"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:30:38+00:00",
   "content_updated_at": "2026-12-17T03:28:36+00:00",
-  "path": "articles/bytedance/2024/ae6190f69bf6160ddf02"
+  "path": "articles/bytedance/2024/ae6190f69bf6160ddf02",
+  "classification_input_hash": "469c6a69560cee6d9fe56b1424c5e2eb2de2dfc3f83af0fb9a47702f4b43a541"
 }

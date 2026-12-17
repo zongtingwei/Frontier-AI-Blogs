@@ -54,10 +54,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "trains an auto-regressive transformer on these tokens under the next-token (or next-frame) prediction paradigm"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:45+00:00",
   "content_updated_at": "2026-12-17T03:28:00+00:00",
-  "path": "articles/bytedance/2025/c28a78f44544d261da4c"
+  "path": "articles/bytedance/2025/c28a78f44544d261da4c",
+  "classification_input_hash": "8fb6c9829df46ac2c31f3a7cda8d30f0383fcf385260449394ddb572d5fd4afe"
 }

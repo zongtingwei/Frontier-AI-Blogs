@@ -1,17 +1,17 @@
-# Seedream 4.0 Released: Beyond Drawing, Into Imagination
+# Seedream 4.0: Unified Image Generation, Editing, and Reasoning-Based Creation
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-09-09
 
-ByteDance's Seed team released Seedream 4.0 on 2025-09-09, an image generation and editing model with a unified architecture supporting text-to-image and general image editing from text, image, or combined inputs. It supports multi-image editing and composition, style switching, 4K generation, and adaptive aspect ratios, and acceleration techniques including adversarial distillation, distribution matching, quantization, and speculative decoding make DiT inference over ten times faster than Seedream 3.0. Official evaluations claim top industry standing on core metrics such as aesthetics and text rendering.
+Seedream 4.0 unifies text-to-image generation and general editing, supporting multi-image references and outputs, visual-signal control, in-context reasoning, text rendering, adaptive aspect ratios, and generation up to 4K. Its DiT, high-compression VAE, and fine-tuned SeedVLM are combined with joint training throughout post-training. The official blog reports more than tenfold training and inference speed gains over Seedream 3.0, using adversarial distillation, distribution matching, quantization, and speculative decoding to accelerate generation and reduce steps.
 
 ## Practical use
 
-Documents the model's feature scope and use cases at release, with examples like ad design, e-commerce retouching, virtual avatar generation, and floor-plan-to-rendering tasks, plus official explanations of joint generation-editing training and inference acceleration.
+The described functions apply to advertising retouching, character-derived design, floor-plan visualization, brand assets, and infographics. Its joint generation-editing training and multi-level inference optimizations also provide a reference for building and deploying multimodal creative systems.
 
 ## Evidence and limitations
 
-Performance comparisons are ByteDance self-reported, with no third-party reproduction data in the post. Feature availability reflects the publication date, and example images are officially curated, so real output quality varies by task.
+Capabilities and speed are official release-time claims. The evaluation figures in the text provide no checkable numerical results or complete test settings, and examples do not establish consistency for every prompt. Claims such as 10-step sampling matching 50-step sampling are limited to the stated experiments, while 4K output and few-second 2K generation depend on the inference configuration.
 
 [Source](https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination)

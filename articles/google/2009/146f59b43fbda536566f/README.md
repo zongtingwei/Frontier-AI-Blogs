@@ -1,17 +1,17 @@
-# Google Apps Directory Sync：基于 LDAP 同步用户和群组
+# Google Apps Directory Sync 根据 LDAP 自动配置用户和群组
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2009.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2009-04-30
 
-博客介绍 Google Apps Directory Sync，可依据 LDAP 系统（如 Microsoft Active Directory 或 Lotus Domino）中的用户数据，在 Google Apps 中自动配置用户和群组，并匹配现有组织架构。该功能当时适用于 Premier、Education 和 Partner 版本，仅提供美式英语。
+博客介绍，Google Apps Directory Sync 当时可依据 LDAP 系统中的用户数据，在 Google Apps 中自动配置用户和群组，以匹配现有组织结构。文中列举的目录系统包括 Microsoft Active Directory 和 Lotus Domino。功能覆盖 Premier、Education 和 Partner Editions，语言为 US English，并提供安装与下载说明入口。
 
 ### 用途
 
-帮助管理员了解如何通过 LDAP 目录自动同步 Google Apps 用户与群组，减少手工配置；文中给出下载安装说明和升级到 Premier 版本的指引。
+可供目录管理员参考如何将既有 LDAP 组织架构映射到 Google Apps 的用户和群组配置流程。
 
 ### 证据与限制
 
-为 2009 年历史产品公告，功能当时的版本和语言支持情况不代表现状；博客未提供具体技术细节，需参考文中链接的官方说明。
+原文只说明基于 LDAP 的自动配置，未证明双向同步、密码同步或其他目录支持；适用套餐和语言以当时公告为准。
 
 [原文](https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html)

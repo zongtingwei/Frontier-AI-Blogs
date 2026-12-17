@@ -1,17 +1,17 @@
-# VideoWorld: Learning Reasoning and Planning from Vision Alone
+# VideoWorld: An Experimental Model Learning Reasoning and Planning from Video Alone
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-02-10
 
-The Doubao (Seed) team, Beijing Jiaotong University, and the University of Science and Technology of China present VideoWorld, which attempts to learn rules, reasoning, planning, and decision-making from video without relying on a language model. Its Latent Dynamic Model compresses multi-frame visual changes into compact dynamic representations; the blog reports that a 300M-parameter model reached professional 5-dan level in 9×9 Go and generalized across several simulated robotic environments.
+VideoWorld was jointly proposed by the Doubao team, Beijing Jiaotong University, and the University of Science and Technology of China. Raw task videos are its only knowledge source: VQ-VAE and an autoregressive Transformer learn next-frame prediction, while a latent dynamics model compresses changes across frames into compact codes. The blog reports that a 300M-parameter model reached professional 5-dan level in 9×9 Go without reinforcement-learning search or rewards and generalized across tasks and environments in simulated robotics; its code and models were open-sourced at the time.
 
 ## Practical use
 
-It can support research on visual world models, video prediction, long-horizon planning, and learning without action annotations; the blog provides code, models, a paper, and a project homepage.
+It offers a research example of video learning without action annotations, compact dynamics representation, and long-horizon planning. Its Go and CALVIN latent-code visualizations and intervention experiments also support analysis of learned temporal dependencies.
 
 ## Evidence and limitations
 
-The reported results mainly come from Go and simulated robotic tasks. The blog explicitly notes remaining challenges in real-world video generation quality and cross-environment generalization, so the results do not establish real-world robotics or general intelligence capabilities.
+The main evidence comes from Go and simulated robotic manipulation, while high-quality real-world video generation and generalization across environments remain challenges. Latent-code clustering and interventions support the team's causal interpretation but do not prove general understanding of real-world causality.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source)

@@ -1,17 +1,17 @@
-# Using Hangouts Meet with Internet Explorer 11
+# Hangouts Meet Adds Limited Support for Internet Explorer 11
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-12-04
 
-Google added limited Hangouts Meet support in Microsoft Internet Explorer 11. Users must download and install the latest Google Video Support Plugin for Meet to run on Internet Explorer.
+The blog announced limited Hangouts Meet support in Microsoft Internet Explorer 11. Users had to download and install the latest Google Video Support Plugin for Meet to run in Internet Explorer. The functionality was fully available in both Rapid and Scheduled Release domains and across all G Suite editions, but it was off by default and required the plugin.
 
 ## Practical use
 
-Tells users who need Meet in IE 11 about the prerequisite of installing the video support plugin, with Help Center links covering supported browsers and limitations in IE.
+This documents the requirements, default state, and edition coverage for enabling Meet in IE11 at the time, with Help Center resources for supported browsers and usage limitations.
 
 ## Evidence and limitations
 
-Officially described as limited support with noted limitations; the feature is off by default and requires installing the plugin; per the announcement, it was fully available on both Rapid and Scheduled Release domains.
+The announcement explicitly describes the support as limited but does not enumerate those limitations. As a historical compatibility notice, it does not establish current support for IE11, the plugin, or its download link.
 
 [Source](https://workspaceupdates.googleblog.com/2019/12/use-hangouts-meet-with-internet.html)

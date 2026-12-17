@@ -1,17 +1,17 @@
-# ByteDance Seed1.5-Embedding: Training for General and Reasoning Retrieval
+# Training Methods and Leaderboard Results for the Seed1.5-Embedding Retrieval Model
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-05-12
 
-The ByteDance Seed team describes Seed1.5-Embedding’s two-stage contrastive-learning pipeline, reasoning-intensive retrieval data, MoE architecture, and Matryoshka Representation Learning, together with hard-negative mining, false-negative filtering, and synthetic data. The blog reports SOTA results on Chinese and English MTEB tasks and on the English BRIGHT reasoning-intensive retrieval leaderboard; its API was available on Volcano Ark at the time.
+The ByteDance Seed team describes an MoE two-tower embedding model based on Seed1.5, using bidirectional attention, two-stage contrastive learning, iterative hard-negative mining, false-negative filtering, and separately constructed general and reasoning-intensive retrieval data. MRL supports vectors from 256 to 2,048 dimensions, while the document tower uses no prompts so document vectors can be reused. The team reports then-state-of-the-art results on MTEB, CMTEB, and BRIGHT, with ablations showing that pre-finetuning, negative handling, and synthetic data improve different retrieval tasks.
 
 ## Practical use
 
-It can support vector retrieval systems for search, RAG, recommendation, classification, and clustering. MRL provides 256-, 512-, 1024-, and 2048-dimensional representations for trading off quality and storage.
+The article provides a concrete reference for training retrieval or RAG embedding models, including loss functions, negative handling, reasoning-retrieval data construction, and trade-offs between vector dimensions and storage overhead.
 
 ## Evidence and limitations
 
-SOTA, margin, and efficiency claims are the team’s reported results on MTEB and English BRIGHT; BRIGHT is not a Chinese leaderboard, and the blog does not provide a complete independently reproducible evaluation setup.
+The leaderboard and ablation results are reported by the team, and some detailed metrics appear only in images. Synthetic data was not used for Chinese retrieval, and leaderboard gains do not directly establish real-world search improvements; Volcano Ark API availability was a statement about that time.
 
 [Source](https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled)

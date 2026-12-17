@@ -44,10 +44,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the technical report on text-to-image generation, unveiling the technical details of the Seedream 2.0 image generation model"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T11:19:44+00:00",
   "content_updated_at": "2026-12-17T03:27:50+00:00",
-  "path": "articles/bytedance/2025/9446ae2c30ecd77ae19d"
+  "path": "articles/bytedance/2025/9446ae2c30ecd77ae19d",
+  "classification_input_hash": "a4a5e22009d03db437e7c22a0cad01f39924723d55f8c68bd336c0a8f444905e"
 }

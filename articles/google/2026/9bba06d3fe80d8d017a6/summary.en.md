@@ -1,29 +1,29 @@
 ---
 article_id: 9bba06d3fe80d8d017a6
-source_content_hash: aceacbbf3244435dec9def03ac299c9bfd1863dfc98948aebd63ff509e04c230
-source_summary_hash: ceac9dc24f48816ed7d65075bc1c0f9b08fc8418082e2ee6024f463a19e6f972
-generated_at: '2026-11-16T08:44:57+00:00'
+source_content_hash: bbdd8473c07089ec07aca3a27e50a234c189dfb12e82c66f772d455d7848c668
+source_summary_hash: 949aa0f24ac2eacedf1abd687d9236ab451b3700aed6d2751bb4f251dfa08280
+generated_at: '2026-12-16T12:53:47+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: giving users an interactive, visual way to explore topics layer-by-layer
+model: k3.1-pro-highspeed
+source_anchor: each scene unfolds into interactive nodes with guided explanations
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:36+00:00'
-  input_hash: 1857c58d1816d816efa33c22261fce6e3c8dc19ef2b21abffb972f05197b29eb
+  checked_at: '2026-12-16T12:53:47+00:00'
+  input_hash: 9340188f5f36c6113a1a6d432e17cb0fb2705a01d68133b924c95b07d44f530b
 ---
 
-# Immersive explorations now available in the Gemini app
+# Immersive interactive explorations in the Gemini app
 
-Google announced a new immersive explorations library in the Gemini app, letting users explore topics layer-by-layer by clicking interactive nodes — examples include Silk Road trade routes, the inside of a jet engine, and the physics of lightning, from planetary scale down to molecules and atoms. The feature is accessible via 'Try immersive explorations' in the Gemini student hub, works on web and mobile, and will later be reachable directly in chat, with audio narration planned. It supports English, Indonesian, Hindi, Brazilian Portuguese, French, and Simplified Chinese; other-language users currently see an English interface.
+The blog introduced a library of immersive explorations in the Gemini app, using interactive nodes and guided explanations to examine topics such as the Silk Road, jet engines, and lightning layer by layer, from planetary scales down to molecules and atoms. At the time, the library was accessible through the student hub or a dedicated web page on web and mobile. Direct access within Gemini chats and audio narration for each layer were still planned for later.
 
 ## Practical use
 
-Helps teachers and students understand where to find the feature, its language support, and which accounts can use it (Education versions and personal accounts), making it easier to decide whether to adopt this layered visual learning tool in teaching.
+The feature provided a visual, layered way to inspect complex subjects and progressively move from broad context to detailed components, supporting self-directed exploration and guided teaching.
 
 ## Evidence and limitations
 
-This is an official Google Workspace announcement describing availability at launch, with no independent evaluation data; audio narration and in-chat access were not yet live, and language support may change.
+The initial languages were English, Indonesian, Hindi, Brazilian Portuguese, French, and simplified Chinese; all other language users received an English-only experience. Student hub access was limited to Education Fundamentals, Standard, and Plus, while the dedicated page covered Workspace, Workspace Individual, and personal accounts. There were no admin or end-user settings.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html)

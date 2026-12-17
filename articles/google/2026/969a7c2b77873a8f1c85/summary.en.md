@@ -1,29 +1,29 @@
 ---
 article_id: 969a7c2b77873a8f1c85
-source_content_hash: 8fed263fc570f548768812e5d676372060c70a802e0888e4e16b23ba17eab818
-source_summary_hash: 4932744a62e0f4eb4812ff2f4d70ce09541577783a61a4002ad0b9709b3b3057
-generated_at: '2026-11-16T08:44:57+00:00'
+source_content_hash: 1f2be9ff22aecc234a28b498db9783cbb8aad15e0bbc2c6a7b353e72772f1762
+source_summary_hash: 4240fcc303b28cc41fab1f4edadd80984b37e1817214f86575f840a042191cad
+generated_at: '2026-12-16T12:53:50+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: extract a video's audio as a standalone clip that can play
+model: k3.1-pro-highspeed
+source_anchor: With this update, you can extract a video's audio as a standalone clip
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T08:48:38+00:00'
-  input_hash: 763709c7496dbaf8926932995e88e40a2fc128c2fb89c4857192eaec3a8262ff
+  checked_at: '2026-12-16T12:53:50+00:00'
+  input_hash: fabd8873fb71012447d06854bcb79362efa79e15ac9c498e7467f0a2efb41d2b
 ---
 
-# Extract audio tracks in Google Vids
+# Extract standalone audio tracks in Google Vids
 
-Google Vids now lets users separate the audio track from a video clip into a standalone audio clip with one click. Previously audio and video could only be muted together and were tied to a scene; after the update, audio can be trimmed, moved, or deleted independently and can play across multiple scenes, without affecting the video clip's timeline. The feature rolls out gradually starting October 19, 2026, with no admin or user settings required.
+Google Vids added single-click audio extraction, separating a video clip's sound into a standalone timeline clip that could play beneath other videos or span multiple scenes. The detached audio could be trimmed, moved, or deleted independently, rather than remaining bound to the original video and scene, making voiceover customization and cross-scene alignment easier.
 
 ## Practical use
 
-Users of Google Vids can separate audio to create custom voiceovers, remove background noise, or align audio tracks across scenes, with independent audio editing that does not affect the video timeline.
+Creators could rework voiceovers, address distracting background audio, and rearrange audiovisual timing without disrupting the original video clip's timing.
 
 ## Evidence and limitations
 
-The rollout is gradual and may take up to 15 days to reach all users. It applies to all Google Workspace customers, Workspace Individual subscribers, and personal Google accounts.
+The independent editing operations explicitly listed were trimming, moving, and deleting; automatic noise removal was not announced. There were no admin or end-user settings. Gradual rollout of up to 15 days began October 19, 2026 for Workspace, Workspace Individual, and personal account users.
 
 [Source](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html)

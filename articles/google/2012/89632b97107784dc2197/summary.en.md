@@ -1,30 +1,30 @@
 ---
 article_id: 89632b97107784dc2197
 source_content_hash: 78f7e19bba66c05a809f9b7ef79c77774f8806c018aef687858764674dd1828b
-source_summary_hash: aed5c41fb23b55a2b089166e42beddc12ca5ce1c199ab85910f9a2a1c87b4b97
-generated_at: '2026-11-16T12:45:27+00:00'
+source_summary_hash: 24bee62c51970dcbe2563913ad916accd82d0664d7624b767d449a91c0b030b0
+generated_at: '2026-12-17T05:36:31+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: manage routing and basic filtering of email to on-premise systems as
-  well as email to Google Apps users
+model: k3.1-pro-highspeed
+source_anchor: Google Apps administrators can use a new feature in the administrator
+  control panel to manage routing
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T12:45:28+00:00'
-  input_hash: 69ffce0c7e9212a77fda241b22e44c3ff9569d683bcf99408c4f55de7170d55e
+  checked_at: '2026-12-17T05:36:31+00:00'
+  input_hash: 640afde7eb7ae1843c95970014ecb0ff0c4291773309d1c05a725fe30e0523bf
 ---
 
-# Delivery Manager: A New Way to Manage Email Routing
+# Delivery Manager for Email Routing and Basic Filtering
 
-The blog introduces Delivery Manager, a new feature in the administrator control panel that lets Google Apps administrators manage routing and basic filtering of email to on-premise systems as well as to Google Apps users. The changes are part of the integration of Postini and Google Apps.
+The blog described a new administrator control-panel feature for managing routing and basic filtering of email sent to on-premise systems and to Google Apps users. The changes were part of the integration of Postini and Google Apps, supported all languages, and covered Google Apps plus its Business, Government, and Education editions.
 
 ## Practical use
 
-Administrators can learn to configure email routing and basic filtering rules in one place in the control panel; applicable to Google Apps, Business, Government and Education editions.
+Helps administrators reviewing the historical release locate the unified control-panel entry point for mail delivery to on-premise systems and Google Apps users.
 
 ## Evidence and limitations
 
-The blog only outlines the feature and edition applicability, without configuration steps or filtering details; the description reflects a 2012 official update.
+The announcement did not describe specific routing rules, filtering conditions, migration steps, or compatible on-premise systems, and it does not establish more advanced email-security capabilities.
 
 [Source](https://workspaceupdates.googleblog.com/2012/08/delivery-manager-new-way-to-manage.html)

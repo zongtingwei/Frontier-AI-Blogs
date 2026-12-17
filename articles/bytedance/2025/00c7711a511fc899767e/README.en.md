@@ -1,17 +1,17 @@
-# UltraMem Ultra-Sparse Architecture Reduces MoE Inference Cost
+# UltraMem: An Ultra-Sparse Architecture for Reducing Memory-Access Overhead
 
 [ByteDance Seed blogs](../../../../indexes/en/bytedance/README.md) · [Browse by year](../../../../indexes/en/bytedance/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-02-12
 
-The ByteDance Doubao team introduces UltraMem, an ultra-sparse model that extends the PKM sparse-memory design through architectural changes, improved value retrieval, and implicit parameter expansion. The blog reports 2×–6× faster inference and up to 83% lower inference cost than MoE under matched parameter and activation conditions, with better performance at some model scales; the paper was accepted by ICLR 2025.
+The blog introduces ByteDance Doubao team's UltraMem. Building on PKM, it splits a single large memory layer into multiple smaller distributed layers with skip-layer connections, improves value retrieval through TDQKR, and uses IVE to expand sparse parameters implicitly. The team reports better performance than MoE at equal parameter and activation counts, 2–6 times faster inference, and cost reductions of up to 83%. At common batch sizes, memory-access cost approaches that of a Dense model with equal computation; the paper had been accepted by ICLR 2025.
 
 ## Practical use
 
-It provides an architectural reference for latency-sensitive inference, code completion, and scalable sparse models, particularly multi-layer memory, TDQKR retrieval, and Implicit Value Expansion.
+It supports comparisons of memory access and scaling among MoE, PKM, and ultra-sparse memory networks in small-batch inference, and offers reference designs for parallel memory access, retrieval scoring, and virtual-to-physical memory mapping.
 
 ## Evidence and limitations
 
-The results come from the experiments and comparison settings described in the blog and cannot be directly generalized to every batch size, hardware platform, or task. The post also identifies open issues in sparse-parameter optimization and activation strategies, especially at extremely large batch sizes.
+The speed and cost figures are team-reported results under specific experimental conditions. Performance advantages were shown mainly at 680M and 1.6B activated parameters, gains saturate as sparsity decreases, and the general speed advantage does not extend to extreme batches of tens of thousands.
 
 [Source](https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe)
