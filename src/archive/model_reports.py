@@ -30,6 +30,7 @@ from pypdf import PdfReader
 import requests
 from archive.cli_json import post as model_post, ContentRestricted, report_overview
 
+from archive.report_repositories import ORIGINALS
 from archive.pipeline import ROOT, read_json, write_json, now, article_id, extract
 
 HUBS = {'openai': 'https://deploymentsafety.openai.com/',
@@ -142,17 +143,40 @@ def pdf_url(url):
 
 
 def pdf_source_url(url):
+    url = ORIGINALS.get(url, url)
     parts = urlsplit(url)
-    if parts.hostname == 'github.com' and re.match(r'^/[^/]+/[^/]+/blob/.+\.pdf$', parts.path, re.I):
-        return urlunsplit(('https', 'github.com', parts.path.replace('/blob/', '/raw/', 1), '', ''))
+    if parts.hostname == 'github.com' and re.match(r'^/[^/]+/[^/]+/(blob|tree)/.+\.pdf$', parts.path, re.I):
+        path = parts.path.split('/')
+        path[3] = 'raw'
+        return urlunsplit(('https', 'github.com', '/'.join(path), '', ''))
     return url
+
+
+def merge_pending_aliases(inventory):
+    # Older blog scans queued viewer URLs independently of the README's PDF.
+    for alias, original in ORIGINALS.items():
+        key = article_id(alias)
+        previous = inventory.get(key)
+        target = inventory.get(article_id(original))
+        if not previous or not target or previous.get('status') != 'pending':
+            continue
+        if previous.get('fetched') or previous.get('record_id'):
+            continue
+        for field in ('discovered_via', 'discovered_by', 'contexts'):
+            for item in previous.get(field, []):
+                if item not in target.setdefault(field, []):
+                    target[field].append(item)
+        if alias not in target.setdefault('source_aliases', []):
+            target['source_aliases'].append(alias)
+        del inventory[key]
 
 
 def discover(records, inventory, root=ROOT):
     statuses = {}
     previous_states = read_json(root / 'state/report-sources.json', {})
     def add(url, publisher, origin, **details):
-        url = normalize(url)
+        source = normalize(url)
+        url = ORIGINALS.get(source, source)
         from archive.report_ownership import official_publisher
         # Discovery has no PDF hash or author text yet. Keep the citing company
         # only as a candidate hint; persist() still requires verified ownership.
@@ -162,6 +186,8 @@ def discover(records, inventory, root=ROOT):
         rid = article_id(url)
         entry = inventory.setdefault(rid, dict(id=rid, url=url, publisher=publisher,
             first_seen_at=now(), status='pending', discovered_via=[]))
+        if source != url and source not in entry.setdefault('source_aliases', []):
+            entry['source_aliases'].append(source)
         if owner:
             entry['publisher'] = owner
         if discovered_by not in entry.setdefault('discovered_by', []):
@@ -239,6 +265,7 @@ def discover(records, inventory, root=ROOT):
     for item in seeds:
         details = {k:v for k,v in item.items() if k not in ('url', 'publisher', 'provenance')}
         add(item['url'], item['publisher'], item['provenance'], **details)
+    merge_pending_aliases(inventory)
     # Inventory-only Actions runs do not rescan GitHub. Retain the dated baseline for the local pass.
     for publisher, state in previous_states.items():
         if publisher not in HUBS:
@@ -429,30 +456,45 @@ def report_publisher(entry, fetched, existing=None):
     raise ValueError('Report publisher requires current ownership evidence')
 
 
+# Full-text reviewed repository editions, keyed by the earlier PDF's SHA-256.
+# Never fold a changed PDF into an existing paper just because the titles match.
+EARLIER_EDITIONS = {
+    'c3dfdc5d6186fe2b0e73bbe89933729b51fd2d2fca8f6d438cbb34a614e433b5': 'https://arxiv.org/pdf/2509.17765',
+}
+
+
 def preserve_older_arxiv(entry, fetched, decision, records, root):
     """Keep a cited earlier PDF without downgrading the current unversioned record."""
     link = re.fullmatch(r'(https://arxiv\.org/pdf/(\d{4}\.\d{4,5}))v(\d+)', fetched['final_url'])
-    if not link or fetched['format'] != 'pdf':
+    base = EARLIER_EDITIONS.get(fetched['file_hash'])
+    if fetched['format'] != 'pdf' or not (link or base):
         return False
-    base, number, version = link.groups()
+    if link:
+        base, number, version = link.groups()
     existing = next((r for r in records.values() if r.get('kind') == 'model_report'
                      and r.get('canonical_url') == base), None)
     if not existing or existing['publisher'] != entry['ownership']['publisher']:
         return False
     folder = root / existing['path']
     cache = root / '.cache/model-reports' / entry['id']
-    stamp = re.compile(r'arXiv:' + re.escape(number) + r'v(\d+)\b')
-    current = stamp.search((folder / 'original.md').read_text().split('## Page 2', 1)[0])
     text = (cache / 'body.md').read_text()
-    older = stamp.search(text.split('## Page 2', 1)[0])
-    if not current or not older or older[1] != version or int(current[1]) <= int(version):
-        return False
+    if link:
+        stamp = re.compile(r'arXiv:' + re.escape(number) + r'v(\d+)\b')
+        current = stamp.search((folder / 'original.md').read_text().split('## Page 2', 1)[0])
+        older = stamp.search(text.split('## Page 2', 1)[0])
+        if not current or not older or older[1] != version or int(current[1]) <= int(version):
+            return False
     from archive.classification import quote_present
     data = (cache / 'original.pdf').read_bytes()
     digest = fetched['file_hash']
-    if (sha(data) != digest or sha(text) != fetched['content_hash'] or
-            not quote_present(entry['ownership']['evidence'], text)):
-        raise ValueError('Unverified arXiv edition: ' + entry['id'])
+    proof = entry['ownership']
+    if proof.get('method') == 'official_publication_url':
+        from archive.report_ownership import official_publisher
+        verified = proof['evidence'] == fetched['final_url'] and official_publisher(proof['evidence']) == existing['publisher']
+    else:
+        verified = quote_present(proof['evidence'], text)
+    if sha(data) != digest or sha(text) != fetched['content_hash'] or not verified:
+        raise ValueError('Unverified report edition: ' + entry['id'])
     if not any(v['file_hash'] == digest for v in existing['revisions']):
         path = 'files/' + digest + ('.large.pdf' if len(data) > 95 * 1024 * 1024 else '.pdf')
         (folder / path).write_bytes(data)

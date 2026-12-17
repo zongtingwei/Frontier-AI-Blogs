@@ -120,11 +120,20 @@ def cycle(runtime, args):
             blog = stage(args, True)
             if blog['status'] == 'success' and blogs_ready(Path(blog['worktree'])):
                 write_json(checkpoint, blog)
+                ready = True
             pages_sync.sync(blog, runtime, False)
         except Exception as exc:
             print('Blog phase needs attention, continuing reports:', type(exc).__name__, flush=True)
     saved = stage(args, False)
     with daily.writer_lock(runtime / 'writer.lock'):
+        if not ready:
+            # A reports-only checkout can inherit a successful scheduled scan
+            # even when this run's more recent blog review failed.
+            latest = read_json(runtime / 'status.json', {})
+            if latest.get('commit') == saved['commit']:
+                latest.update(status='partial', retry_phase='blogs')
+                write_json(runtime / 'status.json', latest)
+            raise RuntimeError('Reports archived, blog scan or review still incomplete')
         ready = up_to_date(runtime, saved) and reports_ready(Path(saved['worktree']), saved)
     require(ready, 'Incomplete or changed archive, retry required')
     return finish(runtime, saved, args)

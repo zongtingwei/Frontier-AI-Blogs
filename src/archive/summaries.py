@@ -19,7 +19,7 @@ import unicodedata
 
 import yaml
 
-from archive.pipeline import ROOT, read_json, write_json, now, summary_current
+from archive.pipeline import ROOT, read_json, write_json, now, summary_current, summary_length_valid
 from archive.reader import table, folded_months, split_frontmatter
 
 CACHE = ROOT / '.cache/summary-backfill'
@@ -176,8 +176,7 @@ def validate_summary(item, rec, text):
         errors.append('article ID mismatch')
     if han_count(item['title_zh']) < 2:
         errors.append('Chinese title missing')
-    minimum = 25 if rec.get('word_count', 0) < 150 else 60
-    if han_count(item['summary']) < minimum:
+    if not summary_length_valid(rec, item['summary']):
         errors.append('summary too short or not Chinese')
     if han_count(item['value']) < 8 or han_count(item['limitations']) < 8:
         errors.append('value or limitations missing')

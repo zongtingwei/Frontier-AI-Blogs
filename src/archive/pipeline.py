@@ -59,6 +59,11 @@ def read_json(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def summary_length_valid(rec, summary):
+    minimum = 25 if rec.get('word_count', 0) < 150 else 60
+    return len(re.findall(r'[\u3400-\u9fff]', summary)) >= minimum
+
+
 def summary_current(rec):
     if not rec.get('path'):
         return False
@@ -66,15 +71,26 @@ def summary_current(rec):
     if not path.exists():
         return False
     try:
-        raw_header, _ = split_frontmatter(path.read_text())
+        raw_header, content = split_frontmatter(path.read_text())
         header = yaml.safe_load(raw_header)
-        return header.get('source_content_hash') == rec.get('content_hash')
+        if header.get('source_content_hash') != rec.get('content_hash'):
+            return False
+        # A recount can change the minimum even with identical source bytes.
+        # Requeue short structured summaries before the final bilingual audit.
+        if 'source_anchor' in header:
+            _, _, body = content.strip().partition('\n\n')
+            summary, marker, _ = body.partition('\n\n**阅读价值：**')
+            return bool(marker) and summary_length_valid(rec, summary)
+        return True
     except (ValueError, AttributeError, yaml.YAMLError):
         return False
 
 
 def accepted(url, source):
     p = urlsplit(url)
+    # The Claude sitemap also lists the RSS feed beside its articles.
+    if p.hostname == 'claude.com' and p.path.rstrip('/').endswith('/rss.xml'):
+        return False
     return (p.netloc == source['host'] and
             canonical(url) not in source.get('non_blog_urls', {}) and
             any(re.search(x, p.path) for x in source['paths']) and
@@ -363,6 +379,13 @@ def archive_excerpt(data, body):
     return 'Selected excerpts on disclosure and remediation\n\n' + '\n\n'.join(passages)
 
 
+def reading_word_count(body):
+    """Estimate prose length from visible words, excluding link targets and HTML tags."""
+    visible = re.sub(r'</?[A-Za-z][^<>\n]*>', ' ', body)
+    visible = re.sub(r'https?://[^\s)<>]+', ' ', visible)
+    return len(re.findall(r'[A-Za-z0-9]+', visible)) + len(re.findall(r'[\u3400-\u9fff]', visible)) // 2
+
+
 def fetch_article(record, client, topics):
     rec = dict(record)
     headers = {}
@@ -419,6 +442,8 @@ def fetch_article(record, client, topics):
             data['date_source'] = rec.get('date_source') if data['published_at'] else None
         content_hash = hashlib.sha256(body.encode()).hexdigest()
         event = 'new' if not rec.get('content_hash') else ('updated' if rec['content_hash'] != content_hash else 'unchanged')
+        # Keep extraction checks above independent of the reading-time estimate.
+        reading_words = reading_word_count(body)
         rec.update(data, content_hash=content_hash, word_count=reading_words,
                    extractor_version=2,
                    content_quality='reference_page' if reference_page else ('short_page' if reading_words < 150 else 'extracted'),

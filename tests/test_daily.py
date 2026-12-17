@@ -422,3 +422,22 @@ def test_source_review_rejects_factual_error_before_any_summary_is_saved(tmp_pat
     assert not enrich.chinese(rec, 'test-key', 'glm', threading.Event())
     assert len(attempts) == 3 and attempts[1]['corrections_required'] == ['Wrong numeric unit.']
     assert not (tmp_path / rec['path'] / 'summary.zh.md').exists()
+
+
+def test_retry_same_commit_only_on_unchanged_remote(monkeypatch):
+    from types import SimpleNamespace
+    from archive import daily
+    monkeypatch.setattr(daily.time, 'sleep', lambda _: None)
+    for remote, expected, attempts in [('parent', True, 2), ('head', True, 1), ('other', False, 1)]:
+        pushes = []
+        def git(work, *args, **kwargs):
+            if 'push' in args:
+                pushes.append(args)
+                return SimpleNamespace(returncode=int(len(pushes) == 1))
+            if args[0] == 'fetch':
+                return SimpleNamespace(returncode=0)
+            return SimpleNamespace(stdout={'HEAD':'head','HEAD^':'parent','origin/main':remote}[args[-1]])
+        monkeypatch.setattr(daily, 'git', git)
+        assert daily.push_commit('work') == expected
+        assert len(pushes) == attempts
+        assert all(cmd[-1] == 'HEAD:refs/heads/main' for cmd in pushes)

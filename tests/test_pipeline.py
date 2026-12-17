@@ -213,6 +213,30 @@ def test_summary_becomes_stale_when_original_changes(tmp_path, monkeypatch):
     assert not summary_current({'path':'article', 'content_hash':'v2'})
 
 
+def test_reading_word_count_ignores_urls_and_markup_but_keeps_link_labels():
+    from archive.pipeline import reading_word_count
+    body = ('[Google Calendar](https://example.org/path/to/file?x=1) '
+            '<a href="https://example.org/a/b/c">Play Store</a> 官方日历 '
+            '[https://example.org/docs](https://example.org/docs)')
+    assert reading_word_count(body) == 6
+
+
+def test_recount_requeues_short_summary_even_with_unchanged_hash(tmp_path, monkeypatch):
+    import archive.pipeline as p
+    monkeypatch.setattr(p, 'ROOT', tmp_path)
+    rec = dict(path='article', content_hash='v1', word_count=149)
+    folder = tmp_path / rec['path']
+    folder.mkdir()
+    path = folder / 'summary.zh.md'
+    template = '---\nsource_content_hash: v1\nsource_anchor: example\n---\n\n# 标题\n\n{}\n\n**阅读价值：**说明'
+    path.write_text(template.format('文' * 59))
+    assert p.summary_current(rec)
+    rec['word_count'] = 150
+    assert not p.summary_current(rec)
+    path.write_text(template.format('文' * 60))
+    assert p.summary_current(rec)
+
+
 def test_extractor_upgrade_bypasses_http_cache(monkeypatch):
     import archive.pipeline as p
     body = 'A scientific study with measured evidence and clearly reported limitations. ' * 20
@@ -304,3 +328,10 @@ def test_changelog_collects_dated_entry_without_related_updates():
     assert 'from your wrist' in item['body']
     assert 'Earlier updates' not in item['body']
     assert not item['resources']
+
+
+def test_claude_feed_is_not_an_article():
+    source = dict(host='claude.com', paths=['^/resources/articles/[^/]+$', '^/changelog/[^/]+$'])
+    assert not accepted('https://claude.com/resources/articles/rss.xml', source)
+    assert accepted('https://claude.com/resources/articles/using-rss', source)
+    assert accepted('https://claude.com/changelog/claude-comes-to-apple-watch', source)

@@ -33,6 +33,8 @@ def chinese(rec, key, provider, stop):
     prompt = (ROOT / 'config/summary-prompt.txt').read_text()
     if rec.get('kind') == 'model_report':
         prompt += '\n本条是技术报告或 System/Model Card，依据以下报告全文独立总结，不能复用发布博客摘要。用“报告”称呼。summary 用约300至500个汉字，说明模型或方法、训练或评测设置、关键结果及重要边界，保留必要数值。PDF正文有页码标记，source_anchor 只选一页内的连续原文。'
+    elif rec.get('word_count', 0) >= 150:
+        prompt += '\n本条 summary 正文至少 60 个汉字（英文、标点及其他字段均不计入）。请用原文明确给出的适用对象、操作步骤、范围或限制充实内容，禁止添加原文未提到的细节。'
     prompt += '\n返回 JSON 对象 {"summaries": [一个摘要对象]}，字段为 article_id,title_zh,summary,value,limitations,source_anchor。'
     issues = []
     reading_scope = 'full_text'

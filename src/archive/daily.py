@@ -9,6 +9,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import time
 import uuid
 from zoneinfo import ZoneInfo
 
@@ -157,16 +158,29 @@ def publish(work, message):
     email = git(CODE_ROOT, 'config', '--get', 'user.email').stdout.strip()
     git(work, '-c', f'user.name={name}', '-c', f'user.email={email}',
         'commit', '--quiet', '-m', message)
-    result = git(work, 'push', 'origin', 'HEAD:refs/heads/main', check=False)
-    if result.returncode == 0:
-        return True
-    # Rebuild on a newer head only; do not misclassify authentication/network failures as races.
-    git(work, 'fetch', '--quiet', 'origin', 'main')
-    parent = git(work, 'rev-parse', 'HEAD^').stdout.strip()
-    remote = git(work, 'rev-parse', 'origin/main').stdout.strip()
-    if parent == remote:
-        raise RuntimeError('Publication failed without a concurrent update; results retained for retry')
-    return False
+    return push_commit(work)
+
+
+def push_commit(work):
+    # Retry the already validated commit. A dropped acknowledgement can mean
+    # that the server accepted it, so check the remote before uploading again.
+    head = git(work, 'rev-parse', 'HEAD').stdout.strip()
+    for attempt in range(3):
+        result = git(work, '-c', 'lfs.concurrenttransfers=2', '-c', 'lfs.activitytimeout=120',
+                     'push', 'origin', 'HEAD:refs/heads/main', check=False)
+        if result.returncode == 0:
+            return True
+        fetched = git(work, 'fetch', '--quiet', 'origin', 'main', check=False)
+        if fetched.returncode == 0:
+            remote = git(work, 'rev-parse', 'origin/main').stdout.strip()
+            if remote == head:
+                return True
+            if remote != git(work, 'rev-parse', '--verify', 'HEAD^', check=False).stdout.strip():
+                return False
+        if attempt < 2:
+            print('Push unconfirmed, retrying commit', head[:12], flush=True)
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError('Unable to confirm publication of retained commit ' + head)
 
 
 def execute(args):

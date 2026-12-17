@@ -106,3 +106,22 @@ def test_recover_failures_then_skip_completed_day(tmp_path, monkeypatch):
     args.confirm_browser = None
     assert job.cycle(tmp_path, args)['status'] == 'complete'
     assert calls == ['blog','preview','report','report','final','final']
+
+
+def test_failed_blog_review_cannot_be_hidden_by_report_success(tmp_path, monkeypatch):
+    args = SimpleNamespace(verify_only=False, confirm_browser=None)
+    path = tmp_path / 'status.json'
+    def stage(args, blogs):
+        if blogs:
+            raise ValueError('failed blog review')
+        result = dict(status='success', scope='all', worktree=str(tmp_path), commit='report')
+        write_json(path, result)
+        return result
+    monkeypatch.setattr(job, 'stage', stage)
+    monkeypatch.setattr(job, 'up_to_date', lambda rt, state, **kwargs: state.get('status') == 'success')
+    monkeypatch.setattr(job, 'reports_ready', lambda work, state: True)
+    with pytest.raises(RuntimeError, match='blog scan or review'):
+        job.cycle(tmp_path, args)
+    status = job.read_json(path, {})
+    assert status['status'] == 'partial'
+    assert status['retry_phase'] == 'blogs'

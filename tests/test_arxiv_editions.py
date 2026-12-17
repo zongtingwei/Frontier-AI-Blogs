@@ -30,3 +30,25 @@ def test_cited_older_edition_does_not_replace_current_record(tmp_path):
     assert read_json(folder/'metadata.json', {}) == record
     assert (folder/record['revisions'][1]['path']).read_bytes() == b'%PDF-3'
     assert record['revisions'][1]['ownership']['file_hash'] == m.sha(b'%PDF-3')
+
+
+def test_repository_edition_requires_reviewed_hash(tmp_path, monkeypatch):
+    base = 'https://arxiv.org/pdf/2509.17765'
+    url = 'https://raw.githubusercontent.com/QwenLM/Qwen3-Omni/main/assets/Qwen3_Omni.pdf'
+    records = {'current': dict(id='current', kind='model_report', publisher='qwen',
+                               canonical_url=base, path='paper', revisions=[], file_hash='current')}
+    (tmp_path/'paper/files').mkdir(parents=True)
+    cache = tmp_path/'.cache/model-reports/mirror'
+    cache.mkdir(parents=True)
+    data = b'%PDF-repository-edition'
+    text = 'Qwen Team'
+    (cache/'body.md').write_text(text)
+    (cache/'original.pdf').write_bytes(data)
+    entry = dict(id='mirror', url=url, discovered_via=[url], publisher='qwen')
+    fetched = dict(format='pdf', final_url=url, file_hash=m.sha(data), content_hash=m.sha(text))
+    monkeypatch.setitem(m.EARLIER_EDITIONS, m.sha(data), base)
+    assert m.persist(entry, fetched, {}, records, tmp_path) == 'unchanged'
+    assert entry['record_id'] == 'current'
+    assert records['current']['file_hash'] == 'current'
+    assert records['current']['revisions'][0]['ownership']['evidence'] == url
+    assert not m.preserve_older_arxiv(entry, dict(fetched, file_hash=m.sha(b'changed')), {}, records, tmp_path)

@@ -50,6 +50,32 @@ def test_pdf_validator_rejects_html_and_image_only_documents():
         m.extract_pdf(output.getvalue())
 
 
+def test_report_download_aliases():
+    assert m.pdf_source_url('https://github.com/QwenLM/Qwen3-Omni/tree/main/assets/Qwen3_Omni.pdf') == (
+        'https://github.com/QwenLM/Qwen3-Omni/raw/main/assets/Qwen3_Omni.pdf')
+    assert m.pdf_source_url('https://hy.tencent.ai/Hy4_system_card.pdf') == (
+        'https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf')
+    for url in ('https://hy.tencent.ai/other.pdf', 'https://github.com/QwenLM/Qwen3-Omni/tree/main/assets'):
+        assert m.pdf_source_url(url) == url
+
+
+def test_only_unfetched_viewer_alias_merges_into_existing_pdf():
+    alias = 'https://hy.tencent.ai/Hy4_system_card.pdf'
+    pdf = m.pdf_source_url(alias)
+    card = dict(status='archived', url=pdf, discovered_via=['readme'], fetched={'file_hash': 'verified'})
+    viewer = dict(status='pending', url=alias, discovered_via=['blog'], contexts=[{'label': 'Hy4'}])
+    inventory = {m.article_id(alias): viewer, m.article_id(pdf): card}
+    m.merge_pending_aliases(inventory)
+    assert list(inventory.values()) == [card]
+    assert card['contexts'] == viewer['contexts']
+    assert card['discovered_via'] == ['readme', 'blog']
+    assert card['source_aliases'] == [alias]
+    assert card['fetched']['file_hash'] == 'verified'
+    inventory[m.article_id(alias)] = dict(viewer, fetched={'file_hash': 'different'})
+    m.merge_pending_aliases(inventory)
+    assert len(inventory) == 2
+
+
 def test_github_report_uses_raw_bytes_without_changing_source(monkeypatch, tmp_path):
     from types import SimpleNamespace
     entry = dict(id='report', url='https://github.com/QwenLM/Model/blob/main/assets/report.pdf')
