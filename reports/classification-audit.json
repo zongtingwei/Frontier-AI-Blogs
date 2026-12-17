@@ -1,57 +1,14 @@
 {
-  "checked_at": "2026-12-17T06:12:44+00:00",
-  "scope": "blogs",
-  "total": 10363,
-  "reviewed": 10363,
+  "checked_at": "2026-12-17T06:22:19+00:00",
+  "scope": "all",
+  "total": 11185,
+  "reviewed": 11185,
   "pending": 0,
-  "changed": 5,
+  "changed": 0,
   "topics": {
-    "llm": 3009,
-    "productivity": 6395,
-    "life-sciences": 478
+    "llm": 3619,
+    "productivity": 6500,
+    "life-sciences": 543
   },
-  "changes": [
-    {
-      "article_id": "3b715ea69722289b3223",
-      "title": "Introducing group chats in ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6f42239c080ae4968575",
-      "title": "How Curative is building a national provider network with agents on Claude",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "39358eeccb703a6614c0",
-      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "001cd33c965241bc7333",
-      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a91f693ccfefbc443422",
-      "title": "Diluting poisoned fine-tuning data can strengthen its effect",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
