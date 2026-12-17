@@ -28,7 +28,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 5
+## Revised blog posts · 8
 
 <details>
 <summary><strong>2026-12</strong> · 4 blog posts</summary>
@@ -39,6 +39,17 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;10 | [Accept artifact invitations with an existing Claude account](../../../../articles/anthropic/2026/3240bd57fb297d124806/README.en.md) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) | [Chinese](../../../../articles/anthropic/2026/3240bd57fb297d124806/README.md) |
 | 2026&#8209;12&#8209;10 | [Understanding the acceleration in AI capabilities](../../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.en.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) | [Chinese](../../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) |
 | 2026&#8209;12&#8209;04 | [Measuring model capabilities for pacing the frontier](../../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11</strong> · 3 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;10 | [How Curative is building a national provider network with agents on Claude](../../../../articles/anthropic/2026/6f42239c080ae4968575/README.en.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) | [Chinese](../../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) |
+| 2026&#8209;11&#8209;10 | [More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors](../../../../articles/anthropic/2026/39358eeccb703a6614c0/README.en.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) | [Chinese](../../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) |
+| 2026&#8209;11&#8209;10 | [Introducing Claude Whiteboards, Claude Sheets, and Claude Data](../../../../articles/anthropic/2026/001cd33c965241bc7333/README.en.md) | [↗](https://claude.com/resources/articles/sheets-whiteboards-data) | [Chinese](../../../../articles/anthropic/2026/001cd33c965241bc7333/README.md) |
 
 </details>
 

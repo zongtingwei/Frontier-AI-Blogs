@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-  "last_attempt_at": "2026-11-17T05:11:07+00:00",
+  "last_attempt_at": "2026-12-17T06:06:04+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -19,26 +19,26 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "8d750317bfaf264629a2f3176457a9f195e9992b95c64c3c8368815e48ec70fc",
-  "word_count": 853,
+  "content_hash": "06bc3ae6c86d2cdb4542cb1fbf5e159fe9ab202dee39d7f3bd1c6739af49a4e1",
+  "word_count": 825,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Sheets is a spreadsheet Claude builds and edits with you"
+    "productivity": "Claude can now generate spreadsheets with tabs, formulas, formatting, and drop-downs, often from just a prompt like asking for a campaign tracker or a hiring budget."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-  "last_checked_at": "2026-11-17T05:11:08+00:00",
+  "last_checked_at": "2026-12-17T06:06:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:24+00:00",
-  "content_updated_at": "2026-11-14T03:25:22+00:00",
+  "content_updated_at": "2026-12-17T06:06:05+00:00",
   "path": "articles/anthropic/2026/001cd33c965241bc7333",
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "578b683c178cc5b3bfbca1e116dffb6d4b37e0157ff51c1d05b28e9c4ff02a35"
 }

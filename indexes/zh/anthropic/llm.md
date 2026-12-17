@@ -130,7 +130,7 @@
 | 2026&#8209;11&#8209;11 | [一起反而更差：多用户、多智能体团队的性能如何失效](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) | [↗](https://alignment.anthropic.com/2026/worse-together) |
 | 2026&#8209;11&#8209;10 | [用干净数据稀释投毒微调数据，可能反而增强其效果](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) |
 | 2026&#8209;11&#8209;10 | [Claude API 新增用量增长速率限制](../../../articles/anthropic/2026/822b86400f4ea78f6d46/README.md) | [↗](https://claude.com/changelog/claude-api-adds-ramp-limits) |
-| 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
+| 2026&#8209;11&#8209;10 | [Curative 用 Claude 智能体 Gwen 构建全国医疗服务提供者签约网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
 | 2026&#8209;11&#8209;10 | [交互式连接器可在 Claude 中打开完整工具](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) |
 | 2026&#8209;11&#8209;09 | [Claude Fable 5.2 与 Claude Mythos 5.2 发布说明](../../../articles/anthropic/2026/d88172f68122de3449fa/README.md) | [↗](https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2) |

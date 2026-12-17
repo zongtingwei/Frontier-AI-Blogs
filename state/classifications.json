@@ -13682,17 +13682,22 @@
     }
   },
   "3b715ea69722289b3223": {
-    "input_hash": "1aebc060e450e9575438eb4cb9d4131c0029a243e84651e7bc502d30f18af28b",
-    "source_content_hash": "2c594b995c3823286d23e6e8d35e8f414b06330ea3411a0e7fe838b4cb5cad5a",
+    "input_hash": "f5af964bb56c4c5f9d497e2d0d755865d6688e6740960f1424c94b70847e0050",
+    "source_content_hash": "99fe810967c1b66b7e3c10345fc0ca9baf731c5db2f0a0440a1c8257644b1513",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:59+00:00",
+    "checked_at": "2026-12-17T06:12:33+00:00",
     "result": {
       "article_id": "3b715ea69722289b3223",
-      "tags": [],
-      "evidence": {},
-      "reason": "Consumer feature announcement for group chats, mostly personal planning examples; the work/school collaboration paragraph is brief and incidental, not a substantive productivity focus."
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Group chats also make collaboration at work or school easier. You can draft an outline or research a new topic together."
+      },
+      "reason": "Feature announcement about ChatGPT group chats focused on collaborative planning, drafting, and organizing work; model routing (GPT-5.1 Auto) is mentioned only briefly, so llm is not substantive."
     }
   },
   "4b127611578b917a8f88": {
@@ -35733,22 +35738,22 @@
     }
   },
   "001cd33c965241bc7333": {
-    "input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8",
-    "source_content_hash": "8d750317bfaf264629a2f3176457a9f195e9992b95c64c3c8368815e48ec70fc",
+    "input_hash": "578b683c178cc5b3bfbca1e116dffb6d4b37e0157ff51c1d05b28e9c4ff02a35",
+    "source_content_hash": "06bc3ae6c86d2cdb4542cb1fbf5e159fe9ab202dee39d7f3bd1c6739af49a4e1",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:44:33+00:00",
+    "checked_at": "2026-12-17T06:12:33+00:00",
     "result": {
       "article_id": "001cd33c965241bc7333",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Sheets is a spreadsheet Claude builds and edits with you"
+        "productivity": "Claude can now generate spreadsheets with tabs, formulas, formatting, and drop-downs, often from just a prompt like asking for a campaign tracker or a hiring budget."
       },
-      "reason": "Announces Claude Whiteboards, Sheets, and Data — collaborative brainstorming, spreadsheet generation, and enterprise data dashboards described through concrete workplace workflows like retro meetings, campaign trackers, and certified metrics. It is a product feature launch without technical model/agent capability discussion, so llm is excluded; no life-sciences content."
+      "reason": "Purely a productivity feature announcement for collaborative artifacts and dashboards; no technical research depth and no biomedical subject."
     }
   },
   "e0ec1a49bf82577f8d95": {
@@ -36377,21 +36382,22 @@
     }
   },
   "39358eeccb703a6614c0": {
-    "input_hash": "07ba34feab55c58843e873c7cc7a994f2ca1c8472a0b077ac955a172335fbd14",
-    "source_content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
+    "input_hash": "24c8dc864ab9e47ccca77f0bab74f769f79cca42b21a8328fadc248cddd09802",
+    "source_content_hash": "61f54c6e0ad72536b9e63cb03839d3442ebe16121ddd0a5ba46d188c51ee7a29",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:57+00:00",
+    "checked_at": "2026-12-17T06:12:33+00:00",
     "result": {
       "article_id": "39358eeccb703a6614c0",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Our FP&A team used to spend about 10 hours every forecast cycle on slides, commentary, and validation. We automated that assembly work in Claude and brought it down to under 30 minutes."
+        "productivity": "In Claude Sheets, your team and Claude build spreadsheets together, collaboratively organize data, create and edit formulas, and work across multiple tabs."
       },
-      "reason": "Product announcement centered on workplace tools (Sheets, Whiteboards, connectors) with extensive concrete workflow examples across legal, finance, sales, and marketing teams; model technology is not the focus."
+      "reason": "Launch of office-work tools (Sheets, Whiteboards, Data, connectors) with concrete legal, finance, and product workflows; no model research or biomedical content."
     }
   },
   "fb121103dc704c8c7824": {
@@ -47622,21 +47628,22 @@
     }
   },
   "a91f693ccfefbc443422": {
-    "input_hash": "c4db38ed57a13c19e6a80d8154b134c64d4141a3165102f9e36773a9a355fcaf",
+    "input_hash": "17262c2d83b530efb02cf31fced07826b40a2913696fee37d94de3a0a650e604",
     "source_content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:44:07+00:00",
+    "checked_at": "2026-12-17T06:12:33+00:00",
     "result": {
       "article_id": "a91f693ccfefbc443422",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added. We demonstrate this effect in small models fine-tuned on datasets we constructed."
+        "llm": "We study homeopathic learning, a phenomenon where poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added."
       },
-      "reason": "Technical alignment research on fine-tuning data poisoning, backdoors, and regularization in small language models and an MNIST classifier; no productivity or life-sciences focus."
+      "reason": "Alignment research on poisoned fine-tuning data and backdoors with experiments on small language models, MNIST replication, and a regression explanation; no productivity or biomedical subject."
     }
   },
   "55d7ad4658e912f083dc": {
@@ -48293,23 +48300,26 @@
     }
   },
   "6f42239c080ae4968575": {
-    "input_hash": "1e2f48008c580a65a8091c21495a006693e84f838e9fe075852872ffe2b303f1",
-    "source_content_hash": "d14c080f5146cfb3f7f96578d232ce3c4e712e8543c73ac5f8039735c233a437",
+    "input_hash": "ddc37c2b035fdcea9e66644f1c170625a3cce93b2b9cc7f35453c382804b022b",
+    "source_content_hash": "747a63a0f3c3bce5c786196276fd36fbe7dca9873e303545c81bfe69d0151d3c",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:44:09+00:00",
+    "checked_at": "2026-12-17T06:12:33+00:00",
     "result": {
       "article_id": "6f42239c080ae4968575",
       "tags": [
         "llm",
-        "productivity"
+        "productivity",
+        "life-sciences"
       ],
       "evidence": {
         "llm": "Each run of Gwen handles a single provider, mostly on Claude Opus, so nothing from other deals influences it.",
-        "productivity": "The team had once sized building a claims system alone at 100 engineer-years."
+        "productivity": "During negotiations, Gwen checks practice redlines against Curative’s policy document, then writes Python to merge both sides’ changes into a final document.",
+        "life-sciences": "Once the contract is signed, a separate credentialing agent checks the provider’s licenses, and agents load the provider’s data and contract so claims can price against it."
       },
-      "reason": "The article centrally covers multi-agent architecture on Claude (Opus negotiator, Sonnet rate reviewer, Haiku judge, isolation per run, token costs, Claude Code-built systems) and concrete enterprise workflow deployment in contract negotiation, underwriting, and claims processing. Life-sciences is excluded: this is health-insurance administration and provider contracting, not biomedical research, clinical practice, or medical care; PHI/HIPAA handling and claims disputes are operational context, not a substantive biomedical subject."
+      "reason": "Detailed multi-agent architecture on Claude Opus/Sonnet/Haiku with judge/reviewer design, isolation, and auditing lessons supports llm. Concrete workflows for contract negotiation, redlining, claims disputes, and underwriting support productivity. Healthcare operations (provider contracting, credentialing, claims processing, PHI/HIPAA handling, care navigation) are a substantial standalone subject, supporting life-sciences."
     }
   },
   "ee9f77bc7cfbdb9716b0": {

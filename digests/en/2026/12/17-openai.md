@@ -25,7 +25,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 70
+## Revised blog posts · 71
 
 <details>
 <summary><strong>2026-12</strong> · 17 blog posts</summary>
@@ -180,12 +180,13 @@ English summaries and archived originals. Chinese summaries are linked separatel
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 3 blog posts</summary>
+<summary><strong>2025-11</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;11&#8209;19 | [Strengthening our safety ecosystem with external testing](../../../../articles/openai/2025/8dbcc33d5213ce3c0615/README.en.md) | [↗](https://openai.com/index/strengthening-safety-with-external-testing) | [Chinese](../../../../articles/openai/2025/8dbcc33d5213ce3c0615/README.md) |
 | 2025&#8209;11&#8209;19 | [GPT-5.1-Codex-Max System Card](../../../../articles/openai/2025/13d4a9bfec6354847044/README.en.md) | [↗](https://openai.com/index/gpt-5-1-codex-max-system-card) | [Chinese](../../../../articles/openai/2025/13d4a9bfec6354847044/README.md) |
+| 2025&#8209;11&#8209;13 | [Introducing group chats in ChatGPT](../../../../articles/openai/2025/3b715ea69722289b3223/README.en.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) | [Chinese](../../../../articles/openai/2025/3b715ea69722289b3223/README.md) |
 | 2025&#8209;11&#8209;12 | [GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum](../../../../articles/openai/2025/c8672ece69756dddd23a/README.en.md) | [↗](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1) | [Chinese](../../../../articles/openai/2025/c8672ece69756dddd23a/README.md) |
 
 </details>

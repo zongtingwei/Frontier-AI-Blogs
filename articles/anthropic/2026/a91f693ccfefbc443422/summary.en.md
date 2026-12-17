@@ -11,8 +11,8 @@ source_anchor: We demonstrate this effect in small models fine-tuned on datasets
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:11+00:00'
-  input_hash: e1bf1d76752b32064aab4906a250a6279443cf457e41393da6c009f6b4e1cd9f
+  checked_at: '2026-12-17T06:08:55+00:00'
+  input_hash: 3d986c22103e247eed277cff72d12a06b8222e76f6047f3ce5d548971314e878
 ---
 
 # Diluting poisoned fine-tuning data can strengthen its effect

@@ -6,7 +6,7 @@ Source: https://claude.com/resources/articles/how-curative-is-building-a-nationa
 
 Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
 
-*In our series, **How startups build with Claude**, we highlight how startups are transforming their industries with AI. In this article, we share how Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.*
+*In our series, [**How startups build with Claude**](https://claude.com/resources/collections/how-startups-build-with-claude), we highlight how startups are transforming their industries with AI. In this article, we share how Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.*
 
 | The quick pitch |  | 
 |---|---|

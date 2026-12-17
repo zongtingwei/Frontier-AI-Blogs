@@ -1,4 +1,4 @@
-# Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect
+# Diluting poisoned fine-tuning data can strengthen its effect
 
 Source: https://alignment.anthropic.com/2026/homeopathic-learning
 

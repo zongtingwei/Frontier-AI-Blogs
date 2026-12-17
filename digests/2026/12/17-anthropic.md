@@ -32,7 +32,7 @@
 </details>
 
 <details>
-<summary><strong>正文修订</strong> · 5 篇</summary>
+<summary><strong>正文修订</strong> · 8 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 4 篇</summary>
@@ -43,6 +43,17 @@
 | 2026&#8209;12&#8209;10 | [现有 Claude 账户可接受其他邮箱的 artifact 邀请](../../../articles/anthropic/2026/3240bd57fb297d124806/README.md) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
 | 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
 | 2026&#8209;12&#8209;04 | [Anthropic 首席科学家 Jared Kaplan 论预训练损失作为前沿限速指标的优劣](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
+
+</details>
+
+<details>
+<summary><strong>2026-11</strong> · 3 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;10 | [Curative 用 Claude 智能体 Gwen 构建全国医疗服务提供者签约网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
+| 2026&#8209;11&#8209;10 | [Claude 推出 Sheets、Whiteboards、Data 新工件类型与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
+| 2026&#8209;11&#8209;10 | [Claude Whiteboards、Claude Sheets 与 Claude Data 产品介绍](../../../articles/anthropic/2026/001cd33c965241bc7333/README.md) | [↗](https://claude.com/resources/articles/sheets-whiteboards-data) |
 
 </details>
 

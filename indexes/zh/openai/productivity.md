@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 696 篇中文摘要。
+共 697 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 423 |
-| [2025](#2025) | 160 |
+| [2025](#2025) | 161 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
 | [2022](#2022) | 6 |
@@ -643,7 +643,7 @@
 ## 2025
 
 <details>
-<summary>查看 160 篇博客</summary>
+<summary>查看 161 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 22 篇</summary>
@@ -676,7 +676,7 @@
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 23 篇</summary>
+<summary><strong>2025-11</strong> · 24 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -697,6 +697,7 @@
 | 2025&#8209;11&#8209;14 | [推出“OpenAI 爱尔兰计划”](../../../articles/openai/2025/29f37c1598117e08bf60/README.md) | [↗](https://openai.com/index/openai-for-ireland) |
 | 2025&#8209;11&#8209;13 | [面向开发者推出 GPT‑5.1：自适应推理、缓存与编程工具](../../../articles/openai/2025/83f0c6367485d4139a56/README.md) | [↗](https://openai.com/index/gpt-5-1-for-developers) |
 | 2025&#8209;11&#8209;13 | [飞利浦如何面向七万名员工推广 AI 素养](../../../articles/openai/2025/574161e956a980149577/README.md) | [↗](https://openai.com/index/philips) |
+| 2025&#8209;11&#8209;13 | [ChatGPT 群组聊天功能介绍](../../../articles/openai/2025/3b715ea69722289b3223/README.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) |
 | 2025&#8209;11&#8209;12 | [Neuro 借助 ChatGPT Business 拓展全美零售渠道](../../../articles/openai/2025/5f3c6f21db9e82ec01f1/README.md) | [↗](https://openai.com/index/neurogum) |
 | 2025&#8209;11&#8209;10 | [为转入平民生活的美国军人与退伍军人提供免费 ChatGPT Plus](../../../articles/openai/2025/2121f89a615698299939/README.md) | [↗](https://openai.com/index/chatgpt-for-veterans) |
 | 2025&#8209;11&#8209;06 | [BBVA 如何将 AI 从试点推广到全组织日常实践](../../../articles/openai/2025/ce654a89fb8909b128e9/README.md) | [↗](https://openai.com/index/bbva-2025) |

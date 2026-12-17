@@ -4,14 +4,14 @@
 
 Published: 2026-11-10
 
-The article describes how Curative built Gwen, a contracting agent on Claude, to handle provider outreach, rate negotiation, and contract amendments, with other agents reviewing quotes and outgoing messages and non-standard items routed to human approval. The company reports about 23,000 contracts signed through Gwen, adding 2,000 to 2,400 per week, compared with 2,100 for all of 2025. Its lessons include isolating single tasks per run, adapting to the fax channel, keeping audit logs, and piloting first in scenarios that do not involve protected health information.
+Curative (founded 2020, health plan launched 2022) built a hierarchy of Claude-based agents centered on Gwen, a negotiating agent that signs provider contracts. Gwen mainly runs on Claude Opus, assisted by a Sonnet rate reviewer and a Haiku output checker, with non-standard rates escalated to human approval. The company reports Gwen signs 2,000–2,400 contracts weekly (23,000+ cumulative), roughly 50x faster than its 2025 human team, using about 20 million tokens per contract; signing can take as little as an hour, and claims-dispute responses dropped from about 90 days to under 30 minutes.
 
 ## Practical use
 
-It is a reference for designing agents for long-cycle business processes, especially independent review, gradual delegation, communication checks, and improving the system based on historical run records.
+Shows a deployed architecture for agent-human collaboration in commercial contract negotiation: a single generic tool (Python), communicating via the counterparty's preferred channel (fax doubled success rates), isolated runs, experimentation outside the PHI environment, sampling historical runs with Claude Code for continuous improvement, and risk control via reviewer agents rather than simply granting the main agent more permissions.
 
 ## Evidence and limitations
 
-Contract counts, efficiency, and dispute response times are all company self-reported, with no independent audit or controlled study. Faster replies do not mean disputes are resolved, and no improvements in care quality, patient outcomes, or overall costs are demonstrated.
+All figures (50x speed, 23,000 contracts, 2.5x human efficiency) are company-reported or internal estimates, not independently verified. Gwen ran from March to October 2026 as a stage result; the post lacks compliance details for PHI handling (only backend controls and audit logs are mentioned), and its data and future plans (e.g., a care navigation agent) reflect official statements, not current product status.
 
 [Source](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)

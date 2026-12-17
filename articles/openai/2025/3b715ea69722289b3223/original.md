@@ -14,11 +14,15 @@ Whether you’re organizing a group dinner or drafting an outline with coworkers
 
 Group chats are starting to roll out on mobile and web for logged-in ChatGPT users on ChatGPT Free, Go, Plus and Pro plans in Japan, New Zealand, South Korea and Taiwan. This pilot is a small first step toward shared experiences in ChatGPT, and we expect to learn from early user feedback to inform how we expand to more regions and ChatGPT plans.
 
+## Collaborating together with ChatGPT
+
 Group chats make it possible to bring people, and ChatGPT, into the same conversation. For example, if you’re planning a weekend trip with friends, create a group chat so ChatGPT can help compare destinations, build an itinerary, and create a packing list with everyone participating and following along.
 
 For more hands-on projects, like designing a backyard garden or finding art for a new apartment, create a group chat with your partner or roommates to help collaborate on design ideas, preferences, and styles together. It’s also great for group decisions, like finding a restaurant that fits everyone’s tastes or settling a friendly debate with an impartial referee.
 
 Group chats also make collaboration at work or school easier. You can draft an outline or research a new topic together. Share articles, notes, and questions, and ChatGPT can help summarize and organize information.
+
+## How it works
 
 To start a group chat tap the people icon in the top right corner of any new or existing chat. When you add someone to an existing chat, ChatGPT creates a copy of your conversation as a new group chat so your original conversation stays separate. You can invite others directly by sharing a link with one to twenty people, and anyone in the group can share that link to bring others in. When you join or create your first group chat, you can set up a short profile with your name, username, and photo so everyone knows who’s in the conversation. Group chats can be found in a new clearly-labeled section of the sidebar for easy access.
 
@@ -30,11 +34,15 @@ We’ve also taught ChatGPT new social behaviors for group chats. It follows the
 
 You can also manage the group settings—tap on the participants’ icons to name the group, add or remove people, or mute notifications. You can set custom instructions for how ChatGPT responds in each group chat, whether that’s sharing more context or giving specific tone or personality.
 
+## Privacy and control by design
+
 **Group chats are separate from your private conversations.** Your personal ChatGPT memory is not used in group chats, and ChatGPT does not create new memories from these conversations. We’re exploring offering more granular controls in the future so you can choose if and how ChatGPT uses memory with group chats.
 
 **You’re in control.** You have to accept an invitation to join a group chat. Everyone can see who’s in the chat or leave at any time. Group members can remove other participants with the exception of the group creator, who can only be removed by leaving themselves.
 
 **Additional safeguards for younger users.** If someone under 18 uses group chats, ChatGPT automatically reduces exposure to sensitive content for everyone in the chat. Parents or guardians can turn group chats off entirely through [<u>parental controls</u>(opens in a new window)](https://help.openai.com/en/articles/12315553-parental-controls-on-chatgpt-faq).
+
+## What’s next
 
 Group chats are just the beginning of ChatGPT becoming a shared space to collaborate and interact with others. As ChatGPT becomes an even better partner in group conversations, it will help you spark ideas, make decisions, and express your creativity with the people who matter most in your life. As we pilot this experience, we’ll learn how people use ChatGPT together and will continue refining based on early feedback.
 

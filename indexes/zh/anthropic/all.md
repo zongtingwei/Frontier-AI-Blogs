@@ -283,9 +283,9 @@
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [Anthropic 启动拟议首次公开募股路演](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) | [↗](https://www.anthropic.com/news/roadshow-launch) |
 | 2026&#8209;11&#8209;10 | [Claude API 新增用量增长速率限制](../../../articles/anthropic/2026/822b86400f4ea78f6d46/README.md) | [↗](https://claude.com/changelog/claude-api-adds-ramp-limits) |
-| 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
+| 2026&#8209;11&#8209;10 | [Curative 用 Claude 智能体 Gwen 构建全国医疗服务提供者签约网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
 | 2026&#8209;11&#8209;10 | [Claude Whiteboards 测试版支持共享协作白板](../../../articles/anthropic/2026/5143175819308316c3ec/README.md) | [↗](https://claude.com/changelog/claude-whiteboards-beta) |
-| 2026&#8209;11&#8209;10 | [Claude 扩展协作方式：表格、白板与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
+| 2026&#8209;11&#8209;10 | [Claude 推出 Sheets、Whiteboards、Data 新工件类型与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
 | 2026&#8209;11&#8209;10 | [Claude Sheets 测试版可生成协作电子表格](../../../articles/anthropic/2026/1470e9da46e9ca76cb47/README.md) | [↗](https://claude.com/changelog/claude-sheets-beta) |
 | 2026&#8209;11&#8209;10 | [交互式连接器可在 Claude 中打开完整工具](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) |

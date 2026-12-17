@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
   ],
-  "last_attempt_at": "2026-12-17T03:23:44+00:00",
+  "last_attempt_at": "2026-12-17T06:06:06+00:00",
   "title": "Introducing Gemini Omni",
   "published_at": "2026-05-19",
   "date_source": "structured_metadata",
@@ -28,11 +28,11 @@
   "resource_links": [],
   "language": "en-us",
   "content_hash": "27c09c6338a75a2662b3daf6c6d8bd017088b774853adcd539bc53ef8ebde0a9",
-  "word_count": 1434,
+  "word_count": 1348,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-  "last_checked_at": "2026-12-17T03:23:46+00:00",
+  "last_checked_at": "2026-12-17T06:06:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

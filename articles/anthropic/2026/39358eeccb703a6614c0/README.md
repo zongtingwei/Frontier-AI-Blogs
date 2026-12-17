@@ -1,17 +1,17 @@
-# Claude 扩展协作方式：表格、白板与交互式连接器
+# Claude 推出 Sheets、Whiteboards、Data 新工件类型与交互式连接器
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-10
 
-文章介绍当时新增的 Claude Sheets、Whiteboards 和 Data，支持团队协作处理表格、整理想法及创建数据展示，并通过交互式连接器将外部应用嵌入 Claude。不同产物可沿用上下文，企业管理员可管理产品及连接器权限、支出和审计；部分自动连接及数据功能处于测试阶段。文章还展示法务、财务等团队自报的效率案例，而可加入通话并同步更新文档的 Claude Meetings 当时仍为即将推出。
+博客介绍 Claude 新增三种工件类型：Claude Sheets 支持团队与 Claude 协作建表、编辑公式和多标签页；Claude Whiteboards 用于会议中共同整理想法并由 Claude 总结；Claude Data（原 Dashboards）连接 Snowflake、Salesforce 等工具生成仪表板。交互式连接器允许 Adobe、Atlassian、Salesforce、NetSuite、Workday（beta）等应用嵌入 Claude 中直接使用。博客还列出企业案例，如某客户 FP&A 团队将预测周期约 10 小时的幻灯片与校验工作压缩到 30 分钟以内，Gusto 法务团队把合同周转从一周以上缩短到数小时。
 
 ### 用途
 
-为团队理解跨应用协作提供功能地图，可据此考虑如何串联白板、表格与仪表板，以及需要哪些权限和审计控制。
+了解 Claude Sheets、Whiteboards、Data 各自的协作场景和交互式连接器的工作方式，便于评估团队可将其用于法务审查、财务预测、产品简报、会议记录等知识工作流程。
 
 ### 证据与限制
 
-这是当时的产品公告，不能据此确认当前可用性；部分功能受套餐、资格或测试状态限制，客户及内部团队的效率案例也不构成普遍效果保证。
+为官方产品发布博客，效率数据来自企业客户自述，属于个案自报结果；Claude Meetings、Claude Motion、auto-connect、Workday 连接器等当时标注为即将推出或 beta，功能可用性以官方最新状态为准。
 
 [原文](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors)

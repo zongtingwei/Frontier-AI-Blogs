@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-16T23:34:13.924Z",
   "title": "Introducing group chats in ChatGPT",
   "published_at": "2025-11-13",
-  "last_attempt_at": "2026-11-17T05:11:38+00:00",
+  "last_attempt_at": "2026-12-17T06:06:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/group-chats-in-chatgpt",
@@ -22,21 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2c594b995c3823286d23e6e8d35e8f414b06330ea3411a0e7fe838b4cb5cad5a",
-  "word_count": 1005,
-  "tags": [],
-  "tag_evidence": {},
+  "content_hash": "99fe810967c1b66b7e3c10345fc0ca9baf731c5db2f0a0440a1c8257644b1513",
+  "word_count": 972,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Group chats also make collaboration at work or school easier. You can draft an outline or research a new topic together."
+  },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/group-chats-in-chatgpt",
-  "last_checked_at": "2026-11-17T05:11:40+00:00",
+  "last_checked_at": "2026-12-17T06:06:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:12+00:00",
-  "content_updated_at": "2026-11-13T05:06:12+00:00",
+  "content_updated_at": "2026-12-17T06:06:08+00:00",
   "path": "articles/openai/2025/3b715ea69722289b3223",
   "feed_published_at": "2025-11-13",
-  "classification_input_hash": "1aebc060e450e9575438eb4cb9d4131c0029a243e84651e7bc502d30f18af28b",
   "aliases": [],
   "resource_links": [
     {
@@ -46,5 +49,6 @@
   ],
   "page_published_at": "2025-11-13",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f5af964bb56c4c5f9d497e2d0d755865d6688e6740960f1424c94b70847e0050"
 }

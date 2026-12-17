@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-  "last_attempt_at": "2026-11-17T05:11:06+00:00",
+  "last_attempt_at": "2026-12-17T06:06:03+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -19,26 +19,26 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
-  "word_count": 1349,
+  "content_hash": "61f54c6e0ad72536b9e63cb03839d3442ebe16121ddd0a5ba46d188c51ee7a29",
+  "word_count": 1244,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Our FP&A team used to spend about 10 hours every forecast cycle on slides, commentary, and validation. We automated that assembly work in Claude and brought it down to under 30 minutes."
+    "productivity": "In Claude Sheets, your team and Claude build spreadsheets together, collaboratively organize data, create and edit formulas, and work across multiple tabs."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-  "last_checked_at": "2026-11-17T05:11:06+00:00",
+  "last_checked_at": "2026-12-17T06:06:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:06+00:00",
-  "content_updated_at": "2026-11-13T05:06:06+00:00",
+  "content_updated_at": "2026-12-17T06:06:05+00:00",
   "path": "articles/anthropic/2026/39358eeccb703a6614c0",
-  "classification_input_hash": "07ba34feab55c58843e873c7cc7a994f2ca1c8472a0b077ac955a172335fbd14",
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "24c8dc864ab9e47ccca77f0bab74f769f79cca42b21a8328fadc248cddd09802"
 }

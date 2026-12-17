@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**696 blog posts** · English summaries and archived originals
+**697 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 423 |
-| [2025](#2025) | 160 |
+| [2025](#2025) | 161 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
 | [2022](#2022) | 6 |
@@ -644,7 +644,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 160 blog posts</summary>
+<summary>View 161 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 22 blog posts</summary>
@@ -677,7 +677,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 23 blog posts</summary>
+<summary><strong>2025-11</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -698,6 +698,7 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;11&#8209;14 | [Introducing OpenAI for Ireland](../../../articles/openai/2025/29f37c1598117e08bf60/README.en.md) | [↗](https://openai.com/index/openai-for-ireland) | [Chinese](../../../articles/openai/2025/29f37c1598117e08bf60/README.md) |
 | 2025&#8209;11&#8209;13 | [Introducing GPT‑5.1 for developers](../../../articles/openai/2025/83f0c6367485d4139a56/README.en.md) | [↗](https://openai.com/index/gpt-5-1-for-developers) | [Chinese](../../../articles/openai/2025/83f0c6367485d4139a56/README.md) |
 | 2025&#8209;11&#8209;13 | [How Philips is scaling AI literacy across 70,000 employees](../../../articles/openai/2025/574161e956a980149577/README.en.md) | [↗](https://openai.com/index/philips) | [Chinese](../../../articles/openai/2025/574161e956a980149577/README.md) |
+| 2025&#8209;11&#8209;13 | [Introducing group chats in ChatGPT](../../../articles/openai/2025/3b715ea69722289b3223/README.en.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) | [Chinese](../../../articles/openai/2025/3b715ea69722289b3223/README.md) |
 | 2025&#8209;11&#8209;12 | [Neuro drives national retail wins with ChatGPT Business](../../../articles/openai/2025/5f3c6f21db9e82ec01f1/README.en.md) | [↗](https://openai.com/index/neurogum) | [Chinese](../../../articles/openai/2025/5f3c6f21db9e82ec01f1/README.md) |
 | 2025&#8209;11&#8209;10 | [Free ChatGPT for transitioning U.S. servicemembers and veterans](../../../articles/openai/2025/2121f89a615698299939/README.en.md) | [↗](https://openai.com/index/chatgpt-for-veterans) | [Chinese](../../../articles/openai/2025/2121f89a615698299939/README.md) |
 | 2025&#8209;11&#8209;06 | [How BBVA is scaling AI from pilot to practice across the org](../../../articles/openai/2025/ce654a89fb8909b128e9/README.en.md) | [↗](https://openai.com/index/bbva-2025) | [Chinese](../../../articles/openai/2025/ce654a89fb8909b128e9/README.md) |

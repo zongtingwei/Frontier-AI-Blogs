@@ -165,9 +165,9 @@
 | 2026&#8209;11&#8209;10 | [Claude Code 支持按组配置托管设置](../../../articles/anthropic/2026/fba6b58be2c4a40a88fb/README.md) | [↗](https://claude.com/changelog/claude-code-settings-by-group) |
 | 2026&#8209;11&#8209;10 | [Claude Code ZDR 组织可使用 Artifacts](../../../articles/anthropic/2026/edf4ce448cfa624bc6a8/README.md) | [↗](https://claude.com/changelog/artifacts-for-claude-code-zero-data-retention) |
 | 2026&#8209;11&#8209;10 | [第三方云组织的 Desktop 默认启用 Unified Claude](../../../articles/anthropic/2026/9fff9d54c46d6e0273bf/README.md) | [↗](https://claude.com/changelog/unified-claude-desktop-on-by-default) |
-| 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
+| 2026&#8209;11&#8209;10 | [Curative 用 Claude 智能体 Gwen 构建全国医疗服务提供者签约网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
 | 2026&#8209;11&#8209;10 | [Claude Whiteboards 测试版支持共享协作白板](../../../articles/anthropic/2026/5143175819308316c3ec/README.md) | [↗](https://claude.com/changelog/claude-whiteboards-beta) |
-| 2026&#8209;11&#8209;10 | [Claude 扩展协作方式：表格、白板与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
+| 2026&#8209;11&#8209;10 | [Claude 推出 Sheets、Whiteboards、Data 新工件类型与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
 | 2026&#8209;11&#8209;10 | [Claude Sheets 测试版可生成协作电子表格](../../../articles/anthropic/2026/1470e9da46e9ca76cb47/README.md) | [↗](https://claude.com/changelog/claude-sheets-beta) |
 

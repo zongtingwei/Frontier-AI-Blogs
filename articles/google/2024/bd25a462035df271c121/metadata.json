@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
   ],
-  "last_attempt_at": "2026-12-17T03:28:15+00:00",
+  "last_attempt_at": "2026-12-17T06:06:08+00:00",
   "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
   "published_at": "2024-12-11",
   "date_source": "structured_metadata",
@@ -35,11 +35,11 @@
   ],
   "language": "en-us",
   "content_hash": "edfa56df546a6c018fe40c06c25fc7dac5dee3744b9521d95ee46cddcf9e6b37",
-  "word_count": 2637,
+  "word_count": 2442,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-  "last_checked_at": "2026-12-17T03:28:17+00:00",
+  "last_checked_at": "2026-12-17T06:06:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

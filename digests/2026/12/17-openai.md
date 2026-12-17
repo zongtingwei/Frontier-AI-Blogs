@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary><strong>正文修订</strong> · 70 篇</summary>
+<summary><strong>正文修订</strong> · 71 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 17 篇</summary>
@@ -184,12 +184,13 @@
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 3 篇</summary>
+<summary><strong>2025-11</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;11&#8209;19 | [OpenAI 介绍外部第三方测试如何补充其前沿模型安全评估](../../../articles/openai/2025/8dbcc33d5213ce3c0615/README.md) | [↗](https://openai.com/index/strengthening-safety-with-external-testing) |
 | 2025&#8209;11&#8209;19 | [GPT‑5.1‑Codex‑Max 系统卡：智能体编程模型的安全措施与能力评估](../../../articles/openai/2025/13d4a9bfec6354847044/README.md) | [↗](https://openai.com/index/gpt-5-1-codex-max-system-card) |
+| 2025&#8209;11&#8209;13 | [ChatGPT 群组聊天功能介绍](../../../articles/openai/2025/3b715ea69722289b3223/README.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) |
 | 2025&#8209;11&#8209;12 | [GPT-5.1 Instant 与 GPT-5.1 Thinking 系统卡附录](../../../articles/openai/2025/c8672ece69756dddd23a/README.md) | [↗](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1) |
 
 </details>

@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T06:00:23+00:00",
-  "catalog_total": 10364,
+  "updated_at": "2026-12-17T06:13:08+00:00",
+  "catalog_total": 10363,
   "originals_available": 10363,
   "current_summaries": 10363,
   "pending_summaries": 0,
-  "missing_originals": 1,
+  "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
     "openai": {
@@ -34,16 +34,16 @@
   },
   "topics": {
     "life-sciences": {
-      "total": 477,
-      "summarized": 477
+      "total": 478,
+      "summarized": 478
     },
     "llm": {
       "total": 3009,
       "summarized": 3009
     },
     "productivity": {
-      "total": 6394,
-      "summarized": 6394
+      "total": 6395,
+      "summarized": 6395
     }
   }
 }

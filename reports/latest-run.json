@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-17T03:20:03+00:00",
-  "finished_at": "2026-12-17T03:36:44+00:00",
+  "started_at": "2026-12-17T06:03:50+00:00",
+  "finished_at": "2026-12-17T06:06:27+00:00",
   "mode": "daily",
-  "status": "partial",
-  "discovered": 11177,
-  "archived": 11176,
-  "pending": 1,
-  "new": 24,
-  "updated": 112,
-  "failures": 1
+  "status": "success",
+  "discovered": 11185,
+  "archived": 11185,
+  "pending": 0,
+  "new": 0,
+  "updated": 4,
+  "failures": 0
 }

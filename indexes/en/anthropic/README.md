@@ -14,7 +14,7 @@
 | :--- | ---: |
 | [🧠 LLM research & capabilities](llm.md) | 1,012 |
 | [💼 Work & productivity](productivity.md) | 937 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 69 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 70 |
 
 ## Browse by year
 

@@ -4,14 +4,14 @@
 
 Published: 2026-11-10
 
-The blog introduces three new Claude collaboration features: Whiteboards (brainstorm with Claude on a shared whiteboard), Sheets (spreadsheets that Claude generates and co-edits), and Claude Data (renamed from Dashboards and officially released, adding data stories, authenticated queries, and live sharing). All three are available on all paid plans, with export to Excel and integrations with partner tools such as Lucid, Miro, Airtable, and Amplitude.
+The post introduces three collaboration features inside Claude. Whiteboards lets teams co-create boards with Claude in real time and organize retrospective meeting notes; Sheets lets Claude generate and cell-by-cell edit spreadsheets with formulas and formatting; Claude Data (formerly Claude Dashboards) adds certified metric queries, data stories, live sharing, caching, and version history. All three are available to all paid plans on web, desktop, and mobile.
 
 ## Practical use
 
-Shows the features' scope at launch, eligible plans, export and partner tool options, and the date Claude Data turns on by default for Enterprise plans (November 20, 2026), useful for deciding whether to enable and configure them for a team.
+Readers can learn who these features suit and how to use them—for example, generating plans with owners and timelines on boards, exporting .xlsx/CSV or connecting partner tools like Lucid and Miro, and certifying metric queries in Claude Data to share with colleagues who lack connector access. Admins can learn the default on/off settings.
 
 ## Evidence and limitations
 
-Whiteboards and Sheets are in beta, and Sheets offered only basic spreadsheet functionality at the time; Claude Data requires data connectors (such as data warehouses or CRMs), and authenticated queries and live sharing were still in beta. Feature status reflects the official description at publication.
+Whiteboards and Sheets are in beta and the spreadsheet functionality is fairly basic; full functionality requires exporting or Claude for Excel. Claude Data requires data connectors (e.g., data warehouses or CRM), and certified queries and live sharing are in beta. On Enterprise plans, Whiteboards/Sheets are off by default and Claude Data turns on by default on November 20, 2026; all defaults can be changed.
 
 [Source](https://claude.com/resources/articles/sheets-whiteboards-data)

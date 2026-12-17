@@ -4,14 +4,14 @@
 
 发布日期：2026-11-10
 
-博客介绍 Claude 推出的三项协作功能：Whiteboards（与 Claude 共同头脑风暴的白板）、Sheets（Claude 生成并协作编辑的电子表格）和 Claude Data（由原 Dashboards 更名并正式发布，新增数据故事、认证查询和实时分享）。三项功能面向所有付费计划，支持导出至 Excel 及接入 Lucid、Miro、Airtable、Amplitude 等合作工具。
+博客介绍三项在 Claude 内直接协作的功能：Whiteboards 支持团队与 Claude 实时共创看板并整理回顾会议笔记，Sheets 可由 Claude 生成并逐格编辑带公式和格式的表格，Claude Data（原 Claude Dashboards）新增指标认证查询、数据故事、实时共享、缓存与版本回溯等功能。三项功能面向所有付费计划，支持网页、桌面和移动端。
 
 ### 用途
 
-了解这三项产品当时的功能范围、可用计划、导出与合作工具选项，以及 Enterprise 计划下 Claude Data 默认开启的时间（2026年11月20日），便于评估是否在团队中启用及配置。
+了解这些协作功能的适用对象与使用方式：如用看板生成带负责人和时间线的计划、导出 .xlsx/CSV 或接入 Lucid/Miro 等伙伴工具、在 Claude Data 中认证指标查询并共享给无连接器权限的同事。管理员可了解默认开关设置。
 
 ### 证据与限制
 
-Whiteboards 与 Sheets 均为 beta，Sheets 当时仅具备基础电子表格功能；Claude Data 需要数据连接器（如数仓或 CRM），认证查询与实时分享尚处 beta。功能状态以发布时官方描述为准。
+Whiteboards 和 Sheets 处于 beta 且表格功能较简单，完整功能需导出或使用 Claude for Excel；Claude Data 需数据连接器（如数据仓库或 CRM），认证查询与实时共享为 beta。Enterprise 计划中 Whiteboards/Sheets 默认关闭，Claude Data 默认于 2026 年 11 月 20 日开启，均可自行更改。
 
 [原文](https://claude.com/resources/articles/sheets-whiteboards-data)

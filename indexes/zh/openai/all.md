@@ -1110,7 +1110,7 @@
 | 2025&#8209;11&#8209;14 | [推出“OpenAI 爱尔兰计划”](../../../articles/openai/2025/29f37c1598117e08bf60/README.md) | [↗](https://openai.com/index/openai-for-ireland) |
 | 2025&#8209;11&#8209;13 | [面向开发者推出 GPT‑5.1：自适应推理、缓存与编程工具](../../../articles/openai/2025/83f0c6367485d4139a56/README.md) | [↗](https://openai.com/index/gpt-5-1-for-developers) |
 | 2025&#8209;11&#8209;13 | [飞利浦如何面向七万名员工推广 AI 素养](../../../articles/openai/2025/574161e956a980149577/README.md) | [↗](https://openai.com/index/philips) |
-| 2025&#8209;11&#8209;13 | [ChatGPT 推出群聊：多人共同讨论与协作](../../../articles/openai/2025/3b715ea69722289b3223/README.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) |
+| 2025&#8209;11&#8209;13 | [ChatGPT 群组聊天功能介绍](../../../articles/openai/2025/3b715ea69722289b3223/README.md) | [↗](https://openai.com/index/group-chats-in-chatgpt) |
 
 </details>
 
