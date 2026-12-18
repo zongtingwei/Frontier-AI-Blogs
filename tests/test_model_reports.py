@@ -380,3 +380,23 @@ def test_revised_official_pdf_keeps_original_date_and_edition_proofs(tmp_path, m
         assert edition['ownership']['evidence'] == edition['source_url']
         assert edition['file_hash'] == edition['ownership']['file_hash']
         assert m.sha((tmp_path/rec['path']/edition['path']).read_bytes()) == edition['file_hash']
+
+
+def test_inventory_only_scan_before_replacement_does_not_fork_a_report():
+    old_url, new_url = next(iter(m.REPORT_REPLACEMENTS.items()))
+    old_id, new_id = m.article_id(old_url), m.article_id(new_url)
+    original = dict(record_id=old_id, status='archived', last_checked_at=m.now(),
+                    fetched={'file_hash': 'original'}, discovered_via=['blog'])
+    candidate = dict(status='scope_pending', fetched={'file_hash': 'new'},
+                     discovered_via=['announcement'], contexts=[{'label': 'read paper'}])
+    inventory = {old_id: original, new_id: candidate}
+    m.merge_pending_aliases(inventory)
+    assert list(inventory) == [old_id]
+    assert original['source_aliases'] == [new_url]
+    assert original['discovered_via'] == ['blog', 'announcement']
+    assert original['contexts'] == candidate['contexts']
+    assert original['fetched']['file_hash'] == 'original'
+    assert 'last_checked_at' not in original
+    inventory[new_id] = dict(candidate, record_id=new_id, status='archived')
+    m.merge_pending_aliases(inventory)
+    assert len(inventory) == 2

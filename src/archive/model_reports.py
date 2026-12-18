@@ -154,13 +154,21 @@ def pdf_source_url(url):
 
 def merge_pending_aliases(inventory):
     # Older blog scans queued viewer URLs independently of the README's PDF.
-    for alias, original in ORIGINALS.items():
+    aliases = [(alias, original, False) for alias, original in ORIGINALS.items()]
+    # An inventory-only scan using old code may have queued the revised PDF
+    # separately. Keep the archived ID and fetch its replacement once.
+    aliases.extend((new, old, True) for old, new in REPORT_REPLACEMENTS.items())
+    for alias, original, replacement in aliases:
         key = article_id(alias)
         previous = inventory.get(key)
         target = inventory.get(article_id(original))
-        if not previous or not target or previous.get('status') != 'pending':
+        if not previous or not target or previous.get('record_id') or previous.get('scope', {}).get('reviewed'):
             continue
-        if previous.get('fetched') or previous.get('record_id'):
+        if replacement:
+            if not target.get('record_id') or previous.get('status') not in ('pending', 'scope_pending'):
+                continue
+            target.pop('last_checked_at', None)  # require a fresh check of the live PDF
+        elif previous.get('status') != 'pending' or previous.get('fetched'):
             continue
         for field in ('discovered_via', 'discovered_by', 'contexts'):
             for item in previous.get(field, []):
