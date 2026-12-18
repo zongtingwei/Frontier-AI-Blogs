@@ -37,7 +37,7 @@
   "word_count": 831,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-baselines-acktr-a2c",
   "last_checked_at": "2026-12-18T02:27:13+00:00",
   "last_error": null,
@@ -108,5 +108,6 @@
   ],
   "page_published_at": "2017-08-18",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "391a56cd0a2659acda34466eca70cdaa5b1a6aa1d27d821f42701611f1a7759d"
 }

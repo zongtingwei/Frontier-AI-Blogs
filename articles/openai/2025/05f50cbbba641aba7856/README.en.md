@@ -4,14 +4,14 @@
 
 Published: 2025-09-29
 
-OpenAI describes its internal customer support model, where interaction channels, continuously updated knowledge, and evaluation classifiers form a feedback loop so everyday conversations drive knowledge, automation, and product improvements. Support staff help select test cases, propose classifiers, and build lightweight automations; the system uses the Agents SDK for execution tracing, the Responses API for classification, the Realtime API for voice, and eval dashboards to monitor quality. The company says the workflow expanded from simple Q&A to refunds, invoices, and incident inquiries, aiming to embed support into product usage.
+OpenAI's blog describes its internally rebuilt customer support operations model, consisting of three parts: interaction surfaces (chat, email, phone, and in-product support), a continuously improved knowledge base, and evaluation and classifiers built jointly by software and humans. The system is built on the Agents SDK, Responses API, Realtime API, and Evals, and supports dynamic actions such as refunds, invoicing, and incident inquiries; support agents participate in writing eval cases, proposing classifiers, and lightweight automation. The blog states the model is for internal use, with the goal of shifting from handling tickets to improving the system with every interaction.
 
 ## Practical use
 
-A reference for support automation combining organizational and technical elements: convert frontline experience into tests and knowledge updates, and use observability to inspect tool calls and failure causes.
+It explains the components of OpenAI's internal support operations model, the API/SDK building blocks used, and the rethinking of support agents' roles, serving as a reference for designing AI support systems.
 
 ## Evidence and limitations
 
-It is an internal operations case plus a forward-looking vision, with no comparative data on response time, resolution rate, cost, or satisfaction. The continuous feedback mechanism does not mean every interaction automatically updates model parameters.
+This is OpenAI's self-described internal practice with no published data, metrics, or independent verification; the blog explicitly states these tools are used only internally at OpenAI, and their external availability is unspecified.
 
 [Source](https://openai.com/index/openai-support-model)

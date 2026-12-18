@@ -27,9 +27,15 @@
   "language": "en-US",
   "content_hash": "0c61d2f9bd299ea13af802d4e28b0daafd9c886f4ca32cc6ff02c88be44f6e9f",
   "word_count": 1462,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Given any text prompt, the API will return a text completion, attempting to match the pattern you gave it.",
+    "productivity": "We’ve designed the API to be both simple for anyone to use but also flexible enough to make machine learning teams more productive."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-api",
   "last_checked_at": "2026-12-18T02:26:55+00:00",
   "last_error": null,
@@ -64,5 +70,6 @@
   "page_published_at": "2020-06-11",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b7b85b0f1c12a0622e967f811ea1df9e6589ed327da79722cc8848db128f32f5"
 }

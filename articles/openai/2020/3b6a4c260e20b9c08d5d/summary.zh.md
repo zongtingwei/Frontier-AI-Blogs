@@ -1,22 +1,27 @@
 ---
 article_id: 3b6a4c260e20b9c08d5d
-source_content_hash: c7ac0191e7aaa71305807fcc55590e5a5d3b1eaa61fa75414e426c20fbc05d6a
-generated_at: '2026-11-13T07:47:56+00:00'
+source_content_hash: 0c61d2f9bd299ea13af802d4e28b0daafd9c886f4ca32cc6ff02c88be44f6e9f
+generated_at: '2026-12-18T02:47:12+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 650c41e2d875e5
-source_anchor: Given any text prompt, the API will return a text completion, attempting
-  to match the pattern
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0c61d2f9bd299ea13af8
+source_anchor: releasing an API for accessing new AI models developed by OpenAI
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:12+00:00'
+  source_content_hash: 0c61d2f9bd299ea13af802d4e28b0daafd9c886f4ca32cc6ff02c88be44f6e9f
+  reading_scope: full_text
 ---
 
-# OpenAI API：通用语言模型接口的早期发布
+# OpenAI API 2020年发布介绍页
 
-文章介绍2020年以私测形式推出的OpenAI API，通过通用文本输入输出接口调用GPT‑3系列模型，并以少量示例、数据训练或人类反馈适配任务。官方将商业化、降低模型使用门槛和便于控制滥用作为采用API发布方式的主要理由。文中还说明当时的上线审核、访问限制、人工监督与偏差研究安排。
+这是OpenAI于2020年介绍OpenAI API的发布页。博客介绍该API提供通用"文本输入、文本输出"接口，用户可通过少量示例提示模型完成任务，也可用自建数据集或人类反馈优化特定任务表现；当时API运行GPT-3家族模型，以私有测试版发布并要求生产前审查，终止骚扰、垃圾信息、激进化和虚假造势等用途的访问。
 
-**阅读价值：**可用于理解早期语言模型服务的交互方式，以及受控访问、应用审查和持续监测相结合的部署思路。
+**阅读价值：**帮助读者了解当时OpenAI选择API而非开源模型的三点理由（商业化支持研究、降低小机构使用门槛、便于管控滥用）以及生产审查与缓解有害偏见的措施。
 
-**证据与限制：**这是历史产品与治理说明，不代表当前功能或政策；文章明确任务效果随复杂度变化，模型仍存在偏差，安全措施也无法预知所有后果。
+**证据与限制：**该页面为2020年的历史介绍，当时API处于私有测试阶段，具体功能、模型与访问政策以官方当前文档为准；文中商业与安全表述属官方自述。
 
 [原文](https://openai.com/index/openai-api)

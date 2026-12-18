@@ -4,14 +4,14 @@
 
 Published: 2025-07-24
 
-The article describes how Outtake uses AI agents to continuously scan websites, app stores, social platforms, and ads for phishing, impersonation, and copyright infringement, correlating clues across platforms. GPT-4.1 handles multimodal signals and classification, o3 analyzes correlated patterns, and tool calling is used to organize evidence and draft and submit takedown notices, with security and legal teams able to intervene or override decisions. The company reports takedown time fell from 60 days to hours and that it helped customers avoid millions in fraud losses.
+Outtake orchestrates customizable AI agents built on GPT-4.1 and OpenAI o3 to continuously scan attack surfaces such as app stores, websites, social platforms, and ads, processing millions of domains per minute and distinguishing trusted from suspicious entities. GPT-4.1 handles multimodal inputs like screenshots, captions, and embedded visuals to classify and grade threats, while o3 correlates signals across platforms to identify coordinated attack campaigns. Via function calling, the system automatically compiles evidence and submits takedown notices; per Outtake, takedown timelines dropped from 60 days to hours, and customers can configure whitelists and brand rules and intervene in or override agent decisions.
 
 ## Practical use
 
-Offers brand-protection and digital-risk teams a case study of automating the pipeline from lead collection and risk classification to evidence submission, while preserving expert intervention points.
+Offers an architectural reference for building agent pipelines for threat detection, classification, and automated takedown using OpenAI models, covering multimodal input handling, cross-platform signal correlation, customer rule configuration, and real-time feedback tuning for enterprise security automation.
 
 ## Evidence and limitations
 
-Timeliness, loss avoidance, and model superiority are company-reported, with no full evaluation methodology disclosed. The article focuses on online abuse detection and takedown workflows and should not be generalized to all cybersecurity attack response.
+Efficiency claims (60 days to hours, millions of dollars in avoided losses) are self-reported by Outtake without independent verification; model comparisons rely on internal evaluations against cybersecurity KPIs rather than public benchmarks. The scope is digital threat remediation for enterprise security and legal teams.
 
 [Source](https://openai.com/index/outtake)

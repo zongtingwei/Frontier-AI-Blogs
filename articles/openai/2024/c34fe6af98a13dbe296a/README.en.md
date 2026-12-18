@@ -4,14 +4,14 @@
 
 Published: 2024-03-29
 
-The article describes a small-scale preview of Voice Engine, a model that combines text input with a single 15-second audio sample to generate speech close to the original speaker's voice. Partners explored uses such as reading assistance, multilingual dubbing, community health training, augmentative communication, and synthesizing voices for patients with speech impairments. OpenAI chose not to release it broadly at the time, requiring explicit informed consent from the original speaker, disclosure of AI-generated status, watermarking and usage monitoring, and proposed deployment measures like identity verification and restrictions on sensitive voices.
+The blog explains that Voice Engine could then generate natural-sounding speech resembling the original speaker from text input and a single 15-second audio sample, and was available only in a small-scale preview to select trusted partners. Early trials covered children’s reading assistance, video translation that preserved speakers’ accents, training for community health workers, communication support for non-speaking people, and voice restoration. Partners were required to obtain the original speaker’s explicit informed consent, disclose that audio was AI-generated, and follow policies prohibiting impersonation; OpenAI also used audio watermarking and active monitoring, and recommended gradually phasing out voice-based authentication for sensitive accounts.
 
 ## Practical use
 
-Provides concrete use cases for voice product design, along with reference mechanisms for consent, disclosure, and provenance, and helps assess how voice cloning challenges identity verification.
+Useful for assessing suitable applications for custom voice products and designing governance measures around informed consent, permitted uses, disclosure of generated content, provenance tracking, and misuse monitoring.
 
 ## Evidence and limitations
 
-Evidence comes from small-scale partner tests and case studies, with no systematic effectiveness evaluation. Synthesizing a patient's voice does not restore physiological speech ability or prove therapeutic efficacy, and some safety measures are only recommendations.
+The application examples came from early partners and official reports, with no standardized evaluation or quantified outcomes. Voice restoration was tested only with individual patients and does not establish clinical efficacy; the preview rather than broad release meant that scaled deployment remained contingent on further dialogue and testing.
 
 [Source](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices)

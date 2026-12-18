@@ -1,30 +1,29 @@
 ---
 article_id: db7b9e6fe248e3146f87
-source_content_hash: 8da46dd9968a36a36d7bf8ce0770015c2339fb211efdaced6ad93261b6d54e7f
-source_summary_hash: 305727c7c12d368064068a76ae2f6c03f7fd5cc4aecbdce71a0ec5d0bbe51001
-generated_at: '2026-11-13T10:45:43+00:00'
+source_content_hash: 8b697df8fe49cee55a8de3c8acb5eaaa4d62fc75995bc7219c0311cc22048e72
+source_summary_hash: a69fd708fa2372fb784800f2d917a6f2550c16b1e0abc0f9e6b695da7fe6fcb7
+generated_at: '2026-12-18T02:48:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The talent acquisition team used ChatGPT Work to build a talent market
-  intelligence tool
+source_anchor: work that used to rely on specialists and take days can now be done
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: f6c92ca0ecd34ee4a338715e7b4aa5482d880c9a80ae85fa490575819f869f6c
+  checked_at: '2026-12-18T02:49:43+00:00'
+  input_hash: 3b6626c5ebd81c84bf19a3f87382fdc731f80a8dcbee33cff00fdd7a7120f007
 ---
 
 # How Oracle turns days of work into minutes with ChatGPT and Codex
 
-The article describes Oracle using ChatGPT Work and Codex for recruiting research, business queries, and production operations, turning expert knowledge into repeatable workflows. The recruiting team said information on roles, compensation, and talent markets that took two to four days to gather can now be prepared in roughly fifteen to twenty minutes; business teams query via an ontology of enterprise objects, relationships, and rules in natural language. The cases stress that humans remain responsible for system architecture, security, code maintenance, and final outputs.
+The blog describes how Oracle's 100,000+ employees use ChatGPT Work and Codex. Recruiting teams built a talent market intelligence tool in ChatGPT Work that researches similar roles, benchmarks compensation, and assesses local talent pools from a job description, cutting preparation from 2–4 days to about 15–20 minutes. Oracle Applications Lab used Codex to translate natural-language business questions into SQL queries against an ontology of company objects, relationships, and rules, with one user verifying results matched the old manual process exactly; SREs used Codex to gather incident context and pull matching playbooks, reducing simple incidents from about an hour to a few minutes.
 
 ## Practical use
 
-A reference for enterprises designing recruiting intelligence, internal data query, and troubleshooting-assist workflows, especially for embedding domain knowledge and human accountability into automation.
+Shows concrete enterprise AI adoption patterns: standardized recruiting research, natural-language querying replacing report hunting, and faster incident response; it also offers management practices such as guardrails for system design, architecture, and security, using prototypes instead of specifications, and collaborating with Codex to keep code maintainable.
 
 ## Evidence and limitations
 
-Efficiency figures and effect descriptions are company-reported and based on individual use cases, with no independent controlled evaluation; a single query's correct result does not prove all queries are accurate.
+All figures and outcomes come from Oracle's own statements and employee quotes (98% reduction in recruiting research time, 130,000 active ChatGPT users, 95,000+ active Codex users) and are not independently verified. Lam stresses these processes are not autonomous and humans remain responsible for system correctness and outputs.
 
 [Source](https://openai.com/index/oracle)

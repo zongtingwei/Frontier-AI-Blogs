@@ -1,21 +1,28 @@
 ---
 article_id: 968c32634dc2a1cb83f0
-source_content_hash: 42c24b01f9a6a401748dacdbb2d99786c9d4928720da7513ce21d05abc8b651c
-generated_at: '2026-11-13T06:31:14+00:00'
+source_content_hash: e4523ccbde75ef8a45115f08713c3a62fceabca50dba351c041890e96cdeef08
+generated_at: '2026-12-18T02:46:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1a27731b7ab429
-source_anchor: he asks GPT‑6 Astra to build a small testing program around an application.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e4523ccbde75ef8a4511
+source_anchor: We can have the model craft communications, edit real-world systems,
+  and monitor
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:46:39+00:00'
+  source_content_hash: e4523ccbde75ef8a45115f08713c3a62fceabca50dba351c041890e96cdeef08
+  reading_scope: full_text
 ---
 
-# Perplexity 将端到端系统任务交给 GPT‑6 Astra
+# Perplexity 用 GPT-6 Astra 构建端到端测试与系统监控
 
-文章介绍 Perplexity 使用 GPT‑6 Astra 撰写沟通内容、修改软件和监测生产系统的经验，其联合创始人称，相比此前模型可以减少检查频率。一个具体用法是让模型围绕应用编写小型测试程序，模拟语言模型 API 或连接器等外部服务的真实响应，检查应用反应及完整工作流程。文中还将编程能力提升与搜索、内部信息检索和摘要程序的改进联系起来。
+博客介绍 Perplexity 使用 GPT-6 Astra 撰写沟通内容、修改软件并监控生产系统，且比以往模型更少人工检查。联合创始人 Johnny Ho 称模型代码能力提升会带动搜索引擎改进，能写出更好地搜索网络与内部信息并简洁总结的程序。具体做法是让模型为应用搭建小型测试程序，模拟其他服务（如语言模型 API 或连接器）的真实响应，从头到尾测试工作流。
 
-**阅读价值：**提供端到端测试的应用思路：借助模型构造外部服务响应，检查跨服务流程，而不只验证单个函数。
+**阅读价值：**展示了用大模型替代外部服务生成模拟响应、对应用做端到端自动化测试的具体流程，可参考用于测试环节的 AI 辅助。
 
-**证据与限制：**这是客户访谈式案例，未披露模型版本配置、准确率、故障率或对照实验；减少检查频率是使用者评价，不证明系统可无人监督运行。
+**证据与限制：**内容为 Perplexity 一方的使用经验与企业自述，来源于官方博客，未提供第三方评测或量化数据。
 
 [原文](https://openai.com/index/perplexity-improving-accuracy-with-astra)

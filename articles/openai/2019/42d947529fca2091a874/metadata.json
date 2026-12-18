@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "0434cfa185a69db93e3a823c6ac45528bab26c1544e4c779e43fa1b98e982a1a",
   "word_count": 229,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "experienced engineers working in software, medicine, physics, child development and other fields can become machine learning practitioners with our combination of educational resources and mentorship"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2019-final-projects",
   "last_checked_at": "2026-12-18T02:26:58+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2019-05-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e52953e4e6fa46c9708cefc46595b860d8c52d503499d57eff15b63722f69545"
 }

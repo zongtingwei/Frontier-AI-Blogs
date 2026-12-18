@@ -1,17 +1,17 @@
-# Our approach to alignment research
+# Our Approach to Alignment Research
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2022-08-24
 
-The article describes three alignment research directions: training models with human feedback, training models to assist human evaluation, and having models participate in alignment research. The approach emphasizes iterative experiments to test techniques' effectiveness and failure boundaries, citing InstructGPT, book summarization, and model critiques as progress; the long-term goal is for sufficiently aligned systems to take on more research work, while acknowledging RLHF alone is insufficient to solve AGI alignment.
+OpenAI describes its alignment research approach, aimed at building AGI aligned with human values and intentions, using an iterative, empirical scientific route. The approach has three pillars: training models with human feedback (centered on InstructGPT and RLHF), training models to assist human evaluation (such as book summarization, WebGPT citation checking, and critical reviews that improve human detection of flaws by roughly 50%), and training AI systems to carry out alignment research itself. The post also acknowledges the approach underestimates robustness and interpretability research, and that AI-assisted evaluation may amplify the assistant's own biases.
 
 ## Practical use
 
-Useful for mapping the technical path from human supervision to assisted evaluation and then automated research, and the capabilities and assumptions each stage depends on.
+Provides OpenAI's overall alignment framework at the time, concrete examples for each pillar, and openly stated limitations, useful for analyzing the design motivations and boundary conditions of the RLHF route.
 
 ## Evidence and limitations
 
-This is a research strategy, not a completed alignment solution; AI assistance may amplify biases, existing experience may not transfer to AGI, and the article does not address socio-technical questions such as whom to align to.
+This is an official position statement, not an experimental report; InstructGPT preference findings come from its own reporting, and that version was still not fully aligned. Much content, such as AI performing alignment research, is planning and aspiration rather than achieved results.
 
 [Source](https://openai.com/index/our-approach-to-alignment-research)

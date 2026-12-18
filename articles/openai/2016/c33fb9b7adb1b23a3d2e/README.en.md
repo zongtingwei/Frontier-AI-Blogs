@@ -4,14 +4,14 @@
 
 Published: 2016-04-27
 
-The article announces that OpenAI Gym was then in public beta, offering a collection of environments for developing, comparing, and reproducing reinforcement learning algorithms, plus a site for sharing results. Initial tasks spanned classic control, sequence computation, Atari, Go, and robot simulation. Environments carry version numbers to distinguish task changes and reduce comparison problems from differing reward and action definitions; results are shown via curated contributions rather than a traditional leaderboard, emphasizing algorithm generality, with community invited to reproduce results and contribute environments.
+The post introduces the OpenAI Gym beta, a toolkit for developing and comparing reinforcement learning algorithms, with environments ranging from simulated robots to Atari games plus a site for comparing and reproducing results. The initial environment set includes classic control, toy text, algorithmic tasks, Atari games, 9x9 and 19x19 Go against the fixed Pachi opponent, and 2D and 3D robotics using the MuJoCo physics engine. Environments carry version numbers (e.g., Hopper-v0) that are incremented on changes to keep results comparable; the toolkit works with algorithms written in any framework such as TensorFlow or Theano, with environments written in Python.
 
 ## Practical use
 
-Useful as a reference for building RL benchmarks, especially on task version management, environment diversity, and an evaluation stance that discourages chasing single-task scores.
+Readers can learn the environment categories, versioning scheme, and evaluation upload workflow as they existed at launch, follow the tutorial or reproduce others' results, and understand the background problem of reinforcement learning lacking unified benchmarks and standardized environments.
 
 ## Evidence and limitations
 
-The described features and licensing reflect the beta state at the time; cross-language convenience and multiplayer game support were still planned. Environment standardization alone does not guarantee algorithms generalize across tasks.
+The content is the official introduction at beta launch; the environment set, partners (NVIDIA, Nervana, AWS), and plans reflect that time and may have changed since. MuJoCo is proprietary software requiring a license, and evaluations have no traditional leaderboard, emphasizing algorithm generality over scores.
 
 [Source](https://openai.com/index/openai-gym-beta)

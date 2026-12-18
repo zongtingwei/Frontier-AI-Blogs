@@ -4,14 +4,14 @@
 
 Published: 2024-01-08
 
-The article presents OpenAI's position on journalism cooperation and The New York Times lawsuit: collaborating with media via editorial assistance, training on additional historical content, and displaying live news with attribution. OpenAI argues that training on publicly available web material is fair use, offers an opt-out mechanism for websites, and describes verbatim reproduction as a rare bug that is diminishing. The article offers the company's account of the negotiation history and the reproduction examples cited in the lawsuit, and expresses a willingness to keep collaborating.
+OpenAI responds to The New York Times lawsuit with four points: it partners with and offers opportunities to news organizations; it believes training on publicly available web material is fair use while providing an opt-out mechanism; the 'regurgitation' demonstrations in the lawsuit were rare defects induced by carefully crafted prompts; and negotiations were still ongoing on December 19, making the December 27 lawsuit a surprise. The post cites partnerships with Associated Press, Axel Springer, American Journalism Project, and NYU, and claims over 92% of Fortune 500 companies use its products.
 
 ## Practical use
 
-Useful for mapping OpenAI's public position at the time on news content licensing, training opt-outs, content reproduction, and publisher partnership models.
+Helps readers understand OpenAI's official response to the lawsuit, its fair use argument, and the publisher opt-out and partnership arrangements described in the post.
 
 ## Evidence and limitations
 
-This is a statement from a litigation party; fair use, the opposing side's evidence-gathering methods, and the extent of content contribution are its claims, not court findings or independently verified conclusions.
+This is OpenAI's one-sided position statement; its litigation claims (such as prompt-induced regurgitation and insignificant content contribution) are company-reported and have not been independently or judicially verified.
 
 [Source](https://openai.com/index/openai-and-journalism)

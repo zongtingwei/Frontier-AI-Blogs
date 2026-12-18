@@ -1,30 +1,29 @@
 ---
 article_id: 32d654a60eb0624662af
-source_content_hash: 7c9df53093015f5f1ce47fde8eaee519db636fe5e662eb6e982c32a2db18cbf9
-source_summary_hash: a6b6f047e39e799e433009b703d5b35031a541eddf9a26aff4a4a1a0ed331625
-generated_at: '2026-11-13T10:50:48+00:00'
+source_content_hash: ff5555cd521bb8e68b88d08b572a61d9cc484e343af19a92afedbf3daaef12f4
+source_summary_hash: 0b8de49057f88d39a35eafb8ed39209b6e07a34e2da609e7eedf35349d84fa2b
+generated_at: '2026-12-18T02:48:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Models perform better when they can share experience between learning
-  to generate concepts
+source_anchor: Our model learns these concepts after only five demonstrations
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: 6972555c3a8c7e5bb53cdbe9b5741919dcc7fc8eebdbb963447570bbdae88ad7
+  checked_at: '2026-12-18T02:49:53+00:00'
+  input_hash: b770e313ac2c8e9c4b3f6f334e2ececc6927adca99aa3183a72865c178dff451
 ---
 
 # Learning concepts with energy functions
 
-The article introduces a method using a unified energy function to recognize and generate concepts, taking world states, attention masks, and concept vectors as input and learning relations such as spatial arrangement and quantity of 2D entities from typically five demonstrations. Experiments showed that jointly training recognition and generation improved performance on both tasks, with signs of transfer from recognition-only learning to generation; concepts learned in a 2D particle environment were also applied to tasks in a 3D physics-based robot environment without retraining in the new environment.
+OpenAI's blog describes an energy-based model that represents concepts as energy functions E(x,a,w), where x is a world state, a an attention mask, and w a concept conditioning vector, built on a relational network architecture. The same network can both recognize concepts (by modifying the attention mask) and generate them (by moving entity positions). The model learns concepts like near, above, between, and closest expressed over 2D point sets from just 5 demonstrations, and transfers concepts learned in a 2D particle environment to a 3D physical robot environment without retraining.
 
 ## Practical use
 
-A reference for few-shot concept learning and cross-environment transfer, especially for studying how a single state-preference representation can connect recognition, generation, and different action spaces.
+Shows the concrete method of modeling concepts with energy functions—zero energy when the concept holds, high energy otherwise—and a single network supporting both generation and recognition, which can inform few-shot concept learning and cross-domain transfer designs.
 
 ## Evidence and limitations
 
-Evidence mainly comes from structured 2D tasks and a 3D physics-based robot environment, with no validation on real physical robots reported. Richer concepts, integration with active decision-making, and language understanding remain future directions.
+Results come from 2D particle experiments and the 3D robot environment described in the blog; concepts are limited to simple visual, spatial, proximity, and temporal relations. Integration with decision-making policies and richer 3D environments had not yet been explored, and the blog lists these as future work.
 
 [Source](https://openai.com/index/learning-concepts-with-energy-functions)

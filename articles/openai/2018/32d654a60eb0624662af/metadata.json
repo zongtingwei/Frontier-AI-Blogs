@@ -31,7 +31,7 @@
   "word_count": 1083,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-concepts-with-energy-functions",
   "last_checked_at": "2026-12-18T02:27:02+00:00",
   "last_error": null,
@@ -70,5 +70,6 @@
   ],
   "page_published_at": "2018-11-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a400ba38a5383557ccf0e7b4af8e75d84a917aecb6ce3b3e6496410b523c49b2"
 }

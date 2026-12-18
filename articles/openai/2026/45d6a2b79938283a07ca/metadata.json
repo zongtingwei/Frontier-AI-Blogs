@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "360ce58651b61d5c6bde98f16bceae9dce23805a3cb4d8bfd1c1150d2ead12a8",
   "word_count": 1226,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6 Luna, the lightest model, handles code implementation with clear requirements; GPT‑6.1 Sol supports standard design",
+    "productivity": "The company integrated Codex into its development process and expanded adoption across the organization"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/legalon-halves-codex-costs",
   "last_checked_at": "2026-12-18T02:26:36+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-10-08",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2ffa9180fce59bd41c9f1ea486b06cbe80bd993c5c355b214469b0c79eb30176"
 }

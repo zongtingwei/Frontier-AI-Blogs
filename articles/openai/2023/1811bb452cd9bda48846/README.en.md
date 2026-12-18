@@ -1,17 +1,17 @@
-# March 20 ChatGPT Outage: What Happened and How It Was Fixed
+# March 20 ChatGPT outage: Here's what happened
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-03-24
 
-OpenAI's official postmortem attributes the incident to a redis-py bug in which, after an asynchronous request is cancelled, leftover responses on a connection could be returned to other requests. This caused some users to see other users' chat titles, and in specific cases the first message of a new conversation. The investigation found the same defect could have exposed some payment information of roughly 1.2% of Plus subscribers active during a particular nine-hour window, though full card numbers were not leaked; the bug (in the Asyncio redis-py client for Redis Cluster) has been fixed, with added user-matching validation, logging, and cluster robustness improvements.
+OpenAI explains that ChatGPT went down on March 20 due to a bug in the open-source redis-py library, which left residual data in connections after cancellation under Asyncio. Some active users may have seen other users' chat titles or first messages in new sessions, and the same bug may have exposed the name, email, payment address, card type, last four digits and expiry of 1.2% of ChatGPT Plus subscribers active during a specific 9-hour window (1–10 AM Pacific time); full card numbers were not leaked. The bug has been patched, service and history features restored, and affected users notified.
 
 ## Practical use
 
-A concrete case study for async connection pools, cache isolation, and incident response, showing how request cancellation can escalate into cross-user data exposure.
+Provides the specific cause, the criteria for assessing exposure (e.g., opening the subscription confirmation email or clicking 'Manage my subscription' in the given time window), and OpenAI's remediation steps — useful as a reference for diagnosing similar Redis Cluster cache cross-contamination issues.
 
 ## Evidence and limitations
 
-The 1.2% figure refers to potential exposure among Plus subscribers active in a specific window, not all users or a confirmed breach rate; the investigation and remediation conclusions are company-reported.
+OpenAI believes very few users actually had data exposed, and it is unconfirmed whether similar incidents occurred before March 20. The exposure risk applied only to Plus subscribers active in the specific window, not all users.
 
 [Source](https://openai.com/index/march-20-chatgpt-outage)

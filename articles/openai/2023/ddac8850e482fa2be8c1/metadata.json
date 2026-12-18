@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "bb8d5764d3242004eee2858c180f43b46daa69bd2d130973d7bb18a0dbaebbad",
   "word_count": 884,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our classifier is a language model fine-tuned on a dataset of pairs of human-written text and AI-written text on the same topic.",
+    "productivity": "We have developed a preliminary resource on the use of ChatGPT for educators, which outlines some of the uses and associated limitations and considerations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
   "last_checked_at": "2026-12-18T02:26:49+00:00",
   "last_error": null,
@@ -50,5 +56,6 @@
   ],
   "page_published_at": "2023-01-31",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "672743acd0409db31c2da0b95073dcfb28dd659ff6925a25d183569c820170e9"
 }

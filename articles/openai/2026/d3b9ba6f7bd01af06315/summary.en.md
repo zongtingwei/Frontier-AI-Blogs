@@ -1,30 +1,29 @@
 ---
 article_id: d3b9ba6f7bd01af06315
-source_content_hash: cd7ec66707fa80d30f788553b2f7e5bb89bdc262d77f68b8f941cd0af209c0a1
-source_summary_hash: bb7712ff8d257ac469e71889b51bdd289bdca3f40748a39472309bc8f6119f8e
-generated_at: '2026-11-13T10:45:47+00:00'
+source_content_hash: 470e78e9c9aff79bbd5fda686c3884dc1aba7bfdaad891c4ef86fc58da46caff
+source_summary_hash: e21253e37c8b2daa20aed9eab35717a8728d98bb9b21cd5c9d94024bab1001c8
+generated_at: '2026-12-18T02:48:21+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Teams across Localiza, from finance to day-to-day operations, maintain
-  active experiments
+source_anchor: creating new customer interfaces, and building AI-native products
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:44+00:00'
-  input_hash: 837fcafbf03a26a8c5eb675edb1b5e1f417773b00cd9501208497f6910566cf2
+  checked_at: '2026-12-18T02:49:44+00:00'
+  input_hash: 954ebaca10a024c42c8344f9ee34babceaff8c40027d29bdda93d9e3980cc047
 ---
 
 # How Localiza reorganized work around generative AI
 
-The article describes how Localiza advances generative AI around business transformation, new customer entry points, and AI-native products, letting technical and business teams experiment with ChatGPT, Codex, and similar tools and build prototypes before formal development. Its ChatGPT app at the time supported customers exploring car rental, subscription, and used-car options before completing transactions in the company environment; the assistant Liza combines models, services, and dedicated tools to handle rental workflows. The company emphasizes measuring service quality first, defining where humans intervene, then improving products with interaction feedback, and views employee skills transition as a major challenge.
+The post describes how Brazilian mobility platform Localiza frames generative AI as a new operating model rather than just a tool, built on three pillars: large-scale experimentation for internal learning, a natural-language customer entry point, and AI-native products. Internally, ChatGPT licenses were distributed to teams from finance to operations for experimentation, and Codex was extended beyond technical staff to analysts and lawyers for prototyping; in March 2026 Localiza became the first platform in Brazil to integrate an app inside ChatGPT. Its conversational assistant Liza uses over 60 specialized agents built on intent and context rather than fixed decision trees.
 
 ## Practical use
 
-Offers enterprises a reference for organizational rollout and customer service automation: treat licensing spend as an experiment budget, involve business experts in prototyping, and use customer-journey metrics to set automation boundaries.
+Offers actionable strategies for executives and digital teams: treat licenses as an experimentation budget rather than a personal perk, establish journey quality metrics before automating, locate the adoption bottleneck in workforce retraining rather than technical integration, and enter new conversational channels as learning experiments rather than acquisition campaigns.
 
 ## Evidence and limitations
 
-This is a company self-reported case without controlled experiments, cost-benefit breakdowns, or quantified verification of service quality improvements; the new channel is still positioned as a learning experiment.
+The content is an OpenAI blog account of the Localiza-OpenAI partnership, i.e. company-reported results with no independent third-party verification. Figures such as LLM traffic growth and agent counts are internal or reported-at-the-time data, and stated future plans do not represent completed outcomes.
 
 [Source](https://openai.com/index/localiza-generative-ai)

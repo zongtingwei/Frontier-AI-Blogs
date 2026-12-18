@@ -1,29 +1,30 @@
 ---
 article_id: c2f416b49d9849ba771a
-source_content_hash: db6c40b977cd3a328bda8d0bc998fbc419fdfdebb6d2a4d32443a1946e6d6b0e
-source_summary_hash: 85307cdd7f2f331ddb87401d1f24091ad545efaeb6247cd94a62a22b1bb41b4e
-generated_at: '2026-11-13T10:50:46+00:00'
+source_content_hash: 42b1ab21dd0bc2fa118146f31492fc972f41900b35027ec38afe90c2068af9bb
+source_summary_hash: feb4b3e79b71b09673a736cb6a2a25daddc34b09ee0a4279b6142571dc5e6d40
+generated_at: '2026-12-18T02:48:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’ve increased the reaction time of OpenAI Five from 80ms to 200ms.
+source_anchor: will soon benchmark our progress by playing 99.95th-percentile Dota
+  players
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:55+00:00'
-  input_hash: 0082869acfb8525317a678deb93b19da4947a83c240338b154f89ae9da9b5876
+  checked_at: '2026-12-18T02:49:48+00:00'
+  input_hash: 9804561501d1dbb94316aedb7b86b9304c17af730418af71468768bff458c30d
 ---
 
 # OpenAI Five Benchmark
 
-The article describes the OpenAI Five Benchmark then planned for August 5 in San Francisco, pitting the system against 99.95th-percentile Dota players to gauge progress toward top professional level. The team had added wards, Roshan, and other mechanics, expanded the hero pool to 18, and increased reaction time from 80ms to 200ms. Restrictions remained, including five invulnerable couriers and bans on summons and illusions, and the page notes the event has concluded.
+The blog announces an OpenAI Five Benchmark match on August 5 at 12:30 Pacific Time in San Francisco, against a team of 99.95th-percentile Dota players (including Blitz, Cap, Fogged, and Merlini). Several restrictions were lifted: wards and Roshan were added, the hero pool expanded to 18 heroes, and the reaction time was relaxed from 80ms to 200ms. Restrictions that remained included banning items such as Divine Rapier and Bottle, no summons/illusions, five invulnerable couriers that cannot be exploited, no Scan, and no invisibility items.
 
 ## Practical use
 
-Provides rule context for interpreting later match results and helps identify how hero pool, courier settings, and reaction time affect comparability of evaluations.
+Useful for understanding the list of rule restrictions, reaction time settings, and match schedule of OpenAI Five at the time, serving as baseline information for comparing later OpenAI Five progress.
 
 ## Evidence and limitations
 
-The content is mainly a historical pre-match arrangement with no reported match outcomes; the rules still differed from full professional play, and strikethrough information in the extracted text is incomplete, so removed restrictions must be judged against the full text.
+This is a pre-match announcement page that only provides match format and restriction information, with no match results. The listed rules reflect the state at that time and do not represent the system's later performance.
 
 [Source](https://openai.com/index/openai-five-benchmark)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "47f9ec4d6487deb17d7dd9a84cd8340b5a034fe9ba32a7cddf6e58ef698030a5",
   "word_count": 485,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Developing a new medicine is extraordinarily complex, taking roughly 10 to 15 years on average from target discovery to regulatory approval in the United States."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
   "last_checked_at": "2026-12-18T02:26:35+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-20",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1d657dd29f69e2e388364b1fa54a05443aaaadb5577b8cb0f32423d1e10a01f8"
 }

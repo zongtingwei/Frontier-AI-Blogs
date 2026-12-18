@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "01fc3cdd1bf4b5c2f5efd7d5cf3b19d3e52d1fd24791247f6950f383e32c527c",
   "word_count": 633,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provide 6–10 stipends and mentorship to individuals from underrepresented groups to study deep learning full-time for 3 months and open-source a project"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2019",
   "last_checked_at": "2026-12-18T02:27:03+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2018-10-11",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "712709086cdf2597f269d2771412b81cbb50111769a972a2f5fee38c4d063d4f"
 }

@@ -6,24 +6,25 @@
   "report_kind": "technical_report",
   "report_authority": "official_reference",
   "format": "pdf",
-  "title": "AlphaProof Code: Verifying Signal's Security at the Machine-Code Level",
+  "title": "Formally Verifying Signal's Security at the Machine-Code Level",
   "description": null,
-  "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
-  "canonical_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
-  "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+  "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+  "canonical_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+  "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
   "aliases": [
-    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf"
+    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf"
   ],
   "published_at": "2026-11-10",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/google/2026/42f70febe1cfe6f7f45f",
-  "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
-  "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
-  "file_path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
-  "pages": 57,
+  "content_hash": "da7a967a9d0ee90b54d637a6619b5635e12015992ec75b949e8de76b20735fb3",
+  "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+  "file_path": "files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf",
+  "pages": 56,
   "extraction_quality": {
-    "pages": 57,
+    "pages": 56,
     "low_text_pages": []
   },
   "revisions": [
@@ -31,40 +32,70 @@
       "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
       "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
       "path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
-      "archived_at": "2026-11-16T15:21:17+00:00"
+      "archived_at": "2026-11-16T15:21:17+00:00",
+      "source_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "ownership": {
+        "version": 1,
+        "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+        "publisher": "google",
+        "authors": [
+          "google"
+        ],
+        "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+        "method": "official_publication_url",
+        "checked_at": "2026-12-04T12:49:26+00:00"
+      },
+      "published_at": "2026-11-10"
+    },
+    {
+      "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+      "content_hash": "da7a967a9d0ee90b54d637a6619b5635e12015992ec75b949e8de76b20735fb3",
+      "path": "files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf",
+      "archived_at": "2026-12-18T02:45:30+00:00",
+      "source_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+      "ownership": {
+        "version": 1,
+        "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+        "publisher": "google",
+        "authors": [
+          "google"
+        ],
+        "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+        "method": "official_publication_url",
+        "checked_at": "2026-12-18T02:45:30+00:00"
+      },
+      "published_at": "2026-12-16"
     }
   ],
-  "word_count": 32676,
+  "word_count": 29656,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:21:17+00:00",
-  "last_checked_at": "2026-12-10T07:51:31+00:00",
+  "last_checked_at": "2026-12-18T02:45:30+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/blog/introducing-alphaproof-code"
   ],
-  "content_updated_at": "2026-11-16T15:21:17+00:00",
+  "content_updated_at": "2026-12-18T02:45:30+00:00",
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:21:17+00:00",
+  "file_updated_at": "2026-12-18T02:45:30+00:00",
   "tag_evidence": {
-    "llm": "AlphaProof Code consists of a human-guided agent for writing Lean specifications of code, a formal semantics of AArch64 machine code, and a team of autonomous prover agents",
-    "productivity": "a framework in which a human user and AI agents collaboratively write Lean [45] specifications of real-world code, and, once the user has vetted a specification, a team of autonomous agents proves that the code satisfies it"
+    "llm": "We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs."
   },
-  "classification_input_hash": "ea6804157a46ff53fbf5920a35a922bad6cf7e3b3bd591d3e21d28ffd01855c1",
   "ownership": {
     "version": 1,
-    "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+    "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
     "publisher": "google",
     "authors": [
       "google"
     ],
-    "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+    "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
-  }
+    "checked_at": "2026-12-18T02:45:30+00:00"
+  },
+  "classification_input_hash": "7fe97646bd4885dfde3a3b851062132f7755eff6e0a91c4b439daa3cf5f96c88"
 }

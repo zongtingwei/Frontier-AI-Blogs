@@ -1,30 +1,30 @@
 ---
 article_id: f2da50172fdbd808711e
-source_content_hash: f50c120c1ffd6dd977289e7a1cf902edc4cd6b27eb3a52133ff28ab2388b4216
-source_summary_hash: c5a807b303f9be5b17b6b77141422a88c88a5376338297b1d0eda8ed3da65097
-generated_at: '2026-11-13T10:50:46+00:00'
+source_content_hash: 042d98d6aff42a765c7ebae4b02aa6323c9ea70d7a9151f8f1601e8c9b61f192
+source_summary_hash: 766d6490d5aa04c518a850fa6e27e4a1b28f9d1fa7f29ae13ca06335f810d8ef
+generated_at: '2026-12-18T02:48:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Early on in training, the agent begins every episode near the end of
-  the demonstration.
+source_anchor: the agent plays a sequence of games starting from carefully chosen
+  states from the demonstration
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:54+00:00'
-  input_hash: ef5912fb29b04d507d17055eb4a7d70db77b305d4ada384a4fd9a921b6365bb2
+  checked_at: '2026-12-18T02:49:50+00:00'
+  input_hash: 1a8eb6329925ce069443711b711de4b040c7b8d2770b1f9f8ba144154aae7829
 ---
 
-# Learning Montezuma's Revenge from a Single Demonstration
+# Learning Montezuma's Revenge from a single demonstration: a demonstration state-reset curriculum method
 
-The article describes using a single human demonstration to build a reverse curriculum: the game starts from states near the end of the demonstration, with the start point moved earlier as capability improves, and PPO directly optimizes score. Officially reported top score is 74,500, showing that strong policies can be learned in this task once hard exploration is bypassed. However, average score dropped to 10,000 under sticky-actions testing and 8,400 under random action perturbations, revealing a clear gap between peak performance and robust generalization.
+OpenAI's blog describes training an agent on the Atari game Montezuma's Revenge from a single human demonstration, achieving a score of 74,500, above previously published results. Each RL episode starts from a state reset to a point in the demonstration: PPO first learns near the demonstration's end, and once the agent matches or exceeds the demonstrator's remaining score in at least 20% of rollouts, the start point is progressively moved back toward the game's beginning until the agent completes the game from the initial state without the demonstration. This decomposes exploration into a curriculum of short action-sequence subtasks, reducing learning time from exp(N) to linear in N.
 
 ## Practical use
 
-Offers an experimental approach for sparse-reward tasks that separates exploration from policy learning, and shows how to design curricula from demonstration states without requiring the agent to imitate demonstration actions step by step.
+Useful for understanding how demonstration-based state resets can build a curriculum that separates and simplifies exploration and learning in RL. The method directly optimizes game score rather than imitating the demonstration, avoiding overfitting to suboptimal play; the blog also compares against DeepMind's imitation learning approach and shares hyperparameter tuning experience, such as PPO entropy coefficients.
 
 ## Evidence and limitations
 
-Training requires access to the full game states in the demonstration and the ability to reset the environment to those states. Results are sensitive to hyperparameters and random runs, with some runs failing to converge, and the full curriculum was not completed on other tested games.
+Results are limited to Montezuma's Revenge and similar specific Atari games; the method requires resetting the environment to arbitrary states and access to the demonstration's full game state, which imitation learning methods do not need. The method failed to find effective curriculum training hyperparameters on games like Gravitar and Pitfall, runs show large random variance with some not converging, and generalization remains weaker than humans under perturbation tests: an average of 10,000 points under sticky-action testing and 8,400 under a 1% random-action test.
 
 [Source](https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "470e78e9c9aff79bbd5fda686c3884dc1aba7bfdaad891c4ef86fc58da46caff",
   "word_count": 1369,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "analysts, managers, PMOs, lawyers, and other business specialists began building their own prototypes and automations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/localiza-generative-ai",
   "last_checked_at": "2026-12-18T02:26:35+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8f6e081430608f08e067d9dbfb7f32c92005fe051647d00220cbf1361d466c9d"
 }

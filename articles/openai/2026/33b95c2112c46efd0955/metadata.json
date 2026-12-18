@@ -46,10 +46,17 @@
   "last_checked_at": "2026-12-18T02:26:31+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an internal OpenAI system produced a proof addressing the Navier–Stokes existence and smoothness problem",
+    "productivity": "Examples of how scientists use our models for tasks such as scientific computing, data analysis, exploring literature, and planning experiments"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:49+00:00",
   "content_updated_at": "2026-12-18T02:26:31+00:00",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "54e6d95c0e5ea6b51ebd3b8632559136c7a22a6b58face6c4eb8440d78a5a2bf"
 }

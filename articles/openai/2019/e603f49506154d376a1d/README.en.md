@@ -4,14 +4,14 @@
 
 Published: 2019-04-25
 
-The article introduces MuseNet, which learns musical patterns by predicting the next token in large collections of MIDI files and can generate four-minute pieces with up to ten instruments while blending different musical styles. The model uses a 72-layer network with a 4096-token context, controls generation via composer and instrumentation tokens, and incorporates structural information such as timing, chords, and piece position. It also covers data augmentation, sample curation, and the simple and advanced modes of the demo interface at the time.
+MuseNet is a Sparse Transformer (72 layers, 24 attention heads, 4096-token context) using GPT-2-style unsupervised next-token prediction to learn harmony, rhythm, and style from hundreds of thousands of MIDI files. It can generate pieces up to 4 minutes long with 10 instruments, blending styles from country to Mozart and the Beatles. Training data came from ClassicalArchives, BitMidi donations, and the MAESTRO dataset, with augmentation via transposition, volume changes, and mixup, plus an inner critic to filter generated samples; at the time, a simple mode played pre-generated samples and an advanced mode let users interact directly with the model.
 
 ## Practical use
 
-Serves as a technical reference for symbolic music generation, covering MIDI encoding, style conditioning, structural embeddings, and data augmentation, and can inspire style experimentation in music creation.
+Useful for understanding long-context music generation with Sparse Transformers, including composer/instrument conditional tokens, MIDI encoding schemes (chordwise, byte pair encoding), embedding designs, and data augmentation techniques—applicable to music generation research or evaluating long-range structural ability.
 
 ## Evidence and limitations
 
-Specified instruments are only probabilistic guidance and may not be strictly followed; uncommon style and instrumentation combinations perform worse, and the showcased samples do not constitute a systematic evaluation of musical quality.
+Published in 2019, the model and online demo reflect that era and may not be accessible or functional today. Requested instruments are only soft preferences, uncommon style-instrument combinations (e.g., Chopin with bass and drums) generate poorly, and the post offers no reproducible evaluation data.
 
 [Source](https://openai.com/index/musenet)

@@ -4,14 +4,14 @@
 
 Published: 2018-07-18
 
-The article describes the OpenAI Five Benchmark then planned for August 5 in San Francisco, pitting the system against 99.95th-percentile Dota players to gauge progress toward top professional level. The team had added wards, Roshan, and other mechanics, expanded the hero pool to 18, and increased reaction time from 80ms to 200ms. Restrictions remained, including five invulnerable couriers and bans on summons and illusions, and the page notes the event has concluded.
+The blog announces an OpenAI Five Benchmark match on August 5 at 12:30 Pacific Time in San Francisco, against a team of 99.95th-percentile Dota players (including Blitz, Cap, Fogged, and Merlini). Several restrictions were lifted: wards and Roshan were added, the hero pool expanded to 18 heroes, and the reaction time was relaxed from 80ms to 200ms. Restrictions that remained included banning items such as Divine Rapier and Bottle, no summons/illusions, five invulnerable couriers that cannot be exploited, no Scan, and no invisibility items.
 
 ## Practical use
 
-Provides rule context for interpreting later match results and helps identify how hero pool, courier settings, and reaction time affect comparability of evaluations.
+Useful for understanding the list of rule restrictions, reaction time settings, and match schedule of OpenAI Five at the time, serving as baseline information for comparing later OpenAI Five progress.
 
 ## Evidence and limitations
 
-The content is mainly a historical pre-match arrangement with no reported match outcomes; the rules still differed from full professional play, and strikethrough information in the extracted text is incomplete, so removed restrictions must be judged against the full text.
+This is a pre-match announcement page that only provides match format and restriction information, with no match results. The listed rules reflect the state at that time and do not represent the system's later performance.
 
 [Source](https://openai.com/index/openai-five-benchmark)

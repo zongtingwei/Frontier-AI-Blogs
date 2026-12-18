@@ -1,22 +1,28 @@
 ---
 article_id: 3039e4df07aab690a6de
-source_content_hash: 6f77e01cbc770fc06c64e72f4627db17faa8a696324b9e65c5bd9e36c562f622
-generated_at: '2026-11-13T07:47:56+00:00'
+source_content_hash: 9e6571ce0b88390fdc075b5636a0147581aff71409b7aa33307981bceab5bee7
+generated_at: '2026-12-18T02:47:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 650c41e2d875e5
-source_anchor: Provided with genre, artist, and lyrics as input, Jukebox outputs a
-  new music sample produced from scratch.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9e6571ce0b88390fdc07
+source_anchor: a neural net that generates music, including rudimentary singing, as
+  raw audio in a variety of genres and artist styles
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:14+00:00'
+  source_content_hash: 9e6571ce0b88390fdc075b5636a0147581aff71409b7aa33307981bceab5bee7
+  reading_scope: full_text
 ---
 
-# Jukebox：生成含初步歌声的音乐音频
+# Jukebox：基于原始音频的音乐生成神经网络介绍
 
-文章介绍Jukebox依据曲风、艺术家和歌词生成原始音乐音频，包括初步歌声。模型先用三级VQ‑VAE压缩音频，再以自回归模型生成离散编码并逐级恢复音质，训练数据包含120万首歌曲。官方当时发布了权重、代码和样例浏览工具，同时指出生成音乐虽有局部连贯性，但仍缺少重复副歌等较完整的结构。
+博客介绍Jukebox，一个以原始音频形式生成多种流派和艺术家风格音乐（含初步演唱）的神经网络。官方采用三层VQ-VAE将44kHz音频分别压缩8x、32x、128x，再用基于Sparse Transformers的分层先验模型生成压缩编码，并以艺术家、流派和歌词作为条件输入。训练数据为120万首歌曲（其中60万首为英文），配以LyricWiki的歌词和元数据。
 
-**阅读价值：**为理解长音频的分层压缩生成、歌词与音频对齐，以及条件控制提供具体研究案例。
+**阅读价值：**了解直接在原始音频域生成音乐的技术路线，包括VQ-VAE压缩、随机重启缓解码本塌缩、谱损失、歌词线性对齐加NUS AutoLyricsAlign精确对齐等具体做法，可用于音频生成研究参考；官方当时发布了模型权重、代码和样本探索工具。
 
-**证据与限制：**输出有可闻噪声，完整生成一分钟音频约需九小时，当时不适合交互应用；训练侧重英语歌词与西方音乐，受访音乐人也未认为其可立即融入创作流程。
+**证据与限制：**生成歌曲缺乏熟悉的整体音乐结构（如重复的副歌），上下采样过程引入可察觉的噪声；自回归采样极慢，渲染一分钟音频约需9小时，无法用于交互式应用；当时仅以英文歌词和以西方音乐为主的数据训练。接受反馈的10位音乐人认为该研究尚不能直接用于其创作流程。
 
 [原文](https://openai.com/index/jukebox)

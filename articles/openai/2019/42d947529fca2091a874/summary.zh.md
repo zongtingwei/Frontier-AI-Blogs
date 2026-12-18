@@ -1,22 +1,28 @@
 ---
 article_id: 42d947529fca2091a874
-source_content_hash: 5f135276941ef810edebba92dd9fc9309aef689b2f3cb14b578588ae3f59b374
-generated_at: '2026-11-13T06:42:40+00:00'
+source_content_hash: 0434cfa185a69db93e3a823c6ac45528bab26c1544e4c779e43fa1b98e982a1a
+generated_at: '2026-12-18T02:47:14+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 835fb86f10d02a
-source_anchor: all eight scholars producing an exciting final project showcased at
-  Scholars Demo Day at OpenAI.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0434cfa185a69db93e3a
+source_anchor: experienced engineers working in software, medicine, physics, child
+  development and other fields
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:14+00:00'
+  source_content_hash: 0434cfa185a69db93e3a823c6ac45528bab26c1544e4c779e43fa1b98e982a1a
+  reading_scope: full_text
 ---
 
-# OpenAI Scholars 2019：结业项目展示
+# OpenAI Scholars 2019 学员最终项目简介
 
-文章简要回顾第二期 OpenAI Scholars 项目结业，八名学员均在 Demo Day 展示了最终项目。官方称，来自软件、医学、物理和儿童发展等领域的参与者，通过三个月的教育资源与导师支持开始从事机器学习实践；页面未介绍具体项目内容。
+博客介绍 OpenAI 第二期 Scholars 项目结业情况：八位学员在三个月内通过官方教育资源和社区导师指导，从软件、医学、物理、儿童发展等领域的资深工程师转型为机器学习从业者，并在 Scholars Demo Day 上展示了最终项目。文中说明项目旨在展示机器学习的可及性，并预告下一期申请信息将于七月公布。AWS 为学员提供了计算额度。
 
-**阅读价值：**可作为跨领域人才转入机器学习实践的培养项目记录，了解其自驱学习、教育资源和导师支持相结合的思路。
+**阅读价值：**了解 OpenAI Scholars 培养模式（教育资源加导师制）的实际效果，以及如何借助其公开教育材料（如 Spinning Up in Deep RL）自学深度强化学习。
 
-**证据与限制：**这是一篇简短活动介绍，没有项目方法、数据、评测或长期跟踪结果，无法据此比较项目质量或量化培养效果。
+**证据与限制：**原文未列出八个最终项目的具体内容、技术细节或结果，仅作概述性介绍；项目演示情况来自 OpenAI 官方描述，无法据此评估学员工作质量。
 
 [原文](https://openai.com/index/openai-scholars-2019-final-projects)

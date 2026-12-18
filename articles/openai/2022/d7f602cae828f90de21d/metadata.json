@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "c2453e3beaa8bbb7b8865a4f76db791136c7d11eedfe2a238c38ac54c553e2af",
   "word_count": 1823,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "RL from human feedback is our main technique for aligning our deployed language models today. We train a class of models called InstructGPT derived from pretrained language models such as GPT‑3."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-approach-to-alignment-research",
   "last_checked_at": "2026-12-18T02:26:51+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2022-08-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "73c8990ac587cfe12f1208549aeef1d0100c23c214bba63f6e34348475252457"
 }

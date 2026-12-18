@@ -4,14 +4,14 @@
 
 Published: 2019-05-23
 
-A brief recap of the second OpenAI Scholars cohort's completion, with all eight scholars presenting final projects at Demo Day. The participants came from fields including software, medicine, physics, and child development, and began hands-on machine learning work after three months of educational resources and mentor support. The page does not describe the specific projects.
+The blog wraps up the second OpenAI Scholars cohort: eight scholars transitioned from experienced roles in software, medicine, physics, child development and other fields into machine learning practitioners over three months, using OpenAI's educational resources and community mentorship, and presented final projects at Scholars Demo Day. The post frames the program as demonstrating the accessibility of machine learning and notes that applications for the next cohort will open in July. AWS provided compute credits to the scholars.
 
 ## Practical use
 
-Serves as a record of a program for helping people from other fields move into machine learning practice, illustrating its combination of self-driven learning, educational resources, and mentor support.
+Shows how the OpenAI Scholars model (educational resources plus mentorship) worked in practice, and how its public materials such as Spinning Up in Deep RL can support self-study in deep reinforcement learning.
 
 ## Evidence and limitations
 
-It is a short event announcement with no project methods, data, evaluations, or long-term follow-up, so program quality or training outcomes cannot be compared or quantified from it.
+The original post does not list the eight projects' content, technical details, or results, offering only an overview; the demo descriptions come from OpenAI itself, so the quality of the scholars' work cannot be assessed from this source.
 
 [Source](https://openai.com/index/openai-scholars-2019-final-projects)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "d5438e1b0bb7b3b2cdb5f2c255ad7cfb7024193486c02c5fb338b6726c278003",
   "word_count": 1030,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We use Redis to cache user information in our server so we don’t need to check our database for every request."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/march-20-chatgpt-outage",
   "last_checked_at": "2026-12-18T02:26:48+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2023-03-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c8477c0921bcedd0799adba9c08354b6083ac3410f5244291915b64a86b557c6"
 }

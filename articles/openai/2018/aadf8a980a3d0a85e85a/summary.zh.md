@@ -1,22 +1,28 @@
 ---
 article_id: aadf8a980a3d0a85e85a
-source_content_hash: aba787464f81310c7da6b747160c618f34e2f9dd0acf136786a3c09cbd67d2b4
-generated_at: '2026-11-13T06:53:16+00:00'
+source_content_hash: 01fc3cdd1bf4b5c2f5efd7d5cf3b19d3e52d1fd24791247f6950f383e32c527c
+generated_at: '2026-12-18T02:47:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 0fb0216d02bcd9
-source_anchor: a program where we provide 6–10 stipends and mentorship to individuals
-  from underrepresented groups
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 01fc3cdd1bf4b5c2f5ef
+source_anchor: provide 6–10 stipends and mentorship to individuals from underrepresented
+  groups to study deep learning
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:26+00:00'
+  source_content_hash: 01fc3cdd1bf4b5c2f5efd7d5cf3b19d3e52d1fd24791247f6950f383e32c527c
+  reading_scope: full_text
 ---
 
-# OpenAI Scholars 2019：开放申请
+# OpenAI Scholars 2019 第二期学员申请开放公告
 
-文章介绍第二届 OpenAI Scholars 招募，计划为代表性不足群体提供6至10个资助名额，支持三个月全职学习深度学习并完成开源项目。当时支持包括每月7,500美元津贴、25,000美元 AWS 额度、每周导师指导，以及结业后的 OpenAI 全职岗位面试机会。项目不要求机器学习经验，但要求美国工作许可、项目期间居美、Python 编程能力及相关数学基础，并考察技术、自驱力与社区建设能力。
+博客介绍 OpenAI 第二期 Scholars 项目：为来自科学和工程领域代表性不足群体的申请人提供 6–10 个名额，全职学习深度学习 3 个月并开源一个项目。提供每月 7,500 美元补助（2019 年 2 月 1 日至 5 月 2 日）、价值 25,000 美元的 AWS 额度、每周 1:1 视频导师指导、Slack 社群访问，以及结业后 OpenAI 全职面试保证。申请于 2018 年 10 月 11 日开放、11 月 30 日截止，按滚动方式评审，5 月 14 日举行 Demo Day。
 
-**阅读价值：**便于对照该届项目的资助、入门要求和选拔标准，也可参考其将导师制、公开项目与职业衔接结合的培养设计。
+**阅读价值：**帮助了解该 2019 年项目的申请条件、提供内容和时间安排，供有意申请者核对自身资格并准备申请材料。
 
-**证据与限制：**内容为历史申请安排；保证面试不等于保证录用。首届参与者后续从事相关工作的描述，没有提供系统的就业统计或项目效果评估。
+**证据与限制：**申请限科学和工程领域代表性不足群体成员；须有美国工作许可并在项目期间位于美国时区，优先考虑可现场出席者；需具备 Python 编程能力并理解指定的微积分和线性代数材料，但无需机器学习经验。
 
 [原文](https://openai.com/index/openai-scholars-2019)

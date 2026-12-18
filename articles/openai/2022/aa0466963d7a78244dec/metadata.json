@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "927a342a3c408d6fa8f4fbc6ded93ba318ba8dab42c13ef566a242feb3503bb9",
   "word_count": 598,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "text-embedding-ada-002 outperforms all the old embedding models on text search, code search, and sentence similarity tasks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-and-improved-embedding-model",
   "last_checked_at": "2026-12-18T02:26:50+00:00",
   "last_error": null,
@@ -60,5 +64,6 @@
   ],
   "page_published_at": "2022-12-15",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac412c8bbce135f5b7235efbd91bfc33596c16dec7214dba06fb3bce9852aa5b"
 }

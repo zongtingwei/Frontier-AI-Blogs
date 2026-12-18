@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:28:52+00:00",
+  "generated_at": "2026-12-18T02:58:56+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-18T02:25:02+00:00",
@@ -1500,6 +1500,33 @@
       "summary_en_path": "articles/openai/2026/73e5969d23ae23be63c0/README.en.md"
     },
     {
+      "id": "45e40aaafa12cf5799a6",
+      "source": "model-reports",
+      "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
+      "description": null,
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-11-13T14:51:44+00:00",
+      "content_updated_at": "2026-12-18T02:28:05+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
+      "content_hash": "a98147441de1ce2c96950a119dcb0213b553070d0865cac87ef3d5c1ac72d86b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/45e40aaafa12cf5799a6",
+      "word_count": 10446,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/45e40aaafa12cf5799a6/README.md",
+      "summary_en_path": "articles/openai/2026/45e40aaafa12cf5799a6/README.en.md"
+    },
+    {
       "id": "964b2068a9218737f13d",
       "source": "model-reports",
       "title": "GPT-Live-1.1 system card",
@@ -2171,33 +2198,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.md",
       "summary_en_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.en.md"
-    },
-    {
-      "id": "eb0251aebc8901effed6",
-      "source": "model-reports",
-      "title": "GPT-5.5 System Card",
-      "description": null,
-      "published_at": "2026-04-23",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:52:44+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf",
-      "content_hash": "4dbbed936a36f8d3b91f7474e7a664f7c5fd612c7b35ff557f2d2ef4f2227296",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/eb0251aebc8901effed6",
-      "word_count": 14724,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/eb0251aebc8901effed6/README.md",
-      "summary_en_path": "articles/openai/2026/eb0251aebc8901effed6/README.en.md"
     }
   ]
 }

@@ -1,30 +1,30 @@
 ---
 article_id: 22f524cf064dacee6ccf
-source_content_hash: 45890d944ef8d30d126b128ae8dfe6f0f080a63f320b4dcd33ef5da85e56e01b
-source_summary_hash: c9b6c38700f6c489a77257413cc797912eca0069136d371a26bb860d2c9d1f0c
-generated_at: '2026-11-13T10:51:31+00:00'
+source_content_hash: 270b9a4a9ae30c2a02b53b2f9f6d9b513d47015e8b7dec8303b1803c47a44c0b
+source_summary_hash: 5b25d4c32f944f979295bb77c11fb1ce6b7c93ccfd0acf73a8af4302ce9bb56c
+generated_at: '2026-12-18T02:48:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Each LOLA agent adjusts its policy in order to shape the learning of
-  the other agents
+source_anchor: lets a reinforcement learning (RL) agent take account of the learning
+  of others when updating its own strategy
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: d8673206ebf7370fcbeff37922a134ed1eac9d8b4f7b036bc0dd539a14e990dc
+  checked_at: '2026-12-18T02:49:56+00:00'
+  input_hash: fc11fe2e8464a2379ddc5468a229726196d11f1891bdcbb6bd2aa4d7c779b2c5
 ---
 
-# Learning to model other minds
+# Learning to Model Other Minds
 
-The article introduces Learning with Opponent-Learning Awareness (LOLA), where an agent predicting the opponent's next learning step when updating its own policy and deliberately shaping that update to increase its future returns. In iterated prisoner's dilemma and coin games, the paper reports the emergence of reciprocal cooperation; the method can either use the opponent's policy or build opponent models from behavior trajectories. The article also notes that its strong performance depends on large batches and full trajectories, with high compute and memory costs, and that the opponent-modeling variant can be unstable.
+OpenAI and the University of Oxford introduce LOLA (Learning with Opponent-Learning Awareness), a reinforcement learning algorithm in which an agent accounts for other agents' learning when updating its own policy. By differentiating through the opponent's expected learning step, a LOLA agent shapes the opponent's learning direction to benefit its own returns. In iterated prisoner's dilemma and the coin game, LOLA agents discovered selfish yet cooperative strategies (like tit-for-tat or mostly picking up their own colored coins) that methods like Independent PPO failed to learn; the algorithm has two variants, LOLA with direct access to the opponent's policy and LOLA-OM which estimates opponent parameters from trajectories.
 
 ## Practical use
 
-It helps readers understand how to explicitly account for opponents' learning updates in multi-agent training and serves as an algorithmic reference for research on selfish cooperation and opponent modeling.
+Useful for understanding how opponent modeling is implemented in multi-agent RL: differentiating through expected opponent policy-gradient updates to shape others' learning, and estimating second-order terms via the policy gradient theorem with samples to fit deep RL settings. Directly relevant for studying cooperative strategies in multi-agent games such as iterated prisoner's dilemma and the coin game.
 
 ## Evidence and limitations
 
-The cooperation results are limited to the games described and do not amount to human-like theory of mind; opponent-modeling errors, training instability, and resource costs restrict applicability.
+LOLA relies on large batch sizes and full roll-outs for variance reduction, imposing high memory and compute costs, and can be unstable under LOLA-OM opponent modeling, which the blog says it hopes to improve. Results come only from game environment experiments with no real-world scenarios; direct LOLA requires access to other agents' policies, while LOLA-OM can only estimate opponent parameters from observed trajectories.
 
 [Source](https://openai.com/index/learning-to-model-other-minds)

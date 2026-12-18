@@ -4,14 +4,14 @@
 
 Published: 2026-10-08
 
-The article describes Oracle using ChatGPT Work and Codex for recruiting research, business queries, and production operations, turning expert knowledge into repeatable workflows. The recruiting team said information on roles, compensation, and talent markets that took two to four days to gather can now be prepared in roughly fifteen to twenty minutes; business teams query via an ontology of enterprise objects, relationships, and rules in natural language. The cases stress that humans remain responsible for system architecture, security, code maintenance, and final outputs.
+The blog describes how Oracle's 100,000+ employees use ChatGPT Work and Codex. Recruiting teams built a talent market intelligence tool in ChatGPT Work that researches similar roles, benchmarks compensation, and assesses local talent pools from a job description, cutting preparation from 2–4 days to about 15–20 minutes. Oracle Applications Lab used Codex to translate natural-language business questions into SQL queries against an ontology of company objects, relationships, and rules, with one user verifying results matched the old manual process exactly; SREs used Codex to gather incident context and pull matching playbooks, reducing simple incidents from about an hour to a few minutes.
 
 ## Practical use
 
-A reference for enterprises designing recruiting intelligence, internal data query, and troubleshooting-assist workflows, especially for embedding domain knowledge and human accountability into automation.
+Shows concrete enterprise AI adoption patterns: standardized recruiting research, natural-language querying replacing report hunting, and faster incident response; it also offers management practices such as guardrails for system design, architecture, and security, using prototypes instead of specifications, and collaborating with Codex to keep code maintainable.
 
 ## Evidence and limitations
 
-Efficiency figures and effect descriptions are company-reported and based on individual use cases, with no independent controlled evaluation; a single query's correct result does not prove all queries are accurate.
+All figures and outcomes come from Oracle's own statements and employee quotes (98% reduction in recruiting research time, 130,000 active ChatGPT users, 95,000+ active Codex users) and are not independently verified. Lam stresses these processes are not autonomous and humans remain responsible for system correctness and outputs.
 
 [Source](https://openai.com/index/oracle)

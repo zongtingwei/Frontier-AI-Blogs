@@ -4,14 +4,14 @@
 
 Published: 2025-09-29
 
-The article describes OpenAI's internal research assistant, which combines support-ticket classification, trend charts and GPT-5 natural language analysis so teams can keep asking questions from dashboards and generate reports on issue scale, frequency and usage blockers. The company reports that, cross-checked against human classification and custom models, the tool helped teams organize product feedback faster, uncover a connector onboarding defect, and shorten some analyses from days to minutes, freeing data scientists for more automation work.
+The post describes OpenAI's internal research assistant, which combines a ticket classifier with charts and GPT-5: it offers structured trend dashboards and supports natural-language follow-up questions, generating reports on issue scale, prevalence, and friction points within minutes. According to OpenAI, analyses that previously took a week of SQL and custom models now take a few clicks; after the GPT-5 launch, product teams got feedback themes within days, and slower adoption of enterprise connectors was quickly traced to a buggy onboarding flow. The tool does not replace data scientists but shifts their focus to building classifiers and automation tools.
 
 ## Practical use
 
-Provides an implementation reference for analyzing customer feedback at scale: organize data with classifiers, drill into causes conversationally, and support product decisions via human–model cross-checking.
+Shows a concrete approach to combining conversational analysis with existing classification schemes to analyze large volumes of user feedback, including a validation process based on manual labeling and comparison against custom models; useful as a reference for designing customer-feedback analysis tools.
 
 ## Evidence and limitations
 
-This is an internal-only OpenAI tool case; efficiency and accuracy claims are company-reported, with no independent evaluation, error metrics or full controlled experiments, and customer-experience improvements remain anticipated rather than demonstrated.
+All effectiveness figures come from OpenAI's self-reported internal use cases, deployed only within its own team, with no reproducible evaluation benchmarks provided; the post does not state whether the tool will be made externally available.
 
 [Source](https://openai.com/index/openai-research-assistant)

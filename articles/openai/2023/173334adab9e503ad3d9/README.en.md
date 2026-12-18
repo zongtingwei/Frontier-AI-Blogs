@@ -4,14 +4,14 @@
 
 Published: 2023-07-18
 
-OpenAI announced a partnership with the American Journalism Project committing $5 million in funding plus up to $5 million in API credits to help local news organizations explore AI. The plan includes establishing a technology and AI studio, distributing pilot grants to approximately ten supported organizations, and sharing lessons learned. The partnership aims to expand public data analysis, reader experience, and information presentation, while acknowledging challenges like misinformation, bias, privacy, and copyright.
+OpenAI has announced a partnership with the American Journalism Project (AJP): OpenAI is committing $5 million to support AJP's expansion, plus up to $5 million in OpenAI API credits to help AJP-funded local news organizations evaluate and deploy emerging AI technology. The collaboration includes creating a Tech and AI studio and issuing pilot grants to roughly ten funded local news organizations to explore AI for data analysis, user experience, and new forms of information delivery, while addressing challenges like misinformation, bias, privacy, and copyright.
 
 ## Practical use
 
-Provides an organizational model of funding, technical guidance, and shared learning for local news outlets designing AI pilots, and helps distinguish cash contributions from API credit value.
+Explains the concrete structure of an AI collaboration in local news: how the funding and API credits will be used, the role of the Tech and AI studio, and how pilot organizations' experiments can serve as examples for the broader local news field.
 
 ## Evidence and limitations
 
-This is a partnership announcement written by AJP describing commitments and planned experiments; it does not demonstrate that AI improves news quality, business sustainability, or reduces misinformation.
+The piece is an official AJP-authored press release describing the planned partnership, with no reported experimental results or outcomes yet; the list of funded organizations, pilot project details, and eventual impact are not provided.
 
 [Source](https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news)

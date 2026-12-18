@@ -91,7 +91,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2020&#8209;09&#8209;04 | [Learning to summarize with human feedback](https://openai.com/index/learning-to-summarize-with-human-feedback) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) |
+| 2020&#8209;09&#8209;04 | [用人类反馈强化学习训练文本摘要模型](../../../articles/openai/2020/e5838d162a66e8a61243/README.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) |
 
 </details>
 

@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "112316db1bbf3b18d9fd1500c699a230dfd4e7709c7cdf63201b94132c6101dd",
   "word_count": 482,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Legora evaluated GPT‑6 Astra with the Legora Benchmark for Agentic Reasoning (BAR), which measures performance on end-to-end legal tasks drawn from real-world use cases.",
+    "productivity": "One of the more tedious workflows is financial-statement tie-out: checking every figure in draft accounts against trial balances"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/legora-financial-statement-review-with-astra",
   "last_checked_at": "2026-12-18T02:26:38+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-09-03",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1ccee29febad276d7aab996b727b0577b04b2d1b1cd746e4f89515edd72a30f0"
 }

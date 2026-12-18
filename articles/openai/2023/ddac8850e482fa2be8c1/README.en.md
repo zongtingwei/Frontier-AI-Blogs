@@ -1,17 +1,17 @@
-# New AI Classifier for Indicating AI-Written Text
+# New AI classifier for indicating AI-written text
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-01-31
 
-The article introduces a detection classifier fine-tuned on paired human and AI text on the same topics, intended to help identify content falsely passed off as human-written. OpenAI reported that on an English challenge set it correctly labeled only 26% of AI text as 'likely AI-written' while mislabeling 9% of human text. An update on the page notes the tool was discontinued on July 20, 2023 due to low accuracy, and stresses such judgments should not be the primary basis for decisions.
+OpenAI trained a classifier to distinguish human-written from AI-written text by fine-tuning a language model on paired datasets of human text and AI text from multiple providers on the same topics. In official evaluations on an English challenge set, it correctly identified only 26% of AI-written text while falsely flagging 9% of human-written text as AI-generated; reliability improved with longer texts. OpenAI explicitly stated it should not be the primary basis for judgment and discontinued the tool on July 20, 2023 due to low accuracy.
 
 ## Practical use
 
-Serves as a case study of the limits of text-provenance detection, useful in education and content moderation for distinguishing detection rates, false positive rates, and acceptable evidence strength.
+Helps readers understand the actual accuracy and false-positive rates of AI text detection tools at the time, along with specific failure cases such as short texts, non-English text, and code, serving as a reference for evaluating the limitations of such detectors.
 
 ## Evidence and limitations
 
-Texts under 1,000 characters are especially unreliable, and performance is worse on other languages, code, and out-of-distribution inputs. Edits can evade detection, and the model can confidently misjudge human-written work.
+The classifier was highly unreliable on texts under 1,000 characters, recommended only for English text, could falsely flag human text with high confidence, and AI text could evade detection through editing. It was taken offline on July 20, 2023 due to low accuracy and should not be treated as a currently available product.
 
 [Source](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text)

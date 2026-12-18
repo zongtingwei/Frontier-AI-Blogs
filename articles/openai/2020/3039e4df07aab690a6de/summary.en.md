@@ -1,30 +1,30 @@
 ---
 article_id: 3039e4df07aab690a6de
-source_content_hash: 6f77e01cbc770fc06c64e72f4627db17faa8a696324b9e65c5bd9e36c562f622
-source_summary_hash: ef94a3d266e04380964ecce439bf5f0c99c50aad0b0f9d62b6b7caa8aace83d6
-generated_at: '2026-11-13T10:50:26+00:00'
+source_content_hash: 9e6571ce0b88390fdc075b5636a0147581aff71409b7aa33307981bceab5bee7
+source_summary_hash: fb2abf6091a8d0cb08c29ee67fb21739610310b64f5e028381a2837ae584613f
+generated_at: '2026-12-18T02:48:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Provided with genre, artist, and lyrics as input, Jukebox outputs a
-  new music sample produced from scratch.
+source_anchor: a neural net that generates music, including rudimentary singing, as
+  raw audio in a variety of genres and artist styles
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:07+00:00'
-  input_hash: f9dcc57bda5ab35b7df3606a6338708e170f372adf4518040e6346f95c85133f
+  checked_at: '2026-12-18T02:49:55+00:00'
+  input_hash: e1cd4d7f1df4a1f68893ccba1af46597c3f3b0a2da9a4c19ac27b0212df3b391
 ---
 
-# Jukebox: Generating Music with Rudimentary Singing
+# Jukebox: A Neural Network That Generates Music as Raw Audio
 
-Jukebox generates raw music audio, including rudimentary singing, conditioned on genre, artist, and lyrics. The model compresses audio with a three-level VQ-VAE, then autoregressively generates discrete codes and restores quality level by level, trained on 1.2 million songs. Weights, code, and a sample browsing tool were released at the time, while the authors noted outputs lack larger structure such as repeated choruses despite local coherence.
+The post introduces Jukebox, a neural network that generates music across genres and artist styles, including rudimentary singing, directly as raw audio. It uses a three-level VQ-VAE to compress 44kHz audio 8x, 32x, and 128x, then generates compressed codes with hierarchical prior models based on Sparse Transformers, conditioned on artist, genre, and lyrics. Training used 1.2 million songs (600,000 with English lyrics) with lyrics and metadata from LyricWiki.
 
 ## Practical use
 
-A concrete research case for hierarchical compressed generation of long audio, lyrics-audio alignment, and conditional control.
+Readers learn a technical approach to generating music in the raw audio domain, including VQ-VAE compression, random restarts to mitigate codebook collapse, spectral loss, and lyric alignment via linear alignment plus NUS AutoLyricsAlign for precise alignment—useful references for audio generation research. At the time, model weights, code, and a sample exploration tool were released.
 
 ## Evidence and limitations
 
-Outputs contain audible noise and full generation of one minute of audio takes about nine hours, unsuitable for interactive use at the time; training emphasized English lyrics and Western music, and interviewed musicians did not consider it immediately usable in their workflows.
+Generated songs lack familiar overall musical structure such as repeated choruses, and the upsampling/downsampling introduces audible noise; autoregressive sampling is extremely slow, taking about 9 hours to render one minute of audio, ruling out interactive use. Training used only English lyrics and mostly Western music, and the 10 musicians giving feedback said the research could not yet be used directly in their creative workflows.
 
 [Source](https://openai.com/index/jukebox)

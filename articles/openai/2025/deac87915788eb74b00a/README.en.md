@@ -4,14 +4,14 @@
 
 Published: 2025-09-29
 
-The article describes OpenAI's internal contract data agent, which unifies PDFs, scans, and photos with handwritten edits as inputs, then extracts structured terms via retrieval-augmented prompting. The system provides explanations and citations for non-standard terms, finance experts review and confirm ASC 606 classifications, and outputs go into a data warehouse for querying and analysis. The company reports review time halved, data ready overnight, and says the architecture supports procurement, compliance, and month-end close workflows.
+OpenAI's internal finance and engineering teams built a contract data agent to handle contracts that grew from hundreds to more than a thousand per month. The workflow has three steps: ingesting files such as PDFs, scans, and phone photos; using retrieval-augmented prompting to extract structured data and flag non-standard clauses; and having finance experts review and confirm ASC 606 classification. The company reports review time was cut in half, results were ready overnight, and headcount did not need to grow with contract volume.
 
 ## Practical use
 
-Offers a reference implementation path for contract processing: unified inputs, on-demand retrieval, extraction with evidence, human judgment, and structured warehousing, focused on reducing repetitive entry.
+Demonstrates a concrete workflow design for AI document parsing in financial contract management, including structured outputs, citation annotations, and expert review, useful as a reference for similar high-volume document tasks.
 
 ## Evidence and limitations
 
-This is an OpenAI-internal-only case; the efficiency gains are company self-reported with no sample scope, measurement method, or extraction accuracy given, and the system should not be assumed able to complete accounting judgments independently.
+This is an OpenAI internal use case; performance figures such as halved review time and capacity in the thousands are company-reported without independent verification. The post does not specify model versions or technical implementation details.
 
 [Source](https://openai.com/index/openai-contract-data-agent)

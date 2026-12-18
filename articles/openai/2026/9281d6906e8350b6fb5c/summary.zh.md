@@ -1,21 +1,28 @@
 ---
 article_id: 9281d6906e8350b6fb5c
-source_content_hash: 2325f5d5a78f50725e6348939d717eece4a77a70ad489bbb4c40652096d57ff4
-generated_at: '2026-11-13T06:34:02+00:00'
+source_content_hash: 112316db1bbf3b18d9fd1500c699a230dfd4e7709c7cdf63201b94132c6101dd
+generated_at: '2026-12-18T02:46:48+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 293506e4367289
-source_anchor: Across all tasks in the BAR, the improvement averaged about 3%.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 112316db1bbf3b18d9fd
+source_anchor: Legora reports that GPT‑6 Astra improved performance by nearly 40%
+  over the previous model
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:46:48+00:00'
+  source_content_hash: 112316db1bbf3b18d9fd1500c699a230dfd4e7709c7cdf63201b94132c6101dd
+  reading_scope: full_text
 ---
 
-# Legora 使用 GPT‑6 Astra 在数分钟内核对41份文件
+# Legora 用 GPT‑6 Astra 数分钟完成 41 份财报勾稽审查
 
-文章介绍 Legora 使用 GPT‑6 Astra，在一次Agent运行中对41份文件进行财务报表勾稽核对，逐项比对支持明细并留下审核记录。企业报告该工作流相较前一模型的基准表现提高近40%，发现全部四处预埋错误，包括收入附注中的50万英镑差额；全部BAR任务的平均提升约为3%，最终判断仍由法律专业人员负责。
+博客介绍 Legora 在财务报表勾稽（tie-out）流程中使用 GPT‑6 Astra，其 Agent 单次运行即审查 41 份文档，逐项核对余额并记录每项检查，以往该工作可能耗时一晚甚至数天。Legora 报告称，在该财务报表工作流上 GPT‑6 Astra 较上一模型性能提升近 40%（按 Legora BAR 基准衡量），并在勾稽中找出全部 4 处预置错误，包括藏在收入附注中的 50 万英镑缺口。Agent 负责穷举比对，最终判断仍由法律专业人士负责。
 
-**阅读价值：**展示多文件核对如何产出可供专家复查的逐项记录，适合参考其财务、审计或合规工作流中的初步检查设计。
+**阅读价值：**了解法律科技公司如何将大型模型应用于财务报表勾稽等繁琐工作流：包括基准评测方式（BAR）、单次运行处理多文档的能力，以及人工保留最终判断权的产品设计思路。
 
-**证据与限制：**结果来自 Legora 自有基准和案例报告；四处预埋错误的检出不等于真实业务中所有错误都能发现，单项近40%的提升也不能代表整体任务表现。
+**证据与限制：**数据来自 Legora 自报：40% 提升仅针对该财务报表工作流，BAR 全部任务平均提升约 3%；4 处预置错误和 41 份文档为 Legora 设置的测试场景，为厂商自报结果，非独立验证；最终结果仍需专业人士复核。
 
 [原文](https://openai.com/index/legora-financial-statement-review-with-astra)

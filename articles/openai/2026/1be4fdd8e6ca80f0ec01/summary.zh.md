@@ -1,22 +1,28 @@
 ---
 article_id: 1be4fdd8e6ca80f0ec01
-source_content_hash: 66c78277ec9f51cce1716d43d9b282bcffa302f0a27bbdb05d1db0275b21996e
-generated_at: '2026-11-13T06:14:36+00:00'
+source_content_hash: 191ec1783cc62bb7fca29ac5d1e8b06f858e3d072fd92194cb9ac8ef5154d712
+generated_at: '2026-12-18T02:46:37+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 7bec34865b0853
-source_anchor: Pierre’s open-source projects will remain open-source, and we’ll continue
-  to contribute to them.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 191ec1783cc62bb7fca2
+source_anchor: Once the acquisition closes, our ambition is to advance the future
+  of source control
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:46:37+00:00'
+  source_content_hash: 191ec1783cc62bb7fca29ac5d1e8b06f858e3d072fd92194cb9ac8ef5154d712
+  reading_scope: full_text
 ---
 
-# OpenAI 拟收购 Pierre Computer Company
+# OpenAI 宣布收购 Pierre Computer Company
 
-文章宣布 OpenAI 拟收购 Pierre，以扩展 Codex 的代码构建、理解和审查工具，并适应开发者与代理并行工作的 Git 流程。Codex 当时已使用 Pierre 的 Trees 和 Diffs 库进行文件导航与变更审查，文章还介绍了差异内编辑、语法高亮及 Code Storage 服务。官方承诺保留开源项目并持续贡献，计划在交易完成后逐步把 Code Storage 功能整合进 Codex。
+OpenAI 宣布收购 Pierre Computer Company, Inc.，该公司开发了 Code Storage 及多款开源开发者工具。其 Trees 和 Diffs 库已被用于 Codex 应用的文件浏览与代码变更审查，Diffs 的 Edit 模式可在审查中直接修改代码行，新发布的 Highlights 可随输入或 agent 流式输出实时做语法高亮。官方表示收购完成后 Pierre 的开源项目将继续保持开源，Code Storage 客户在收购交割后仍可继续使用，其功能将逐步整合进 Codex。
 
-**阅读价值：**帮助理解此次收购的技术重点，包括代码审查交互、Git 历史管理与代理协作所需的开发工具。
+**阅读价值：**了解本次收购对 Codex 代码浏览、审查工具及 Git 工作流的整合方向，以及 Code Storage 客户与开源项目使用者的后续安排。
 
-**证据与限制：**交易当时尚未完成，仍需满足监管批准等交割条件；产品整合和未来平台能力属于计划，未公布交付时间。
+**证据与限制：**收购交割尚需满足惯例交割条件并获得监管批准，交割前两家公司保持独立；文中目标均为官方表述，未给出具体时间表或产品细节。
 
 [原文](https://openai.com/index/openai-to-acquire-pierre)

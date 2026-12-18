@@ -1,30 +1,29 @@
 ---
 article_id: 709cc8e2bd467b791689
-source_content_hash: 2e560471ca001a797ae0996b7a393adcc90e91e0fb27811a73d0405c6e47e874
-source_summary_hash: 51be9caad33fe317e1c1c0756a38ddb7c3114c905dd110b644630d8255f0713d
-generated_at: '2026-11-13T10:55:33+00:00'
+source_content_hash: 60aec0f2fd82a4e38a7173da0514b4447ad3db6e41d4b839d0a8ecb8bdafddd3
+source_summary_hash: 1feb86fcec29597a470476057a1f2715f3547d3226455eb074161d82ba9a3dc0
+generated_at: '2026-12-18T02:48:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: agents can begin reviewing contracts and surfacing information across
-  the deal set
+source_anchor: reduction in Legora legal-team time spent reviewing NDAs
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:12+00:00'
-  input_hash: a28820f0899eb0a38da8aa1ec044c815d40a84432afab0f789c4759c56c8c308
+  checked_at: '2026-12-18T02:49:44+00:00'
+  input_hash: e18b34b06d2b460eeb5c990e6f3d58d837cceb2916b8b15cf8f51e885e6ddd2d
 ---
 
 # Legora is building the agentic operating system for legal work
 
-The article describes Legora using OpenAI models for contract review and legal agent workflows, and internally using coding agents to explore options and debug in parallel. Its legal team built NDA review rules from historical agreements and self-reported that such work fell from roughly 20% of team capacity to under 1%. A Fortune 100 customer reported 90% faster contract turnaround and over $20 million in savings on external litigation and due diligence costs, with lawyers still reviewing and interpreting outputs.
+The blog describes Legora, founded in Stockholm in 2023, which has built an AI platform for lawyers on OpenAI models (since GPT-3.5), covering agentic legal work and large-scale document review. Company-reported figures include: Legora's in-house legal team cut NDA review time from about 20% of team capacity to under 1%; a Fortune 100 customer sped up contract turnaround by 90%, saved over $20 million on external litigation and due diligence, and freed 9.5 hours per lawyer per week. Legora also uses ChatGPT Work and Codex internally, where coding agents can explore 20 approaches in parallel for prototyping, sometimes going from a bug report to a working fix in about five minutes.
 
 ## Practical use
 
-Shows a workflow that derives review rules from historical contracts, expands due diligence coverage, and retains lawyer judgment—a useful reference for legal teams designing pilots.
+Shows how a legal AI product is deployed in practice, such as Tabular Review analyzing thousands of contracts against multiple questions in minutes and NDA review playbooks, plus measurable customer efficiency data. Its leadership insight (median organizational usage rising 3x when over 75% of leaders actively use the tools) is useful for enterprises rolling out AI tools.
 
 ## Evidence and limitations
 
-Savings and efficiency gains are self-reported by the company and a single customer, with no measurement period, sample size, or control information. Overnight due diligence across millions of pages remains a future vision, not an implemented capability.
+Data is self-reported by Legora and its customers and not independently verified. Metrics cover only specific customers and scenarios like NDAs, not all legal work, and descriptions of future long agentic tasks and real-time collaboration are company plans, not validated results.
 
 [Source](https://openai.com/index/legora)

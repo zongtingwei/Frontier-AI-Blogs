@@ -1,17 +1,17 @@
-# Learning Montezuma's Revenge from a Single Demonstration
+# Learning Montezuma's Revenge from a single demonstration: a demonstration state-reset curriculum method
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-07-04
 
-The article describes using a single human demonstration to build a reverse curriculum: the game starts from states near the end of the demonstration, with the start point moved earlier as capability improves, and PPO directly optimizes score. Officially reported top score is 74,500, showing that strong policies can be learned in this task once hard exploration is bypassed. However, average score dropped to 10,000 under sticky-actions testing and 8,400 under random action perturbations, revealing a clear gap between peak performance and robust generalization.
+OpenAI's blog describes training an agent on the Atari game Montezuma's Revenge from a single human demonstration, achieving a score of 74,500, above previously published results. Each RL episode starts from a state reset to a point in the demonstration: PPO first learns near the demonstration's end, and once the agent matches or exceeds the demonstrator's remaining score in at least 20% of rollouts, the start point is progressively moved back toward the game's beginning until the agent completes the game from the initial state without the demonstration. This decomposes exploration into a curriculum of short action-sequence subtasks, reducing learning time from exp(N) to linear in N.
 
 ## Practical use
 
-Offers an experimental approach for sparse-reward tasks that separates exploration from policy learning, and shows how to design curricula from demonstration states without requiring the agent to imitate demonstration actions step by step.
+Useful for understanding how demonstration-based state resets can build a curriculum that separates and simplifies exploration and learning in RL. The method directly optimizes game score rather than imitating the demonstration, avoiding overfitting to suboptimal play; the blog also compares against DeepMind's imitation learning approach and shares hyperparameter tuning experience, such as PPO entropy coefficients.
 
 ## Evidence and limitations
 
-Training requires access to the full game states in the demonstration and the ability to reset the environment to those states. Results are sensitive to hyperparameters and random runs, with some runs failing to converge, and the full curriculum was not completed on other tested games.
+Results are limited to Montezuma's Revenge and similar specific Atari games; the method requires resetting the environment to arbitrary states and access to the demonstration's full game state, which imitation learning methods do not need. The method failed to find effective curriculum training hyperparameters on games like Gravitar and Pitfall, runs show large random variance with some not converging, and generalization remains weaker than humans under perturbation tests: an average of 10,000 points under sticky-action testing and 8,400 under a 1% random-action test.
 
 [Source](https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration)

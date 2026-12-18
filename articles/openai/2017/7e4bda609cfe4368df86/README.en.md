@@ -4,14 +4,14 @@
 
 Published: 2017-08-16
 
-The article reviews how the Dota 2 1v1 bot progressed via self-play and system improvements from barely competing with skilled players to beating top professionals in about a month. The bot observed and acted through the game API, used win/loss and basic metric rewards, and relied on an item-build whitelist, a separately trained opening creep-blocking policy, and some manual adjustments. The article also discloses several exploitative strategies players found, plus cloud engineering details and replay data collected for later research.
+OpenAI describes how self-play reinforcement learning improved its Dota 2 1v1 bot in roughly one month from barely matching 7.5k MMR semi-pro players to beating top professionals including Dendi and Sumail, with the Dendi win on August 11 following the first RL results in March. The bot uses the same observation features and bot API actions as humans, trained under standard tournament rules with minor human tweaks. The post also lists three exploitation methods found by players at The International (creep pulling, Orb of Venom plus Wind Lace, and level-1 Raze) and details the cloud infrastructure for running Dota.
 
 ## Practical use
 
-It provides a real-world case of a competitive self-play system spanning interfaces, rewards, and training operations, and reveals the gap between top-tier match results and out-of-distribution robustness.
+Useful for understanding the timeline and evaluation methods (TrueSkill, matches against pros) by which self-play RL progressed from sub-human to superhuman play, plus training interface and reward design, and the data pipeline collecting 5.8 million expert replays for behavior cloning toward 5v5.
 
 ## Evidence and limitations
 
-The results apply to standard 1v1 rules and do not mean the full 5v5 game is solved; the system involved manual constraints and patches, and core algorithmic details were not disclosed at the time.
+Limited to 1v1 and does not cover 5v5; the agent's internal architecture is not disclosed. Match results come from official reports and simulated data, and the player-discovered exploits show the bot can still be beaten in situations outside its training distribution.
 
 [Source](https://openai.com/index/more-on-dota-2)

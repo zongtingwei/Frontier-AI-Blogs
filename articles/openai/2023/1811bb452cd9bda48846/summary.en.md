@@ -1,30 +1,29 @@
 ---
 article_id: 1811bb452cd9bda48846
-source_content_hash: a7c067c20c1c6929355ed117bf8ac08579ee33780750421d280f8e927a38cc9d
-source_summary_hash: 2f18609c0e0d1905da07dc31613f81a9b6c541c521cbe3ed01239fbc4c2121e7
-generated_at: '2026-11-13T10:56:34+00:00'
+source_content_hash: d5438e1b0bb7b3b2cdb5f2c255ad7cfb7024193486c02c5fb338b6726c278003
+source_summary_hash: d0f50ded70d0783fb335c8ca9063e79e4d9677b65f154d3341489467f16f1213
+generated_at: '2026-12-18T02:48:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: This bug only appeared in the Asyncio redis-py client for Redis Cluster,
-  and has now been fixed.
+source_anchor: a bug in an open-source library which allowed some users to see titles
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: 15db344ff0dfacd62299298d9d3554c585659be8165d835a8c22a401428d2b5d
+  checked_at: '2026-12-18T02:49:52+00:00'
+  input_hash: a3ec97211c07ceebbfd7850a04c52d28171d1125f7f4c8bba84e43fcee71c5a1
 ---
 
-# March 20 ChatGPT Outage: What Happened and How It Was Fixed
+# March 20 ChatGPT outage: Here's what happened
 
-OpenAI's official postmortem attributes the incident to a redis-py bug in which, after an asynchronous request is cancelled, leftover responses on a connection could be returned to other requests. This caused some users to see other users' chat titles, and in specific cases the first message of a new conversation. The investigation found the same defect could have exposed some payment information of roughly 1.2% of Plus subscribers active during a particular nine-hour window, though full card numbers were not leaked; the bug (in the Asyncio redis-py client for Redis Cluster) has been fixed, with added user-matching validation, logging, and cluster robustness improvements.
+OpenAI explains that ChatGPT went down on March 20 due to a bug in the open-source redis-py library, which left residual data in connections after cancellation under Asyncio. Some active users may have seen other users' chat titles or first messages in new sessions, and the same bug may have exposed the name, email, payment address, card type, last four digits and expiry of 1.2% of ChatGPT Plus subscribers active during a specific 9-hour window (1–10 AM Pacific time); full card numbers were not leaked. The bug has been patched, service and history features restored, and affected users notified.
 
 ## Practical use
 
-A concrete case study for async connection pools, cache isolation, and incident response, showing how request cancellation can escalate into cross-user data exposure.
+Provides the specific cause, the criteria for assessing exposure (e.g., opening the subscription confirmation email or clicking 'Manage my subscription' in the given time window), and OpenAI's remediation steps — useful as a reference for diagnosing similar Redis Cluster cache cross-contamination issues.
 
 ## Evidence and limitations
 
-The 1.2% figure refers to potential exposure among Plus subscribers active in a specific window, not all users or a confirmed breach rate; the investigation and remediation conclusions are company-reported.
+OpenAI believes very few users actually had data exposed, and it is unconfirmed whether similar incidents occurred before March 20. The exposure risk applied only to Plus subscribers active in the specific window, not all users.
 
 [Source](https://openai.com/index/march-20-chatgpt-outage)

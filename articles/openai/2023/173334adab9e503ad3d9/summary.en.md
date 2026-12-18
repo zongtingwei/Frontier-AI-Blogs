@@ -1,30 +1,30 @@
 ---
 article_id: 173334adab9e503ad3d9
-source_content_hash: edae1b81d2d249be117bca0cfa759ffdb4fcbbc1e82c344d13f800146666b573
-source_summary_hash: 469ab25085cdc71e192dbaf163ad99252246705e3a6e2d446dae3d3f471d4d70
-generated_at: '2026-11-13T10:47:35+00:00'
+source_content_hash: 044c60a0de8220b21b6c25b3d60b46c17c460c1f7ebc323e443124ec27c20fb2
+source_summary_hash: aa4751d9145c3f24b5c5ccedd0b57a560d06d5b16b0f3d47db3b58f15a14a1a2
+generated_at: '2026-12-18T02:48:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: AJP will distribute direct grants to approximately ten of its portfolio
-  organizations
+source_anchor: OpenAI is committing $5 million to the American Journalism Project
+  to support the expansion
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:53+00:00'
-  input_hash: 7a3a18c62aa38588f2865e1c634b870ce96abdd1e63d42b055d7e9d3e204fd7b
+  checked_at: '2026-12-18T02:49:48+00:00'
+  input_hash: 27afa656e93bdfa9ce536936e4fbccc4d717086ced8e847c2b2253c9e3160dfa
 ---
 
 # Partnership with American Journalism Project to support local news
 
-OpenAI announced a partnership with the American Journalism Project committing $5 million in funding plus up to $5 million in API credits to help local news organizations explore AI. The plan includes establishing a technology and AI studio, distributing pilot grants to approximately ten supported organizations, and sharing lessons learned. The partnership aims to expand public data analysis, reader experience, and information presentation, while acknowledging challenges like misinformation, bias, privacy, and copyright.
+OpenAI has announced a partnership with the American Journalism Project (AJP): OpenAI is committing $5 million to support AJP's expansion, plus up to $5 million in OpenAI API credits to help AJP-funded local news organizations evaluate and deploy emerging AI technology. The collaboration includes creating a Tech and AI studio and issuing pilot grants to roughly ten funded local news organizations to explore AI for data analysis, user experience, and new forms of information delivery, while addressing challenges like misinformation, bias, privacy, and copyright.
 
 ## Practical use
 
-Provides an organizational model of funding, technical guidance, and shared learning for local news outlets designing AI pilots, and helps distinguish cash contributions from API credit value.
+Explains the concrete structure of an AI collaboration in local news: how the funding and API credits will be used, the role of the Tech and AI studio, and how pilot organizations' experiments can serve as examples for the broader local news field.
 
 ## Evidence and limitations
 
-This is a partnership announcement written by AJP describing commitments and planned experiments; it does not demonstrate that AI improves news quality, business sustainability, or reduces misinformation.
+The piece is an official AJP-authored press release describing the planned partnership, with no reported experimental results or outcomes yet; the list of funded organizations, pilot project details, and eventual impact are not provided.
 
 [Source](https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news)

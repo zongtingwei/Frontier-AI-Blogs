@@ -1,30 +1,29 @@
 ---
 article_id: 05f50cbbba641aba7856
-source_content_hash: 542b762094be7fe082e5ae3ccace845d5da9ddfbc5de5cfdd22929a5fac5f6ac
-source_summary_hash: 0b6dcbba9b9997d3c4c6540820ce98741e36fb2d75affff3bd7ff38c27d1bdda
-generated_at: '2026-11-13T10:49:32+00:00'
+source_content_hash: 3f6b3e71a1827bbf21c5e6cd47761a6b436019fb159a3ac442375ff87c38694d
+source_summary_hash: 1df6b29cd66e8b4bbf4f7dc0888fe2aa80f29994d667932c68819439eea9c9ce
+generated_at: '2026-12-18T02:48:27+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Evals turn everyday conversations into production tests. They codify
-  what “great” means
+source_anchor: These tools are being used internally, only at OpenAI
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: fe998bb8cb9e27f4e35a68eb79d181be804fe830ad5845752a042377c25c1750
+  checked_at: '2026-12-18T02:49:45+00:00'
+  input_hash: 450b115ccc5b9ec9d7c04f2da7dc3d6cfd4733cd91a1ab83f174611ad489ed80
 ---
 
 # Improving support with every interaction at OpenAI
 
-OpenAI describes its internal customer support model, where interaction channels, continuously updated knowledge, and evaluation classifiers form a feedback loop so everyday conversations drive knowledge, automation, and product improvements. Support staff help select test cases, propose classifiers, and build lightweight automations; the system uses the Agents SDK for execution tracing, the Responses API for classification, the Realtime API for voice, and eval dashboards to monitor quality. The company says the workflow expanded from simple Q&A to refunds, invoices, and incident inquiries, aiming to embed support into product usage.
+OpenAI's blog describes its internally rebuilt customer support operations model, consisting of three parts: interaction surfaces (chat, email, phone, and in-product support), a continuously improved knowledge base, and evaluation and classifiers built jointly by software and humans. The system is built on the Agents SDK, Responses API, Realtime API, and Evals, and supports dynamic actions such as refunds, invoicing, and incident inquiries; support agents participate in writing eval cases, proposing classifiers, and lightweight automation. The blog states the model is for internal use, with the goal of shifting from handling tickets to improving the system with every interaction.
 
 ## Practical use
 
-A reference for support automation combining organizational and technical elements: convert frontline experience into tests and knowledge updates, and use observability to inspect tool calls and failure causes.
+It explains the components of OpenAI's internal support operations model, the API/SDK building blocks used, and the rethinking of support agents' roles, serving as a reference for designing AI support systems.
 
 ## Evidence and limitations
 
-It is an internal operations case plus a forward-looking vision, with no comparative data on response time, resolution rate, cost, or satisfaction. The continuous feedback mechanism does not mean every interaction automatically updates model parameters.
+This is OpenAI's self-described internal practice with no published data, metrics, or independent verification; the blog explicitly states these tools are used only internally at OpenAI, and their external availability is unspecified.
 
 [Source](https://openai.com/index/openai-support-model)

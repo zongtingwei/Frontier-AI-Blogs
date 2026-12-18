@@ -4,14 +4,14 @@
 
 Published: 2018-10-22
 
-The article proposes iterated amplification: when complex tasks cannot be directly evaluated, training signals are built layer by layer from task decomposition and solutions to smaller tasks, after which a system is trained to directly solve larger tasks. The envisioned scheme requires humans to decompose tasks and complete minimal subtasks, but the experiments at the time actually used algorithmic supervision, achieving performance close to direct supervised learning on five toy algorithmic tasks, without yet incorporating real human feedback.
+OpenAI introduces iterated amplification, an AI safety technique that generates training signals without labeled data or reward functions. Humans demonstrate how to decompose a large task into smaller subtasks, and AI trained in previous iterations solves slightly larger tasks whose outputs serve as training signals, iteratively building a system capable of highly composite tasks. The assumption is that humans cannot directly perform or judge the whole task but can identify its components and complete small instances. Experiments on five toy algorithm tasks (e.g., shortest path, union find) showed performance comparable to direct supervised learning, despite using no real labels.
 
 ## Practical use
 
-Provides an approach to constructing supervision for goals that are hard to label or evaluate directly, useful for analyzing the relationships among task decomposition, composition of sub-solutions, and layer-by-layer learning.
+Offers an early method for building training signals from scratch for tasks beyond direct human evaluation; the post explains how it differs from expert iteration and debate and presents comparative experiments across five task types, useful for research on AI safety and indirect supervision.
 
 ## Evidence and limitations
 
-Evidence is limited to five simple algorithmic tasks; real human participation and complex tasks beyond human ability remain untested. Scalable alignment capability is a research vision that rests on assumptions such as decomposability.
+The idea is at a very early stage: experiments are limited to simple toy algorithm domains, real humans were not used as training signals (planned for future work), and the goal was to match rather than exceed supervised learning performance. Effectiveness at superhuman-scale real tasks remains unverified.
 
 [Source](https://openai.com/index/learning-complex-goals-with-iterated-amplification)

@@ -1,30 +1,30 @@
 ---
 article_id: 0dc505378e653ae31d9a
-source_content_hash: ac08a9aec8839f77112b84cb3cc08a9a35db413b8ec98e1897d72b8a746be10c
-source_summary_hash: f1a718c19a2ac69008fda80eb21689bfa31a2fce1f88b2fce7dcfc1216270062
-generated_at: '2026-11-13T10:47:44+00:00'
+source_content_hash: 69c0bbd6245f911e722407679af2fd69f3742753a747507e501a1e87d6c6fc51
+source_summary_hash: 32197e9f03bafea905b83ee6cfb6b991012255b8c8bff1f6ef25849d612477f5
+generated_at: '2026-12-18T02:48:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: a 4-month full-time program where we provide stipends and mentorship
-  to 8 individuals from underrepresented groups
+  to 8 individuals from underrepresented groups to study deep learning
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:52+00:00'
-  input_hash: ad27e1f5cc42dcba815d7647aba03c022f5d21351f7ef7d1df2a8da531721165
+  checked_at: '2026-12-18T02:49:46+00:00'
+  input_hash: b0993ac5bf5837409c27c9602ca1901a5a97ab263d718d7ea5c96080ae90c2d1
 ---
 
 # OpenAI Scholars 2020: Applications open
 
-The article announces the third OpenAI Scholars cohort, aimed at underrepresented groups in science and engineering, offering 8 participants four months of full-time deep learning study and open-source project support. The package included a monthly stipend of $8,500, $25,000 in Azure credits, and weekly one-on-one mentorship. The program was mainly remote, required no prior machine learning experience, but required at least two years of software engineering experience, Python proficiency, US work authorization, and residence in the US during the program.
+OpenAI opened applications for the third cohort of OpenAI Scholars, a 4-month full-time program for 8 students from groups underrepresented in science and engineering to study deep learning. The program provides a $8,500 monthly stipend, $25,000 in Microsoft Azure credits, weekly one-on-one video mentorship, and requires an open-sourced deep learning project. Applications opened September 23, 2019 and closed November 15, 2019; the cohort started February 3, 2020, with final projects due May 29 and Demo Day on June 5. Applicants need at least 2 years of software engineering experience, Python proficiency, US work authorization, and presence in the US during the program; no machine learning background is required.
 
 ## Practical use
 
-Useful for understanding that cohort's funding, eligibility, and selection approach, and as a reference for designing short-term programs helping software engineers transition into deep learning.
+Eligible applicants can use this to learn the specific stipend, compute resources, mentorship support, key dates, and application requirements, and prepare materials for rolling review.
 
 ## Evidence and limitations
 
-This is a historical recruitment announcement, not evidence of currently open applications; it describes arrangements and selection criteria but provides no data on completion rates, employment outcomes, or diversity improvement.
+These details reflect the 2020 third cohort's arrangements at time of publication and do not indicate later validity. The program is limited to applicants with US work authorization who are present in the US time zone.
 
 [Source](https://openai.com/index/openai-scholars-2020)

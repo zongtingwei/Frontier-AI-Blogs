@@ -1,17 +1,17 @@
-# Learning Dexterity
+# Learning Dexterity: Training a Shadow Dexterous Hand to Rotate Objects via Domain Randomization
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-07-30
 
-The article describes Dactyl, which trains in simulation with randomized physics and visual conditions and then controls a real robot hand to manipulate objects without real-world fine-tuning. The system combines fingertip positions and three RGB cameras with separate vision and control networks. In the cube experiments, randomization with vision estimation achieved a median of 11.5 consecutive successes (13 under motion-tracking conditions), versus 0 for the non-randomized motion-tracking version, supporting sim-to-real transfer for this task.
+OpenAI's blog describes Dactyl, a system using the 24-DOF Shadow Dexterous Hand trained in MuJoCo simulation with domain randomization and large-scale PPO (Rapid, 6144 CPU cores plus 8 GPUs, collecting about 100 years of simulated experience in 50 hours) to rotate a block or prism to a target orientation, transferring directly to a real robot without fine-tuning. The control network uses an LSTM to memorize environment dynamics, while a vision network estimates object pose from three RGB cameras with a CNN. The randomized policy trained purely in simulation achieved up to 50 successes (median 13) on real pose-tracking tasks, up to 46 (median 11.5) with vision-estimated poses, versus a maximum of 6 for the non-randomized policy.
 
 ## Practical use
 
-Offers concrete references for robotics research on domain randomization, decoupled perception and control, memory networks, and hardware timing debugging, and demonstrates validating transfer through physical experiments.
+Serves as a practical reference case for sim-to-real transfer and domain randomization, showing physical accuracy in simulation is not required for real-world manipulation. The 'surprising findings' section (tactile sensors unnecessary, randomization on a block generalized to an octagonal prism but not a sphere, systems engineering as important as algorithms, no gains from shorter reaction latency or real data) offers direct lessons for designing robot learning experiments.
 
 ## Evidence and limitations
 
-Validation is limited to a specific robot hand and object reorientation task, with weaker performance on the sphere. The new prism used a retrained policy, so the results cannot be read as a single policy generalizing directly to arbitrary objects.
+The blog is OpenAI's official report at the time, tested on only a few objects (block, octagonal prism, sphere), with success counts based on their specific experimental setup. Generalization to unseen object categories was not systematically verified—the sphere task, whose rolling behavior randomization did not cover, performed poorly—and the system and results reflect the state of the art at that time.
 
 [Source](https://openai.com/index/learning-dexterity)

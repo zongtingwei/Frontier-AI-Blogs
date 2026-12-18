@@ -28,11 +28,17 @@
   "page_published_at": "2026-11-05",
   "content_hash": "20b37986ef214ffbd7ddb1e19f0be91e76c60496d09aa0aa24c8270b7719461e",
   "word_count": 1009,
-  "tags": [],
+  "tags": [
+    "llm",
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "It’s really fast, and it was much better at code reviews",
+    "productivity": "Ding used Codex to review a proposed implementation of the new provisioning tab in Merge for Workforce"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/merge-builds-with-openai",
   "last_checked_at": "2026-12-18T02:26:32+00:00",
   "etag": null,
@@ -45,5 +51,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "4f31dbf573e02107edd9e156678fdb4900be4c79d291a08943b8f8f74ed40ead"
 }

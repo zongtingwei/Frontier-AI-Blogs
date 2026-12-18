@@ -4,14 +4,14 @@
 
 Published: 2025-03-12
 
-The article describes LY Corporation's use of OpenAI APIs across LINE, Yahoo! JAPAN, and internal tools, including chat assistants, comment summarization, travel planning, and SeekAI, which retrieves internal materials via RAG. The company reports 32 AI use cases developed by the end of 2024 and estimates an annual reduction of 700,000–800,000 working hours. The article also cites medium-to-long-term sales and productivity growth forecasts driven by new features and operational efficiency.
+This blog covers how LY Corporation, the operator of LINE and Yahoo! JAPAN with over 200 million monthly active users, uses the OpenAI API. In July 2024 it deployed SeekAI, an internal API- and RAG-based tool for querying internal documents to shorten verification and inquiry times. For users, GPT-4o powers text interaction in the LINE AI Assistant, and GPT-4 and 4o summarize restaurant and product reviews and generate travel plans in Yahoo! JAPAN search; as of December 2024 the company had deployed 32 AI use cases and estimates annual savings of 700,000 to 800,000 work hours.
 
 ## Practical use
 
-A reference for large internet companies planning AI application portfolios, particularly how consumer-facing content services and internal knowledge retrieval can share governance, training, and infrastructure.
+Shows how a large internet company evaluates vendors on data security (zero data retention, inputs and outputs not used for training, no secondary use) and builds enterprise generative AI infrastructure through governance, ethics, and employee education.
 
 ## Evidence and limitations
 
-Working-hour savings are company estimates, and sales and productivity figures are forecasts; no quantitative method is provided for the claimed user satisfaction improvements. The data retention and usage statements in the case study cannot be generalized to uniform terms for all OpenAI products.
+The sales increase of 110 billion yen and productivity value of 10 billion yen are mid-to-long-term company projections, not realized results; the work-hour savings are LY Corporation's self-reported estimate. Data comes from an official customer case with no independent verification.
 
 [Source](https://openai.com/index/ly-corporation)

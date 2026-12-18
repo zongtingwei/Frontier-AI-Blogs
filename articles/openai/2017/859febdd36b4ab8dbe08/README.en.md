@@ -4,14 +4,14 @@
 
 Published: 2017-06-08
 
-The article introduces MADDPG, a multi-agent algorithm using centralized training with decentralized execution. During training, each agent's individual critic can access all agents' observations and actions; at test time no central critic is needed, and agents act based on their own observations and predictions of other agents' behavior. OpenAI reports that the method outperformed DDPG on all tested tasks, demonstrating cooperative chasing, information passing, and collision avoidance behaviors.
+The blog covers MADDPG, a multi-agent reinforcement learning algorithm proposed by OpenAI, which uses centralized learning with decentralized execution in an actor-critic structure: during training the critic sees all agents' observations and actions, while at test time each agent acts using only its own observations and predictions of others' behavior. The method outperforms DDPG across cooperative, adversarial, and communication tasks, for example four red agents learning to collaboratively chase two green agents, which learn to disperse and evade.
 
 ## Practical use
 
-Helps readers understand the difficulty posed by other agents' changing policies in multi-agent training, and how a centralized critic provides more effective learning signals for cooperation and communication.
+Readers learn why traditional decentralized RL (such as DDPG and deep Q-learning) struggles in multi-agent settings and how a centralized critic turns an unpredictable environment into a predictable one. It also shows a communication failure case where the listener ignores messages due to inconsistent speaker information, plus a proposed solution, useful for designing multi-agent cooperation and competition strategies.
 
 ## Evidence and limitations
 
-Evidence is limited to the simulated tasks in the article, with no complete numerical or statistical details; it does not support inferring that multi-agent systems at arbitrary scales or in arbitrary real environments will learn stably.
+The results come from OpenAI's preliminary research on self-designed simulated tasks with no real-world validation. The blog states the area still requires substantial research, and support for adversarial scenarios like conflicting reward structures is based on algorithm design descriptions rather than comprehensive evaluation.
 
 [Source](https://openai.com/index/learning-to-cooperate-compete-and-communicate)

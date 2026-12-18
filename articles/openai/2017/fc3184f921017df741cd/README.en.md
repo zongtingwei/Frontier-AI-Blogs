@@ -4,14 +4,14 @@
 
 Published: 2017-03-16
 
-The article describes cooperative agents in a 2D environment learning a simple compositional language tied to perception and action via shared rewards. Training uses Gumbel-Softmax to approximate discrete messages, with speaking costs, a preference for compact vocabularies, and egocentric coordinate frames shaping interpretable symbols and compositional rules. The authors also show pointing and guiding behaviors when verbal communication is disallowed, and list connecting to human English as future work.
+OpenAI framed language emergence as a cooperative multi-agent reinforcement learning problem: agents in a 2D world coordinate via environmental actions and broadcast word-like symbols, using Gumbel-Softmax to approximate discrete communication decisions, with a differentiable channel during training that hardens into discrete outputs afterward. The blog reports that the resulting language shows grounded and compositional features, and describes three corrective measures: a cost per utterance, rewards for frequently used words proportional to usage frequency, and an egocentric coordinate system. Agents also collaborate through pointing, guiding, or pushing when textual communication is unavailable.
 
 ## Practical use
 
-Offers concrete experimental ideas for grounding and emergent communication research, especially how reward and environment design change the structure of communication protocols.
+Explains experimental design details of multi-agent language emergence, including the cooperative reward mechanism and differentiable communication channel, plus concrete methods (utterance cost, word preference, coordinate setup) for steering language toward interpretable, compositional forms.
 
 ## Evidence and limitations
 
-Results come from carefully designed simple environments, and compositionality is not guaranteed to emerge. English word meanings are researchers' interpretations of abstract symbols, not evidence that the agents understand English or language generally.
+The blog itself notes the language is very simple, covering only basic nouns, verbs, and commands like 'Go to'; some policies depend on the specific environment and could break if the world's geography changes. Whether the language scales with environmental complexity remains future work, and the link to human language is a hypothesis, not a verified conclusion.
 
 [Source](https://openai.com/index/learning-to-communicate)

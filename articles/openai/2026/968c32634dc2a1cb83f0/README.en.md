@@ -1,17 +1,17 @@
-# Perplexity trusts GPT-6 Astra with end-to-end systems
+# Perplexity uses GPT-6 Astra for end-to-end testing and system monitoring
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-14
 
-The article describes Perplexity using GPT-6 Astra for writing communications, modifying software, and monitoring production systems; a co-founder says it allows less frequent checking than previous models. One specific use is having the model build a small testing program around an application that simulates realistic responses from external services such as language model APIs or connectors, checking the application's reactions and full workflows. The article also links improved coding capability to improvements in search, internal information retrieval, and summarization programs.
+The post describes how Perplexity uses GPT-6 Astra to draft communications, edit software, and monitor production systems, with less human review than with earlier models. Co-founder Johnny Ho says improved coding ability drives search engine gains, enabling programs that better search the web and internal data and summarize concisely. Concretely, the model builds small test programs for applications that simulate real responses from other services, such as language model APIs or connectors, to test workflows end to end.
 
 ## Practical use
 
-Offers an application idea for end-to-end testing: use the model to construct external service responses and verify cross-service workflows rather than only validating individual functions.
+Shows a concrete workflow for using a large model to generate simulated responses in place of external services for automated end-to-end application testing, usable as a reference for AI-assisted testing.
 
 ## Evidence and limitations
 
-This is a customer-interview-style case with no disclosed model version configuration, accuracy, failure rates, or controlled experiments; reduced checking frequency is a user's assessment and does not prove the system can run unsupervised.
+The content is Perplexity's own account of its experience, drawn from the company's official blog; no third-party evaluation or quantitative data is provided.
 
 [Source](https://openai.com/index/perplexity-improving-accuracy-with-astra)

@@ -26,7 +26,7 @@
   "word_count": 851,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-fellows-interns-2019",
   "last_checked_at": "2026-12-18T02:27:04+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   ],
   "page_published_at": "2018-10-09",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "030312e7b0fb959d3ae15f885138ce87fb0b5a5b2def2e1a6d33a5a093cfcc5c"
 }

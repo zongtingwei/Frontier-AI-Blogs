@@ -29,7 +29,7 @@
   "word_count": 930,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-from-human-preferences",
   "last_checked_at": "2026-12-18T02:27:15+00:00",
   "last_error": null,
@@ -60,5 +60,6 @@
   ],
   "page_published_at": "2017-06-13",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1ca5a5972374cbd1b6b5a0813a24b0ff27e8a83aae4c59d28accdd9f1d1913c4"
 }

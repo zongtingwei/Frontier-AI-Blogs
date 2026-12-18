@@ -1,21 +1,28 @@
 ---
 article_id: 626ef56dc14965450cee
-source_content_hash: 75a9b34c7a80d4608314c3a7ddac5c76b3955c2c42ef37104a5f47c3224fd6e3
-generated_at: '2026-11-13T06:51:04+00:00'
+source_content_hash: 932fa1cf85744af7de9609377f6e1567f47aacd35defb1f1bb12ef11ab2b5511
+generated_at: '2026-12-18T02:46:53+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4fd75cadc36283
-source_anchor: We collaborate with news organizations and are creating new opportunities
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 932fa1cf85744af7de96
+source_anchor: We support journalism, partner with news organizations, and believe
+  The New York Times lawsuit is without merit
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:46:52+00:00'
+  source_content_hash: 932fa1cf85744af7de9609377f6e1567f47aacd35defb1f1bb12ef11ab2b5511
+  reading_scope: full_text
 ---
 
-# OpenAI 与新闻业
+# OpenAI 回应《纽约时报》诉讼并说明与新闻业合作的立场
 
-文章阐述 OpenAI 对新闻业合作及《纽约时报》诉讼的立场：通过辅助采编、使用额外历史内容训练和带署名的实时新闻展示，与媒体探索合作。OpenAI 主张公开网络材料训练属于合理使用，同时提供网站退出机制，并将逐字复现描述为正在减少的罕见缺陷。对于谈判经过及诉讼中的复现示例，文章提出公司方面的解释，并表达继续合作的意愿。
+OpenAI 针对 The New York Times 诉讼提出四点立场：与新闻机构合作并提供机遇；认为使用公开网络材料训练模型属合理使用，但提供退出机制；《纽约时报》演示的“复述”是罕见缺陷，且系通过精心构造提示诱导产生；双方谈判于 12 月 19 日仍在推进，12 月 27 日的诉讼出乎其意料。文中提到与 Associated Press、Axel Springer、American Journalism Project、NYU 的合作，以及超 92% 的 Fortune 500 使用其产品。
 
-**阅读价值：**可用于梳理 OpenAI 当时对新闻内容授权、训练退出、内容复现及出版商合作模式的公开立场。
+**阅读价值：**帮助读者了解 OpenAI 官方对该诉讼的具体回应理由、其对合理使用的论证框架，以及博客介绍的出版商退出机制和合作模式内容。
 
-**证据与限制：**这是诉讼当事方的声明；合理使用、对方取证方式及内容贡献程度均属其主张，不能视为法院认定或独立核验结论。
+**证据与限制：**本条为 OpenAI 单方面立场声明，诉讼相关论断（如提示诱导复述、内容贡献不显著）均为官方报告，未经独立或司法核实。
 
 [原文](https://openai.com/index/openai-and-journalism)

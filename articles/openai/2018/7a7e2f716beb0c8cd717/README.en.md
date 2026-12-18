@@ -4,14 +4,14 @@
 
 Published: 2018-03-06
 
-The article describes the summer 2018 OpenAI Scholars program, offering 6 to 10 spots for individuals from underrepresented groups to study deep learning full-time for three months and produce open-source projects. Funding included a monthly stipend of $7,500, $25,000 in AWS credits per person, and at least one hour of weekly remote mentorship; participants were expected to blog weekly about their progress. Requirements included US work authorization, residence in a US timezone, Python skills, and relevant math foundations, and the page notes applications were closed.
+OpenAI offered 6–10 stipends for applicants from groups underrepresented in science and engineering to study deep learning full-time for three months (June 4 – August 31, 2018) and open-source a project. The program was remote, required US work authorization and a US time zone, and included a $7.5k monthly stipend, $25,000 in AWS credits, and at least one hour of weekly video mentorship. Participants had to study full-time, blog weekly, and complete an open-sourced project before the program ended; applications closed March 31, 2018, with results by April 16.
 
 ## Practical use
 
-A concrete reference for low-barrier research talent development, showing how financial support, remote mentorship, public learning records, and project delivery can be combined.
+Useful for understanding this historical scholarship program's eligibility (calculus, linear algebra, and Python familiarity), selection criteria (personal impact, self-direction and communication, technical ability), and the specific funding package.
 
 ## Evidence and limitations
 
-This is a historical program description and cannot be used to apply now; it reports no completion outcomes or long-term career impact and does not demonstrate the design actually improved field diversity.
+This is historical information for the 2018 summer cohort; applications are now closed, and the dates, stipend amounts, and application process described reflect only that period's arrangements.
 
 [Source](https://openai.com/index/openai-scholars)

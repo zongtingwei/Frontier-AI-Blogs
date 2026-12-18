@@ -1,30 +1,30 @@
 ---
 article_id: 3c2715ba8c646fe77a57
-source_content_hash: 9004aab4595f6c2b623418863a7986a4e63ef9ee8407602e28253f2f3eb578c8
-source_summary_hash: 6499be0f5f4705b74d9f314ab69d6fa26814b7022ce3da2853251e2ef202d524
-generated_at: '2026-11-13T10:51:31+00:00'
+source_content_hash: 52939bcf5e44700cff9c1fb8ab7124dc1881fd0d1c36dcad6139a6139e92f253
+source_summary_hash: c830fb534ef6e1b1fecdd799fc552b1335c72f57627c16f6ce834a2b2ee0bb5d
+generated_at: '2026-12-18T02:48:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We train on a distribution over tasks, sharing the sub-policies while
-  learning a new master policy
+source_anchor: learns a hierarchical policy where a master policy switches between
+  a set of sub-policies
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: def3baf443250c747ce6d43fa786a1723b9bdf7296e35ce54defd04f7ac14b9c
+  checked_at: '2026-12-18T02:49:52+00:00'
+  input_hash: 0321529c941aae95e8996e605c85ffb74ba58751dad2d3428b66fd3dcb72615e
 ---
 
-# Learning a hierarchy
+# Learning a Hierarchy
 
-The article introduces the hierarchical reinforcement learning algorithm meta-learning shared hierarchies (MLSH), where a master policy selects sub-policies at fixed time intervals, converting long-horizon tasks into shorter sequences of high-level actions. During training, sub-policies are shared across tasks while a new master policy is learned for each sampled task, seeking reusable behavioral components that aid fast adaptation to new tasks. In a MuJoCo Ant navigation environment of nine mazes, the algorithm discovers directional walking or crawling skills and reuses them in larger tasks.
+This post introduces MLSH (meta-learning shared hierarchies), OpenAI's hierarchical reinforcement learning algorithm, in which a master policy switches among sub-policies every N timesteps (e.g., N=200), compressing roughly 2000 low-level action steps into about 10 high-level actions. The algorithm is trained on a distribution of 9 AntMaze (MuJoCo Ant) mazes, sharing sub-policies and repeatedly training a new master policy for each sampled task; it automatically discovers sub-policies for walking in different directions and crawling, enabling fast learning on unseen navigation tasks.
 
 ## Practical use
 
-It provides a concrete structure for long-horizon control and cross-task skill reuse, with a meta-learning design of shared sub-policies and re-trained master policies to reference.
+Shows how meta-learning over a task distribution can automatically discover hierarchical policy structure without hand-designed hierarchies; the post includes MLSH training code and self-built MuJoCo evaluation environments for reproduction or further research.
 
 ## Evidence and limitations
 
-The results come mainly from a simulated navigation environment, and the paper gives no systematic quantitative comparisons, so transfer benefits on other tasks or physical robots cannot be inferred.
+Experiments are limited to the AntMaze navigation-style tasks described in the post (a distribution of 9 mazes); results are officially reported, with no other task domains or third-party validation covered.
 
 [Source](https://openai.com/index/learning-a-hierarchy)

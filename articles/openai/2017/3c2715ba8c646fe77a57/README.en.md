@@ -1,17 +1,17 @@
-# Learning a hierarchy
+# Learning a Hierarchy
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2017.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2017-10-26
 
-The article introduces the hierarchical reinforcement learning algorithm meta-learning shared hierarchies (MLSH), where a master policy selects sub-policies at fixed time intervals, converting long-horizon tasks into shorter sequences of high-level actions. During training, sub-policies are shared across tasks while a new master policy is learned for each sampled task, seeking reusable behavioral components that aid fast adaptation to new tasks. In a MuJoCo Ant navigation environment of nine mazes, the algorithm discovers directional walking or crawling skills and reuses them in larger tasks.
+This post introduces MLSH (meta-learning shared hierarchies), OpenAI's hierarchical reinforcement learning algorithm, in which a master policy switches among sub-policies every N timesteps (e.g., N=200), compressing roughly 2000 low-level action steps into about 10 high-level actions. The algorithm is trained on a distribution of 9 AntMaze (MuJoCo Ant) mazes, sharing sub-policies and repeatedly training a new master policy for each sampled task; it automatically discovers sub-policies for walking in different directions and crawling, enabling fast learning on unseen navigation tasks.
 
 ## Practical use
 
-It provides a concrete structure for long-horizon control and cross-task skill reuse, with a meta-learning design of shared sub-policies and re-trained master policies to reference.
+Shows how meta-learning over a task distribution can automatically discover hierarchical policy structure without hand-designed hierarchies; the post includes MLSH training code and self-built MuJoCo evaluation environments for reproduction or further research.
 
 ## Evidence and limitations
 
-The results come mainly from a simulated navigation environment, and the paper gives no systematic quantitative comparisons, so transfer benefits on other tasks or physical robots cannot be inferred.
+Experiments are limited to the AntMaze navigation-style tasks described in the post (a distribution of 9 mazes); results are officially reported, with no other task domains or third-party validation covered.
 
 [Source](https://openai.com/index/learning-a-hierarchy)

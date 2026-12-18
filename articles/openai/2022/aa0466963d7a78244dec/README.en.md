@@ -1,17 +1,17 @@
-# New and Improved Embedding Model
+# New and improved embedding model
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2022-12-15
 
-The article introduces text-embedding-ada-002, a single model that consolidates the previous five models for text search, text similarity, and code search. OpenAI reports that it outperforms the older models on search and sentence similarity tasks while performing comparably on text classification. Context length increased from 2048 to 8192 tokens, embedding dimension dropped to 1536, and pricing is 99.8% lower than the older Davinci model, aiming to simplify integration and reduce costs for long-document and vector-database applications.
+OpenAI released text-embedding-ada-002, merging five models (text-similarity, text-search-query, text-search-doc, code-search-text, and code-search-code) into one. The blog reports it outperforms the older models on text search, code search, and sentence similarity tasks, with context length increased from 2048 to 8192, an embedding dimension of 1536, and pricing 99.8% lower than Davinci.
 
 ## Practical use
 
-Useful for understanding how a unified embedding representation simplifies retrieval systems, and how context length, embedding dimension, and pricing affect engineering choices.
+Useful when choosing an embedding model for text search, sentence similarity, or code search, as it allows comparison of performance, context length, dimension, and price against the older models; includes a two-line Python example calling the /embeddings endpoint, plus case studies such as Kalendar AI (reducing wasted outreach by 40–56% across 340 million user profiles) and Notion search.
 
 ## Evidence and limitations
 
-The model did not outperform text-similarity-davinci-001 on the SentEval linear-probe classification benchmark. Performance and pricing figures are as reported at the time, and specific classification tasks still require comparative validation.
+The blog's evaluations are official, self-reported results based on datasets from the earlier embeddings paper; the model does not exceed text-similarity-davinci-001 on SentEval linear probing classification benchmarks, and for tasks requiring training a linear classification layer on embeddings, OpenAI recommends testing both models and comparing. The blog reflects conditions at the time and does not represent the current state.
 
 [Source](https://openai.com/index/new-and-improved-embedding-model)

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "a03e3326434339930b357b60d79aba7a48cb2a6df66686840b9bf8e8e5d0b6b5",
   "word_count": 797,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "What once took a week of SQL queries and classifiers now happens in a few clicks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-research-assistant",
   "last_checked_at": "2026-12-18T02:26:39+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   ],
   "page_published_at": "2025-09-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "59337e9d027e0a4ac4f9ba4f35a265946199f219354459145063dc3bd9e6c400"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: 1be4fdd8e6ca80f0ec01
-source_content_hash: 66c78277ec9f51cce1716d43d9b282bcffa302f0a27bbdb05d1db0275b21996e
-source_summary_hash: 14ad76fc62291fad204abc344c088d765c961e605882bf43d5f5cf7654a9ec77
-generated_at: '2026-11-13T10:41:46+00:00'
+source_content_hash: 191ec1783cc62bb7fca29ac5d1e8b06f858e3d072fd92194cb9ac8ef5154d712
+source_summary_hash: 5ad5ad6032bb8ce647050debd90bc2530caf493bcfab1dcb630f4f54ff532b5f
+generated_at: '2026-12-18T02:48:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Pierre’s open-source projects will remain open-source, and we’ll continue
-  to contribute to them.
+source_anchor: Once the acquisition closes, our ambition is to advance the future
+  of source control
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: 89ae00d027791a89e2d3e4e8039c35c0f4054415265564bdd814bf166b15f78e
+  checked_at: '2026-12-18T02:49:46+00:00'
+  input_hash: 3d9a45bbdd5c65d615ddee560296fb571e06b1d2cbb73724fdb5ec6b1b9da483
 ---
 
 # OpenAI to acquire Pierre Computer Company, Inc.
 
-OpenAI announces its intent to acquire Pierre to expand Codex's tools for building, understanding, and reviewing code and to fit Git workflows where developers and agents work in parallel. Codex already used Pierre's Trees and Diffs libraries for file navigation and change review, and the article also describes in-diff editing, syntax highlighting, and the Code Storage service. OpenAI commits to keeping Pierre's open-source projects open and continuing to contribute to them, with plans to integrate Code Storage into Codex gradually after the deal closes.
+OpenAI announced it will acquire Pierre Computer Company, Inc., developer of Code Storage and several open-source developer tools. Pierre's Trees and Diffs libraries are already used in the Codex app for file browsing and code change review; Diffs' Edit mode allows directly modifying code lines during review, and the newly released Highlights provides real-time syntax highlighting as text is typed or agents stream output. The company says Pierre's open-source projects will remain open source, Code Storage customers can continue using the service after closing, and its functionality will be gradually integrated into Codex.
 
 ## Practical use
 
-Helps readers understand the acquisition's technical focus, including code review interactions, Git history management, and the development tools needed for agent collaboration.
+Shows the direction of integrating Pierre's code browsing and review tools and Git workflows into Codex, and clarifies what happens next for Code Storage customers and open-source users.
 
 ## Evidence and limitations
 
-The deal was not complete at the time and remained subject to regulatory approval and other closing conditions. Product integration and future platform capabilities were plans, with no delivery timeline announced.
+The acquisition remains subject to customary closing conditions and regulatory approval, and the two companies operate independently until then. All goals are official statements, with no specific timeline or product details provided.
 
 [Source](https://openai.com/index/openai-to-acquire-pierre)

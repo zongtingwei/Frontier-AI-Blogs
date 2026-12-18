@@ -1,21 +1,28 @@
 ---
 article_id: 04848ed862874085b9fe
-source_content_hash: 989a46c681ea57b47fcd100d5bcfbb120ec70e18c73cbb2b72ce95bb2e86b4bf
-generated_at: '2026-11-13T08:35:03+00:00'
+source_content_hash: aa329cf4a462b77afa7ec18c2c382492a8c3758cf4fc4fe4004040508f90db96
+generated_at: '2026-12-18T02:47:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d22ca92dcc104e
-source_anchor: We’re also excited to welcome all 6 of our Fall Fellows to OpenAI
+method: api_reading
+generator: glm-5.3-flash
+batch_id: aa329cf4a462b77afa7e
+source_anchor: going from a machine learning beginner to core OpenAI contributor in
+  the course of a 6-month apprenticeship
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:16+00:00'
+  source_content_hash: aa329cf4a462b77afa7ec18c2c382492a8c3758cf4fc4fe4004040508f90db96
+  reading_scope: full_text
 ---
 
-# OpenAI Fellows 2018 秋季班：结业项目
+# OpenAI Fellows 2018 秋季班结业项目介绍
 
-文章介绍第二届 OpenAI Fellows 完成六个月学徒计划，官方称六名学员从机器学习初学者成长为核心贡献者，均在研究团队中完成了探索新想法的项目，并加入 OpenAI 全职技术团队。文章强调古典音乐、统计学和数学等背景对研究的启发，同时介绍当时开放的下一届申请，以及已开源的部分入门课程 Spinning up in Deep RL。
+博客介绍 OpenAI Fellows 2018 秋季班 6 名学员完成 6 个月学徒培训，从机器学习初学者成为核心贡献者，每人在研究团队内完成一个新研究想法的项目，且全部被录用为全职技术成员。博客同时宣布 2019 夏季班滚动接受申请，并推介开源的入门课程 Spinning up in Deep RL，包含 RL 代码示例、练习和文档。
 
-**阅读价值：**为跨领域人才转入 AI 研究的培养路径提供案例，并指出包含代码、练习和教程的强化学习学习资源。
+**阅读价值：**想转入机器学习领域的其他学科背景人士可了解该项目申请信息，并可通过 Spinning up in Deep RL 教程自学强化学习。
 
-**证据与限制：**给定文本没有展示各结业项目的内容或评测结果；成长成效属于官方描述，招聘安排仅适用于当时。
+**证据与限制：**博客仅为项目介绍页，未给出 6 个最终项目的具体内容或结果；项目成效为官方自述，缺乏独立验证。
 
 [原文](https://openai.com/index/openai-fellows-fall-2018)

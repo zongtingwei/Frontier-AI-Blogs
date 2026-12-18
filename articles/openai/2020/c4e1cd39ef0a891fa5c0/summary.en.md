@@ -1,30 +1,30 @@
 ---
 article_id: c4e1cd39ef0a891fa5c0
-source_content_hash: 39f23d733cd9dafaa7ac354456fc1a45441751d53ddef4f178503208b840065d
-source_summary_hash: f390082d02370abdcbf961f074c9f55acc57dbaa6694e84f1defd40ab36c14b5
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: 1d2d0f7b94fbeb9f33c5acf2eeeb694a41e12df0050db364770ea08e45f28bd1
+source_summary_hash: 32b4b48d6f11ddd580a5b9500f447166aba3245cc4dc8eedc49fa862d3635642
+generated_at: '2026-12-18T02:48:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our third class of OpenAI Scholars presented their final projects at
-  virtual Demo Day
+source_anchor: analyzing how GPT‑2 represents grammar, measuring the interpretability
+  of models trained on Coinrun, and predicting epileptic seizures using brain recordings
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:54+00:00'
-  input_hash: 70f338dad0c33713eda039e30ceade2a44151cdac0a5a680028047e9c856e5aa
+  checked_at: '2026-12-18T02:49:48+00:00'
+  input_hash: da95e9198f781a19abd40f45068cf60bcded4e9cfa15051f0a0f0bd20d5c42f5
 ---
 
 # OpenAI Scholars 2020: Final projects
 
-The article describes the third OpenAI Scholars cohort presenting five-month research projects at a virtual Demo Day, covering GPT-2 grammatical representations, Coinrun model interpretability, and predicting epileptic seizures from brain recordings. The program used stipends and mentorship to help participants from underrepresented groups learn deep learning and open-source their projects; the text does not elaborate technical results.
+OpenAI's third Scholars cohort presented their final projects after five months of research at a virtual Demo Day. Featured directions include analyzing how GPT-2 represents grammar, measuring the interpretability of models trained on Coinrun, and predicting epileptic seizures using brain recordings. The program provides stipends and mentorship to students from underrepresented backgrounds, teaching deep learning with open-sourced projects.
 
 ## Practical use
 
-Shows a funding-and-mentorship model for machine learning newcomers and the project topics spanning language, reinforcement learning, and brain signals.
+Explains the program's training model and sample research directions and outcomes from past scholars; prospective applicants can gauge the program's fit, with application information announced in the fall of that year.
 
 ## Evidence and limitations
 
-It is a program overview without methods, data scale, or performance metrics; the epilepsy prediction topic was only listed as research and cannot be taken as evidence of clinical validity.
+The page is a program overview that only briefly lists project directions, without details on methods, data, or results of the final projects; application timing and current program status should be confirmed via official announcements.
 
 [Source](https://openai.com/index/openai-scholars-2020-final-projects)

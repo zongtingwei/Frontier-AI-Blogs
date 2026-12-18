@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "d7aa2e18d6f84f22233da1a4a65cc8d78d210f2b8157af6edda10503fb94eac9",
   "word_count": 674,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Reviews cut in half, ready overnight."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-contract-data-agent",
   "last_checked_at": "2026-12-18T02:26:38+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "page_published_at": "2025-09-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "107ce5312bf1845450e4da0ea1c4a8d19ba36ca58d2c551a1d8956be1ed4bc44"
 }

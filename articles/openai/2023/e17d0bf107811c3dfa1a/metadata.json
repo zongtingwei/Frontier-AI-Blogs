@@ -30,11 +30,17 @@
   "page_published_at": "2023-11-06",
   "content_hash": "b19983b27fdb9cb0f0778c0e290c51e310e14811a00dc6aa9e07a15e264ffa13",
   "word_count": 2274,
-  "tags": [],
+  "tags": [
+    "llm",
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "GPT‑4 Turbo is more capable and has knowledge of world events up to April 2023. It has a 128k context window",
+    "productivity": "Code Interpreter: writes and runs Python code in a sandboxed execution environment, and can generate graphs and charts, and process files with diverse data"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
   "last_checked_at": "2026-12-18T02:26:45+00:00",
   "etag": null,
@@ -55,5 +61,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "697ad456ec45475d469b885bffb8c24339d72a46b829bbc12728f3f98450aba9"
 }

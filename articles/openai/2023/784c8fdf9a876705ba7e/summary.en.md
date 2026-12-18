@@ -1,30 +1,30 @@
 ---
 article_id: 784c8fdf9a876705ba7e
-source_content_hash: e1ab7cf558255adee0f94be06950c22deea7ffc98eb3184c705ba040aecd2b4f
-source_summary_hash: ceb4252ed24bfd26d424203b85bfd9102ff742720526dcd0cef639a829829478
-generated_at: '2026-11-13T10:51:02+00:00'
+source_content_hash: 73ffc05bb9f10cd2331b3470409e1b996382b16dad85ce089cba9b8ac76abee0
+source_summary_hash: 7df4f9e1770cdc15200494be1e6e97ab7209005e6893eca458f938e62dc04de8
+generated_at: '2026-12-18T02:48:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: We use GPT‑4 to automatically write explanations for the behavior of
   neurons in large language models
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: c37dd8c0b5e945e7d3d7b852d1e4f123d9f2ee5e69921485efbd51670e735147
+  checked_at: '2026-12-18T02:49:52+00:00'
+  input_hash: 8d7a81b0c1ed178f4f7e35b6803b907ad4e188f4ab8ae18be684cd5d6b6e30f2
 ---
 
 # Language models can explain neurons in language models
 
-OpenAI used GPT-4 to automatically generate and score natural-language explanations of neuron behavior, releasing explanations, scores, and tools for all 307,200 GPT-2 neurons. The research found that iteratively revising explanations, using more capable explainer models, and adjusting the subject model's activation functions improve scores, yet the vast majority of explanations still score low. The method describes relationships between input text and neuron activations and cannot yet reveal full computational mechanisms or reliably detect deception.
+OpenAI used GPT-4 to automatically generate natural language explanations of neuron behavior in large language models and to score explanation quality, covering all 307,200 neurons in GPT-2. The team found over 1,000 neurons with explanations scoring at least 0.8, and showed that scores can be improved by having GPT-4 iterate on counterexamples, using a larger explaining model, and changing the activation function of the model being explained.
 
 ## Practical use
 
-Provides reusable data and scoring tools for automated interpretability research, applicable to comparing explanation methods and locating hard-to-explain network regions.
+Readers get a scalable automated interpretability workflow, plus the open-source GPT-2 neuron explanation dataset, visualization tools, and explanation/scoring code based on public models, which they can use to improve explanation generation or explore internal model computation.
 
 ## Evidence and limitations
 
-Scoring relies on model judgment; high-scoring explanations may only describe correlations, cannot establish downstream effects, and may not generalize to out-of-distribution text. The method is computationally expensive.
+OpenAI explicitly notes that most explanations score poorly and GPT-4's explanations still fall short of human ones. The method only explains neuron responses to raw text inputs, not downstream effects or the mechanisms producing behavior; high-scoring explanations may fail on out-of-distribution text; it captures only correlations, is computationally expensive, and remains far from detecting behaviors like dishonesty.
 
 [Source](https://openai.com/index/language-models-can-explain-neurons-in-language-models)

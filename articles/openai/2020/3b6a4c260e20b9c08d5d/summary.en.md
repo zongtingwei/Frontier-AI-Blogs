@@ -1,30 +1,29 @@
 ---
 article_id: 3b6a4c260e20b9c08d5d
-source_content_hash: c7ac0191e7aaa71305807fcc55590e5a5d3b1eaa61fa75414e426c20fbc05d6a
-source_summary_hash: 35ab6b4955566203fd9b2501d249683b89440aac1e21c6781a84d5fc3ddd2244
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: 0c61d2f9bd299ea13af802d4e28b0daafd9c886f4ca32cc6ff02c88be44f6e9f
+source_summary_hash: cf419bf9625654992ee1d1523731e0aaf32b65c33d06ae19f7714ed9d5567de5
+generated_at: '2026-12-18T02:48:35+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Given any text prompt, the API will return a text completion, attempting
-  to match the pattern
+source_anchor: releasing an API for accessing new AI models developed by OpenAI
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 0ada0704ea872b511c3aef34492b9eeb9edb5d18cb71cd13dda132a72f18a284
+  checked_at: '2026-12-18T02:49:51+00:00'
+  input_hash: ec41c23ff8df1d989c6c6129280713c336709ff08a74825fd17fee38b2a6ed04
 ---
 
 # OpenAI API
 
-The article introduces the OpenAI API, launched in private beta in 2020, offering a general text-input/text-output interface to GPT-3 family models, adaptable to tasks via few-shot examples, fine-tuning data, or human feedback. OpenAI cited commercialization, lowering barriers to model use, and easier abuse control as the main reasons for choosing an API release. The article also describes the review process, access restrictions, human oversight, and bias research arrangements at the time.
+This is OpenAI's 2020 launch page introducing the OpenAI API. It describes a general "text in, text out" interface where users can prompt the model with a few examples to complete tasks, and can further tune performance on specific tasks with custom datasets or human feedback. At the time the API ran the GPT-3 family of models, launched as a private beta requiring review before production use, and terminated access for uses like harassment, spam, radicalization, and astroturfing.
 
 ## Practical use
 
-Useful for understanding how early language model services interacted with users and the deployment approach combining controlled access, application review, and ongoing monitoring.
+Helps readers understand the three reasons OpenAI gave at the time for choosing an API over open-sourcing the models (commercialization funding research, lowering the barrier for smaller organizations, and easier misuse control), as well as its production review and harmful-bias mitigation measures.
 
 ## Evidence and limitations
 
-This is a historical product and governance description, not a statement of current features or policies; the article itself notes that task performance varies with complexity, models retain bias, and safety measures cannot foresee all consequences.
+This is a historical 2020 page; the API was then in private beta, so current features, models, and access policies should follow official documentation. The commercial and safety statements are OpenAI's own claims.
 
 [Source](https://openai.com/index/openai-api)

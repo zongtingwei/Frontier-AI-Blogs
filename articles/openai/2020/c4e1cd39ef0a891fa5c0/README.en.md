@@ -4,14 +4,14 @@
 
 Published: 2020-07-09
 
-The article describes the third OpenAI Scholars cohort presenting five-month research projects at a virtual Demo Day, covering GPT-2 grammatical representations, Coinrun model interpretability, and predicting epileptic seizures from brain recordings. The program used stipends and mentorship to help participants from underrepresented groups learn deep learning and open-source their projects; the text does not elaborate technical results.
+OpenAI's third Scholars cohort presented their final projects after five months of research at a virtual Demo Day. Featured directions include analyzing how GPT-2 represents grammar, measuring the interpretability of models trained on Coinrun, and predicting epileptic seizures using brain recordings. The program provides stipends and mentorship to students from underrepresented backgrounds, teaching deep learning with open-sourced projects.
 
 ## Practical use
 
-Shows a funding-and-mentorship model for machine learning newcomers and the project topics spanning language, reinforcement learning, and brain signals.
+Explains the program's training model and sample research directions and outcomes from past scholars; prospective applicants can gauge the program's fit, with application information announced in the fall of that year.
 
 ## Evidence and limitations
 
-It is a program overview without methods, data scale, or performance metrics; the epilepsy prediction topic was only listed as research and cannot be taken as evidence of clinical validity.
+The page is a program overview that only briefly lists project directions, without details on methods, data, or results of the final projects; application timing and current program status should be confirmed via official announcements.
 
 [Source](https://openai.com/index/openai-scholars-2020-final-projects)

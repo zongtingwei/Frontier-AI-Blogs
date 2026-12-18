@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "a0067b6cb2248255c683b89d0f33a77904c634d5c8eb91ff757554d01e8c03d6",
   "word_count": 367,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Astra issued more targeted search queries and focused on the ultimate task better, incorporating its world knowledge compared to previous models.",
+    "productivity": "The agent had to search across multiple websites, collect information, and compile the findings into a single research report."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
   "last_checked_at": "2026-12-18T02:26:37+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-09-22",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "38862a67ac903906d1f58ff66686a13ab2064c8ee0317f85caacbb9683ee7d12"
 }

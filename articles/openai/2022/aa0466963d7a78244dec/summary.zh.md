@@ -1,22 +1,28 @@
 ---
 article_id: aa0466963d7a78244dec
-source_content_hash: 9c283a7a7b33a2006cb7136f52f8d405e5fcacb9efb2b53bb9432eebb8f2e1c4
-generated_at: '2026-11-13T07:45:51+00:00'
+source_content_hash: 927a342a3c408d6fa8f4fbc6ded93ba318ba8dab42c13ef566a242feb3503bb9
+generated_at: '2026-12-18T02:47:05+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6c65d6c471e201
-source_anchor: replaces five separate models for text search, text similarity, and
-  code search
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 927a342a3c408d6fa8f4
+source_anchor: The new model, `text-embedding-ada-002`, replaces five separate models
+  for text search, text similarity, and code search
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:05+00:00'
+  source_content_hash: 927a342a3c408d6fa8f4fbc6ded93ba318ba8dab42c13ef566a242feb3503bb9
+  reading_scope: full_text
 ---
 
-# 全新升级的嵌入模型
+# OpenAI 发布新嵌入模型 text-embedding-ada-002
 
-文章介绍 text-embedding-ada-002，以单一模型整合此前文本搜索、文本相似度和代码搜索的五种模型。官方报告其搜索与句子相似度表现优于旧模型，文本分类表现相当；上下文长度从2048增至8192，向量维度降至1536，相比旧 Davinci 模型价格降低99.8%，旨在简化接入并降低长文档及向量数据库应用成本。
+OpenAI 当时发布 text-embedding-ada-002，将 text-similarity、text-search-query、text-search-doc、code-search-text 和 code-search-code 五个模型合并为一个。博客介绍其在文本搜索、代码搜索和句子相似度任务上优于旧模型，上下文长度从 2048 提升到 8192，嵌入维度为 1536，价格比 Davinci 低 99.8%。
 
-**阅读价值：**可用于理解统一嵌入表示如何简化检索系统，以及上下文长度、向量维度和价格对工程选型的影响。
+**阅读价值：**需要在文本搜索、句子相似度或代码搜索场景选型嵌入模型时，可据此对比旧模型的性能、上下文长度、维度与价格；文中给出两行 Python 调用 /embeddings 端点的示例，并附 Kalendar AI（在 3.4 亿用户档案中减少 40–56% 无效投放）和 Notion 搜索等应用案例。
 
-**证据与限制：**该模型在 SentEval 线性探测分类基准上未超过 text-similarity-davinci-001；性能与价格均为当时报告，具体分类任务仍需比较验证。
+**证据与限制：**博客官方自报的评测基于旧嵌入论文所用数据集；该模型在 SentEval linear probing 分类基准上未超过 text-similarity-davinci-001，对需在嵌入向量上训练线性分类层的任务，官方建议两个模型实测比较后择优。博客内容反映当时情况，不代表现状。
 
 [原文](https://openai.com/index/new-and-improved-embedding-model)

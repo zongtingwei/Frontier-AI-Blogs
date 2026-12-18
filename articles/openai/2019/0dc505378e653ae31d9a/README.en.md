@@ -4,14 +4,14 @@
 
 Published: 2019-10-11
 
-The article announces the third OpenAI Scholars cohort, aimed at underrepresented groups in science and engineering, offering 8 participants four months of full-time deep learning study and open-source project support. The package included a monthly stipend of $8,500, $25,000 in Azure credits, and weekly one-on-one mentorship. The program was mainly remote, required no prior machine learning experience, but required at least two years of software engineering experience, Python proficiency, US work authorization, and residence in the US during the program.
+OpenAI opened applications for the third cohort of OpenAI Scholars, a 4-month full-time program for 8 students from groups underrepresented in science and engineering to study deep learning. The program provides a $8,500 monthly stipend, $25,000 in Microsoft Azure credits, weekly one-on-one video mentorship, and requires an open-sourced deep learning project. Applications opened September 23, 2019 and closed November 15, 2019; the cohort started February 3, 2020, with final projects due May 29 and Demo Day on June 5. Applicants need at least 2 years of software engineering experience, Python proficiency, US work authorization, and presence in the US during the program; no machine learning background is required.
 
 ## Practical use
 
-Useful for understanding that cohort's funding, eligibility, and selection approach, and as a reference for designing short-term programs helping software engineers transition into deep learning.
+Eligible applicants can use this to learn the specific stipend, compute resources, mentorship support, key dates, and application requirements, and prepare materials for rolling review.
 
 ## Evidence and limitations
 
-This is a historical recruitment announcement, not evidence of currently open applications; it describes arrangements and selection criteria but provides no data on completion rates, employment outcomes, or diversity improvement.
+These details reflect the 2020 third cohort's arrangements at time of publication and do not indicate later validity. The program is limited to applicants with US work authorization who are present in the US time zone.
 
 [Source](https://openai.com/index/openai-scholars-2020)

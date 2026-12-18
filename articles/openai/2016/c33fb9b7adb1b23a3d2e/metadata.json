@@ -33,7 +33,7 @@
   "word_count": 1165,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-gym-beta",
   "last_checked_at": "2026-12-18T02:27:19+00:00",
   "last_error": null,
@@ -80,5 +80,6 @@
   ],
   "page_published_at": "2016-04-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f7f7bff3a3744a0935c1a24a9a2b579b007cbd6b1914eddcaaad0a8a62cd24b9"
 }

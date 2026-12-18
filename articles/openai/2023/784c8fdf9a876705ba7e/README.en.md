@@ -4,14 +4,14 @@
 
 Published: 2023-05-09
 
-OpenAI used GPT-4 to automatically generate and score natural-language explanations of neuron behavior, releasing explanations, scores, and tools for all 307,200 GPT-2 neurons. The research found that iteratively revising explanations, using more capable explainer models, and adjusting the subject model's activation functions improve scores, yet the vast majority of explanations still score low. The method describes relationships between input text and neuron activations and cannot yet reveal full computational mechanisms or reliably detect deception.
+OpenAI used GPT-4 to automatically generate natural language explanations of neuron behavior in large language models and to score explanation quality, covering all 307,200 neurons in GPT-2. The team found over 1,000 neurons with explanations scoring at least 0.8, and showed that scores can be improved by having GPT-4 iterate on counterexamples, using a larger explaining model, and changing the activation function of the model being explained.
 
 ## Practical use
 
-Provides reusable data and scoring tools for automated interpretability research, applicable to comparing explanation methods and locating hard-to-explain network regions.
+Readers get a scalable automated interpretability workflow, plus the open-source GPT-2 neuron explanation dataset, visualization tools, and explanation/scoring code based on public models, which they can use to improve explanation generation or explore internal model computation.
 
 ## Evidence and limitations
 
-Scoring relies on model judgment; high-scoring explanations may only describe correlations, cannot establish downstream effects, and may not generalize to out-of-distribution text. The method is computationally expensive.
+OpenAI explicitly notes that most explanations score poorly and GPT-4's explanations still fall short of human ones. The method only explains neuron responses to raw text inputs, not downstream effects or the mechanisms producing behavior; high-scoring explanations may fail on out-of-distribution text; it captures only correlations, is computationally expensive, and remains far from detecting behaviors like dishonesty.
 
 [Source](https://openai.com/index/language-models-can-explain-neurons-in-language-models)

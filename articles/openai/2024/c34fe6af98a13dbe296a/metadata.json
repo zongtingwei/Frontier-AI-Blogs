@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "35b4544725b85036f095629cae40ddc54309255687cdedfa0288f3ad9dd252b7",
   "word_count": 1206,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Voice Engine, which uses text input and a single 15-second audio sample to generate natural-sounding speech that closely resembles the original speaker."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
   "last_checked_at": "2026-12-18T02:26:41+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2024-03-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "9635b7b58ed9893014a016cc19b12a1333e9a265842bdfa002c2ac26fbeb0528"
 }

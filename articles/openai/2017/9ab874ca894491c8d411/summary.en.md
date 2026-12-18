@@ -1,30 +1,30 @@
 ---
 article_id: 9ab874ca894491c8d411
-source_content_hash: 0581225b0521bed4fc0548a13ec8feff20d53b90dbcd023effd286a8f3ee32ca
-source_summary_hash: bf904b7b306ef177bdbdeb550a1d3b9a680e51d50172ec5dca573dbfb74230b7
-generated_at: '2026-11-13T10:56:16+00:00'
+source_content_hash: bbaf3daba59046d36d554538b9b2d1992bd2258229360e5b7e34792e3b07c6e8
+source_summary_hash: 0a611f93adfa10fe702d061a71d0912363a56083cf698bcb3058ecb9ea569311
+generated_at: '2026-12-18T02:48:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: PPO strikes a balance between ease of implementation, sample complexity,
-  and ease of tuning
+source_anchor: which perform comparably or better than state-of-the-art approaches
+  while being much simpler to implement and tune
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:13+00:00'
-  input_hash: e229d1be2629ef0d6562bf046dd7b47af1cddbd969161d0f7001541e6a4bcdef
+  checked_at: '2026-12-18T02:49:54+00:00'
+  input_hash: 10f91ca6249750fd411b832b2127bcb881e8cf489389df293f105617a7d394eb
 ---
 
 # Proximal Policy Optimization
 
-The article introduces PPO, which balances ease of implementation, sample efficiency, and tuning cost by controlling how much the policy changes between updates. Compared with an earlier version using an adaptive KL penalty, the new objective supports stochastic gradient descent and removes the penalty's adaptive tuning. OpenAI reported it leading on continuous control benchmarks and approaching the more complex ACER on Atari, released parallel implementations of PPO and TRPO, and later stated the GPU-based PPO2 was roughly three times faster on Atari.
+This post announces OpenAI's release of Proximal Policy Optimization (PPO), a family of policy gradient reinforcement learning algorithms. According to OpenAI, PPO is simpler to implement and tune than ACER and TRPO while performing comparably or better, and the post introduces a new variant that replaces the KL penalty with a clipped-ratio objective function. At the time of writing, PPO had become OpenAI's default RL algorithm, and the release includes MPI-based parallel implementations of PPO and TRPO, a GPU-based PPO2 (roughly 3x faster on Atari), and an ACER implementation.
 
 ## Practical use
 
-Useful for understanding why the size of policy updates affects training stability and for weighing complexity, sample efficiency, and speed when choosing reinforcement learning baselines.
+Helps readers understand PPO's design motivation, its trade-offs versus TRPO/ACER, and the functionality and appropriate use cases of the baselines codebase at the time (PPO, PPO2, ACER, TRPO), plus Roboschool pretrained policies.
 
 ## Evidence and limitations
 
-The performance and speed comparisons reflect tests and implementations at the time of publication. The provided text omits the objective function itself, so the algorithm cannot be reconstructed from it alone, and the historically default algorithm should not be assumed to be the current state of the art.
+The performance comparisons are OpenAI's own reported results, and the ~3x PPO2 speedup applies only to the Atari baseline implementations of that time. The claimed results for the new objective variant (best on continuous control, close to ACER on Atari) reflect testing at that time and do not represent the current state of the software.
 
 [Source](https://openai.com/index/openai-baselines-ppo)

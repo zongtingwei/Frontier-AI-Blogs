@@ -1,30 +1,30 @@
 ---
 article_id: 33b95c2112c46efd0955
-source_content_hash: 86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14
-source_summary_hash: 536d7438fbab2b21daf206138b20fdaffb980e51c321000c3351d17b68a30462
-generated_at: '2026-11-16T06:35:04+00:00'
+source_content_hash: 35cccc6f8f747d9fffe120c0b2c3fccd064cec9eaae22cb3b47b2b624ad058e4
+source_summary_hash: 0efc73770c429c67e66e0d9b7fe3c539e05f082594e7e65a3dc0bac3f03c18e8
+generated_at: '2026-12-18T02:48:21+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
+model: glm-5.3-flash
 source_anchor: give scientists and academic researchers a place to share what they’re
-  discovering
+  discovering with AI and how they’re doing the work
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:38:16+00:00'
-  input_hash: aa5fd0343df899b80397e785f5fd30ae91bf8a718a172fa459475610e7fcd2ad
+  checked_at: '2026-12-18T02:49:58+00:00'
+  input_hash: f040b0b9f6317220f85a229424d147c6b5eae0b5801eb241ee812d08e512296a
 ---
 
-# Introducing OpenAI’s new science blog
+# Our new blog for science
 
-OpenAI announced a science blog for sharing research findings, guidance on using models, and firsthand accounts from researchers, including work by OpenAI and its collaborators in the scientific community. The introduction highlights recent mathematical results, including proofs involving Navier–Stokes problems and results related to the quasi-Riemann hypothesis. Biology examples include using GPT‑Rosalind to analyze mouse brain cell data and using ChatGPT and Codex to identify candidate antibiotic molecules.
+OpenAI has launched a new science blog aimed at scientists and academic researchers, covering three areas: research and new discoveries; methods and practical guidance for using models in scientific computation, data analysis, literature exploration, and experiment planning; and usage experiences and discussion from researchers. Recent examples cited include a mathematical proof result, the GPT-Rosalind agent analyzing millions of mouse brain cell data in 32 minutes, and researchers using ChatGPT and Codex to screen potential antibiotic molecules later validated in the lab.
 
 ## Practical use
 
-The introduction outlines the blog’s focus on research findings, methodological guidance, and community perspectives. It also provides entry points to specific examples of AI applications in mathematics and biology cited by OpenAI.
+The post explains the blog's scope and sections and serves as an entry point for tracking AI applications in math and biology, with method content including how to verify model results and stated limitations.
 
 ## Evidence and limitations
 
-This is only an introductory page, containing brief descriptions of linked work as presented at the time, without research details. The mathematical and biological results are reported by OpenAI and require verification against the original papers.
+This is a blog announcement page that only outlines the sections and published example work; the specific methods and results of each case require reading the original articles. The mathematical proof, biological data analysis, and wet-lab validation are different types of evidence and should not be conflated.
 
 [Source](https://openai.com/index/our-new-blog-for-science)

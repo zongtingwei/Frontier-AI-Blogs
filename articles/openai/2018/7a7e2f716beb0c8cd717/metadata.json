@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "7fa9866e82924f47b7e30082b214457b603754f8af8cc20af5dec73d68c0e597",
   "word_count": 771,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll have a mentor who will provide at least an hour of mentorship via video call each week, answer your questions via chat/email, and work with you to design and execute a good project to stretch your skills."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars",
   "last_checked_at": "2026-12-18T02:27:09+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2018-03-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "62e95c39d51b3b40b62653453b2d03b6855b4ee9a4f2d8f792dcd91cc28eabfd"
 }

@@ -1,51 +1,19 @@
 {
-  "checked_at": "2026-12-18T02:08:51+00:00",
-  "scope": "blogs",
-  "total": 10393,
-  "reviewed": 10393,
+  "checked_at": "2026-12-18T02:57:07+00:00",
+  "scope": "all",
+  "total": 11215,
+  "reviewed": 11215,
   "pending": 0,
-  "changed": 169,
+  "changed": 47,
   "topics": {
-    "llm": 3017,
-    "productivity": 6420,
-    "life-sciences": 479
+    "llm": 3625,
+    "productivity": 6527,
+    "life-sciences": 543
   },
   "changes": [
     {
-      "article_id": "34e7d62615202d0de65f",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "65b96c238445cdedc96b",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "bbd492caba72ca544b8b",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a8e215d1c3fca63aee0f",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9bf93d58cc35db9987f8",
-      "title": "Asana cuts model costs 76x in browser tests with GPT‑6.1 Sol",
+      "article_id": "db9792e954d447010915",
+      "title": "Merge builds product and business tools with OpenAI technology",
       "before": [],
       "after": [
         "llm",
@@ -53,16 +21,8 @@
       ]
     },
     {
-      "article_id": "882596cbc7639eb42bf2",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f2ff7f76056120414cf0",
-      "title": "How invideo improves color grading 3x with GPT‑6 Astra",
+      "article_id": "968c32634dc2a1cb83f0",
+      "title": "Perplexity trusts GPT‑6 Astra with end-to-end systems",
       "before": [],
       "after": [
         "llm",
@@ -70,16 +30,32 @@
       ]
     },
     {
-      "article_id": "b6756c0a180ee554226c",
-      "title": "Benefit Street Partners answers questions faster with Codex",
+      "article_id": "d3b9ba6f7bd01af06315",
+      "title": "How Localiza reorganized work around generative AI",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "eb674100bb687fff7643",
-      "title": "Basis completes a tax workbook 2x faster with GPT‑6 Astra",
+      "article_id": "db7b9e6fe248e3146f87",
+      "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "709cc8e2bd467b791689",
+      "title": "Legora is building the agentic operating system for legal work",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "45d6a2b79938283a07ca",
+      "title": "LegalOn halves Codex costs while maintaining development speed",
       "before": [],
       "after": [
         "llm",
@@ -87,8 +63,16 @@
       ]
     },
     {
-      "article_id": "3fe372fb2e8166f0e814",
-      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "article_id": "03a24c4610632eb60df7",
+      "title": "Match Group",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ea9377b7c4790f055095",
+      "title": "LY Corporation",
       "before": [],
       "after": [
         "llm",
@@ -96,119 +80,8 @@
       ]
     },
     {
-      "article_id": "2faaffb2fdc9e3f2d067",
-      "title": "Booking.com and OpenAI personalize travel at scale",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "88747408a554c7382032",
-      "title": "Data-driven beauty: How The Estée Lauder Companies unlocks insights with ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8a2842940024a2f765fd",
-      "title": "CNA is transforming its newsroom with AI",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4aeb82da9975e2f5f564",
-      "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "fc87a45dcfbf03d41725",
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "86dbfdb5b436c283839e",
-      "title": "How Grupo Boticário uses AI to strengthen human connections",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "94ee28b93f9d2d830319",
-      "title": "How Block is building AI-powered security with OpenAI technology",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "c44dc9ed271ff418b14a",
-      "title": "How Check Point accelerates vulnerability research with Daybreak",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "5863ed7e543b2daf597c",
-      "title": "Grab builds smarter maps for Southeast Asia with vision fine-tuning",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e65ca58f6b4be3a5f87a",
-      "title": "Government of Iceland",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "66fa70df490f1e332648",
-      "title": "Invideo AI enables anyone with an idea to produce high-quality videos",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e50bb7710b05ddef1d92",
-      "title": "Genspark ships no-code personal agents with GPT‑4.1 and OpenAI Realtime API",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5e2f5d2558931ddae8f0",
-      "title": "Altera uses GPT‑4o to build a new area of human collaboration",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "719ea4e0bf68791853fb",
-      "title": "Healthify",
+      "article_id": "4db70ae46b6b2c8121bb",
+      "title": "Paradigm",
       "before": [],
       "after": [
         "llm",
@@ -216,8 +89,32 @@
       ]
     },
     {
-      "article_id": "02cd8fad30342ba9fd33",
-      "title": "Decagon and OpenAI deliver high-performance, fully automated customer support at scale",
+      "article_id": "6181ef1bea32b748607c",
+      "title": "Outtake’s agents resolve cybersecurity attacks in hours with OpenAI",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "381b65107dc1c38e9c8c",
+      "title": "Empowering teams to unlock insights faster at OpenAI",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "deac87915788eb74b00a",
+      "title": "Turning contracts into searchable data at OpenAI",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "05f50cbbba641aba7856",
+      "title": "Improving support with every interaction at OpenAI",
       "before": [],
       "after": [
         "llm",
@@ -225,283 +122,120 @@
       ]
     },
     {
-      "article_id": "1d2a72cb515abd324188",
-      "title": "Ironclad",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7b59156166923ff4f603",
-      "title": "Hebbia’s deep research automates 90% of finance and legal work, powered by OpenAI",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "761bac32927265d3e73c",
-      "title": "Basis scales accounting by turning OpenAI model progress into trusted agents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "599415e1afe1d856cea3",
-      "title": "Factory builds the Command Center for software development with OpenAI’s reasoning models",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ccb99743224b2c93582e",
-      "title": "JetBrains",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0a65f327454cc9964deb",
-      "title": "Holiday Extras",
+      "article_id": "1be4fdd8e6ca80f0ec01",
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "9ba5e3e1aaf30466f44c",
-      "title": "Canva enables creativity with AI",
+      "article_id": "1cfb6291fa158d05a5ba",
+      "title": "OpenAI acquires Orchestra Bio",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "73fc8904e3c813fd86e8",
-      "title": "How DoorDash is scaling AI to empower employees to build, learn, and innovate faster",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6400feb681472530a689",
-      "title": "What FDE means at OpenAI",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c4005453f6ec0617bba5",
-      "title": "Building OpenAI with OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "edcdc2401b35c3702c68",
-      "title": "Using AI to help physicians diagnose rare genetic diseases affecting children",
-      "before": [],
-      "after": [
-        "llm",
         "life-sciences"
       ]
     },
     {
-      "article_id": "0f0020abcf733229d29f",
-      "title": "Helping caregivers use AI in everyday life",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "47da73cdc4f72b4cf63e",
-      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "2b20a8623e337127048f",
-      "title": "How OpenAI is approaching 2024 worldwide elections",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a20bb63f4b1e2e3c6aaf",
-      "title": "OpenAI Data Partnerships",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "592f876b4312db926f15",
-      "title": "Report from the OpenAI hackathon",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6a5bc125dd8f73f3b3f2",
-      "title": "Frontier Model Forum updates",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "1a0ef88fc84c239abed2",
-      "title": "Partnership with Axel Springer to deepen beneficial use of AI in journalism",
+      "article_id": "7a7e2f716beb0c8cd717",
+      "title": "OpenAI Scholars",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "9508517bc8f220149e5f",
-      "title": "Introducing ChatGPT Enterprise",
+      "article_id": "0dc505378e653ae31d9a",
+      "title": "OpenAI Scholars 2020: Applications open",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "5eec2d002d2e97f5261d",
-      "title": "Infrastructure for deep learning",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "aa725438d590ef1e5657",
-      "title": "Attacking machine learning with adversarial examples",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "40010aa33c6bb36164e2",
-      "title": "Lessons learned on language model safety and misuse",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "3556c47e80db65b8a163",
-      "title": "How we built OWL, the new architecture behind our ChatGPT‑based browser, Atlas",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b0366f9850a9d166d4a5",
-      "title": "Helping older adults use AI in everyday life",
+      "article_id": "8ace9587a2b910d793ca",
+      "title": "Learning Day",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "bc37d5969edc18ccd84d",
-      "title": "CLIP: Connecting text and images",
+      "article_id": "aadf8a980a3d0a85e85a",
+      "title": "OpenAI Scholars 2019: Applications open",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e9714360702c5dfab29c",
+      "title": "OpenAI Scholars 2019: Meet our Scholars",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "42d947529fca2091a874",
+      "title": "OpenAI Scholars 2019: Final projects",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c4e1cd39ef0a891fa5c0",
+      "title": "OpenAI Scholars 2020: Final projects",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f14c51ae873c7721b098",
-      "title": "DALL·E: Creating images from text",
+      "article_id": "173334adab9e503ad3d9",
+      "title": "Partnership with American Journalism Project to support local news",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fc3184f921017df741cd",
+      "title": "Learning to communicate",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "55cf833bc7db90864269",
-      "title": "How AI training scales",
+      "article_id": "e603f49506154d376a1d",
+      "title": "MuseNet",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "745cade4a69feb19eaa9",
-      "title": "Glow: Better reversible generative models",
+      "article_id": "93d6498f623347f611c1",
+      "title": "Multimodal neurons in artificial neural networks",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "91c4184aef84fc42daf5",
-      "title": "Improving language understanding with unsupervised learning",
+      "article_id": "626ef56dc14965450cee",
+      "title": "OpenAI and journalism",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "89ed49981586ff9ca7d1",
-      "title": "Solving (some) formal math olympiad problems",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "1b5948ab02410cc11a7e",
-      "title": "Better language models and their implications",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a3433e936d2c04bfa772",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2081c76ea2b4319d2ba2",
-      "title": "Introducing gpt-oss-safeguard",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "891b7e0bbf66f86d27b7",
-      "title": "Build more responsive apps with the Decisions API",
+      "article_id": "3b6a4c260e20b9c08d5d",
+      "title": "OpenAI API",
       "before": [],
       "after": [
         "llm",
@@ -509,24 +243,16 @@
       ]
     },
     {
-      "article_id": "bd5105ccfa254f063bb1",
-      "title": "Introducing ChatGPT search",
+      "article_id": "c34fe6af98a13dbe296a",
+      "title": "Navigating the Challenges and Opportunities of Synthetic Voices",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "b3951aad48c9c2d6f497",
-      "title": "Introducing Prism",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4de1cea0a8965778fe62",
-      "title": "Introducing GPTs",
+      "article_id": "ddac8850e482fa2be8c1",
+      "title": "New AI classifier for indicating AI-written text",
       "before": [],
       "after": [
         "llm",
@@ -534,40 +260,24 @@
       ]
     },
     {
-      "article_id": "1dcea8b0f8acab144d94",
-      "title": "Introducing ChatGPT Images 2.5 Introducing C h a t G P T I m a g e s 2 . 5 C h a t G P T I m a g e s 2 . 5",
+      "article_id": "aa0466963d7a78244dec",
+      "title": "New and improved embedding model",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e348e92308b875980759",
-      "title": "GPT‑4 API general availability and deprecation of older models in the Completions API",
+      "article_id": "1811bb452cd9bda48846",
+      "title": "March 20 ChatGPT outage: Here’s what happened",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "4b127611578b917a8f88",
-      "title": "Custom instructions for ChatGPT",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9bc8e7751f802c1e63da",
-      "title": "DALL·E 3 is now available in ChatGPT Plus and Enterprise",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6b76b870b4ae29afc95d",
-      "title": "Function calling and other API updates",
+      "article_id": "e17d0bf107811c3dfa1a",
+      "title": "New models and developer products announced at DevDay",
       "before": [],
       "after": [
         "llm",
@@ -575,8 +285,72 @@
       ]
     },
     {
-      "article_id": "578d1a3a6d2749905304",
-      "title": "DALL·E 2: Extending creativity",
+      "article_id": "784c8fdf9a876705ba7e",
+      "title": "Language models can explain neurons in language models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e5838d162a66e8a61243",
+      "title": "Learning to summarize with human feedback",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "650ead310c3dba6f4ea3",
+      "title": "Learning complex goals with iterated amplification",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3039e4df07aab690a6de",
+      "title": "Jukebox",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d7f602cae828f90de21d",
+      "title": "Our approach to alignment research",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "770b565132155c1db526",
+      "title": "Our approach to AI safety",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "41c470b2e56586016990",
+      "title": "OpenAI technical goals",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5d09182746369af4085f",
+      "title": "OpenAI Cybersecurity Grant Program",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3fcefd9c665fb2c24849",
+      "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
       "before": [],
       "after": [
         "llm",
@@ -584,8 +358,8 @@
       ]
     },
     {
-      "article_id": "b148f67806152803c5ee",
-      "title": "GPT‑3 powers the next generation of apps",
+      "article_id": "855092fba1df7e8a668b",
+      "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
       "before": [],
       "after": [
         "llm",
@@ -593,16 +367,8 @@
       ]
     },
     {
-      "article_id": "929080260e16739fdbc8",
-      "title": "DALL·E API now available in public beta",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "ee502169554502dd95e8",
-      "title": "Introducing text and code embeddings",
+      "article_id": "9281d6906e8350b6fb5c",
+      "title": "Legora reviewed 41 documents in minutes with GPT‑6 Astra",
       "before": [],
       "after": [
         "llm",
@@ -610,16 +376,16 @@
       ]
     },
     {
-      "article_id": "16a1a1dc486e496d7896",
-      "title": "DALL·E now available in beta",
+      "article_id": "45e40aaafa12cf5799a6",
+      "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e6c9dffd1960774fbf2b",
-      "title": "Customizing GPT‑3 for your application",
+      "article_id": "33b95c2112c46efd0955",
+      "title": "Our new blog for science",
       "before": [],
       "after": [
         "llm",
@@ -627,789 +393,8 @@
       ]
     },
     {
-      "article_id": "8499c87f8ca9c300d646",
-      "title": "GPT‑3.5 Turbo fine-tuning and API updates",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "87477ad8b4769c320a36",
-      "title": "Aligning language models to follow instructions",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "212f765399d5460a6b7c",
-      "title": "A research agenda for assessing the economic impacts of code generation models",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "cf1134280999fed071d2",
-      "title": "DALL·E 2 pre-training mitigations",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2c38d2f354face65464f",
-      "title": "Hierarchical text-conditional image generation with CLIP latents",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "d46ff01d5c8d30a8b59a",
-      "title": "Image GPT",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "31f4e39670c854122a79",
-      "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b6a5fdb87e9fa85c46b6",
-      "title": "Improving mathematical reasoning with process supervision",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "49090b5da7f8294943b4",
-      "title": "Improving language model behavior by training on a curated dataset",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6c478793ad50e2d4bb92",
-      "title": "AI-written critiques help humans notice flaws",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a193572aa133c67f2d29",
-      "title": "Implicit generation and generalization methods for energy-based models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7f5353232f4b451a60dd",
-      "title": "Discovering types for entity disambiguation",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "65ffab8a128a67b3a12f",
-      "title": "Building an early warning system for LLM-aided biological threat creation",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "3e1e4e4eb6ba1816237b",
-      "title": "AI and efficiency",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "aec2fcecd95ebb499e08",
-      "title": "GPT‑2: 6-month follow-up",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b9028523d1d692380ffb",
-      "title": "AI safety via debate",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "19b78ea11083222742b3",
-      "title": "Deep double descent",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "dd954fe97ea9426708a1",
-      "title": "Fine-tuning GPT‑2 from human preferences",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "92d63a1380819ff6cd17",
-      "title": "Generative models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b4a245738a8f15bbdeba",
-      "title": "GPT‑5.3 Instant System Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "31066a8ed5c3a077637d",
-      "title": "GPT‑2: 1.5B release",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f0d270fbca2eedeae418",
-      "title": "Block-sparse GPU kernels",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6689a9c7c9b2381dc3c4",
-      "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b34c98233be7b51ec97b",
-      "title": "How should AI systems behave, and who should decide?",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f5110c1c36aeeeeb6564",
-      "title": "Best practices for deploying language models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a1c8df89a3c96801fc06",
-      "title": "Frontier risk and preparedness",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "02e9abf47eaf3fa01f98",
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "27cd99b1dbe344203177",
-      "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7f82d995c515e5ba429e",
-      "title": "How Fyxer built an AI executive assistant people trust",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "981785a01550309d0739",
-      "title": "DevRev delivers autonomous self-service with GPT‑6.1 Sol",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8fe4474fdbb9c4c46a22",
-      "title": "Higgsfield AI ships new video features in a day with GPT‑6 Astra",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8d45898e533e591d4241",
-      "title": "Higgsfield takes AI video from 1 minute to over 10",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "52b80abd4e046c041ffb",
-      "title": "Harvey turns legal context into stronger drafts with GPT‑6 Astra",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3202e55a3db84158e3fa",
-      "title": "Blue J’s approach for scaling fast in complex, regulated domains",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0b3bb9ee029b76221ad8",
-      "title": "Learn ChatGPT workflows for sales teams",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f27e81386276dea887e6",
-      "title": "ChatGPT for operations teams",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "62379661ee74ac358b96",
-      "title": "ChatGPT for research",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "978a353b1d065a4cdc31",
-      "title": "Personalizing ChatGPT",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "734a5335f405a5cb053d",
-      "title": "ChatGPT for managers",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0f5953f545f0f0bc4d0a",
-      "title": "ChatGPT for marketing teams",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "66439e0ac0aedcb0a787",
-      "title": "Healthcare",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "4f322e0f26962a2f6360",
-      "title": "Financial services",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6628cd67b75bc6b70ebd",
-      "title": "Analyzing data with ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2ffc54a54257793e4aba",
-      "title": "Applications of AI at OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3fd5f55a253df7049bda",
-      "title": "Brainstorming with ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f6f80e4d7509555eb8b6",
-      "title": "ChatGPT for customer success teams",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2362245b3edefabecbef",
-      "title": "Writing with ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "aa67bf587bd0c123b390",
-      "title": "Getting started with ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f56c542f57bec4122afe",
-      "title": "Using skills",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a99dfdd20d85acbbb850",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3d4aeac88b69acfaa9cd",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b82b64ef90f76e66fb00",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3047d7657748ea760feb",
-      "title": "Introducing ChatGPT for Sales",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "53d809d7420a3923e8ba",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8145fefb47ff1ca9fa55",
-      "title": "Hebbia sees improvements in financial research with GPT‑6 Astra",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a3c9028eefd69cfd15ff",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7e14b56be67443085907",
-      "title": "How Intentful uses dots to make more time for growth",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "89a905d5eae9fa3ef5a8",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a435f3dde9cf1dba2e55",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "29451cfad35c65c6713a",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "cb268dfcb2ffdabc133d",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4cb875fa8c036c79f5f0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3e66faa090f5761e701a",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d5586bff1aad9fb6a4c5",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "07658956d3a447949aaa",
-      "title": "Is insurance the answer?",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "62bc23751206d6b7feab",
-      "title": "Sign in to plugins with your Claude account",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a7700370014aade4c01c",
-      "title": "How the Claude Code team uses Artifacts",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "592d887a7025613daac6",
-      "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a9e79e8ade0e86345d99",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4e266bd1c52bc5147027",
-      "title": "OpenAI Public Benefit Impact Report 2026",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "87588e29dd0215bb9508",
-      "title": "Global post-election report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6c87652bd65e85b112e6",
-      "title": "Enterprise Signals",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "34736dd4fa459ccd4ef4",
-      "title": "Claude Data certified queries and live sharing now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ca6e11cf433615c07d10",
-      "title": "Claude Motion is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ac1855c3cea396860a1f",
-      "title": "Claude Sheets is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4e13588ce150b46c1989",
-      "title": "Claude Whiteboards is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c68acb6ca4804df2925c",
-      "title": "Connect multiple Google accounts",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8e839587748c356de25e",
-      "title": "Dictate with quick write",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c869d974daff0290c539",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "42a1e70dc061947b5abd",
-      "title": "MCP Tasks is now available in beta on Claude Managed Agents",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7473cbb83c89fd0a0db9",
-      "title": "Smart Reports MCP is now available in beta",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "26cd359095c1f06a6421",
-      "title": "Canto rebuilds its operating model around agents with Claude",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ca8703ee9e4b75d806e0",
-      "title": "How T-Mobile engineers use Claude to work across the systems behind every tap",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "aefa22c04ca5a8c02389",
-      "title": "TAMKO puts AI to work on its biggest manufacturing problems with Claude",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2a02f058de2508065992",
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c8d2eaccbab4873387da",
-      "title": "How to evaluate new models: four best practices from six teams",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9cf48390637806f7ae5f",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2fc4686162fc2a23d10d",
-      "title": "Talk instead of type with Claude in more apps and languages",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a68c2200641f13586619",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9c77a1b5e0b6291529fc",
-      "title": "What artists taught us about creative tools in 2026",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4b512fbdde871c84489d",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b90fe6f41d966ff8fd57",
-      "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a11748c236b16dcaa02f",
-      "title": "Filter data to a single value in one click in Google Sheets",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0125fe2f8ae3d9dc9282",
-      "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ce406f4732fe08a3992c",
-      "title": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3e254c83791a76899fcd",
-      "title": "GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+      "article_id": "42f70febe1cfe6f7f45f",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "before": [],
       "after": [
         "llm"

@@ -1,22 +1,28 @@
 ---
 article_id: 859febdd36b4ab8dbe08
-source_content_hash: 07afbf1c55a32e30b47d9e98b30c89c131e9dc0f7fb1da869bce892a26a7e419
-generated_at: '2026-11-13T07:54:29+00:00'
+source_content_hash: 73d8b4201c9a87edebcff144dea1905e99ca7fa649b582ea3282d3fe60cea383
+generated_at: '2026-12-18T02:47:45+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2e8e01345af147
-source_anchor: we enhance our critics so they can access the observations and actions
-  of all the agents
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 73d8b4201c9a87edebcf
+source_anchor: centralized learning and decentralized execution in multiagent environments,
+  allowing agents to learn to collaborate and compete
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:45+00:00'
+  source_content_hash: 73d8b4201c9a87edebcff144dea1905e99ca7fa649b582ea3282d3fe60cea383
+  reading_scope: full_text
 ---
 
-# 学习合作、竞争与沟通
+# MADDPG多智能体强化学习算法：合作、竞争与通信
 
-文章介绍多智能体算法 MADDPG，通过集中训练、分散执行，使智能体学习合作与竞争。训练时，每个智能体的独立 critic 可以访问所有智能体的观察和动作；测试时无需中央 critic，而是依据自身观察及对其他智能体行为的预测行动。官方报告，该方法在所测试任务中均优于 DDPG，并展示了协作追逐、信息传递和避免碰撞的行为。
+博客介绍OpenAI提出的多智能体强化学习算法MADDPG，采用集中式学习与去中心化执行的actor-critic结构：训练时critic可访问所有智能体的观测和动作，测试时各智能体仅凭自身观测及对他人行为的预测行动。该方法在合作、对抗和通信等多种任务上表现优于DDPG，例如四个红方智能体学会协作追逐两个绿方智能体，绿方则学会分散躲避。
 
-**阅读价值：**帮助理解多智能体训练中其他策略不断变化带来的困难，以及集中式 critic 如何为协作和通信提供更有效的学习信号。
+**阅读价值：**可了解多智能体环境中传统去中心化RL（如DDPG、深度Q学习）难以学习的原因，以及集中式critic如何将不可预测环境转为可预测环境；还展示了通信中listener因speaker信息不一致而屏蔽消息的失败案例及其解决思路，适合研究多智能体协作与竞争策略设计时参考。
 
-**证据与限制：**证据限于文中模拟任务，未给出完整数值或统计细节；不能据此推断任意规模、任意真实环境中的多智能体系统都能稳定学习。
+**证据与限制：**文中结果来自OpenAI在自设模拟任务上的初步研究，未涉及真实环境验证；博客称该方向仍需大量研究才能熟练掌握，对奖励结构冲突等对抗场景的支持基于算法设计描述而非全面评测。
 
 [原文](https://openai.com/index/learning-to-cooperate-compete-and-communicate)

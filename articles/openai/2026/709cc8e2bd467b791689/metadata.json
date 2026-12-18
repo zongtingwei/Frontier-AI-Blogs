@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "60aec0f2fd82a4e38a7173da0514b4447ad3db6e41d4b839d0a8ecb8bdafddd3",
   "word_count": 1351,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Legora’s Tabular Review workflow can analyse thousands of contracts across multiple questions in minutes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/legora",
   "last_checked_at": "2026-12-18T02:26:33+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "044052efe426b127726804e74dae5361d1bc7fa85ed7cb677dbe3f924859d403"
 }

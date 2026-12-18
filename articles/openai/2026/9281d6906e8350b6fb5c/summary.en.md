@@ -1,29 +1,30 @@
 ---
 article_id: 9281d6906e8350b6fb5c
-source_content_hash: 2325f5d5a78f50725e6348939d717eece4a77a70ad489bbb4c40652096d57ff4
-source_summary_hash: f497b1d9a94a8c9a5cc1fb9dd234259507edebd0bf2682986d8c18469659b690
-generated_at: '2026-11-13T10:46:18+00:00'
+source_content_hash: 112316db1bbf3b18d9fd1500c699a230dfd4e7709c7cdf63201b94132c6101dd
+source_summary_hash: 15e2aed90d7353c0e4ab42e0771a1715943080e5847b1fa07ca81aecb757c14b
+generated_at: '2026-12-18T02:48:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Across all tasks in the BAR, the improvement averaged about 3%.
+source_anchor: Legora reports that GPT‑6 Astra improved performance by nearly 40%
+  over the previous model
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: d55761fabe35edd907bca6e646506b859ceb8719117910b1d31da80d07111e1a
+  checked_at: '2026-12-18T02:49:58+00:00'
+  input_hash: 675b02ca21d4341641b96886da4fd6ff1f172ba8620e580b4ebe923679b7c144
 ---
 
 # Legora reviewed 41 documents in minutes with GPT-6 Astra
 
-Legora used GPT-6 Astra to run a single agent review reconciling 41 documents' financial statements, comparing supporting line items and leaving an audit trail. The company reports nearly 40% improvement over a baseline with the previous model on this workflow, finding all four seeded errors including a £500,000 discrepancy in a revenue note; average improvement across all BAR tasks was about 3%, and final judgments remain with legal professionals.
+Legora uses GPT-6 Astra for financial statement tie-out, with its Agent reviewing 41 documents in a single run, checking balances line by line and logging every check—work that previously took an evening or several days. Legora reports GPT-6 Astra improved performance by nearly 40% over the previous model on this financial statement workflow (measured by its BAR benchmark) and found all 4 planted errors in the tie-out, including a £500,000 discrepancy hidden in a revenue note. The Agent handles exhaustive comparison, while final judgment remains with legal professionals.
 
 ## Practical use
 
-Shows how multi-document review can produce item-level records for expert re-checking, a useful design for preliminary checks in financial, audit, or compliance workflows.
+Shows how a legal tech company applies large models to tedious tie-out workflows: benchmark methodology (BAR), single-run multi-document processing, and a product design that keeps final judgment with humans.
 
 ## Evidence and limitations
 
-Results come from Legora's own benchmark and case reporting. Detecting four seeded errors does not mean all errors would be caught in real business use, and the nearly 40% gain on one task does not represent overall task performance.
+Data is self-reported by Legora: the 40% gain applies only to this financial statement workflow (BAR average across all tasks is about 3%); the 4 planted errors and 41 documents are a Legora-designed test scenario, not independently verified; results still require professional review.
 
 [Source](https://openai.com/index/legora-financial-statement-review-with-astra)

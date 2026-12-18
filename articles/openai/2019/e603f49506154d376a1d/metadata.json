@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "e276aacf382dab35c887750fae325fa0203d2f94dbbdd02fbf36b3789fe68bd3",
   "word_count": 1384,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MuseNet uses the same general-purpose unsupervised technology as GPT‑2, a large-scale transformer model trained to predict the next token in a sequence, whether audio or text."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/musenet",
   "last_checked_at": "2026-12-18T02:26:59+00:00",
   "last_error": null,
@@ -60,5 +64,6 @@
   ],
   "page_published_at": "2019-04-25",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6e49b89a1706471545c9033c824be7654b2b777420ab92ed5805b60bc30f1c52"
 }

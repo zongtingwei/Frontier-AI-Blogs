@@ -30,9 +30,13 @@
   "language": "en-US",
   "content_hash": "5e40bddd83613c499ac79ae5ed645a4ceccd7da4cd73dcd6098c7c3b3f7f933b",
   "word_count": 1737,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our approach yields agents that invent a (simple!) language which is grounded and compositional."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-communicate",
   "last_checked_at": "2026-12-18T02:27:16+00:00",
   "last_error": null,
@@ -79,5 +83,6 @@
   ],
   "page_published_at": "2017-03-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "99960e8b29fd60ccc8ff692fae6e61175a8f91c8a8ea9cc31c9d1e0dd633a2be"
 }

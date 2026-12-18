@@ -1,29 +1,30 @@
 ---
 article_id: 7a7e2f716beb0c8cd717
-source_content_hash: 70f9ea0bb6686db15cb0a74d35e2e19138ed8026c83507789ac23080b1532a43
-source_summary_hash: fc53b3807267d1809c1d39e32e1e04223984c684027af7db47c6b84000aae347
-generated_at: '2026-11-13T10:47:45+00:00'
+source_content_hash: 7fa9866e82924f47b7e30082b214457b603754f8af8cc20af5dec73d68c0e597
+source_summary_hash: 07455d6711c2e24dd79770e33c511812327872117ed44f0d5904d4b71527343c
+generated_at: '2026-12-18T02:48:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: You should complete and open source a project by the end of the program.
+source_anchor: We’re providing 6–10 stipends and mentorship to individuals from underrepresented
+  groups to study deep learning full-time for 3 months and open-source a project.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:51+00:00'
-  input_hash: eef45f4e371f06b2d062208c20f151c939f7db039bd3bc275118c1b7253c7ff4
+  checked_at: '2026-12-18T02:49:46+00:00'
+  input_hash: 2a5e1145530475223614ffc5061e0766f783507b79f4df8cc056bf17da1fa55f
 ---
 
 # OpenAI Scholars
 
-The article describes the summer 2018 OpenAI Scholars program, offering 6 to 10 spots for individuals from underrepresented groups to study deep learning full-time for three months and produce open-source projects. Funding included a monthly stipend of $7,500, $25,000 in AWS credits per person, and at least one hour of weekly remote mentorship; participants were expected to blog weekly about their progress. Requirements included US work authorization, residence in a US timezone, Python skills, and relevant math foundations, and the page notes applications were closed.
+OpenAI offered 6–10 stipends for applicants from groups underrepresented in science and engineering to study deep learning full-time for three months (June 4 – August 31, 2018) and open-source a project. The program was remote, required US work authorization and a US time zone, and included a $7.5k monthly stipend, $25,000 in AWS credits, and at least one hour of weekly video mentorship. Participants had to study full-time, blog weekly, and complete an open-sourced project before the program ended; applications closed March 31, 2018, with results by April 16.
 
 ## Practical use
 
-A concrete reference for low-barrier research talent development, showing how financial support, remote mentorship, public learning records, and project delivery can be combined.
+Useful for understanding this historical scholarship program's eligibility (calculus, linear algebra, and Python familiarity), selection criteria (personal impact, self-direction and communication, technical ability), and the specific funding package.
 
 ## Evidence and limitations
 
-This is a historical program description and cannot be used to apply now; it reports no completion outcomes or long-term career impact and does not demonstrate the design actually improved field diversity.
+This is historical information for the 2018 summer cohort; applications are now closed, and the dates, stipend amounts, and application process described reflect only that period's arrangements.
 
 [Source](https://openai.com/index/openai-scholars)

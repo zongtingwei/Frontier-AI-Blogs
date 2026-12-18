@@ -1,30 +1,30 @@
 ---
 article_id: 88a14177a3cd22d160db
-source_content_hash: 2f6e79f8f039ff2d65eb48d25fb9a1607684e5321f7acb675a42a5c995078e3c
-source_summary_hash: ab9479edaf2f21a2b45c1d1880c38e78de69d0d9f8d34177e504e588fb1cc313
-generated_at: '2026-11-13T10:46:56+00:00'
+source_content_hash: c0b53e3f28ad72d7f4787526e51c4da8ea4bddb2fc6e52c62f3beb6e92440305
+source_summary_hash: d40809704d34a1b45ca204ac7a9c563e6bf1d617ef0e471f23490d7655864027
+generated_at: '2026-12-18T02:48:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Only a minority of board members are allowed to hold financial stakes
-  in the partnership at one time.
+source_anchor: Our solution is to create OpenAI LP as a hybrid of a for-profit and
+  nonprofit
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:55+00:00'
-  input_hash: 2e66a024cb845c3bfe0b19ff7c00ec28b03009240c6474df621287bfb865ec33
+  checked_at: '2026-12-18T02:49:45+00:00'
+  input_hash: 8a79577d1ee3065635f1ef6f238fa0a6109695282563e09437d4382e6b4428c0
 ---
 
-# OpenAI LP
+# OpenAI LP: Official Introduction to the 'Capped-Profit' Hybrid Structure
 
-The article describes OpenAI LP, a then-new 'capped-profit' entity created to fund compute and talent while the original nonprofit retains control. Returns for investors and employees are capped, with excess returns going to the nonprofit; the cap for first-round investors was 100 times their investment. The governance arrangement emphasizes mission over financial interest, limits the share of board members holding economic stakes, and requires that decisions involving potential conflicts be voted on only by directors without such stakes.
+The blog introduces OpenAI LP, a 'capped-profit' entity formed as a hybrid of for-profit and nonprofit structures to raise capital while serving the mission. Returns to investors and employees are capped, with first-round investors limited to 100x their investment and any excess going to OpenAI Nonprofit. The company is controlled by the OpenAI Nonprofit board, whose primary fiduciary duty is advancing the OpenAI Charter, and its roughly 100 employees work across capability, safety, and policy.
 
 ## Practical use
 
-Historical material for understanding how a mission-driven AI organization structured financing incentives, allocation of excess returns, and director conflict-of-interest constraints.
+Serves as primary-source material for understanding why OpenAI adopted the capped-profit structure at the time, its governance arrangements (board conflict-of-interest voting limits, mission-first clauses), and the design of investment return caps.
 
 ## Evidence and limitations
 
-These are 2019 organizational arrangements and official explanations, and the article explicitly states implementation may change; they cannot be used to assert the current governance structure or that revenue sharing and safety goals have been achieved.
+This is an official introduction page reflecting the structure and commitments as announced at publication; statements about AGI impact are official vision, not verified results, and later organizational changes are outside the article's scope.
 
 [Source](https://openai.com/index/openai-lp)

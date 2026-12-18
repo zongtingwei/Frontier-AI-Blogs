@@ -1,22 +1,28 @@
 ---
 article_id: 770b565132155c1db526
-source_content_hash: fc0cd2ab176bb81857971668d58b29218514f783036bc9e6d829ee1dc4b16c87
-generated_at: '2026-11-13T07:45:38+00:00'
+source_content_hash: ac4277b9fee78d129ab00fae677456027143334e9b01bfc22bea1d5bce1fcb99
+generated_at: '2026-12-18T02:47:04+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: faec2119e898da
-source_anchor: We cautiously and gradually release new AI systems—with substantial
-  safeguards in place—to a steadily broadening group
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ac4277b9fee78d129ab0
+source_anchor: GPT‑4 is 82% less likely to respond to requests for disallowed content
+  compared to GPT‑3.5
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:03+00:00'
+  source_content_hash: ac4277b9fee78d129ab00fae677456027143334e9b01bfc22bea1d5bce1fcb99
+  reading_scope: full_text
 ---
 
-# OpenAI 的 AI 安全方法
+# OpenAI 介绍其 AI 安全方法：测试、迭代部署与儿童保护
 
-文章阐述 OpenAI 当时将部署前测试、外部专家反馈、人类反馈强化学习与上线监测结合的安全路线，并主张通过渐进部署了解真实使用中的风险。内容涵盖儿童保护、个人信息处理、事实准确性及开发者场景下的安全措施，官方称 GPT‑4 训练完成后又进行了超过六个月的安全改进。文章同时承认实验室测试无法预见所有滥用方式，需要持续研究和全球治理。
+博客介绍 OpenAI 的安全做法：发布前进行严格测试、请外部专家反馈、用 RLHF 改进模型行为，GPT-4 训练完成后花了超过 6 个月做安全与对齐工作。其采取渐进式部署，通过自身服务和 API 提供模型，从真实使用中学习并完善滥用监测与政策。博客还说明儿童保护（用户须满 18 岁或 13 岁以上经家长同意，用 Thorn 的 Safer 检测上报儿童性虐待材料）、隐私保护措施，以及 GPT-4 相比 GPT-3.5 对不允许内容请求的响应减少 82%、产生事实性内容的可能性提高 40%。
 
-**阅读价值：**可用于梳理模型开发、产品部署和政策治理之间的安全职责，以及理解渐进部署的官方理由。
+**阅读价值：**帮助读者了解 OpenAI 当时的安全测试流程、迭代部署逻辑、年龄与内容政策、隐私处理方式，以及 GPT-4 在安全性和事实准确性上的量化改进幅度。
 
-**证据与限制：**属于官方政策与实践说明，未提供完整独立审计证据；历史使用规则和数据处理表述不能直接视为现行政策，模型仍可能产生错误。
+**证据与限制：**这是 OpenAI 的自述政策与官方报告，其效率与安全数据（如 82%、40% 的对比）为企业自报结果；内容反映发布时的情况，不代表当前产品状态。
 
 [原文](https://openai.com/index/our-approach-to-ai-safety)

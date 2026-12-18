@@ -458,11 +458,17 @@
     "page_published_at": "2026-11-05",
     "content_hash": "20b37986ef214ffbd7ddb1e19f0be91e76c60496d09aa0aa24c8270b7719461e",
     "word_count": 1009,
-    "tags": [],
+    "tags": [
+      "llm",
+      "productivity"
+    ],
     "extractor_version": 2,
     "content_quality": "extracted",
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tag_evidence": {
+      "llm": "It’s really fast, and it was much better at code reviews",
+      "productivity": "Ding used Codex to review a proposed implementation of the new provisioning tab in Merge for Workforce"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/merge-builds-with-openai",
     "last_checked_at": "2026-12-18T02:26:32+00:00",
     "etag": null,
@@ -475,7 +481,8 @@
         "url": "https://github.com/openai",
         "label": "(opens in a new window)"
       }
-    ]
+    ],
+    "classification_input_hash": "4f31dbf573e02107edd9e156678fdb4900be4c79d291a08943b8f8f74ed40ead"
   },
   "9732b2763df5a67ab945": {
     "id": "9732b2763df5a67ab945",
@@ -2683,11 +2690,17 @@
     "page_published_at": "2026-09-14",
     "content_hash": "e4523ccbde75ef8a45115f08713c3a62fceabca50dba351c041890e96cdeef08",
     "word_count": 259,
-    "tags": [],
+    "tags": [
+      "llm",
+      "productivity"
+    ],
     "extractor_version": 2,
     "content_quality": "extracted",
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tag_evidence": {
+      "llm": "We’re actually able to trust it with full end-to-end systems and check in on it much less frequently than previous generations of models.",
+      "productivity": "he asks GPT‑6 Astra to build a small testing program around an application"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
     "last_checked_at": "2026-12-18T02:26:37+00:00",
     "etag": null,
@@ -2700,7 +2713,8 @@
         "url": "https://github.com/openai",
         "label": "(opens in a new window)"
       }
-    ]
+    ],
+    "classification_input_hash": "c50ef70347040c97c3193f6333342e34cefd378b80fd9acc325509c0449bcca4"
   },
   "d22acfa5d0cc1d093c4a": {
     "id": "d22acfa5d0cc1d093c4a",
@@ -3386,9 +3400,13 @@
     "language": "en-US",
     "content_hash": "470e78e9c9aff79bbd5fda686c3884dc1aba7bfdaad891c4ef86fc58da46caff",
     "word_count": 1369,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "analysts, managers, PMOs, lawyers, and other business specialists began building their own prototypes and automations"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/localiza-generative-ai",
     "last_checked_at": "2026-12-18T02:26:35+00:00",
     "last_error": null,
@@ -3407,7 +3425,8 @@
     ],
     "page_published_at": "2026-10-16",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "8f6e081430608f08e067d9dbfb7f32c92005fe051647d00220cbf1361d466c9d"
   },
   "37bd9866fae91761c2f5": {
     "id": "37bd9866fae91761c2f5",
@@ -5187,9 +5206,13 @@
     "language": "en-US",
     "content_hash": "8b697df8fe49cee55a8de3c8acb5eaaa4d62fc75995bc7219c0311cc22048e72",
     "word_count": 809,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "The talent acquisition team used ChatGPT Work to build a talent market intelligence tool that takes a job description, researches comparable roles"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/oracle",
     "last_checked_at": "2026-12-18T02:26:35+00:00",
     "last_error": null,
@@ -5208,7 +5231,8 @@
     ],
     "page_published_at": "2026-10-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2cf14fb6d5293cb18440fc1ea75f249b0a07ce998dac4ecad4ec4157e9802ce2"
   },
   "a7ffce3117a3e7901110": {
     "id": "a7ffce3117a3e7901110",
@@ -6217,9 +6241,13 @@
     "language": "en-US",
     "content_hash": "60aec0f2fd82a4e38a7173da0514b4447ad3db6e41d4b839d0a8ecb8bdafddd3",
     "word_count": 1351,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Legora’s Tabular Review workflow can analyse thousands of contracts across multiple questions in minutes"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/legora",
     "last_checked_at": "2026-12-18T02:26:33+00:00",
     "last_error": null,
@@ -6238,7 +6266,8 @@
     ],
     "page_published_at": "2026-10-28",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "044052efe426b127726804e74dae5361d1bc7fa85ed7cb677dbe3f924859d403"
   },
   "94ee28b93f9d2d830319": {
     "id": "94ee28b93f9d2d830319",
@@ -6536,9 +6565,15 @@
     "language": "en-US",
     "content_hash": "360ce58651b61d5c6bde98f16bceae9dce23805a3cb4d8bfd1c1150d2ead12a8",
     "word_count": 1226,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "GPT‑6 Luna, the lightest model, handles code implementation with clear requirements; GPT‑6.1 Sol supports standard design",
+      "productivity": "The company integrated Codex into its development process and expanded adoption across the organization"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/legalon-halves-codex-costs",
     "last_checked_at": "2026-12-18T02:26:36+00:00",
     "last_error": null,
@@ -6557,7 +6592,8 @@
     ],
     "page_published_at": "2026-10-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2ffa9180fce59bd41c9f1ea486b06cbe80bd993c5c355b214469b0c79eb30176"
   },
   "946bf5413869bf933b6b": {
     "id": "946bf5413869bf933b6b",
@@ -7518,9 +7554,13 @@
     "language": "en-US",
     "content_hash": "109ca6a0ee35f9772ff6b6a5df2e5e33706a3e822f5e8760c8e63876173b2812",
     "word_count": 911,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Engineers have used ChatGPT Enterprise to fix bugs, write documentation, architect new APIs, and more."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/match-group",
     "last_checked_at": "2026-12-18T02:26:43+00:00",
     "last_error": null,
@@ -7539,7 +7579,8 @@
     ],
     "page_published_at": null,
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "45dcc904f4230de7e169becf9ef8fbd3cbc333d9877c6f7db3bde99a63ed2308"
   },
   "b05a89059af7b43ced55": {
     "id": "b05a89059af7b43ced55",
@@ -7789,9 +7830,15 @@
     "language": "en-US",
     "content_hash": "9e6e7b58642db9cfe16f12697bba8ecb86efc88cfbab7fe76fd0d266b57fa974",
     "word_count": 925,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "LY Corporation selected its model after evaluating the GPT‑4 series’ high-level accuracy in both summarization and text generation",
+      "productivity": "LY Corporation estimates a reduction of 700,000–800,000 annual working hours, enabling teams to focus on higher-value tasks."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/ly-corporation",
     "last_checked_at": "2026-12-18T02:26:40+00:00",
     "last_error": null,
@@ -7810,7 +7857,8 @@
     ],
     "page_published_at": null,
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "66d91e7035c807dbea2674ba03d4307a0bb1f0fc21a1fa60b8b263682272ecaa"
   },
   "3971cab2d7d4566fcc70": {
     "id": "3971cab2d7d4566fcc70",
@@ -8782,9 +8830,15 @@
     "language": "en-US",
     "content_hash": "e0e4bf4acec3c7d0f33db5dc699bfcd71e73c599eada801f74001a1210e4d7dd",
     "word_count": 942,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "GPT‑4 was at least 10% more accurate than state-of-the-art ML models on a blended precision/recall metric.",
+      "life-sciences": "technology that brings clinical trials to more people,  such as cancer patients, while reducing the paperwork burden for doctors and nurses"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/paradigm",
     "last_checked_at": "2026-12-18T02:26:42+00:00",
     "last_error": null,
@@ -8803,7 +8857,8 @@
     ],
     "page_published_at": null,
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "8eb1537549b853125c17597695be89d1d03c25dc1b1b5406e8841a2ae5bda2ff"
   },
   "965bed2ad7ccccf87cd9": {
     "id": "965bed2ad7ccccf87cd9",
@@ -10042,9 +10097,13 @@
     "language": "en-US",
     "content_hash": "c03a81dd5178eee521c9a2c67a245e75801ef8acf0eb6d04a7c64a34485e42e3",
     "word_count": 848,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "“We’ve built an in-house system to evaluate new models against cybersecurity-specific KPIs,”"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/outtake",
     "last_checked_at": "2026-12-18T02:26:40+00:00",
     "last_error": null,
@@ -10063,7 +10122,8 @@
     ],
     "page_published_at": "2025-07-24",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ec341a4b7aaa7ea6967a32839e2ab3c8a373d7ea11830128d3399cee03f5da41"
   },
   "7b59156166923ff4f603": {
     "id": "7b59156166923ff4f603",
@@ -12356,9 +12416,13 @@
     "language": "en-US",
     "content_hash": "a03e3326434339930b357b60d79aba7a48cb2a6df66686840b9bf8e8e5d0b6b5",
     "word_count": 797,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "What once took a week of SQL queries and classifiers now happens in a few clicks."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-research-assistant",
     "last_checked_at": "2026-12-18T02:26:39+00:00",
     "last_error": null,
@@ -12377,7 +12441,8 @@
     ],
     "page_published_at": "2025-09-29",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "59337e9d027e0a4ac4f9ba4f35a265946199f219354459145063dc3bd9e6c400"
   },
   "c4005453f6ec0617bba5": {
     "id": "c4005453f6ec0617bba5",
@@ -12462,9 +12527,13 @@
     "language": "en-US",
     "content_hash": "d7aa2e18d6f84f22233da1a4a65cc8d78d210f2b8157af6edda10503fb94eac9",
     "word_count": 674,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Reviews cut in half, ready overnight."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-contract-data-agent",
     "last_checked_at": "2026-12-18T02:26:38+00:00",
     "last_error": null,
@@ -12483,7 +12552,8 @@
     ],
     "page_published_at": "2025-09-29",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "107ce5312bf1845450e4da0ea1c4a8d19ba36ca58d2c551a1d8956be1ed4bc44"
   },
   "05f50cbbba641aba7856": {
     "id": "05f50cbbba641aba7856",
@@ -12512,9 +12582,15 @@
     "language": "en-US",
     "content_hash": "3f6b3e71a1827bbf21c5e6cd47761a6b436019fb159a3ac442375ff87c38694d",
     "word_count": 1048,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Agents SDK gives us step-level traces and observability by default. We can replay runs, inspect tool calls, and debug root causes instantly.",
+      "productivity": "we quickly expanded into dynamic actions for things like refunds, invoices, incident lookups"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-support-model",
     "last_checked_at": "2026-12-18T02:26:39+00:00",
     "last_error": null,
@@ -12533,7 +12609,8 @@
     ],
     "page_published_at": "2025-09-29",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0bfa4dc597fae24fb8bdfad1d8d905af968ee4c64cfb7104f2a97c0b145779cd"
   },
   "b32e9b847135398762b9": {
     "id": "b32e9b847135398762b9",
@@ -14939,7 +15016,7 @@
     "word_count": 473,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/oracle-apps-in-chatgpt",
     "last_checked_at": "2026-12-18T02:26:33+00:00",
     "last_error": null,
@@ -14958,7 +15035,8 @@
     "page_published_at": "2026-10-27",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "1029670a76a046efbf3a0c8b276ead533f95337bed5443103571652aa13bd911"
   },
   "192794312f979cbd50ee": {
     "id": "192794312f979cbd50ee",
@@ -15869,9 +15947,13 @@
     "language": "en-US",
     "content_hash": "191ec1783cc62bb7fca29ac5d1e8b06f858e3d072fd92194cb9ac8ef5154d712",
     "word_count": 491,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Trees lets developers quickly navigate a project’s files, and Diffs makes it easy to see what changed. Both of these tools make it easy to review and navigate large volumes of code"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-to-acquire-pierre",
     "last_checked_at": "2026-12-18T02:26:32+00:00",
     "last_error": null,
@@ -15890,7 +15972,8 @@
     "page_published_at": "2026-11-04",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "25a2ea3d6b81646482f4aadf9b621907e2bae70ff2e430c11dc4795d0aad7a3f"
   },
   "84abd1857de5dfd951d9": {
     "id": "84abd1857de5dfd951d9",
@@ -18774,9 +18857,13 @@
     "language": "en-US",
     "content_hash": "47f9ec4d6487deb17d7dd9a84cd8340b5a034fe9ba32a7cddf6e58ef698030a5",
     "word_count": 485,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "Developing a new medicine is extraordinarily complex, taking roughly 10 to 15 years on average from target discovery to regulatory approval in the United States."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
     "last_checked_at": "2026-12-18T02:26:35+00:00",
     "last_error": null,
@@ -18795,7 +18882,8 @@
     ],
     "page_published_at": "2026-10-20",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1d657dd29f69e2e388364b1fa54a05443aaaadb5577b8cb0f32423d1e10a01f8"
   },
   "b19ec562c455e753267b": {
     "id": "b19ec562c455e753267b",
@@ -19723,7 +19811,7 @@
     "word_count": 1010,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-lp",
     "last_checked_at": "2026-12-18T02:27:01+00:00",
     "last_error": null,
@@ -19742,7 +19830,8 @@
     ],
     "page_published_at": "2019-03-11",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "886cf6628115225cc38a1ef93edeb2580048d576e9e49d74fb59db4b49bd61a2"
   },
   "0d6323266542f19d56c3": {
     "id": "0d6323266542f19d56c3",
@@ -20492,7 +20581,7 @@
     "word_count": 880,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-elon-musk",
     "last_checked_at": "2026-12-18T02:26:43+00:00",
     "last_error": null,
@@ -20511,7 +20600,8 @@
     ],
     "page_published_at": "2024-03-05",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "bc1846cd75f79dad9b509d1ae94123438855c181487e19931ba3692cf012d53c"
   },
   "3b179a61d55c9b200d11": {
     "id": "3b179a61d55c9b200d11",
@@ -23192,9 +23282,13 @@
     "language": "en-US",
     "content_hash": "7fa9866e82924f47b7e30082b214457b603754f8af8cc20af5dec73d68c0e597",
     "word_count": 771,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "You’ll have a mentor who will provide at least an hour of mentorship via video call each week, answer your questions via chat/email, and work with you to design and execute a good project to stretch your skills."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars",
     "last_checked_at": "2026-12-18T02:27:09+00:00",
     "last_error": null,
@@ -23213,7 +23307,8 @@
     ],
     "page_published_at": "2018-03-06",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "62e95c39d51b3b40b62653453b2d03b6855b4ee9a4f2d8f792dcd91cc28eabfd"
   },
   "41d326fd59d0b59a3c71": {
     "id": "41d326fd59d0b59a3c71",
@@ -23301,7 +23396,7 @@
     "word_count": 311,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2018-final-projects",
     "last_checked_at": "2026-12-18T02:27:04+00:00",
     "last_error": null,
@@ -23320,7 +23415,8 @@
     ],
     "page_published_at": "2018-09-10",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ec2c38f0132a61cc859e1072b82e114c1a6c0d3275e0247890ea7684b67f6ac7"
   },
   "ef455565a9b47a554a20": {
     "id": "ef455565a9b47a554a20",
@@ -23939,7 +24035,7 @@
     "word_count": 278,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-fellows-fall-2018",
     "last_checked_at": "2026-12-18T02:26:58+00:00",
     "last_error": null,
@@ -23958,7 +24054,8 @@
     ],
     "page_published_at": "2019-05-17",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "c4e84834875a637cc3c5dfed842a026d3b14f700a92ccca1ada5866c74f96f74"
   },
   "ced2f6d2cab8772ae7cc": {
     "id": "ced2f6d2cab8772ae7cc",
@@ -24140,9 +24237,13 @@
     "language": "en-US",
     "content_hash": "69c0bbd6245f911e722407679af2fd69f3742753a747507e501a1e87d6c6fc51",
     "word_count": 652,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "A mentor who will collaborate with you 1:1 weekly via video call, answer your questions via chat/email, and work with you to design and execute a project that will stretch your skills."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2020",
     "last_checked_at": "2026-12-18T02:26:57+00:00",
     "last_error": null,
@@ -24161,7 +24262,8 @@
     ],
     "page_published_at": "2019-10-11",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0294f4778fd31237f90cc90651297be66f7a7bfc83a0619dd685bdd3baf060ae"
   },
   "15fd84c7f858b563ac1c": {
     "id": "15fd84c7f858b563ac1c",
@@ -24245,7 +24347,7 @@
     "word_count": 272,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-summer-fellows-2018",
     "last_checked_at": "2026-12-18T02:27:02+00:00",
     "last_error": null,
@@ -24264,7 +24366,8 @@
     ],
     "page_published_at": "2018-12-19",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "09359dacb0905282b7cb377b60bbba76b24766e3c645cb5ae0372dbbffaab89a"
   },
   "3c05e74ae56414419814": {
     "id": "3c05e74ae56414419814",
@@ -24507,9 +24610,13 @@
     "language": "en-US",
     "content_hash": "d0bddb0ef76a7d867859be799ee650b762d953a3ade6ab34e82c6d0dbd7089a1",
     "word_count": 955,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "a day where employees have the option to self-study technical skills that will make them better at their job"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-day",
     "last_checked_at": "2026-12-18T02:26:57+00:00",
     "last_error": null,
@@ -24572,7 +24679,8 @@
     ],
     "page_published_at": "2019-08-01",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "885930ea9d3af8e19106424f5d9d4934ab6d5ebaca78b733758eb30844db622c"
   },
   "aadf8a980a3d0a85e85a": {
     "id": "aadf8a980a3d0a85e85a",
@@ -24600,9 +24708,13 @@
     "language": "en-US",
     "content_hash": "01fc3cdd1bf4b5c2f5efd7d5cf3b19d3e52d1fd24791247f6950f383e32c527c",
     "word_count": 633,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "provide 6–10 stipends and mentorship to individuals from underrepresented groups to study deep learning full-time for 3 months and open-source a project"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2019",
     "last_checked_at": "2026-12-18T02:27:03+00:00",
     "last_error": null,
@@ -24621,7 +24733,8 @@
     ],
     "page_published_at": "2018-10-11",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "712709086cdf2597f269d2771412b81cbb50111769a972a2f5fee38c4d063d4f"
   },
   "43de5174297ef01e97e2": {
     "id": "43de5174297ef01e97e2",
@@ -24828,9 +24941,13 @@
     "language": "en-US",
     "content_hash": "9b6066c370042496de00e2ad721f3092541dde6b4c2998e3eac81f8f6e50976f",
     "word_count": 234,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Throughout the program, scholars share their progress with the research community through their blogs."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2019-meet-our-scholars",
     "last_checked_at": "2026-12-18T02:27:00+00:00",
     "last_error": null,
@@ -24849,7 +24966,8 @@
     ],
     "page_published_at": "2019-03-13",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a6d90b72810d1b96471c4446253f8c0ca229242123e61e81fcbf47ff83c46838"
   },
   "91469e99be2ebf0c9d29": {
     "id": "91469e99be2ebf0c9d29",
@@ -25026,9 +25144,13 @@
     "language": "en-US",
     "content_hash": "0434cfa185a69db93e3a823c6ac45528bab26c1544e4c779e43fa1b98e982a1a",
     "word_count": 229,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "experienced engineers working in software, medicine, physics, child development and other fields can become machine learning practitioners with our combination of educational resources and mentorship"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2019-final-projects",
     "last_checked_at": "2026-12-18T02:26:58+00:00",
     "last_error": null,
@@ -25047,7 +25169,8 @@
     ],
     "page_published_at": "2019-05-23",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e52953e4e6fa46c9708cefc46595b860d8c52d503499d57eff15b63722f69545"
   },
   "cf7e8bb80aecb3937322": {
     "id": "cf7e8bb80aecb3937322",
@@ -26176,7 +26299,7 @@
     "word_count": 432,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-five-finals",
     "last_checked_at": "2026-12-18T02:27:00+00:00",
     "last_error": null,
@@ -26195,7 +26318,8 @@
     ],
     "page_published_at": "2019-03-26",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d5cf06a6c6547add4b28344b3a4f4c6bd889336cd2308b50692d404e0eed045b"
   },
   "9b5b194180922719bc69": {
     "id": "9b5b194180922719bc69",
@@ -26380,7 +26504,7 @@
     "word_count": 851,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-fellows-interns-2019",
     "last_checked_at": "2026-12-18T02:27:04+00:00",
     "last_error": null,
@@ -26399,7 +26523,8 @@
     ],
     "page_published_at": "2018-10-09",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "030312e7b0fb959d3ae15f885138ce87fb0b5a5b2def2e1a6d33a5a093cfcc5c"
   },
   "2c686db14c2a9aa6a3c6": {
     "id": "2c686db14c2a9aa6a3c6",
@@ -26652,9 +26777,13 @@
     "language": "en-US",
     "content_hash": "1d2d0f7b94fbeb9f33c5acf2eeeb694a41e12df0050db364770ea08e45f28bd1",
     "word_count": 256,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "analyzing how GPT‑2 represents grammar, measuring the interpretability of models trained on Coinrun"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-scholars-2020-final-projects",
     "last_checked_at": "2026-12-18T02:26:54+00:00",
     "last_error": null,
@@ -26673,7 +26802,8 @@
     ],
     "page_published_at": "2020-07-09",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "5b898799ab9d11c853594683085c9dd984ba188c3420cd925abc67fcb72871f3"
   },
   "91e0b6316f3c8e67e2ab": {
     "id": "91e0b6316f3c8e67e2ab",
@@ -27427,7 +27557,7 @@
     "word_count": 828,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-five-benchmark",
     "last_checked_at": "2026-12-18T02:27:06+00:00",
     "last_error": null,
@@ -27446,7 +27576,8 @@
     ],
     "page_published_at": "2018-07-18",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3d62a110922be2218016445fbb94c7f2ec3f9ce70dfea88eb8f34191877734bd"
   },
   "3f1dba1af6d2533548b5": {
     "id": "3f1dba1af6d2533548b5",
@@ -27750,7 +27881,7 @@
     "word_count": 821,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/machine-learning-unconference",
     "last_checked_at": "2026-12-18T02:27:18+00:00",
     "last_error": null,
@@ -27773,7 +27904,8 @@
     ],
     "page_published_at": "2016-08-18",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6632ff9292c5a460388b92d702e6c6f0233bc2656fcd04b54b236aaf6beee520"
   },
   "7bcd68b5d5cb7fb5256e": {
     "id": "7bcd68b5d5cb7fb5256e",
@@ -28819,9 +28951,13 @@
     "language": "en-US",
     "content_hash": "044c60a0de8220b21b6c25b3d60b46c17c460c1f7ebc323e443124ec27c20fb2",
     "word_count": 965,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "AJP will distribute direct grants to approximately ten of its portfolio organizations to help them explore opportunities to utilize AI’s capabilities."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
     "last_checked_at": "2026-12-18T02:26:47+00:00",
     "last_error": null,
@@ -28840,7 +28976,8 @@
     ],
     "page_published_at": "2023-07-18",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9975018d3830f19173a8d7e0899c662275b2b5fe2848671e942cf886efea4d16"
   },
   "901595b7f999be00ec80": {
     "id": "901595b7f999be00ec80",
@@ -30418,7 +30555,7 @@
     "word_count": 799,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
     "last_checked_at": "2026-12-18T02:27:12+00:00",
     "last_error": null,
@@ -30437,7 +30574,8 @@
     ],
     "page_published_at": "2017-09-29",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "5090bd9b7cfca78ae449072bd4d88a551ff0ef5b1f308fc6be0201ef3ce99dcd"
   },
   "4c9c2f788cfedfab4c17": {
     "id": "4c9c2f788cfedfab4c17",
@@ -30560,9 +30698,13 @@
     "language": "en-US",
     "content_hash": "5e40bddd83613c499ac79ae5ed645a4ceccd7da4cd73dcd6098c7c3b3f7f933b",
     "word_count": 1737,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Our approach yields agents that invent a (simple!) language which is grounded and compositional."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-to-communicate",
     "last_checked_at": "2026-12-18T02:27:16+00:00",
     "last_error": null,
@@ -30609,7 +30751,8 @@
     ],
     "page_published_at": "2017-03-16",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "99960e8b29fd60ccc8ff692fae6e61175a8f91c8a8ea9cc31c9d1e0dd633a2be"
   },
   "02a375c53f6d9ed9afc9": {
     "id": "02a375c53f6d9ed9afc9",
@@ -30706,7 +30849,7 @@
     "word_count": 1841,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration",
     "last_checked_at": "2026-12-18T02:27:06+00:00",
     "last_error": null,
@@ -30757,7 +30900,8 @@
     ],
     "page_published_at": "2018-07-04",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d37283362037d86bb7764c4e58b7eab2164e603434c0a4a44569e8f5afbc4bb5"
   },
   "04a283baef83f62fcdde": {
     "id": "04a283baef83f62fcdde",
@@ -44722,7 +44866,7 @@
     "word_count": 1522,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/more-on-dota-2",
     "last_checked_at": "2026-12-18T02:27:14+00:00",
     "last_error": null,
@@ -44741,7 +44885,8 @@
     ],
     "page_published_at": "2017-08-16",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2683669bb98586995e01688687f9e6574db04e1c9c3eb50d5923dc65f77107c6"
   },
   "55cf833bc7db90864269": {
     "id": "55cf833bc7db90864269",
@@ -45165,7 +45310,7 @@
     "word_count": 1484,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
     "last_checked_at": "2026-12-18T02:26:59+00:00",
     "last_error": null,
@@ -45188,7 +45333,8 @@
     ],
     "page_published_at": "2019-04-15",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "95f08d0351f137f17c62cafaa6bb140f870d819675307a85bbcdbd8c214b2f2a"
   },
   "48d4ba4c85a14cf42167": {
     "id": "48d4ba4c85a14cf42167",
@@ -45471,7 +45617,7 @@
     "word_count": 3486,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-five",
     "last_checked_at": "2026-12-18T02:27:07+00:00",
     "last_error": null,
@@ -45518,7 +45664,8 @@
     ],
     "page_published_at": "2018-06-25",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2fc3b2fb4e95fb216b794cceca566de63585efa9bc5934e214ea9e7bc0c7b971"
   },
   "f7475741716d7fed13db": {
     "id": "f7475741716d7fed13db",
@@ -45549,7 +45696,7 @@
     "word_count": 840,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-five-benchmark-results",
     "last_checked_at": "2026-12-18T02:27:05+00:00",
     "last_error": null,
@@ -45572,7 +45719,8 @@
     ],
     "page_published_at": "2018-08-06",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "8716ce3c6f642077eee38cf8f235232b422683b4341a85c5e32fd520b39b9cd3"
   },
   "a626622dc4ddf1d838f2": {
     "id": "a626622dc4ddf1d838f2",
@@ -45731,7 +45879,7 @@
     "word_count": 2238,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-dexterity",
     "last_checked_at": "2026-12-18T02:27:05+00:00",
     "last_error": null,
@@ -45774,7 +45922,8 @@
     ],
     "page_published_at": "2018-07-30",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d23d6e897c13917cc9386aaf5e0f87782aa7a6811f974a416686dd0cc229a958"
   },
   "91c4184aef84fc42daf5": {
     "id": "91c4184aef84fc42daf5",
@@ -45964,7 +46113,7 @@
     "word_count": 1295,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/neural-mmo",
     "last_checked_at": "2026-12-18T02:27:01+00:00",
     "last_error": null,
@@ -46023,7 +46172,8 @@
     ],
     "page_published_at": "2019-03-04",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2d206352ac795de41e540ed21293177c4ab5c988d9d2309250a1bc2efec39613"
   },
   "e603f49506154d376a1d": {
     "id": "e603f49506154d376a1d",
@@ -46054,9 +46204,13 @@
     "language": "en-US",
     "content_hash": "e276aacf382dab35c887750fae325fa0203d2f94dbbdd02fbf36b3789fe68bd3",
     "word_count": 1384,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "MuseNet uses the same general-purpose unsupervised technology as GPT‑2, a large-scale transformer model trained to predict the next token in a sequence, whether audio or text."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/musenet",
     "last_checked_at": "2026-12-18T02:26:59+00:00",
     "last_error": null,
@@ -46087,7 +46241,8 @@
     ],
     "page_published_at": "2019-04-25",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6e49b89a1706471545c9033c824be7654b2b777420ab92ed5805b60bc30f1c52"
   },
   "e636241aa38390682555": {
     "id": "e636241aa38390682555",
@@ -46241,9 +46396,13 @@
     "language": "en-US",
     "content_hash": "edcfe978016eab09c77b750fa444270e731372a962993f4540ad43506df495e2",
     "word_count": 2324,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Using the tools of interpretability, we give an unprecedented look into the rich visual concepts that exist within the weights of CLIP."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/multimodal-neurons",
     "last_checked_at": "2026-12-18T02:26:53+00:00",
     "last_error": null,
@@ -46314,7 +46473,8 @@
     ],
     "page_published_at": "2021-03-04",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "063cdf62d355caa1b6378fffbad6721cd7ad81ba71411753e668b5ec3616fb08"
   },
   "1b5948ab02410cc11a7e": {
     "id": "1b5948ab02410cc11a7e",
@@ -49624,9 +49784,13 @@
     "language": "en-US",
     "content_hash": "932fa1cf85744af7de9609377f6e1567f47aacd35defb1f1bb12ef11ab2b5511",
     "word_count": 1268,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Memorization is a rare failure of the learning process that we are continually making progress on, but it’s more common when particular content appears more than once in training data"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-and-journalism",
     "last_checked_at": "2026-12-18T02:26:44+00:00",
     "last_error": null,
@@ -49649,7 +49813,8 @@
     ],
     "page_published_at": "2024-01-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "c6d97c5c1ff08959f79203c52f9ecc2c156c806d581270c3db69995e065d00f4"
   },
   "d58daa6d846a2b00998f": {
     "id": "d58daa6d846a2b00998f",
@@ -51535,9 +51700,15 @@
     "language": "en-US",
     "content_hash": "0c61d2f9bd299ea13af802d4e28b0daafd9c886f4ca32cc6ff02c88be44f6e9f",
     "word_count": 1462,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Given any text prompt, the API will return a text completion, attempting to match the pattern you gave it.",
+      "productivity": "We’ve designed the API to be both simple for anyone to use but also flexible enough to make machine learning teams more productive."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-api",
     "last_checked_at": "2026-12-18T02:26:55+00:00",
     "last_error": null,
@@ -51572,7 +51743,8 @@
     "page_published_at": "2020-06-11",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "b7b85b0f1c12a0622e967f811ea1df9e6589ed327da79722cc8848db128f32f5"
   },
   "c0986f6628d189a1ac37": {
     "id": "c0986f6628d189a1ac37",
@@ -52382,9 +52554,13 @@
     "language": "en-US",
     "content_hash": "35b4544725b85036f095629cae40ddc54309255687cdedfa0288f3ad9dd252b7",
     "word_count": 1206,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Voice Engine, which uses text input and a single 15-second audio sample to generate natural-sounding speech that closely resembles the original speaker."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
     "last_checked_at": "2026-12-18T02:26:41+00:00",
     "last_error": null,
@@ -52403,7 +52579,8 @@
     "page_published_at": "2024-03-29",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "9635b7b58ed9893014a016cc19b12a1333e9a265842bdfa002c2ac26fbeb0528"
   },
   "2a5c0cad5d8b2f9d8e4a": {
     "id": "2a5c0cad5d8b2f9d8e4a",
@@ -52649,9 +52826,15 @@
     "language": "en-US",
     "content_hash": "bb8d5764d3242004eee2858c180f43b46daa69bd2d130973d7bb18a0dbaebbad",
     "word_count": 884,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Our classifier is a language model fine-tuned on a dataset of pairs of human-written text and AI-written text on the same topic.",
+      "productivity": "We have developed a preliminary resource on the use of ChatGPT for educators, which outlines some of the uses and associated limitations and considerations."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
     "last_checked_at": "2026-12-18T02:26:49+00:00",
     "last_error": null,
@@ -52674,7 +52857,8 @@
     ],
     "page_published_at": "2023-01-31",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "672743acd0409db31c2da0b95073dcfb28dd659ff6925a25d183569c820170e9"
   },
   "6cafd8cf566841b60dd7": {
     "id": "6cafd8cf566841b60dd7",
@@ -52759,9 +52943,13 @@
     "language": "en-US",
     "content_hash": "927a342a3c408d6fa8f4fbc6ded93ba318ba8dab42c13ef566a242feb3503bb9",
     "word_count": 598,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "text-embedding-ada-002 outperforms all the old embedding models on text search, code search, and sentence similarity tasks"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/new-and-improved-embedding-model",
     "last_checked_at": "2026-12-18T02:26:50+00:00",
     "last_error": null,
@@ -52792,7 +52980,8 @@
     ],
     "page_published_at": "2022-12-15",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ac412c8bbce135f5b7235efbd91bfc33596c16dec7214dba06fb3bce9852aa5b"
   },
   "19e00d7720cfa5f12d16": {
     "id": "19e00d7720cfa5f12d16",
@@ -56738,9 +56927,13 @@
     "language": "en-US",
     "content_hash": "d5438e1b0bb7b3b2cdb5f2c255ad7cfb7024193486c02c5fb338b6726c278003",
     "word_count": 1030,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We use Redis to cache user information in our server so we don’t need to check our database for every request."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/march-20-chatgpt-outage",
     "last_checked_at": "2026-12-18T02:26:48+00:00",
     "last_error": null,
@@ -56759,7 +56952,8 @@
     ],
     "page_published_at": "2023-03-24",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "c8477c0921bcedd0799adba9c08354b6083ac3410f5244291915b64a86b557c6"
   },
   "8499c87f8ca9c300d646": {
     "id": "8499c87f8ca9c300d646",
@@ -56901,11 +57095,17 @@
     "page_published_at": "2023-11-06",
     "content_hash": "b19983b27fdb9cb0f0778c0e290c51e310e14811a00dc6aa9e07a15e264ffa13",
     "word_count": 2274,
-    "tags": [],
+    "tags": [
+      "llm",
+      "productivity"
+    ],
     "extractor_version": 2,
     "content_quality": "extracted",
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tag_evidence": {
+      "llm": "GPT‑4 Turbo is more capable and has knowledge of world events up to April 2023. It has a 128k context window",
+      "productivity": "Code Interpreter: writes and runs Python code in a sandboxed execution environment, and can generate graphs and charts, and process files with diverse data"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
     "last_checked_at": "2026-12-18T02:26:45+00:00",
     "etag": null,
@@ -56926,7 +57126,8 @@
         "url": "https://github.com/openai",
         "label": "(opens in a new window)"
       }
-    ]
+    ],
+    "classification_input_hash": "697ad456ec45475d469b885bffb8c24339d72a46b829bbc12728f3f98450aba9"
   },
   "df6f29d75c5f36d80524": {
     "id": "df6f29d75c5f36d80524",
@@ -59658,7 +59859,7 @@
     "word_count": 550,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-a-hierarchy",
     "last_checked_at": "2026-12-18T02:27:11+00:00",
     "last_error": null,
@@ -59689,7 +59890,8 @@
     ],
     "page_published_at": "2017-10-26",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "edb03bf4ea82c98b23b299c1f51a4d69d7fcc3312f161e85a0fce7a46bf15919"
   },
   "33e5e5bcd68981ac4e0e": {
     "id": "33e5e5bcd68981ac4e0e",
@@ -62557,9 +62759,13 @@
     "language": "en-US",
     "content_hash": "73ffc05bb9f10cd2331b3470409e1b996382b16dad85ce089cba9b8ac76abee0",
     "word_count": 869,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We use GPT‑4 to automatically write explanations for the behavior of neurons in large language models and to score those explanations"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
     "last_checked_at": "2026-12-18T02:26:47+00:00",
     "last_error": null,
@@ -62590,7 +62796,8 @@
     ],
     "page_published_at": "2023-05-09",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "98a31b1ffaf25abf977e56a76b4d9609648befb00eda4be6052181f6fab9afba"
   },
   "54ba9a907ae8da166764": {
     "id": "54ba9a907ae8da166764",
@@ -64471,9 +64678,13 @@
     "language": "en-US",
     "content_hash": "0ce776513c241c5d5a72435b272637cc7711f37944c148443eb4d94b1471c41e",
     "word_count": 3181,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We then fine-tune a language model with reinforcement learning (RL) to produce summaries that score highly according to that reward model."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
     "last_checked_at": "2026-12-18T02:26:54+00:00",
     "last_error": null,
@@ -64596,7 +64807,8 @@
     ],
     "page_published_at": "2020-09-04",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "c0f980516cf9bd8b2890ab4ab12bad901f48760515ee8eb2445aaf33fc1717b6"
   },
   "a77a394cc7a9e9f5ee8b": {
     "id": "a77a394cc7a9e9f5ee8b",
@@ -66270,7 +66482,7 @@
     "word_count": 1083,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-concepts-with-energy-functions",
     "last_checked_at": "2026-12-18T02:27:02+00:00",
     "last_error": null,
@@ -66309,7 +66521,8 @@
     ],
     "page_published_at": "2018-11-07",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a400ba38a5383557ccf0e7b4af8e75d84a917aecb6ce3b3e6496410b523c49b2"
   },
   "51bd36a671fe0489a676": {
     "id": "51bd36a671fe0489a676",
@@ -66401,7 +66614,7 @@
     "word_count": 994,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-to-cooperate-compete-and-communicate",
     "last_checked_at": "2026-12-18T02:27:15+00:00",
     "last_error": null,
@@ -66452,7 +66665,8 @@
     ],
     "page_published_at": "2017-06-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2705aa6487ccb9d6ea200a2c0cadb0e6ef68d37ea8620b708ff7d6d5138c2181"
   },
   "c1af6b88bb0c5265898e": {
     "id": "c1af6b88bb0c5265898e",
@@ -66540,7 +66754,7 @@
     "word_count": 846,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-to-model-other-minds",
     "last_checked_at": "2026-12-18T02:27:12+00:00",
     "last_error": null,
@@ -66575,7 +66789,8 @@
     ],
     "page_published_at": "2017-09-14",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "679852a0d091a2b3050866c996e3f0ecc4d79e166cd15c2b00915513477443f5"
   },
   "7f5353232f4b451a60dd": {
     "id": "7f5353232f4b451a60dd",
@@ -68364,9 +68579,13 @@
     "language": "en-US",
     "content_hash": "274c4be0b91c881b28c33c74f5f985ae16ab137d54f82a2c70348c1e64d2dae6",
     "word_count": 1197,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "a scalable approach to AI safety"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-complex-goals-with-iterated-amplification",
     "last_checked_at": "2026-12-18T02:27:02+00:00",
     "last_error": null,
@@ -68433,7 +68652,8 @@
     ],
     "page_published_at": "2018-10-22",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "207e10efe167c8819f3a5673f945d0606b0993f95725d1d558400693de88fdf7"
   },
   "b80206eeacbe4305e748": {
     "id": "b80206eeacbe4305e748",
@@ -72714,9 +72934,13 @@
     "language": "en-US",
     "content_hash": "9e6571ce0b88390fdc075b5636a0147581aff71409b7aa33307981bceab5bee7",
     "word_count": 3097,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Jukebox, a neural net that generates music, including rudimentary singing, as raw audio"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/jukebox",
     "last_checked_at": "2026-12-18T02:26:55+00:00",
     "last_error": null,
@@ -72815,7 +73039,8 @@
     ],
     "page_published_at": "2020-04-30",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "f603625959d869a6a572c638a833e7895ef3ecb31e7aacac9d66a0430e322a16"
   },
   "1f51b604f32dd8d00b82": {
     "id": "1f51b604f32dd8d00b82",
@@ -73017,7 +73242,7 @@
     "word_count": 1000,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-baselines-dqn",
     "last_checked_at": "2026-12-18T02:27:16+00:00",
     "last_error": null,
@@ -73076,7 +73301,8 @@
     ],
     "page_published_at": "2017-05-24",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "4b6df81f71e5f703bf4c986353891874638ab2716a4ef256d49cdbba15cfd282"
   },
   "698b1890fdd155cb5e24": {
     "id": "698b1890fdd155cb5e24",
@@ -73389,7 +73615,7 @@
     "word_count": 786,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-baselines-ppo",
     "last_checked_at": "2026-12-18T02:27:14+00:00",
     "last_error": null,
@@ -73440,7 +73666,8 @@
     ],
     "page_published_at": "2017-07-20",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d8a6797b36e441b450021c648558c4eb262b0a214c83f1294e3696975c3ec968"
   },
   "c33fb9b7adb1b23a3d2e": {
     "id": "c33fb9b7adb1b23a3d2e",
@@ -73477,7 +73704,7 @@
     "word_count": 1165,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-gym-beta",
     "last_checked_at": "2026-12-18T02:27:19+00:00",
     "last_error": null,
@@ -73524,7 +73751,8 @@
     ],
     "page_published_at": "2016-04-27",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "f7f7bff3a3744a0935c1a24a9a2b579b007cbd6b1914eddcaaad0a8a62cd24b9"
   },
   "f0d270fbca2eedeae418": {
     "id": "f0d270fbca2eedeae418",
@@ -74056,7 +74284,7 @@
     "word_count": 930,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/learning-from-human-preferences",
     "last_checked_at": "2026-12-18T02:27:15+00:00",
     "last_error": null,
@@ -74087,7 +74315,8 @@
     ],
     "page_published_at": "2017-06-13",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1ca5a5972374cbd1b6b5a0813a24b0ff27e8a83aae4c59d28accdd9f1d1913c4"
   },
   "ba80e5e27a11daf7ad48": {
     "id": "ba80e5e27a11daf7ad48",
@@ -74187,7 +74416,7 @@
     "word_count": 831,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-baselines-acktr-a2c",
     "last_checked_at": "2026-12-18T02:27:13+00:00",
     "last_error": null,
@@ -74258,7 +74487,8 @@
     ],
     "page_published_at": "2017-08-18",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "391a56cd0a2659acda34466eca70cdaa5b1a6aa1d27d821f42701611f1a7759d"
   },
   "e0f75446731d598ce3aa": {
     "id": "e0f75446731d598ce3aa",
@@ -77024,9 +77254,13 @@
     "language": "en-US",
     "content_hash": "c2453e3beaa8bbb7b8865a4f76db791136c7d11eedfe2a238c38ac54c553e2af",
     "word_count": 1823,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "RL from human feedback is our main technique for aligning our deployed language models today. We train a class of models called InstructGPT derived from pretrained language models such as GPT‑3."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/our-approach-to-alignment-research",
     "last_checked_at": "2026-12-18T02:26:51+00:00",
     "last_error": null,
@@ -77045,7 +77279,8 @@
     ],
     "page_published_at": "2022-08-24",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "73c8990ac587cfe12f1208549aeef1d0100c23c214bba63f6e34348475252457"
   },
   "238dd9d30994fdc61f61": {
     "id": "238dd9d30994fdc61f61",
@@ -77258,7 +77493,7 @@
     "word_count": 1463,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/moving-ai-governance-forward",
     "last_checked_at": "2026-12-18T02:26:46+00:00",
     "last_error": null,
@@ -77277,7 +77512,8 @@
     ],
     "page_published_at": "2023-07-21",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "4cbb0e27a2fa0580e3cda3f45e682d1e29531eb2674d6e5e8ecf135862d424f9"
   },
   "55d019e35eea52a2507c": {
     "id": "55d019e35eea52a2507c",
@@ -77434,9 +77670,13 @@
     "language": "en-US",
     "content_hash": "ac4277b9fee78d129ab00fae677456027143334e9b01bfc22bea1d5bce1fcb99",
     "word_count": 1268,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we conduct rigorous testing, engage external experts for feedback, work to improve the model's behavior with techniques like reinforcement learning with human feedback"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/our-approach-to-ai-safety",
     "last_checked_at": "2026-12-18T02:26:48+00:00",
     "last_error": null,
@@ -77459,7 +77699,8 @@
     ],
     "page_published_at": "2023-04-05",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e5b45d64fee5b044f1af03c3704e16097289a24b722f38237f9079f6bb0d1879"
   },
   "b276b4af9d56c95521c9": {
     "id": "b276b4af9d56c95521c9",
@@ -77915,9 +78156,13 @@
     "language": "en-US",
     "content_hash": "aebdc8c6bec33a61dcc18334267a1ebfdbd064e0d1bc0911c2628d83b0925912",
     "word_count": 662,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We plan to build an agent that can perform a complex task specified by language, and ask for clarification about the task if it’s ambiguous."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-technical-goals",
     "last_checked_at": "2026-12-18T02:27:18+00:00",
     "last_error": null,
@@ -77960,7 +78205,8 @@
     ],
     "page_published_at": "2016-06-20",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "fee82ad40f85d609661d655a80d09181763650d90177301fdb07a70887d6f563"
   },
   "f5110c1c36aeeeeb6564": {
     "id": "f5110c1c36aeeeeb6564",
@@ -79199,9 +79445,13 @@
     "language": "en-US",
     "content_hash": "3cc08418f1c5dbeeeddfe57933d8d0016f6eb46f0108d6bf3bb752b5e0a43d02",
     "word_count": 578,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We are working to develop methods for quantifying the cybersecurity capabilities of AI models, in order to better understand and improve their effectiveness."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-cybersecurity-grant-program",
     "last_checked_at": "2026-12-18T02:26:47+00:00",
     "last_error": null,
@@ -79224,7 +79474,8 @@
     "page_published_at": "2023-06-01",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "638e1202df642e62a1ad6c1f35099fe7fdecb009217983555a46f274fae0417b"
   },
   "3dec299964e674ad1760": {
     "id": "3dec299964e674ad1760",
@@ -80321,9 +80572,15 @@
     "language": "en-US",
     "content_hash": "a0067b6cb2248255c683b89d0f33a77904c634d5c8eb91ff757554d01e8c03d6",
     "word_count": 367,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Astra issued more targeted search queries and focused on the ultimate task better, incorporating its world knowledge compared to previous models.",
+      "productivity": "The agent had to search across multiple websites, collect information, and compile the findings into a single research report."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
     "last_checked_at": "2026-12-18T02:26:37+00:00",
     "last_error": null,
@@ -80342,7 +80599,8 @@
     ],
     "page_published_at": "2026-09-22",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "38862a67ac903906d1f58ff66686a13ab2064c8ee0317f85caacbb9683ee7d12"
   },
   "27cd99b1dbe344203177": {
     "id": "27cd99b1dbe344203177",
@@ -81262,9 +81520,15 @@
     "language": "en-US",
     "content_hash": "afdd529a0f69451f8c3539c511978500ebf3853a54d334c1e8380e5253f24029",
     "word_count": 1036,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "To balance reasoning depth, speed, and cost, Pollo AI uses GPT‑5.6 for routing and GPT‑6 Astra for more challenging work",
+      "productivity": "It’s designed to help small businesses and DTC brands generate product ads for social media in minutes rather than days."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/pollo-ai",
     "last_checked_at": "2026-12-18T02:26:36+00:00",
     "last_error": null,
@@ -81283,7 +81547,8 @@
     ],
     "page_published_at": "2026-10-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "476ff528796de6d71f6042f4993d40270631327ad654d337aa3283ad887dbb77"
   },
   "9281d6906e8350b6fb5c": {
     "id": "9281d6906e8350b6fb5c",
@@ -81311,9 +81576,15 @@
     "language": "en-US",
     "content_hash": "112316db1bbf3b18d9fd1500c699a230dfd4e7709c7cdf63201b94132c6101dd",
     "word_count": 482,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Legora evaluated GPT‑6 Astra with the Legora Benchmark for Agentic Reasoning (BAR), which measures performance on end-to-end legal tasks drawn from real-world use cases.",
+      "productivity": "One of the more tedious workflows is financial-statement tie-out: checking every figure in draft accounts against trial balances"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/legora-financial-statement-review-with-astra",
     "last_checked_at": "2026-12-18T02:26:38+00:00",
     "last_error": null,
@@ -81332,7 +81603,8 @@
     ],
     "page_published_at": "2026-09-03",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1ccee29febad276d7aab996b727b0577b04b2d1b1cd746e4f89515edd72a30f0"
   },
   "878b3b60e9d012151268": {
     "id": "878b3b60e9d012151268",
@@ -164308,11 +164580,15 @@
       "https://deploymentsafety.openai.com/sitemap.xml"
     ],
     "content_updated_at": "2026-12-18T02:28:05+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-12-18T02:28:05+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {},
+    "tag_evidence": {
+      "llm": "GPT-6.1 Terra is a fast, efficient model for high-volume professional work, with strong image analysis and computer use capabilities. This system card addendum provides updates on the baseline safety metrics and evaluation results"
+    },
     "ownership": {
       "version": 1,
       "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
@@ -164323,7 +164599,8 @@
       "evidence": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-18T02:28:05+00:00"
-    }
+    },
+    "classification_input_hash": "b2c15ab7919a30d7ff80162361605a0a63c394f794e42cca9a202ff2794a6884"
   },
   "e4486da192ccc5acc90b": {
     "id": "e4486da192ccc5acc90b",
@@ -186250,12 +186527,19 @@
     "last_checked_at": "2026-12-18T02:26:31+00:00",
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "an internal OpenAI system produced a proof addressing the Navier–Stokes existence and smoothness problem",
+      "productivity": "Examples of how scientists use our models for tasks such as scientific computing, data analysis, exploring literature, and planning experiments"
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-16T06:28:49+00:00",
     "content_updated_at": "2026-12-18T02:26:31+00:00",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "54e6d95c0e5ea6b51ebd3b8632559136c7a22a6b58face6c4eb8440d78a5a2bf"
   },
   "3058cf74e84fa35cb523": {
     "id": "3058cf74e84fa35cb523",
@@ -531909,24 +532193,25 @@
     "report_kind": "technical_report",
     "report_authority": "official_reference",
     "format": "pdf",
-    "title": "AlphaProof Code: Verifying Signal's Security at the Machine-Code Level",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
     "description": null,
-    "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
-    "canonical_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
-    "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+    "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+    "canonical_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+    "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
     "aliases": [
-      "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf"
+      "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf"
     ],
     "published_at": "2026-11-10",
     "publication_label": null,
     "date_source": "official_report",
     "path": "articles/google/2026/42f70febe1cfe6f7f45f",
-    "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
-    "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
-    "file_path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
-    "pages": 57,
+    "content_hash": "da7a967a9d0ee90b54d637a6619b5635e12015992ec75b949e8de76b20735fb3",
+    "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+    "file_path": "files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf",
+    "pages": 56,
     "extraction_quality": {
-      "pages": 57,
+      "pages": 56,
       "low_text_pages": []
     },
     "revisions": [
@@ -531934,42 +532219,72 @@
         "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
         "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
         "path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
-        "archived_at": "2026-11-16T15:21:17+00:00"
+        "archived_at": "2026-11-16T15:21:17+00:00",
+        "source_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+        "ownership": {
+          "version": 1,
+          "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+          "publisher": "google",
+          "authors": [
+            "google"
+          ],
+          "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-04T12:49:26+00:00"
+        },
+        "published_at": "2026-11-10"
+      },
+      {
+        "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+        "content_hash": "da7a967a9d0ee90b54d637a6619b5635e12015992ec75b949e8de76b20735fb3",
+        "path": "files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf",
+        "archived_at": "2026-12-18T02:45:30+00:00",
+        "source_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+        "ownership": {
+          "version": 1,
+          "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+          "publisher": "google",
+          "authors": [
+            "google"
+          ],
+          "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-18T02:45:30+00:00"
+        },
+        "published_at": "2026-12-16"
       }
     ],
-    "word_count": 32676,
+    "word_count": 29656,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-12-10T07:51:31+00:00",
+    "last_checked_at": "2026-12-18T02:45:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
     ],
-    "content_updated_at": "2026-11-16T15:21:17+00:00",
+    "content_updated_at": "2026-12-18T02:45:30+00:00",
     "tags": [
-      "llm",
-      "productivity"
+      "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-16T15:21:17+00:00",
+    "file_updated_at": "2026-12-18T02:45:30+00:00",
     "tag_evidence": {
-      "llm": "AlphaProof Code consists of a human-guided agent for writing Lean specifications of code, a formal semantics of AArch64 machine code, and a team of autonomous prover agents",
-      "productivity": "a framework in which a human user and AI agents collaboratively write Lean [45] specifications of real-world code, and, once the user has vetted a specification, a team of autonomous agents proves that the code satisfies it"
+      "llm": "We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs."
     },
-    "classification_input_hash": "ea6804157a46ff53fbf5920a35a922bad6cf7e3b3bd591d3e21d28ffd01855c1",
     "ownership": {
       "version": 1,
-      "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+      "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
       "publisher": "google",
       "authors": [
         "google"
       ],
-      "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "evidence": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+      "checked_at": "2026-12-18T02:45:30+00:00"
+    },
+    "classification_input_hash": "7fe97646bd4885dfde3a3b851062132f7755eff6e0a91c4b439daa3cf5f96c88"
   },
   "04c9079e2b5a2592bddb": {
     "id": "04c9079e2b5a2592bddb",

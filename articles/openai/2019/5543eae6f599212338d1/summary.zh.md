@@ -1,22 +1,28 @@
 ---
 article_id: 5543eae6f599212338d1
-source_content_hash: 146d01288c43f5511f414fe784bbb4cbd0decf530142c4a1bb368f002880c361
-generated_at: '2026-11-13T07:50:17+00:00'
+source_content_hash: 61d0d6fec8a680dd3574e576d464a481ee7cd0bf9ebceefb62ae701c50cdd2bf
+generated_at: '2026-12-18T02:47:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1442c1ffb9df3f
-source_anchor: Initial experiments show that agent competence scales with increasing
-  multiagent interaction.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 61d0d6fec8a680dd3574
+source_anchor: Our experiments consider up to 100M lifetimes of 128 concurrent agents
+  in each of 100 concurrent servers.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:23+00:00'
+  source_content_hash: 61d0d6fec8a680dd3574e576d464a481ee7cd0bf9ebceefb62ae701c50cdd2bf
+  reading_scope: full_text
 ---
 
-# Neural MMO：大规模多智能体游戏环境
+# Neural MMO：面向强化学习的大规模多智能体游戏环境
 
-文章介绍面向强化学习的 Neural MMO，支持数量可变的智能体在不重置的持久环境中觅食、取水和战斗，以存活时长作为奖励。初步实验发现，增加同时在线的智能体有助于扩大探索范围，增加独立参数种群则促进不同区域的生态位分化；通过合并不同训练服务器种群进行对抗评估，大规模设置下训练的策略表现更好。
+博客介绍 OpenAI 发布的 Neural MMO，一个用于强化学习智能体的持久开放多智能体游戏环境，支持大量可变数量的智能体（实验中100个并发服务器各128个智能体）。环境包含程序生成的地图、食物与水采集系统和三种战斗方式，官方报告显示增加并发玩家数会扩大探索范围，增加种群数会促进生态位分化。
 
-**阅读价值：**为研究多智能体竞争、自发探索和种群分化提供环境设计与评测参考，尤其适合考察持续交互下策略如何适应其他学习者。
+**阅读价值：**可用于了解多智能体强化学习基准环境的设计标准（持久性、规模、效率、可扩展性），以及源码发布中基于 PyTorch 和 Ray 的分布式训练实现。
 
-**证据与限制：**结论来自特定游戏规则、简单策略网络和初步实验；生态位分化依赖足够大的资源丰富环境，不能直接外推为现实生态规律或通用智能提升。
+**证据与限制：**评测结果为作者在自家环境中的初始实验和锦标赛式对比，非第三方验证；环境当时计划开源扩展，后续维护情况原文未说明。
 
 [原文](https://openai.com/index/neural-mmo)

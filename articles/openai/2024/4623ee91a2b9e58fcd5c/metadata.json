@@ -26,7 +26,7 @@
   "word_count": 880,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-elon-musk",
   "last_checked_at": "2026-12-18T02:26:43+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   ],
   "page_published_at": "2024-03-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc1846cd75f79dad9b509d1ae94123438855c181487e19931ba3692cf012d53c"
 }

@@ -1,30 +1,29 @@
 ---
 article_id: 881e79a7db84e4ddaf62
-source_content_hash: 27d75c02393df7daeabd70acc45b63beac676405eb4056ec340a937b74b30bed
-source_summary_hash: 308f00e880c8048982894aa93976b9ef9d59d7b861ab13479da69c7c633e4bc1
-generated_at: '2026-11-13T10:50:46+00:00'
+source_content_hash: 6868d9708b1b27c018b2d03ca7aedfd3b1b81f558eece612a38a132ac873ded0
+source_summary_hash: 4202aa5872c4883e86fe657f2147ed57b074cba94c4e90fc4bd97174d6679e6c
+generated_at: '2026-12-18T02:48:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: OpenAI Five plays 180 years worth of games against itself every day,
-  learning via self-play.
+source_anchor: Our team of five neural networks, OpenAI Five, has started to defeat
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: a984c6ad7ea7bf708e42428d59fc2b7d6ac3eeaabbce63aca2e51106ed766d5c
+  checked_at: '2026-12-18T02:49:50+00:00'
+  input_hash: 50fa9f42ded30d5294cdf8dead624608a48fb748710e6ae67bee715173b9d1f9
 ---
 
-# OpenAI Five
+# OpenAI Five: Five Neural Networks Beat Amateur Human Teams in Dota 2
 
-The article describes OpenAI Five, a team of five neural networks trained via large-scale PPO self-play without human game data, which under restricted rules defeated amateur teams and won some semi-pro practice matches. Each hero gets a separate LSTM, and the system learns cooperation and long-term strategy through reward design, training randomization, and gradually increasing team reward weight. Challenging top professional teams remained a goal at the time, and the article does not report achieving it.
+The blog reports that OpenAI Five, a team of five neural networks, has begun defeating amateur Dota 2 human teams under constrained conditions, with a goal of challenging top professional players in August that year using a restricted hero pool. The system self-plays the equivalent of 180 years of games per day, trained with scaled-up Proximal Policy Optimization on 256 GPUs and 128,000 CPU cores, using a separate LSTM per hero, with no human data or search. The blog claims this shows reinforcement learning can achieve long-horizon planning at large compute scale without fundamentally new algorithms, while noting limitations: no invisibility heroes, only five invulnerable couriers, and last-hitting skill around the median Dota player level.
 
 ## Practical use
 
-A concrete case study for long-horizon reinforcement learning, multi-agent cooperation, and distributed training, also showing how historical opponent sampling and environment randomization aid exploration.
+Readers can learn the four difficulties of Dota 2 as an AI benchmark (long horizon, partial observability, high-dimensional action and observation spaces) and the corresponding technical solutions, including gamma decay with a five-minute half-life, randomized training, playing 20% of games against past versions to prevent strategy collapse, the team spirit hyperparameter coordinating the five networks, and the Rapid general RL training system's rollout/optimizer architecture—useful reference for large-scale self-play training.
 
 ## Evidence and limitations
 
-Results come from matches with restricted heroes and game mechanics; item builds, skill leveling, and courier management still involve scripting. The system reads game state directly and reacts faster than humans, so the results cannot demonstrate full professional-level play or generalization to real-world tasks.
+The win record only covers amateur, semi-pro, and internal company teams under restricted rules; top professional players were not beaten. The AI reads structured game state directly rather than pixels, and its operation speed and reaction time (~80ms) exceed human capabilities, so conditions are not fully equivalent to humans. The goals and roadmap (e.g., preparing for The International) were only plans at the time; the blog does not report final results.
 
 [Source](https://openai.com/index/openai-five)

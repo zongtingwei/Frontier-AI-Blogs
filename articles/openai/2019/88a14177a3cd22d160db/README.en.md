@@ -1,17 +1,17 @@
-# OpenAI LP
+# OpenAI LP: Official Introduction to the 'Capped-Profit' Hybrid Structure
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-03-11
 
-The article describes OpenAI LP, a then-new 'capped-profit' entity created to fund compute and talent while the original nonprofit retains control. Returns for investors and employees are capped, with excess returns going to the nonprofit; the cap for first-round investors was 100 times their investment. The governance arrangement emphasizes mission over financial interest, limits the share of board members holding economic stakes, and requires that decisions involving potential conflicts be voted on only by directors without such stakes.
+The blog introduces OpenAI LP, a 'capped-profit' entity formed as a hybrid of for-profit and nonprofit structures to raise capital while serving the mission. Returns to investors and employees are capped, with first-round investors limited to 100x their investment and any excess going to OpenAI Nonprofit. The company is controlled by the OpenAI Nonprofit board, whose primary fiduciary duty is advancing the OpenAI Charter, and its roughly 100 employees work across capability, safety, and policy.
 
 ## Practical use
 
-Historical material for understanding how a mission-driven AI organization structured financing incentives, allocation of excess returns, and director conflict-of-interest constraints.
+Serves as primary-source material for understanding why OpenAI adopted the capped-profit structure at the time, its governance arrangements (board conflict-of-interest voting limits, mission-first clauses), and the design of investment return caps.
 
 ## Evidence and limitations
 
-These are 2019 organizational arrangements and official explanations, and the article explicitly states implementation may change; they cannot be used to assert the current governance structure or that revenue sharing and safety goals have been achieved.
+This is an official introduction page reflecting the structure and commitments as announced at publication; statements about AGI impact are official vision, not verified results, and later organizational changes are outside the article's scope.
 
 [Source](https://openai.com/index/openai-lp)

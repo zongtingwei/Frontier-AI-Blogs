@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "69c0bbd6245f911e722407679af2fd69f3742753a747507e501a1e87d6c6fc51",
   "word_count": 652,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A mentor who will collaborate with you 1:1 weekly via video call, answer your questions via chat/email, and work with you to design and execute a project that will stretch your skills."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2020",
   "last_checked_at": "2026-12-18T02:26:57+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2019-10-11",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0294f4778fd31237f90cc90651297be66f7a7bfc83a0619dd685bdd3baf060ae"
 }

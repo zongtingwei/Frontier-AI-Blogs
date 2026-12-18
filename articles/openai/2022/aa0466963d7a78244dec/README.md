@@ -1,17 +1,17 @@
-# 全新升级的嵌入模型
+# OpenAI 发布新嵌入模型 text-embedding-ada-002
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2022.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2022-12-15
 
-文章介绍 text-embedding-ada-002，以单一模型整合此前文本搜索、文本相似度和代码搜索的五种模型。官方报告其搜索与句子相似度表现优于旧模型，文本分类表现相当；上下文长度从2048增至8192，向量维度降至1536，相比旧 Davinci 模型价格降低99.8%，旨在简化接入并降低长文档及向量数据库应用成本。
+OpenAI 当时发布 text-embedding-ada-002，将 text-similarity、text-search-query、text-search-doc、code-search-text 和 code-search-code 五个模型合并为一个。博客介绍其在文本搜索、代码搜索和句子相似度任务上优于旧模型，上下文长度从 2048 提升到 8192，嵌入维度为 1536，价格比 Davinci 低 99.8%。
 
 ### 用途
 
-可用于理解统一嵌入表示如何简化检索系统，以及上下文长度、向量维度和价格对工程选型的影响。
+需要在文本搜索、句子相似度或代码搜索场景选型嵌入模型时，可据此对比旧模型的性能、上下文长度、维度与价格；文中给出两行 Python 调用 /embeddings 端点的示例，并附 Kalendar AI（在 3.4 亿用户档案中减少 40–56% 无效投放）和 Notion 搜索等应用案例。
 
 ### 证据与限制
 
-该模型在 SentEval 线性探测分类基准上未超过 text-similarity-davinci-001；性能与价格均为当时报告，具体分类任务仍需比较验证。
+博客官方自报的评测基于旧嵌入论文所用数据集；该模型在 SentEval linear probing 分类基准上未超过 text-similarity-davinci-001，对需在嵌入向量上训练线性分类层的任务，官方建议两个模型实测比较后择优。博客内容反映当时情况，不代表现状。
 
 [原文](https://openai.com/index/new-and-improved-embedding-model)

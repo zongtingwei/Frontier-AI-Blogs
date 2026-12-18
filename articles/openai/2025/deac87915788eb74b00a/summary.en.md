@@ -1,30 +1,30 @@
 ---
 article_id: deac87915788eb74b00a
-source_content_hash: 16309f1bdaab43e84f851d49d6bbebef8d4fdb70fd6247b394a85cca0b32a6b8
-source_summary_hash: 759ee03c9f3b09d902d51cbb0f0df7d09ebe0999c33b42e05291ca31a1ac71db
-generated_at: '2026-11-13T10:49:36+00:00'
+source_content_hash: d7aa2e18d6f84f22233da1a4a65cc8d78d210f2b8157af6edda10503fb94eac9
+source_summary_hash: 519fc0ae910fc716cb12198b92ab0b6112da669e811cd436b1ffc00aa041532a
+generated_at: '2026-12-18T02:48:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Finance experts review the structured output, complete with annotations
-  and references for any non-standard terms.
+source_anchor: the team went from reviewing hundreds of contracts each month to more
+  than a thousand
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: d8584f7ab6ad0f497fc02a2d140344db1856c7834e024b31b711750e4e82b1ed
+  checked_at: '2026-12-18T02:49:44+00:00'
+  input_hash: dde630c694a639a191eceba8e8ab38f75a8418c69751d61b49691ddf042e5446
 ---
 
 # Turning contracts into searchable data at OpenAI
 
-The article describes OpenAI's internal contract data agent, which unifies PDFs, scans, and photos with handwritten edits as inputs, then extracts structured terms via retrieval-augmented prompting. The system provides explanations and citations for non-standard terms, finance experts review and confirm ASC 606 classifications, and outputs go into a data warehouse for querying and analysis. The company reports review time halved, data ready overnight, and says the architecture supports procurement, compliance, and month-end close workflows.
+OpenAI's internal finance and engineering teams built a contract data agent to handle contracts that grew from hundreds to more than a thousand per month. The workflow has three steps: ingesting files such as PDFs, scans, and phone photos; using retrieval-augmented prompting to extract structured data and flag non-standard clauses; and having finance experts review and confirm ASC 606 classification. The company reports review time was cut in half, results were ready overnight, and headcount did not need to grow with contract volume.
 
 ## Practical use
 
-Offers a reference implementation path for contract processing: unified inputs, on-demand retrieval, extraction with evidence, human judgment, and structured warehousing, focused on reducing repetitive entry.
+Demonstrates a concrete workflow design for AI document parsing in financial contract management, including structured outputs, citation annotations, and expert review, useful as a reference for similar high-volume document tasks.
 
 ## Evidence and limitations
 
-This is an OpenAI-internal-only case; the efficiency gains are company self-reported with no sample scope, measurement method, or extraction accuracy given, and the system should not be assumed able to complete accounting judgments independently.
+This is an OpenAI internal use case; performance figures such as halved review time and capacity in the thousands are company-reported without independent verification. The post does not specify model versions or technical implementation details.
 
 [Source](https://openai.com/index/openai-contract-data-agent)

@@ -1,18 +1,12 @@
 {
-  "finished_at": "2026-12-18T02:28:16+00:00",
-  "candidates": 1506,
+  "finished_at": "2026-12-18T02:45:30+00:00",
+  "candidates": 1505,
   "reports": 822,
-  "pending": 5,
-  "pending_ids": [
-    "42f70febe1cfe6f7f45f",
-    "b4fd618d1422c027a2e3",
-    "174b7169d6725b8bdb4e",
-    "d9e1dc73f96d5b9ffce5",
-    "74b87612b8e76c113a01"
-  ],
+  "pending": 0,
+  "pending_ids": [],
   "source_errors": 0,
   "new": [],
   "updated": [
-    "45e40aaafa12cf5799a6"
+    "42f70febe1cfe6f7f45f"
   ]
 }

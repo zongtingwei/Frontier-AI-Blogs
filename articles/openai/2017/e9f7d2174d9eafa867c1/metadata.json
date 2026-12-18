@@ -35,7 +35,7 @@
   "word_count": 1000,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-baselines-dqn",
   "last_checked_at": "2026-12-18T02:27:16+00:00",
   "last_error": null,
@@ -94,5 +94,6 @@
   ],
   "page_published_at": "2017-05-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4b6df81f71e5f703bf4c986353891874638ab2716a4ef256d49cdbba15cfd282"
 }

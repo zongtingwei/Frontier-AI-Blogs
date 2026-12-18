@@ -1,17 +1,17 @@
-# Jukebox: Generating Music with Rudimentary Singing
+# Jukebox: A Neural Network That Generates Music as Raw Audio
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2020.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2020-04-30
 
-Jukebox generates raw music audio, including rudimentary singing, conditioned on genre, artist, and lyrics. The model compresses audio with a three-level VQ-VAE, then autoregressively generates discrete codes and restores quality level by level, trained on 1.2 million songs. Weights, code, and a sample browsing tool were released at the time, while the authors noted outputs lack larger structure such as repeated choruses despite local coherence.
+The post introduces Jukebox, a neural network that generates music across genres and artist styles, including rudimentary singing, directly as raw audio. It uses a three-level VQ-VAE to compress 44kHz audio 8x, 32x, and 128x, then generates compressed codes with hierarchical prior models based on Sparse Transformers, conditioned on artist, genre, and lyrics. Training used 1.2 million songs (600,000 with English lyrics) with lyrics and metadata from LyricWiki.
 
 ## Practical use
 
-A concrete research case for hierarchical compressed generation of long audio, lyrics-audio alignment, and conditional control.
+Readers learn a technical approach to generating music in the raw audio domain, including VQ-VAE compression, random restarts to mitigate codebook collapse, spectral loss, and lyric alignment via linear alignment plus NUS AutoLyricsAlign for precise alignment—useful references for audio generation research. At the time, model weights, code, and a sample exploration tool were released.
 
 ## Evidence and limitations
 
-Outputs contain audible noise and full generation of one minute of audio takes about nine hours, unsuitable for interactive use at the time; training emphasized English lyrics and Western music, and interviewed musicians did not consider it immediately usable in their workflows.
+Generated songs lack familiar overall musical structure such as repeated choruses, and the upsampling/downsampling introduces audible noise; autoregressive sampling is extremely slow, taking about 9 hours to render one minute of audio, ruling out interactive use. Training used only English lyrics and mostly Western music, and the 10 musicians giving feedback said the research could not yet be used directly in their creative workflows.
 
 [Source](https://openai.com/index/jukebox)

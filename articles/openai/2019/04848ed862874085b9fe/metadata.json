@@ -26,7 +26,7 @@
   "word_count": 278,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-fellows-fall-2018",
   "last_checked_at": "2026-12-18T02:26:58+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   ],
   "page_published_at": "2019-05-17",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c4e84834875a637cc3c5dfed842a026d3b14f700a92ccca1ada5866c74f96f74"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: 3fcefd9c665fb2c24849
-source_content_hash: 287f593dc9eeb171172e32ee74a4afbd61ec0c86954776dcacb23930cfd2d89c
-source_summary_hash: dd9adbebc2e47229d52ddde983208ef79c6bed63c5c165fb7e21bec48bfa8aa5
-generated_at: '2026-11-13T10:45:50+00:00'
+source_content_hash: a0067b6cb2248255c683b89d0f33a77904c634d5c8eb91ff757554d01e8c03d6
+source_summary_hash: c62cc54e03de918c557206e61b9de53bea14eb1550d3fcf0634b3afc1913d6c5
+generated_at: '2026-12-18T02:48:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Parallel also observed that GPT‑6 Astra made more focused searches
-  and took fewer steps
+source_anchor: research and synthesize labor-market data in half the time and at half
+  the cost vs. prior models
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: dd45e4fb2b6ba9f4d1e82e0c7fcd3cb6759f50e3586548fb651f2a384e4da5d8
+  checked_at: '2026-12-18T02:49:56+00:00'
+  input_hash: 745d911df36ef30f41ec4f78c5962dc40c462354c5bcd9cecaf23c6446495180
 ---
 
-# Parallel cut research time and cost in half with GPT-6 Astra
+# Parallel cuts research task time and cost in half with GPT-6 Astra
 
-The article describes Parallel's test of GPT-6 Astra in a web research agent: collecting six categories of labor market statistics across four states over six months and compiling them into reports. The company reports research time and what it calls code costs each fell by about half versus previous models while maintaining quality. It also observed more focused searches, fewer steps, and considers parallel task delegation to multiple subagents more feasible.
+Parallel uses GPT-6 Astra for web-facing agent research tasks, cutting completion time by 50% and code cost by roughly 50% compared with its previous models. In one test, an agent was asked to research six labor-market statistics across four states over six months; GPT-6 Astra finished in half the time at comparable quality, with more focused searches, fewer steps, and the ability to delegate to parallel sub-agents.
 
 ## Practical use
 
-Provides a case reference for optimizing web research agents, allowing observation of search counts, token consumption, completion time, and answer quality, and assessment of whether parallel decomposition actually lowers total cost.
+Shows how GPT-6 Astra performs on multi-site information gathering and synthesized-report agent tasks, and illustrates shortening research workflows via parallel sub-agent division of labor—useful when evaluating the model for knowledge-work infrastructure.
 
 ## Evidence and limitations
 
-Results are from a company-reported single specific test; the article does not specify the comparison model, sample size, quality scoring method, or exact definition of code costs, so the halving cannot be generalized to all research tasks.
+The data comes from Parallel's self-reported tests, limited to task scenarios such as its labor-market statistics research; quality assessment is the company's own claim with no independent third-party verification.
 
 [Source](https://openai.com/index/parallel-cuts-time-and-cost-with-astra)

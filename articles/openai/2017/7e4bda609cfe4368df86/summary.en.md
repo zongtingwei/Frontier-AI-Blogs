@@ -1,30 +1,29 @@
 ---
 article_id: 7e4bda609cfe4368df86
-source_content_hash: e14e91cb4f905fb2f07702f67708dc1e33bae5fb0d054034892d04a5d09d076a
-source_summary_hash: ba62f2a4f7409964eb73c5fb1817d6bca784a2fa716a37547898e6276902c16e
-generated_at: '2026-11-13T10:51:31+00:00'
+source_content_hash: bb78639108f90ceef731a93c12cbf6a18f4f19b971159862ddbf59c68858297d
+source_summary_hash: ecfda8281bba926d9709825b14882c587629fc09da5404f62ccfcd223ed52227
+generated_at: '2026-12-18T02:48:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: it can still be confused in situations very different from what it’s
-  seen.
+source_anchor: given sufficient compute. In the span of a month
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: 1c91bfc8aaaaba84d289a707c15508c9312ef76796aba254e246bd690d2b8fa7
+  checked_at: '2026-12-18T02:49:50+00:00'
+  input_hash: c78f6acd0e73e3b1b575a57151bd7f9e0c0233f1e571cd92a7a1e9d229804598
 ---
 
 # More on Dota 2
 
-The article reviews how the Dota 2 1v1 bot progressed via self-play and system improvements from barely competing with skilled players to beating top professionals in about a month. The bot observed and acted through the game API, used win/loss and basic metric rewards, and relied on an item-build whitelist, a separately trained opening creep-blocking policy, and some manual adjustments. The article also discloses several exploitative strategies players found, plus cloud engineering details and replay data collected for later research.
+OpenAI describes how self-play reinforcement learning improved its Dota 2 1v1 bot in roughly one month from barely matching 7.5k MMR semi-pro players to beating top professionals including Dendi and Sumail, with the Dendi win on August 11 following the first RL results in March. The bot uses the same observation features and bot API actions as humans, trained under standard tournament rules with minor human tweaks. The post also lists three exploitation methods found by players at The International (creep pulling, Orb of Venom plus Wind Lace, and level-1 Raze) and details the cloud infrastructure for running Dota.
 
 ## Practical use
 
-It provides a real-world case of a competitive self-play system spanning interfaces, rewards, and training operations, and reveals the gap between top-tier match results and out-of-distribution robustness.
+Useful for understanding the timeline and evaluation methods (TrueSkill, matches against pros) by which self-play RL progressed from sub-human to superhuman play, plus training interface and reward design, and the data pipeline collecting 5.8 million expert replays for behavior cloning toward 5v5.
 
 ## Evidence and limitations
 
-The results apply to standard 1v1 rules and do not mean the full 5v5 game is solved; the system involved manual constraints and patches, and core algorithmic details were not disclosed at the time.
+Limited to 1v1 and does not cover 5v5; the agent's internal architecture is not disclosed. Match results come from official reports and simulated data, and the player-discovered exploits show the bot can still be beaten in situations outside its training distribution.
 
 [Source](https://openai.com/index/more-on-dota-2)

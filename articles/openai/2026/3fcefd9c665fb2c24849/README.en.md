@@ -1,17 +1,17 @@
-# Parallel cut research time and cost in half with GPT-6 Astra
+# Parallel cuts research task time and cost in half with GPT-6 Astra
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-22
 
-The article describes Parallel's test of GPT-6 Astra in a web research agent: collecting six categories of labor market statistics across four states over six months and compiling them into reports. The company reports research time and what it calls code costs each fell by about half versus previous models while maintaining quality. It also observed more focused searches, fewer steps, and considers parallel task delegation to multiple subagents more feasible.
+Parallel uses GPT-6 Astra for web-facing agent research tasks, cutting completion time by 50% and code cost by roughly 50% compared with its previous models. In one test, an agent was asked to research six labor-market statistics across four states over six months; GPT-6 Astra finished in half the time at comparable quality, with more focused searches, fewer steps, and the ability to delegate to parallel sub-agents.
 
 ## Practical use
 
-Provides a case reference for optimizing web research agents, allowing observation of search counts, token consumption, completion time, and answer quality, and assessment of whether parallel decomposition actually lowers total cost.
+Shows how GPT-6 Astra performs on multi-site information gathering and synthesized-report agent tasks, and illustrates shortening research workflows via parallel sub-agent division of labor—useful when evaluating the model for knowledge-work infrastructure.
 
 ## Evidence and limitations
 
-Results are from a company-reported single specific test; the article does not specify the comparison model, sample size, quality scoring method, or exact definition of code costs, so the halving cannot be generalized to all research tasks.
+The data comes from Parallel's self-reported tests, limited to task scenarios such as its labor-market statistics research; quality assessment is the company's own claim with no independent third-party verification.
 
 [Source](https://openai.com/index/parallel-cuts-time-and-cost-with-astra)

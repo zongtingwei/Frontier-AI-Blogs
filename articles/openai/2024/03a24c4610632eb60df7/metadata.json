@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "109ca6a0ee35f9772ff6b6a5df2e5e33706a3e822f5e8760c8e63876173b2812",
   "word_count": 911,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Engineers have used ChatGPT Enterprise to fix bugs, write documentation, architect new APIs, and more."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/match-group",
   "last_checked_at": "2026-12-18T02:26:43+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "45dcc904f4230de7e169becf9ef8fbd3cbc333d9877c6f7db3bde99a63ed2308"
 }

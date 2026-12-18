@@ -1,17 +1,17 @@
-# Introducing OpenAI’s new science blog
+# Our new blog for science
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-15
 
-OpenAI announced a science blog for sharing research findings, guidance on using models, and firsthand accounts from researchers, including work by OpenAI and its collaborators in the scientific community. The introduction highlights recent mathematical results, including proofs involving Navier–Stokes problems and results related to the quasi-Riemann hypothesis. Biology examples include using GPT‑Rosalind to analyze mouse brain cell data and using ChatGPT and Codex to identify candidate antibiotic molecules.
+OpenAI has launched a new science blog aimed at scientists and academic researchers, covering three areas: research and new discoveries; methods and practical guidance for using models in scientific computation, data analysis, literature exploration, and experiment planning; and usage experiences and discussion from researchers. Recent examples cited include a mathematical proof result, the GPT-Rosalind agent analyzing millions of mouse brain cell data in 32 minutes, and researchers using ChatGPT and Codex to screen potential antibiotic molecules later validated in the lab.
 
 ## Practical use
 
-The introduction outlines the blog’s focus on research findings, methodological guidance, and community perspectives. It also provides entry points to specific examples of AI applications in mathematics and biology cited by OpenAI.
+The post explains the blog's scope and sections and serves as an entry point for tracking AI applications in math and biology, with method content including how to verify model results and stated limitations.
 
 ## Evidence and limitations
 
-This is only an introductory page, containing brief descriptions of linked work as presented at the time, without research details. The mathematical and biological results are reported by OpenAI and require verification against the original papers.
+This is a blog announcement page that only outlines the sections and published example work; the specific methods and results of each case require reading the original articles. The mathematical proof, biological data analysis, and wet-lab validation are different types of evidence and should not be conflated.
 
 [Source](https://openai.com/index/our-new-blog-for-science)

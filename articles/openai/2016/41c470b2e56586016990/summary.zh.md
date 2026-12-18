@@ -1,22 +1,28 @@
 ---
 article_id: 41c470b2e56586016990
-source_content_hash: 52e05bd3d7d9f62c434bed006e3a638e244ed953419ac9d595a4ee763f98a732
-generated_at: '2026-11-13T07:54:22+00:00'
+source_content_hash: aebdc8c6bec33a61dcc18334267a1ebfdbd064e0d1bc0911c2628d83b0925912
+generated_at: '2026-12-18T02:47:46+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 967947ca397350
-source_anchor: We’re just getting started on these projects, and the details may change
-  as we gain additional data.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: aebdc8c6bec33a61dcc1
+source_anchor: Defining a metric for intelligence is tricky, but we need one to measure
+  our progress
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:46+00:00'
+  source_content_hash: aebdc8c6bec33a61dcc18334267a1ebfdbd064e0d1bc0911c2628d83b0925912
+  reading_scope: full_text
 ---
 
-# OpenAI 的早期技术目标
+# OpenAI 技术目标介绍页
 
-文章介绍 OpenAI 当时的技术规划：构建持续演进的智能评估指标，衡量单一智能体在多种环境中实现用户预期目标的能力，并计划统一游戏、机器人和语言任务的动作与观察空间。除基础研究外，团队围绕家务机器人、能执行复杂语言指令并主动澄清歧义的智能体，以及能解决初始评估中各类游戏的智能体开展项目，目标是发展通用学习算法。
+博客介绍 OpenAI 当时的技术目标：构建通用智能度量（基于 OpenAI Gym 环境的统一动作与观察空间），并围绕三个项目开展研究——让现成硬件机器人完成基本家务、构建能理解自然语言指令并在含糊时请求澄清的 agent、用单个 agent 解决度量中的各类游戏。博客称各项目共享研究核心，细节可能随数据增加而调整，并计划后续补充更多项目。
 
-**阅读价值：**有助于理解其早期如何把跨环境评估、具体应用项目与通用算法研究联系起来。
+**阅读价值：**可用于了解 OpenAI 早期（发布时）的研究方向与度量框架设定，以及其将机器人、语言、游戏作为通用学习算法试验路径的思路。
 
-**证据与限制：**这是项目初期的目标声明，作者明确细节可能调整；不能将规划中的机器人、语言理解能力或统一评估体系视为已完成成果。
+**证据与限制：**仅为早期规划性介绍页，无实验数据或结果；博客明确表示项目刚起步、细节可能变更，不能视为已实现的能力。
 
 [原文](https://openai.com/index/openai-technical-goals)

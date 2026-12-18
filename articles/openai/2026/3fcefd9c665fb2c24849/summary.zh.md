@@ -1,22 +1,28 @@
 ---
 article_id: 3fcefd9c665fb2c24849
-source_content_hash: 287f593dc9eeb171172e32ee74a4afbd61ec0c86954776dcacb23930cfd2d89c
-generated_at: '2026-11-13T06:29:36+00:00'
+source_content_hash: a0067b6cb2248255c683b89d0f33a77904c634d5c8eb91ff757554d01e8c03d6
+generated_at: '2026-12-18T02:46:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: bf55e9b51d2259
-source_anchor: Parallel also observed that GPT‑6 Astra made more focused searches
-  and took fewer steps
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a0067b6cb2248255c683
+source_anchor: research and synthesize labor-market data in half the time and at half
+  the cost vs. prior models
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:46:41+00:00'
+  source_content_hash: a0067b6cb2248255c683b89d0f33a77904c634d5c8eb91ff757554d01e8c03d6
+  reading_scope: full_text
 ---
 
-# Parallel 报告借助 GPT‑6 Astra 将研究耗时与成本减半
+# Parallel 使用 GPT-6 Astra 将研究任务时间与成本减半
 
-文章介绍 Parallel 将 GPT‑6 Astra 用于网络研究智能体的一次测试：收集四个州、六个月内的六类劳动力市场统计，并汇总成报告。公司报告，相较此前模型，研究耗时与文中所称的代码成本均下降约一半，同时维持研究质量。它还观察到搜索更聚焦、步骤更少，并认为将任务交给多个子智能体并行处理更具可行性。
+博客介绍 Parallel 公司在面向网络的智能体研究任务中采用 GPT-6 Astra，相比此前模型将研究任务完成时间缩短 50%，代码成本降低约 50%。在一个测试中，智能体被要求研究四个州六个月内六项劳动力市场统计数据，GPT-6 Astra 以一半时间完成并保持同等质量，同时搜索更聚焦、步骤更少，还可将任务分派给子智能体并行执行。
 
-**阅读价值：**为网络研究智能体的优化提供案例参考，可同时观察搜索次数、token 消耗、完成时间及答案质量，并评估并行拆分是否真正降低总体成本。
+**阅读价值：**了解 GPT-6 Astra 在多网站信息搜集与综合报告类智能体任务中的实际效率表现，以及通过子智能体并行分工缩短研究流程的做法，可供评估该模型用于知识型工作基础设施时参考。
 
-**证据与限制：**结果为企业报告的一次特定测试；原文未说明对照模型、样本规模、质量评分方法及代码成本的具体口径，不能外推为所有研究任务都可减半。
+**证据与限制：**数据来自 Parallel 公司自报的测试结果，仅涉及其劳动力市场统计研究等任务场景，质量评估由公司自述，未提供独立的第三方验证。
 
 [原文](https://openai.com/index/parallel-cuts-time-and-cost-with-astra)

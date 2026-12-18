@@ -1,30 +1,30 @@
 ---
 article_id: 42d947529fca2091a874
-source_content_hash: 5f135276941ef810edebba92dd9fc9309aef689b2f3cb14b578588ae3f59b374
-source_summary_hash: 99ed9502cf2a4b0b80d9dc3f177c474f6366175a5edce2cbcf5ccfd23f67db7a
-generated_at: '2026-11-13T10:46:56+00:00'
+source_content_hash: 0434cfa185a69db93e3a823c6ac45528bab26c1544e4c779e43fa1b98e982a1a
+source_summary_hash: bf92a8c77c2e54c140e9e90b737faf807adb7efef1e854030f740059198d0aa1
+generated_at: '2026-12-18T02:48:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: all eight scholars producing an exciting final project showcased at
-  Scholars Demo Day at OpenAI.
+source_anchor: experienced engineers working in software, medicine, physics, child
+  development and other fields
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:52+00:00'
-  input_hash: fcc9a1bd5c5fbc82079a3199367ad9a7249e37262fcb22545abf02da702a28df
+  checked_at: '2026-12-18T02:49:48+00:00'
+  input_hash: c542021dee169390420e951bf17b0b68e6898b7963c6426d9786e5578482d650
 ---
 
 # OpenAI Scholars 2019: Final projects
 
-A brief recap of the second OpenAI Scholars cohort's completion, with all eight scholars presenting final projects at Demo Day. The participants came from fields including software, medicine, physics, and child development, and began hands-on machine learning work after three months of educational resources and mentor support. The page does not describe the specific projects.
+The blog wraps up the second OpenAI Scholars cohort: eight scholars transitioned from experienced roles in software, medicine, physics, child development and other fields into machine learning practitioners over three months, using OpenAI's educational resources and community mentorship, and presented final projects at Scholars Demo Day. The post frames the program as demonstrating the accessibility of machine learning and notes that applications for the next cohort will open in July. AWS provided compute credits to the scholars.
 
 ## Practical use
 
-Serves as a record of a program for helping people from other fields move into machine learning practice, illustrating its combination of self-driven learning, educational resources, and mentor support.
+Shows how the OpenAI Scholars model (educational resources plus mentorship) worked in practice, and how its public materials such as Spinning Up in Deep RL can support self-study in deep reinforcement learning.
 
 ## Evidence and limitations
 
-It is a short event announcement with no project methods, data, evaluations, or long-term follow-up, so program quality or training outcomes cannot be compared or quantified from it.
+The original post does not list the eight projects' content, technical details, or results, offering only an overview; the demo descriptions come from OpenAI itself, so the quality of the scholars' work cannot be assessed from this source.
 
 [Source](https://openai.com/index/openai-scholars-2019-final-projects)

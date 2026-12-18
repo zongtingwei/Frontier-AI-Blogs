@@ -1,30 +1,30 @@
 ---
 article_id: fc3184f921017df741cd
-source_content_hash: c2a4cea99cd3c2ac42d9b4e348dcde835baa7b469892d820e6708b5eac02732b
-source_summary_hash: f80e91c30aadf498d4ece4274d69d2e61385cd7c4f30f556f353711833897173
-generated_at: '2026-11-13T10:56:18+00:00'
+source_content_hash: 5e40bddd83613c499ac79ae5ed645a4ceccd7da4cd73dcd6098c7c3b3f7f933b
+source_summary_hash: 0f87f552294b5cd6bb55b44ed83e38e27be13bce89a0182d0189c4d867f2e1b7
+generated_at: '2026-12-18T02:48:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We use discrete communication actions (messages formed of separate,
-  word-like symbols) sent over a differentiable communication channel.
+source_anchor: we train them using reinforcement learning and, due to careful experiment
+  design, they develop a shared language
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: 3653edc015c461a8b89dbb2f5a9c0c905241d40a846efe0bc04748d6e67c41db
+  checked_at: '2026-12-18T02:49:49+00:00'
+  input_hash: 174b538f43f0a9deadfdfb0c87c81b4a880a5a21fa72913feeee4193f070288d
 ---
 
 # Learning to Communicate
 
-The article describes cooperative agents in a 2D environment learning a simple compositional language tied to perception and action via shared rewards. Training uses Gumbel-Softmax to approximate discrete messages, with speaking costs, a preference for compact vocabularies, and egocentric coordinate frames shaping interpretable symbols and compositional rules. The authors also show pointing and guiding behaviors when verbal communication is disallowed, and list connecting to human English as future work.
+OpenAI framed language emergence as a cooperative multi-agent reinforcement learning problem: agents in a 2D world coordinate via environmental actions and broadcast word-like symbols, using Gumbel-Softmax to approximate discrete communication decisions, with a differentiable channel during training that hardens into discrete outputs afterward. The blog reports that the resulting language shows grounded and compositional features, and describes three corrective measures: a cost per utterance, rewards for frequently used words proportional to usage frequency, and an egocentric coordinate system. Agents also collaborate through pointing, guiding, or pushing when textual communication is unavailable.
 
 ## Practical use
 
-Offers concrete experimental ideas for grounding and emergent communication research, especially how reward and environment design change the structure of communication protocols.
+Explains experimental design details of multi-agent language emergence, including the cooperative reward mechanism and differentiable communication channel, plus concrete methods (utterance cost, word preference, coordinate setup) for steering language toward interpretable, compositional forms.
 
 ## Evidence and limitations
 
-Results come from carefully designed simple environments, and compositionality is not guaranteed to emerge. English word meanings are researchers' interpretations of abstract symbols, not evidence that the agents understand English or language generally.
+The blog itself notes the language is very simple, covering only basic nouns, verbs, and commands like 'Go to'; some policies depend on the specific environment and could break if the world's geography changes. Whether the language scales with environmental complexity remains future work, and the link to human language is a hypothesis, not a verified conclusion.
 
 [Source](https://openai.com/index/learning-to-communicate)

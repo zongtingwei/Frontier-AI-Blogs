@@ -1,17 +1,17 @@
-# LY Corporation：将 OpenAI 融入用户服务与内部工作
+# LY Corporation 基于 OpenAI API 的 AI 应用案例
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-03-12
 
-文章介绍 LY Corporation 在 LINE、Yahoo! JAPAN 和内部工具中使用 OpenAI API，包括聊天助手、评论摘要、旅行规划，以及通过 RAG 检索内部资料的 SeekAI。公司报告截至 2024 年底已开发三十二项 AI 用例，并估算每年减少七十万至八十万工作小时；文章还列出由新功能和运营效率带动的中长期销售与生产率增长预测。
+博客介绍日本科技公司 LY Corporation（LINE、Yahoo! JAPAN 运营方，全球月活用户超 2 亿）使用 OpenAI API 的方式。公司于 2024 年 7 月全员部署基于 API 与 RAG 的内部工具 SeekAI，用于查询内部文档以缩短核验与询问时间；面向用户则在 LINE AI Assistant 中以 GPT-4o 驱动文本交互，并在 Yahoo! JAPAN 搜索中用 GPT-4 与 4o 摘要餐厅和商品评论、生成旅行计划。截至 2024 年 12 月，公司已落地 32 个 AI 用例，估计每年减少 70 万至 80 万小时工时。
 
 ### 用途
 
-可供大型互联网企业规划 AI 应用组合时参考，尤其是面向用户的内容服务与内部知识检索如何共享治理、培训和基础设施。
+了解大型互联网公司如何按数据安全（零数据保留、输入输出不用于训练、不做二次利用）评估供应商，以及如何通过治理、伦理与员工教育搭建企业级生成式 AI 基础设施的具体做法。
 
 ### 证据与限制
 
-工时节省为企业估算，销售和生产率金额为预测，用户满意度改善未提供量化方法；文中的数据保留与使用说明属于该案例陈述，不能推广为所有 OpenAI 产品的统一条款。
+销售增长 1100 亿日元、生产效率价值 100 亿日元均为公司中长期预期而非已实现结果；工时节约为 LY Corporation 自报估计。数据来自官方客户案例，无独立验证。
 
 [原文](https://openai.com/index/ly-corporation)

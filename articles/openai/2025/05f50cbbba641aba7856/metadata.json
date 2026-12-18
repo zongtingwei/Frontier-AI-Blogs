@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "3f6b3e71a1827bbf21c5e6cd47761a6b436019fb159a3ac442375ff87c38694d",
   "word_count": 1048,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agents SDK gives us step-level traces and observability by default. We can replay runs, inspect tool calls, and debug root causes instantly.",
+    "productivity": "we quickly expanded into dynamic actions for things like refunds, invoices, incident lookups"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-support-model",
   "last_checked_at": "2026-12-18T02:26:39+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   ],
   "page_published_at": "2025-09-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0bfa4dc597fae24fb8bdfad1d8d905af968ee4c64cfb7104f2a97c0b145779cd"
 }

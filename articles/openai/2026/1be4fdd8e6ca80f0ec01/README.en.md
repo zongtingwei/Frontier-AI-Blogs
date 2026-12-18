@@ -4,14 +4,14 @@
 
 Published: 2026-11-04
 
-OpenAI announces its intent to acquire Pierre to expand Codex's tools for building, understanding, and reviewing code and to fit Git workflows where developers and agents work in parallel. Codex already used Pierre's Trees and Diffs libraries for file navigation and change review, and the article also describes in-diff editing, syntax highlighting, and the Code Storage service. OpenAI commits to keeping Pierre's open-source projects open and continuing to contribute to them, with plans to integrate Code Storage into Codex gradually after the deal closes.
+OpenAI announced it will acquire Pierre Computer Company, Inc., developer of Code Storage and several open-source developer tools. Pierre's Trees and Diffs libraries are already used in the Codex app for file browsing and code change review; Diffs' Edit mode allows directly modifying code lines during review, and the newly released Highlights provides real-time syntax highlighting as text is typed or agents stream output. The company says Pierre's open-source projects will remain open source, Code Storage customers can continue using the service after closing, and its functionality will be gradually integrated into Codex.
 
 ## Practical use
 
-Helps readers understand the acquisition's technical focus, including code review interactions, Git history management, and the development tools needed for agent collaboration.
+Shows the direction of integrating Pierre's code browsing and review tools and Git workflows into Codex, and clarifies what happens next for Code Storage customers and open-source users.
 
 ## Evidence and limitations
 
-The deal was not complete at the time and remained subject to regulatory approval and other closing conditions. Product integration and future platform capabilities were plans, with no delivery timeline announced.
+The acquisition remains subject to customary closing conditions and regulatory approval, and the two companies operate independently until then. All goals are official statements, with no specific timeline or product details provided.
 
 [Source](https://openai.com/index/openai-to-acquire-pierre)

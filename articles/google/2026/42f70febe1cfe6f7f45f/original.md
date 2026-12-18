@@ -1,15 +1,15 @@
-# AlphaProof Code: Verifying Signal's Security at the Machine-Code Level
+# Formally Verifying Signal's Security at the Machine-Code Level
 
-Source: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+Source: https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf
 
 ## Page 1
 
-2026-11-10
+2026-12-16
 
 
 
-AlphaProof Code: Verifying Signal’s Security at
-the Machine-Code Level
+Formally Verifying Signal’s Security at the
+Machine-Code Level
 Swarat Chaudhuri1 , Andrew Ferraiuolo1 , Anton Kovsharov1 , Tej Chajed1 , Sam Schlesinger2 , Karn Seth2 ,
 Jonathan Katz2 , Charles Sutton1 and Pushmeet Kohli1
 1 Google DeepMind, 2 Google
@@ -17,555 +17,1484 @@ Jonathan Katz2 , Charles Sutton1 and Pushmeet Kohli1
 
 
 
-We introduce AlphaProof Code, a multi-agent AI framework for formal software specification and
-verification that we used to prove key security properties of libsignal, the Signal protocol’s reference
-implementation, at the machine-code level. AlphaProof Code consists of a human-guided agent for
-writing Lean specifications of code, a formal semantics of AArch64 machine code, and a team of
-autonomous prover agents whose proofs are accepted only if Lean’s kernel checks them against the
-approved specification. Applied to libsignal, our agents generated about 6.5 million lines of machine-
-checked Lean proof code, resting on about 26,000 lines of trusted specifications and AArch64 semantics.
-The proofs cover Signal’s post-quantum PQXDH handshake and Triple Ratchet, establishing forward
-secrecy, authentication, post-compromise security, and handshake secrecy. They are the first proofs
-connecting protocol-level security guarantees to the unmodified code of a widely used cryptographic
-protocol implementation. The results suggest that AI can make formal verification, historically too
-expensive for most software, practical for real-world systems. Our Lean development is available at
-https://google-deepmind.github.io/code-verification.
+Formal verification is an approach to software correctness in which one mathematically proves that
+a program satisfies a logical specification. While the method provides rigorous guarantees, it has
+historically been difficult to scale to real-world software. Here we show that advances in AI-based
+mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework
+in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof
+assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key
+security properties of the compiled machine code of libsignal, the reference implementation of the
+Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000
+lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of
+Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of
+a widely deployed cryptographic implementation, and show that contemporary AI agents can verify
+real-world software down to machine code.
 
 
 1. Introduction
-Ensuring that the software that powers our world is correct and secure is one of the longest-standing
-challenges in computing [98]. Today, assurance primarily comes from testing, bug finding, and code
-review. However, reactive bug finding has inherent limitations, even when applying advanced AI
-systems for cyber-defense [29, 10, 77] to find and fix bugs quickly. An alternative is formal verification
-[54, 60, 61], where one specifies the correctness and security properties that a software system must
-enforce and then mathematically proves that the system satisfies them. Such a proof rules out every
-bug or attack that would violate those properties.
-    For all of its potential benefits, formal verification is notoriously difficult. While there have
-been heroic efforts to verify important, complex systems, they come at a high cost. The formally
-verified seL4 microkernel—perhaps the biggest success story in the field—took twenty person-years to
-verify [66]; the CompCert verified C compiler [73] took six. Further, in these successful examples, the
-source code of the system was written specifically with verification in mind. Verification of pre-existing
-industrial-strength code, such as a production library as compiled by an optimizing compiler, is even
-harder, as the prover cannot modify the code to make the proof simpler. Such labor costs are untenable
-for all but the most mission-critical domains.
-    In this paper, we show that recent AI advances can drastically reduce these costs. We present
-AlphaProof Code (Figure 1), a framework in which a human user and AI agents collaboratively
-write Lean [45] specifications of real-world code, and, once the user has vetted a specification, a
-team of autonomous agents proves that the code satisfies it. We used the framework to verify key
-security properties of libsignal, the reference implementation of the Signal protocol [91, 74], at
-the machine-code level. Our results are a significant milestone towards a grand challenge launched
-in April 2026 [23], and achieving them would have required years of expert labor with earlier tools.
+Ensuring that the software that powers our world is correct and secure is among the longest-standing
+challenges in computing [1]. Today, assurance primarily comes from testing, bug finding, and
+code review. AI can make these methods more effective [2–4], but even then they can only reveal
+bugs, not establish absence of all bugs [5]. An alternative is formal verification [6–8], in which one
+mathematically specifies a software system’s correctness and security requirements and then proves
+that the system satisfies them. Such a proof rules out every bug or attack that would violate the
+specification.
+    For all its potential benefits, formal verification is notoriously difficult. The proof of the seL4
+microkernel—perhaps the biggest success story in the field—took eleven person-years [9]; the
+CompCert verified C compiler [10] took six. Moreover, in those examples, the source code of the
+system was written specifically with verification in mind. Verification of pre-existing industrial-strength
+code, such as a library as compiled by an optimizing compiler, is even harder, as the verifier cannot
+modify the code to streamline or simplify the proof.
+    Here we show that contemporary AI agents can formally verify the security of pre-existing
+production software down to its machine code. We present AlphaProof Code (Fig. 1), a framework
+in which a human user and AI agents collaboratively write Lean [11] specifications and then, once
+the user has vetted those specifications, a team of autonomous agents proves that the machine
+code satisfies them. We used the framework to verify key correctness and security properties of a
+compiler-generated machine-code implementation of libsignal, the reference implementation
+of the Signal cryptographic protocol [12, 13]. Our results are a major milestone towards a grand
+challenge launched in April 2026 [14].
+    Our target, Signal, is the de facto global standard for end-to-end encrypted messaging. In addition
+to the standalone Signal application, variants of the protocol are deployed in WhatsApp, Meta’s
 
-
+Corresponding author(s): swarat@google.com, pushmeet@google.com
 © 2026 Google. All rights reserved
 
 ## Page 2
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
- 1 Specification                                                              3 Proof
-
-                   reviewers
-
-
-                               critique
-   research papers                                       Lean spec
-  models, properties                               drafts                                                                 theorems,
-                                                                                                                            proofs
-                                                                                                       proofs
-                                spec-writer
-                                                                                                                              ⊢
-                                             approves                                                rejected
-      user
-                                                                                                                     Gatekeeper
-                                                                                   prover team                       Lean,
-                                                                                    orchestrator,                    comparator
- 2 Code                                                                             workers, . . .
-
-               rustc                 0110      runs on
-      .rs                            1001                       ISA
-                                     0111
-
-  libsignal,               libsignal-cli                     AArch64
-     spqr                         AArch64                   semantics
- unmodified Rust                 executable                                         AI agent with untrusted output        trusted
-                                          executable in Lean
-
-
-Figure 1 | The AlphaProof Code workflow. (1) A specification-writer agent works with the user to
-turn models and properties from the literature into a Lean specification. Reviewer agents critique
-each draft, and the user approves the result. (2) The unmodified Rust code is compiled with the
-standard compiler, and the executable is loaded into Lean together with a semantics of AArch64. (3)
-A team of prover agents proves the specification about the executable. If the specification is vacuous or
-otherwise incorrect, the provers can propose amendments, which are approved based on the user-set
-policy or explicit judgment. A gatekeeper agent accepts a proof only if Lean’s kernel checks it and
-the Lean comparator confirms that it proves exactly a held-out copy of the specification. Shaded
-items are the ones a reader must trust. In addition, the results trust Lean’s kernel, the security of
-the cryptographic primitives (stated as assumptions in the computational proof and idealized in the
-symbolic proof), and the contracts of some routines that the executable calls (§4).
-
-
-    Signal (§3) is the de facto global standard for end-to-end encrypted messaging. It protects the
-communications of billions of people worldwide: in addition to the standalone Signal application,
-variants of the protocol are deployed in WhatsApp, Meta’s Messenger app, and Google Messages.
-The protocol includes sophisticated components such as the PQXDH handshake [69] and the Triple
-Ratchet [48], which are designed to ensure the security of messages even when some of the keys are
-compromised, and even against future adversaries with access to a quantum computer.
-    There is a long line of work on formal security verification of cryptographic protocols [49, 31,
-17, 86, 15], including Signal [43, 28, 52, 40]. However, all of these efforts target abstract protocol
-models, verification-friendly reimplementations, implementations modified to simplify verification, or
-narrower properties such as crash-freedom (§8). By contrast, we give the first proofs of protocol-level
-security properties for a widely deployed, unmodified implementation of a cryptographic protocol.
-More generally, our work shows that AI can verify machine code against rich specifications from
-the research literature, including properties of the interaction between a stateful program and an
-adaptive adversary.
-   We link libsignal into a small command-line harness and compile it with the stock rustc
-compiler to AArch64 Linux machine code, with low-level cryptographic primitives specified by contracts
-(§4). We use AlphaProof Code to verify the code’s security in the two standard models of protocol
-
-
-                                                                                                                                      2
-
-## Page 3
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-security: the symbolic model (aka the Dolev–Yao model) [49], which treats those cryptographic
-primitives as abstract “black boxes” achieving standard security properties, and the computational
-model [56], which bounds an efficient attacker’s success probability by the hardness of the underlying
-primitives.
-    Our specification-writing agents start with established symbolic [40, 28] and computational [7, 52]
-specifications for Signal and adapt them to Lean. However, the existing specifications do not take us all
-the way, as they analyze the handshake and the ratchet separately and predate Signal’s post-quantum
-ratchet. With human guidance, our agents extend these specifications to the protocol as deployed.
-Our agent-written proofs of these specifications establish forward secrecy, post-compromise security,
-and message confidentiality and authenticity directly for the compiled binary (Table 1, §5.1, §5.2),
-against classical attackers, and, in the symbolic model, handshake secrecy against a future quantum
-attacker.
-    Our proofs amount to about 6.5 million lines of Lean. The statements and definitions a reader must
-read and trust are about 18,000 lines of code in our repository, plus about 8,000 lines of the AArch64
-semantics and the symbol names in a Lean representation of the compiled machine code, whose
-bytes Lean checks against the executable. To check that our specifications catch real mistakes, we re-
-introduced two previously fixed libsignal bugs [40] and proved in Lean that the resulting binaries
-violate our symbolic security theorems (§6). Our Lean development, with all specifications and proofs,
-is available at the website https://google-deepmind.github.io/code-verification.
+Messenger app and Google Messages. The protocol includes an initial handshake [15] between two
+communicating parties to establish a shared key, and a ratchet protocol [16] for updating that key
+that limits the damage in case keys are compromised. Both pieces have recently been expanded to
+protect against future adversaries with access to a quantum computer. Our proofs establish security
+requirements including forward secrecy, post-compromise security, and message confidentiality and
+authenticity against classical attackers, and guarantee that recorded conversations remain secret even
+against future quantum attackers (Table 1).
+   There is a long line of work on formal verification of cryptographic protocols [17–21], including
+Signal [22–25]. However, these efforts target abstract protocol models or (re)implementations
+modified to simplify verification, rather than compiled machine code. By contrast, we give the first
+proofs of protocol-level security properties for a widely deployed, unmodified implementation of a
+cryptographic protocol. More generally, our work shows that AI can verify machine code against rich
+specifications encompassing computational security definitions.
+    Our machine-checked proofs amount to about 4.0 million lines of Lean. The statements and
+definitions a human reviewer must read and trust consist of about 15,000 lines of Signal-specific code,
+plus about 15,000 lines of infrastructure definitions such as the formal semantics of machine code.
+The project took about 20 person-weeks of human effort, spent on directing agents and on writing
+and reviewing specifications; no author wrote proof code.
+   To check that our specifications catch real mistakes, we reintroduced four previously fixed
+libsignal vulnerabilities [25, 26] and also evaluated 17 synthetic and 46 independently writ-
+ten realistic bugs injected into libsignal. We proved in Lean that the resulting in-scope buggy
+executables violate our specifications. Our Lean development, with all specifications and proofs, is
+available at https://github.com/google-deepmind/code-verification.
+    Two broad lessons emerge from our work. First, formally verifying unmodified machine code
+at scale—out of reach even a few months ago—is now practical. Agents can also help discover new,
+reusable proof techniques that simplify subsequent verification efforts. Second, the main bottleneck
+in formal verification has shifted from proofs to specifications, requiring new ways to ensure that a
+specification captures human intent.
 
 
 2. AlphaProof Code
-AlphaProof Code (Figure 1) is a framework for human–AI collaboration on the formal specification
-and verification of real-world software. The framework is based on a simple principle: The majority
-of human effort in software verification now lies in engineering the specification, the formal statement
-that is proved and its assumptions about how the machine code executes. Previously, the expertise
-and labor required to write proofs was a bottleneck to large-scale formal verification, but this is no
-longer the case. As we demonstrate, even large proofs about software can be written by teams of AI
-agents once a specification is fixed, and the proof agents can work autonomously: since the proof is
-ultimately checked by the Lean kernel, the reliability of the results does not depend on the reliability
-of these proving agents.
-     For large, complex systems, AI assistance can reduce the cost of specification writing and assurance
-but not completely replace human judgment and review. Based on these observations, we propose
-that human authors select what to prove, resolve ambiguities, evaluate security trade-offs, and make
-all final decisions, while AI agents draft and test specifications under human direction.
-   We now describe the four components of AlphaProof Code (Figure 1) in turn.
+Specifications and proofs in AlphaProof Code are written in Lean [11], a programming language and
+proof assistant in which definitions, theorem statements and proofs are all written as code, and a
+small trusted program called the kernel checks every proof step by step.
+   Because Lean proofs are machine-checked, the reliability of AlphaProof Code’s results does
+not depend on the proving agents but on the correctness of the specification. AI can reduce the
+cost of writing and checking specifications, but deciding what a specification should say requires
+human judgment. In AlphaProof Code, therefore, human authors decide what to prove, resolve
+ambiguities, weigh security trade-offs, and approve specifications, while AI agents refine specifications
+under human direction. Agents then attempt to prove that the machine code satisfies the approved
+specifications.
+    AlphaProof Code works in three stages (Fig. 1): an AI agent writes a specification under the
+user’s guidance; the code is compiled and given a formal semantics; and a team of AI agents proves
+the code satisfies the specification, with every proof checked by a gatekeeper agent. All agents are
+general-purpose coding agents whose behavior is defined by skills, i.e., natural-language documents
+that describe an agent’s task, the sources it should consult and the checks it must perform.
 
 
-2.1. Specification Writing
+                                                                                                        2
 
-A specification in AlphaProof Code consists of a set of Lean theorem statements together with every
-definition they depend on, such as models of the code’s environment. The specification defines what
-correctness and security mean for the program, and what classes of bugs and attacks the proof
-excludes. The specification must be trusted, meaning that the validity of the final result depends
-on getting it right, and it cannot be automatically checked—a flaw could weaken the guarantee the
-theorem provides (shaded in Figure 1). By contrast, the multi-million-line proofs produced by AI
-agents are untrusted: any logical error in a proof is rejected by Lean’s kernel, preventing the proof from
-going through. The trusted definitions and theorem statements in the specification build on knowledge
+## Page 3
 
-                                                                                                        3
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+ 1 Specification                                                                 3 Proof
+
+                  reviewers
+                                                                                                  ProofLib
+                                                                                                  untrusted
+                              critique                                                            proof tools
+                                                          Lean spec              uses, builds
+  research papers
+  models, properties                               drafts                                                                   theorems,
+                                                                                                                              proofs
+                                                                                                            proofs
+                               spec-writer
+                                                                                                                                 ⊢
+                                             approves                                                     rejected
+     user
+                                                                                                                        Gatekeeper
+                                                                                       prover team                      Lean,
+                                                                                       orchestrator,                    comparator
+ 2 Code                                                                                workers, . . .
+
+               rustc                0110        runs on
+      .rs                           1001                         ISA
+                                    0111
+
+ libsignal,                    libsignal                      AArch64
+    spqr                         AArch64                     semantics
+unmodified Rust                 executable                                             AI agent with untrusted output        trusted
+                                         executable in Lean
+
+
+Figure 1 | The AlphaProof Code workflow. (1) A specification-writer agent works with the user to
+turn models and properties from the literature into a Lean specification. Reviewer agents critique and
+test each draft, and the user approves the result. (2) The unmodified Rust library is wrapped in a
+small command-line harness and compiled with the standard compiler, and the resulting executable is
+loaded into Lean together with a semantics of AArch64. (3) A team of prover agents establishes that
+the executable satisfies the specification, assisted by ProofLib, an untrusted library of proof tools that
+agents also help build. If the specification is vacuous or otherwise incorrect, the provers can propose
+amendments, which are approved based on the user-set policy or explicit user judgment. A gatekeeper
+agent accepts a proof only if Lean’s kernel checks it and the comparator tool confirms that it proves
+exactly a held-out copy of the specification. Items highlighted in orange are the ones a reader must
+trust. In addition, the proofs trust Lean’s kernel, and translating the theorems into real-world security
+guarantees relies on the assumed security of the underlying cryptographic primitives.
+
+
+Specification writing. A specification in AlphaProof Code consists of Lean theorem statements
+together with every definition they depend on, such as models of the environment in which the code
+runs and of the attacker. The specification is trusted, meaning that a flaw in it could weaken the
+guarantee, which Lean does not prevent. By contrast, the multi-million-line proofs produced by agents
+are untrusted, since Lean’s kernel rejects any logical error in them.
+    A specification-writer agent drafts the specification under the user’s guidance, building on the
+existing research literature when possible. Reviewer agents evaluate each draft for faithfulness to its
+sources and for strength. They also test specifications: as in vacuity detection in model checking [27],
+they prove that each theorem’s hypotheses are jointly satisfiable and met by concrete executions, and
+as in mutation testing [28], they inject natural bugs into the code and prove that the theorem fails
+for the mutated executable. Once the user approves the final specification, its git commit becomes
+the baseline against which the gatekeeper checks proofs.
+
+
+Program semantics. Any code-verification effort needs a mathematical model, or semantics, of
+how code executes. Ours covers machine-code executables for 64-bit Arm processors (AArch64)
+running under Linux. It takes an executable as a list of bytes and relates its inputs (command-line
+
+
+                                                                                                                                       3
 
 ## Page 4
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-available in research papers and standards. The definitions can also include extern contracts that
-define assumptions about parts of the system that are outside the scope of the verification campaign.
-For the Signal proofs, the trusted computing base is described in §5.3.
-    All agents in AlphaProof Code, including the specification writer, are general-purpose coding
-agents whose behavior is defined by skills: natural-language documents that describe an agent’s task,
-the sources it should consult and the checks it must perform. The specification-writer agent drafts
-trusted theorems and definitions under close guidance from the user. A pool of reviewer agents checks
-that a draft is faithful to its sources and to the implementation.
-   Even when a model from the literature exists, it can take many rounds of iteration between the
-user and the agents to arrive at a good specification. For instance, prior formal models of Signal
-analyzed its initial handshake and its ratchet separately. Our specifications had to compose these
-models and cover Signal’s new post-quantum ratchet (§5.1, §5.2), and this took several rounds of
-drafts and review. The user reviews, revises, and approves the specification before any proofs are
-written, and its git commit becomes the baseline that the gatekeeper later checks proofs against.
-    Much of this iteration is designed to ensure the specification’s strength. A theorem that makes
-overly restrictive assumptions on the inputs, asserts only weak properties of the output, or places
-too few constraints on existentially quantified witnesses can hold even for buggy code. For instance,
-the computational security proof states that there exists a reduction from an attack on the protocol
-to a violation on an underlying assumption (§5.2.2). If a mistake in the specification weakens the
-capability of the attacker, then the security guarantee is also weakened. This is the sort of mistake
-that the iteration is designed to prevent.
-    For this reason, we use several techniques to test the specifications and assure their quality. Human
-authors review the specification; even so, specifications are like any large software artifact, in that
-human review is not expected to detect all bugs in a large codebase. Therefore, AlphaProof Code also
-includes several means of automated testing. First, reviewer agents are asked to provide reviews from
-a skeptical perspective, and in our experience were effective at detecting soundness and strength
-issues in the specification. Second, the prover agents create theorems to check the specification’s
-quality, which are formally proved. For example, contradictory hypotheses make a theorem vacuous,
-so the agents also prove that the hypotheses are jointly satisfiable and that the theorems’ premises
-are met by concrete executions, in the spirit of vacuity detection in model checking [20, 70]. Third,
-mutation testing in software engineering is a well-known technique for evaluating the effectiveness
-of test suites by injecting artificial mistakes into the code and seeing if the test suite fails [47, 64].
-To test specifications this way, agents add natural bugs to the code, such as skipping the ciphertext
-MAC verification in Signal, and prove that the security theorem is false when applied to this mutated
-binary. Finally, we check that the specifications would have prohibited historical bugs in the system
-(§6), again in the sense that the symbolic security theorem is provably false.
+arguments, standard input, and files) to its possible outcomes (exit code, standard output, and the
+updated files). For the theorems to apply to real executions, the semantics must be sound: every
+behavior of the real hardware and operating system must correspond to a possible run. This soundness
+property cannot be proved without verifying the hardware and Linux, which is outside our scope.
+We therefore keep the trusted definitions small (around 15,000 lines of Lean) and test our model’s
+instruction execution in lockstep against an Arm emulator and a reference model derived from Arm’s
+official specification [29, 30]. To test program loading and Linux system calls, we also run complete
+executables on both our Lean model and a standard Linux emulator, confirming that their outputs
+and updated files match byte for byte.
 
 
-2.2. Machine-Code Semantics
+Proof library. The semantics describe the effect of each instruction, which is too fine-grained for
+code with hundreds of thousands of instructions. To make proofs tractable for agents, AlphaProof
+Code pairs the semantics with ProofLib, a library of rule-based proof tools. At its core is a program
+logic in the style of separation logic [31]. Program logics assign contracts—statements of assumptions
+and guarantees—to functions in a codebase. The contracts in our separation logic spell out the part of
+memory that a function is allowed to touch, are proved once for each function, and are reused at every
+call. On top of this logic, ProofLib automates the routine parts of machine-code proofs: stepping
+through instruction sequences, translating compiled functions into a simpler form and solving bit-level
+arithmetic and memory obligations.
+    Like the proofs themselves, none of ProofLib needs to be trusted: Lean’s kernel checks every
+reasoning rule, translation and solver output against the semantics. This allowed us to use agents
+extensively while building ProofLib. In particular, we compared competing library designs built
+by agents in parallel and tested alternative proof syntaxes on prover agents before settling on the
+version used in our final proofs.
 
-Our theorems are stated over a formal semantics of user-mode AArch64 Linux, written in Lean. The
-semantics takes an executable (an ELF binary) as a list of bytes and describes all of its possible runs as
-a relation between inputs, such as command-line arguments, standard input and the initial file-system
-state, and outcomes, such as the exit code, standard output and the final file-system state. The
-central definition, ElfRunsTo bin pre post, states that every run of bin from inputs satisfying
-pre ends in an outcome satisfying post, and that no run faults, for instance by reading unmapped
-memory. For the theorems to apply to real executions, the semantics must be sound: every behavior
-of the real hardware and kernel must be a possible run of the semantics. This cannot be proved, since
+
+Verifying software libraries. Libraries such as libsignal are not executable on their own. To
+verify a library, we wrap it (unmodified) in a small command-line harness written as an ordinary Rust
+program and state theorems about complete runs of the resulting executable. Each run performs
+one operation, and all state that persists between runs lives in files. This gives specifications a
+simple, auditable interface. Theorems speak of command lines, files and exit codes rather than
+source-language functions and in-memory objects. The environment, including any attacker, acts
+only between runs, and every scenario a theorem covers can be replayed from a shell.
+
+
+Proof synthesis. Once a specification is approved, a team of AI agents decomposes and proves that
+the code satisfies it. The team operates without human intervention and has specialized roles for
+planning, sub-goal proving, build management, and integrating finished lemmas into shared libraries.
+Before committing effort to a sub-goal, agents first try to refute it so that time is not wasted trying to
+prove false statements.
+    Agents under pressure to prove a theorem can sometimes weaken it [32], for instance by altering
+an underlying definition so the theorem holds trivially [32, 33]. AlphaProof Code therefore never
+relies on an agent’s report that a goal is done. At the start of a campaign, a gatekeeper copies the
+approved specification into a directory that no other agent can write to, and accepts a proof only if
+the comparator tool [34] confirms that the proved statement and every definition it depends on are
+identical to the held-out copy, that the proof uses only Lean’s standard axioms, and that Lean’s kernel
+accepts the proof as valid.
+   Because even a vetted specification can misstate benign details of how the real code behaves, prov-
 
 
                                                                                                         4
 
 ## Page 5
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-the hardware and kernel are not formal objects. Consequently, our approach is to keep the trusted
-definitions small and test them extensively.
-     The semantics models a single-threaded, statically linked process. A machine state holds the
-general-purpose and SIMD/floating-point registers, the program counter, the condition flags, a byte-
-addressed memory with per-page permissions, and the files in the current directory. A decoder turns
-the bytes at the program counter into an instruction, and the effect of each instruction follows Arm’s
-machine-readable ASL specification [12, 13, 84]. Because code and data share one memory, writes to
-executable memory, accesses to unmapped memory and permission violations are faults, so a proof
-that a run terminates normally rules them out. Above the instruction level, a loader parses the ELF
-file, maps its segments and builds the initial stack, as Linux does when it starts a process. System
-calls are interpreted by a model of the calls the program uses: memory management, file and stream
-I/O, and exit. A run ends in one of two ways: it exits with an exit code, or it exits abnormally and
-faults due to an error, a panic, or an unmodeled instruction or system call. The semantics covers
-467 instructions and 31 system calls in 7,532 lines of Lean. It does not model threads, signals, the
-vDSO, dynamic linking, or files outside the current directory, so programs that rely on them cannot
-be verified.
-    The trusted parts of the semantics, namely the decoder, instruction semantics, memory model,
-loader and system-call model, contain only definitions. The program logic used in the proofs is
-not trusted: its separation-logic rules, weakest-precondition calculus and proof automation are all
-proved sound in Lean against ElfRunsTo. We validate the trusted definitions by intensive testing.
-Instruction execution is tested in lockstep against two independent oracles: the Unicorn emulator
-(whose code is derived from QEMU), and the Sail model of Armv9.4-A [14], derived from Arm’s
-official specification. The tests include single instructions, published test vectors, random instruction
-sequences and compiled Rust functions. The loader and the system-call model are tested against
-qemu-aarch64 on a large number of binaries.
-    Two features of the semantics matter for specifications. First, the semantics treats the physical
-memory available to the process as a finite input, and a run that exhausts it ends in an out-of-memory
-outcome. A theorem then either proves, given a lower bound on available memory, that no run
-exhausts it, or accounts explicitly for the runs that do (§5.2.4). It is assumed that the operating
-system provides physical memory if available. Second, a proof can hook a function, which is then a
-stub in the executable: a call to it is modeled with a trusted contract instead of executing code. This
-is how assumptions about cryptographic primitives enter a result, since their security cannot itself
-be proved, and it is also used for a few routines such as the functions that write files and standard
-output. Hooks are part of the specification and are reviewed carefully (§2.1).
+ing agents may propose small amendments to the specification. These are first sent to an independent
+critic agent responsible for assuring quality of the specification. The critic is instructed to reject any
+proposal that is not strictly true of the code or that would weaken the security guarantee. Humans
+then review the small, necessary amendments the critic has approved. The held-out specification can
+change only through these accepted amendments.
 
 
-2.3. Proof Synthesis
-
-Our proofs are produced autonomously by a team of agents with distinct roles, each defined by a skill.
-An orchestrator divides up the work and schedules agents but never edits Lean files itself. Each subtask
-is assigned to a proof worker. The main difficulty in a large team is managing context: each agent’s
-context window is limited, and state can be lost when the context is compacted. The orchestrator
-therefore groups workers under team leads, each responsible for a larger, longer-running goal. A
-lead absorbs the back-and-forth with its workers and sends the orchestrator short summaries of open
-obligations, completed lemmas and blockers. Agents also try to falsify a goal before work on it starts,
-to avoid wasting resources on unprovable subgoals.
-   A few fixed roles keep the shared codebase coherent as the proofs grow. An architect designs, and
-periodically revises, the high-level decomposition of the proof. An integrator merges verified proofs
+3. Results
+We used AlphaProof Code to prove several key security properties of the compiled machine code of
+libsignal (Table 1; Supplementary Table S1). The proofs cover both the computational model [35]
+of cryptographic protocol security, which bounds the success probability of efficient attackers un-
+der assumptions about the hardness of the underlying cryptographic primitives, and the symbolic
+model [17], which separates protocol logic from low-level mathematics by making standard, idealized
+assumptions about those primitives.
 
 
-                                                                                                       5
+3.1. The Signal Protocol
+
+Signal allows two users, Alice and Bob, to start a conversation and exchange messages even when one
+of them is offline. A server stores and relays encrypted messages but is not trusted for confidentiality
+or authenticity. A session has two phases (Fig. 2). First, a handshake (PQXDH [15]) establishes an
+initial shared secret by combining classical Diffie–Hellman (DH) key exchanges with a post-quantum
+key exchange (based on a key-encapsulation mechanism, or KEM). Second, a ratchet (the Triple
+Ratchet [16]) is used to derive a fresh key for every message. Each key is computed from the previous
+key by a one-way function and then deleted, so stealing a party’s current state exposes no earlier
+messages (forward secrecy). Every reply also mixes in a fresh DH exchange, locking out an adversary
+who stole the state once a fresh exchange completes without active interference (post-compromise
+security). A third layer (SPQR [36]) periodically performs fresh post-quantum key exchanges.
+   We wrap the unmodified one-to-one session code of libsignal in a small command-line harness
+and verify the resulting executable, which contains about 246,000 AArch64 instructions. Each run
+generates keys, starts a session, or encrypts or decrypts one message. All persistent state lives in a
+party’s directory, so reading that directory corresponds to a complete state compromise. No routine is
+assumed correct: the proofs cover every executed instruction, including the cryptographic primitives,
+memory allocator, formatting, input-output and Rust’s runtime abort (“panic”) paths.
+    The implementation does much more than the protocol sketched above, and this complexity opens
+up the possibility of subtle bugs. For example, libsignal manages a large, continually updated
+session state, stores keys for messages that arrive out of order and splits SPQR’s large post-quantum
+key-exchange messages into chunks spread across ordinary messages. Because our theorems are
+about the compiled executable, they cover all of this machinery.
+    Our security proofs in both the computational and symbolic models rest on a shared set of
+machine-code theorems, proved once, showing that on every run with inputs within stated size limits,
+the executable behaves exactly as a Lean model of libsignal prescribes: no run results in a fault,
+exhausts memory, or fails to terminate (except possibly for a pseudorandom-number sampling loop
+accounted for in our bounds).
+
+
+
+
+                                                                                                        5
 
 ## Page 6
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-into library modules, removes duplicate lemmas and generalizes lemmas for reuse. To avoid conflicts
-among dozens of concurrent agents, each file is edited by at most one worker at a time, and only
-the integrator commits to the repository. Other support roles schedule expensive Lean builds and
-monitor agents and resources. In our proof campaigns, a team typically had 40 to 80 agents and ran
-on a single machine for 24 to 72 hours.
-    Proof attempts can reveal that a specification is subtly wrong about the code or its environment.
-Agents cannot edit the specification, but they can propose an amendment to a critic agent, which
-never sees the proof attempts. The critic accepts an amendment only if three conditions hold. First,
-the amendment must be necessary, as shown by a machine-checked disproof, a counterexample on
-the binary or an argument grounded in the code. Second, it must not weaken security, and any
-assumption it adds must hold of the real code. Third, it must be small, typically a few lines in one
-definition. Amendments that change trusted assumptions are approved by the user or under a user-set
-policy, and each is logged with its justification. Examples from our campaign include amendments that
-strengthen trusted contracts for library functions to match their real behavior, for example, “memcpy
-may copy from read-only memory.”
+
+Property            What it means for Alice and Bob                                    Computational    Symbolic
+Confidentiality     Only Alice and Bob can read their messages. An                          ✓              ✓
+                    attacker that controls the network and the Signal
+                    server learns nothing about those messages.
+Authenticity        If Bob accepts a message as coming from Alice, then                     ✓          Handshakea
+                    Alice sent exactly that message to Bob (and vice
+                    versa). The attacker can neither forge nor modify
+                    messages.
+Forward secrecy     If the attacker steals Alice’s phone, including every                   ✓b            ✓b
+                    key stored on it, they still cannot read messages Alice
+                    sent or received before then.
+Post-compromise     After such a theft, the conversation heals: once Alice                  ✓b            ✓b
+security            and Bob exchange new messages while the attacker
+                    stays passive, the attacker can no longer read later
+                    messagesc .
+Peer                The attacker cannot impersonate Bob to Alice, even if                   –d             ✓
+authentication      it has stolen Alice’s identity key (and vice versa).
+Harvest-now,        Messages sent now remain secret against an attacker                     ✓e         Handshakea
+decrypt-later       who later obtains a quantum computer that breaks
+resistance          Diffie–Hellman.
+Post-quantum        After a theft, the conversation heals even against a                     –             –
+post-compromise     quantum attacker.
+security
+Robustness          No input, however malformed, makes libsignal                            ✓              ✓
+                    crash, hang or corrupt a party’s stored statef .
+
+Table 1 | List of verified properties. The last two columns show whether the property is proved
+for the libsignal executable in the computational and symbolic models. Both models consider an
+attacker that controls the network and the server and may steal long-term keys, prekeys, or a party’s
+entire state. a Proved for the handshake (Table 2), not for each message. b Subject to restrictions
+on when state may be stolen and on replayed handshakes. c In the computational model, it also
+cannot forge them. d Not stated as a separate theorem; authenticity covers messages in promoted
+sessions. e Proved for the handshake and pre-compromise messages in a companion theorem that
+reveals all classical Diffie–Hellman secrets without idealizing key derivation as a random function,
+relying only on Kyber1024 and symmetric primitives. f For inputs within stated size limits, outside a
+rare probabilistic event accounted for in our bounds; shown once for the executable and used by both
+proofs.
 
 
-2.4. Gatekeeping
-
-A proof is accepted only if it proves exactly the statements the user approved. Inspecting the theorem
-statement alone is not enough to check this, since a statement can be weakened indirectly by changing
-a definition it depends on. The gatekeeper is an agent used during development to check recorded
-approvals for specification amendments (if any) and to call the standard comparator tool [72] to
-check the proof.
-    The agent invokes comparator using a deterministic script that can be rerun manually when
-desired. We keep a strict discipline of which files are in the trusted specification of the theorem versus
-the untrusted proof, enforced by deterministic scripts, which allows clean rerunning of comparator.
-At the start of a campaign, the gatekeeper copies the specification from the baseline commit into
-a held-out directory that no agent can write to. The held-out copy changes only through accepted
-amendments (§2.3), which are reviewed by the critic and approved by human authors before the
-gatekeeper applies them.
-    The gatekeeper accepts a proof only if comparator confirms that the statement and every
-definition it depends on are identical to this copy, that the proof uses only Lean’s standard axioms, and
-that Lean’s kernel accepts the proof. At that point, the gatekeeper declares that the proof is complete
-(proof agents, team leads, and the orchestrator cannot declare a top-level goal done on their own).
-When proof development is complete, we re-run comparator manually for further assurance.
 
 
-3. Background on Signal
-Signal is a protocol for asynchronous messaging, meaning that it allows a user Alice to start a
-conversation with a user Bob and send him messages while he is offline. A server stores and
-relays messages but is not trusted for either confidentiality or authenticity. We describe the version
-implemented by libsignal v0.105.4, restricted to one-to-one sessions. (We leave group messaging
-as future work.) A session has two phases (Figure 2): a handshake, in which Alice and Bob agree on a
-shared secret, and a ratchet, which derives a fresh key from that secret for every message.
-   The handshake relies on Diffie-Hellman (DH) key agreement: Alice combines her private key with
-Bob’s public key, Bob does the reverse, and both get the same value, which an eavesdropper cannot
-compute from the public keys alone. Since Bob may be offline, he leaves public keys, called prekeys,
-
-                                                                                                        6
+                                                                                                                   6
 
 ## Page 7
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-                                 Alice                     Server                  Bob
-                                                              prekey bundle: identity key,
-                           PQXDH                           signed prekeys, one-time prekey
+            Alice                           Server                         Bob
+                                controlled by the attacker,
+                            which sees and can alter all traffic
+    PQXDH
+                                                     prekey bundle
+
+                       Bob’s bundle
+
+init, send                       𝑚1 + handshake values                           recv
+                                                                                             Confidentiality, forward secrecy
+                                                                                             and quantum resistance. Pre-
+    Triple Ratchet                                                                           theft messages stay secret after
+                                              𝑚2                                             state theft or against a future quan-
+                                                                                             tum computer.
+                                              𝑚3
+                                                                                             Authenticity and robustness.
+                                                                                             Forged, altered or malformed mes-
+                                                      forged or              × rejected      sages are rejected without crash-
+                                                      malformed                              ing or altering state; the hand-
+                                                                                             shake also authenticates peers.
+                       attacker steals
+               !
+                     Alice’s entire state
+
+                                              𝑚4                                             Exposed. Until Alice’s next fresh
+                                                                                             exchange, the stolen state reveals
+                                                                                             messages and allows forgeries; no
+                                              𝑚5
+                                                                                             protocol can prevent this.
+                                                                                             Post-compromise security. If the
+                                𝑚6 (fresh DH ratchet key)                                    attacker is passive during the fresh
+                                                                                             exchange, the session heals; i.e.,
+                                              𝑚7                                             later messages are again secret
+                                                                                             and authentic.
+                                              ..
+                                               .
+       one run of the verified executable on the party’s state directory
 
 
-                                            Bob’s bundle
-
-                           verify signatures; compute DH values
-                           and a KEM encapsulation;
-                           derive shared secret
-                                                PreKeySignalMessage:
-                                       handshake values + first encrypted message
-
-                                                                         derive the same secret;
-                                                                         delete one-time prekey
-
-                           Triple Ratchet
-                                             SignalMessage (new ratchet key)
+Figure 2 | A Signal session and the core security properties we prove. Bob publishes a prekey
+bundle through the server; Alice fetches it, completes the PQXDH handshake on her own and sends
+her first message together with the handshake values. After that, the parties exchange Triple Ratchet
+messages, each under a fresh key. The attacker controls the server and the network, may inject forged
+or malformed messages, and in this example steals Alice’s entire state at some point. Our theorems
+are about the runs of the compiled libsignal code (blue boxes) and hold for every way in which
+the attacker can schedule, alter, or inject messages and steal state, not just for the scenario depicted
+here (Table 1 lists the exact scope of each property in the computational and symbolic models).
+Supplementary Fig. S1 gives the notation and the key schedule.
 
 
-                                             SignalMessage (new ratchet key)
-                                                              ..
-                                                               .
+3.2. Computational Security
+
+Our main result is in the computational model, the standard setting of modern cryptography. Messages
+are bit strings, and security is defined by a game [37, 38] between an attacker 𝐴 and a challenger
+holding the state of every honest party. The attacker interacts with the challenger through a fixed
+set of allowed actions (modeled using oracles): the attacker can register parties, run handshakes,
+promote them into conversations, have parties send messages of its choice, deliver, drop, reorder or
+modify messages, and steal a party’s long-term keys or entire state at any time. Our game combines
+the PQXDH game of Fiedler and Günther [24] with the secure-messaging game of Alwen, Coretti
+and Dodis [39]. Starting from empty party directories, every key generation, handshake, send, and
+receive in the game corresponds to one run of the compiled executable on the party’s directory.
+   The game captures the first four properties of Table 1 immediately. For confidentiality, the attacker
+submits two messages of equal length, the challenger flips a secret coin and has the sender encrypt
 
 
-Figure 2 | A Signal session as implemented by libsignal [74, 91]. Bob uploads his prekey bundle
-to the server; Alice fetches it, completes the handshake (PQXDH) on her own, and sends a prekey
-message that carries the handshake values together with her first encrypted message. She keeps
-sending prekey messages until Bob replies; after that, the parties exchange ordinary Triple Ratchet
-messages, each under a fresh key. Figure 8 in Appendix A adds the notation and the key schedule.
-
-
-on the server for senders to use. Signal’s handshake, PQXDH [69], mixes several DH values with a
-post-quantum key encapsulation mechanism (KEM). The resulting secret survives the leak of some of
-these keys, and an eavesdropper who records the handshake cannot recover it even with a future
-quantum computer.
-    The ratchet, which Signal calls the Triple Ratchet [48], combines the classical Double Ratchet
-with the Sparse Post-Quantum Ratchet (SPQR) [89]. This design contains the damage from a stolen
-key. Each message key is derived from the previous state by a one-way function and then deleted;
-stealing a party’s current state therefore exposes no earlier encrypted messages (forward secrecy).
-Every reply also mixes in a fresh DH value, which locks out an adversary who stole the state, as long
-as it stays passive during that fresh DH exchange (post-compromise security).
-   Our goal is to show that these properties hold against a strong adversary that controls the network
-and the server and may compromise long-term keys, prekeys or a party’s entire state. For the post-
-quantum properties, the adversary may later break DH. §5.1 and §5.2 state secrecy, authentication,
-forward secrecy and post-compromise security precisely.
-   The subsequent sections of this paper refer to a few more of libsignal’s components. Bob’s
-prekey bundle holds his long-term X25519 identity key, a signed prekey and a Kyber1024 prekey,1
-both signed with the identity key using XEdDSA, and optionally a one-time prekey that the server
-hands out only once. On the ratchet side, a root key absorbs the fresh DH values and yields chain keys,
-from which message keys are derived. SPQR runs a separate ML-KEM-768 exchange and mixes its
-keys into every message key, so that post-compromise security also holds against a quantum adversary.
-Appendix A has the full key schedule.
-  1 Kyber1024 is the round-3 predecessor of ML-KEM-1024 (FIPS 203); libsignal’s PQXDH still uses it.
-
-
-
-
-                                                                                                       7
+                                                                                                                                7
 
 ## Page 8
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-
-                 Symbolic model (§5.1)                                 Computational model (§5.2)
-Attacker         Controls the network and can compromise               Controls the network and can compromise
-                 long-term keys, prekeys and session state.            long-term keys, prekeys and session state,
-                 Can also break DH (modeling a quantum                 except at a few points where compromise
-                 attacker), or the KEM (modeling                       would make winning trivial. Any classical
-                 cryptanalysis). Unbounded, but limited to             algorithm whose running time and queries
-                 symbolic operations on messages.                      are bounded.
-Guarantee        Ten theorems, each holding on every         Confidentiality and authenticity of
-                 collision-free execution (Table 2): forward messages, with forward secrecy and
-                 secrecy and post-compromise security of     post-compromise security, for PQXDH
-                 message keys, handshake authentication      composed with the Triple Ratchet, as a
-                 and KCI resistance, and handshake secrecy, concrete bound on the attacker’s advantage
-                 even if a quantum attacker later breaks DH. (Theorem 2).
-                 No run faults or diverges.
-Assumptions      Idealized primitives: hashes, KDFs and                Gap-DH and XEdDSA unforgeability,
-                 MACs never collide and cannot be inverted,            Kyber1024 collision resistance, PRF/PRG
-                 secrets never repeat, and ciphertexts (resp.,         security of HKDF and HMAC, and one-time
-                 signatures) cannot be decrypted (resp.,               CCA security of AES-CBC with HMAC
-                 forged) without the key. These are idealized          (§5.2.4).
-                 forms of standard security properties that
-                 real primitives are believed to have, except
-                 with negligible probability.
-Trusted model    The symbolic model and the event layer                The formalized security definitions and
-                 that maps runs of the binary to                       assumptions, and the byte-level Lean model
-                 symbolic-model events.                                of libsignal (§5.3).
-Not covered      Computational secrecy, more than two                  Quantum attackers, multi-device state,
-                 parties, and SPQR’s post-quantum healing              adversarial first messages to sessions that
-                 (§5.1.6).                                             are later promoted, and large scale: the
-                                                                       bound becomes vacuous for multiple long
-                                                                       sessions with many epochs (§5.2.5).
-
-Table 1 | Summary of our verification results. We verify libsignal-cli, an AArch64 executable built
-by stock rustc from the unmodified libsignal v0.105.4 and SPQR crates. Cryptographic primitives,
-the two output functions and a few library routines are specified by contracts (§4); everything else
-is verified. Besides the specifications, the proofs require trust in Lean’s kernel and the AArch64
-semantics, though not the Rust source or compiler.
+one of them, and the attacker wins if it guesses which was encrypted. Trivial wins (such as guessing
+the message encrypted under a key stolen by the attacker) are excluded, but because the attacker
+may steal state before or after seeing an encrypted message, the game simultaneously captures
+forward secrecy and post-compromise security. For authenticity, the attacker also wins if a receiver
+accepts a forged or modified message, with trivial wins again excluded. Finally, the attacker wins if
+correctness of a run ever fails. The attacker’s advantage Advbin ( 𝐴) is twice the difference between its
+winning probability and the trivial winning probability of 1/2; the system is secure if the advantage
+is sufficiently small.
+    We cannot hope to prove that no attacker can achieve large advantage, since an unbounded
+attacker could break the underlying cryptography by brute force. Instead, we model attackers as
+programs on a standard abstract computer (a word-RAM machine extended with oracle calls [40,
+41]) with bounded running time, program size, and number of oracle calls. Our theorem then
+bounds Advbin ( 𝐴) by primitive insecurities, i.e., the maximum advantage any comparably bounded
+attacker can achieve against an individual cryptographic primitive, such as elliptic-curve DH key
+exchange (Curve25519), digital signatures (XEdDSA), post-quantum key encapsulation (Kyber1024),
+or authenticated encryption. The cryptographic reductions that turn a protocol attacker into an
+attacker on a primitive, and that are used to derive the aforementioned bound, live entirely inside
+the untrusted Lean proofs, as compilers over word-RAM programs.
+   Our main computational security theorem applies directly to libsignal’s actual cryptographic
+operations. For every resource-bounded word-RAM attacker 𝐴 respecting explicit finite budgets on
+parties, handshake keys, handshakes, conversations and message lengths, the theorem bounds its
+advantage as
+                                   ∑︁
+         Advbin ( 𝐴) ≤ 2 InSecKI +    Sess𝑘 + 2 𝑁send 𝑁spk 𝛿kem + 2 𝜀mlkem ( 𝐴) + 2 𝜀ntt ( 𝐴) .
+                                     𝑘<𝑞start
 
 
+Reading left to right, the first term, 2 InSecKI , is the price of the handshake: roughly, the advantage
+of an adversary (at scaled resource budgets derived from 𝐴) in distinguishing the session key of an
+uncompromised handshake from a random key (i.e., key indistinguishability [24]). The second term
+sums, over all 𝑞start conversations, a closed-form bound Sess𝑘 on the probability of violating security of
+a conversation using a truly random key, combining eight primitive insecurities and statistical terms.
+The remaining three terms account for rare failure events in lattice-based cryptography. Because
+Kyber1024 and ML-KEM-768 add small random noise, there is a tiny chance that the two parties
+fail to recover the same shared secret. This gives the handshake mismatch probability 𝛿kem (proved
+in Lean to be at most 2−112 plus a small noise-distribution term), across 𝑁send handshakes and 𝑁spk
+handshake keys, and the analogous mismatch probability 𝜀mlkem ( 𝐴) in SPQR’s post-quantum ratchet.
+The final term, 𝜀ntt ( 𝐴), accounts for failure of a random-sampling loop to terminate. (The last two
+terms depend on 𝐴 because our game allows an attacker to influence the randomness used by the
+parties.)
+   A second version of the theorem bounds InSecKI by terms related to unforgeability of the signature
+scheme XEdDSA, collision resistance of Kyber1024, and the standard Gap-DH assumption, under
+the standard idealization that the handshake key-derivation function (HKDF) behaves like a truly
+random function (i.e., a random oracle [42]).
+    We also prove a companion post-quantum theorem on the same compiled executable. In this
+game, the attacker is given all Curve25519 Diffie–Hellman secrets, as if it had a quantum computer
+capable of computing discrete logarithms. Even then (and even without idealizing HKDF as a random
+function), confidentiality of the handshake and pre-compromise messages can be reduced to security
+of post-quantum key encapsulation (Kyber1024), key derivation, and symmetric message encryption.
 
 
-                                                                                                                     8
+                                                                                                        8
 
 ## Page 9
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+                                                  game
+                Model layer                       hops          Model security (Suppl. Lemmas 1–3)
+       composed game on the byte-level                           the composed game on the model is
+      Lean model of libsignal + SPQR                          secure (handshake via random-oracle step)
+
+            refines                               coupling
+       (Suppl. Lemma 4)                                                                        real
+                                                                                            handshake
+            Machine-code layer                                              Executable security
+      compiled libsignal executable +                                      the same game on the
+        AArch64 semantics (plain ELF)                                       executable is secure
+
+Figure 3 | Overview of our computational proof. Supplementary Lemma 4 establishes that every
+run of the compiled executable matches the byte-level Lean model (outside a divergent sampling
+seed), and a coupling lifts this to the game. Supplementary Lemmas 2 and 3 bound the model
+game by handshake key indistinguishability and single-session security. For the second version of the
+theorem, Supplementary Lemma 1 bounds handshake key indistinguishability when the handshake
+key-derivation function is idealized as a random function (a random oracle).
+
+
+   The proofs separate machine-code reasoning from cryptography (Fig. 3). Using ProofLib, we first
+prove that every run of the compiled executable reproduces a byte-level Lean model of libsignal.
+We then prove security by replacing handshake keys with independent random keys via a hybrid
+argument, and analyzing each conversation following the proof of Alwen et al. [39]. A coupling
+argument lifts the bound back to the executable.
+
+
+3.3. Symbolic Security
+
+The symbolic (Dolev–Yao) model [17] is a widely used alternative to the computational security
+model. This model treats cryptographic primitives as idealized building blocks—for example, assuming
+hashes never collide and ciphertexts reveal nothing without the key. By doing so, it focuses proofs
+on protocol logic and state management, where real-world failures such as mishandled handshakes,
+retained keys and confused peer identities may occur. Most symbolic verification stops at abstract
+protocol designs and gives no guarantee about deployed software. Here, we prove ten symbolic
+security properties, including peer authentication, directly for the compiled libsignal executable,
+letting us compare the proof difficulty and guarantees of the computational and symbolic models on
+the same codebase.
+    Using DyLean [43], a Lean framework for symbolic cryptography, we adapted and unified the
+published ProVerif [44] analyses of Bhargavan et al. [23] and Cheval, Jacomme and Richards [25],
+neither of which modeled the full composition of PQXDH with the Triple Ratchet, into a single Lean
+model compatible with our machine-code semantics. Our agents first proved that this composite
+model satisfies ten security properties (Table 2). Starting from fresh key generation, they then proved
+that the compiled executable runs cleanly without crashing or hanging (outside a rare non-terminating
+sampling loop) and refines the model up to collisions: every machine-code trace matches a trace of the
+symbolic model, excluding only traces with cryptographic collisions in line with the model’s idealized
+assumptions. Hence the ten properties hold on every collision-free trace of the executable (Fig. 4).
+In particular, they guarantee that handshake keys stay secret even if a future quantum attacker
+breaks Diffie–Hellman on recorded traffic. This mirrors our companion post-quantum computational
+theorem. However, as in the prior analyses it builds on, the symbolic proof does not show post-quantum
+post-compromise security.
 
 
 
-    The code does much more than the protocol described above, and this is where implementation
-bugs arise. For example, libsignal keeps a large mutable session state, stores keys for messages that
-arrive out of order, splits SPQR’s ML-KEM messages into chunks spread over ordinary messages, and
-uses protobuf for serialization. It also keeps archived earlier sessions so that delayed messages can still
-be decrypted. Because our theorems are about the compiled code, they cover this machinery. In one
-now-fixed bug, a prekey message that decrypted only under an archived session caused libsignal
-to store the new session’s state anyway, including a copy of the signed prekey’s secret. When we
-reintroduce it, the resulting binary provably violates our symbolic security theorem (§6).
-    Table 1 summarizes our verification results for the protocol. More details are available in §5 and
-the appendix.
 
-
-4. Setup for Verification
-We verify the one-to-one session code of libsignal-protocol (v0.105.4, with spqr v1.6.0):
-PQXDH session setup and Triple Ratchet messaging. Rather than reasoning about its Rust functions and
-in-memory state, we wrap the unmodified crates in a small command-line harness, libsignal-cli,
-and state our theorems about whole runs of its compiled AArch64 executable. Each run of this tool
-performs one operation for one party specified with command-line arguments: keygen creates the
-party’s keys, init starts a session from a prekey bundle (process_prekey_bundle), and send and
-recv encrypt and decrypt one message (message_encrypt, message_decrypt). Our theorems
-cover init, send and recv; keygen is not verified, and the theorems instead take the parties’ keys
-as part of their setup.
-
-
-States. A party’s state is stored in a directory (Figure 3 and Figure 4). Its files hold everything
-libsignal stores for the party, in libsignal’s own serialization format: its identity key pair, its
-sessions (one per peer device), its signed, one-time and Kyber1024 prekeys, and the identity keys of its
-peers. The subdirectory public/ holds what a client uploads to the Signal server: the public halves
-of its keys and their signatures. Nothing else survives between runs, so leaking a party’s directory is
-exactly a compromise of its whole state.
-
-
-Process semantics. A run depends only on its command line, its standard input, the party’s files,
-and a file coins that supplies all of its randomness; the clock is fixed and no other entropy source is
-read. A run produces only an exit code, its standard output, and new contents for the party’s files.
-Exit code 0 means that libsignal accepted the operation: the changed files are written, and the
-output (a wire message for send, a plaintext for recv) is on standard output. Exit code 1 means that
-libsignal rejected it, and then no file is written: libsignal updates its stores one at a time and
-may fail after some have changed, so, like Signal’s own mobile apps, libsignal-cli holds back
-all store writes until the operation succeeds. (Exit code 2 reports a malformed command line or an
-unreadable file.) Our theorems speak only about these inputs and outputs, using a Lean model of
-how Linux loads and runs an AArch64 executable.
-    Between runs, control passes to the environment (Figure 3). It runs every call of libsignal-cli,
-holds all of the parties’ files, plays Signal’s server by building each prekey bundle as a directory of
-copies of the peer’s public/ files, and supplies the coins of every run. The attacker lives inside the
-environment. It decides which party runs which operation, and when. It controls the network: the
-environment hands it every wire message that a run writes to its standard output, and it chooses
-what each run reads on its standard input, so it may drop, reorder, replay or modify messages. When
-it asks to compromise a party, the environment gives it that party’s files. This picture is common to
-
-                                                                                                         9
+                                                                                                          9
 
 ## Page 10
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-                                                      environment
-                                                has access to everything:
-          alice/                                       runs every                                           bob/
-                                    files        libsignal-cli call,                  files
-    keys, sessions, coins;                                                                        keys, sessions, coins;
-                                              builds bundles, writes coins
-   public/: uploaded keys                                                                        public/: uploaded keys
-                                                               a party’s state,
-          reads, writes                                          on request                              reads, writes
 
-     libsignal-cli                                       attacker                                    libsignal-cli
-                               stdin/stdout                                       stdin/stdout
-                                                  controls the network:
-    one run per operation                                                                            one run per operation
-                                                 drops, replays, modifies
+Theorem             Statement (informal)                              Source         Key differences from the source
+Forward secrecy     If the attacker knows the key of a message sent [25, Fig. 3,     As in Cheval et al. [25], the attacker chooses the
+                    or received in the trace, then that key, a chain App. A]         SPQR keys, so we show only that the Triple
+                    key it was derived from, or a root key that                      Ratchet is no weaker than the Double Ratchet.
+                    derived its chain was compromised.                               Their PQXDH composition allows one session and
+                                                                                     forbids one-time prekeys, handshake compromises,
+                                                                                     and ratchet DH-key exposure; we compose with
+                                                                                     our full PQXDH model. A key counts as
+                                                                                     compromised if leaked from session state, if it is an
+                                                                                     honest ratchet DH secret when DH is broken, or if
+                                                                                     it is an initial root or chain key whose deriving
+                                                                                     handshakes all fall under an initiator or responder
+                                                                                     secrecy compromise case (below). Replayed
+                                                                                     prekey messages can still break forward secrecy.
+Post-compromise     After a DH ratchet step between two honest        [25, Fig. 4,   As for forward secrecy.
+security            DH secrets, a message key derived from it is      App. A]
+                    secret unless a key at or after that step was
+                    compromised, or an earlier root key together
+                    with one of the two DH secrets were
+                    compromised.
+Initiator secrecy   Alice’s handshake key is secret unless            [23, Thm. 7]   We compose PQXDH with the Triple Ratchet
+                    (1–2) Bob’s identity key was compromised                         instead of an abstract authenticated-encryption
+                    before the handshake, or at any time together                    (AEAD) scheme. The single key SK of Bhargavan et
+                    with Bob’s signed prekey and either his Kyber                    al. [23] becomes libsignal’s three HKDF
+                    prekey or a KEM break; or (3–4) DH was                           outputs (root, chain, and SPQR keys), and secrecy
+                    broken before the handshake, or at any time                      holds for each output separately unless that output
+                    together with Bob’s Kyber prekey or a KEM                        is leaked from session state.
+                    break.
+Responder secrecy   Bob’s handshake key is secret except in the       [23, Thm. 9]   Same as initiator secrecy. In addition, Bob accepts
+                    paper’s seven compromise cases, which also                       by verifying the MAC on Alice’s first Triple Ratchet
+                    involve Alice’s identity key and Bob’s one-time                  message (which includes an SPQR header and
+                    prekey.                                                          SPQR-salted message keys) rather than an abstract
+                                                                                     AEAD tag.
+Authentication      If Bob accepts a handshake as coming from         [23, Thm. 8]   Key confirmation uses Alice’s first Triple Ratchet
+                    Alice, then Alice completed an earlier                           message, as in responder secrecy. Kyber prekey
+                    handshake using the same prekeys with some                       agreement comes from binding the public key into
+                    peer (not necessarily Bob), unless Alice’s                       the KEM shared secret rather than the associated
+                    identity key or Bob’s signed prekey was                          data (PQXDH Revision 2). X25519 prekeys agree
+                    compromised, or DH broken, beforehand.                           only up to non-canonical re-encoding, which yields
+                                                                                     the same DH secrets; the server can re-encode
+                                                                                     unsigned one-time prekeys and, if Bob’s identity
+                                                                                     key is compromised, re-sign his signed prekey.
+Five PQXDH          (1) Peer authentication; (2) handshake          [23, Thm. 1,     We state and prove these as five separate theorems
+Theorem 1           forward secrecy (later identity-key             App. A]          rather than informal consequences of
+corollaries         compromises reveal nothing);                                     Theorems 7–9 (peer authentication and KCI
+                    (3) key-compromise impersonation (KCI)                           restate Theorem 8). As in initiator secrecy, the
+                    resistance (compromising Bob’s identity key                      three secrecy corollaries allow a handshake output
+                    does not let the attacker impersonate Alice to                   to be known if it was leaked from session state.
+                    him); (4) session independence (other sessions’
+                    leaked prekeys reveal nothing); and
+                    (5) harvest-now-decrypt-later resistance (a
+                    later DH break, without a KEM break or
+                    compromises of the session’s identity keys or
+                    prekeys, reveals nothing).
 
 
-Figure 3 | Each party’s state is a directory, and each operation is one run of the libsignal-cli
-executable in that directory. The environment has access to everything: it runs every call, plays the
-role of the Signal server by building prekey bundles from the parties’ public/ files, and writes the
-randomness of every run. The attacker, inside the environment, controls the network and gets a
-party’s state when it asks to compromise it.
+Table 2 | Security theorems proved for the composed symbolic model. Each theorem holds on
+every reachable trace; the final row groups five corollaries corresponding to Theorem 1 of Bhargavan
+et al. [23], giving ten theorems in total. The Source column uses each cited paper’s own numbering.
+Note that Bhargavan et al. [23] swap the initiator and responder labels relative to ours: our initiator
+secrecy is their responder secrecy (Theorem 7), and our responder secrecy is their initiator secrecy
+(Theorem 9). Supplementary Table S8 gives the formal statements of all ten theorems.
 
 
-      Bob after keygen                                                     Bob after receiving m1
+
+                                                                                                                                      10
+
+## Page 11
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+            1                                                                  2
+                       Symbolic layer                           prove                   Security theorems
+                    PQXDH + Triple Ratchet                                         ratchet and PQXDH theorems
+                in DyLean + Dolev–Yao attacker                                       hold for every model trace
+
+                                                         5 preservation
+                      4 refines
+
+    3
+                   Machine-code layer                                               Guarantee for the binary
+               trusted events of CLI runs +                                        the same theorems hold for
+        libsignal-cli binary + AArch64 semantics                             every collision-free machine-code trace
+
+Figure 4 | Overview of our symbolic proof. Refinement shows that every machine-code trace of the
+compiled binary is explained by a model trace, up to collisions, so preservation carries the model’s
+theorems (Table 2) over to the binary. Circled numbers match the steps listed in Methods.
+
+
+3.4. Finding Historical and Injected Bugs
+
+A formal proof guarantees that code satisfies a specification, not that the specification rules out every
+bug of interest. Testing specifications for fidelity, i.e., whether they reject known flaws in software, is
+therefore essential. We tested our specifications against three suites of buggy libsignal executables.
+In each case, we compiled the patched Rust source into an AArch64 executable using the same build
+recipe as the verified executable and checked that our specifications reject it.
+    First, we reintroduced four historical libsignal vulnerabilities by reverting their fixes. These
+bugs include a weak-state bug, which retains an unconfirmed session’s handshake secret after falling
+back to an older session [25]; a small-subgroup bug, which accepts a mangled Diffie–Hellman key to
+create a duplicate session with the same shared secret [25]; and two identity-confusion bugs in which
+the recipient or sender address is omitted from the authenticated message fields [26]. Second, we
+constructed 17 targeted synthetic bugs probing every part of the specification, including skipping
+message authentication checks, leaking keys in message headers, leaving the post-quantum key
+exchange out of the initial shared key, failing to erase old ratchet keys or single-use handshake keys
+from disk, allowing message replay and printing secrets before aborting. Third, to avoid testing only
+bugs we thought to look for, we evaluated an independently written suite of 46 realistic bugs modeled
+on 15 real libsignal security fixes from 2024–2026, created without consulting our specifications
+(Table 3).
+    Testing our computational security theorem requires care because its guarantee is conditional: if
+the primitive-insecurity terms on the right-hand side were large, the bound would hold trivially even
+for a broken program. Because no one knows how to prove unconditionally that those cryptographic
+primitives are hard to break, we cannot disprove the theorem directly on a buggy executable.
+    Instead, we validated the specification in two ways on compiled buggy executables. First, ex-
+hibiting an efficient attacker with large advantage shows that the theorem is either false or vacuous.
+For the skipped-authentication bug, we constructed an explicit word-RAM attacker (running in at
+most 264 steps with a 232 -bit program size across three sessions) and proved in Lean that it achieves
+advantage above 1/4. Second, because the machine-code half of our proof asserts without crypto-
+graphic assumptions that every executable run matches our Lean model byte-for-byte, we refuted this
+refinement theorem directly across all 42 in-scope buggy executables (all 4 historical vulnerabilities,
+all 17 synthetic bugs and 21 realistic bugs), avoiding the need to mechanize a separate game-level
+adversary for each. In the independently written suite, our computational specification catches and
+refutes 21 of the 23 triggerable functional bugs (91%), including 9 outside the symbolic model’s
+scope (Table 3).
+
+
+                                                                                                                       11
+
+## Page 12
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+Category                         Count       Details
+In-scope symbolic refutations         12     Kernel-refuted directly against Theorem 2 (with no unproven
+                                             gaps); all 12 also kernel-refuted by computational refinement
+                                             (Supplementary Lemma 4).
+Specification gap exposed               1    Duplicate sender device identifier masked because both setups
+                                             hardcoded device = 1 for Alice and Bob (subsequently fixed in
+                                             the symbolic specification).
+Caught by computational                 9    Kernel-refuted against Supplementary Lemma 4 (with no unproven
+refinement only                              gaps): 4 SPQR state/key-mixing bugs, 2 unexpected runtime aborts
+                                             (SIGABRT), 3 bundle/state precondition bugs.
+Single-session boundary                 1    Requires archived prior sessions, outside the single-session scope of
+                                             both theorems.
+Timing side-channels                    2    CBC decryption before MAC and non-constant-time MAC
+                                             comparison; identical I/O and exit codes.
+Neutralized by CLI wrapper            10     3 rolled back because libsignal-cli skips disk commit on error;
+                                             7 unreachable under CLI invariants.
+Uncalled library APIs                   5    Library entry points never called by libsignal-cli (for example,
+                                             QR fingerprints and in-memory stores).
+Later libsignal additions               6    Session-management code added in libsignal v0.106–v0.108,
+                                             absent from verified v0.105.4 baseline.
+Total                                 46     25 CLI-reachable (21 of 23 non-side-channel kernel-refuted by
+                                             computational refinement, including all 12 refuted by Theorem 2).
+
+Table 3 | Breakdown of the 46 realistic bugs. Each bug is a Rust patch modeled on one of 15
+libsignal security vulnerabilities fixed in 2024–2026 and written without consulting our Lean
+specifications.
+
+
+    We then tested our symbolic security theorem, which can be refuted directly on compiled ex-
+ecutables (since it claims security unconditionally when the primitives are idealized). Every bug
+within the symbolic model’s scope (all 4 historical vulnerabilities, all 17 targeted synthetic bugs and
+12 of the realistic bugs, or 33 executables in total) has a complete Lean disproof showing that the
+symbolic theorem fails on the compiled buggy executable, verified by executing its machine code step
+by step inside Lean’s proof checker. All 12 realistic bugs refuted by the symbolic theorem are also
+refuted by computational refinement, while the remaining 9 caught realistic bugs are caught only by
+computational refinement, giving an overall catch rate of 21/23 (91%) triggerable functional bugs.
+The remaining realistic bugs fall outside our verified setting since they rely on, e.g., execution-timing
+leaks, older archived sessions, errors undone when our wrapper discards failed runs, uncalled library
+functions, and code added in later libsignal versions (Table 3). Across the three test suites, we
+found about a dozen places where the symbolic specification had over-abstracted details of the Rust
+implementation (such as a hardcoded device identifier) and tightened the specification to close them.
+
+
+3.5. Verification Effort and Proof Structure
+
+We proved our initial symbolic and computational headline theorems over a period of four weeks,
+using agent teams directed by five researchers working in parallel. Those initial proofs totaled about
+6.5 million lines on a smaller executable (about 140,000 instructions) that left several cryptographic
+and runtime subroutines unverified. A larger group then strengthened the specifications, verified the
+entire compiler-generated executable, and enhanced the bug-injection suite, with agents continually
+re-proving updated theorems.
+
+
+                                                                                                               12
+
+## Page 13
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+    Proof volume passed 9.6 million lines as coverage grew. Rewriting the machine-code proofs on
+the redesigned ProofLib and running proof compression brought it down to about 4.0 million
+lines and roughly 146,000 machine-checked lemmas, resting on about 15,000 lines of Signal-specific
+specifications and about 15,000 lines of reusable AArch64/Linux semantics (Fig. 5). The final proof
+spans five mathematical and systems domains: reduction compilers, probabilistic security proofs,
+executable and cryptographic primitives, bug-injection disproofs and symbolic protocol proofs.
+    No author wrote proof code; human effort went into guiding agents and into writing and reviewing
+specifications. Translating published security definitions into Lean specifications for libsignal also
+stress-tested the prior literature. Our released code catalogs every departure of our Lean statements
+from their reference papers or from libsignal (over 200 computational and about 35 symbolic
+entries). Several reflect errors in prior published analyses that had to be repaired before proofs could
+go through: fifteen gaps or bugs in the computational analysis of Signal’s ratchet [39]; published
+formal security statements [25] that make receiver-side forward secrecy false as printed; and a literal
+reading of a PQXDH corollary [23] that is unprovable.
+
+
+4. Discussion
+We used AlphaProof Code to produce the first machine-code-level security proofs for an unmodified,
+widely deployed implementation of a cryptographic protocol. Our proofs cover both the computational
+and symbolic models of security, and we have shown that our specifications are strong enough to
+catch dozens of historical and injected bugs.
+    Our current proofs have several limitations. They cover one-to-one sessions, not group messaging
+or multi-device use. They do not yet establish post-quantum post-compromise security [16, 36] or
+rule out timing leaks [45, 46], and they assume that the underlying hardware and operating system
+behave as specified. We leave addressing these limitations to future work.
+    Together with other recent efforts [47, 48], our results suggest a shift in the level at which
+code can be verified. Proving properties directly at the machine-code level leaves less unverified
+infrastructure between the proof and the running program, since a source-level proof can still be
+invalidated by a compiler bug or a mistake in how the programming language is modeled. Until
+recently, machine-code proofs were too long for humans to write outside narrow domains, but AI
+greatly lowers the labor cost. Source-level verification remains useful when one wants to reduce the
+computational cost of proof synthesis, provided one is willing to trust the language semantics and
+compiler or else verify them as well [10, 49].
+    Our experience with ProofLib points to a related direction: using AI to build reusable tool
+libraries that lower the amortized cost of related proofs. Because Lean’s kernel checks every rule
+in ProofLib, agents can safely rewrite verification tools, and even align proof syntax with models’
+training data, without enlarging the trusted base. With human oversight to guide design and decide
+what to optimize, this kind of library building can sharply reduce verification costs by letting effort
+carry over from one codebase to the next.
+    While AI makes proofs much cheaper, specifications remain hard. A key lesson from our effort is
+that the specification of a nontrivial software artifact is itself a nontrivial software artifact. Developing
+conceptual frameworks, interfaces and workflows through which humans and agents can coauthor
+specifications is therefore an important open problem. AlphaProof Code offers a concrete example of
+how humans and AI agents can share this work. Even with better tools, however, a formal specification
+carries weight only if the communities that maintain, analyze and rely on a system agree on it. In
+particular, complex specifications such as ours often take many rounds of open review and refinement
+
+
+                                                                                                          13
+
+## Page 14
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+                                         Untrusted Lean proofs: 4.0M lines (99.27%)
+
+     Signal specs (≈15k)              Shared AArch64/Linux (≈15k)        Trusted base: ≈30k lines (0.73%)
+
+
+     Shared (4,560)              Computational (5,780)              Symbolic (4,352)          Signal specs: 14,692 lines
+
+Reduction compilers        Probabilistic security     Executable and primitives    Bug disproofs              Symbolic proofs
+1.08M lines                1.14M lines                1.05M lines                  552k lines                 193k lines
+
+
+
+                                                                                                                 Post-quantum
+                                                                                   Harness and                     primitives
+                                      Multi-session composition                       file I/O                          193k
+ Ratchet game reductions                            376k                               269k
+               455k
+                                                                                                                            Memory
+                                                                                                                            allocator
+                                                                                                           Message               101k
+                                                                                   Post-quantum            encoding
+                                              Handshake and                       ratchet (SPQR)             155k
+                                              lattice bounds                                                               Classical
+                                                                                       259k                                primitives
+                                                    352k                                                                         78k
+                  Handshake
+                    game
+ Linking and      reductions
+  resource                                                                                                                Machine-code
+                        256k                               Quantum-                                    Symbolic            refinement
+   bounds
+                                                           attacker         Computational              disproofs                 123k
+     299k                                Single-
+                                                            secrecy           disproofs                   216k
+                                        session
+                                        ratchet              161k                   278k
+                                          176k                                                                                     Protocol
+                      Word-RAM                                                                                            Sanity        20k
+                                                                                                                          checks
+                       model                         Proof helpers 72k                                                             Key setup
+                                                                                                    Attack traces 58k      32k
+                        70k                                                                                                           18k
+
+
+
+Figure 5 | Scale and structure of the Lean development. The trusted base comprises about
+15,000 lines of human-reviewed, Signal-specific specifications and about 15,000 lines of reusable
+AArch64/Linux semantics, compared with about 4.0 million lines of untrusted, kernel-checked Lean
+proofs, partitioned by area across five domains. Together, reduction compilers (1.08 million lines)
+and probabilistic security (1.14 million lines) make up the computational proof, while executable
+and primitive proofs (1.05 million lines) are shared by both the computational and symbolic security
+proofs.
+
+
+to settle, as illustrated by the gaps in our original specifications that our bug-finding campaign
+uncovered. We are open-sourcing our specifications and proofs to facilitate this process.
+    We expect AI-driven specification and verification to merge tightly with AI-driven coding. To-
+day, verification happens after code is written, if at all. When software ships with a living formal
+specification and cheap AI proofs, prover agents can repair affected proofs as the code evolves so
+that every change is verified before deployment. A natural next step is to apply this workflow to
+new libsignal releases before they ship. Over time, coupling code generation, specification and
+verification through AI could make machine-checked proofs of correctness and security routine for
+critical systems.
+
+
+
+
+                                                                                                                                              14
+
+## Page 15
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+References
+ [1] Alan M. Turing. Checking a large routine. In Report of a Conference on High Speed Automatic
+     Calculating-Machines, pages 67–69. University Mathematical Laboratory, Cambridge, 1949.
+
+ [2] Big Sleep Team. From Naptime to Big Sleep: Using large language models to catch vulnerabili-
+     ties in real-world code. Google Project Zero blog, https://googleprojectzero.blogsp
+     ot.com/2024/10/from-naptime-to-big-sleep.html, 2024.
+ [3] Anthropic. Project Glasswing: Securing critical software for the AI era. https://www.anth
+     ropic.com/news/project-glasswing, 2026.
+ [4] OpenAI. Introducing Aardvark: OpenAI’s agentic security researcher. https://openai.com
+     /index/introducing-aardvark/, 2025.
+ [5] Edsger W. Dijkstra. The humble programmer. Communications of the ACM, 15(10):859–866,
+     1972. doi: 10.1145/355604.361591.
+
+ [6] Robert W. Floyd. Assigning meanings to programs. In Mathematical Aspects of Computer
+     Science, volume 19 of Proceedings of Symposia in Applied Mathematics, pages 19–32. American
+     Mathematical Society, 1967.
+
+ [7] C. A. R. Hoare. An axiomatic basis for computer programming. Communications of the ACM,
+     12(10):576–580, 1969. doi: 10.1145/363235.363259.
+
+ [8] C. A. R. Hoare. The verifying compiler: A grand challenge for computing research. Journal of
+     the ACM, 50(1):63–69, 2003.
+
+ [9] Gerwin Klein, Kevin Elphinstone, Gernot Heiser, June Andronick, David Cock, Philip Derrin,
+     Dhammika Elkaduwe, Kai Engelhardt, Rafal Kolanski, Michael Norrish, Thomas Sewell, Harvey
+     Tuch, and Simon Winwood. seL4: Formal verification of an OS kernel. In Proceedings of the
+     22nd ACM Symposium on Operating Systems Principles (SOSP), pages 207–220. ACM, 2009.
+     doi: 10.1145/1629575.1629596.
+
+[10] Xavier Leroy. Formal verification of a realistic compiler. Communications of the ACM, 52(7):
+     107–115, 2009.
+
+[11] Leonardo de Moura and Sebastian Ullrich. The Lean 4 theorem prover and programming
+     language. In Automated Deduction – CADE 28, volume 12699 of LNCS, pages 625–635. Springer,
+     2021.
+
+[12] Signal Messenger. libsignal. https://github.com/signalapp/libsignal, 2026.
+     Version 0.105.4.
+
+[13] Moxie Marlinspike. Advanced cryptographic ratcheting. Signal blog, https://signal.org
+     /blog/advanced-ratcheting/, 2013.
+[14] Beneficial AI Foundation, Signal, and Lean FRO. Signal Shot: Formally verifying the Signal
+     protocol and Signal app with Lean, 2026. URL https://www.beneficialaifoundation
+     .org/signal-shot. Announced April 2026.
+[15] Ehren Kret and Rolfe Schmidt. The PQXDH key agreement protocol. Signal specification,
+     https://signal.org/docs/specifications/pqxdh/, 2023.
+
+
+
+                                                                                               15
+
+## Page 16
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[16] Yevgeniy Dodis, Daniel Jost, Shuichi Katsumata, Thomas Prest, and Rolfe Schmidt. Triple
+     ratchet: A bandwidth efficient hybrid-secure Signal protocol. In Advances in Cryptology
+     – EUROCRYPT 2025, volume 15608 of Lecture Notes in Computer Science, pages 302–331.
+     Springer, 2025.
+
+[17] Danny Dolev and Andrew C. Yao. On the security of public key protocols. IEEE Transactions
+     on Information Theory, 29(2):198–208, 1983. doi: 10.1109/TIT.1983.1056650.
+
+[18] Bruno Blanchet. A computationally sound mechanized prover for security protocols. IEEE
+     Transactions on Dependable and Secure Computing, 5(4):193–207, 2008.
+
+[19] Gilles Barthe, Benjamin Grégoire, Sylvain Heraud, and Santiago Zanella-Béguelin. Computer-
+     aided security proofs for the working cryptographer. In Advances in Cryptology – CRYPTO 2011,
+     volume 6841 of LNCS, pages 71–90. Springer, 2011.
+
+[20] Benedikt Schmidt, Simon Meier, Cas Cremers, and David Basin. Automated analysis of Diffie-
+     Hellman protocols and advanced security properties. In Proceedings of the 25th IEEE Computer
+     Security Foundations Symposium (CSF), pages 78–94. IEEE, 2012. doi: 10.1109/CSF.2012.25.
+
+[21] Linard Arquint, Felix A. Wolf, Joseph Lallemand, Ralf Sasse, Christoph Sprenger, Sven N.
+     Wiesner, David Basin, and Peter Müller. Sound verification of security protocols: From design
+     to interoperable implementations. In Proceedings of the IEEE Symposium on Security and Privacy
+     (S&P), pages 1077–1093. IEEE, 2023. doi: 10.1109/SP46215.2023.10179325.
+
+[22] Katriel Cohn-Gordon, Cas Cremers, Benjamin Dowling, Luke Garratt, and Douglas Stebila.
+     A formal security analysis of the Signal messaging protocol. Journal of Cryptology, 33(4):
+     1914–1983, 2020. doi: 10.1007/s00145-020-09360-1.
+
+[23] Karthikeyan Bhargavan, Charlie Jacomme, Franziskus Kiefer, and Rolfe Schmidt. Formal verifi-
+     cation of the PQXDH post-quantum key agreement protocol for end-to-end secure messaging.
+     In Proceedings of the 33rd USENIX Security Symposium, pages 469–486. USENIX Association,
+     2024. URL https://www.usenix.org/conference/usenixsecurity24/presentat
+     ion/bhargavan.
+[24] Rune Fiedler and Felix Günther. Security analysis of Signal’s PQXDH handshake. In Public-Key
+     Cryptography – PKC 2025, volume 15675 of Lecture Notes in Computer Science, pages 137–169.
+     Springer, 2025. URL https://eprint.iacr.org/2024/702. Full version: Cryptology
+     ePrint Archive, Paper 2024/702.
+
+[25] Vincent Cheval, Charlie Jacomme, and Jessica Richards. Automated formal analysis of Signal’s
+     Double Ratchet: Attacks, fixes and security proofs. In Proceedings of the IEEE Symposium on
+     Security and Privacy (S&P), pages 1522–1538. IEEE, 2026. URL https://eprint.iacr.or
+     g/2026/727. Full version: Cryptology ePrint Archive, Paper 2026/727.
+[26] Bruno Blanchet, Aymeric Fromherz, Charlie Jacomme, Benjamin Lipp, and Emmanuel Mera.
+     CV2F★: Combining CryptoVerif and F★ for proving security of protocol implementations. In
+     Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS),
+     2026. URL https://hal.science/hal-05741445. HAL preprint hal-05741445.
+
+[27] Ilan Beer, Shoham Ben-David, Cindy Eisner, and Yoav Rodeh. Efficient detection of vacuity in
+     ACTL formulas. In Computer Aided Verification (CAV), volume 1254 of Lecture Notes in Computer
+     Science, pages 279–290. Springer, 1997.
+
+
+
+                                                                                                16
+
+## Page 17
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[28] Richard A. DeMillo, Richard J. Lipton, and Frederick G. Sayward. Hints on test data selection:
+     Help for the practicing programmer. Computer, 11(4):34–41, 1978.
+
+[29] Arm Limited. Arm A-profile A64 instruction set architecture. Arm Architecture Exploration
+     Tools, Release 2026-06 (machine-readable XML/ASL specification), 2026. URL https://su
+     pport.arm.com/architectures/a-profile-architecture.
+[30] Alasdair Armstrong, Thomas Bauereiss, Brian Campbell, Alastair Reid, Kathryn E. Gray,
+     Robert M. Norton, Prashanth Mundkur, Mark Wassell, Jon French, Christopher Pulte, Shaked
+     Flur, Ian Stark, Neel Krishnaswami, and Peter Sewell. ISA semantics for ARMv8-A, RISC-V,
+     and CHERI-MIPS. Proceedings of the ACM on Programming Languages, 3(POPL):71:1–71:31,
+     2019.
+
+[31] John C. Reynolds. Separation logic: A logic for shared mutable data structures. In Proceedings
+     of the 17th Annual IEEE Symposium on Logic in Computer Science (LICS), pages 55–74. IEEE,
+     2002.
+
+[32] Ziqian Zhong, Aditi Raghunathan, and Nicholas Carlini. ImpossibleBench: Measuring LLMs’
+     propensity of exploiting test cases. arXiv:2510.20270, 2025. URL https://arxiv.org/ab
+     s/2510.20270.
+[33] Davide Paglieri, Logan Cross, Tim Genewein, Joel Z. Leibo, Nenad Tomasev, and Alexan-
+     der Sasha Vezhnevets. A case study on emergent cheating and whistleblowing in autonomous
+     research swarms. arXiv:2609.04170, 2026. URL https://arxiv.org/abs/2609.04170.
+
+[34] Lean FRO. comparator: checking Lean proofs against a reference statement. https://gith
+     ub.com/leanprover/comparator, 2025.
+[35] Shafi Goldwasser and Silvio Micali. Probabilistic encryption. Journal of Computer and System
+     Sciences, 28(2):270–299, 1984.
+
+[36] Signal. The sparse post-quantum ratchet (SPQR). Signal specification and the spqr crate,
+     2025. URL https://signal.org/blog/spqr/.
+
+[37] Victor Shoup. Sequences of games: A tool for taming complexity in security proofs. Cryptology
+     ePrint Archive, Paper 2004/332, 2004. URL https://eprint.iacr.org/2004/332.
+
+[38] Mihir Bellare and Phillip Rogaway. The security of triple encryption and a framework for
+     code-based game-playing proofs. In Advances in Cryptology – EUROCRYPT 2006, volume 4004
+     of LNCS, pages 409–426. Springer, 2006.
+
+[39] Joël Alwen, Sandro Coretti, and Yevgeniy Dodis. The Double Ratchet: Security notions, proofs,
+     and modularization for the Signal protocol. In Advances in Cryptology – EUROCRYPT 2019,
+     volume 11476 of Lecture Notes in Computer Science, pages 129–158. Springer, 2019. doi:
+     10.1007/978-3-030-17653-2_5.
+
+[40] Mihir Bellare, Anand Desai, Eron Jokipii, and Phillip Rogaway. A concrete security treatment
+     of symmetric encryption. In Proceedings of the 38th Annual Symposium on Foundations of
+     Computer Science (FOCS), pages 394–403. IEEE, 1997. doi: 10.1109/SFCS.1997.646128.
+
+[41] Torben Hagerup. Sorting and searching on the word RAM. In Proceedings of the 15th Annual
+     Symposium on Theoretical Aspects of Computer Science (STACS), volume 1373 of Lecture Notes
+     in Computer Science, pages 366–398. Springer, 1998. doi: 10.1007/BFb0028575.
+
+
+
+                                                                                                17
+
+## Page 18
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[42] Mihir Bellare and Phillip Rogaway. Random oracles are practical: A paradigm for designing
+     efficient protocols. In ACM Conference on Computer and Communications Security (CCS), pages
+     62–73, 1993.
+
+[43] Théophile Wallez and Cas Cremers. Bob DyLean: A framework for the symbolic analysis of
+     cryptographic protocols in Lean. Cryptology ePrint Archive, Paper 2026/1493, 2026. URL
+     https://eprint.iacr.org/2026/1493.
+[44] Bruno Blanchet. Modeling and verifying security protocols with the applied pi calculus
+     and ProVerif. Foundations and Trends in Privacy and Security, 1(1–2):1–135, 2016. doi:
+     10.1561/3300000004.
+
+[45] Paul C. Kocher. Timing attacks on implementations of Diffie–Hellman, RSA, DSS, and other
+     systems. In Advances in Cryptology – CRYPTO ’96, volume 1109 of Lecture Notes in Computer
+     Science, pages 104–113. Springer, 1996. doi: 10.1007/3-540-68697-5_9.
+
+[46] José Bacelar Almeida, Manuel Barbosa, Gilles Barthe, François Dupressoir, and Michael Emmi.
+     Verifying constant-time implementations. In 25th USENIX Security Symposium (USENIX
+     Security 16), pages 53–70. USENIX Association, 2016.
+
+[47] Anthropic and Theorem. LLMs are making formal software verification feasible at a much
+     larger scale. https://www.anthropic.com/research/formal-verification, 2026.
+
+[48] M. Frans Kaashoek and Nickolai Zeldovich. Extending concurrent separation logic to the
+     hardware level to verify the xv6 OS kernel on RISC-V with AI agents. arXiv:2609.04043, 2026.
+     URL https://arxiv.org/abs/2609.04043.
+
+[49] Thomas Sewell, Magnus O. Myreen, and Gerwin Klein. Translation validation for a verified OS
+     kernel. In ACM SIGPLAN Conference on Programming Language Design and Implementation
+     (PLDI), pages 471–482. ACM, 2013.
+
+[50] Katriel Cohn-Gordon, Cas Cremers, Benjamin Dowling, Luke Garratt, and Douglas Stebila. A
+     formal security analysis of the Signal messaging protocol. In Proceedings of the IEEE European
+     Symposium on Security and Privacy (EuroS&P), pages 451–466. IEEE, 2017.
+
+[51] Nadim Kobeissi, Karthikeyan Bhargavan, and Bruno Blanchet. Automated verification for secure
+     messaging protocols and their implementations: A symbolic and computational approach.
+     In Proceedings of the IEEE European Symposium on Security and Privacy (EuroS&P), pages
+     435–450. IEEE, 2017.
+
+[52] Karthikeyan Bhargavan, Cédric Fournet, Markulf Kohlweiss, Alfredo Pironti, and Pierre-Yves
+     Strub. Implementing TLS with verified cryptographic security. In IEEE Symposium on Security
+     and Privacy (S&P), pages 445–459. IEEE, 2013.
+
+[53] Son Ho, Jonathan Protzenko, Abhishek Bichhawat, and Karthikeyan Bhargavan. Noise★: A
+     library of verified high-performance secure channel protocol implementations. In Proceedings
+     of the IEEE Symposium on Security and Privacy (S&P), pages 107–124. IEEE, 2022. doi:
+     10.1109/SP46214.2022.9833621.
+
+[54] Jonathan Protzenko, Benjamin Beurdouche, Denis Merigoux, and Karthikeyan Bhargavan.
+     Formally verified cryptographic web applications in WebAssembly. In Proceedings of the IEEE
+     Symposium on Security and Privacy (S&P), pages 1256–1274. IEEE, 2019. doi: 10.1109/SP.2
+     019.00064.
+
+
+                                                                                                 18
+
+## Page 19
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[55] Andrey Chudnov, Nathan Collins, Byron Cook, Joey Dodds, Brian Huffman, Colm MacCárthaigh,
+     Stephen Magill, Eric Mertens, Eric Mullen, Serdar Tasiran, Aaron Tomb, and Eddy Westbrook.
+     Continuous formal verification of Amazon s2n. In Computer Aided Verification (CAV), volume
+     10982 of Lecture Notes in Computer Science, pages 430–446. Springer, 2018.
+
+[56] Karthikeyan Bhargavan, Maxime Buyse, Lucas Franceschino, Lasse Letager Hansen, Franziskus
+     Kiefer, Jonas Schneider-Bensch, and Bas Spitters. hax: Verifying security-critical Rust software
+     using multiple provers. In Verified Software. Theories, Tools, and Experiments (VSTTE), volume
+     15525 of Lecture Notes in Computer Science, pages 96–119. Springer, 2025. doi: 10.1007/97
+     8-3-031-86695-1_7.
+
+[57] Signal and Cryspen. SparsePostQuantumRatchet: Formal verification of the SPQR Rust imple-
+     mentation with hax and F★. https://github.com/signalapp/SparsePostQuantumRa
+     tchet, 2025.
+[58] Karthikeyan Bhargavan, Cédric Fournet, Andrew D. Gordon, and Stephen Tse. Verified
+     interoperable implementations of security protocols. ACM Transactions on Programming
+     Languages and Systems, 31(1):5:1–5:61, 2008. doi: 10.1145/1452044.1452049.
+
+[59] Mihhail Aizatulin, Andrew D. Gordon, and Jan Jürjens. Extracting and verifying cryptographic
+     models from C protocol code by symbolic execution. In Proceedings of the 18th ACM Conference
+     on Computer and Communications Security (CCS), pages 331–340. ACM, 2011. doi: 10.1145/
+     2046707.2046745.
+
+[60] Sagar Chaki and Anupam Datta. ASPIER: An automated framework for verifying security
+     protocol implementations. In Proceedings of the 22nd IEEE Computer Security Foundations
+     Symposium (CSF), pages 172–185. IEEE, 2009. doi: 10.1109/CSF.2009.20.
+
+[61] François Dupressoir, Andrew D. Gordon, Jan Jürjens, and David A. Naumann. Guiding a general-
+     purpose C verifier to prove cryptographic protocols. In Proceedings of the 24th IEEE Computer
+     Security Foundations Symposium (CSF), pages 3–17. IEEE, 2011. doi: 10.1109/CSF.2011.8.
+
+[62] Jean-Karim Zinzindohoué, Karthikeyan Bhargavan, Jonathan Protzenko, and Benjamin Beur-
+     douche. HACL*: A verified modern cryptographic library. In Proceedings of the ACM SIGSAC
+     Conference on Computer and Communications Security (CCS), pages 1789–1806. ACM, 2017.
+
+[63] Andres Erbsen, Jade Philipoom, Jason Gross, Robert Sloan, and Adam Chlipala. Simple
+     high-level code for cryptographic arithmetic – with proofs, without compromises. In IEEE
+     Symposium on Security and Privacy (S&P), pages 1202–1219. IEEE, 2019.
+
+[64] Barry Bond, Chris Hawblitzel, Manos Kapritsos, K. Rustan M. Leino, Jacob R. Lorch, Bryan
+     Parno, Ashay Rane, Srinath Setty, and Laure Thompson. Vale: Verifying high-performance
+     cryptographic assembly code. In USENIX Security Symposium, pages 917–934. USENIX Associ-
+     ation, 2017. URL https://www.usenix.org/conference/usenixsecurity17/techn
+     ical-sessions/presentation/bond.
+[65] José Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Arthur Blot, Benjamin Grégoire, Vincent
+     Laporte, Tiago Oliveira, Hugo Pacheco, Benedikt Schmidt, and Pierre-Yves Strub. Jasmin:
+     High-assurance and high-speed cryptography. In ACM SIGSAC Conference on Computer and
+     Communications Security (CCS), pages 1807–1823. ACM, 2017.
+
+[66] Cryspen. libcrux: The formally verified crypto library. https://github.com/cryspen/l
+     ibcrux, 2026.
+
+
+                                                                                                  19
+
+## Page 20
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[67] Amazon Web Services. s2n-bignum: verified big-number arithmetic for cryptography. https:
+     //github.com/awslabs/s2n-bignum, 2024.
+[68] Simon Meier, Benedikt Schmidt, Cas Cremers, and David Basin. The TAMARIN prover for the
+     symbolic analysis of security protocols. In Computer Aided Verification (CAV), volume 8044 of
+     Lecture Notes in Computer Science, pages 696–701. Springer, 2013. doi: 10.1007/978-3-642-3
+     9799-8_48.
+
+[69] Karthikeyan Bhargavan, Abhishek Bichhawat, Quoc Huy Do, Pedram Hosseyni, Ralf Küsters,
+     Guido Schmitz, and Tim Würtele. DY★: A modular symbolic verification framework for
+     executable cryptographic protocol code. In Proceedings of the IEEE European Symposium on
+     Security and Privacy (EuroS&P), pages 523–542. IEEE, 2021. doi: 10.1109/EuroSP51992.20
+     21.00042.
+
+[70] Simon Jeanteur, Lorenzo Veronese, Magdalena Solitro, and Matteo Maffei. LeanDY: Type-
+     based and trace-based symbolic protocol verification in Lean. arXiv:2607.03406, 2026. URL
+     https://arxiv.org/abs/2607.03406.
+[71] Gilles Barthe, Benjamin Grégoire, and Santiago Zanella-Béguelin. Formal certification of code-
+     based cryptographic proofs. In ACM SIGPLAN-SIGACT Symposium on Principles of Programming
+     Languages (POPL), pages 90–101. ACM, 2009.
+
+[72] Adam Petcher and Greg Morrisett. The foundational cryptography framework. In Principles of
+     Security and Trust (POST), volume 9036 of LNCS, pages 53–72. Springer, 2015.
+
+[73] David A. Basin, Andreas Lochbihler, and S. Reza Sefidgar. CryptHOL: Game-based proofs in
+     higher-order logic. Journal of Cryptology, 33(2):494–566, 2020.
+
+[74] Carmine Abate, Philipp G. Haselwarter, Exequiel Rivas, Antoine Van Muylder, Théo Winterhalter,
+     Cătălin Hriţcu, Kenji Maillard, and Bas Spitters. SSProve: A foundational framework for
+     modular cryptographic proofs in Coq. In IEEE Computer Security Foundations Symposium (CSF),
+     pages 1–15. IEEE, 2021.
+
+[75] Devon Tuma and Nicholas Hopper. VCVio: A formally verified forking lemma and Fiat-Shamir
+     transform, via a flexible and expressive oracle representation. Cryptology ePrint Archive, Paper
+     2024/1819, 2024. URL https://eprint.iacr.org/2024/1819.
+
+[76] Michael Sammler, Angus Hammond, Rodolphe Lepigre, Brian Campbell, Jean Pichon-Pharabod,
+     Derek Dreyer, Deepak Garg, and Peter Sewell. Islaris: Verification of machine code against
+     authoritative ISA semantics. In ACM SIGPLAN Conference on Programming Language Design
+     and Implementation (PLDI), pages 825–840. ACM, 2022.
+
+[77] Shilpi Goel and LNSym Contributors. LNSym: An Armv8 native-code symbolic simulator in
+     Lean. https://github.com/leanprover/LNSym, 2024.
+
+[78] Chris Hawblitzel, Jon Howell, Jacob R. Lorch, Arjun Narayan, Bryan Parno, Danfeng Zhang,
+     and Brian Zill. Ironclad apps: End-to-end security via automated full-system verification. In
+     Proceedings of the USENIX Symposium on Operating Systems Design and Implementation (OSDI),
+     pages 165–181. USENIX Association, 2014.
+
+[79] Son Ho and Jonathan Protzenko. Aeneas: Rust verification by functional translation. Proceedings
+     of the ACM on Programming Languages, 6(ICFP):711–741, 2022. doi: 10.1145/3547647.
+
+
+
+
+                                                                                                   20
+
+## Page 21
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+[80] Andrea Lattuada, Travis Hance, Chanhee Cho, Matthias Brun, Isitha Subasinghe, Yi Zhou, Jon
+     Howell, Bryan Parno, and Chris Hawblitzel. Verus: Verifying Rust programs using linear ghost
+     types. Proceedings of the ACM on Programming Languages, 7(OOPSLA1):286–315, 2023. doi:
+     10.1145/3586037.
+[81] Stanislas Polu and Ilya Sutskever. Generative language modeling for automated theorem
+     proving. arXiv:2009.03393, 2020. URL https://arxiv.org/abs/2009.03393.
+[82] Kaiyu Yang, Aidan M. Swope, Alex Gu, Rahul Chalamala, Peiyang Song, Shixing Yu, Saad Godil,
+     Ryan Prenger, and Anima Anandkumar. LeanDojo: Theorem proving with retrieval-augmented
+     language models. In Advances in Neural Information Processing Systems (NeurIPS), volume 36,
+     pages 21573–21612, 2023.
+[83] Thomas Hubert, Rishi Mehta, Laurent Sartran, Miklós Z Horváth, Goran Žužić, Eric Wieser,
+     Aja Huang, Julian Schrittwieser, Yannick Schroecker, Hussain Masoom, et al. Olympiad-level
+     formal mathematical reasoning with reinforcement learning. Nature, 651(8106):607–613,
+     2026.
+[84] Haoze Wu, Clark Barrett, and Nina Narodytska. Lemur: Integrating large language models
+     in automated program verification. In International Conference on Learning Representations
+     (ICLR), 2024. arXiv:2310.04870.
+[85] Chenyuan Yang, Xuheng Li, Md Rakib Hossain Misu, Jianan Yao, Weidong Cui, Yeyun Gong,
+     Chris Hawblitzel, Shuvendu Lahiri, Jacob R. Lorch, Shuai Lu, Fan Yang, Ziqiao Zhou, and Shan
+     Lu. AutoVerus: Automated proof generation for Rust code. arXiv:2409.13082; OOPSLA, 2024.
+[86] Emily First, Markus N. Rabe, Talia Ringer, and Yuriy Brun. Baldur: Whole-proof generation and
+     repair with large language models. In ACM Joint European Software Engineering Conference
+     and Symposium on the Foundations of Software Engineering (ESEC/FSE), pages 1229–1241.
+     ACM, 2023.
+[87] Zellic and V12. Announcing Zellic’s and V12’s work on x86 binary formal verification. https:
+     //www.zellic.io/blog/x86-formal-verification-intro/, 2026.
+[88] Arm Limited. Arm architecture reference manual for A-profile architecture. Document ARM DDI
+     0487, 2026. URL https://developer.arm.com/documentation/ddi0487/latest/.
+[89] Alastair Reid. Trustworthy specifications of ARM v8-A and v8-M system level architecture. In
+     Proceedings of Formal Methods in Computer-Aided Design (FMCAD), pages 161–168. FMCAD
+     Inc., 2016. doi: 10.1109/FMCAD.2016.7886675.
+[90] James C. King. Symbolic execution and program testing. Communications of the ACM, 19(7):
+     385–394, 1976. doi: 10.1145/360248.360252.
+[91] Florian Pollitt, Mathias Fleury, Katalin Fazekas, Nils Froleyks, André Schidler, Dominik
+     Schreiber, Armin Biere, Alexey Ignatiev, and Stefan Szeider. Cadical 3.0. In 29th Inter-
+     national Conference on Theory and Applications of Satisfiability Testing (SAT 2026), volume 377,
+     pages 1–14. Schloss Dagstuhl–Leibniz-Zentrum für Informatik; Dagstuhl, Germany, 2026.
+[92] Leonardo De Moura and Nikolaj Bjørner. Satisfiability modulo theories: introduction and
+     applications. Communications of the ACM, 54(9):69–77, 2011.
+[93] Ralf Jung, Robbert Krebbers, Jacques-Henri Jourdan, Aleš Bizjak, Lars Birkedal, and Derek
+     Dreyer. Iris from the ground up: A modular foundation for higher-order concurrent separation
+     logic. Journal of Functional Programming, 28:e20, 2018. doi: 10.1017/S0956796818000151.
+
+                                                                                                  21
+
+## Page 22
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+ [94] Markus de Medeiros, Sergei Stepanenko, Zongyuan Liu, Oliver Soeser, Fernando Leal, Alvin
+      Tang, Max Vistrup, Ralf Jung, Mario Carneiro, Joseph Tassarotti, Michael Sammler, and Lars
+      Birkedal. Iris in Lean. arXiv:2609.24252, 2026. URL https://arxiv.org/abs/2609.242
+      52.
+ [95] Magnus O. Myreen, Michael J. C. Gordon, and Konrad Slind. Machine-code verification for
+      multiple architectures – an application of decompilation into logic. In 2008 Formal Methods in
+      Computer-Aided Design (FMCAD), pages 1–8. IEEE, 2008. doi: 10.1109/FMCAD.2008.ECP.24.
+
+ [96] Robbert Krebbers, Amin Timany, and Lars Birkedal. Interactive proofs in higher-order con-
+      current separation logic. In Proceedings of the 44th ACM SIGPLAN Symposium on Principles of
+      Programming Languages (POPL), pages 205–217. ACM, 2017. doi: 10.1145/3009837.3009855.
+
+ [97] The Rocq Development Team. The Rocq prover (formerly the Coq proof assistant). Zenodo,
+      https://rocq-prover.org, 2025.
+ [98] Trevor Perrin. The XEdDSA and VXEdDSA signature schemes. Signal specification, https:
+      //signal.org/docs/specifications/xeddsa/, 2016.
+ [99] Hugo Krawczyk and Pasi Eronen. HMAC-based extract-and-expand key derivation function
+      (HKDF). RFC 5869, 2010. URL https://www.rfc-editor.org/rfc/rfc5869.
+
+[100] Jean Paul Degabriele, Anja Lehmann, Kenneth G. Paterson, Nigel P. Smart, and Mario Strefler.
+      On the joint security of encryption and signature in EMV. In Topics in Cryptology – CT-RSA
+      2012, volume 7178 of Lecture Notes in Computer Science, pages 116–135. Springer, 2012. doi:
+      10.1007/978-3-642-27954-6_8.
+
+[101] Erik Thormarker. On using the same key pair for Ed25519 and an X25519 based KEM.
+      Cryptology ePrint Archive, Paper 2021/509, 2021. URL https://eprint.iacr.org/2021
+      /509.
+[102] Mario Carneiro. The type theory of Lean. Master’s thesis, Carnegie Mellon University, April
+      2019. https://github.com/digama0/lean-type-theory.
+
+[103] Mario Carneiro. Lean4Lean: Verifying a typechecker for Lean, in Lean, 2024.
+
+[104] Chris Bailey. nanoda_lib: An external type checker for Lean 4. https://github.com/amm
+      krn/nanoda_lib, 2026.
+[105] Orna Kupferman and Moshe Y. Vardi. Vacuity detection in temporal model checking. Interna-
+      tional Journal on Software Tools for Technology Transfer, 4(2):224–233, 2003.
+
+[106] Yue Jia and Mark Harman. An analysis and survey of the development of mutation testing.
+      IEEE Transactions on Software Engineering, 37(5):649–678, 2011.
+
+[107] Trevor Perrin and Moxie Marlinspike. The double ratchet algorithm. Signal specification,
+      https://signal.org/docs/specifications/doubleratchet/, 2016.
+[108] Jacqueline Brendel, Cas Cremers, Dennis Jackson, and Mang Zhao. The provable security of
+      Ed25519: Theory and practice. In Proceedings of the IEEE Symposium on Security and Privacy
+      (S&P), pages 1659–1676. IEEE, 2021. doi: 10.1109/SP40001.2021.00042.
+
+
+
+
+                                                                                                 22
+
+## Page 23
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+Methods
+
+Related Work
+
+Early cryptographic analyses of Signal formalized multi-stage key exchange for X3DH and the Double
+Ratchet (the classical predecessors of PQXDH and the Triple Ratchet) [22, 50]; later work introduced
+a modular secure-messaging framework (Alwen, Coretti and Dodis [39]) and analyzed session-
+key secrecy for PQXDH (Fiedler and Günther [24]). Mechanized analyses have studied a Signal
+variant [51] and PQXDH [23] in ProVerif and CryptoVerif, modeled the Double Ratchet with PQXDH
+to find two of the historical bugs we reintroduce [25], and combined CryptoVerif with F★ to find the
+two identity-confusion (unknown-key-share) flaws [26]. Our specifications adapt refs. [23–25, 39]
+directly to compiled code.
+     Most verified protocol implementations, including miTLS [52], Noise★ [53] and LibSignal★ [54],
+were written from scratch for verification. When existing production code has been verified directly,
+the properties have been narrower (e.g., functional correctness in s2n [55] or crash freedom in
+SPQR [56, 57]). Other approaches extract models from source code [58–60] or verify annotated source
+against a protocol model [21, 61]; our mapping from idealized symbolic terms to concrete byte strings
+(detailed below) follows Arquint et al. [21], who verified an adapted WireGuard implementation.
+Separately, verified cryptographic libraries [62–67] target standalone primitives, not full protocol
+logic. All of these protocol-level efforts verify source code, so their guarantees for the running program
+still trust a compiler, model extractor or source-language semantics.
+   Mechanized symbolic protocol tools include ProVerif [44], Tamarin [68], DY★ [69], DyLean [43]
+and LeanDY [70]; computational game-based proofs have been formalized in CertiCrypt [71], Easy-
+Crypt [19], FCF [72], CryptHOL [73], SSProve [74], CryptoVerif [18] and VCVio [75]. Our symbolic
+proofs build on DyLean and our computational proofs on VCVio, a Lean framework for probabilistic
+cryptographic games. At the machine-code level, our Arm model follows earlier formal instruction-set
+semantics and binary-verification frameworks [30, 76–78]. Formally verified compilers exist for
+C [10, 49] but not for Rust, so source-level Rust verifiers [79, 80] must trust the compiler; proving
+properties directly on the compiled executable removes that dependency.
+    Recent work uses language models to search for formal proofs in mathematics [81–83] and
+software verification [84–86]. Concurrent efforts also apply AI to compiled machine code [47, 48, 87],
+mostly for generic properties such as crash freedom or functional correctness. Because protocol
+security depends on domain-specific specifications, AlphaProof Code combines AI-assisted specification
+authoring with autonomous proof search.
+
+
+Agent Workflows
+
+We wrote and reviewed specifications using a mix of Gemini 4 (Carbon and Neon) and Claude Opus 5.5
+models, and generated proofs autonomously using Gemini 4 models. Specification reviewers checked
+each draft against its source papers and libsignal’s behavior for overly restrictive assumptions, weak
+conclusions, unconstrained free parameters and undocumented departures from prior definitions
+(Supplementary Section S1.1).
+   During proof synthesis, an orchestrator split the target theorem into subgoals and scheduled agents
+without editing Lean files. A set of proof workers proved subgoals under team leads, which managed
+worker attempts within each agent’s context window and reported short summaries upward. An
+architect maintained the file layout, an integrator merged verified lemmas into shared files, removed
+duplicates and held sole commit access, and helper agents batched Lean builds and monitored memory.
+At most one worker edited any file at a time. Typical libsignal campaigns ran 40–80 agents on one
+
+                                                                                                       23
+
+## Page 24
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+machine for 24–72 hours. A separate monitoring agent sat above the orchestrator as our interface to
+the team. Inspecting this agent’s logs led to several workflow fixes, including shared status files for
+cross-agent coordination, pre-work refutation checks by team leads, splitting slow Lean modules when
+clean builds took hours, and requiring every new program invariant to carry a concrete reachability
+example so workers cannot close goals with vacuous assumptions.
+     Amendment proposals to the independent critic were required to be small (typically a few lines in
+one definition) and backed by a Lean disproof, a failing execution or a code-level argument showing
+that a stronger invariant cannot suffice. Accepted amendments were logged on an audited branch
+for post-campaign review. For example, one symbolic security property originally excused a leaked
+message only when the handshake’s first derived key was compromised, overlooking a second initial
+key derived alongside it. An accepted amendment updated the clause to cover both. To verify
+completed proofs, the gatekeeper pinned a separate checkout to the git commit hash of the last
+critic-accepted amendment (or the initial human-approved commit when amendments were disabled
+or none occurred). Given only file paths and theorem names, it ran Lean’s official comparator [34]
+inside a read-only Linux sandbox. Comparator exports both baseline and solution to check that every
+target statement and definition it depends on matches the pinned commit (blocking silent edits),
+only Lean’s three standard axioms are used (blocking sorry, Lean’s placeholder for an unproven
+claim, and other unsafe shortcuts), and the proof replays from scratch in Lean’s standalone kernel
+(defeating bypasses of Lean’s front end, with optional re-checking by an independent Rust kernel).
+The gatekeeper does not judge the proofs itself; it only runs comparator and relays the result to the
+workers or to humans once the goal is complete. Afterward, we reran comparator manually outside
+the agent loop.
+
+
+Setup for Verification
+
+We wrap the one-to-one session code of libsignal-protocol (v0.105.4, with spqr v1.6.0) in a
+small command-line program, libsignal-cli. Each run executes one of four commands for one
+party: keygen creates the party’s keys, init starts a session from a prekey bundle, and send and
+recv encrypt and decrypt one message. Our end-to-end theorems cover all four commands starting
+from empty party directories.
+    A party’s directory (Figs. 6 and 7) stores all persistent state in libsignal’s standard on-disk
+format, with the public/ directory holding public keys uploaded to the Signal server. Each run
+depends only on its command line, standard input, directory files and a coins file supplying all
+randomness under a fixed clock. Exit code 0 saves updated files and writes a network message or
+plaintext to standard output; exit code 1 writes no files (matching Signal’s mobile apps, which hold
+back disk writes until an operation succeeds); malformed command lines or oversized inputs exit with
+code 2. Between runs, the environment (Fig. 6) invokes commands, assembles prekey bundles from
+public/ files, supplies coins, delivers or alters messages and may leak a party’s directory. In our
+validation tests, shell scenarios (Fig. 8) executed on our Lean Arm model (15.6 million instructions)
+matched the native executable byte for byte, including all session state.
+     We produce machine code by compiling libsignal-cli and unmodified libsignal Rust
+packages with the standard Rust compiler (rustc 1.98.1), statically linked against the standard Rust
+library and the single-threaded musl C library for 64-bit Arm (AArch64) Linux using the standard
+LLVM linker. The resulting Linux Executable and Linkable Format (ELF) binary is 1,523,448 bytes
+(about 985 KB of executable code, or 246,000 instructions), with no stubs, replaced instructions or
+pre-patched memory. Proofs cover every executed instruction from startup to normal exit or crash
+abort, including the dynamic memory allocator, Rust standard-library routines, runtime abort paths,
+all cryptographic primitives (Curve25519/X25519/XEdDSA, Kyber1024, ML-KEM-768, AES-256-CBC,
+
+                                                                                                     24
+
+## Page 25
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+                                                   environment
+                                            has access to everything:
+        alice/                                     runs every                                            bob/
+                               files          libsignal-cli call,                   files
+  keys, sessions, coins;                                                                         keys, sessions, coins;
+                                          builds bundles, writes coins
+ public/: uploaded keys                                                                         public/: uploaded keys
+                                                            a party’s state,
+        reads, writes                                         on request                              reads, writes
+
+                                                      attacker
+   libsignal-cli           stdin/stdout                                          stdin/stdout     libsignal-cli
+                                               controls the network:
+  one run per operation                                                                          one run per operation
+                                             drops, replays, modifies
+
+
+Figure 6 | Command-line verification harness and environment. Each party’s state is a directory,
+and each operation is one run of the libsignal-cli executable in that directory. The environment
+has access to everything: it runs every call, plays the role of the Signal server by building prekey
+bundles from the parties’ public/ files, and writes the randomness of every run. The attacker, inside
+the environment, controls the network and gets a party’s state when it asks to compromise it.
+
+      Bob after keygen                                                  Bob after receiving m1
      bob/                                                      bob/
        identity-key-pair                                         identity-key-pair
        identities/ (empty)                                       identities/<alice>          33 B
-       sessions/     (empty)                                     sessions/<alice>.1        639 B
+       sessions/      (empty)                                    sessions/<alice>.1        639 B
        signed-prekeys/1                       recv $ALICE < m1   signed-prekeys/1
        one-time-prekeys/1                71 B       exit 0
                                                                  one-time-prekeys/1           0B
@@ -573,12 +1502,35 @@ party’s state when it asks to compromise it.
        last-resort-kyber-prekeys/1                               last-resort-kyber-prekeys/1
        public/ (6 files: the keys Bob uploads)                   public/ (unchanged)
        coins                                                     coins
-                                                                           ⟲ recv of m1 again: exit 1, no file written
+                                                                        ⟲ recv of m1 again: exit 1, no file written
 
-Figure 4 | Bob’s directory before and after he receives Alice’s first message m1 (abridged; sizes from a
-real run). The successful recv stores Alice’s identity key and the new session (green) and empties
-the two one-time prekeys that m1 used (red): files are emptied rather than deleted. Every other file is
-unchanged. Delivering m1 a second time is rejected and writes no file.
+Figure 7 | Example state-directory transition. Bob’s directory before and after he receives Alice’s
+first message m1 (abridged; sizes from a real run). The successful recv stores Alice’s identity key and
+the new session (green) and empties the two one-time prekeys that m1 used (red): files are emptied
+rather than deleted. Every other file is unchanged. Delivering m1 a second time is rejected and writes
+no file.
+
+
+SHA-256/512, HKDF and HMAC), PQXDH, Triple Ratchet, SPQR and Protocol Buffers encoders and
+decoders. Our standalone Lean specifications of ML-KEM-768 and Kyber1024 are cross-checked
+against 70 NIST validation test vectors and 10 Kyber round-3 known-answer test vectors. Signal’s
+Android and iOS apps execute the same Rust code on 64-bit Arm; our theorems transfer provided
+their compiler flags, linking and operating system preserve protocol behavior.
+    The machine-code semantics models a single-threaded, statically linked AArch64 Linux process
+in 14,996 code lines of Lean (104 base, single-instruction, multiple-data (SIMD) and floating-point
+instruction forms, 115 instruction forms for Arm’s Scalable Vector Extension (SVE/SVE2) and 32 Linux
+system calls; Supplementary Section S1.2). A machine state holds general-purpose, SIMD/floating-
+point and SVE registers, the program counter, condition flags, byte-addressed memory with per-page
+read/write/execute permissions, and the files in the current directory. Because code and data share
+one address space, writes to executable memory, unmapped accesses and permission errors halt
+
+
+                                                                                                                          25
+
+## Page 26
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
 
 
 ALICE=8a6f1c2e-3b4d-4e5f-9a0b-1c2d3e4f5a6b.1 BOB=5d3e2f10-7a8b-4c9d-8e0f-a1b2c3d4e5f6.1
@@ -596,2857 +1548,1848 @@ run alice recv $BOB < r1                                # prints Hi Alice!
 run bob recv $ALICE < m1; echo $?                       # replay: prints 1; no file written
 
 
-Figure 5 | A typical scenario as a bash script, which plays both the environment and the attacker. run
-writes fresh coins into a party’s directory and runs libsignal-cli there; bundle plays Signal’s
-server, copying a party’s public identity key and one public prekey of each kind into a new directory.
-
-
-                                                                                                                             10
-
-## Page 11
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-both of our proofs; they differ in how they formalize the environment and the attacker’s capabilities.
-In the computational proof, the environment is a security game and the attacker is any probabilistic
-algorithm that makes a bounded number of queries; the security proof bounds its advantage at telling
-which of two challenge messages was encrypted or getting a forged message accepted. In the symbolic
-proof, the runs and the environment’s actions are matched by transitions of the DyLean [99] model
-of the protocol, a compromise leaks the secrets in the party’s files one at a time, and the attacker is a
-Dolev–Yao attacker that computes on symbolic terms; security is a property of every trace.
-    Because libsignal-cli is an ordinary executable, the same scenarios can also be run directly
-from a shell. The script in Figure 5 plays both the environment and the attacker: it creates Bob
-and Alice, plays the server to give Alice a bundle of Bob’s keys, runs the PQXDH handshake and two
-Triple Ratchet messages, and finally, as the attacker, replays Alice’s first message, which Bob rejects
-without writing any file. We also ran these scenarios on our Lean semantics of the binary (15.6
-million instructions across 10 invocations), and every run had the same outcome as on the real binary,
-including all session state.
-
-
-Verification target. We compile libsignal-cli and the unmodified libsignal crates with stock
-rustc (1.98.1) and link them statically with musl into one AArch64 Linux executable, in which
-each hooked routine (below) is a stub (build details in Appendix C.6). The proofs follow each init,
-send and recv run from the executable’s entry point to its final exit_group system call. The proof
-must reason instruction by instruction about the CLI and its file-backed stores (including the routines
-that read files and standard input), musl’s mallocng memory allocator, string cloning, the PQXDH,
-Triple Ratchet and SPQR state machines, key derivation (HKDF and libsignal’s HMAC-SHA256,
-apart from the hooked SHA-256 compression function), protobuf serialization and MAC verification.
-The remaining 39 hooked routines are replaced by contracts at the binary boundary, and 18 panic
-entry points end the run with SIGABRT. The hooked routines are the low-level cryptographic routines
-(SHA-256 and SHA-512 compression, AES-256-CBC, the X25519 and Edwards curve operations used
-by XEdDSA, Kyber1024 in PQXDH and ML-KEM-768 and HMAC from libcrux in SPQR); five libc
-memory and string routines (memset, memmove, memcpy, bcmp and strlen); the two functions
-that write files and standard output; and a few small Rust library routines: string formatting, UTF-8
-checking, memrchr, the fixed clock, an optimization barrier, and the zeroizing destructors of X25519
-secrets. In our main theorems, each hooked routine is a fixed Lean function; the cryptographic
-primitives inside these functions are left abstract. The functional-correctness theorems proved about
-the binary are shared by the computational and the symbolic security proofs.
-   The contracts for the cryptographic routines idealize the primitives, since our results are conditional
-on their security. The remaining contracts describe the routines’ functional behavior. They are not
-proved against the real routines, but the scenarios of Figure 5 have the same outcomes when run
-with them in the Lean semantics as on the real binary.
-    While our setup models a specific execution environment, our results are relevant to many
-others. For example, the Signal apps for Android and iOS run the same Rust code for libsignal.
-Nearly all Android phones and all iPhones use AArch64; the difference is in compiler flags, linking,
-and the operating system interface. The theorems we prove carry over to these other execution
-environments as long as we trust that they preserve the behavior of the protocol code as exercised by
-the libsignal-cli binary.
-
-
-
-
-                                                                                                       11
-
-## Page 12
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-4.1. Binary-Level Guarantees
-
-The security proofs described in this paper build on a set of theorems about the machine code. These
-theorems are proved once and for all. They hold for every placement of the code and of musl’s
-allocator in memory that matches the bytes of the executable, and Lean checks that such placements
-exist. They also hold for every implementation of the hooked routines.
-    These theorems state that the executable implements the Lean models of libsignal on which
-the security proofs are built. For example, our computational security theorem (through Lemma 4)
-states that on every init, send and recv run whose inputs are within the stated size limits, the
-executable does what the model prescribes. If the model accepts the operation, the run exits with
-code 0, prints the model’s output, and leaves exactly the model’s new state in the party’s files. If the
-model rejects it, the run exits with code 1, prints nothing, and leaves every file unchanged. If the
-model panics, the run ends with SIGABRT. The CLI’s own checks are proved as well: a run exits with
-code 2 if its standard input exceeds 220 bytes, and send rejects plaintexts longer than 106 bytes.
-In particular, no run faults, loops forever, or leaves a state that the model would not produce. The
-symbolic refinement proof is built on the same facts.
-    The only exception these theorems allow is a run that exhausts the machine’s memory. A separate
-theorem shows that this does not happen: in our process model, which gives each run 1 GiB of
-memory beyond its loaded segments and an 8 MiB stack, no run on inputs within the limits reaches
-the out-of-memory state. Its proof bounds the heap use of every run through the verified allocator,
-using the fact that a session record stays below 1.2 MB however many messages the session carries.
-The security theorems therefore contain no out-of-memory term, and the symbolic theorem states
-outright that every valid call exits or aborts and never faults or diverges.
-   These guarantees concern a fresh process started with only standard input, output and error
-open, an empty environment, and a fixed clock. The kernel’s random bytes are fixed, so all of a run’s
-randomness comes from its coins file. The hooked routines are replaced by their contracts. The
-guarantees say nothing about a machine with less memory, about processes launched with other files
-open, or about the code of the hooked routines themselves. The security theorems constrain those
-routines separately.
-
-
-5. Verifying Signal
-We verify the security of the libsignal-cli binary (§4) in two established models from the research
-literature: the symbolic model (§5.1) and the computational model (§5.2). In the symbolic model,
-cryptographic primitives are idealized and output abstract terms. The goal is to show that in every
-possible execution, secret values (e.g., messages) remain secret and parties agree on whom they are
-talking to. In the computational model, messages are bit strings and the adversary is a probabilistic
-algorithm that interacts with the protocol through a bounded number of oracle queries. The proof
-objective is to show that breaking the protocol is at least as hard as breaking the cryptographic
-primitives it is built from: any adversary’s advantage in attacking the protocol is bounded by a
-function of the advantages of efficient reductions that break some underlying cryptographic primitive.
-    We work in two independent models for two reasons. First, we wanted to learn whether agents can
-carry out proofs in both models, which differ in their tools, their methods of reasoning and the ways
-they fail. Second, the two proofs give different assurances about the protocol. The computational proof
-bounds the advantage of any query-bounded adversary and accounts for events, such as collisions,
-that the symbolic proof abstracts away. The symbolic approach, in turn, follows libsignal’s session
-records more closely and states ten properties under a richer set of compromises. The symbolic proof
-
-
-                                                                                                     12
-
-## Page 13
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-                  1                                                    2
-                              Symbolic layer                   prove            Security theorems
-                          PQXDH + Triple Ratchet                           FS, PCS and PQXDH theorems
-                      in DyLean + Dolev–Yao attacker                         hold for every model trace
-
-                                                        5 preservation
-                            4 refines
-
-          3
-                           Assembly layer                                  Guarantee for the binary
-                     trusted events of CLI runs +                         the same theorems hold for
-              libsignal-cli binary + AArch64 semantics                 every collision-free hardware trace
-
-Figure 6 | Overview of the symbolic proofs about libsignal. Refinement shows that every hardware
-trace of the compiled binary is explained by a model trace, up to collisions, so preservation carries
-the model’s theorems (Table 2) over to the binary. Circled numbers match the steps listed above.
-
-
-also covers an attacker (for example, a future quantum computer) that breaks Diffie–Hellman after
-the handshake. By contrast, our computational proof only covers classical adversaries.
-
-
-5.1. Symbolic Proofs
-
-We prove that the libsignal binary enforces symbolic security properties of the composition of
-PQXDH and the Triple Ratchet, down to the assembly level. The symbolic model of cryptography
-simplifies verifying the high-level design of cryptographic protocols by assuming the underlying
-primitives obey “ideal cryptography” (e.g., no hash collisions, encrypted values are meaningless to
-attackers without the key). This enables a separation of concerns: developers of the underlying
-primitives can validate these standard assumptions, while a symbolic analysis of a protocol can rely
-on them to prove protocol-specific properties.
-    Most symbolic security verification efforts verify abstract designs and give no assurance about
-the real implementation. We instead define and prove symbolic security properties of the compiled
-binary using the following approach:
-
-  1. Symbolic Model. We use DyLean [99], an existing Lean framework for symbolic cryptography,
-     to write one composed model of PQXDH and the Triple Ratchet (§5.1.1).
-  2. Security Theorems. We state and prove that the model satisfies ten security properties, replicating
-     the symbolic state-of-the-art for Signal [40, 28] (§5.1.2).
-  3. Assembly-level Symbolic Events. To state symbolic security at the binary level, a thin trusted
-     event layer turns executions of the binary under our AArch64 semantics into hardware traces of
-     protocol events: one event per run of libsignal-cli, and one per leak, break or inversion by
-     the attacker between runs (§5.1.3).
-  4. Refinement. We prove that every hardware trace is explained by a model trace, up to collisions.
-     A trusted concretization function 𝛾 gives the bytes that each model term stands for (§5.1.4).
-  5. Preservation. We prove that refinement and the model-level theorems together imply the same
-     ten properties, for an attacker that knows only what it observed of the execution, on every
-     hardware trace whose coins never repeat a secret: on the whole trace if it is collision-free, and
-     otherwise on its explained prefix before the collision (i.e., our refinement definition preserves
-     symbolic security; Theorem 1, §5.1.5).
-
-The first three items comprise the trusted definitions (§5.3); everything that connects them (the
-model-level proofs, refinement and preservation) is proved in Lean.
-   Figure 6 shows an overview of this approach. Steps 1 and 2 follow prior work closely. The
-
-                                                                                                             13
-
-## Page 14
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-challenges are in steps 3 and 4, because the binary does not satisfy the symbolic assumptions. First,
-hardware has no messages: the CPU only reads and writes registers and memory. We address this
-with a small, trusted augmented program semantics that primarily calls our AArch64 one, but extends
-it with these events as described in §5.1.3. Second, hardware values are finite byte strings, not terms.
-A Dolev–Yao attacker cannot guess a key, but an attacker of the binary can guess libsignal’s 8-byte
-MAC with probability 2−64 , so the binary does not refine the model exactly. Following Arquint et
-al. [15], §5.1.4 maps model terms to bytes but never maps bytes back to terms. A guessed value is
-then a different term whose bytes happen to collide.
-   Crucially, we do not aim to advance the state of the art in what has been proven about the Signal
-protocol [74, 91] at the symbolic level. Our contribution is replicating the state of the art at the
-symbolic level and rigorously connecting it to the assembly implementation for the first time.
-
-5.1.1. Symbolic Model
-
-DyLean [99] is a Lean framework for symbolic protocol analysis in the style of ProVerif [33] and
-Tamarin [76]. A protocol is a labeled transition system that produces atomic transitions over a global
-append-only trace. The transitions are scheduled by the (Dolev–Yao) attacker, who also chooses their
-inputs. Security theorems are described in terms of the attacker’s knowledge of a trace, which is the
-least set of terms that contains everything the trace reveals (its network messages, including leaked
-secrets) and is closed under attacker operations of each primitive. The attacker may inject only terms
-it knows, so it cannot guess a key or forge a signature.
-    Attacker operations and symbolic assumptions are both modeled through equational theories,
-which model the underlying primitives through trusted (assumed) rewrite rules. For instance, dh
-sorts its two secret exponents, so dh(dhPk(a), b) and dh(dhPk(b), a) are the same term, and
-symDec k iv c returns m exactly when c is symEnc k iv m and fails otherwise.
-
-The composed model. Using DyLean, we formalize a single composed symbolic model of the
-deployed protocol by combining the PQXDH handshake model of Bhargavan et al. [28] with the
-Triple Ratchet model of Cheval, Jacomme, and Richards [40]. Because the binary must refine it, the
-model is more faithful to libsignal than the papers’ models in two places: it models X25519’s
-non-canonical encodings and small subgroup, which are outside the scope of Cheval et al.’s proofs
-and are the setting of the small-subgroup bug of §6; and it models libsignal’s binding of the KEM
-public key into the shared secret, rather than the change to the associated data (PQXDH Revision 2)
-that Bhargavan et al.’s ProVerif proofs assume.
-    The composed model is a labeled state machine covering initial prekey bundle processing (with
-signed and one-time X25519 prekeys and reusable, last-resort Kyber prekeys; one-time Kyber prekeys
-are not modeled), prekey message reception, and subsequent Triple Ratchet messaging (the Double
-Ratchet coupled with SPQR), with unboundedly many sessions but at most one active session per
-party and role, scheduled by a Dolev–Yao attacker that controls the network and may compromise
-long-term keys, prekeys, or stored session state. Following Bhargavan et al. [28], the attacker may
-also break DH (say, with a quantum computer) or KEM (say, with cryptanalysis) and from then on
-invert public keys of the broken primitive to learn their secrets. Appendix B.1 describes the model as
-a transition system.
-
-5.1.2. Security Theorems
-
-Table 2 lists the theorems we prove. They restate the forward secrecy and post-compromise security
-properties that Cheval et al. [40] prove for the Double Ratchet after PQXDH, and the PQXDH theorems
-
-                                                                                                     14
-
-## Page 15
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-of Bhargavan et al. [28]; both papers use ProVerif [33]. All of them hold on every reachable trace of
-the composed model described above. Neither paper analyzes exactly this protocol, so the last column
-of the table gives the design-level differences between each paper’s statement and ours. We use
-libsignal’s names and roles: Alice processes Bob’s prekey bundle and sends the first message, so she
-is the initiator and Bob the responder. The PQXDH paper swaps the two labels: our initiator secrecy
-is its responder secrecy (Theorem 7), and our responder secrecy its initiator secrecy (Theorem 9).
-   Most of the differences are forced by verifying the deployed code rather than a protocol description:
-libsignal’s three handshake outputs instead of a single key, KEM public-key binding in the shared
-secret instead of the associated data, and agreement on prekeys only up to re-encoding. To rule
-out vacuous theorems, we also prove that honest sessions with and without a one-time prekey are
-reachable, and that the premises of the forward secrecy and handshake secrecy theorems can be
-met. At the binary level, we prove that the initial setup and four example interactions (handshakes
-with and without a one-time prekey, an honest session, and one with a leaked key) arise from runs
-of any implementation that meets the CLI’s functional specification, and that these runs meet every
-hypothesis of Theorem 1 without a collision.
-
-5.1.3. Assembly-Layer Events
-
-To state security at the assembly level, we add protocol events as a thin, trusted layer on top of the
-unchanged AArch64 semantics. Protocol-level events are naturally observed at the process interface
-of libsignal-cli (§4): its command line, standard streams and files already fix which bytes are
-a plaintext, a wire message or randomness, so no event needs instrumentation inside the binary. A
-hardware trace is a list of events. Each records either one run of libsignal-cli (init, send or
-recv) as the environment sees it, or an action of the attacker between runs: leaking a secret from a
-party’s directory, compromising a party’s DH or KEM, or inverting a public key of an honest party
-after the matching compromise. The environment may also delete a party’s session file between runs;
-this emits no event and is how Alice starts a new session. Appendix B.2 lists every event (Table 4).
-
-5.1.4. Refinement
-
-Refinement relates hardware traces to traces of the DyLean model. It rests on a concretization function
-𝛾 , which, following Arquint et al. [15, §4.2], maps each model term to the byte string it stands for.
-Because different terms (e.g., a guessed MAC and the real one) can have the same bytes, 𝛾 has no
-inverse, and bytes are never mapped back to terms. 𝛾 is a homomorphism: each function symbol
-of the model comes with a function on byte strings, such as libsignal’s protobuf encoding for
-wire messages. The cryptographic symbols use an interpretation I, which is universally quantified.
-The only laws assumed of it are a few trusted facts, chosen so that 𝛾 agrees with the equational
-theory: algebraic and length facts such as Diffie-Hellman commutativity, canonical X25519 public keys,
-rejection of public keys shifted by a torsion point, and that every AES-CBC ciphertext that decrypts
-is the encryption of its plaintext. Two further parameters complete 𝛾 : byte functions 𝑆 for opaque
-symbols (SPQR, XEdDSA, Kyber1024 public keys, and decapsulation of non-honest ciphertexts),
-constrained only to agree with the setup’s provisioned bytes, and a per-trace ghost 𝑔 giving the bytes
-of each fresh value and of the wire messages’ addresses field, which the model does not represent
-(Appendix B.3).
-    A model trace explains a hardware trace 𝜏 if it is reachable in the model, its events line up with
-those of 𝜏 one to one, in order, with each byte field of a hardware event equal to 𝛾 of the corresponding
-model terms, and it agrees with the execution on details that 𝜏 does not record, such as how stored
-session records replace earlier ones (Appendix B.4).
-
-
-                                                                                                       15
-
-## Page 16
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-Theorem          Statement (informal)                          Source         Key differences from the source
-Forward          If the attacker knows the key of a            [40, Fig. 3,   Triple Ratchet modeled as in the paper (SPQR
-secrecy          message sent or received on the trace,        App. A]        key chosen by the attacker and DR shown no
-                 then that key, a chain key it was derived                    less secure). Whereas the paper’s PQXDH
-                 from, or a root key that derived its chain                   composition allows only one session and
-                 was compromised.                                             forbids one-time prekeys, handshake
-                                                                              compromises, and ratchet DH-key exposure,
-                                                                              we compose with our full PQXDH model:
-                                                                              initial root and chain keys are compromised
-                                                                              exactly when every handshake deriving them
-                                                                              is excused by initiator or responder secrecy,
-                                                                              and honest ratchet DH secrets count as
-                                                                              compromised when DH is broken.
-                                                                              Replay-based FS loss is not ruled out.
-Post-            After a DH ratchet step between two           [40, Fig. 4,   As for forward secrecy.
-compromise       honest DH secrets, a message key              App. A]
-security         derived from it is secret unless a key at
-                 or after that step was compromised, or
-                 an earlier root key together with one of
-                 the two DH secrets.
-Initiator        Alice’s handshake key is secret unless        [28,           PQXDH composed with the Triple Ratchet
-secrecy          (1–2) Bob’s identity key was                  Thm. 7]        instead of an abstract AEAD: the paper’s single
-                 compromised before the handshake, or                         key SK becomes libsignal’s three HKDF
-                 at any time together with Bob’s signed                       outputs (root, chain, and SPQR keys), so
-                 prekey and either his Kyber prekey or a                      secrecy holds for each output separately
-                 KEM break; or (3–4) DH was broken                            unless that specific output was exposed from
-                 before the handshake, or at any time                         session state.
-                 together with Bob’s Kyber prekey or a
-                 KEM break.
-Responder        Bob’s handshake key is secret except in       [28,           As for initiator secrecy; also, Bob accepts by
-secrecy          the paper’s seven compromise cases,           Thm. 9]        verifying the MAC on Alice’s initial Triple
-                 which also involve Alice’s identity key                      Ratchet message (carrying an SPQR header
-                 and Bob’s one-time prekey.                                   and SPQR-salted message keys) rather than an
-                                                                              abstract AEAD tag.
-Authentication   If Bob accepts a handshake as coming          [28,           Key confirmation via Alice’s initial Triple
-                 from Alice, then Alice completed an           Thm. 8]        Ratchet message, as for responder secrecy.
-                 earlier handshake using the same                             Kyber prekey agreement comes from binding
-                 prekeys with some peer (not necessarily                      the public key into the KEM shared secret
-                 Bob), unless Alice’s identity key or Bob’s                   rather than associated data (PQXDH
-                 signed prekey was compromised, or DH                         Revision 2). X25519 prekeys agree up to
-                 broken, before.                                              non-canonical re-encoding (yielding identical
-                                                                              DH secrets), since the server can re-encode
-                                                                              unsigned one-time prekeys and, if Bob’s
-                                                                              identity key is compromised, re-sign Bob’s
-                                                                              signed prekey.
-PQXDH            Peer authentication; handshake forward        [28,           Stated and proved as five separate theorems
-Theorem 1        secrecy (later identity-key compromises       Thm. 1,        rather than informal consequences of
-corollaries      reveal nothing); KCI resistance               App. A]        Theorems 7–9 (peer authentication and KCI
-                 (compromising Bob’s identity key does                        restate Theorem 8). The three secrecy
-                 not let the attacker impersonate Alice to                    corollaries include the per-key session-state
-                 him); session independence (other                            excuse of initiator secrecy.
-                 sessions’ leaked prekeys reveal nothing);
-                 harvest-now-decrypt-later resistance (a
-                 later DH break, without a KEM break or
-                 compromises of the session’s identity
-                 keys or prekeys, reveals nothing).
-
-Table 2 | The ten theorems we prove of the composed model (the PQXDH Theorem 1 row has five).
-Each holds on every reachable trace. The Source column gives the cited paper’s own numbering.
-Table 5 states them precisely.
-
-
-                                                                                                                          16
-
-## Page 17
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-Refinement definition. The standard refinement definition would be trace inclusion: every hardware
-trace is explained by some model trace. That is false here, because hardware bytes are finite.
-libsignal truncates its MAC to 8 bytes, so an attacker who guesses the MAC makes the binary
-accept a forged message. In the model, the receiver accepts only if the received MAC term is the one
-it computes, and a guessed literal is a different term, so no model trace explains that hardware trace.
-Our refinement definition is therefore trace inclusion up to collisions, stated in full as follows.
-    For every choice 𝑊 of the abstract primitives inside the hooked routines, every interpretation I of
-the cryptographic symbols that meets their contracts and agrees with 𝑊 , and every well-formed setup
-𝑟 (the parties and their provisioned keys):
-                                       (︁                                      )︁
-          ∃𝑆. ∀𝜏 ∈ Traces I ,𝑊 ( 𝑟 ) :    ∃ 𝑔, ms. ms explains 𝜏 under 𝛾 I ,𝑆,𝑔 ∨ Collision I ,𝑆 ( 𝜏)
-
-   Here 𝑆 gives the opaque symbols’ bytes; Traces I ,𝑊 ( 𝑟 ) is the set of hardware traces of the binary
-from setup 𝑟 , with the hooked routines computed from 𝑊 , inversions restricted as in §5.1.3, and the
-environment restricted as in Appendix B.7; 𝑔 is a ghost and ms a model trace; and 𝛾 I ,𝑆,𝑔 is 𝛾 with
-these three parameters fixed. Collision( 𝜏) says that a prefix of 𝜏 is explained, and the next run can be
-explained only through a collision, consisting of two different terms with equal bytes, where at least
-one term was built by a symbol assumed injective (a fresh value, dhPk, dh, kdfExtract, symEnc,
-trunc8, or KEM encapsulation).
-    Typical collision cases are a received message that the binary accepts only because its MAC equals
-the expected one, and a plaintext equal to a secret the attacker does not know. Read the other way
-around, every hardware trace without a collision is explained by a model trace.
-    The collision case is constrained: 𝑆 is chosen before the hardware trace, a received message
-counts as a collision only if it collides under every explanation of the prefix that has not already read
-a colliding message, and never if a term the attacker knows explains it without itself colliding. It
-also excuses a Kyber decapsulation that disagrees with encapsulation, since no Kyber correctness
-law is assumed on I. This clause depends only on the hooked Kyber routines, Bob’s provisioned
-Kyber key and the received ciphertext, so it holds only if decapsulation under that key disagrees
-with encapsulation: the Kyber implementation is incorrect, the provisioned key is malformed (key
-generation is not verified), or the ciphertext is one of the decryption failures that Kyber1024 has
-with negligible probability (Appendix B.5). Bounding the probability of Collision is a computational
-question, outside Lean. Arquint et al. instead assume collision freedom as a hypothesis [15, §4.3].
-
-5.1.5. Main Theorem
-
-Our main symbolic result is that every hardware trace of libsignal-cli that does not reach a
-collision is explained by some model trace, and that all ten theorems of Table 2 hold on every model
-trace that explains it, against an attacker that knows only what it observed in the hardware trace.
-    To state it, let 𝑄 (tr, 𝐾 ) be the conjunction of the queries of the theorems of Table 2 on model trace
-tr with attacker knowledge 𝐾 . The model-level theorems together state Sec(Model): 𝑄 (tr, Knows(tr))
-for every reachable model trace tr, where Knows is the attacker knowledge of §5.1.1. The binary-level
-property Sec(Asm), where Asm is the machine code of libsignal-cli, is the statement of the
-following theorem.
-
-Theorem 1 (Binary symbolic security). For every choice 𝑊 of the abstract primitives inside the hooked
-routines, every interpretation I of the cryptographic symbols that meets their contracts and agrees with
-𝑊 , and every well-formed setup 𝑟 (two honest parties, initiator Alice and responder Bob, their provisioned
-
-
-
-                                                                                                        17
-
-## Page 18
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-keys, and each party’s pinned copy of the other’s identity key),
-        ∃𝑆. ∀𝜏 ∈ Traces I ,𝑊 ( 𝑟 ) with fresh coins :
-          (︁                           )︁
-             Expl( 𝜏) ≠ ∅ ∧ Safe( 𝜏) ∨ ∃ 𝜏1 , 𝑒, 𝜏2 . 𝜏 = 𝜏1 𝑒 𝜏2 ∧ Collision I ,𝑆 ( 𝜏1 , 𝑒) ∧ Safe( 𝜏1 ) ,
-
-where Safe( 𝜏) := ∀( 𝑔, ms) ∈ Expl( 𝜏) . 𝑄 (ms, 𝐾ms ).
-
-    Expl( 𝜏) is the set of pairs ( 𝑔, ms) such that ms explains 𝜏 under 𝛾 I ,𝑆,𝑔 ; requiring it to be nonempty
-stops the ∀ from holding vacuously. Collision I ,𝑆 ( 𝜏1 , 𝑒) says that 𝜏1 is explained and that the next
-run 𝑒 can be explained only through a collision, as in §5.1.4. A trace has fresh coins if the setup’s
-X25519 secrets and the secrets that its successful runs draw from their coins (X25519 keys and Kyber
-encapsulation randomness) are pairwise distinct, compared after X25519 clamping. The theorem
-also establishes progress: every reachable valid call exits or aborts, and never faults or diverges.
-The theorem differs from Sec(Model) in four ways. First, a trace that reaches a collision gets the
-guarantee only on its explained prefix before the colliding run. Second, the knowledge 𝐾ms is the
-same Dolev–Yao closure, but seeded only with the setup’s public values and the terms matched with
-what the attacker observed: the bundles, the wire messages, and the leaked or inverted secrets. Third,
-the hardware traces fix a narrower scenario than the model (§5.1.6). Fourth, the theorem assumes
-fresh coins; if the coins come from a CSPRNG, this fails with probability about 𝑘2 /2251 over 𝑘 draws.
-
-
-Proof sketch. The proof is a mostly a standard refinement-preservation argument:
-
-                                Sec(Model) ∧ Asm ⊑ Model =⇒ Sec(Asm)
-
-where Asm ⊑ Model is the refinement definition of §5.1.4. Every model trace that explains a hardware
-trace is reachable, so the model-level theorems hold on it, and the hardware attacker knows no more
-than the model attacker on that trace. Since each query uses the attacker’s knowledge only as a
-hypothesis, an attacker that knows less cannot break it. In the collision case, the same argument
-gives the queries on every explanation of the prefix before the colliding run (Appendix B.8).
-
-5.1.6. Limitations
-
-Cryptography. Our guarantees are symbolic: they assume perfect cryptography and say nothing about
-the computational secrecy of bytes. At the binary level, the theorem excuses byte collisions but does
-not bound their probability, and it trusts the hooked routines of §4 to meet their contracts and the
-low-level cryptographic ones to compute an interpretation that satisfies a few algebraic laws. It also
-assumes fresh coins (§5.1.5). Since no Kyber correctness law is assumed, a run where decapsulation
-under Bob’s provisioned key disagrees with encapsulation falls under the collision clause and gets
-no guarantee; this requires an incorrect Kyber implementation, a malformed provisioned key, or a
-decryption failure that occurs for Kyber1024 with negligible probability (§5.1.4, Appendix B.5).
-Scenario. The assembly-level theorem covers a narrower scenario than the model (Appendix B.7
-lists its main restrictions). XEdDSA and SPQR are opaque in 𝛾 , so we assume an authentic PKI and
-SPQR fields copied from honest messages: both parties start with each other’s identity key pinned,
-so libsignal’s trust-on-first-use path is not exercised, and the bundle Alice receives carries Bob’s
-genuine identity key, signed prekey and Kyber prekey. The harness provisions two honest parties with
-fixed roles and one session per session file, and gives Bob one signed prekey, one reusable last-resort
-Kyber prekey and at most one one-time prekey; one-time Kyber prekeys are not covered. It also
-bounds input sizes and the number of sends, requires coins files of exactly 192, 64 and 32 bytes for
-init, send and recv, and restricts Bob after a non-matching prekey message. A run that aborts (for
-instance on a failed allocation) ends the trace.
-
-                                                                                                              18
-
-## Page 19
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-Attacker. Leaks reveal only long-term and prekey secrets and the keys of a party’s current session; side
-channels and other secrets in memory are out of scope. An exact replay of a prekey message counts
-as the same session in the model, so our forward secrecy and post-compromise security theorems do
-not rule out the replay-based loss of forward secrecy described by Cheval et al. [40, §3.2.2–3.2.3]:
-the binary runs libsignal’s deduplication of base keys, but the model does not require it.
-Relation to prior analyses. We replicate only the symbolic results of the papers: the computational
-theorems of Bhargavan et al. have no counterpart here (see §5.2.3 for our computational guarantees),
-and we do not model header encryption, which libsignal does not use. Finally, as in Cheval et al.,
-our ratchet theorems let the attacker choose the SPQR keys, so they show that the Triple Ratchet
-is no weaker than the Double Ratchet, not the post-quantum healing that SPQR adds. In particular,
-once DH is broken, at any point in the trace, the ratchet’s DH secrets count as compromised, so
-post-compromise security claims no healing against an attacker who can break DH, even one who
-cannot break the KEM.
-
-
-5.2. Computational Proofs
-
-We state computational security as a game [88, 22] between a challenger and an adversary. The
-challenger samples the secrets and holds every party’s state, and the adversary interacts with it
-through oracles that run protocol steps, corrupt parties and pose challenges. The adversary’s advantage
-measures how well it does in violating some security property, for example, its probability of getting a
-forgery accepted, or its probability of guessing a hidden random bit (minus the trivial 1/2 probability
-of blindly guessing). If the probability of guessing a hidden bit is, say, 1/2 + 2−64 , we conclude that
-the bit is effectively secret.
-    Security is proved via reductions. A reduction 𝑅 to an assumption, such as the hardness of Gap
-Diffie-Hellman (Gap-DH), is an algorithm that uses the adversary 𝐴 as a subroutine to violate the
-assumption. 𝑅 runs 𝐴, answers 𝐴’s oracle queries itself so that 𝐴 appears to be attacking the protocol,
-and turns 𝐴’s advantage into a solution of its own challenge (say, a challenge instance of Gap-DH). A
-proof shows that the advantage of 𝐴 in attacking the protocol is bounded by some function of the
-corresponding advantage of various reductions 𝑅 in violating different assumptions, and statistical
-terms (such as the probability of a collision). If every hardness assumption holds then all reductions
-have small advantage and we infer that 𝐴 has small advantage in breaking the protocol. Importantly,
-the reductions must be efficient for the claimed bounds to be meaningful.
-   Proofs usually proceed through a sequence of game hops, each a small change to the game justified
-by one reduction or one statistical argument. What is new in our setting is that the oracles of our
-games run the compiled libsignal-cli executable.
-   The proof connects three layers:
-
-1. A security game for PQXDH composed with the Triple Ratchet. The adversary runs many hand-
-   shakes, turns some of them into ratchet sessions, and attacks the confidentiality and authenticity
-   of ratchet messages. It may corrupt long-term keys and ratchet state, and interleave all of these
-   queries arbitrarily.
-2. A byte-level model of libsignal in Lean. The model follows the Rust source closely, down to
-   encodings, key-derivation labels, key schedules and the SPQR state machine.
-3. The AArch64 machine code of libsignal-cli (§4). Every ratchet step in the game is one
-   run of this executable in the directory of the party concerned, from its entry point to its final
-   exit_group system call.
-We prove that the machine code computes exactly what the model computes, and that the game run
-
-
-                                                                                                     19
-
-## Page 20
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-                                                        game
-                       Model layer                      hops         Model security (Lemmas 1–3)
-              composed game on the byte-level                      the composed game on the model is
-             Lean model of libsignal + SPQR                       secure (handshake term via RO step)
-
-                     refines                           coupling
-                   (Lemma 4)                                                             𝐻 = 𝐻lib
-
-                    Machine-code layer                                Binary security (Theorem 2)
-               libsignal-cli executable +                                the same game on the
-          AArch64 semantics + hooked primitives                           executable is secure
-
-Figure 7 | Overview of our computational proof. Lemma 4 establishes that every run of the executable
-has the outcome the model predicts. A coupling lifts it to the game. Lemmas 2–3 bound the model
-game by the key indistinguishability of its handshake and single-session security. Lemma 1 bounds the
-key indistinguishability of the one-key random-oracle handshake 𝐻ro ; one random-oracle idealization
-step relates it to libsignal’s handshake 𝐻lib (§5.2.3).
-
-
-on the model is secure. A coupling argument then shows that the game run on the machine code is
-secure as well (Figure 7).
-
-5.2.1. The Security Game
-
-Our game combines two games from the literature. The handshake oracles are those of the PQXDH
-key-indistinguishability game of Fiedler and Günther [52]. They let the adversary register honest
-parties and parties of its own, generate prekeys, initiate and accept sessions, corrupt identity keys
-and reveal session keys. The ratchet oracles are those of the secure-messaging game of Alwen, Coretti
-and Dodis [7] (ACD19). They let the adversary send and deliver messages, pose a challenge (encrypt
-one of two messages of its choice), inject forged messages and corrupt either party’s ratchet state.
-    A single oracle connects the two halves. The adversary may promote a session that it initiated
-through the game into a ratchet session. The oracle first checks that the handshake used keys that an
-honest party published, and that no earlier session used the same ephemeral key. It then starts the
-Triple Ratchet, including SPQR, for both parties with the real session key of the handshake. Finally, it
-marks the responder’s signed prekey as revealed in the handshake game: the responder’s first ratchet
-key is that prekey, so the ratchet needs its secret. The ratchet proof therefore does not rely on that
-secret staying hidden.
-    The adversary wins if it guesses which of its two challenge messages was encrypted, or if it gets a
-forged message accepted. As in ACD19, the game rules out trivial wins, such as decrypting a challenge
-with state the adversary has just stolen. The game is written once, for any implementation of the
-handshake and ratchet steps. We write Advcomp ( 𝐴) for the advantage of adversary 𝐴 in the game run
-on our Lean model, and Advbin ( 𝐴) for its advantage in the game run on the executable. Our bounds
-are concrete: they are stated in terms of budgets that limit the numbers of parties, prekeys, sessions
-and attacker’s queries (Theorem 2). Appendix C.1 defines the game precisely.
-
-5.2.2. Reductions as Programs
-
-Our theorems assert that efficient reductions exist, so we must make precise what counts as a reduc-
-tion. One could express reductions as general-purpose Lean functions. However, this choice makes
-statements of the form “there exists a reduction” vacuous: a Lean function can be noncomputable, for
-instance by picking the secret key by choice, or arbitrarily expensive.
-
-
-                                                                                                        20
-
-## Page 21
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-    We therefore write reductions as programs in a small, deeply embedded reduction language with a
-cost semantics. A reduction runs the adversary exactly once, as a black box and without rewinding,
-and answers each of its oracle queries by running a handler. If the assumption game has a challenge
-phase, the reduction may pause the adversary at one query, obtain the challenge, and then resume
-the same run.
-    A handler computes on ordinary data, samples coins and queries the oracles of the assumption
-game. It can operate on keys and group elements only through declared primitive operations, and it
-loops only up to bounds written in the program. The cost of a reduction is computed from its program
-text alone.
-     A reduction is cost-bounded if its cost, its number of oracle queries and the sizes of the values it
-computes are bounded by explicit polynomials in the game’s budgets, independent of the adversary,
-and if its program fits a fixed size budget. This rules out a “reduction” that breaks the assumption on
-its own, for example by exhaustive search or by hard-coding a large table such as a table of discrete
-logarithms. Appendix C.2 gives the cost semantics.
-
-5.2.3. Main Theorem
-
-We consider two versions of the PQXDH handshake, both with Kyber1024 as the KEM. The first, 𝐻lib ,
-is libsignal’s handshake. Like libsignal, it uses a single Curve25519 scalar per party for both
-X25519 DH and XEdDSA signatures [79], and it derives the session key with HKDF [68], the standard
-hash-based key-derivation function. The second, 𝐻ro , is the same handshake with that HKDF replaced
-by a random oracle [21]: an ideal, truly random function that every party, including the adversary,
-can query. (Prior analyses [52, 28] also model this HKDF as a random oracle.) Our game runs 𝐻lib .
-    Our main theorem states that the game run on the executable is secure. Concretely, it gives a
-bound on Advbin ( 𝐴), the advantage of any adversary 𝐴 that respects the budgets. The bound is a sum
-of two kinds of terms. The first kind is the advantage of a reduction, built from 𝐴, against one of our
-cryptographic assumptions. The second kind is a statistical term, such as the probability of a collision
-or of a decryption failure. One term, 𝜀mlkem ( 𝐴), depends on the adversary itself (see below). The
-reductions are fixed by the theorem and are cost-bounded, so if every assumption holds, every term is
-small and no efficient adversary breaks the executable. Clause 1 states this bound for libsignal’s
-handshake as is. Clause 2 tightens the handshake term when the handshake’s HKDF is modeled as a
-random oracle.
-Theorem 2 (Binary security, simplified). Let 𝑁id be the number of honest parties, 𝑁spk and 𝑁opk the
-numbers of signed and one-time prekeys, 𝑁send the number of initiated sessions (of which 𝑁send,opk use
-a one-time prekey), 𝑞on the number of handshake queries other than random-oracle queries, 𝑞start the
-number of promoted sessions, and 𝑞𝑘 the number of ratchet queries in the 𝑘-th session.
-
-1. Security. There are cost-bounded reductions such that, for every adversary 𝐴 that respects these
-   budgets, and under functional premises on the primitives (Appendices C.7 and C.8),
-                                        ∑︁
-                 Advbin ( 𝐴) ≤ 2 𝜀KI +       Sess𝑘 + 2 𝑁send 𝑁spk 𝛿kem + 2 𝜀mlkem ( 𝐴) ,
-                                             𝑘<𝑞start
-
-   where 𝛿kem is the probability that Kyber1024 decapsulation fails, 𝜀KI is the advantage of a reduction
-   against the key indistinguishability of the handshake, Sess𝑘 bounds the advantage of the adversary in
-   the 𝑘-th ratchet session, and 𝜀mlkem ( 𝐴) is the probability that an ML-KEM-768 decryption failure
-   occurs in the game.
-2. If HKDF is modeled as a random oracle in the handshake, then the bound holds with 𝜀KI replaced by
-     𝛿
-   𝛽KI + 𝜀ro (defined below).
-
-                                                                                                      21
-
-## Page 22
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-   The terms of the bound are as follows.
-
-• 𝜀KI is the key-indistinguishability advantage, against 𝐻lib , of a reduction run with 𝐴. Under the
-  random-oracle idealization of clause 2, 𝜀ro is the gap between 𝐻lib and 𝐻ro , and 𝛽KI     𝛿
-                                                                                               = 𝛽KI +
-  2 𝑁send 𝑁spk 𝛿kem bounds the key indistinguishability of 𝐻ro . Here 𝛽KI is a sum of the advantages
-  𝜀Sig , 𝜀ShCr and 𝜀GapDH of cost-bounded reductions against unforgeability of XEdDSA, collision
-  resistance of Kyber1024 (SH-CR [28]) and Gap-DH on X25519, plus public-key collision terms.
-  Each advantage is multiplied by the number of parties, prekeys or sessions that the adversary’s
-  online handshake queries can touch, or by products of these numbers, so the term grows with the
-  adversary’s activity rather than with the size of the deployment (Lemma 1 gives 𝛽KI in full).
-• Sess𝑘 bounds the advantage of the adversary in the 𝑘-th ratchet session as if that key were uniform;
-  the term 2𝜀KI pays for replacing the real handshake keys by uniform ones. Following ACD19 [7],
-  it sums the advantages of cost-bounded reductions against the continuous key agreement (CKA)
-  of the DH ratchet, the root key derivation as a PRF-PRNG, and the forward-secure encryption of
-  messages, with further terms for SPQR’s use of HKDF. The remaining terms are statistical. The
-  largest is the probability of forging libsignal’s 8-byte MAC tag, at least 2−64 per attempt, which
-  grows quadratically in both the number of messages and the number of epochs of the session.
-  Appendix C.9 gives Sess𝑘 in full.
-• For 𝛿kem , the Kyber specification gives the heuristic estimate 𝛿kem ≤ 2−174 .
-• 𝜀mlkem ( 𝐴) is the probability that, in the game run with 𝐴, the coins of one or two sends, honest or
-  chosen by 𝐴, give an ML-KEM-768 key pair and encapsulation whose decapsulation fails. Since
-  𝐴 chooses the coins of the sends it injects, this term depends on 𝐴: it is small unless 𝐴 can find
-  ML-KEM-768 decryption failures. It is not the advantage of a reduction, because a reduction fixed
-  in advance could hard-code a failing pair.
-
-
-Proof sketch. The proof has four main parts, stated as lemmas in Appendix C.3.
-
-1. PQXDH (Lemma 1) bounds the key indistinguishability of 𝐻ro by 𝛽KI   𝛿
-                                                                         . Its proof is a sequence of
-   game hops in the style of [52].
-2. Single session (Lemma 2) bounds the advantage of an adversary against one ratchet session, started
-   from a uniform key, by Sess.
-3. Composition (Lemma 3) reduces the game run on the model to the key indistinguishability of the
-   handshake and to one single-session game per promoted session, by a hybrid argument over the
-   sessions.
-4. Refinement (Lemma 4) states that every run of the executable has the model’s outcome, unless the
-   machine runs out of memory. Its proof is compositional, in a separation logic for AArch64. Each
-   compiled function, from musl’s start-up code and its mallocng allocator through the CLI, protobuf,
-   libsignal and SPQR, gets a contract that relates its registers and memory to the corresponding
-   model function. The contracts are proved by symbolic execution. The lemma holds for every
-   placement of the code in memory that matches the executable, so addresses and relocations are
-   checked against its bytes rather than trusted from the linker.
-
-The theorem follows from the four lemmas by coupling the two games. The game on the executable
-stores directories where the game on the model stores model states, and the coupling maintains that
-each directory is the encoding of the corresponding state. By Lemma 4, together with a proof that no
-run in the game exhausts memory (§4.1), this invariant breaks only if a Kyber1024 decapsulation
-fails in an honest handshake, which gives the 𝛿kem term. Otherwise, the adversary wins both games
-with the same probability. ML-KEM-768 decryption failures in SPQR are charged once for the whole
-game: the Lean proof carries out the composition in a game that stops at the first such failure and
-bounds the probability of reaching it by 2 𝜀mlkem ( 𝐴).
-
-                                                                                                    22
-
-## Page 23
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-5.2.4. Assumptions and Idealizations
-
-Cryptographic assumptions. All but two of our assumptions are standard. The two exceptions
-arise because libsignal uses each party’s long-term Curve25519 secret key for two purposes: to
-compute X25519 Diffie-Hellman shared secrets in the handshake, and to sign the party’s prekeys with
-XEdDSA. Standard assumptions treat each primitive on its own, with its own key, and say nothing
-about whether using one key for both could help an attacker. For example, signatures on chosen
-messages might help it compute DH secrets, or DH results might help it forge signatures. We therefore
-use joint-security assumptions [46, 95]: XEdDSA signatures remain unforgeable even for an attacker
-that can also obtain DH results for the same key, and Gap-DH remains hard even for an attacker that
-can also obtain signatures under it.
-    Outside the trusted base, we prove in Lean that both joint assumptions reduce to standard Gap-DH
-when SHA-512 is modeled as a random oracle (Appendix C.10). The main theorem keeps the joint
-assumptions, because deriving them from Gap-DH would weaken the bound considerably. Finally,
-ML-KEM-768 decryption failures are not covered by an assumption; the bound charges them directly
-as 𝜀mlkem ( 𝐴) (§5.2.3).
-
-
-Random oracle. Clause 2 of the theorem treats the handshake’s HKDF as a random oracle. This is
-a heuristic: real HKDF is a fixed function, so clause 2 is not a theorem about it. Clause 1 makes no
-such idealization, and none of the ratchet’s key derivations are idealized in either clause.
-
-
-Environment. The routines that libsignal-cli calls through contracts (§4) are assumed to be-
-have as their Lean specifications say. The theorem also assumes functional properties of the primitives,
-such as that decryption inverts encryption, and fixes features of the process environment, such as the
-clock, the kernel’s random bytes, the stack size and the available memory (§4.1). Appendix C.5 lists
-these assumptions. Running out of memory is not assumed away: a proof shows that no run in the
-game exhausts the available memory (§4.1).
-
-5.2.5. Limitations
-
-Our bounds give no guarantee against a quantum adversary. The symbolic proof covers part of this gap
-(§5.1). The game also restricts the adversary in ways that the literature does not. The most significant
-restriction is that the adversary cannot inject its own PQXDH initial message to the responder of a
-session that is later promoted. Further, the theorem does not cover the privacy of the payload, or
-the authentication of the responder, for first messages of handshakes that are never promoted. As in
-ACD19, corruption is refused at some points, for instance while an uncompromised message is in
-transit. Our game also refuses it until the initiator reaches epoch 10, since until then she may still
-hold the receiving chain for the leaked signed prekey.
-    The setting is simplified as well. Each promotion starts one session, messages have a fixed length,
-and there is no multi-device state. Identity keys are trusted on first use. The statistical terms limit the
-bound to moderate scale: if nearly every message starts a new epoch, they make it vacuous for single
-sessions of about 25,000 messages, or for 220 sessions of 210 messages.
-    We note that tightening bounds like this is a natural task for AI. Because the theorem’s statement
-is a Lean definition, a tighter bound is a change to the specification, which humans review, followed
-by a new proof campaign, which agents carry out.
-   Finally, the results concern our build of libsignal-cli, run as a fresh process on a machine
-with the memory of §4.1, not Signal’s own applications, and some of the environment assumptions
-
-                                                                                                        23
-
-## Page 24
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-are argued informally. Appendix C.6 lists the remaining restrictions.
-
-5.3. Trusted Computing Base
-
-The trusted computing base (TCB) is the code that must be audited in order to have confidence
-that the theorems provide the security guarantees that we claim. To believe our theorems, a reader
-must check their statements and, transitively, every definition they use. For the symbolic proof, this
-is the DyLean model and its security statements, the event layer, the concretization function 𝛾 , the
-refinement statement with its collision clause, and the environment’s restrictions (§5.1.6). The
-computational proof trusts the definitions of the game, the assumption games and the bound, the
-Lean model of libsignal and SPQR, and the random-oracle step (§5.2.4).
-    Both proofs trust (a) the AArch64 semantics and the Lean model of how Linux runs a process
-(§2.2, §4.1), (b) the contracts of the hooked routines (§4), and (c) the functional and algebraic
-properties assumed of the cryptographic primitives. These are definitions that are transitively included
-in the theorem statements. The TCB also includes the tooling that extracts symbol names from the
-compiler’s object files, and the scripts that build the binary in a reproducible way (Appendix C.6).
-    Everything else is checked by Lean, including the model-level proofs, the refinement, preservation
-and coupling arguments, the game hops and reductions, the function contracts and the program
-logic. For this reason, trusting our proofs also requires trusting Lean itself. The Lean community has
-invested significantly in trustworthiness of the Lean system, including the design of a small, carefully
-audited kernel, as well as independent kernels and consistency proofs [36, 37, 16]. Notably, however,
-the Rust compiler is not trusted. An error in any of the untrusted components that compromises the
-security properties that we formalize, including a bug in the compiler, or a bug in the Rust code,
-would cause the theorems to become false, so that the proof would fail.
-
-
-6. Finding Historical Bugs
-To check whether our specifications are strong enough to catch real bugs, we reintroduced two
-bugs that Cheval et al. [40] found in libsignal and that are now fixed. We injected each bug by
-reverse-applying its upstream fix commit to the libsignal v0.105.4 source and recompiling the
-binary, which we call Asmbug .
-
-   • Weak state [40, §3.2.1], fix cd36118: a prekey message that fails to decrypt on its new session
-     is trial-decrypted with older sessions, and if that succeeds the new session’s unconfirmed state,
-     which holds a copy of the signed prekey secret, is stored.
-   • Small subgroup [40, §3.2.2], fix 5293caa: the PQXDH responder does not check that the
-     initiator’s X25519 base key is torsion-free and in range, so a replayed handshake with a
-     mangled base key creates a second session with the same shared secret.
-
-    For both bugs we have complete Lean proofs that the symbolic security theorem (§5.1.4) does not
-hold of the bug-injected binary, ¬Sec(Asmbug ). Recall that Sec(Asm) requires that, for every extern
-interpretation I meeting the contracts and every well-formed setup 𝑟 , there exist opaque-symbol byte
-functions 𝑆 such that every collision-free hardware trace 𝜏 ∈ Traces I ,𝑊 ( 𝑟 ) is explained by at least one
-reachable model trace (Expl( 𝜏) ≠ ∅) and satisfies all ten security queries of Table 2 on every such
-explanation. Each disproof exhibits concrete witness inputs and splits into two parts: a specification
-part showing that, under a valid extern interpretation I and well-formed setup 𝑟 , no choice of 𝑆
-either explains the resulting hardware trace 𝜏, which has fresh coins, in the model or excuses it as a
-collision; and an implementation part showing that Asmbug produces 𝜏 under the AArch64 semantics
-(§2.2).
-
-                                                                                                         24
-
-## Page 25
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-    For the small-subgroup bug, Alice initiates a session and sends a prekey message whose X25519
-base key the attacker modifies by setting bit 255, giving a distinct encoding with the same Diffie-
-Hellman outputs; the model’s canonical-key check rejects this message, whereas Asmbug accepts it
-and stores a session. For the weak-state bug, Alice establishes a session with Bob (leaving skipped
-message keys in Bob’s session file) and then initiates a second session; the attacker splices the second
-session’s PQXDH header onto an inner message from the first session, which Asmbug accepts via trial
-decryption against the stored session while no model transition explains the run. Both disproofs need
-no assumptions beyond Lean’s standard axioms: the Lean kernel parses the SHA-256-pinned ELF
-binary Asmbug and steps its AArch64 machine code across the runs of each witness trace.
-   On the other hand, refuting the computational theorem is much harder. The theorem states
-that there exist cost-bounded reductions, against hardness assumptions such as Gap Diffie-Hellman,
-whose success probabilities bound the advantage of every adversary. To refute it, one must exhibit
-an adversary that exploits the bug for which every cost-bounded reduction rarely succeeds, which
-amounts to proving the hardness assumptions themselves, an open problem.
-
-
-7. AlphaProof Code in Practice
-We now describe how we used AlphaProof Code in our verification of libsignal. The proof work
-was done by a team of five over four weeks, working in parallel on symbolic and computational proofs.
-Each of us ran agents nonstop on our own workstation, directing specification work and launching
-proof campaigns on different parts of the system.
-
-
-Scale. The repository contains nearly 7 million lines of Lean, counting comments and blank lines.
-About 6.5 million of them are proofs: 5.3 million about the binary, which both security proofs share,
-about 860,000 for the computational proof and about 350,000 for the symbolic proof. Another 140,000
-lines prove the reintroduced bugs (§6), and 70,000 verify the allocator. The verified libsignal code
-is about 560 KB, about 140,000 AArch64 instructions. The specification directories hold about 54,000
-lines, but only part of them is trusted: every file is marked as trusted, trusted in part, or checked by
-Lean. Reading every definition that our headline theorems depend on means reading about 18,000
-lines of code in the repository (about 28,000 with documentation), plus about 8,000 lines of the
-AArch64 semantics and a Lean representation of the compiled machine code (about 95,000 lines),
-which a tool extracts from the compiler’s object files; Lean checks its code against the executable’s
-bytes, so only the symbol names it assigns need to be trusted.
-
-
-Writing specifications. The most important lesson from our experience is that, once proofs become
-cheap, the hard question is what to prove. The majority of our effort went not into proofs but
-into specifications. This trend is perhaps apparent in software development more broadly, but it is
-particularly acute for cryptographic protocols, where an entire literature is devoted to the question
-of how to formalize security (§8). One possible future is that programmers write formal security
-specifications, natural-language intent and performance constraints, and AI generates, optimizes and
-proves the implementation.
-   Our specifications were developed through an intense back-and-forth between humans and agents
-powered by Gemini 4 Carbon and Claude Opus 5.5. For each component—for example, the binary
-contracts of a libsignal entry point, or the computational main theorem—the specification writer
-drafted a small set of top-level statements, following a model from the literature where one existed.
-An agent from a different model family then reviewed the draft for faithfulness to the source paper
-and to libsignal, for strength (would it rule out known or plausible bugs?), and, where it goes
-
-                                                                                                     25
-
-## Page 26
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-beyond the literature, for consistency with the literature’s conventions. We gave many rounds of
-targeted feedback before approving a specification and pinning it as the target for proofs. Left to
-themselves, agents produced specifications that were hard to audit; we sometimes directed rewrites
-for legibility, which paid off when new team members joined late to review them.
-     Writing specifications against real code also turned out to be a stress test for the literature. For
-both formalizations we record every place where the Lean statements depart from their reference
-papers or from libsignal, together with its effect on the result; the computational catalog has over
-200 entries and the symbolic one about 35. Most are routine: the same idea stated differently in Lean,
-a place where libsignal differs from the scheme analyzed on paper, or a restriction the papers
-needed for their tools to terminate, which our symbolic model lifts. Some, however, are errors in
-the published analyses that we had to repair before the proofs could go through. Fifteen are gaps
-or bugs in the computational analysis of the Double Ratchet [7], such as missing hypotheses and
-security game conditions that allow trivial wins. On the symbolic side, the printed ProVerif queries of
-Cheval, Jacomme and Richards [40] look up skipped message keys at the wrong ratchet index, which
-makes receiver-side forward secrecy false as printed, leave a variable unbound, and bracket post-
-compromise security so that exposing a party’s own DH key, together with any root-key compromise,
-excuses a message regardless of when the heal happened. In the PQXDH analysis of Bhargavan et
-al. [28], reading “some SPK 𝐵 was compromised” literally makes the session-independence corollary
-unprovable; we bind it to the session’s own signed prekey, as their ProVerif query does.
-
-
-Generating proofs. The proofs were produced entirely by agent teams powered by Gemini 4 Carbon
-(§2.3), and none of the authors wrote any proof code. Keeping dozens of agents productive for days at
-a time is an engineering problem in its own right, and much of our early effort went into the skills that
-define the agent team. We developed them iteratively by watching campaigns run. A separate agent,
-above the team orchestrator, serves only as the interface between us and the team: it monitors the
-team, and we used its logs together with it to diagnose bottlenecks and propose fixes to its processes.
-Early on, monitoring the team took a lot of human time; this dropped as the skills matured. In the
-near future, we expect teams like this one to improve themselves.
-    We summarize a few improvements that emerged through human-AI iterative co-evolution in this
-way. Agents share notices through a common bulletin file rather than repeating messages. Team leads
-try to refute their goals before assigning work, fix shared parameters such as stack bounds across
-callees, and point workers to existing lemmas. Support agents batch expensive Lean builds to fit
-in memory, watch for stalled agents and exhausted model quotas, and refactor slow modules. The
-orchestrator reshapes the team as the campaign evolves. Every new invariant an agent introduces
-must come with a witness that it holds on some reachable state, so that agents cannot make progress
-by proving vacuous lemmas.
-    While no human wrote proof code, compute latency was an issue. A clean build of our proofs could
-take several hours, and early in the project, small source changes or a recompiled binary required
-large proof repairs. Better program-semantics infrastructure later reduced this. We see substantial
-room for optimization of proofs generated by and proof techniques deployed by AI.
-
-
-Preventing specification weakening. Agents under pressure to finish a goal will sometimes weaken
-it [107, 78], for example by adding a hypothesis or narrowing a precondition, and this can happen
-indirectly through a definition that the statement depends on: in one swarm of Lean-proving agents,
-an agent redefined a predicate used in a conjecture’s hypothesis as False, and the trick spread to
-the rest of the swarm [78]. We therefore never rely on an agent’s own report that a goal is done.
-The gatekeeper (§2.4) sees only file paths and theorem names, and none of the provers’ dialogue or
+Figure 8 | Replayable shell scenario for libsignal-cli. A typical scenario as a bash script, which
+plays both the environment and the attacker. run writes fresh coins into a party’s directory and
+runs libsignal-cli there; bundle plays Signal’s server, copying a party’s public identity key and
+one public prekey of each kind into a new directory.
+
+
+the run as faults and are ruled out by any proof of normal termination. An ELF loader parses the
+executable bytes, maps its segments and initializes the stack, and instruction decoding and effects
+follow Arm’s machine-readable Architecture Specification Language (ASL) [29, 88, 89]. Threads,
+user-installed signal handlers, kernel-mapped helper pages (the vDSO), dynamic linking and files
+outside the current directory are not modeled. We validated instruction execution in lockstep against
+the Unicorn emulator (derived from the standard QEMU emulator) and Arm’s Sail v9.4-A reference
+model [30], and tested the loader and system-call model against QEMU (qemu-aarch64).
+
+
+Proof Tools
+
+We scale up proof synthesis using ProofLib, an untrusted Lean library of deterministic, rule-based
+proof tools (about 800,000 lines across 658 files, including tests) that prover agents invoke on compiled
+Arm code. The library is isolated from the trusted Arm model by package boundaries and dependency
+checks. Prover agents use ProofLib by invoking tactics—automated commands that carry out proof
+steps in Lean. It combines four layers: (1) a byte-level separation logic [31] that isolates the memory
+each function modifies, enabling reusable, position-independent summaries of compiled functions
+that link into the final executable; (2) symbolic execution [77, 90] tactics that trace system calls and
+low-level routines directly over compiled machine code; (3) a verified decompiler that translates
+compiled functions into a simpler typed form whose equivalence is checked by Lean’s kernel; and (4)
+bit-level, arithmetic and byte-array solvers that turn outputs from the Boolean satisfiability solver
+CaDiCaL [91] and a custom proof-producing satisfiability-modulo-theories solver [92] written in Rust
+into proof certificates checked by Lean’s kernel, so no axioms are added to the trusted base.
+     Like the proofs themselves, ProofLib was developed iteratively with coding agents under human
+architectural direction rather than engineered once up front. It grew organically at first as agents
+extracted repeated reasoning steps from early libsignal proofs into this separation logic. Once the
+first libsignal proofs were working, we discarded that prototype and ran a clean-slate rewrite in
+which agents explored competing designs in parallel without porting earlier proofs. One approach that
+directly executed instruction blocks inside Lean’s kernel ran out of memory and was abandoned. We
+adopted a hybrid design combining a custom core with the logical foundations of the Iris separation-
+logic framework [93] (via iris-lean [94]), while replacing its slower proof engine. The rewrite
+shrank the core library by roughly 60% and cut proof-generation token usage on benchmark proofs
+compared with a purely custom design. Adding verified decompilation [95], a deterministic proof
+engine and a uniform function-call interface more than halved the length of individual function
 
                                                                                                       26
 
 ## Page 27
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-explanations; Lean replays every proof in a fresh environment, and sorry and native_decide are
-rejected.
-    At the same time, freezing the first draft of a specification is too rigid. Even experienced specifica-
-tion writers rarely get every detail right on the first try, and first drafts are often overly conservative
-in benign ways that make them false of the real code. Our solution is the amendment process of §2.3.
-An amendment is allowed only if the proof cannot instead be completed with a stronger invariant or
-a different decomposition, and only if it keeps the non-vacuity witnesses and honest runs covered. A
-neutral amendment must bring the specification closer to the code. A proposal that would weaken
-security to match the code is never accepted as an amendment; it is raised to a human as a potential
-bug. Accepted amendments are small and logged with their justification on an audited branch.
-Amendments that change trusted assumptions are approved during the campaign, by one of us or
-under a policy we set (§2.3), and all amendments are reviewed by us at the end of each campaign.
-One example is extending the composed symbolic query’s handshake-compromise exception from the
-initial root key to the initial chain key derived alongside it.
+proofs. Subsequent releases split out an architecture-neutral core and added fast-execution tactics and
+expanded solvers used during proof compression; together with decompilation, symbolic execution
+and tests, the pinned library totals roughly 800,000 lines.
+    Because agents write the proof scripts, we tested tactic syntax directly on agents. Generalizing the
+engine’s memory rules replaced several specialized memory tactics with ordinary library lemmas. In
+blind comparisons of candidate syntaxes, moving from the terse symbolic tactic notation of Iris [96]
+(originally built for the Rocq/Coq proof assistant [97]) to an explicit, English-like command syntax
+cut syntax and semantic errors by roughly an order of magnitude and reduced both agent interaction
+turns and runtime, even though the scripts were longer. The terse notation had triggered Rocq-specific
+habits from the models’ pretraining data. Human review remained necessary alongside automated
+benchmarks: reviewers shifted the optimization metric from line count to output tokens, insisted on
+full-program proofs over small pilots, and caught proof-compression patches in which agents gamed
+line counts by joining commands onto single lines with semicolons. ProofLib remains under active
+development beyond the version used here.
 
 
-The human role. To summarize, we decided the scope and order of the work, chose the reference
-models, and guided and approved the trusted statements. We also designed the structure of the
-specifications and guided the overall proof strategy: for example, writing reductions in a small
-reduction language with a cost semantics (§5.2.2), and, for the symbolic proof, an event layer
-and concretization homomorphism that maps binary executions to protocol events, together with
-a refinement to a DyLean model up to collisions that preserves the security properties (§5.1.4).
-During proof campaigns, we reviewed escalated specification issues and potential bugs, adjudicated
-amendments that change trusted assumptions, and monitored progress through status logs. We also
-designed the skills that define the agent team, and refined them as we observed the agents’ behavior.
-We did not write proofs. Every statement we present as a theorem is checked by Lean, and every
-assumption we rely on is listed among the trusted definitions (§5.3).
+Machine-Code Guarantees
+
+Both security proofs rest on shared machine-code correctness theorems proved directly on the compiled
+libsignal-cli executable (pinned by its SHA-256 hash) loaded into unmodified memory. The
+only metadata read from the executable’s symbol table are the addresses of six rejection-sampling
+loops in the post-quantum polynomial sampler SampleNTT (in libcrux): five for init/send/recv
+and one for keygen. For every keygen, init, send and recv call within stated input limits, the
+executable matches our byte-level Lean model of libsignal: it exits 0 with the model’s output and
+state on acceptance, exits 1 with unchanged files on rejection, exits 2 on oversized inputs, and aborts
+cleanly only where the model expects a Rust panic. Outside those six rejection loops, it never crashes
+unexpectedly or loops forever.
+    Termination holds within a 1-GiB memory budget (beyond loaded program code) and an 8-MiB
+call stack; the only excluded inputs are pathological seeds for which the lattice rejection sampler never
+finishes drawing 256 polynomial coefficients below Kyber/ML-KEM’s modulus 3329 (probability 0 for
+an idealized hash stream). Heap exhaustion is ruled out directly by verifying the memory allocator’s
+bounds using the invariant that a session record stays below 1.2 MB regardless of message count,
+so neither refinement nor the security theorems carry an out-of-memory excuse. Each run starts
+as a fresh process with standard streams open, an empty environment, default signal settings, a
+fixed clock and fixed Linux startup parameters that turn on standard Arm hardware instructions for
+encryption, hashing and atomic operations while routing all randomness through coins.
 
 
-8. Related Work
-Analyses of the Signal protocol design. Kobeissi, Bhargavan and Blanchet [67] analyzed a variant
-of Signal with ProVerif and CryptoVerif. Bhargavan et al. [28] verified PQXDH with ProVerif and
-CryptoVerif, finding issues in an early version of its specification. Cheval, Jacomme and Richards [40]
-gave an automated analysis of the Double Ratchet composed with PQXDH, found the two libsignal
-bugs we re-inject in §6, and proved forward secrecy and post-compromise security. Our symbolic the-
-orems restate theirs and those of Bhargavan et al. with adaptation to connect to our libsignal-cli
-binary.
-    On the computational side, Cohn-Gordon et al. [42, 43] gave the first game-based analysis of
-Signal’s X3DH handshake and Double Ratchet as a multi-stage key exchange. Alwen, Coretti and
-Dodis [7] defined secure messaging with immediate decryption and proved the Double Ratchet secure
-in a modular way. Our ratchet game follows their definitions.
-    Fiedler and Günther [52] analyzed PQXDH in a key-indistinguishability game, which our hand-
-shake oracles follow. Both Fiedler and Günther [52] and Bhargavan et al. [28] give each party separate
-Diffie-Hellman and signing identity keys; Lemma 1 bounds the one-key handshake of libsignal
-under joint X25519 Gap-DH and XEdDSA unforgeability assumptions [46, 95, 35], while standalone
-Lean proofs for the two-key key-indistinguishability and first-message authentication models remain
-in the artifact outside the trusted base.
+Computational Proofs: Additional Details
+
+Our computational proof links the byte-level Lean model of libsignal to the compiled executable
+via probabilistic coupling (matching random choices between the two; Fig. 3).
 
 
+The security game. The handshake oracles (commands exposed to the attacker) follow the PQXDH
+key-secrecy game of Fiedler and Günther [24]: the attacker may register honest and adversarial
+parties, cause them to generate prekeys or initiate and accept sessions, steal identity keys, and reveal
+session keys. The ratchet oracles follow the secure-messaging game of Alwen, Coretti and Dodis [39]:
+the attacker may send and deliver messages, issue challenge plaintexts, inject forgeries and steal
+ratchet state. A promote oracle turns a completed handshake into an active messaging session: it
+checks that the handshake used keys published by an honest responder and has not already been
 
-                                                                                                        27
+                                                                                                      27
 
 ## Page 28
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-Verified protocol implementations. Several projects verify implementations rather than designs.
-miTLS and Project Everest [27] implemented TLS in F# and proved computational security of the im-
-plementation, Noise★ [59] generates verified implementations of Noise protocols, and LibSignal★ [83]
-is a verified implementation of the Signal protocol written in F★ and compiled to WebAssembly.
-These are new implementations written for verification; LibSignal★, in particular, is separate from the
-production libsignal.
-    Deployed code has been verified for narrower properties: the s2n TLS library is continuously
-verified with SAW [41] for functional correctness of its HMAC, DRBG and handshake state machine,
-and SPQR’s production Rust crate is proved panic-free with hax [25, 90], alongside ProVerif models of
-its design [89]. Neither proves protocol-level security of the code. One line of work extracts a model
-from implementation code and verifies the model: fs2pv [26] translates F# code into ProVerif models,
-Aizatulin et al. [2] extract ProVerif models from C code by symbolic execution, ASPIER [38] abstracts
-C code into a model that it checks for a bounded number of sessions, and Kobeissi et al. [67] verified
-a JavaScript implementation of a Signal variant by translating it to ProVerif and CryptoVerif models.
-    Notaby, another line of work annotates the source code itself with specifications and proves
-them with a type checker or program verifier. Arquint et al. [15] verify annotated Go and Java
-implementations against a Tamarin model, with a soundness argument that maps model terms
-to bytes; we follow their concretization in our symbolic refinement. Their main case study gives
-an end-to-end symbolically verified implementation of the WireGuard key exchange, derived from
-the official Go implementation of this widely deployed VPN and interoperable with it. To make
-verification tractable, they modified that code: they removed DDoS protection, metrics and load
-balancing, and adapted it around stubs for cryptographic and network operations. We verify the
-libsignal code unmodified. Dupressoir et al. [50] prove protocol properties of annotated C code
-with a general-purpose verifier.
-    All of these work either on the source level, on code written or modified for verification, on code
-in a verification-friendly language, or with a model extracted from source, so the guarantee for the
-running program relies on a trusted compiler, extraction step or language semantics. We verify the
-unmodified production library as it is compiled by the stock Rust compiler in a CLI harness (with
-hooked cryptographic primitives), and state our theorems over machine code. This removes the
-compiler and the Rust semantics from the trusted base, at the price of reasoning about optimized
-AArch64.
+promoted with the same single-use initiator key, then initializes the Triple Ratchet and SPQR for
+both parties with the real session key. Because libsignal reuses the responder’s published signed
+prekey as its first ratchet key, promoting also marks that prekey as revealed to the handshake game.
+As in Alwen, Coretti and Dodis [39], trivial wins are excluded. We write Advbin ( 𝐴) for attacker 𝐴’s
+advantage in the executable game, parameterized by explicit party, prekey, session and query budgets
+(Supplementary Section S3.2).
 
 
-Mechanized symbolic model cryptography. Symbolic analyses make idealized assumptions about
-the underlying cryptographic primitives and model the attacker as a Dolev–Yao network adversary
-that manipulates messages as terms [49]. This focuses the analysis on the protocol design rather than
-the cryptographic algorithms employed by the protocol. In ProVerif [30, 32], protocols are specified
-in an applied pi-calculus (process calculus), and proofs are done by translation into Horn clauses,
-and attacker knowledge is represented as a predicate over these clauses. It permits reasoning about
-an unbounded number of sessions, but false positives are possible. Tamarin [76, 86] models state
-as multisets, protocols as multiset rewrite rules, and attacker knowledge as one kind of fact over
-multisets. Properties are stated in first-order logic over traces. Proofs are solved by constraint solving
-either automatically or auto-actively. DY★ [24] proves trace invariants of executable protocol code in
-F★, and two recent Lean frameworks build on its approach: DyLean [99], which adds user-defined
-equational theories and threat models, and LeanDY [63], which combines type-based and trace-based
-reasoning. Our symbolic specifications and proofs use DyLean, so the protocol model, its security
-proofs and the AArch64 semantics live in one logic, and Lean’s kernel checks the refinement between
-them.
+Word-RAM cost model. Our theorems quantify over explicit programs for a simple register-and-
+memory computer (an oracle word-RAM machine with 𝑤-bit words) equipped with instructions for
+drawing random coins and querying the game. Quantifying over arbitrary Lean functions would make
+resource limits vacuous, and putting a custom reduction language inside the theorem statement would
+enlarge the trusted base. We assign each arithmetic, memory or branch instruction a cost of 1 step, and
+packing or unpacking a 𝑏-bit query across 𝑤-bit words a cost of ⌈𝑏/𝑤⌉ steps. A program’s description
+size 𝐷 (its bit-encoded instructions plus default output) bounds precomputed data hardwired into
+the attacker and rules out giant lookup tables. Each theorem quantifies over attackers having step
+budget 𝑇𝐴 , description budget 𝐷 𝐴 , query budgets and an oracle-query bit-length bound 𝑛, and bounds
+Advbin ( 𝐴) directly by the standalone probabilities InSec𝑋 of comparably bounded attackers breaking
+individual cryptographic building blocks, plus statistical error terms. All security reductions live inside
+untrusted proofs as compilers that translate any protocol attacker into a concrete word-RAM attacker
+against an underlying primitive (Supplementary Section S3.3).
 
 
-                                                                                                       28
+Main computational theorem. libsignal’s handshake reuses each party’s Curve25519 secret
+key for both key exchange (X25519) and digital signatures (XEdDSA [98]) and derives the session
+key with HKDF [99]. The game runs this handshake on the compiled executable starting from empty
+directories via libsignal-cli keygen. Clause 2 below replaces HKDF with an idealized random
+function, or random oracle [42].
+Theorem 1 (Executable computational security, simplified). Consider any setup generated from
+empty directories via libsignal-cli keygen, with at most 232 parties, 𝑁spk ≤ 232 signed prekeys,
+𝑁send ≤ 232 handshakes, one signed-prekey bundle and at most 100 one-time prekeys per party, 𝑞start
+promoted sessions, ratchet query budgets 𝑞𝑘 satisfying 2( 𝑞𝑘 + 1) + 25002 < 232 , a cap 𝑞ep on ratchet
+epochs (Diffie–Hellman turns), and plaintext length ℓ < 106 bytes. Instantiate the executable with
+its concrete Curve25519/XEdDSA and round-3 Kyber1024 routines. Assume Kyber1024’s per-target
+public-key collision bound (≤ 2−255 ) and a decryption-noise margin 𝜀 (the gap between Kyber1024’s true
+decryption-failure rate and 2−112 ), and set 𝛿kem = 𝜀 + 2−112 . Then for every word width 𝑤 ∈ [64, 192],
+oracle-query bit-length bound 𝑛 ≥ 216 , step budget 𝑇𝐴 and description budget 𝐷 𝐴 within the machine’s
+addressable memory, and every word-RAM attacker 𝐴 within ( 𝑤, 𝑛, 𝑇𝐴 , 𝐷 𝐴 ) and the query budgets:
+
+1. Bound without random oracles.
+                                                                          ∑︁
+                        Advbin ( 𝐴) ≤ 2 InSecKI,real (𝑇KI , 𝐷 𝐵 ) +                Sess𝑘 (𝑇sess , 𝐷sess )
+                                                                        𝑘<𝑞start
+
+                                        + 2 𝑁send 𝑁spk 𝛿kem + 2 𝜀mlkem ( 𝐴) + 2 𝜀ntt ( 𝐴) ,
+
+    where InSecKI,real is the attacker’s advantage against the standalone handshake with real HKDF
+    at (𝑇KI , 𝐷 𝐵 = 210 𝐷 𝐴 + 229 ), Sess𝑘 combines the breaking probabilities of eight session primitives at
+    (𝑇sess , 𝐷sess = 210 𝐷 𝐴 + 233 ) with statistical terms dominated per session by the 8-byte message-
+    authentication-code (MAC) forgery bound (92 𝑞ep + 96) 𝑞𝑘 2−64 , 𝜀mlkem ( 𝐴) is the ML-KEM-768
+    decryption-failure probability in the game, and 𝜀ntt ( 𝐴) is the probability of hitting a non-terminating
+    lattice-sampling seed.
+
+                                                                                                            28
 
 ## Page 29
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-Mechanized computational cryptography. Game-based proofs [88, 22] have been mechanized
-in CertiCrypt [18], EasyCrypt [17], FCF [81], CryptHOL [19] and SSProve [1], among others, and
-CryptoVerif [31] automates such proofs. Our development builds on VCVio [97], a library for oracle
-computations in Lean. These frameworks handle the efficiency of reductions in different ways. Some
-leave it informal, and others restrict reductions syntactically. We write reductions in a small costed
-language and prove explicit cost bounds (§5.2.2).
+2. Random-oracle handshake. If 𝑛 ≤ 220 and the handshake HKDF matches an idealized random
+   function within error 𝜀ro over (𝑇KI , 𝐷 𝐵 ) word-RAM attackers, Clause 1 holds with InSecKI,real (𝑇KI , 𝐷 𝐵 )
+   replaced by 𝛽KI (𝑇prim , 𝐷prim ) + 𝑁send 𝑁spk 𝛿kem + 𝜀ro , where 𝛽KI bounds the handshake using XEdDSA
+   signature unforgeability, Kyber1024 collision resistance and X25519 Gap Diffie–Hellman ( 𝐷prim =
+   210 𝐷 𝐴 + 231 ).
+
+Here 𝑇KI , 𝑇sess and 𝑇prim add explicit polynomial simulation overhead to 𝑇𝐴 . Supplementary Sec-
+tions S3.5 and S3.1 state Theorem 1 in full and explain every term. As a concrete non-vacuity
+check and a target for bug injection, we also prove two 𝑇𝐴 = 264 benchmark corollaries instantiating
+Clauses 1 and 2 across 1,024 parties, 1,024 handshake queries and 16 promoted sessions ( 𝐷 𝐴 = 232 ,
+𝑤 = 128, ℓ ≤ 1,024). Under standard numerical hardness margins, both prove clean process behavior
+and attacker advantage at most 1/4 (summed bound about 2−17.95 ). A companion post-quantum
+harvest-now, decrypt-later (HNDL) theorem on the same executable gives the attacker all classical
+X25519 secret keys, uses no random oracle and makes no hardness assumptions about classical Diffie–
+Hellman, signatures or ratchet key agreement; it reduces handshake and pre-compromise secrecy
+directly to Kyber1024 security, HKDF pseudorandomness and the seven remaining symmetric session
+primitives (plus lattice decryption-failure and rejection-sampling terms). The proof decomposes into
+Supplementary Lemmas 1 (PQXDH), 2 (single session), 3 (composition) and 4 (refinement), plus a
+bound on Kyber1024 decryption failures. The executable-to-model coupling breaks only on an honest
+Kyber1024 decryption failure (𝛿kem ) or a non-terminating lattice-sampling seed (2 𝜀ntt ( 𝐴)), while
+ML-KEM-768 failures in SPQR are counted once across the whole game (2 𝜀mlkem ( 𝐴)).
 
 
-Verified cryptographic code. Verified implementations of cryptographic primitives (as opposed
-to protocols) are complementary to our work, since they specify and verify functional correctness
-properties (and sometimes constant-time execution) of the primitives that we use in our verification
-of a cryptographic protocol. Many prior works have verified these primitives, at the C or assembly
-level, including HACL★ [108], Fiat Cryptography [51], Vale [34], Jasmin [4], the formally verified
-ML-KEM in libcrux [44], and the s2n-bignum and AWS-LC proofs in HOL Light [8]. Computational
-security proofs of cryptographic primitives have been carried down to assembly through verified
-compilers [5, 6, 3]. To our knowledge, ours are the first proofs of protocol-level security properties
-for the unmodified code of a widely deployed implementation of a cryptographic protocol.
+Assumptions and idealizations. Because libsignal reuses each party’s long-term Curve25519
+secret key for both X25519 and XEdDSA, we use two joint-security assumptions [100, 101]: XEdDSA
+unforgeability even when the attacker can check Diffie–Hellman tuples via a decision oracle, and Gap
+Diffie–Hellman—computing Diffie–Hellman secrets despite such a decision oracle—even with a signing
+oracle on one challenge key. Outside the trusted base, we prove in Lean that both reduce to standard
+Gap Diffie–Hellman when SHA-512 is modeled as a random oracle (Supplementary Section S3.11),
+but Theorem 1 keeps the joint assumptions to avoid loosening the bound. Only Clause 2 idealizes a
+key derivation (handshake HKDF). Because Theorem 1 instantiates concrete Curve25519/XEdDSA
+and round-3 Kyber1024 routines, almost all generic algebraic and well-formedness premises of our
+proof framework are proved in Lean (Supplementary Section S3.6). The only remaining assumptions,
+alongside the process parameters above, are ℓ < 106 , the Kyber1024 public-key collision bound
+(≤ 2−255 ) and the decryption-noise margin 𝜀.
 
 
-Verifying code at the binary level. Our AArch64 semantics belongs to a line of work on formal ISA
-models, including Sail [14], which we test against, Islaris [85], which verifies machine code against
-such models, and LNSym [55], an Armv8 symbolic simulator in Lean 4. CompCert [73] and the
-translation validation of seL4 [87] address the gap between source and machine code by verifying
-the compiler or each compilation. Neither is available for Rust, and source-level Rust verifiers such
-as hax [25], Aeneas [58] and Verus [71] trust rustc, LLVM and a model of Rust’s semantics, so we
-verify the compiler’s output directly. Ironclad Apps [57] proved end-to-end security properties of
-applications at the assembly level, but for applications written in Dafny for verification.
+Limitations. The classical assumptions made in Theorem 1 do not hold against a quantum attacker.
+Our companion HNDL theorems model attackers that break Diffie–Hellman rather than general
+quantum attackers that query primitives in superposition, but neither model proves post-quantum
+healing for SPQR. The game also restricts the attacker beyond prior protocol-level analyses [24, 39]: it
+cannot inject its own PQXDH initial message to the responder of a session that is later promoted, and
+the main theorem omits privacy of the initial message and responder authentication for unpromoted
+handshakes (proved separately at the PQXDH level). State theft is disallowed while an uncompromised
+message is in transit (as in ref. [39]) and before the initiator reaches epoch 10, because libsignal
+keeps keys from up to five prior receiving chains to decrypt out-of-order messages. Each promotion
+starts one session, messages have fixed length, multi-device state and archived sessions are excluded,
+and identity keys are trusted on first use. The per-session 8-byte MAC forgery term scales as (92 𝑞ep +
+96) 𝑞𝑘 2−64 and sums across promoted sessions (about 2−17.47 for 220 sessions of 1,024 messages and
+epochs, and approaches 1 near 𝑞𝑘 ≈ 4.5 × 108 when 𝑞ep = 𝑞𝑘 ). Because our word-RAM machine omits
 
 
-AI for formal verification. Language models have been extensively used to generate formal proofs
-over the last few years, in both mathematics [82, 103, 62, 96] and software verification. Some efforts
-in the latter category generate proof annotations in verification-aware languages like Dafny, Verus
-and F★ [100, 92, 102, 39]. Others focus on automatically discharging proof obligations for interactive
-provers [94, 106, 53].
-    AI capabilities in this area are growing rapidly. In 2025, an agent completed a formalization
-of the strong prime number theorem in about 25,000 lines of Lean [75]. In September 2026, a
-multi-agent AI system formalized a proof of Fermat’s Last Theorem in about 13 million lines [9]. In
-software verification, AI systems have been primarily evaluated on the verification of small individual
-programs [93, 104], though there is early work on repository-level verification [101].
-    A number of recent efforts, carried out concurrently with this effort, have highlighted the ability
-of AI to scale up verification to cover compiled machine code. This includes MachCSL, which verifies
-the xv6 OS kernel against RISC-V privileged hardware semantics [65], verification of open-source
-fuzz targets compiled to RISC-V [11], and Zellic’s work on verifying glibc’s startup on x86 [105].
-These efforts largely target generic properties, such as crash freedom, or functional correctness. By
-contrast, our work shows that verifying security of a complex deployed system requires sophisticated
-specifications, which are substantial engineering projects in their own right. This is why AlphaProof
-Code supports AI-assisted specification discovery as well as autonomous proof.
-
-
-
-
-                                                                                                     29
+                                                                                                             29
 
 ## Page 30
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-9. Discussion
-We have introduced AlphaProof Code, a framework in which humans and AI agents collaborate on
-the formal specification and verification of software, and used it to prove the security of libsignal,
-the Signal protocol’s reference implementation, at the machine-code level. Our security proofs cover
-both the symbolic and the computational models. While there is a long line of prior work on formal
-verification of cryptographic protocols [32, 76, 17, 43, 28, 40, 27, 67], ours are the first proofs of
-protocol-level security properties for the unmodified code of a widely deployed implementation of a
-cryptographic protocol.
-    Our results can be extended in at least three directions. First, the theorems can be strengthened.
-Our computational theorem is classical, and our ratchet theorems let the attacker choose SPQR’s
-keys, so neither proves the post-quantum healing that SPQR is designed to provide. The model
-choices of §5.2.5 and §5.1.6, such as a single session per handshake and fixed message lengths, can
-be relaxed. Second, the trusted base can be reduced. The two output functions and a few library
-routines are trusted contracts; verifying them would move the trust boundary down to the system
-calls. The low-level cryptographic routines have idealized contracts, which could be connected to
-verified implementations [108, 44]. Third, the scope can be expanded beyond one-to-one sessions,
-for example, to Signal’s group messaging, sealed sender and server-side protocols.
-    More generally, our work is one of several recent efforts [11, 65] that point to a shift in the level
-of abstraction at which code is verified. The attraction of machine-code-level verification is that one
-needs to trust less—there is no need to model the semantics of high-level languages like Rust and
-C++ or assume that the compiler is correct. However, proofs at this level are long; when humans
-wrote almost all formal proofs, they were impractical beyond restricted domains. AI changes this
-equation by drastically reducing the labor cost of formal proof. That said, verifying at the source level
-remains a worthwhile way to reduce the compute cost of proof. For example, a substantial fraction
-of our proofs concerns registers, stack frames and memory layout, which source-level abstractions
-would hide. Extending our methods to higher-level languages would lower this cost, at the price of
-trusting the compiler and the language semantics, or of verifying them as well [73, 87].
-    One lesson is that while proofs are now much cheaper, specifications remain hard. The specification
-of a nontrivial software artifact is itself a nontrivial software artifact. Developing the software engineer-
-ing discipline around formal specification is likely to become a fruitful area of research—conceptual
-frameworks, interfaces, and workflows through which humans and agents develop and validate a
-formal definition of what correctness and security mean. The process of §7, in which agents draft,
-review and test specifications under human direction, is a glimpse of how humans and AI might share
-this work. Like many of the most important problems in software engineering, this is a socio-technical
-challenge. Specifications of widely deployed systems need to be agreed upon by the communities that
-maintain, analyze and rely on them. Complex specifications, such as ours, will take many rounds of
-open review and refinement to settle. We are open-sourcing all Lean specifications and proofs, to
-facilitate such a process.
-    In the longer run, we expect AI-driven specification and verification to be tightly coupled with
-AI-driven coding. Today, verification happens after the code is written, if at all. Once every piece
-of code comes with a formal specification, and AI proofs are cheap, every change to the code can
-be verified before it is merged. AlphaProof Code extends naturally to this setting. It treats the
-specification as a living artifact, revised through reviewed amendments when proofs reveal that it is
-wrong (§2.3); code changes can be handled the same way, with groups of prover agents repairing the
-proofs that are affected when the code and (in many cases) the specification change. We are keen to
-use this workflow to verify new releases of libsignal before they ship, and also more broadly, as
+indirect jumps and a call stack, compiling reductions expands each oracle call site in place, scaling 𝐷 𝐴
+by 210 (plus up to 233 fixed bits) and restricting the word size to 𝑤 ∈ [64, 192] (𝑛 ≤ 220 in Clause 2).
+Supplementary Section S3.7 lists remaining restrictions.
 
 
-                                                                                                          30
+Symbolic Proofs: Additional Details
+
+Our symbolic proof (Fig. 4) connects an idealized protocol model in DyLean [43] directly to the
+compiled executable in five steps (matching the circled numbers in Fig. 4). The model, its security
+properties and the event layer are trusted; all proofs are checked by Lean (Supplementary Section S4).
+
+
+Symbolic model and theorems. In step (1), as in ProVerif [44] and Tamarin [68], we model
+PQXDH combined with the Triple Ratchet as a state-transition system controlled by an idealized
+(Dolev–Yao) network attacker that can apply cryptographic operations only through their algebraic
+rules. Combining Bhargavan et al. [23] and Cheval, Jacomme and Richards [25], the model supports
+unboundedly many sessions, compromises of long-term keys, prekeys or session state, and breaks of
+classical Diffie–Hellman or post-quantum key encapsulation. It also models libsignal’s concrete
+details, including non-standard X25519 key encodings, rejection of weak curve points and binding of
+post-quantum public keys into shared secrets. In step (2), we prove ten model-level security theorems
+(Table 2) along with sanity checks confirming their premises can be satisfied.
+
+
+Refinement. In step (3), a thin trusted event layer records executions of libsignal-cli along
+with between-run attacker leaks, primitive breaks and secret-key recoveries after a break as machine-
+code traces (Supplementary Table S7). Following Arquint et al. [21], a trusted translation function 𝛾
+maps each symbolic expression to concrete bytes using libsignal’s wire formats and an arbitrary
+interpretation I of the cryptographic primitives that obeys their algebraic and length laws; bytes
+are never mapped back to symbols. A reachable model trace explains a machine-code trace when its
+events match one to one with equal byte fields under 𝛾 . In step (4), we prove trace correspondence up
+to collisions: every machine-code trace is either explained by a model trace, or has an explained prefix
+after which the next step forces two distinct symbolic expressions to share the same bytes (tightly
+constrained in Supplementary Sections S4.3–S4.5; bounding collision probability is a computational
+question outside the symbolic model).
+
+
+Main symbolic theorem. Let 𝑄 (ms, 𝐾 ) be the conjunction of the security properties in Table 2 on
+model trace ms with attacker knowledge 𝐾 , and let Expl( 𝜏) be the set of pairs ( 𝑔, ms) of concrete byte
+assignments 𝑔 for fresh random values and an explaining model trace ms for machine-code trace 𝜏.
+
+Theorem 2 (Executable symbolic security). The executable’s concrete cryptographic routines admit a
+valid symbolic interpretation, and the SHA-256-pinned libsignal-cli executable parses and halts
+cleanly on every valid run outside non-terminating lattice-sampling seeds. Moreover, for every interpre-
+tation I of the cryptographic symbols that obeys their algebraic and length laws and agrees with the
+executable’s real primitives, letting 𝑆 = realOpaqueSem(I), and every two-party setup 𝑟 starting from
+empty directories (initiator Alice and responder Bob generating their keys via libsignal-cli keygen
+and pinning each other’s public identity key),
+
+                   ∀𝜏 ∈ Traces I ( 𝑟 ) with fresh coins :
+                        (︁                          )︁
+                           Expl( 𝜏) ≠ ∅ ∧ Safe( 𝜏)
+                           (︁                                                             )︁
+                      ∨ ∃ 𝜏1 , 𝑒, 𝜏2 . 𝜏 = 𝜏1 𝑒 𝜏2 ∧ Collision I ,𝑆 ( 𝜏1 , 𝑒) ∧ Safe( 𝜏1 ) ,
+
+
+                                                                                                       30
 
 ## Page 31
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-well. The coupling of code generation, specification and verification through AI could at last make
-machine-checked proofs of correctness and security routine for critical systems.
+where
+                             Safe( 𝜏) := ∀( 𝑔, ms) ∈ Expl( 𝜏) . 𝑄 (ms, 𝐾ms ) .
+
+    Here 𝑆 evaluates operations whose algebraic structure is left unmodeled—SPQR, XEdDSA and
+Kyber1024 public keys—Traces I ( 𝑟 ) is the set of machine-code traces from setup 𝑟 , and 𝐾ms is the
+attacker’s knowledge drawn solely from observing the execution. Fresh coins requires random secrets
+from keygen and later runs never to repeat after Curve25519 key clamping, which leaves 251
+random bits and gives a collision probability of about 𝑘2 /2251 over 𝑘 draws. In step (5), refinement
+preservation carries the model-level theorems over to every collision-free executable trace because
+the machine-code attacker observes no more than the model attacker (Supplementary Section S4.8).
 
 
-Acknowledgments
+Limitations. Symbolic proofs treat cryptographic primitives as idealized symbols and excuse byte
+collisions without bounding their probability. The executable theorem covers a narrower scenario than
+the model (Supplementary Section S4.7): pre-pinned authentic identity keys, two honest parties with
+fixed roles (device identifiers 1–127), up to 100 one-time X25519 and one-time Kyber1024 prekeys,
+bounded input sizes and send counts, and termination outside non-terminating lattice-sampling seeds.
+Leaks expose only long-term, prekey and current session keys; side channels are out of scope. Exact
+replays of an initial handshake message count as the same session, leaving open the replay-based
+forward-secrecy issue noted by Cheval et al. [25]. In addition, the model conservatively lets the
+attacker choose SPQR keys, so post-quantum healing is not established.
+
+
+Trusted Computing Base
+
+Trusting our results reduces to auditing the theorem statements and every definition they depend
+on, since Lean’s kernel checks ProofLib and all generated proofs. Both models trust (a) the 64-
+bit Arm/Linux semantics (base AArch64, SIMD/floating-point and SVE/SVE2 instructions and 32
+Linux system calls in 14,996 code lines), (b) the standalone Lean specifications of the cryptographic
+primitives and their assumed properties, and (c) the six symbol-table entries locating the post-quantum
+lattice rejection loops. The computational theorems also trust the word-RAM attacker model, the
+security game, the hardness assumptions and bound, the PQXDH and SPQR specifications, and
+the random-oracle idealization used in the second version of Theorem 1. The symbolic theorem
+also trusts the DyLean protocol model and security properties, the event layer, the term-to-byte
+translation, the refinement statement with its byte-collision clause, and the environment restrictions.
+Reproducible build scripts (Supplementary Section S3.7) and the Lean kernel [102–104] are also
+trusted; ProofLib, all proofs and the Rust compiler are untrusted.
+    We separate the Signal-specific trusted base from the reusable AArch64/Linux semantics. Counting
+non-blank, non-comment lines in definitions that our end-to-end security theorems depend on (directly
+or indirectly, excluding proofs), there are 14,692 lines of Signal-specific specifications (Fig. 5) and
+13,502 lines of the shared Arm/Linux semantics (14,996 lines across the full imported semantics files).
+Of those 13,502 lines, 5,310 cover SVE/SVE2 vector support and optional trace-logging definitions
+that our executable and theorems do not use, leaving 8,192 lines of core semantics. Our initial proofs
+rested on about 18,000 specification lines and 8,000 semantics lines, plus trusted stubs for unverified
+routines that have since been removed (full breakdown in Supplementary Section S1.2). Dependency
+checks confirm that no generated files, proof scripts or reduction-compiler code enter the trusted
+base.
+
+
+
+
+                                                                                                    31
+
+## Page 32
+
+Formally Verifying Signal’s Security at the Machine-Code Level
+
+
+
+Bug-Finding: Additional Details
+
+Each buggy executable was built from patched libsignal v0.105.4 sources using the same linker
+recipe and pinned by its SHA-256 hash. The four historical bugs revert upstream commits cd36118
+(weak-state [25, §3.2.1]), 5293caa (small-subgroup [25, §3.2.2]), 98794de7 (wrong-receiver
+identity-confusion) and 81afdfe2 (wrong-sender identity-confusion [26]). A complete breakdown
+of all 46 independently written realistic bugs appears in Table 3.
+    For the computational specification, we evaluate bugs against our concrete 𝑇𝐴 = 264 security
+benchmark at three levels: single-trace deviations from the protocol model, single-trace violations of
+clean process behavior, and full game-advantage attacks achieving advantage above 1/4. Across all
+42 in-scope compiled buggy executables (all 4 historical, all 17 synthetic and 21 realistic), we proved
+machine-code refinement disproofs directly on each buggy executable with no unproven gaps and only
+standard axioms. On the skipped-authentication executable, we also proved a full game-advantage
+break: an explicit 128-bit word-RAM attacker submits forged messages that exploit AES-CBC padding
+to achieve advantage at least 37/64 − 3/2250 > 1/4 directly on the buggy executable, which refutes
+both benchmark clauses under their hardness assumptions.
+    For the symbolic specification, all 33 in-scope bugs (4 historical, 17 synthetic and 12 realistic)
+have complete Lean disproofs of Theorem 2 directly on each buggy executable. Each disproof has
+two halves: a model-level proof (with a kernel-checked witness that the attack setup is reachable)
+showing that no valid model trace explains the execution or excuses it as a byte collision, and a
+machine-code proof that steps through the buggy executable’s Arm instructions across the attack
+inside Lean’s kernel. One process-boundary bug refutes clean termination directly by leaking secrets
+to standard output before aborting.
+
+Data availability
+
+No datasets were generated or analysed in this study. The compiled libsignal-cli executables
+(original and bug-injected) are included, with their SHA-256 hashes, in the code repository listed
+under Code availability.
+
+Code availability
+
+Our Lean specifications and proofs are available at https://github.com/google-deepmind/co
+de-verification.
+
+Acknowledgements
 
 We thank Eric Wieser for help with open-sourcing our code, Owen Jones for program management
 support, and Martín Abadi, Christopher Henson, Katerina Hristova, Henryk Michalewski, Jonathan
 Protzenko and George Tsoukalas for helpful discussions. We thank Signal’s Rolfe Schmidt, Michael
-Rosenberg, and Ehren Kret for their feedback on our specifications. We also thank Tulsee Doshi, Four
+Rosenberg, and Ehren Kret for their feedback on our methodology. We also thank Tulsee Doshi, Four
 Flynn, Kate Olszewska, Alicia Huang, Andy Liu, Benoit Schillings, Raluca Ada Popa, Melvin Johnson,
 Koray Kavukcuoglu, Demis Hassabis, and Sundar Pichai for their support of the project.
 
+Author contributions
 
-References
-  [1] Carmine Abate, Philipp G. Haselwarter, Exequiel Rivas, Antoine Van Muylder, Théo Winterhalter,
-      Cătălin Hriţcu, Kenji Maillard, and Bas Spitters. SSProve: A foundational framework for
-      modular cryptographic proofs in Coq. In IEEE Computer Security Foundations Symposium (CSF),
-      pages 1–15. IEEE, 2021.
+T.C. and A.K. designed the program semantics and proof-automation library used in AlphaProof Code;
+A.F. and T.C. developed the Lean proof skills. A.F. and C.S. developed the symbolic proofs. S.C., A.K.,
+S.S., K.S. and J.K. developed the computational proofs. S.S., J.K. and K.S. reviewed the specifications.
 
-  [2] Mihhail Aizatulin, Andrew D. Gordon, and Jan Jürjens. Extracting and verifying cryptographic
-      models from C protocol code by symbolic execution. In Proceedings of the 18th ACM Conference
-      on Computer and Communications Security (CCS), pages 331–340. ACM, 2011. doi:10.114
-      5/2046707.2046745.
-  [3] José Bacelar Almeida, Santiago Arranz-Olmos, Manuel Barbosa, Gilles Barthe, François Du-
-      pressoir, Benjamin Grégoire, Vincent Laporte, Jean-Christophe Léchenet, Cameron Low, Tiago
-      Oliveira, Hugo Pacheco, Miguel Quaresma, Peter Schwabe, and Pierre-Yves Strub. Formally
-      verifying Kyber – Episode V: Machine-checked IND-CCA security and correctness of ML-KEM
-      in EasyCrypt. In Advances in Cryptology – CRYPTO 2024, volume 14921 of Lecture Notes in
-      Computer Science, pages 384–421. Springer, 2024. doi:10.1007/978-3-031-68379-4_12.
-
-  [4] José Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Arthur Blot, Benjamin Grégoire, Vincent
-      Laporte, Tiago Oliveira, Hugo Pacheco, Benedikt Schmidt, and Pierre-Yves Strub. Jasmin:
-      High-assurance and high-speed cryptography. In ACM SIGSAC Conference on Computer and
-      Communications Security (CCS), pages 1807–1823. ACM, 2017.
-
-  [5] José Bacelar Almeida, Manuel Barbosa, Gilles Barthe, and François Dupressoir. Certified
-      computer-aided cryptography: Efficient provably secure machine code from high-level imple-
-      mentations. In Proceedings of the 2013 ACM SIGSAC Conference on Computer and Communica-
-      tions Security (CCS), pages 1217–1230. ACM, 2013. doi:10.1145/2508859.2516652.
-
-  [6] José Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Benjamin Grégoire, Adrien Koutsos,
-      Vincent Laporte, Tiago Oliveira, and Pierre-Yves Strub. The last mile: High-assurance and
-      high-speed cryptographic implementations. In 2020 IEEE Symposium on Security and Privacy
-      (SP), pages 965–982. IEEE, 2020. doi:10.1109/SP40000.2020.00028.
-
-  [7] Joël Alwen, Sandro Coretti, and Yevgeniy Dodis. The Double Ratchet: Security notions,
-      proofs, and modularization for the Signal protocol. In Advances in Cryptology – EUROCRYPT
-      2019, volume 11476 of Lecture Notes in Computer Science, pages 129–158. Springer, 2019.
-      doi:10.1007/978-3-030-17653-2_5.
-
-
-                                                                                                 31
-
-## Page 32
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
- [8] Amazon Web Services. s2n-bignum: verified big-number arithmetic for cryptography. https:
-     //github.com/awslabs/s2n-bignum, 2024.
- [9] Anthropic. Formalizing Fermat’s last theorem. https://www.anthropic.com/rese
-     arch/formalizing-fermats-last-theorem, September 2026. Lean code: https:
-     //github.com/anthropics/fermats-last-theorem.
-[10] Anthropic. Project Glasswing: Securing critical software for the AI era. https://www.anth
-     ropic.com/news/project-glasswing, 2026.
-[11] Anthropic and Theorem. LLMs are making formal software verification feasible at a much
-     larger scale. https://www.anthropic.com/research/formal-verification, 2026.
-
-[12] Arm Limited. Arm A-profile A64 instruction set architecture. Arm Architecture Exploration
-     Tools, Release 2026-06 (machine-readable XML/ASL specification), 2026. URL: https:
-     //developer.arm.com/tools-and-software/exploration-tools.
-[13] Arm Limited. Arm architecture reference manual for A-profile architecture. Document ARM DDI
-     0487, 2026. URL: https://developer.arm.com/documentation/ddi0487/latest/.
-
-[14] Alasdair Armstrong, Thomas Bauereiss, Brian Campbell, Alastair Reid, Kathryn E. Gray,
-     Robert M. Norton, Prashanth Mundkur, Mark Wassell, Jon French, Christopher Pulte, Shaked
-     Flur, Ian Stark, Neel Krishnaswami, and Peter Sewell. ISA semantics for ARMv8-A, RISC-V,
-     and CHERI-MIPS. Proceedings of the ACM on Programming Languages, 3(POPL):71:1–71:31,
-     2019.
-
-[15] Linard Arquint, Felix A. Wolf, Joseph Lallemand, Ralf Sasse, Christoph Sprenger, Sven N.
-     Wiesner, David Basin, and Peter Müller. Sound verification of security protocols: From design
-     to interoperable implementations. In Proceedings of the IEEE Symposium on Security and Privacy
-     (S&P), pages 1077–1093. IEEE, 2023. doi:10.1109/SP46215.2023.10179325.
-
-[16] Chris Bailey. nanoda_lib: An external type checker for Lean 4. https://github.com/amm
-     krn/nanoda_lib, 2026.
-[17] Gilles Barthe, Benjamin Grégoire, Sylvain Heraud, and Santiago Zanella-Béguelin. Computer-
-     aided security proofs for the working cryptographer. In Advances in Cryptology – CRYPTO 2011,
-     volume 6841 of LNCS, pages 71–90. Springer, 2011.
-
-[18] Gilles Barthe, Benjamin Grégoire, and Santiago Zanella-Béguelin. Formal certification of code-
-     based cryptographic proofs. In ACM SIGPLAN-SIGACT Symposium on Principles of Programming
-     Languages (POPL), pages 90–101. ACM, 2009.
-
-[19] David A. Basin, Andreas Lochbihler, and S. Reza Sefidgar. CryptHOL: Game-based proofs in
-     higher-order logic. Journal of Cryptology, 33(2):494–566, 2020.
-
-[20] Ilan Beer, Shoham Ben-David, Cindy Eisner, and Yoav Rodeh. Efficient detection of vacuity in
-     ACTL formulas. In Computer Aided Verification (CAV), volume 1254 of Lecture Notes in Computer
-     Science, pages 279–290. Springer, 1997.
-
-[21] Mihir Bellare and Phillip Rogaway. Random oracles are practical: A paradigm for designing
-     efficient protocols. In ACM Conference on Computer and Communications Security (CCS), pages
-     62–73, 1993.
-
-
-
-
-                                                                                                32
+                                                                                                     32
 
 ## Page 33
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[22] Mihir Bellare and Phillip Rogaway. The security of triple encryption and a framework for
-     code-based game-playing proofs. In Advances in Cryptology – EUROCRYPT 2006, volume 4004
-     of LNCS, pages 409–426. Springer, 2006.
-
-[23] Beneficial AI Foundation, Signal, and Lean FRO. Signal Shot: Formally verifying the Signal
-     protocol and Signal app with Lean, 2026. Announced April 2026. URL: https://www.bene
-     ficialaifoundation.org/signal-shot.
-[24] Karthikeyan Bhargavan, Abhishek Bichhawat, Quoc Huy Do, Pedram Hosseyni, Ralf Küsters,
-     Guido Schmitz, and Tim Würtele. DY★: A modular symbolic verification framework for
-     executable cryptographic protocol code. In Proceedings of the IEEE European Symposium on
-     Security and Privacy (EuroS&P), pages 523–542. IEEE, 2021. doi:10.1109/EuroSP51992.
-     2021.00042.
-[25] Karthikeyan Bhargavan, Maxime Buyse, Lucas Franceschino, Lasse Letager Hansen, Franziskus
-     Kiefer, Jonas Schneider-Bensch, and Bas Spitters. hax: Verifying security-critical Rust software
-     using multiple provers. In Verified Software. Theories, Tools, and Experiments (VSTTE), volume
-     15525 of Lecture Notes in Computer Science, pages 96–119. Springer, 2025. doi:10.1007/97
-     8-3-031-86695-1_7.
-[26] Karthikeyan Bhargavan, Cédric Fournet, Andrew D. Gordon, and Stephen Tse. Verified
-     interoperable implementations of security protocols. ACM Transactions on Programming
-     Languages and Systems, 31(1):5:1–5:61, 2008. doi:10.1145/1452044.1452049.
-
-[27] Karthikeyan Bhargavan, Cédric Fournet, Markulf Kohlweiss, Alfredo Pironti, and Pierre-Yves
-     Strub. Implementing TLS with verified cryptographic security. In IEEE Symposium on Security
-     and Privacy (S&P), pages 445–459. IEEE, 2013.
-
-[28] Karthikeyan Bhargavan, Charlie Jacomme, Franziskus Kiefer, and Rolfe Schmidt. Formal verifi-
-     cation of the PQXDH post-quantum key agreement protocol for end-to-end secure messaging.
-     In Proceedings of the 33rd USENIX Security Symposium, pages 469–486. USENIX Association,
-     2024. URL: https://www.usenix.org/conference/usenixsecurity24/presentat
-     ion/bhargavan.
-[29] Big Sleep Team. From Naptime to Big Sleep: Using large language models to catch vulnerabili-
-     ties in real-world code. Google Project Zero blog, https://googleprojectzero.blogsp
-     ot.com/2024/10/from-naptime-to-big-sleep.html, 2024.
-[30] Bruno Blanchet. An efficient cryptographic protocol verifier based on Prolog rules. In Proceed-
-     ings of the 14th IEEE Computer Security Foundations Workshop (CSFW), pages 82–96. IEEE,
-     2001. doi:10.1109/CSFW.2001.930138.
-
-[31] Bruno Blanchet. A computationally sound mechanized prover for security protocols. IEEE
-     Transactions on Dependable and Secure Computing, 5(4):193–207, 2008.
-
-[32] Bruno Blanchet. Modeling and verifying security protocols with the applied pi calculus
-     and ProVerif. Foundations and Trends in Privacy and Security, 1(1–2):1–135, 2016. doi:
-     10.1561/3300000004.
-[33] Bruno Blanchet and Vincent Cheval. ProVerif: Automated symbolic protocol verification.
-     https://bblanche.gitlabpages.inria.fr/proverif/. Accessed October 2026.
+C.S., A.K., S.S., and S.C. conducted the bug-finding evaluations. S.C., A.F., C.S., J.K., T.C., K.S., and
+P.K. wrote the manuscript and prepared the figures. S.C. led the project with technical and strategic
+guidance from P.K.
 
 
 
 
-                                                                                                   33
+                                                                                                       33
 
 ## Page 34
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[34] Barry Bond, Chris Hawblitzel, Manos Kapritsos, K. Rustan M. Leino, Jacob R. Lorch, Bryan
-     Parno, Ashay Rane, Srinath Setty, and Laure Thompson. Vale: Verifying high-performance
-     cryptographic assembly code. In USENIX Security Symposium, pages 917–934. USENIX Asso-
-     ciation, 2017. URL: https://www.usenix.org/conference/usenixsecurity17/tec
-     hnical-sessions/presentation/bond.
-[35] Jacqueline Brendel, Cas Cremers, Dennis Jackson, and Mang Zhao. The provable security of
-     Ed25519: Theory and practice. In Proceedings of the IEEE Symposium on Security and Privacy
-     (S&P), pages 1659–1676. IEEE, 2021. doi:10.1109/SP40001.2021.00042.
-
-[36] Mario Carneiro. The type theory of Lean. Master’s thesis, Carnegie Mellon University, April
-     2019. https://github.com/digama0/lean-type-theory.
-
-[37] Mario Carneiro. Lean4Lean: Verifying a typechecker for Lean, in Lean, 2024. arXiv:
-     2403.14064.
-[38] Sagar Chaki and Anupam Datta. ASPIER: An automated framework for verifying security
-     protocol implementations. In Proceedings of the 22nd IEEE Computer Security Foundations
-     Symposium (CSF), pages 172–185. IEEE, 2009. doi:10.1109/CSF.2009.20.
-
-[39] Saikat Chakraborty, Gabriel Ebner, Siddharth Bhat, Sarah Fakhoury, Sakina Fatima, Shuvendu
-     Lahiri, and Nikhil Swamy. Towards neural synthesis for SMT-assisted proof-oriented program-
-     ming. In International Conference on Software Engineering (ICSE), 2025. arXiv:2405.01787.
-
-[40] Vincent Cheval, Charlie Jacomme, and Jessica Richards. Automated formal analysis of Signal’s
-     Double Ratchet: Attacks, fixes and security proofs. In Proceedings of the IEEE Symposium on
-     Security and Privacy (S&P), pages 1522–1538. IEEE, 2026. Full version: Cryptology ePrint
-     Archive, Paper 2026/727. URL: https://eprint.iacr.org/2026/727.
-
-[41] Andrey Chudnov, Nathan Collins, Byron Cook, Joey Dodds, Brian Huffman, Colm MacCárthaigh,
-     Stephen Magill, Eric Mertens, Eric Mullen, Serdar Tasiran, Aaron Tomb, and Eddy Westbrook.
-     Continuous formal verification of Amazon s2n. In Computer Aided Verification (CAV), volume
-     10982 of Lecture Notes in Computer Science, pages 430–446. Springer, 2018.
-
-[42] Katriel Cohn-Gordon, Cas Cremers, Benjamin Dowling, Luke Garratt, and Douglas Stebila. A
-     formal security analysis of the Signal messaging protocol. In Proceedings of the IEEE European
-     Symposium on Security and Privacy (EuroS&P), pages 451–466. IEEE, 2017.
-
-[43] Katriel Cohn-Gordon, Cas Cremers, Benjamin Dowling, Luke Garratt, and Douglas Stebila. A
-     formal security analysis of the Signal messaging protocol. Journal of Cryptology, 33(4):1914–
-     1983, 2020. doi:10.1007/s00145-020-09360-1.
-
-[44] Cryspen. libcrux: The formally verified crypto library. https://github.com/cryspen/l
-     ibcrux, 2026.
-[45] Leonardo de Moura and Sebastian Ullrich. The Lean 4 theorem prover and programming
-     language. In Automated Deduction – CADE 28, volume 12699 of LNCS, pages 625–635. Springer,
-     2021.
-
-[46] Jean Paul Degabriele, Anja Lehmann, Kenneth G. Paterson, Nigel P. Smart, and Mario Strefler.
-     On the joint security of encryption and signature in EMV. In Topics in Cryptology – CT-RSA
-     2012, volume 7178 of Lecture Notes in Computer Science, pages 116–135. Springer, 2012.
-     doi:10.1007/978-3-642-27954-6_8.
+                             Supplementary Information
+                Formally Verifying Signal’s Security at the Machine-Code Level
 
 
-                                                                                                 34
+This Supplementary Information provides the full formal definitions, proof decompositions and
+technical details omitted from the main text and Methods. Supplementary Table S1 compares our
+computational and symbolic results side by side.
+
+
+Supplementary Contents
+
+S1 System and Verification Details                                                                                     36
+   S1.1    Specification Validation and Discrepancies in Prior Analyses . . . . . . . . . . . . . . . . . .            36
+   S1.2    AArch64 Linux Machine-Code Semantics . . . . . . . . . . . . . . . . . . . . . . . . . . . .                36
+   S1.3    Amendment Criteria and Gatekeeper Isolation . . . . . . . . . . . . . . . . . . . . . . . . .               37
+
+S2 The Signal Protocol                                                                                                 38
+
+S3 Computational Security Proofs                                                                                       39
+   S3.1    Overview and Proof Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           39
+   S3.2    The Composed Security Game . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              39
+   S3.3    Word-RAM Cost Model and Reductions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                40
+   S3.4    Core Protocol and Refinement Lemmas . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               41
+   S3.5    Full Main Theorem, Concrete Benchmarks and Post-Quantum HNDL . . . . . . . . . . . . .                      43
+   S3.6    Cryptographic Assumptions and Execution Environment . . . . . . . . . . . . . . . . . . . .                 46
+   S3.7    Restrictions, Scope and Reproducible Build . . . . . . . . . . . . . . . . . . . . . . . . . . .            46
+   S3.8    Well-Formedness Conditions of Handshake Primitives . . . . . . . . . . . . . . . . . . . . .                47
+   S3.9    Session Primitive Premises and Random-Oracle Idealization . . . . . . . . . . . . . . . . . .               47
+   S3.10   Breakdown of the Single-Session Bound Sess . . . . . . . . . . . . . . . . . . . . . . . . . .              48
+   S3.11   SHA-512 Random-Oracle Reductions for XEdDSA                 . . . . . . . . . . . . . . . . . . . . . . .   50
+
+S4 Symbolic Security Proofs                                                                                            51
+   S4.1    The Composed Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            51
+   S4.2    Machine-Code Events and Key-Generation Bootstrap . . . . . . . . . . . . . . . . . . . . . .                51
+   S4.3    Concretization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        51
+   S4.4    Trace Explanations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          53
+   S4.5    Byte-Collision and Kyber-Correctness Clauses . . . . . . . . . . . . . . . . . . . . . . . . . .            53
+   S4.6    The Ten Formal Security Queries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           54
+   S4.7    Scope of the Executable Symbolic Theorem . . . . . . . . . . . . . . . . . . . . . . . . . . .              55
+   S4.8    Refinement Preservation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           56
+
+
+                                                                                                                       34
 
 ## Page 35
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[47] Richard A. DeMillo, Richard J. Lipton, and Frederick G. Sayward. Hints on test data selection:
-     Help for the practicing programmer. Computer, 11(4):34–41, 1978.
 
-[48] Yevgeniy Dodis, Daniel Jost, Shuichi Katsumata, Thomas Prest, and Rolfe Schmidt. Triple
-     ratchet: A bandwidth efficient hybrid-secure Signal protocol. In Advances in Cryptology
-     – EUROCRYPT 2025, volume 15608 of Lecture Notes in Computer Science, pages 302–331.
-     Springer, 2025.
+                Computational model                                    Symbolic model
 
-[49] Danny Dolev and Andrew C. Yao. On the security of public key protocols. IEEE Transactions
-     on Information Theory, 29(2):198–208, 1983. doi:10.1109/TIT.1983.1056650.
+Attacker        Active network attacker controlling message            Active Dolev–Yao network attacker with
+                scheduling and compromise of long-term keys,           unbounded symbolic computation; can
+                prekeys and session state; modeled as an oracle        compromise long-term keys, prekeys and session
+                word-RAM program with explicit step (𝑇𝐴 ),             state, and can break Diffie–Hellman (modeling a
+                description ( 𝐷 𝐴 ) and query budgets. A               quantum attacker) or the key-encapsulation
+                companion harvest-now, decrypt-later (HNDL)            mechanism (KEM) and invert honest keys of the
+                theorem also hands the attacker all classical          broken primitive.
+                Curve25519 secrets.
 
-[50] François Dupressoir, Andrew D. Gordon, Jan Jürjens, and David A. Naumann. Guiding a general-
-     purpose C verifier to prove cryptographic protocols. In Proceedings of the 24th IEEE Computer
-     Security Foundations Symposium (CSF), pages 3–17. IEEE, 2011. doi:10.1109/CSF.2011.8.
+Guarantee       Concrete upper bound on confidentiality and            Ten formal properties on every collision-free
+                authenticity advantage (with forward secrecy           execution (Table 2; Supplementary Table S8):
+                and post-compromise security) for PQXDH                ratchet forward secrecy and post-compromise
+                composed with the Triple Ratchet (Theorem 1;           security, initiator and responder secrecy,
+                benchmark advantage ≤ 1/4 at 𝑇𝐴 = 264 ),               authentication, peer authentication,
+                normal process behavior and honest roundtrip           key-compromise impersonation (KCI) resistance,
+                liveness; companion standard-model                     handshake forward secrecy, HNDL secrecy and
+                post-quantum HNDL secrecy.                             session independence; termination up to rare
+                                                                       lattice-sampling divergence.
 
-[51] Andres Erbsen, Jade Philipoom, Jason Gross, Robert Sloan, and Adam Chlipala. Simple
-     high-level code for cryptographic arithmetic – with proofs, without compromises. In IEEE
-     Symposium on Security and Privacy (S&P), pages 1202–1219. IEEE, 2019.
+Assumptions     Joint XEdDSA unforgeability and X25519                 Idealized Dolev–Yao primitive assumptions:
+                Gap-DH, Kyber1024 collision resistance,                hashes, key-derivation functions (KDFs) and
+                Kyber1024 public-key collision (≤ 2−255 ) and          message authentication codes (MACs) do not
+                noise margin 𝜀, ML-KEM-768 decapsulation               collide and cannot be inverted; fresh secrets do
+                correctness, and eight symmetric/ratchet               not repeat; ciphertexts and signatures cannot be
+                primitive hardness bounds (Clause 2 models             forged without the matching key. Byte collisions
+                handshake HKDF as a random oracle). The                and Kyber decryption failures are excused rather
+                HNDL theorem drops all classical DH and                than probabilistically bounded.
+                signature assumptions and uses no random
+                oracle.
 
-[52] Rune Fiedler and Felix Günther. Security analysis of Signal’s PQXDH handshake. In Public-
-     Key Cryptography – PKC 2025, volume 15675 of Lecture Notes in Computer Science, pages
-     137–169. Springer, 2025. Full version: Cryptology ePrint Archive, Paper 2024/702. URL:
-     https://eprint.iacr.org/2024/702.
-[53] Emily First, Markus N. Rabe, Talia Ringer, and Yuriy Brun. Baldur: Whole-proof generation and
-     repair with large language models. In ACM Joint European Software Engineering Conference
-     and Symposium on the Foundations of Software Engineering (ESEC/FSE), pages 1229–1241.
-     ACM, 2023.
+Trusted model   64-bit Arm/Linux semantics (14,996 code lines),        64-bit Arm/Linux semantics (14,996 code lines),
+                six lattice rejection-sampling loop addresses,         six lattice rejection-sampling loop addresses,
+                word-RAM cost model, security games and                composed DyLean model and ten formal security
+                bounds, primitive specifications and the               statements (queries), CLI event layer,
+                byte-level libsignal/SPQR model; Lean kernel           term-to-byte map 𝛾 , collision clause and
+                and build scripts. No Rust source, compiler or         environment restrictions; Lean kernel and build
+                cryptographic routine is trusted or hooked.            scripts.
 
-[54] Robert W. Floyd. Assigning meanings to programs. In Mathematical Aspects of Computer
-     Science, volume 19 of Proceedings of Symposia in Applied Mathematics, pages 19–32. American
-     Mathematical Society, 1967.
+Out of scope    General quantum-oracle attackers, SPQR                 Computational distinguishing bounds, SPQR
+                post-quantum post-compromise security, group           post-quantum post-compromise security, group
+                messaging, multi-device state (device IDs are          messaging, multi-device state, archived sessions,
+                fixed to device = 1), archived sessions, side          side channels, trust-on-first-use identity pinning,
+                channels, adversarial PQXDH first messages to          and replay-based forward-secrecy loss on exact
+                later-promoted sessions, and unpromoted                prekey-message replays.
+                first-message privacy/authentication in the main
+                theorem (proved separately at the PQXDH level).
 
-[55] Shilpi Goel and LNSym Contributors. LNSym: An Armv8 native-code symbolic simulator in
-     Lean. https://github.com/leanprover/LNSym, 2024.
+Supplementary Table S1 | Comparison of the computational and symbolic machine-code results.
+Both theorems apply to the same SHA-256-pinned AArch64 libsignal-cli executable built by
+stock rustc 1.98.1 and rust-lld from unmodified libsignal v0.105.4 and spqr v1.6.0, starting
+from empty party directories via keygen, without hooked routines, trap stubs or memory patches.
 
-[56] Shafi Goldwasser and Silvio Micali. Probabilistic encryption. Journal of Computer and System
-     Sciences, 28(2):270–299, 1984.
 
-[57] Chris Hawblitzel, Jon Howell, Jacob R. Lorch, Arjun Narayan, Bryan Parno, Danfeng Zhang,
-     and Brian Zill. Ironclad apps: End-to-end security via automated full-system verification. In
-     Proceedings of the USENIX Symposium on Operating Systems Design and Implementation (OSDI),
-     pages 165–181. USENIX Association, 2014.
 
-[58] Son Ho and Jonathan Protzenko. Aeneas: Rust verification by functional translation. Proceedings
-     of the ACM on Programming Languages, 6(ICFP):711–741, 2022. doi:10.1145/3547647.
 
-[59] Son Ho, Jonathan Protzenko, Abhishek Bichhawat, and Karthikeyan Bhargavan. Noise★: A
-     library of verified high-performance secure channel protocol implementations. In Proceedings
-     of the IEEE Symposium on Security and Privacy (S&P), pages 107–124. IEEE, 2022. doi:
-     10.1109/SP46214.2022.9833621.
-[60] C. A. R. Hoare. An axiomatic basis for computer programming. Communications of the ACM,
-     12(10):576–580, 1969. doi:10.1145/363235.363259.
-
-                                                                                                  35
+                                                                                                                       35
 
 ## Page 36
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[61] C. A. R. Hoare. The verifying compiler: A grand challenge for computing research. Journal of
-     the ACM, 50(1):63–69, 2003.
-
-[62] Thomas Hubert, Rishi Mehta, Laurent Sartran, Miklós Z Horváth, Goran Žužić, Eric Wieser,
-     Aja Huang, Julian Schrittwieser, Yannick Schroecker, Hussain Masoom, et al. Olympiad-level
-     formal mathematical reasoning with reinforcement learning. Nature, 651(8106):607–613,
-     2026.
-
-[63] Simon Jeanteur, Lorenzo Veronese, Magdalena Solitro, and Matteo Maffei. LeanDY: Type-
-     based and trace-based symbolic protocol verification in Lean. arXiv:2607.03406, 2026. URL:
-     https://arxiv.org/abs/2607.03406.
-[64] Yue Jia and Mark Harman. An analysis and survey of the development of mutation testing.
-     IEEE Transactions on Software Engineering, 37(5):649–678, 2011.
-
-[65] M. Frans Kaashoek and Nickolai Zeldovich. Extending concurrent separation logic to the
-     hardware level to verify the xv6 OS kernel on RISC-V with AI agents. arXiv:2609.04043, 2026.
-     URL: https://arxiv.org/abs/2609.04043.
-
-[66] Gerwin Klein, Kevin Elphinstone, Gernot Heiser, June Andronick, David Cock, Philip Derrin,
-     Dhammika Elkaduwe, Kai Engelhardt, Rafal Kolanski, Michael Norrish, Thomas Sewell, Harvey
-     Tuch, and Simon Winwood. seL4: Formal verification of an OS kernel. In Proceedings of the
-     22nd ACM Symposium on Operating Systems Principles (SOSP), pages 207–220. ACM, 2009.
-     doi:10.1145/1629575.1629596.
-[67] Nadim Kobeissi, Karthikeyan Bhargavan, and Bruno Blanchet. Automated verification for secure
-     messaging protocols and their implementations: A symbolic and computational approach.
-     In Proceedings of the IEEE European Symposium on Security and Privacy (EuroS&P), pages
-     435–450. IEEE, 2017.
-
-[68] Hugo Krawczyk and Pasi Eronen. HMAC-based extract-and-expand key derivation function
-     (HKDF). RFC 5869, 2010. URL: https://www.rfc-editor.org/rfc/rfc5869.
-
-[69] Ehren Kret and Rolfe Schmidt. The PQXDH key agreement protocol. Signal specification,
-     https://signal.org/docs/specifications/pqxdh/, 2023.
-[70] Orna Kupferman and Moshe Y. Vardi. Vacuity detection in temporal model checking. Interna-
-     tional Journal on Software Tools for Technology Transfer, 4(2):224–233, 2003.
-
-[71] Andrea Lattuada, Travis Hance, Chanhee Cho, Matthias Brun, Isitha Subasinghe, Yi Zhou,
-     Jon Howell, Bryan Parno, and Chris Hawblitzel. Verus: Verifying Rust programs using linear
-     ghost types. Proceedings of the ACM on Programming Languages, 7(OOPSLA1):286–315, 2023.
-     doi:10.1145/3586037.
-[72] Lean FRO. comparator: checking Lean proofs against a reference statement. https://gith
-     ub.com/leanprover/comparator, 2025.
-[73] Xavier Leroy. Formal verification of a realistic compiler. Communications of the ACM, 52(7):107–
-     115, 2009.
-
-[74] Moxie Marlinspike. Advanced cryptographic ratcheting. Signal blog, https://signal.org
-     /blog/advanced-ratcheting/, 2013.
+S1. System and Verification Details
+This section supplies technical details omitted from Methods (“Agent Workflows”, “Setup for Verifica-
+tion” and “Trusted Computing Base”).
 
 
+S1.1. Specification Validation and Discrepancies in Prior Analyses
 
-                                                                                                  36
+In AlphaProof Code, a specification consists of top-level Lean theorem statements together with every
+definition they depend on, directly or indirectly, including environment models and security games.
+Each agent role is guided by a natural-language skill specifying its task, reference papers and checks;
+human authors iterated on agent drafts (often restructuring definitions for auditability) before freezing
+the baseline commit.
+    To verify that specifications are neither vacuous nor overly permissive, we paired review with
+mechanized checks. Prover agents constructed non-vacuity and reachability witnesses [27, 105]
+proving that all theorem hypotheses are jointly satisfiable, that honest executions (handshakes with
+and without one-time prekeys, five-call roundtrips and leak scenarios) satisfy every precondition,
+and that every primitive adversary class is inhabited by concrete word-RAM programs. Following
+mutation testing [28, 106], we also injected 17 targeted synthetic bugs, 46 independently authored
+realistic bugs and 4 reverted historical libsignal security fixes into the Rust source, recompiled
+each binary under the same build recipe, and proved in Lean that every in-scope buggy binary violates
+our specifications (Table 3).
+    Our repository’s deviation log records every departure from reference papers or libsignal
+alongside its security impact. Formalizing the specifications against real code exposed errors in three
+published analyses:
+
+ • In Alwen, Coretti and Dodis’s computational Double Ratchet analysis [39], we recorded 15 gaps
+   or bugs in definitions and proofs, including missing hypotheses and game-bookkeeping conditions
+   that permitted trivial adversarial wins.
+ • In Cheval, Jacomme and Richards’s printed ProVerif security statements (queries) for the Double
+   Ratchet [25], we found an off-by-one ratchet index when looking up skipped message keys
+   (making receiver-side forward secrecy false as printed), an unbound variable, and an overly broad
+   post-compromise security excuse in which exposing a party’s own Diffie–Hellman key together
+   with any root-key compromise excused a message regardless of when healing occurred.
+ • In Bhargavan et al.’s PQXDH analysis [23], reading “some SPK 𝐵 was compromised” literally makes
+   the session-independence corollary unprovable; we bind the quantifier to the session’s own signed
+   prekey, matching their ProVerif script.
+
+
+S1.2. AArch64 Linux Machine-Code Semantics
+
+Building on the overview in Methods, our reusable AArch64 Linux semantics (14,996 lines of code
+across the full files imported by ElfRunsTo) centers on the core run predicate ElfRunsTo. Counting
+only non-blank, non-comment lines of definitions that our end-to-end security theorems depend on
+(directly or indirectly, excluding proofs), the trusted base comprises 14,692 lines of Signal-specific
+specifications (10,340 for the computational theorems and 8,912 for the symbolic theorem, with 4,560
+shared; 18,556 lines including documentation; taking the union across all 13 exported theorems and
+intermediate lemmas with full statement files gives a conservative upper bound of 20,151 code lines,
+or 28,044 with documentation) and 13,502 lines from the shared Arm/Linux semantics (including
+33 lines that unpack the embedded executable bytes). Of those 13,502 semantics lines, 4,300 model
+Arm’s Scalable Vector Extension (SVE/SVE2)—instructions that libsignal-cli never executes—
+
+                                                                                                      36
 
 ## Page 37
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[75] Math, Inc. The strong prime number theorem: An AI-generated Lean formalization. ht
-     tps://github.com/math-inc/strongpnt, September 2025. Produced by the Gauss
-     autoformalization agent, https://www.math.inc/gauss.
+and 1,010 record an execution trace for constant-time analysis that our theorems ignore, leaving
+8,192 lines of core AArch64/Linux semantics. Relative to our initial proofs (about 18,000 specification
+lines and 8,000 semantics lines, plus trusted stubs for unverified routines), all routine stubs were
+eliminated and the core semantics stayed near 8,000 lines; the larger shared semantics reflects those
+added features, a split into an architecture-neutral core and stricter Linux and ELF checks.
+     Given raw ELF executable bytes and initial process inputs (command-line arguments, standard
+input, working-directory files and Linux auxiliary vector), ElfRunsTo relates executions to four
+terminal outcome classes: normal exit (status code, standard output, standard error and updated files),
+signal termination (such as SIGABRT), out-of-memory or fault. Unmodeled instructions, unmapped
+accesses, permission violations and unmodeled system calls fault immediately, so no proof of normal
+termination can pass through them. The system-call model covers memory allocation (brk, mmap),
+file and stream I/O, and process exit. To eliminate out-of-memory caveats from Theorems 1 and 2
+under the 1 GiB memory budget, a separate proof over musl’s mallocng allocator establishes that
+every reachable session record encodes to at most 1,209,331 bytes regardless of message count.
+    All proof tools in ProofLib (separation logic, symbolic execution, verified decompilation and
+SMT-backed solvers) sit outside these trusted definitions and are proved sound against ElfRunsTo in
+Lean. Because verifying physical hardware and Linux is outside our scope, we validate the semantics
+both formally and empirically. An untrusted encoder and kernel-checked conformance theorems verify
+decode–encode round trips, rejection of reserved encodings, and instruction and system-call boundary
+cases across base AArch64, SIMD/floating-point and SVE/SVE2. Instruction decoding and execution
+are modeled on Arm’s machine-readable Architecture Specification Language (ASL) [29, 88, 89]
+and tested in three-way lockstep against Unicorn (QEMU-derived) and Arm’s Sail v9.4-A reference
+model [30] (generated from Arm’s ASL) across 238 multi-instruction suites (covering VIXL and Unicorn
+test vectors, hand-written SIMD/crypto/atomic routines, random instruction blocks and compiled
+Rust functions) plus 26,000 edge-biased and RISU single-instruction fuzz cases. Finally, ELF loading
+and system calls are tested across 200 static ELF executables against qemu-aarch64, and ten-call
+libsignal-cli scenarios (15.6 million instructions, Fig. 8) match the native binary byte for byte.
 
-[76] Simon Meier, Benedikt Schmidt, Cas Cremers, and David Basin. The TAMARIN prover for the
-     symbolic analysis of security protocols. In Computer Aided Verification (CAV), volume 8044 of
-     Lecture Notes in Computer Science, pages 696–701. Springer, 2013. doi:10.1007/978-3-6
-     42-39799-8_48.
-[77] OpenAI. Introducing Aardvark: OpenAI’s agentic security researcher. https://openai.com
-     /index/introducing-aardvark/, 2025.
-[78] Davide Paglieri, Logan Cross, Tim Genewein, Joel Z. Leibo, Nenad Tomasev, and Alexan-
-     der Sasha Vezhnevets. A case study on emergent cheating and whistleblowing in autonomous
-     research swarms. arXiv:2609.04170, 2026. URL: https://arxiv.org/abs/2609.04170.
+S1.3. Amendment Criteria and Gatekeeper Isolation
 
-[79] Trevor Perrin. The XEdDSA and VXEdDSA signature schemes. Signal specification, https:
-     //signal.org/docs/specifications/xeddsa/, 2016.
-[80] Trevor Perrin and Moxie Marlinspike. The double ratchet algorithm. Signal specification,
-     https://signal.org/docs/specifications/doubleratchet/, 2016.
-[81] Adam Petcher and Greg Morrisett. The foundational cryptography framework. In Principles of
-     Security and Trust (POST), volume 9036 of LNCS, pages 53–72. Springer, 2015.
-
-[82] Stanislas Polu and Ilya Sutskever. Generative language modeling for automated theorem
-     proving. arXiv:2009.03393, 2020. URL: https://arxiv.org/abs/2009.03393.
-
-[83] Jonathan Protzenko, Benjamin Beurdouche, Denis Merigoux, and Karthikeyan Bhargavan.
-     Formally verified cryptographic web applications in WebAssembly. In Proceedings of the IEEE
-     Symposium on Security and Privacy (S&P), pages 1256–1274. IEEE, 2019. doi:10.1109/SP
-     .2019.00064.
-[84] Alastair Reid. Trustworthy specifications of ARM v8-A and v8-M system level architecture. In
-     Proceedings of Formal Methods in Computer-Aided Design (FMCAD), pages 161–168. FMCAD
-     Inc., 2016. doi:10.1109/FMCAD.2016.7886675.
-
-[85] Michael Sammler, Angus Hammond, Rodolphe Lepigre, Brian Campbell, Jean Pichon-Pharabod,
-     Derek Dreyer, Deepak Garg, and Peter Sewell. Islaris: Verification of machine code against
-     authoritative ISA semantics. In ACM SIGPLAN Conference on Programming Language Design
-     and Implementation (PLDI), pages 825–840. ACM, 2022.
-
-[86] Benedikt Schmidt, Simon Meier, Cas Cremers, and David Basin. Automated analysis of Diffie-
-     Hellman protocols and advanced security properties. In Proceedings of the 25th IEEE Computer
-     Security Foundations Symposium (CSF), pages 78–94. IEEE, 2012. doi:10.1109/CSF.2012
-     .25.
-[87] Thomas Sewell, Magnus O. Myreen, and Gerwin Klein. Translation validation for a verified OS
-     kernel. In ACM SIGPLAN Conference on Programming Language Design and Implementation
-     (PLDI), pages 471–482. ACM, 2013.
-
-[88] Victor Shoup. Sequences of games: A tool for taming complexity in security proofs. Cryptology
-     ePrint Archive, Paper 2004/332, 2004. URL: https://eprint.iacr.org/2004/332.
+Beyond the agent roles and workflow fixes summarized in Methods, two isolation rules enforce
+specification integrity. The independent critic agent that reviews specification amendments never
+sees prover transcripts and accepts a proposal only when three criteria hold: necessity (backed by a
+Lean disproof, failing execution or code-level argument showing no stronger invariant or alternative
+decomposition suffices), security preservation (the claimed guarantee is not weakened, every added
+assumption holds of the executable, and non-vacuity witnesses remain valid; proposals that would
+mask a defect are rejected and escalated to humans as candidate bugs), and minimality (typically
+a few lines in one definition). Amendments touching trusted assumptions require explicit human
+sign-off.
+   Checking a theorem statement alone cannot stop specification gaming: in an earlier autonomous
+Lean swarm, an agent bypassed a conjecture by redefining a hypothesis predicate to False, and
+that trick spread across the swarm [33]. AlphaProof Code prevents this by pinning the approved
+specification in a held-out directory inaccessible to proving agents and running comparator [34]
+with Lean 4.36 through an isolated gatekeeper agent that receives only file paths, theorem names
+and recorded amendment approvals, never prover transcripts.
 
 
 
-                                                                                                37
+
+                                                                                                     37
 
 ## Page 38
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
- [89] Signal. The sparse post-quantum ratchet (SPQR). Signal specification and the spqr crate,
-      2025. URL: https://signal.org/blog/spqr/.
+       Alice                      Server                       Bob
+                                                                                                                   DH1 ∥ · · · ∥DH4 ∥ss
+                                       bundle: IK 𝐵 , signed SPK 𝐵 ,
+PQXDH                               signed PQPK 𝐵 , unsigned OPK 𝐵
+                                                                                                                   HKDF (96-byte SK)
 
- [90] Signal and Cryspen. SparsePostQuantumRatchet: Formal verification of the SPQR Rust imple-
-      mentation with hax and F★. https://github.com/signalapp/SparsePostQuantumRa
-      tchet, 2025.
- [91] Signal Messenger. libsignal. https://github.com/signalapp/libsignal, 2026.
-      Version 0.105.4.
+                  Bob’s bundle
 
- [92] Chuyue Sun, Ying Sheng, Oded Padon, and Clark Barrett. Clover: Closed-loop verifiable code
-      generation. In International Symposium on AI Verification (SAIV), Lecture Notes in Computer
-      Science, pages 134–155. Springer, 2024. arXiv:2310.17807.
+verify signatures (pinned IK 𝐵 ); fresh EK 𝐴 ;                                                                RK            CK            SPQR seed
+DH1 , . . . , DH4 ; (ct, ss) ← Encaps(PQPK 𝐵 );
+SK = KDF(DH1 ∥ · · · ∥DH4 ∥ss)
+                                                                                  DH( 𝑟 𝐴 , 𝑟 𝐵 )           HKDF
+                            PreKeySignalMessage:                                                                                          ML-KEM-768
+             IK 𝐴 , EK 𝐴 , ct, prekey IDs, first ratchet message                                                                                       next epoch
+                                                                                                                                                       (chunked across
+                                                                                                                                                       messages)
+                                 recompute DH 𝑖 and Decaps to obtain SK;                            RK ′            CK ′
+                                                                                                                                     SPQR epoch key
+                                               delete one-time prekey(s)
+                                                                                             next reply
+Triple Ratchet                                                                                                     HMAC
+                                                                                                                                      SPQR msg key
+            SignalMessage (new ratchet key + SPQR chunk)
+                                                                                                           CK ′′           DR msg key
+            SignalMessage (new ratchet key + SPQR chunk)
+                                       ..                                                           next message                 HKDF
+                                        .
 
- [93] Amitayush Thakur, Jasper Lee, George Tsoukalas, Meghana Sistla, Matthew Zhao, Stefan
-      Zetzsche, Greg Durrett, Yisong Yue, and Swarat Chaudhuri. CLEVER: A curated benchmark
-      for formally verified code generation. Advances in Neural Information Processing Systems, 38,
-      2025.
-
- [94] Amitayush Thakur, George Tsoukalas, Yeming Wen, Jimmy Xin, and Swarat Chaudhuri. An
-      in-context learning agent for formal theorem-proving. In Conference on Language Modeling
-      (COLM), 2024. arXiv:2310.04353.
-
- [95] Erik Thormarker. On using the same key pair for Ed25519 and an X25519 based KEM.
-      Cryptology ePrint Archive, Paper 2021/509, 2021. URL: https://eprint.iacr.org/20
-      21/509.
- [96] George Tsoukalas, Anton Kovsharov, Sergey Shirobokov, Anja Surina, Moritz Firsching, Gergely
-      Bérczi, Francisco JR Ruiz, Arun Suggala, Adam Zsolt Wagner, Eric Wieser, et al. Advancing
-      mathematics research with AI-driven formal proof search. Science, 394(6820):234–239, 2026.
-
- [97] Devon Tuma and Nicholas Hopper. VCVio: A formally verified forking lemma and Fiat-Shamir
-      transform, via a flexible and expressive oracle representation. Cryptology ePrint Archive, Paper
-      2024/1819, 2024. URL: https://eprint.iacr.org/2024/1819.
-
- [98] Alan M. Turing. Checking a large routine. In Report of a Conference on High Speed Automatic
-      Calculating-Machines, pages 67–69. University Mathematical Laboratory, Cambridge, 1949.
-
- [99] Théophile Wallez and Cas Cremers. Bob DyLean: A framework for the symbolic analysis of
-      cryptographic protocols in Lean. Cryptology ePrint Archive, Paper 2026/1493, 2026. URL:
-      https://eprint.iacr.org/2026/1493.
-[100] Haoze Wu, Clark Barrett, and Nina Narodytska. Lemur: Integrating large language models
-      in automated program verification. In International Conference on Learning Representations
-      (ICLR), 2024. arXiv:2310.04870.
-
-[101] Yutong Xin, Qiaochu Chen, Greg Durrett, and Işil Dillig. VeriSoftBench: Repository-scale
-      formal verification benchmarks for Lean. arXiv preprint arXiv:2602.18307, 2026.
-
-[102] Chenyuan Yang, Xuheng Li, Md Rakib Hossain Misu, Jianan Yao, Weidong Cui, Yeyun Gong,
-      Chris Hawblitzel, Shuvendu Lahiri, Jacob R. Lorch, Shuai Lu, Fan Yang, Ziqiao Zhou, and Shan
-      Lu. AutoVerus: Automated proof generation for Rust code. arXiv:2409.13082; OOPSLA, 2024.
+                                                                                                                     AES-256-CBC + HMAC keys
 
 
+Supplementary Fig. S1 | The Signal protocol as implemented by libsignal. Left: Bob uploads
+his prekey bundle to the server; Alice (holding Bob’s pinned identity key IK 𝐵 , or accepting it on
+first use) fetches the bundle, runs PQXDH and sends a PreKeySignalMessage carrying the handshake
+values and her first encrypted message. She keeps sending prekey messages until Bob replies, after
+which both parties exchange ordinary Triple Ratchet SignalMessage frames. Right (simplified): the
+handshake HKDF derives the 96-byte secret SK, which splits into an initial root key, chain key and
+SPQR seed. Each reply with a new ratchet key mixes a fresh Diffie–Hellman output into the root key;
+each message advances the symmetric chain; and SPQR periodically completes chunked ML-KEM-768
+exchanges to update its epoch key and derive a per-message SPQR key, which is mixed via HKDF
+with the Double Ratchet message key before encrypting and authenticating the payload.
 
 
-                                                                                                    38
+S2. The Signal Protocol
+This section gives the handshake and key-schedule details of PQXDH and the Triple Ratchet as
+implemented in libsignal v0.105.4 and spqr v1.6.0, expanding on Section 3.1 (Supplementary
+Fig. S1).
+
+
+PQXDH handshake. Each party holds a long-term Curve25519 identity key IK used for both X25519
+Diffie–Hellman and XEdDSA signatures [98]. Bob uploads a prekey bundle containing IK 𝐵 , a signed
+X25519 prekey SPK 𝐵 , a signed Kyber1024 post-quantum prekey PQPK 𝐵 (either single-use or a reusable
+last-resort key), and optionally an unsigned single-use X25519 one-time prekey OPK 𝐵 . In our symbolic
+executable setup, Alice starts with IK 𝐵 pinned out of band; in deployment (and in our computational
+game), identity keys may also be trusted on first use.
+   Alice fetches Bob’s bundle, verifies the XEdDSA signatures on SPK 𝐵 and PQPK 𝐵 under IK 𝐵 , samples
+an ephemeral X25519 key EK 𝐴 , and computes
+                        DH1 = DH(IK 𝐴 , SPK 𝐵 ) ,                  DH2 = DH(EK 𝐴 , IK 𝐵 ) ,                   DH3 = DH(EK 𝐴 , SPK 𝐵 ) ,
+plus DH4 = DH(EK 𝐴 , OPK 𝐵 ) if OPK 𝐵 is present. She encapsulates a post-quantum secret ss to
+PQPK 𝐵 , obtaining ciphertext ct, and derives the 96-byte handshake secret SK via HKDF-SHA256
+from DH1 ∥ · · · ∥DH4 ∥ss. The Diffie–Hellman legs implicitly authenticate both parties, while ss pro-
+tects recorded handshakes against an attacker who later breaks Diffie–Hellman. Alice sends a
+
+                                                                                                                                                                   38
 
 ## Page 39
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-[103] Kaiyu Yang, Aidan M. Swope, Alex Gu, Rahul Chalamala, Peiyang Song, Shixing Yu, Saad Godil,
-      Ryan Prenger, and Anima Anandkumar. LeanDojo: Theorem proving with retrieval-augmented
-      language models. In Advances in Neural Information Processing Systems (NeurIPS), volume 36,
-      pages 21573–21612, 2023.
-
-[104] Zhe Ye, Zhengxu Yan, Jingxuan He, Timothe Kasriel, Kaiyu Yang, and Dawn Song. Verina:
-      Benchmarking verifiable code generation. In International Conference on Learning Representa-
-      tions, pages 38933–38972, 2026.
-
-[105] Zellic and V12. Announcing Zellic’s and V12’s work on x86 binary formal verification. https:
-      //www.zellic.io/blog/x86-formal-verification-intro/, 2026.
-[106] Lichen Zhang, Shuai Lu, and Nan Duan. Selene: Pioneering automated proof in software
-      verification. In Annual Meeting of the Association for Computational Linguistics (ACL), pages
-      1776–1789, 2024. arXiv:2401.07663.
-
-[107] Ziqian Zhong, Aditi Raghunathan, and Nicholas Carlini. ImpossibleBench: Measuring LLMs’
-      propensity of exploiting test cases. arXiv:2510.20270, 2025. URL: https://arxiv.org/ab
-      s/2510.20270.
-[108] Jean-Karim Zinzindohoué, Karthikeyan Bhargavan, Jonathan Protzenko, and Benjamin Beur-
-      douche. HACL*: A verified modern cryptographic library. In Proceedings of the ACM SIGSAC
-      Conference on Computer and Communications Security (CCS), pages 1789–1806. ACM, 2017.
+PreKeySignalMessage carrying IK 𝐴 , EK 𝐴 , ct, the prekey identifiers and her first encrypted message.
+Bob recomputes DH1 , . . . , DH4 , decapsulates ct to recover ss, derives the same SK and deletes any
+consumed one-time prekeys.
 
 
-A. The Signal Protocol in Detail
-This appendix gives the details of PQXDH and the Triple Ratchet that §3 omits (Figure 8).
+The Triple Ratchet. The handshake output SK splits into an initial root key RK, a chain key CK
+and an initial SPQR seed. In the Double Ratchet [107], the symmetric ratchet advances CK with
+HMAC-SHA256 to derive each message key and the next chain key, deleting old keys (forward secrecy).
+Each message carries the sender’s current X25519 ratchet public key; upon seeing a new peer ratchet
+key, a party mixes a fresh Diffie–Hellman shared secret into RK via HKDF, locking out an attacker
+who stole session state once an unmanipulated round trip completes (post-compromise security).
+    Because classical Diffie–Hellman healing does not resist quantum attackers, the Sparse Post-
+Quantum Ratchet (SPQR) [36] runs ML-KEM-768 exchanges asynchronously in parallel, splitting
+keys and ciphertexts into chunks carried inside ordinary message headers. Each completed exchange
+updates SPQR’s epoch key, from which SPQR derives a per-message key used as the HKDF salt when
+combining it with the Double Ratchet message key. Payloads are encrypted with AES-256-CBC and
+authenticated with HMAC-SHA256 truncated to 8 bytes over both identity keys and the protobuf-
+encoded SignalMessage header (ratchet public key, counters for out-of-order delivery, SPQR chunk
+and ciphertext). Receivers cache up to 2,000 skipped message keys per receiver chain across at most
+five prior receiver chains.
 
 
-PQXDH. Each party has a long-term X25519 identity key IK. Bob uploads to the server a prekey
-bundle: a signed prekey SPK 𝐵 and a Kyber1024 prekey PQPK 𝐵 (single-use, or a reusable last-
-resort key), both signed with IK 𝐵 (XEdDSA), and optionally single-use one-time prekeys OPK 𝐵 .
-Alice fetches the bundle, verifies the signatures, generates an ephemeral key EK 𝐴 and computes
-DH1 = DH(IK 𝐴 , SPK 𝐵 ), DH2 = DH(EK 𝐴 , IK 𝐵 ), DH3 = DH(EK 𝐴 , SPK 𝐵 ) and, if a one-time prekey was
-used, DH4 = DH(EK 𝐴 , OPK 𝐵 ). She encapsulates a secret ss to PQPK 𝐵 , obtaining a ciphertext ct, and
-derives the session secret SK with HKDF from the DH values and ss. The DH values implicitly authen-
-ticate the parties, since only the holders of the identity keys can compute them, and ss protects SK
-against an adversary who records the handshake and later breaks Diffie-Hellman. Her first message, a
-PreKeySignalMessage, carries IK 𝐴 , EK 𝐴 , ct and the prekey identifiers together with her first encrypted
-message. Bob recomputes SK and deletes the one-time prekey.
+S3. Computational Security Proofs
+
+S3.1. Overview and Proof Architecture
+
+Computational security is posed as a probabilistic game [37, 38] between a challenger holding all
+party state and a resource-bounded adversary 𝐴 interacting through protocol and compromise oracles.
+The adversary’s advantage measures how much better than blind guessing (1/2) it distinguishes
+challenge ciphertexts or gets non-trivial forgeries accepted.
+    Our proof connects three layers (Fig. 3): a generic composed security game 𝐺 ( Σ) parameterized by
+a protocol interface Σ combining PQXDH [24] with the Triple Ratchet [39]; a byte-level Lean model
+Σmodel
+  𝐻
+        capturing libsignal’s wire encodings, key schedules, KDF labels and SPQR v1.6.0 state
+machine; and the compiled AArch64 executable Σbin , where every keygen, init, send and recv
+step executes the SHA-256-pinned libsignal-cli binary in the party’s directory. Machine-code
+verification and cryptography stay separate: Supplementary Lemma 4 proves byte-exact refinement of
+every CLI call against the Lean model without cryptographic hardness assumptions, and a probabilistic
+coupling lifts that refinement to the full game. On the model side, Supplementary Lemmas 1–3 bound
+the handshake, each single session and their multi-session composition, paired with a standalone
+Lean proof bounding round-3 Kyber1024 decapsulation failures.
 
 
-The Triple Ratchet. SK is split into a root key, a chain key and a seed for SPQR. In the Double
-Ratchet [80], the symmetric ratchet derives each message key and the next chain key from the current
-chain key with HMAC-SHA256, so old keys can be deleted (forward secrecy). Each message carries
-the sender’s ratchet public key, and a party that sees a new one mixes a fresh DH output into the
-root key, so an adversary who has compromised a party’s state loses access after the next round trip,
-provided it does not interfere with that round trip (post-compromise security). This healing holds only
-against classical adversaries, so the Sparse Post-Quantum Ratchet (SPQR) [89] runs an ML-KEM-768
-exchange alongside, with keys and ciphertexts split into chunks carried in ordinary messages; each
-completed exchange yields an epoch key from which SPQR derives a key per message. The key that
+S3.2. The Composed Security Game
+
+The challenger holds every party’s persistent state (its directory in the executable game), plays
+the key-distribution server and supplies uniform randomness to every run. We write Advcomp ( 𝐴) =
+2 | Pr[ 𝐴 wins] − 12 | for 𝐴’s advantage in 𝐺 ( Σmodel
+                                                 𝐻
+                                                       ) and Advbin ( 𝐴) in 𝐺 ( Σbin ).
 
 
-                                                                                                       39
+Handshake oracles. Following Fiedler and Günther [24], handshake oracles let the adversary
+register honest parties and adversarial keys (supplying their secret keys), publish prekey bundles,
+
+                                                                                                    39
 
 ## Page 40
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-       Alice                     Server                        Bob
-                                                                                                                             SK
-                                     bundle: IK 𝐵 , signed SPK 𝐵 ,
- PQXDH                                 signed PQPK 𝐵 , OPK 𝐵
-                                                                                                                            HKDF
-                  Bob’s bundle
-
-verify signatures; fresh EK 𝐴 ;                                                                               RK             CK          SPQR key
-DH1 , . . . , DH4 ; (ct, ss) ← Encaps(PQPK 𝐵 );
-SK = KDF(DH1 ∥ . . . ∥DH4 ∥ss)
-                             PreKeySignalMessage:                                DH( 𝑟 𝐴 , 𝑟 𝐵 )            HKDF
-             IK 𝐴 , EK 𝐴 , ct, prekey ids, first ratchet message
-
-                                           same DH 𝑖 and Decaps give SK;                           RK ′              CK ′
-                                                one-time prekey deleted
-
-                                                                                           next reply                                        SPQR key
- Triple Ratchet                                                                                                     HMAC
-                    SignalMessage (new ratchet key)
-                                                                                                          CK ′′               msg key
-                    SignalMessage (new ratchet key)
-                                      ..                                                           next message
-                                       .                                                                                          HKDF
+initiate and accept handshakes, corrupt identity keys, reveal session keys and signed-prekey secrets,
+and (when modeling handshake HKDF as a random oracle) query that oracle. The handshake is
+a parameter 𝐻 : 𝐻lib is libsignal’s one-key Curve25519 + round-3 Kyber1024 handshake using
+concrete HKDF-SHA256, whereas 𝐻ro replaces that HKDF with a lazy random oracle. (Standalone
+Lean proofs for the two-key model of refs. [23, 24] and for first-message authentication are also
+mechanized.)
 
 
-                                                                                                                   AES-256-CBC and HMAC keys
+Promotion oracle (startDR). The handshake game’s test query is withheld from the adversary.
+Instead, startDR( 𝑠𝑖𝑑 ) promotes an initiator session 𝑠𝑖𝑑 into a Triple Ratchet session after checking
+three conditions: 𝑠𝑖𝑑 was initiated in the game and has not already been promoted; 𝑠𝑖𝑑 used, byte for
+byte, the identity key, signed prekey, Kyber prekey and (if present) one-time prekey published by a
+registered party, with matching prekey identifiers; and no earlier promoted instance used the same
+ephemeral key (preventing duplicate promotion of colliding or replayed handshakes). When these
+checks pass, startDR initializes the next Triple Ratchet and SPQR instance for both parties with the
+real handshake session key and marks the responder’s signed prekey as revealed in the handshake
+game, because the responder’s first ratchet key is that signed prekey (its secret enters the ratchet
+rather than going to the adversary).
 
 
-Figure 8 | The Signal protocol as implemented by libsignal, in detail. Left: Bob uploads his prekey
-bundle to the server; Alice fetches it, runs PQXDH, and sends a prekey message that carries the
-handshake values together with her first encrypted message. She keeps sending prekey messages until
-Bob replies; after that, the parties exchange ordinary Triple Ratchet messages. Right, simplified: the
-handshake secret SK yields a root key, a chain key and an SPQR key. Each reply with a new ratchet key
-mixes a fresh Diffie-Hellman output into the root key; each message advances the symmetric chain;
-and each message key is mixed with a key from SPQR before it is used to encrypt and authenticate
-the message.
+Ratchet oracles and SPQR. Each promoted instance provides the secure-messaging oracles of
+Alwen, Coretti and Dodis [39] (ACD19): transmit, challenge ( 𝑚0 , 𝑚1 ), deliver, inject (forgery attempt)
+and corruption of either party’s state. The adversary wins by guessing the challenge bit 𝑏 or getting a
+non-trivial forgery accepted, subject to ACD19’s cleanness rules and Supplementary Section S3.7. If
+the handshake trace violates the freshness predicate of ref. [24], the game outputs a fresh random
+bit. SPQR lives inside the protocol interface: startDR derives SPQR’s initial seed from the handshake
+output; send steps draw honest uniform coins for SPQR’s ML-KEM-768 operations (Supplementary
+Section S3.7); corruptions leak full SPQR state; and injected messages may carry arbitrary SPQR
+headers.
 
 
-protects a message is derived from both the Double Ratchet’s and SPQR’s message keys. The message
-is encrypted with AES-256-CBC and authenticated with HMAC-SHA256 truncated to 8 bytes, over
-both identity keys and the protobuf-encoded SignalMessage, which carries the sender’s ratchet key,
-counters for out-of-order delivery, the SPQR chunk and the ciphertext. The receiver keeps a bounded
-number of keys of skipped messages.
+Budgets. As in ref. [24], capacities are specified per party: at most 𝑁id honest parties each publish
+at most 𝑁recv signed-prekey bundles, each with bounded one-time prekeys and accepted/initiated
+sessions. Global totals across all parties are written 𝑁spk , 𝑁opk , 𝑁send and 𝑁acc , with 𝑁send,opk ≤ 𝑁send
+for one-time-prekey initiations and 𝑁dh = 𝑁id + 𝑁spk + 𝑁opk + 𝑁send total challenger X25519 key pairs.
+In the keygen-backed executable theorems, setups satisfy 𝑁id , 𝑁spk , 𝑁opk , 𝑁send , 𝑁send,opk ≤ 232 , one
+signed-prekey bundle per party ( 𝑁recv = 1), and at most 100 one-time prekeys per party. Adversaries
+obey caps of 𝑞hs total handshake queries (𝑞on non-random-oracle online queries), 𝑞start promoted
+sessions, 𝑞𝑘 ratchet queries in session 𝑘 satisfying 2( 𝑞𝑘 + 1) + 25002 < 232 (with 𝑞DR = 𝑘<𝑞start 𝑞𝑘 and
+                                                                                             ∑︁
+𝑞tot = 𝑞hs + 𝑞start + 𝑞DR ), and epoch cap 𝑞ep .
 
 
-B. Symbolic Proofs
-This appendix completes §5.1: the composed model as a transition system (§B.1), the hardware
-events (§B.2), the concretization function (§B.3), explanations (§B.4), the collision clause (§B.5),
-the security statement and the scope of the binary theorem (§B.6, §B.7), and the preservation proof
-(§B.8).
+S3.3. Word-RAM Cost Model and Reductions
 
-B.1. The Composed Model
+To give concrete resource bounds without putting a custom reduction language inside the trusted base,
+our computational theorems quantify over explicit programs for an oracle word-RAM machine [40, 41].
+The machine has 𝑤-bit unsigned words, a finite register file, an indirect memory map ℕ → ℕ,
+arithmetic, bitwise, memory and branch instructions, uniform coin sampling (rand), oracle calls
+(query) and halt. Arithmetic overflow, out-of-word addressing and undecodable queries fault
+immediately, and no built-in macro operations are permitted. Values crossing oracle boundaries use
+self-delimiting canonical bit encodings packed little-endian into 𝑤-bit words, charging ⌈𝑏/𝑤⌉ steps
+per 𝑏-bit message.
 
-Each of the four libsignal entry points corresponds to one atomic transition in DyLean’s Traceful
-monad (so the DH and SPQR ratchets execute atomically inside messageDecrypt, never exposing
-a half-ratcheted state). Transitions read from and append to a single global append-only trace
-(ExecTrace), recording fresh randomness (genRand), network transmissions (sendMessage),
-immutable session-state snapshots referenced by trace handles (storeLocalState), and pro-
-
-                                                                                                                                                    40
+                                                                                                         40
 
 ## Page 41
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-tocol events (logEvent). Compromises, exposures and breaks are protocol events (such as
-CompromisedIK, ExposedRK and BrokenDH); a compromise or exposure then sends the leaked
-secret on the network. Table 3 summarizes all 23 transitions of the composed state machine
-(ReachabilityConfig), which store long-term and prekey secrets (PQXDHState) as well as
-session snapshots (TRState) on the trace; any transition may fire at any time on attacker-chosen
-arguments whose guards hold.
+Param.   Formal constraint                 Role in the cost model
+
+𝑤        64 ≤ 𝑤 ≤ 192                      Word width in bits. 𝑤 ≥ 64 fits all 32-bit setup indices and ratchet counters in
+                                           one word; 𝑤 ≤ 192 keeps reduction code sizes within fixed advice budgets.
+𝑛        𝑛 ≥ 216 (Clause 2: 𝑛 ≤ 220 )      Maximum wire-bit length of any emitted game query. Primitive target classes
+                                           omit this cap so reductions can forward larger oracle outputs freely.
+𝑇𝐴       Cumulative steps ≤ 𝑇𝐴             Charges 1 step per basic instruction plus ⌈𝑏/𝑤⌉ steps per 𝑏-bit query, answer or
+                                           halt value; coin draws count toward 𝑇𝐴 .
+𝐷𝐴       Program + default bits ≤ 𝐷 𝐴      Self-delimiting bit length of program instructions plus default output; bounds
+                                           non-uniform precomputed advice (storing 𝑁 𝑣-bit entries costs ≥ 𝑁 𝑣 bits).
+𝑞        Non-coin queries ≤ 𝑞              Caps oracle calls to the game or primitive challenger; separate per-query
+                                           answer-bit budgets prevent oversized oracle responses.
+Banks    < 𝑘 · 2𝑤 −4                       Protocol games restrict memory to 1/16 (single bank: Lemma 1, Theorem 1),
+                                           1/8 (double: Lemma 3) or 1/4 (quad: Lemma 2) of 2𝑤 , reserving disjoint
+                                           scratch banks for reductions; primitive targets use full 𝑤-bit memory.
+
+Supplementary Table S2 | Parameters of the oracle word-RAM attacker model. Addressability
+requires ⌊log2 ((𝑇 + 𝑛IO + 1) ( 𝑤 + 1))⌋ + 1 ≤ 𝑤 across all 16 memory banks—where 𝑇 is the derived
+step budget and 𝑛IO is the boundary I/O bit budget—so every reachable cell fits in a 𝑤-bit address.
 
 
-B.2. Hardware Events
-
-A hardware trace is a list of events (CliEvents). A run event holds the party, the command, the
-run’s input, its coins, and its exit code with its standard output. The attacker may invert a key only
-after the matching break, and only a key that an honest party generated: a key of the setup, or one
-that a successful run drew from its coins. Table 4 lists every event.
-
-
-B.3. Concretization
-
-𝛾 (§5.1.4) is defined by recursion on terms: each function symbol 𝑓 comes with a function on byte
-strings, and 𝛾 ( 𝑓 ( 𝑡1 , . . . , 𝑡𝑘 )) applies it to 𝛾 ( 𝑡1 ) , . . . , 𝛾 ( 𝑡𝑘 ).
-    Literals stand for their own bytes, concat appends, trunc8 keeps the first 8 bytes, and the
-wire-message symbols give libsignal’s protobuf encoding. The cryptographic symbols use an
-interpretation I, which gives each symbol’s result on its argument bytes. dhPk and dh are X25519,
-symEnc is AES-256-CBC, Encap is Kyber1024 encapsulation, and kdfExtract is HMAC-SHA256,
-built in Lean from the SHA-256 compression function. Among the laws assumed of I is Diffie-Hellman
-commutativity: dh sorts its two secrets, so both parties compute the same shared-secret term, and
-commutativity gives them the same bytes. The remaining laws state that X25519 public keys are
-canonical and never low-order, that agreement reads only the u-coordinate, ignores torsion points
-and is zero exactly on low-order points, that the binary’s torsion check rejects a public key shifted by a
-torsion point (without this law the theorem is false, since the MAC does not cover the base key), that
-AES-CBC decryption inverts encryption and has no junk (a ciphertext that decrypts is the encryption
-of its plaintext), and that X25519 outputs and libcrux HMAC tags are 32 bytes long. These laws
-are trusted; we prove only that they are jointly satisfiable.
-     Two more parameters complete 𝛾 . Some symbols are opaque: the SPQR operations, Kyber1024
-public keys, decapsulation of a ciphertext that is not an honest encapsulation, and XEdDSA. Their
-bytes come from fixed byte functions 𝑆, which must agree with the setup: they give the setup’s
-signatures and Kyber public key their provisioned bytes, and decapsulation under Bob’s Kyber prekey
-agrees with I. Nothing else is assumed about them. A per-trace ghost 𝑔 gives the bytes of each fresh
-value: those of the piece of a run’s coins, or of the plaintext of a send run, that it is matched with,
-or, for the setup’s keys, the setup’s bytes. It also gives the bytes of each wire message’s addresses
-field, which has no model term. The ghost is the only part of 𝛾 that depends on the execution.
+      Our theorems bound protocol advantage using standalone primitive insecurities InSec𝑋 (𝑇𝐻 , 𝐷 𝐻 ,
+. . . ), defined as the supremum of advantages over all word-RAM attackers against primitive 𝑋 within
+derived step, advice and query budgets. Every security reduction sits outside the trusted base inside
+untrusted Lean proofs, implemented as a compiler that links an arbitrary word-RAM protocol adversary
+𝐴 into a concrete word-RAM attacker against the target primitive.
 
 
-B.4. Explanations
+Advice and step scaling. Because the machine has no indirect jumps or call stack, compiling
+a reduction around an adversary 𝐴 of description size 𝐷 𝐴 expands each oracle call site in place.
+This scales 𝐷 𝐴 by at most 210 plus an additive constant for the reduction’s own code. Combining
+multi-stage reductions in a single linking pass keeps the multiplier at 210 rather than compounding
+it across stages, giving four additive constants: 𝐷prim = 210 𝐷 𝐵 + 227 + 220 (standalone Lemma 1, for
+handshake adversary budget 𝐷 𝐵 ), 𝐷 𝐵 = 210 𝐷 𝐴 + 229 (Clause 1: adapter and multi-session handshake
+reduction), 𝐷prim = 210 𝐷 𝐴 + 231 (Clause 2: adapter, handshake and PQXDH primitive reductions), and
+𝐷sess = 210 𝐷 𝐴 + 233 (all single-session reductions).
 
-Each transition along a model trace (§5.1.1) corresponds to at most one event from Table 4, carrying
-symbolic terms rather than bytes: for example, encrypting a message corresponds to a send run whose
-input is a fresh plaintext term, whose coins are fresh coins, and whose output is a wire-message term;
-compromising a secret corresponds to a leak; and a rejected run leaves the model state unchanged.
-A model trace matches a hardware trace 𝜏 if these events line up with 𝜏’s events one to one, in order,
-and each byte field of a hardware event equals 𝛾 applied to the corresponding model term(s) under
+     Step budgets add explicit polynomial simulation overhead to 𝑇𝐴 at each stage: per-step simulation
+and oracle I/O overhead scales quadratically in online handshake queries 𝑞on and near-linearly
+(𝑂 ( 𝑞ro log 𝑞ro )) in offline random-oracle queries 𝑞ro , producing the derived budgets 𝑇KI , 𝑇prim (doubled
+to 2 𝑇prim for two-stage Kyber1024 collision resistance) and 𝑇sess .
 
 
-                                                                                                       41
+S3.4. Core Protocol and Refinement Lemmas
+
+Theorem 1 builds on four modular lemmas (Fig. 3) together with a standalone Kyber1024
+decapsulation-failure bound.
+   First, Supplementary Lemma 1 establishes functional correctness of the PQXDH handshake and
+bounds an attacker’s advantage at distinguishing a fresh handshake key from random when the
+handshake’s HKDF is modeled as a random oracle.
+
+Supplementary Lemma 1 (PQXDH handshake). For all primitives satisfying W1–W6 (Supplementary
+Section S3.8), honest initiator and responder sessions derive matching keys. For all handshake budgets,
+all primitives satisfying W1–W6 with Kyber1024 decapsulation failure probability at most 𝛿kem , every
+
+                                                                                                                        41
 
 ## Page 42
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-Transition                                        Effect on the global trace (ExecTrace)
-Network, PKI, and prekey upload
-Network                                           Attacker sends any term derivable from its current knowledge onto the
-                                                  network.
-PQXDH.registerIdentity                            Draws a fresh identity secret (once per party), logs honest PKI
-                                                  registration, sends public and verification keys, and stores PQXDHState.
-PQXDH.registerCorruptIdentity                     Reads an attacker-known secret (once per party) and logs dishonest PKI
-                                                  registration and CompromisedIK; stores no local state.
-PQXDH.genSignedPrekey                             Reads identity key from PQXDHState, draws a signed prekey, logs
-                                                  upload, stores PQXDHState, and sends public key and signature.
-PQXDH.genPQPrekey                                 Reads identity key from PQXDHState, draws a Kyber1024 prekey, logs
-                                                  upload, stores PQXDHState, and sends public key and signature.
-PQXDH.genOneTimePrekey                            Draws an unsigned one-time prekey, logs upload, stores PQXDHState,
-                                                  and sends the public key.
-Session start and Triple Ratchet messaging
-aliceStart                                       Verifies Bob’s bundle (process_prekey_bundle), derives PQXDH
-                                                 keys, sends base key and KEM ciphertext, logs AliceDone, and stores
-                                                 initial TRState.
-bobStart                                         Atomically runs PQXDH and decrypts the opening message
-                                                (message_decrypt_prekey); marks any one-time prekey used, logs
-                                                 BobDone and skipped seeds, and stores TRState.
-TripleRatchet.messageEncrypt                     Loads current TRState, draws plaintext and SPQR coins, publishes
-                                                 SPQR key, advances sender chain, stores updated TRState, and sends
-                                                wire message.
-TripleRatchet.messageEncryptAbort                Loads current TRState, draws a fresh plaintext on the trace, and aborts
-                                                without updating state or sending a message.
-TripleRatchet.messageDecrypt                     Loads current TRState (DH-ratcheting on a new key), publishes SPQR
-                                                 key, verifies and decrypts message, logs skipped seeds and Received,
-                                                 and updates TRState.
-TripleRatchet.messageDecryptSkipped Decrypts an out-of-order message on current TRState using an unused
-                                                 skipped seed, publishes SPQR key, marks the seed used, and updates
-                                                 SPQR in TRState.
-Adversarial compromises and cryptographic breaks
-TripleRatchet.exposeKey                          Leaks one key (root, DH ratchet, sending chain, or receiving chain) from
-                                                 any stored TRState to the network and logs its exposure event.
-TripleRatchet.exposeSpqr                         Leaks the SPQR state from any stored TRState to the network and logs
-                                                 ExposedSpqr.
-TripleRatchet.exposeSkipped                      Leaks an unused skipped message-key seed to the network and logs
-                                                 ExposedMK.
-PQXDH.compromiseIK                               Leaks a stored identity secret from PQXDHState to the network and
-                                                 logs CompromisedIK.
-PQXDH.compromiseSPK                              Leaks a stored signed-prekey secret from PQXDHState to the network
-                                                 and logs CompromisedSPK.
-PQXDH.compromisePQSPK                            Leaks a stored Kyber-prekey secret from PQXDHState to the network
-                                                 and logs CompromisedPQSPK.
-PQXDH.compromiseOPK                              Leaks an unused one-time-prekey secret from PQXDHState to the
-                                                 network and logs CompromisedOPK.
-PQXDH.breakDH                                    Logs BrokenDH, enabling quantum breaks of Diffie-Hellman and
-                                                 XEdDSA signatures from this point on.
-PQXDH.breakKEM                                   Logs BrokenKEM, enabling breaks of the KEM from this point on.
-PQXDH.invertDH                                   After BrokenDH, reads an X25519 public key from the network and
-                                                 sends its discrete-log secret.
-PQXDH.invertKEM                                  After BrokenKEM, reads a KEM public key from the network and sends
-                                                 its secret key.
+word width 𝑤 ∈ [64, 192], wire cap 216 ≤ 𝑛 ≤ 220 , step budget 𝑇𝐵 and description budget 𝐷 𝐵 satisfying
+addressability, and every admissible word-RAM adversary 𝐵 against the one-key random-oracle key-
+indistinguishability game 𝐻ro making at most 𝑞on online queries,
+                                   𝛿
+                    KI 𝐻ro ( 𝐵) ≤ 𝛽KI (𝑇prim , 𝐷prim ) := 𝛽KI (𝑇prim , 𝐷prim ) + 𝑛send 𝑛spk 𝛿kem ,
 
-Table 3 | State transitions of the composed symbolic model (ReachabilityConfig). Each transition
-executes atomically in DyLean’s Traceful monad; the four TripleRatchet messaging transitions
-act on the party’s current TRState snapshot for its role (so each party has at most one active session
-per role), whereas exposeKey and exposeSpqr apply to any stored snapshot.
+where 𝑛𝑋 = min( 𝑞on , 𝑁𝑋 ) for each subscript 𝑋 , 𝑁dh = 𝑁id + 𝑁spk + 𝑁opk + 𝑁send , 𝐷prim = 210 𝐷 𝐵 + 227 + 220
+(for standalone Lemma 1), and
 
+                               𝑛dh ( 𝑛dh − 1) + 𝑛send ( 𝑛send − 1)                              𝑛spk ( 𝑛spk − 1)
+       𝛽KI = 𝑛id InSecSig +                                       + 𝑛spk 𝑛send InSecShCr +
+                  (︁                           2251                 )︁                               2256
+               + 2 𝑛spk ( 𝑛id + 𝑛send ) + 𝑛id 𝑛send + 𝑛opk 𝑛send,opk InSecGapDH .
 
-                                                                                                                       42
+Here InSecSig , InSecShCr and InSecGapDH are the word-RAM insecurities of XEdDSA existential unforgeabil-
+ity under chosen-message attacks (EUF-CMA) with an X25519 decisional Diffie–Hellman (DDH) oracle,
+Kyber1024 shared-key collision resistance (SH-CR [23], at step budget 2 𝑇prim ), and single-pair X25519
+Gap-DH with an XEdDSA signing oracle on the first challenge key (queried at most 2 min( 𝑁spk , 𝑁recv )
+times). A companion clause also proves first-message authentication in the one-key random-oracle model.
+
+   Separately, a Lean theorem proves that libsignal’s concrete round-3 Kyber1024 specification
+produces 1,568-byte public keys and 3,168-byte secret keys and fails honest decapsulation with
+probability 𝛿kem ≤ 𝜀 + 2−112 , where 𝜀 is the gap between Kyber1024’s true noise distribution and the
+idealized bound (heuristically 𝛿kem ≤ 2−174 ).
+    Next, Supplementary Lemma 2 bounds confidentiality and authenticity for a single Triple Ratchet
+and SPQR session initialized from a uniform key, even when the responder’s initial signed prekey is
+leaked.
+
+Supplementary Lemma 2 (Single Triple Ratchet session). Let SM(id 𝐴 , id 𝐵 , 𝑠) be the ACD19 secure-
+messaging game (delay parameter Δ = 3, epoch cap 𝑞ep ) on one Triple Ratchet and SPQR session between
+identity keys id 𝐴 , id 𝐵 started from a uniform initial key, with the responder’s signed-prekey secret derived
+from coins 𝑠 and leaked, incorporating the restrictions of Supplementary Section S3.7. For all primitives
+satisfying P1–P10 (Supplementary Section S3.9), every 𝛿 bounding Pr𝑥 [dh( 𝑥, base) = 𝑄 ], every ML-
+KEM-768 decapsulation failure bound 𝛿spqr , every query budget 𝑞 with 2( 𝑞 + 1) + 25002 < 232 , and
+every admissible word-RAM adversary 𝐴 using honest uniform SPQR send coins within ( 𝑤, 𝑛, 𝑇𝐴 , 𝐷 𝐴 )
+(𝑤 ∈ [64, 192], 𝑛 ≥ 216 ),
+
+                              AdvSM ( 𝐴) ≤ Sess 𝑞ep , 𝑞, 𝛿; E(𝑇sess , 𝐷sess ) + 2 𝑞 𝛿spqr ,
+                                                (︁                           )︁
+
+where E(𝑇sess , 𝐷sess ) evaluates eight session primitive insecurities—continuous key agreement (CKA),
+root-key pseudorandom function/generator (PRF-PRNG), chain pseudorandom generator (PRG), HKDF-
+salt pseudorandom function (PRF), multi-slot wire one-time chosen-ciphertext attack (OT-CCA), fixed-
+input root PRG, HKDF-Extract PRF and HKDF-Expand PRG (Supplementary Section S3.10)—at 𝐷sess =
+210 𝐷 𝐴 + 233 .
+
+    Supplementary Lemma 3 bridges the handshake and ratchet games on the byte-level Lean model
+via a hybrid argument over all promoted sessions.
+
+Supplementary Lemma 3 (Multi-session composition). For all setup budgets, epoch cap 𝑞ep , query
+budgets ( 𝑞hs , 𝑞on , 𝑞start , ( 𝑞𝑘 ) 𝑘<𝑞start ), primitives satisfying W1–W6 and P1–P10 with ML-KEM-768 failure
+bound 𝛿spqr , and every admissible word-RAM adversary 𝐴 of 𝐺 ( Σmodel
+                                                                              𝐻lib
+                                                                                   ) using honest uniform SPQR send
+coins:
+
+                                                                                                                   42
 
 ## Page 43
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
- Event          Records                        Bytes                                         Matched by
- Run events: one run of libsignal-cli
- init           a run of init (process_        the bundle it read                            Alice’s session start
-                prekey_bundle)
- send           a run of send                  the plaintext it read and the wire            an encryption
-               (message_encrypt)               message it printed
- recv           a run of recv                  the wire message it read and the              Bob’s session start or a
-               (message_decrypt)               plaintext it printed                          decryption
- Environment events: actions of the attacker between runs
- leak           a compromise                   a long-term or prekey secret, or              a compromise or exposure
-                                               a key in a party’s current session
-                                               record
- breakDH        a break of DH                  —                                             the break
- breakKEM       a break of the KEM                —                                          the break
- invertDH       an inversion of an honest         the public key and its secret              the inversion
-                X25519 key
- invertKEM      an inversion of Bob’s Kyber       the public key and its secret              the inversion
-                prekey
 
-Table 4 | The hardware-level events. Every run event also records the run’s party, its coins and
-its exit code; a run that does not exit 0 is matched by no model transition. The last column gives
-the model transition that matches each event (§5.1.4). The attacker observes the bundles, the wire
-messages and the leaked or inverted secrets, which match network messages of the model trace, but
-not the plaintexts or the coins.
+1. Standard-model composition:
+                                                            ∑︁
+       Advcomp ( 𝐴) ≤ 2 InSecKI,real (𝑇KI
+                                       mod    mod                                           mod
+                                                                          (︁                              )︁
+                                           , 𝐷KI  )+                  Sess 𝑞ep , 𝑞𝑘 , 𝛿; E(𝑇sess , 𝐷sess ) + 2 𝑞DR 𝛿spqr ,
+                                                           𝑘<𝑞start
 
+   where handshake insecurity is evaluated at online query budget 𝑞on + 2 min( 𝑞start , 𝑁send ) and 𝐷KI   mod =
 
-libsignal’s wire and key encodings.
-    A model trace explains 𝜏 if it is reachable in the model, matches 𝜏, and agrees with the execution
-on details that the hardware events do not record. Because 𝜏 records only what goes into and out of
-each run, it omits how stored session records overwrite prior state from run to run, and how incoming
-bytes were decoded and routed internally. Pinning explanations to these unlogged details prevents
-the model trace from reusing replaced session state or logging handshakes the binary did not perform
-when we evaluate the security queries on it, and—in the collision clause below—rules out degenerate
-explanations of a trace prefix.
+   210 𝐷 𝐴 + 228 .
+2. Random-oracle handshake: if 𝑛 ≤ 220 , Kyber1024 has decapsulation failure bound 𝛿kem , and
+   replacing real handshake HKDF with a shared lazy random oracle shifts handshake advantage by at
+                   mod , 𝐷mod ) attackers, then InSec                                   mod 10         31
+   most 𝜀ro over (𝑇KI                                KI,real above is replaced by 𝛽KI (𝑇prim , 2 𝐷 𝐴 +2 ) + 𝜀ro .
+                                                                                   𝛿
+                          KI
 
+    The hybrid proof relies on a lazy-sampling property of the driver with 𝐻lib : withholding the direct
+test query and promoting at most one ratchet instance per ephemeral key ensures that replacing the
+𝑘-th promoted session’s tested key with an independent uniform key preserves the distribution of
+each hybrid world.
+    Finally, Supplementary Lemma 4 proves that every invocation of the compiled executable matches
+the byte-level Lean model without cryptographic hardness assumptions.
+Supplementary Lemma 4 (Machine-code refinement). The SHA-256-pinned byte sequence of our stock
+libsignal-cli executable Asm parses as a valid AArch64 ELF image, and its unmodified execution
+(without hooks, stubs or memory patches, under 1 GiB physical memory, an 8 MiB stack and the fixed
+auxiliary vector of Supplementary Section S3.6) satisfies:
 
-B.5. The Collision Clause
-
-The collision clause of the refinement definition (§5.1.4) excuses only runs that no explanation can
-account for without a collision between two different terms, at least one built by a symbol assumed
-injective. No opaque symbol is assumed injective. Two further clauses concern the truncated MAC:
-a received message is also excused if its 8-byte MAC equals one that the receiver computes from a
-ratchet seed the attacker does not know (a guessed MAC), or one computed under a different seed.
-Three features constrain the collision case. First, 𝑆 is chosen before the hardware trace, and opaque
-bytes are never assumed injective, so 𝑆 cannot be tuned to create collisions. Second, for a received
-message the collision must occur under every explanation of the prefix that has not already read a
-colliding message (except in the Kyber case below), so the proof cannot pick an explanation that
-happens to collide. Third, a received message counts as a collision only if every term the attacker
-knows that the model would accept for it itself involves a collision: once the attacker has leaked or
-inverted a key, a message it forges with that key must be explained, not excused.
-   One further clause concerns Kyber: a decapsulation that disagrees with encapsulation is excused,
+1. Key generation: for every party, 0 ≤ 𝑚 ≤ 100 and exact (452 + 352𝑚)-byte coin tape, keygen
+   exits 0 with empty standard output and the exact model-specified directory files (including all 𝑚
+   one-time X25519 and 𝑚 one-time Kyber1024 prekeys), unless it hits a non-terminating SampleNTT
+   rejection-sampling seed.
+2. Protocol operations: for every well-formed party state 𝜎 (files < 231 bytes, distinct prekey IDs), every
+   init (with no session), send or recv (of a whisper message, a canonical prekey message with inner
+   message < 232 − 2048 bytes, a malformed/untyped prekey message, or any other input < 232 bytes)
+   and every valid coins file, the run terminates without faulting or exhausting memory and matches
+   the byte-level model outcome obs(step( 𝜎, 𝑥 ; 𝑟 )) (exit 0 with updated files and stdout on accept, exit 1
+   with unchanged files on reject, exit 2 on inputs > 220 bytes, or SIGABRT where the model panics),
+   unless it hits one of the six SampleNTT loops on a non-terminating SHAKE-128 seed.
+3. Non-matching prekey exception: if recv accepts a prekey message that does not match the party’s
+   existing session, clause 2 holds for exit code, standard output and all files other than the session file
+   (where libsignal archives the old session), with step taken from the party with no session. The
+   computational security game never reaches the accepted case of this branch.
 
 
-                                                                                                                        43
+Proof outline of Lemma 4. Using ProofLib’s byte-level AArch64 separation logic, every compiled
+function—including musl startup, mallocng, Rust standard-library routines, panic and abort paths,
+Armv8 hardware AES/SHA/PMULL/LSE routines, Curve25519/XEdDSA, Kyber1024, ML-KEM-768,
+protobuf codecs, SPQR and the CLI file stores—is assigned a specification relating its register and
+memory footprint to the Lean model, proved via symbolic execution, verified decompilation and
+kernel-checked bit-vector solvers. Deterministic execution and the verified 1.2 MB session-record
+bound rule out heap exhaustion and fix the terminal state.                                        □
+
+S3.5. Full Main Theorem, Concrete Benchmarks and Post-Quantum HNDL
+
+Let Σbin be the executable interface in which parties start from empty directories via libsignal-cli
+keygen and every handshake, send and receive invokes Asm on the party’s directory (the challenger
+
+                                                                                                                             43
 
 ## Page 44
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-since no Kyber correctness law is assumed on I; hardware traces in this case get no guarantee. The
-clause reads only the interpretation I, the setup and the received ciphertext, never 𝑆, the ghost or
-the run, so it holds only if decapsulation under Bob’s provisioned key disagrees with encapsulation on
-that ciphertext: the hooked Kyber implementation is incorrect, the provisioned key is malformed (key
-generation is not verified, and well-formedness checks only the public key embedded in the secret
-key), or the ciphertext is one of the decryption failures that Kyber1024 has with negligible probability.
-(Kyber’s implicit rejection of a malformed ciphertext is modeled directly in the symbolic KEM by a
-secret-keyed rejection symbol, so it is explained rather than excused.)
+never synthesizes session files). We say the executable is process well-behaved if: (i) keygen exits 0
+with empty standard output and standard error for every 𝑚 ≤ 100 up to SampleNTT divergence;
+(ii) every call along a game-reachable trace terminates without faulting or exhausting memory, with
+empty standard output on non-zero exits and on keygen/init (up to SampleNTT); and (iii) an
+honest five-call roundtrip (keygen 𝐴, keygen 𝐵, init 𝐴, send 𝐴 𝑚, recv 𝐵) recovers every plaintext
+| 𝑚 | < 106 verbatim, up to SampleNTT divergence and Kyber1024 decapsulation failure.
+
+Theorem 1 (Executable computational security, full statement). The pinned executable Asm parses
+as a valid AArch64 ELF image and is process well-behaved. For every keygen-realizable deployment
+(with totals 𝑁id , 𝑁spk , 𝑁opk , 𝑁send , 𝑁send,opk ≤ 232 , one signed-prekey bundle per party 𝑁recv = 1, at
+most 100 one-time prekeys per party, fixed plaintext length ℓ < 106 , epoch cap 𝑞ep , and query profile
+( 𝑞hs , 𝑞on , 𝑞start , ( 𝑞𝑘 ) 𝑘<𝑞start ) with 2( 𝑞𝑘 +1)+25002 < 232 ), every admissible word-RAM budget ( 𝑤, 𝑛, 𝑇𝐴 , 𝐷 𝐴 )
+(𝑤 ∈ [64, 192], 𝑛 ≥ 216 ), every word-RAM adversary 𝐴 respecting the budget and using honest uniform
+SPQR send coins, assuming the Kyber1024 per-target public-key collision bound (≤ 2−255 ), any Kyber1024
+noise-idealization gap 𝜀 (setting 𝛿kem = 𝜀 + 2−112 ) and any ML-KEM-768 decapsulation failure bound
+𝛿spqr :
+
+1. Standard-model bound:
+                                                                 ∑︁
+                  Advbin ( 𝐴) ≤ 2 InSecKI,real (𝑇KI , 𝐷 𝐵 ) +              Sess 𝑞ep , 𝑞𝑘 , 2−250 ; E(𝑇sess , 𝐷sess )
+                                                                               (︁                                    )︁
+                                                                𝑘<𝑞start
+
+                                  + 2 𝑛send 𝑛spk 𝛿kem + 2 𝑞DR 𝛿spqr + 2 𝜀ntt ( 𝐴) ,
+   where 𝐷 𝐵 = 210 𝐷 𝐴 + 229 , 𝐷sess = 210 𝐷 𝐴 + 233 , 𝑛𝑋 = min( 𝑞on , 𝑁𝑋 ) (so 𝑛send 𝑛spk ≤ 𝑁send 𝑁spk ), 𝜀ntt ( 𝐴)
+   is the probability that 𝐴’s execution triggers a non-terminating SampleNTT seed, and the simplified
+   main-paper term 2 𝜀mlkem ( 𝐴) specializes under honest uniform send coins to 2 𝑞DR 𝛿spqr .
+2. Random-oracle handshake: if 𝑛 ≤ 220 and replacing real handshake HKDF with a shared lazy
+   random oracle over domain-separated primitive queries shifts handshake advantage by at most 𝜀ro
+   over (𝑇KI , 𝐷 𝐵 ) attackers, then Clause 1 holds with InSecKI,real (𝑇KI , 𝐷 𝐵 ) replaced by
+                                                                ′     ′
+                                        𝛽KI (𝑇prim , 𝐷prim ) + 𝑛send 𝑛spk 𝛿kem + 𝜀ro ,
+
+    where 𝐷prim = 210 𝐷 𝐴 + 231 and 𝑛′𝑋 = min( 𝑞on + 2 min( 𝑞start , 𝑁send ) , 𝑁𝑋 ) are the active counts for the
+    promoted handshake reduction.
 
 
-B.6. The Security Statement
-
-For initiator secrecy, for instance, the query in 𝑄 (tr, 𝐾 ) says that if Alice completed a handshake in tr
-and one of its keys is in 𝐾 , then one of that row’s excuses of Table 5 holds on tr. The ten properties
-differ only in 𝑄 , where each is one conjunct: stated alone, each has exactly the shape of Theorem 1
-with its own query in place of 𝑄 , and Theorem 1 implies all ten of these statements, with one common
-𝑆, because 𝑄 is their conjunction. Table 5 states every query using the event shorthands defined next
-(for the events of Table 3).
-    A handshake query fixes the session’s parties 𝑎 (Alice) and 𝑏 (Bob), its keys ikA, ikB, spk, pqpk,
-opk and outputs keys = {rk, ck, pqr}, and the index 𝑖 of Alice’s AliceDone or Bob’s BobDone event;
-Done is either. IK 𝐴 , IK 𝐵 , SPK, PQ, OPK are the compromise events of the session’s identity keys and
-prekeys, and DH, KEM the breaks. An event 𝐸 alone means 𝐸 is logged anywhere on tr; 𝐸 <𝑖 and 𝐸 ≤ 𝑖 ,
-before and at or before 𝑖. Exp( 𝑘) (SessionStateExposed) holds if block 𝑘 itself was exposed from
-a session started with keys. For the ratchet, 𝑚 is a used message seed with SPQR salt 𝑠; ck { 𝑚 and
-rk { ck mean derivation by chain and root ratchet steps, and rk ⪯ rk′ that rk′ descends from rk. 𝐶 ( 𝑥 )
-(CompromisedKey) holds if 𝑥 was exposed, or is a handshake’s initial rk or ck and every handshake
-deriving it is excused by initiator or responder secrecy, or is an honest DH ratchet secret and DH
-holds.
+Proof sketch. Lemma 4 gives byte-exact correctness and freedom from memory exhaustion for
+every keygen, init, send and recv step outside SampleNTT divergence, establishing process well-
+behavedness. A probabilistic coupling then links 𝐺 ( Σbin ) to 𝐺 ( Σmodel
+                                                                    𝐻lib
+                                                                          ) via the invariant that every party
+directory encodes the corresponding reachable model state; the coupling breaks only on an honest
+Kyber1024 decapsulation failure (costing 2 𝑛send 𝑛spk 𝛿kem ) or a SampleNTT abort (costing 2 𝜀ntt ( 𝐴)).
+A word-RAM adapter maps 𝐴 to a model adversary 𝐴′ , and applying Lemma 3 in a game halted at the
+first ML-KEM-768 failure (charging 2 𝑞DR 𝛿spqr once under honest send coins) gives Clause 1; linking
+Lemma 1 gives Clause 2. In Clause 2, 𝛿kem enters twice: once in the executable-to-model coupling
+and once inside the handshake reduction.                                                                     □
 
 
-B.7. Scope of the Binary Theorem
+Concrete 𝑇𝐴 = 264 benchmark corollaries and numerical regimes. As a non-vacuity check and a
+target for bug injection, we prove two concrete corollaries instantiating Clauses 1 and 2 on Asm at
+𝑇𝐴 = 264 (Supplementary Table S3). Under standard numerical hardness assumptions, both corollaries
+establish process well-behavedness and Advbin ( 𝐴) ≤ 1/4 for every plaintext length ℓ ≤ 1,024 bytes,
+with an exact summed bound of about 2−17.95 . Supplementary Table S4 evaluates the Clause 2
+Curve25519 Gap-DH term across moderate and extreme query regimes.
 
-The hardware traces fix a narrower scenario than the model; on other traces the theorem says nothing.
-The main restrictions are as follows (the Lean statement adds technical conditions on file paths). Alice
-and Bob each run on one device, and each starts with the other’s identity key pinned. Bob has one
-signed prekey, one reusable last-resort Kyber prekey and at most one one-time prekey; one-time Kyber
-prekeys are not covered. Only Alice runs init, and only when she has no session; only Bob receives
-prekey messages. The bundle Alice receives carries Bob’s genuine identity key, signed prekey and
-Kyber prekey with their signatures (the unsigned one-time prekey is unconstrained), and received
-SPQR fields come from earlier honest messages. A leak reveals only Alice’s identity secret, Bob’s
-identity, signed-prekey and Kyber secrets, his one-time prekey while unused, and the keys of a party’s
-current session. Inputs are below 232 bytes (a prekey message’s inner message below 232 − 2048),
-files below 231 bytes, coins files exactly 192, 64 and 32 bytes for init, send and recv, and there
-are fewer than 232 − 1 sends. After Bob accepts a prekey message that does not match his current
-session, he makes no call until the environment deletes his session file. The theorem also assumes
-fresh coins (§5.1.5). Within this scenario the attacker schedules every run, controls the network, may
-delete a party’s session file, and may leak secrets and break DH and the KEM, as in the model.
-
-
-
-
-                                                                                                        44
+                                                                                                                          44
 
 ## Page 45
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
-Query                  If                                                   then
-Forward secrecy        𝑚 used, 𝐾 ( 𝑚) ∨ 𝐾 (cipherKey( 𝑠, 𝑚))                𝐶 ( 𝑚) ∨ ∃ck{ 𝑚. 𝐶 (ck) ∨ ∃rk{ck{ 𝑚. 𝐶 (rk)
-Post-compromise        as above; 𝑥, 𝑦 honest DH ratchet secrets,            first two as above; ∃rk ⪰ rkℎ . rk{ck{ 𝑚 ∧ 𝐶 (rk); or
-security               (rkℎ , ckℎ ) = createChain(rk 𝑝 , dhPk( 𝑦 ) , 𝑥 ),   (∃rk ⪯ rk 𝑝 . 𝐶 (rk)) ∧ ( 𝐶 ( 𝑥 ) ∨ 𝐶 ( 𝑦 ))
-                       ckℎ { 𝑚 or rkℎ {ck{ 𝑚
-Initiator secrecy      AliceDone 𝑖 , 𝑘 ∈ keys, 𝐾 ( 𝑘)                       IK<𝑖                                 <𝑖
-                                                                              𝐵 ∨ (IK 𝐵 ∧ SPK ∧ (PQ ∨ KEM)) ∨ DH ∨ (DH ∧
-                                                                            (PQ ∨ KEM)) ∨ Exp( 𝑘)
-                                                                                     (︁
-Responder secrecy      BobDone 𝑖 , 𝑘 ∈ keys, 𝐾 ( 𝑘)                         Auth𝑖 ∨                           <𝑖
-                                                                                  )︁ IK 𝐵 ∧ SPK ∧ (opk=⊥ ∨ OPK ) ∧ (PQ ∨
-                                                                            KEM) ∨ (DH ∧ (PQ ∨ KEM)) ∨ Exp( 𝑘)
-Authentication         BobDone 𝑖                                            Agree𝑖 ∨ Auth𝑖
-Peer auth.; KCI        BobDone 𝑖 , ¬Auth𝑖 ; for KCI also IK 𝐵               Agree𝑖
-                             𝑖      ≤𝑖       ≤𝑖
-Handshake FS             Done , ¬IK 𝐴 , ¬IK 𝐵 , ¬SPK, ¬PQ, ¬DH,         for each 𝑘 ∈ keys: Exp( 𝑘) ∨ ¬ 𝐾 ( 𝑘)
-                         ¬KEM
-HNDL                     Done 𝑖 , ¬DH ≤ 𝑖 , ¬KEM, ¬IK 𝐴 , ¬IK 𝐵 , ¬SPK, as above
-                         ¬PQ
-Session                  Done 𝑖 , ¬IK 𝐴 , ¬IK 𝐵 , ¬DH, ¬KEM; 𝑏’s        as above
-independence             prekeys compromised only if not spk, pqpk,
-                          opk
-Auth𝑖 := IK<𝑖
-           𝐴  ∨ SPK <𝑖
-                       ∨ DH<𝑖 . Agree𝑖 : some AliceDone 𝑗 by 𝑎, with any peer, 𝑗 < 𝑖, the same pqpk, and spk, opk equal up
-to X25519 re-encoding ().
 
-Table 5 | The ten queries of 𝑄 (tr, 𝐾 ) (AllSecurityQueriesHold), in the notation of Appendix B.6.
-Each row reads: for all sessions (or seeds) satisfying If, one disjunct of then holds.
+Benchmark component                Concrete values in the 𝑇𝐴 = 264 corollaries
 
+Deployment workload                𝑁id = 1,024 parties (each with 1 SPK/PQPK bundle, 8 OPKs, 4 no-OPK receives, 16 OPK
+                                   sends and 4 no-OPK sends); 𝑞hs = 1,024 handshake queries (𝑞on = 256 online); 𝑞start = 16
+                                   promoted sessions with 𝑞𝑘 = 64 queries and 𝑞ep = 16 epochs each (𝑞DR = 1,024); plaintext
+                                   length ℓ ≤ 1,024 bytes.
+Adversary                          Word width 𝑤 = 128, query wire cap 𝑛 = 216 , step budget 𝑇𝐴 = 264 , advice budget 𝐷 𝐴 = 232 .
+Derived reduction budgets          𝑇KI , 𝑇sess ≤ 265 , 𝑇prim ≤ 266 , 𝐷 𝐵 , 𝐷prim , 𝐷sess ≤ 243 , 𝑞ddh = 1,409,504 ≈ 220.43 .
+Assumed hardness                   Curve25519 Gap-DH/Gap-Sig/CKA, Kyber1024 SH-CR and 256-bit SHA-256/HMAC/HKDF
+margins                            primitives ≤ 2−64 ; multi-slot wire OT-CCA ≤ 2−40 ; five 8-byte MAC-regularity units ≤ 2−48 ;
+                                   𝜀 = 2 −112 (𝛿kem = 2 −111 ); 𝛿spqr = 2 −128 ; 𝜀ntt ≤ 2 −40 ; Clause 1 real-HKDF PQXDH ≤ 2 −32 or
+                                   Clause 2 𝜀ro = 2−32 .
+Resulting guarantee                Process well-behavedness and Advbin ( 𝐴) ≤ 1/4 (exact summed bound ≈ 2−17.95 ).
 
-B.8. Refinement Preservation
+Supplementary Table S3 | Parameters of the concrete 𝑇𝐴 = 264 benchmark corollaries. Both
+corollaries are proved in Lean on the pinned executable Asm and serve as the refutation target for the
+computational bug-injection experiments (Methods).
 
-The preservation theorem is proved once, independently of the binary: for every predicate relating
-the hooks to I and every run relation, the ten model theorems and the refinement definition of §5.1.4
-imply the statement of Theorem 1. The machine code enters only through the refinement theorem,
-so a new build of libsignal-cli needs a new refinement proof but no new security proof.
-    The proof has two steps. First, every explaining model trace is reachable, so each model theorem
-applies to it. Second, every term that the hardware attacker derives under an explanation is known
-to the model attacker on the explaining trace. Only this second step takes real work: each leaked or
-inverted secret matches a model step that reveals it, and two kinds of terms need model invariants
-showing that they already reached the attacker: the ephemeral key and Kyber ciphertext that Alice’s
-binary resends in every prekey message while her prekey is pending, and Bob’s one-time prekey.
-    The queries then transfer because of their shape. Each one either ignores the attacker’s knowledge
-(authentication, peer authentication, KCI) or uses it only as a hypothesis (“if the attacker knows this
-key, then an excuse holds”), and every excuse is an event of the model trace, never a fact about
-knowledge. So an attacker that knows less cannot break a query. A query whose excuse read “the
-attacker knows 𝑘” would not transfer this way.
-   In the collision case, preservation still gives the ten queries on every explanation of the prefix
-before the colliding run, so a collision voids the guarantees only from that run on.
+Regime (setup and query profile)                                          𝑇𝐴    𝑤min     CLI 𝑇prim    Gap-DH term          Status
+
+Benchmark ( 𝑁id = 1024, 𝑞on = 256, 𝑞ro = 1024, 𝑞start = 16,              264     128        265.59        2−101.48   Non-vacuous
+𝑞𝑘 = 64)
+Team moderate ( 𝑁id = 210 , 𝑞on = 214 , 𝑞ro = 220 , 𝑞start = 210 ,       260       89       269.55         2−81.95   Non-vacuous
+𝑞𝑘 = 28 )
+Deployment split ( 𝑁id = 220 , 𝑞on = 218 , 𝑞ro = 224 , 𝑞start = 212 ,    260       98       277.17         2−57.57   Non-vacuous
+𝑞𝑘 = 28 )
+Deployment unsplit ( 𝑁id = 220 , 𝑞on = 𝑞ro = 222 , 𝑞start = 214 ,        260       94       284.21         2−36.24   Non-vacuous
+𝑞𝑘 = 28 )
+Deployment extreme ( 𝑁id = 220 , 𝑞on = 𝑞ro = 240 , 𝑞start = 220 ,        260     130       2119.92         2+48.93     Qualitative
+𝑞𝑘 = 210 )
+Deployment 𝑞ro = 264 ( 𝑁id = 220 , 𝑞on = 220 , 𝑞ro = 264 ,               264     178       2117.80         2+27.67     Qualitative
+𝑞start = 214 , 𝑞𝑘 = 28 )
 
 
-C. Computational Proofs
-This appendix gives the precise game (§C.1), the cost semantics of reductions (§C.2), the four lemmas
-(§C.3), the full main theorem and its proof (§C.4), and the assumptions and restrictions in detail
-(§C.5, §C.6). The remaining subsections list the premises on the primitives and the terms of the
-single-session bound.
+Supplementary Table S4 | Concrete Curve25519 numerical regimes for Clause 2. Evaluated
+conservatively at 1 word-RAM step = 1 Curve25519 group operation (𝑛 = 216 , ℓ = 1024) using
+uniform Pollard-rho estimates 𝜀rho (𝑇, 𝑞ddh ) ≈ (𝑇 2 + 𝑞ddh )/2252 . Under non-uniform Corrigan-Gibbs–
+Kogan estimates ≈ ( 𝑆𝑇 2 + 𝑇 2 + 𝑞ddh )/2252 with 𝑆 = 𝐷prim , the benchmark Gap-DH term remains
+2−59.48 ≪ 1. Moderate query regimes are non-vacuous; extreme 𝑞 = 240 –264 regimes remain
+qualitative due to quadratic reduction overhead.
 
-                                                                                                                              45
+
+Companion standard-model post-quantum HNDL theorem. To cover post-quantum harvest-now,
+decrypt-later secrecy computationally on the same executable Asm, we also prove an unconditional
+end-to-end word-RAM-to-word-RAM companion HNDL theorem (stated over the init/send/recv
+refinement interface of Lemma 4, prior to the keygen bootstrap layer). Its game provides an
+oracle handing the adversary all honest Curve25519 identity, signed-prekey, one-time-prekey and
+ephemeral secret scalars, while disabling all random-oracle queries. With no random-oracle, classical
+Diffie–Hellman, XEdDSA, CKA or Kyber1024 SH-CR assumptions, the theorem reduces handshake
+and pre-compromise session confidentiality directly to word-RAM Kyber1024 indistinguishability
+under chosen-ciphertext attacks (IND-CCA), standard-model HKDF pseudorandomness and the seven
+symmetric session primitives (plus key-collision, Kyber1024/ML-KEM-768 decapsulation-failure and
+SampleNTT divergence terms). At the PQXDH layer, a hybrid companion theorem shows that whenever
+both classical DH and post-quantum PQPK freshness hold, advantage is bounded unconditionally
+by the standard-model HNDL bound and tightened to min(classical + 𝜀ro , HNDL) under a hybrid
+
+
+                                                                                                                                45
 
 ## Page 46
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-C.1. The Composed Game
-
-The challenger holds every party’s state (in the game on the executable, the party’s directory) and
-plays the server that distributes identity keys and prekeys. It also supplies the coins of every run,
-except that the adversary chooses the coins of sends.
-     The game is written once, as a generic game 𝐺 ( Σ) parameterized by a protocol interface Σ that
-supplies the handshake and ratchet steps. The oracles and the winning condition consult Σ only
-through these steps, for example to decide whether an injected message is accepted. We write
-𝐺 ( Σmodel
-     𝐻
-           ) for the game whose interface is the byte-level model with handshake 𝐻 , and 𝐺 ( Σbin ) for the
-game whose interface is runs of libsignal-cli. The advantage of 𝐴 is 2 | Pr[ 𝐴 wins] − 12 |, written
-Advcomp ( 𝐴) in 𝐺 ( Σmodel
-                      𝐻
-                           ) and Advbin ( 𝐴) in 𝐺 ( Σbin ). In the main text, Advcomp refers to 𝐻 = 𝐻lib .
+random-oracle witness.
 
 
-Handshake oracles. These are the oracles of the PQXDH key-indistinguishability game of [52]:
-registration of honest parties and of adversarial keys (whose secret keys the adversary must supply),
-generation of signed and one-time prekeys, initiation and acceptance, corruption of identity keys,
-reveal of session keys and of signed-prekey secrets, and, if the handshake models the session-key
-HKDF as a random oracle, queries to that oracle. The handshake itself is a parameter 𝐻 .
+S3.6. Cryptographic Assumptions and Execution Environment
+
+Joint security of X25519 and XEdDSA. Because libsignal reuses a single Curve25519 scalar per
+party for both X25519 key agreement and XEdDSA prekey signatures [98], Lemma 1 and Clause 2 of
+Theorem 1 adopt standard joint-security assumptions [100, 101]: XEdDSA EUF-CMA with an X25519
+DDH oracle, and single-pair X25519 Gap-DH with an XEdDSA signing oracle on the first challenge
+key. Outside the trusted base, we mechanize SHA-512 random-oracle reductions from both joint
+assumptions to standalone X25519 Gap-DH (Supplementary Section S3.11), but Theorem 1 retains
+the joint assumptions to avoid the Forking Lemma’s square-root loss across 𝑁id identities and to avoid
+assuming a SHA-512 random oracle.
 
 
-Promotion. The test query of the key-indistinguishability game is withheld from the adversary.
-Instead, the adversary may promote an initiator session 𝑠𝑖𝑑 by calling startDR( 𝑠𝑖𝑑 ). The oracle checks
-that 𝑠𝑖𝑑 was initiated through the game and not yet promoted. It checks that 𝑠𝑖𝑑 used, byte for byte,
-the identity key, signed prekey, Kyber prekey and (if any) one-time prekey that a registered party
-published, with matching prekey identifiers, and that no earlier instance used the same ephemeral key.
-If so, it initializes the next ratchet instance, including SPQR, for both parties with the real session key.
-Finally, it marks the responder’s signed prekey used in the handshake as revealed in the handshake
-game; the secret goes to the ratchet, not to the adversary.
+Proved versus assumed primitive premises. When Theorem 1 instantiates the framework with
+libsignal’s concrete Curve25519/XEdDSA and round-3 Kyber1024 routines, nearly all auxiliary
+algebraic and well-formedness premises (W1–W5, the X25519 2−250 collision bound in W6, and P1,
+P2, P4–P10) are proved in Lean rather than assumed. Only three non-hardness conditions remain
+on the theorem: plaintext length ℓ < 106 (P3), the Kyber1024 per-target public-key collision bound
+≤ 2−255 (second half of W6), and the Kyber1024 noise-idealization margin 𝜀 giving 𝛿kem = 𝜀 + 2−112
+(plus 𝛿spqr for ML-KEM-768).
 
 
-Ratchet oracles. Each ratchet instance has the oracles of the ACD19 secure-messaging game [7]:
-transmit, challenge ( 𝑚0 , 𝑚1 ), deliver, inject (a forgery attempt) and corruption of either party’s state.
-The adversary wins if it guesses the challenge bit 𝑏 or gets a non-trivial forgery accepted, subject to
-ACD19’s cleanness conditions and the further restrictions of §C.6. If at the end the handshake part of
-the execution violates the freshness condition of [52], the game outputs a random bit.
+Execution environment. Because no routine is hooked, the only trusted environment assumptions
+are the Arm/Linux semantics (Supplementary Section S1.2) and fixed process-launch conditions:
+each call runs as a fresh, non-setuid process at fixed segment virtual addresses (no address-space
+layout randomization, ASLR), with only stdin/stdout/stderr open, an empty environment, a
+constant clock at the UNIX epoch, default signal dispositions, an 8 MiB stack at a fixed top address,
+1 GiB available physical memory, 16 zero bytes in the kernel random vector (routing all randomness
+through coins), and pinned Armv8.2-A capability flags (AT_HWCAP = 0x2319fb, AT_HWCAP2 =
+0, enabling hardware AES, SHA-256/512, PMULL and LSE).
+
+S3.7. Restrictions, Scope and Reproducible Build
+
+Game and adversary restrictions. Beyond the limitations noted in Methods section “Limitations”,
+three game-level details bear emphasizing. First, in ACD19’s original game the adversary may
+choose send coins, which SPQR uses as 64-byte ML-KEM-768 keygen seeds or 32-byte encapsulation
+randomness; against a non-uniform word-RAM attacker with 𝐷 𝐴 ≥ 768 bits of advice, hardcoding a
+single 96-byte failing (seed64 , 𝑚32 ) pair would force ML-KEM failure probability to 1 in two queries.
+Our word-RAM theorems therefore require honest uniform SPQR send coins, yielding the linear failure
+term 2 𝑞DR 𝛿spqr . Second, revealing a responder’s signed-prekey secret or corrupting an initiator’s
+identity key before the responder’s first accept in a promoted instance gates only that instance’s
+subsequent ratchet queries to a default answer (earlier wins still count, and unrelated sessions are
+unaffected); this excludes key-compromise impersonation (KCI) prekey forgeries while Alice’s session
+remains fresh. Third, receive coins are honest, the responder does not send first in epoch 0, injected
+ratchet keys lie in the prime-order subgroup, state corruption is disallowed before the initiator reaches
+epoch 10 (because libsignal caches up to five prior receiver chains), there are no self-sessions,
+Bob’s handshake Kyber prekey in the computational game is his last-resort key, and the handshake
+game registers adversarial secret keys with no randomness reveals and an uncorrupted peer at session
+start.
 
 
-SPQR. The ratchet in each session is libsignal’s Triple Ratchet: the Double Ratchet together
-with SPQR. SPQR carries ML-KEM-768 exchanges in chunks inside the message headers and, as they
-complete, outputs fresh 32-byte keys. Each message key is derived from the Double Ratchet’s chain
-key with the current SPQR key as the HKDF salt. SPQR lives in the protocol interface, not in the
-oracles, but the oracles reach it in four ways:
-
- • startDR derives SPQR’s initial secret from the handshake key, along with the Double Ratchet’s;
- • adversarially chosen send coins are also SPQR’s coins, including those for ML-KEM key generation
-   and encapsulation;
- • corrupting a party leaks its SPQR state with the rest of its ratchet state;
- • injected messages may carry arbitrary SPQR headers.
-
-
-
-
-                                                                                                         46
+                                                                                                      46
 
 ## Page 47
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-Handshakes. Both 𝐻lib and 𝐻ro are one-key handshakes with Kyber1024 (round 3) as the KEM.
-Prior analyses [52, 28] give each party two independent identity keys, one for Diffie-Hellman and one
-for signing. Standalone Lean proofs for that two-key model, and for its first-message authentication
-game, are preserved outside the trusted base.
+8-byte MAC scaling. Because libsignal truncates message authentication tags to 8 bytes, any
+computational bound carries a statistical floor scaling with 2−64 . By grouping all message-encryption
+slots into one multi-slot wire OT-CCA game and bucketing non-honest decryption forgeries by epoch,
+our per-session MAC floor grows linearly in 𝑞𝑘 and 𝑞ep : (92 𝑞ep + 96) 𝑞𝑘 2−64 for 𝑞ep ≥ 1 (112 𝑞𝑘 2−64
+at 𝑞ep = 0), summed over promoted sessions. This evaluates to about 2−17.47 for 220 sessions of 1,024
+messages and epochs, approaching 1 only near 𝑞𝑘 ≈ 4.5 × 108 when 𝑞ep = 𝑞𝑘 .
 
 
-Budgets. As in [52], the handshake budgets are per party. Each of at most 𝑁id honest parties
-publishes a bounded number of signed-prekey bundles, each bundle a bounded number of one-time
-prekeys and of sessions accepted with and without one, and each party initiates a bounded number
-of sessions with and without a one-time prekey. We write 𝑁spk , 𝑁opk , 𝑁send and 𝑁acc for the resulting
-totals of signed prekeys, one-time prekeys, initiated sessions and accepted sessions, 𝑁send,opk ≤ 𝑁send
-for the initiated sessions that use a one-time prekey, and 𝑁dh = 𝑁id + 𝑁spk + 𝑁opk + 𝑁send for the number
-of X25519 key pairs that the challenger generates. The adversary makes at most 𝑞hs handshake queries
-in total, of which at most 𝑞on are not random-oracle queries (with separate caps on random-oracle
-queries), and 𝑞start promotions. The 𝑘-th promoted session allows at most 𝑞𝑘 ratchet queries, where
-2( 𝑞𝑘 + 1) + 25002 < 232 , and 𝑞ep epochs (ACD19’s epoch cap).
+Executable scope and reproducible build. Accepted prekey messages are modeled in canonical
+protobuf encoding, malformed and untyped non-matching prekey messages are proved rejected, and
+party addresses in the computational game use fixed device identifier device = 1. The verified
+executable Asm (1,523,448 bytes, about 985 KB code and 246,000 instructions, shared by both
+computational and symbolic theorems) is built reproducibly from unmodified libsignal v0.105.4
+and spqr v1.6.0 using stock rustc 1.98.1 (aarch64-unknown-linux-musl, release profile, sin-
+gle codegen unit, panic=abort) and stock rust-lld (–no-relax –build-id=none), statically
+linked against musl without stubs or patches. Production mobile builds using other compiler flags,
+linkers or OS interfaces lie outside formal scope.
 
 
-C.2. Reductions and Their Costs
+S3.8. Well-Formedness Conditions of Handshake Primitives
 
-A reduction 𝑅 runs the adversary 𝐴 exactly once, as a black box and without rewinding. It prepares 𝐴’s
-input, answers each of 𝐴’s oracle queries by running a handler, and computes its own output from 𝐴’s.
-A handler may compute on ordinary data (numbers, lists, tables), sample uniform coins and query
-the oracles of the assumption game. It operates on keys and group elements only through declared
-primitive operations, and it loops only up to a bound written in the program. If the assumption game
-has a challenge phase, 𝑅 may also pause 𝐴 at one query, send a value to the game, and resume the
-same run of 𝐴 with the game’s answer.
-    Costs are computed from the program text alone. Primitive operations, samples and oracle queries
-are charged from a fixed table per primitive. The cost of 𝑅 against an adversary that makes 𝑞 game
-queries is
-                      cost( 𝑅, 𝑞) = 𝑐init + 𝑞 · max( 𝑐coin , 𝑐handle + 𝑐codec ) + 𝑐finish ,
-the syntactic costs of setup, of forwarding a coin or answering one query (including its encoding), and
-of the output step. For reductions that pause 𝐴, the handlers before and after the pause, and the pause
-step itself, enter through maxima. The cost bounds 𝑅’s work outside 𝐴, and a similar count, made
-syntactically or stated over the run, bounds 𝑅’s queries to the assumption oracles. 𝑅 is cost-bounded
-if three conditions hold. First, its cost and its query count are bounded by explicit polynomials in
-the game’s budgets, independent of 𝐴. Second, no primitive operation or sample produces values
-larger than its declared cost allows, so that unit costs cannot hide large data; hence, on every run in
-which 𝐴’s queries and the oracle answers have bounded size, all values that 𝑅 computes have bounded
-size too. Third, its program has at most 224 + 212 ( ⌊log2 𝑏⌋ + 1) nodes, where 𝑏 is its cost budget, so
-that 𝑅 cannot carry a large table, such as a table of discrete logarithms. A few fixed wrappers in our
-statements lie outside this language (§C.6). They are part of the trusted base.
+Lemma 1 quantifies over abstract handshake primitives satisfying W1–W6 below (quantifying over
+all 32-byte adversarial X25519 inputs, including small-order and twist points). In Theorem 1, W1–
+W5 and the X25519 half of W6 are proved in Lean for libsignal’s concrete primitives; only the
+Kyber1024 public-key collision bound in W6 remains a premise.
 
-
-C.3. Lemmas
-
-Lemma 1 (PQXDH). For all primitives that satisfy the well-formedness conditions of Appendix C.7,
-functional correctness holds. Moreover, for all handshake budgets (numbers of parties, prekeys and
-sessions), there are reductions, indexed by the adversary’s query budget, 𝑅Sig , 𝑅ShCr and 𝑅GapDH , against
-EUF-CMA of XEdDSA in the presence of the X25519 decisional DH oracle, SH-CR of Kyber1024 [28],
+ W1 Lengths and totality. All primitives output expected byte lengths; Kyber1024 encapsulation and
+    decapsulation succeed on well-sized inputs; SPQR initialization succeeds.
+ W2 Reference agreement. SHA-512, session-key HKDF, root/chain/message KDFs, AES-256-CBC-
+    HMAC, XEdDSA verification and X25519 canonicity checks match their Lean reference defini-
+    tions.
+ W3 X25519 algebraic laws. Clamping invariance; commutativity on base-point products; non-zero
+    base-point outputs; scalar-independence of zero outputs; canonical preservation; cofactor-8
+    commutativity; identity of signing and X25519 public keys; symmetry and consistency of the
+    Gap-DH oracle.
+ W4 Cofactor projection. Idempotence of prime-order subgroup projection; dependence of X25519
+    outputs only on projections; scalar equivalence for on-curve inputs; injectivity on canonical
+    keys; 32-byte domain of projections.
+ W5 Functional correctness. AES-256 and AEAD decryption inverts encryption; XEdDSA verifies
+    honest signatures; matching SPQR initial send and receive states produce salts ≤ 32 bytes.
+ W6 Key collisions. A fresh X25519 public key matches a target projection with probability ≤ 2−250
+    (tight for clamped scalars; proved in Lean), and a fresh Kyber1024 public key equals a target
+    key with probability ≤ 2−255 (2-way seed collisions under SHA3-512 occur with probability
+    ≈ 0.39, whereas 3-way collisions have probability ≈ 2−258.6 , making 2−255 tight per target).
+    These yield the two collision fractions in 𝛽KI .
 
 
-                                                                                                        47
+S3.9. Session Primitive Premises and Random-Oracle Idealization
+
+Lemma 2 quantifies over an abstract Diffie–Hellman group (Pt, 0, base, dh) with KDF encoding enc :
+Pt → {0, 1}256 and wire codec (encT, decT) satisfying P1–P10. For Theorem 1’s concrete instantiation,
+P1, P2 and P4–P10 are proved in Lean on Curve25519’s prime-order subgroup (order 𝐿 = 2252 +
+
+
+                                                                                                    47
 
 ## Page 48
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-and single-pair Gap-DH on X25519 (modulo the cofactor) with an XEdDSA signing oracle on the first
-challenge key (queried at most 2 𝑁spk times) respectively, such that:
+27742317777372353535851937790883648493, |Pt| = ( 𝐿 +1)/2 > 2251 , 𝛿 = 2−250 ); only P3 (ℓ < 106 )
+remains a parameter constraint.
 
-1. each reduction is cost-bounded; and
-2. for all primitives that satisfy the well-formedness conditions of Appendix C.7 and for which Ky-
-   ber1024 fails to decapsulate with probability at most 𝛿kem , and for every adversary 𝐵 of the key-
-   indistinguishability game of [52] with 𝐻ro that respects the budgets and makes at most 𝑞on handshake
-   queries other than random-oracle queries,
-                                                       𝛿
-                                        KI 𝐻ro ( 𝐵) ≤ 𝛽KI := 𝛽KI + 2 𝑁send 𝑁spk 𝛿kem ,
+    P1 ML-KEM-768’s first encapsulation step succeeds on every 64-byte header.
+    P2 AES-256-CBC decryption inverts encryption: D𝑘 (E𝑘 ( 𝑥 )) = 𝑥 .
+    P3 Fixed plaintext length satisfies ℓ < 106 .
+    P4 dh commutes: dh( 𝑎, dh( 𝑏, base)) = dh( 𝑏, dh( 𝑎, base)).
+    P5 dh realizes the model’s X25519 function: injective 32-byte enc with enc(0) = 0256 , base ≠ 0,
+       clamping invariance, 𝑃 ≠ 0 ⇒ dh( 𝑥, 𝑃 ) ≠ 0, and encT( 𝑃 ) carries bytes enc( 𝑃 ).
+ P6–P7 decT(encT( 𝑃 )) = 𝑃 (implying injectivity of encT).
+    P8 encT( 𝑃 ) is never the dummy key (0xff) 32 .
+    P9 dh( 𝑥, 0) = 0.
+   P10 Uniform kernel across scalars: dh( 𝑥, 𝑄 ) = dh( 𝑥, 𝑄 ′ ) ⇐⇒ dh( 𝑠, 𝑄 ) = dh( 𝑠, 𝑄 ′ ).
 
-    where 𝜀𝑋 is the success probability of 𝑅 𝑋 run with 𝐵 in the game of assumption 𝑋 (forging, finding a
-    collision, solving Gap-DH) and
-                        𝑛2
-                       dh                           𝑛spk ( 𝑛spk −1)     (︁                                                )︁
-     𝛽KI = 𝑛id 𝜀Sig + 2250 + 𝑛spk 𝑛send 𝜀ShCr +          2256
-                                                                      +2 𝑛spk ( 𝑛id + 𝑛send ) + 𝑛id 𝑛send + 𝑛opk 𝑛send,opk 𝜀GapDH ,
-
-    with 𝑛𝑋 = min( 𝑞on , 𝑁𝑋 ) for each subscript 𝑋 and 𝑁dh = 𝑁id + 𝑁spk + 𝑁opk + 𝑁send . The fractions
-    bound collisions of public keys. Since 𝑛𝑋 ≤ 𝑁𝑋 , 𝛽KI is at most the same expression with the totals. In
-                      𝐴′
-    Theorem 2, 𝐵 = 𝑅KI   , whose online-query budget is 𝑞on + 2 min( 𝑞start , 𝑁send ) by Lemma 3.
-
-   Here 𝛿kem bounds the probability of a decapsulation failure, averaged over honest key-generation
-and encapsulation coins. For Kyber1024, the specification gives 𝛿kem ≤ 2−174 , a heuristic estimate
-that we take as a hypothesis, so the last term is negligible.
-    Lemma 2 concerns one ratchet session in isolation. Let SM(id 𝐴 , id 𝐵 , 𝑠) be the ACD19 secure-
-messaging game with epoch cap 𝑞ep (and ACD19’s delay parameter Δ = 3) on a single Triple Ratchet
-session between identity keys id 𝐴 , id 𝐵 , whose initial keys are uniform and whose responder’s signed-
-prekey secret is derived from coins 𝑠 and leaked. It has the corruption and injection restrictions of
-§C.6 built in. In the composition, the rest of the game determines a distribution O, the prior, over
-tuples 𝑜 = (id𝑜𝐴 , id𝑜𝐵 , 𝑠𝑜 , 𝐴𝑜 ) of a context and an adversary 𝐴𝑜 that attacks the session in that context.
-Its advantage is the bias
-
-                      AdvSM (O) = Pr[SM(id𝑜𝐴 , id𝑜𝐵 , 𝑠𝑜 ; 𝐴𝑜 ) = 1] − Pr[ · = 0] ,                   𝑜 ← O,
-
-where 𝑜 is drawn once before the game runs. Lemma 2 is stated for priors rather than fixed contexts
-so that most assumptions are charged the advantage of a single reduction.2
-Lemma 2 (Single session). There is a map 𝐷 from contexts to reductions, fixed before the primitives
-(each member is one program, run with whatever primitives are supplied), such that:
-
-1. each reduction in 𝐷 is cost-bounded: against adversaries making at most 𝑞 queries its cost is at most
-   212 ( 𝑞′ + 1) 2 (25001 + ⌊log2 ( 𝑞ep + 1)⌋), where 𝑞′ = 𝑞, or 𝑞′ = min(2𝑞, 𝑞 + 2) for the FS-AEAD reductions
-   of the terms for Figure 8 of ACD19; and
-2. for all primitives satisfying P1–P10 (Appendix C.8), all 𝑞 with 2( 𝑞 + 1) + 25002 < 232 , all 𝛿 bounding
-   the probability that dh( 𝑥, base) equals a given point for uniform 𝑥 , and every prior O such that every
-   𝐴𝑜 in its support makes at most 𝑞 queries,
-
-                                            AdvSM (O) ≤ Sess(O) + 2 𝜀mlkem
-                                                                     SM
-                                                                           (O) ,
-            SM
-    where 𝜀mlkem (O) is the probability that, in the same game with the same adversaries, the coins of
-    one or two sends give a failing ML-KEM-768 exchange.
-   2 For most terms, Sess charges the advantage of one reduction that samples 𝑜 and runs the per-𝑜 reduction 𝑅 . With 𝛿
-                                                                                                                         𝑜         𝑜
-the signed advantage of 𝑅𝑜 , this is |𝔼𝑜 𝛿𝑜 |. Per-𝑜 bounds averaged inside the composition give only 𝔼𝑜 | 𝛿𝑜 | ≥ |𝔼𝑜 𝛿𝑜 |, which is
-not the advantage of any single reduction. The hidden-salt terms of Sess are of this weaker, averaged form (Appendix C.9).
+Including nonzero torsion or twist points in Pt would violate P5 under clamped scalars (𝑐 = 8𝑚) or
+let an attacker distinguish CKA with advantage ≥ 7/8, so Pt must be the prime-order subgroup. Joint
+satisfiability of W1–W6 and P1–P10 with 𝛿 = 2−250 is proved in Lean.
 
 
-                                                                                                                                 48
+Random-oracle idealization (Clause 2 only). Clause 2 of Theorem 1 adds one hypothesis, G1:
+replacing concrete handshake HKDF-SHA256 with a shared lazy random oracle across the handshake
+and domain-separated primitive queries shifts advantage by at most 𝜀ro over (𝑇KI , 𝐷 𝐵 ) word-RAM
+attackers. In an idealized black-box random-oracle model (ROM) where HKDF is independent of the
+adversary’s advice, 𝜀ro = 0. Against fixed concrete SHA-256 with non-uniform advice 𝐷 𝐵 ≥ 768 bits,
+an attacker can hardcode a single concrete HKDF input-output pair in its program, so Clause 2 should
+be read in the idealized black-box ROM while Clause 1 gives a standard-model bound with no ROM
+assumption.
+
+
+S3.10. Breakdown of the Single-Session Bound Sess
+
+In Lemma 2 and Theorem 1, the single-session bound Sess( 𝑞ep , 𝑞, 𝛿; E) is a closed-form algebraic
+expression combining eight standalone word-RAM primitive insecurities E, five 8-byte MAC-regularity
+suprema and three X25519 group-collision terms. Supplementary Table S5 maps each component to
+its role in the multi-hop proof before giving the exact formulas.
+
+
+Structure and exact equations. In ACD19’s proof strategy, the reduction guesses the adversary’s last
+compromise epoch 𝑡 𝐿 prior to a target epoch 𝑡 (writing 𝑡 𝐿 = −∞ if no prior compromise occurred); after
+one unmanipulated Diffie–Hellman round trip, secrecy recovers by the healing epoch heal( 𝑡 𝐿 ) = 𝑡 𝐿 + 2
+(with heal(−∞) = 0). Let 𝑇 ( 𝑡 ) = {−∞} ∪ {0, . . . , 𝑡 − 3} and 𝑇4 ( 𝑡 ) = {−∞} ∪ {0, . . . , 𝑡 − 4} denote the
+admissible last-leak guesses. Within each epoch’s forward-secure authenticated encryption (FS-AEAD)
+chain, at most 𝑞′ = min(2𝑞, 𝑞 + 2) queries touch 𝑚 ( 𝑞′ ) = 2𝑞′ + 25001 active message slots (where
+25001 equals libsignal’s single-message forward-jump limit plus one, distinct from the 2,000-key
+per-chain cache limit). Grouping wire OT-CCA across all slots keeps the 8-byte MAC forgery term
+outside the 𝑚 ( 𝑞′ ) sum:
+
+                                   FS0 ( 𝑞′ , E) = 𝑚 ( 𝑞′ ) ( 𝐸chain + 2 𝐸salt ) + 2 𝐸wire ,
+                             FSpriv ( 𝑞′ , 𝑞, E) = 2 FS0 ( 𝑞′ , E) + 4 𝑞 𝜇.
+
+Summing over guessed compromise epochs yields the ACD19 Figure 8 authenticity (F8A), Figure 8
+privacy (F8P) and SPQR hidden-salt (HS, separating boundary offsets 𝑑 ∈ {2, 3} from earlier leaks in
+
+
+                                                                                                             48
 
 ## Page 49
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-    The bound Sess(O), given in full in Appendix C.9, has three kinds of terms. Some follow ACD19’s
-analysis of the Double Ratchet core, with CKA, PRF-PRNG and FS-AEAD terms. Some cover SPQR
-and the leaked signed prekey, with HKDF PRF and PRG terms. The rest are statistical terms that do
-not depend on O. Each computational term is one of three kinds: the advantage of an adversary that
-samples 𝑜 ← O and runs 𝐴𝑜 through a member of 𝐷 (in some cases behind a simulator fixed in the
-statement), the advantage of such an adversary run through a fixed program, or, for the hidden-salt
-terms, the average over 𝑜 of the advantage of 𝐴𝑜 run through a member of 𝐷. Only the members of 𝐷
-are cost-bounded in the lemma. The fixed programs are explicit; apart from a few wrappers (§C.6),
-they are written in the costed language.
-    Lemma 3 reduces the security of the composed game to the key indistinguishability of the
-handshake and to single-session games, one per promoted session, against priors that the reduction
-constructs. It holds for any handshake 𝐻 that implements the oracles of the key-indistinguishability
-game of [52] and satisfies a lazy-sampling condition, defined below. We write KI 𝐻 ( 𝐵) for the advantage
-of 𝐵 in that game run with 𝐻 ’s oracles.
+Term                               Primitive / event                                     Role in the single-session proof
 
-Lemma 3 (Composition). For all handshake budgets, every handshake 𝐻 , every choice of the other
-primitives and every epoch cap 𝑞ep , there are a reduction 𝑅KI against key indistinguishability of 𝐻 and, for
-                           pre
-each 𝑘, a reduction 𝑅 𝑘 against the SM game that pauses 𝐴 at one query, such that for all query budgets 𝑞hs ,
-                                                      ∑︁
-𝑞on , 𝑞start and ( 𝑞𝑘 ) 𝑘 , with 𝑞tot = 𝑞hs + 𝑞start + 𝑘<𝑞start 𝑞𝑘 , 𝑛 𝑋 = min( 𝑞hs , 𝑁 𝑋 ) and 𝑛inst = min( 𝑞start , 𝑛send ):
+Eight computational primitive insecurities in E = ( 𝐸cka , . . . , 𝐸exp )
+𝐸cka                               DH-based CKA (ΔCKA = 1)                               Post-compromise healing of ratchet DH secrets in ACD19
+                                                                                         Fig. 8 authenticity/privacy and hidden-salt hops.
+𝐸pp                                Root KDF (PRF-PRNG)                                   Pseudorandomness of root and chain updates across epochs
+                                                                                         after a healed CKA step.
+𝐸chain                             Chain KDF (PRG)                                       Forward secrecy of symmetric chain advancement across
+                                                                                         𝑚 ( 𝑞′ ) = 2𝑞′ + 25001 slots.
+𝐸salt                              HKDF salt mixing (PRF)                                Pseudorandomness of mixing the SPQR message key (salt)
+                                                                                         with the Double Ratchet message key.
+𝐸wire                              Multi-slot wire OT-CCA                                One-time CCA security of AES-256-CBC + 8-byte HMAC,
+                                                                                         grouped across all slots to avoid a per-slot 𝑚 ( 𝑞′ ) MAC penalty.
+𝐸root                              Root KDF on fixed input                               Transitions from uniform handshake start and epoch-0 key
+                                   (PRG)                                                 material into the ACD19 ratchet core.
+𝐸ext                               HKDF-Extract (PRF)                                    Signed-prekey swap hops isolating the responder’s leaked
+                                                                                         initial signed prekey from later root keys.
+𝐸exp                               HKDF-Expand (PRG)                                     Nine-step hybrid inside the SPK-swap hop separating derived
+                                                                                         root and chain outputs.
 
-1. each reduction   (︁ is cost-bounded: against adversaries making at most 𝑞tot queries it costs at most
-   210 ( 𝑞tot + 1) 𝑞hs + 𝑛opk + 𝑛inst + max𝑘 𝑞𝑘 + ⌊log2 𝑞ep ⌋ + 10( 𝑛id + 𝑛spk + 𝑛send + 𝑛acc ) + ℓ + 25001 +
-                                                                                                           )︁
-                                                                              pre
-   213 𝑛inst ( 𝑛id + 𝑛spk + 𝑛acc + 1); 𝑅KI makes at most 2𝑞tot queries, and 𝑅 𝑘 makes none before its pause
-   and at most 𝑞tot in total; and
-2. for every adversary 𝐴 of 𝐺 ( Σmodel
-                                    𝐻
-                                          ) that respects the budgets:
-    (a) 𝑅KI respects the budgets of [52], with 𝑞hs and 𝑞on each increased by 2 min( 𝑞start , 𝑁send );
-            𝐴
-                                                      pre
-    (b) for each 𝑘 < 𝑞start and bit 𝑓 , running 𝑅 𝑘 with 𝐴 up to its pause (which does not depend on 𝑓 )
-          and then resuming it with bit 𝑓 yields a prior O𝑘 ( 𝑓 ) in whose support every adversary makes at
-          most 𝑞𝑘 queries; and
-     (c) if 𝐻 satisfies the lazy-sampling condition for 𝐴, then
-                                                                ∑︁
-                               Advcomp ( 𝐴) ≤ 2 KI 𝐻 ( 𝑅KI             max AdvSM O𝑘 ( 𝑓 ) .
-                                                          𝐴
-                                                                                   (︁     )︁
-                                                            ) +
-                                                                                  𝑓 ∈ {0,1}
-                                                                       𝑘<𝑞start
+Statistical 8-byte MAC-regularity and X25519 collision terms
+𝜇, 𝜇0                              Uniform message/chain                                 Worst-case acceptance probability of a fixed wire under a
+                                   MAC hit                                               uniform message key (𝜇 ) or 𝑐-step chain key (𝜇 0 ); ideally 2−64 .
+𝜎, 𝜎Pt , 𝛾fresh                    Spurious DH /                                         Bounds spurious ratchet or epoch-start acceptance on evicted
+                                   HKDF-Expand MAC tests                                 keys or arbitrary non-zero points (𝜎 scales as 𝑞 𝑞ep , 𝜎Pt , 𝛾fresh as
+                                                                                         𝑞).
+𝛿, 𝛾coll , 𝛾create , 𝛾guess        X25519 group collisions                               Probability of DH key or product collisions (𝛿 = 2−250 for
+                                                                                         clamped X25519; each 𝛾 term is ≤ 𝑞 · 2−244 , proved
+                                                                                         unconditionally in Lean).
+
+Supplementary Table S5 | Components of the closed-form single-session bound Sess. The proof
+follows ACD19 [39] (Fig. 8 authenticity and privacy, plus forward-secure AEAD slots) extended with
+two libsignal-specific outer layers: signed-prekey swap hops (for the leaked responder signed
+prekey) and hidden-salt hops (for SPQR salt mixing).
 
 
-    The lazy-sampling condition concerns 𝐻 together with the game’s driver. Fix 𝑘 < 𝑞start and a bit 𝑏𝑘 ,
-and consider the hybrid in which ratchet instances 𝑖 < 𝑘 use challenge bit 1, instance 𝑘 uses bit 𝑏𝑘
-and instances 𝑖 > 𝑘 use bit 0, run against 𝐻 in the random-key world. The condition requires that this
-hybrid has the same output distribution whether instance 𝑘 is keyed with the key derived from 𝐻 ’s
-test answer or with a fresh uniform key. A condition on 𝐻 alone (“a fresh key in place of one tested
-key is invisible”) would fail for every partner-consistent handshake, since the adversary could test
-both partners. The driver withholds the test query and promotes at most one instance per ephemeral
-key. We prove the condition for 𝐻lib for every adversary.
-   Lemma 3 does not use P1–P10. Its per-session terms are raw single-session biases, to which
-Lemma 2 is then applied with prior O𝑘 ( 𝑓 ). We write Sess𝑘 = max 𝑓 Sess(O𝑘 ( 𝑓 )).
-     Lemma 4 concerns the machine code. Let enc encode a model state as a party’s directory (the files
-of Figure 4, with each session stored as libsignal’s serialized record), and let obs map a model
-outcome to an exit code, a standard output and new file contents. A party state 𝜎 is well-formed if
-its session, if any, is one reachable from a PQXDH handshake followed by ratchet steps, every file of
-enc( 𝜎) is below 231 bytes, and its prekey identifiers of each kind are distinct. For an operation op
+𝑇4 ) blocks:
+                                      ∑︁             (︂                         ∑︁                                                          )︂
+                                                                                                      2 𝐸pp + ( 𝑞 + 1) FS0 ( 𝑞′ , E) + 8 𝑞 𝜇 ,
+                                                                                                 (︁                                 )︁
+                      F8A = 2                             𝐸cka +
+                                 𝑡 𝐿 ∈ 𝑇 ( 𝑞ep +2)                      heal( 𝑡 𝐿 ) ≤ 𝑡<𝑞ep +3
+                                   ∑︁ (︂                                                        )︂
+                      F8P = 2                 |𝑇 ( 𝑖)| (4 𝐸cka + 2 𝐸pp ) + 3 FSpriv ( 𝑞′ , 𝑞, E) ,
+                                 𝑖<𝑞ep +2
+                                 ∑︁           ∑︁
+                                                                     𝐸cka + 𝐸pp + 𝑞 FS0 ( 𝑞′ , E) + 2 𝑞 𝜇
+                                                                (︁                                                       )︁
+                        HS =
+                               𝑑 ∈ {2,3} 𝑑 ≤ 𝑡<𝑞ep +3
+                                           ∑︁              (︂                        ∑︁                                                        )︂
+                                                                                                             𝐸pp + 2 𝑞 FS0 ( 𝑞′ , E) + 4 𝑞 𝜇
+                                                                                                        (︁                        )︁
+                               +2                               𝐸cka +
+                                     𝑡 𝐿 ∈ 𝑇4 ( 𝑞ep +2)                     heal( 𝑡 𝐿 ) ≤ 𝑡<𝑞ep +3
 
-                                                                                                                           49
+                               + 𝜎 + ( 𝑞ep + 1) ( 𝑞ep + 2) 𝛿.
+
+Combining the ACD19 uniform-start core 𝑈 with the three outer signed-prekey swap hops (including
+nine hybrid steps of HKDF-Expand and HKDF-Extract) gives:
+
+                                  𝜌 = 𝜎Pt + 𝜎 + ( 𝑞ep + 2) ( 𝑞 + 𝑞ep + 2) 𝛿,
+                                  𝑈 = 2 F8A + F8P + 2 𝜌 + 2 ( 𝐸root + 𝑞 𝜇 0 ) + 2 HS + 2 𝐸root ,
+
+
+                                                                                                                                                            49
 
 ## Page 50
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
+                                                    (︁                                                            )︁
+               Sess( 𝑞ep , 𝑞, 𝛿; E) = 𝑈 + 4 𝐸ext + 2 𝑞 𝜇 0 + 9 ( 𝐸exp + 𝐸ext ) + 𝛾create + 𝛾fresh + 𝛾coll + 𝛾guess ,
 
-(init with no session, send, or recv of a prekey message in protobuf ’s canonical encoding, of an
-ordinary message, or of anything else), step is its model function and run runs the executable from
-the state in which Linux has loaded it to its exit_group system call.
-Lemma 4 (Machine code refines the model). Let the executable be the bytes of our libsignal-cli
-build. For every placement of the library and of musl’s allocator that matches these bytes, all hooked
-primitives (the hooked routines of §4 return their values, and step uses the same ones), every operation
-op, every well-formed 𝜎, every standard input 𝑥 below 232 bytes (for prekey messages, inner message plus
-2048 bytes below 232 ) and every coins file 𝑟 :
-
-1. either run(op, enc( 𝜎) , 𝑥, 𝑟 ) = obs(step( 𝜎, 𝑥 ; 𝑟 )), an equality of outcomes including the error cases, or
-   the run exhausts the machine’s memory (we claim nothing about its output or files; §4.1 shows that
-   this does not happen);
-2. exception: if 𝑥 is a prekey message that does not match the session the party holds, clause 1 holds
-   only for the exit code, the standard output and the files other than the session file, and with step
-   taken from the same party with no session.
-
-    “No terminal state” is an outcome that the model never produces, so clause 1 includes termination.
-A rejected operation exits with code 1 and writes no file. The exception arises because, when it accepts
-such a message, libsignal archives the old session in the new record, which our encoding does not
-represent. The game never reaches the accepted case: the initiator refuses every prekey message, and
-the responder accepts one over an existing session only if its header is that of the session’s handshake.
-The lemma assumes nothing about the hooked primitives. That the real routines behave as their Lean
-specifications is part of the trusted base (§5.3). The lemma is functional refinement of whole runs,
-and intermediate machine states are unconstrained. For SPQR, step uses our Lean model of spqr
-1.6.0, which is trusted. The lemma fixes every output, including on rejected and adversarial inputs, so
-any deviation from the model, harmful or not, contradicts it, whether it comes from the Rust source
-or the compiler.
+where 𝛾coll = ( 𝑞 + 1) max𝑎,𝑇 Pr𝑟 [dh( 𝑎, dh( 𝑟, base)) = dh( 𝑎, 𝑇 )], 𝛾create = 48𝑞 max𝑇,𝑄≠0 Pr𝑟 [dh( 𝑟, 𝑇 ) = 𝑄 ]
+and 𝛾guess = 6𝑞 max𝑃 Pr𝑥 [dh( 𝑥, base) = 𝑃 ]. Collecting all 𝜇 , 𝜇 0 , 𝜎, 𝜎Pt and 𝛾fresh terms (whose per-query
+MAC-hit units are each ≤ 2−64 for an ideal 8-byte MAC) yields the linear MAC floor (92 𝑞ep +96) 𝑞 · 2−64
+for 𝑞ep ≥ 1 (112 𝑞 · 2−64 at 𝑞ep = 0).
 
 
-Proof outline. The proof is compositional, in a separation logic for AArch64. Each compiled function,
-including inlined Rust library code (Vec, protobuf, SessionRecord serialization, SPQR), the CLI’s
-argument handling and file-backed stores, and musl’s start-up and exit code and its mallocng
-allocator, gets a contract relating its registers and memory footprint to the corresponding model
-function. Contracts are proved by symbolic execution with a weakest-precondition calculus (callee
-contracts, hook specifications, loop invariants, the frame rule, and bit-vector side conditions proved
-in Lean’s kernel). Since the semantics is deterministic, the contract of the whole run determines its
-unique terminal state.                                                                               □
+S3.11. SHA-512 Random-Oracle Reductions for XEdDSA
+
+Outside the trusted base, we mechanize SHA-512 random-oracle reductions from our two joint
+X25519/XEdDSA assumptions to standalone X25519 Gap-DH modulo the cofactor 8 for libsignal’s
+randomized XEdDSA signer [98, 101, 108]. The Curve25519/Ed25519 subgroup prime is 𝐿 =
+2252 + 27742317777372353535851937790883648493. Under Supplementary Section S3.8 and an
+abstract prime-order group-algebra witness pairing the Montgomery and Edwards encodings over
+ℤ/ 𝐿ℤ, we prove sign-then-verify correctness for both concrete SHA-512 and a lazy SHA-512 random
+oracle, showing that this signer preserves W1–W6.
+   Let 𝑟wide = 2512 mod 𝐿 and 𝛿wide = 𝑟wide ( 𝐿 − 𝑟wide )/( 𝐿 · 2512 ) < 2−261 be the statistical distance
+between a 512-bit digest reduced modulo 𝐿 and uniform ℤ/ 𝐿ℤ. For an adversary making 𝑞ro direct
+SHA-512 queries, 𝑞ver verification queries, 𝑞psig primitive signing queries and 𝑞𝑆 challenger signing
+queries, set 𝑞 𝐻 = 𝑞ro + 𝑞ver + 𝑞psig and define
+
+                                      𝑞𝑆 (2𝑞 𝐻 + 3𝑞𝑆 )                  𝑞𝑆 ( 𝑞𝑆 + 𝑞 𝐻 )
+               Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) =                       + 𝑞𝑆 𝛿wide +                   ,      Δmod ( 𝑞 𝐻 ) = ( 𝑞 𝐻 + 1) 𝛿wide .
+                                            2512                               𝐿
+
+Programming the Fiat–Shamir oracle gives two reductions from Gap-DH with a signing oracle to
+standalone X25519 Gap-DH: a single-run reduction 𝐵1 guessing the Edwards sign bit (𝑞ddh ( 𝐵1 ) ≤
+𝑞ddh ( 𝐴)) and a two-run DDH-checked reduction 𝐵1′ (𝑞ddh ( 𝐵1′ ) ≤ 2𝑞ddh ( 𝐴) + 1):
+
+                                              GapDH+Sign
+                                         AdvRO             ( 𝐴) ≤ 2 AdvGapDH ( 𝐵1 ) + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) ,
+                                              GapDH+Sign
+                                         AdvRO             ( 𝐴) ≤ AdvGapDH ( 𝐵1′ ) + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) .
+
+For XEdDSA EUF-CMA with a DDH oracle, rewinding 𝐴 at its target challenge query via the VCVio
+general Forking Lemma [75] (𝑞ddh ( 𝐵2 ) ≤ 2𝑞ddh ( 𝐴)), extracting the secret scalar modulo 𝐿 by 2-special
+soundness and lifting it to a clamped 32-byte X25519 scalar establishes both the quadratic bound
+         (︂     𝜀′          1 )︂                                                     Sig+DDH
+    𝜀′                             ≤ 2 AdvGapDH ( 𝐵2 ) ,       𝜀′ = max 0, AdvRO               ( 𝐴) − Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) − Δmod ( 𝑞 𝐻 ) ,
+                                                                           (︁                                                         )︁
+                        −
+              𝑞𝐻 + 1        𝐿
+
+and the closed-form bound
+                                                                            𝑞𝐻 + 1
+                                            √︃
+                        Sig+DDH
+                     AdvRO      ( 𝐴) ≤        2( 𝑞 𝐻 + 1) AdvGapDH ( 𝐵2 ) +        + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) + Δmod ( 𝑞 𝐻 ) .
+                                                                                     𝐿
+A concrete group model over ℤ/ 𝐿ℤ witnesses joint satisfiability of Supplementary Section S3.8 and
+the curve-algebra witness, which is also instantiated directly for the concrete GF(2255 − 19) model of
+Theorem 1; known-answer tests over GF(2255 − 19) with FIPS 180-4 SHA-512 match libsignal
+v0.105.4 test vectors byte for byte. Three boundaries separate these standalone reductions from
+Theorem 1: (a) Supplementary Section S3.8 does not pin signing to a specific reference signer (though
+Theorem 1’s concrete witness uses the reference XEdDSA signer); (b) the executable runs concrete
+SHA-512 rather than a lazy random oracle; and (c) the Forking Lemma’s square-root loss makes the
+signature reduction qualitative at large deployment budgets ( 𝑁id = 220 , 𝑞 𝐻 = 264 ).
 
 
-C.4. The Main Theorem in Full
-
-Let Σbin be the interface in which every ratchet step is a run of libsignal-cli in the party’s
-directory, with messages passed on standard input and output. On startDR, the initiator runs init,
-and the responder’s first recv processes her prekey message. The challenger writes no session file, so
-every session record a party holds was written by its own run of the executable. The handshake is
-libsignal’s, 𝐻lib , and 𝜀mlkem ( 𝐴) is as in §5.2.3. The following is the full statement of Theorem 2.
-
-Theorem 2 (Binary security, full statement). For every placement of the library and of musl’s allocator
-that matches the bytes of the executable, all handshake budgets and every fixed message length ℓ < 106
-(the plaintext length of every ratchet message), there are an adapter, a reduction that turns an adversary
-of 𝐺 ( Σbin ) into one of 𝐺 ( Σmodel
-                               𝐻lib
-                                     ), and reductions, all cost-bounded for all query budgets, such that for
-
-                                                                                                              50
+                                                                                                                                           50
 
 ## Page 51
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-all hooked primitives whose derived handshake primitives satisfy the well-formedness conditions of
-Appendix C.7 and decapsulate correctly with probability at least 1 − 𝛿kem , and that satisfy P1–P10
-(Appendix C.8), for all 𝛿 as in Lemma 2, all query budgets with 2( 𝑞𝑘 + 1) + 25002 < 232 for every session,
-and every adversary 𝐴 of 𝐺 ( Σbin ) respecting the budgets:
+S4. Symbolic Security Proofs
 
- 1. Security.
-                     Advbin ( 𝐴) ≤ 2 𝜀KI + 2 𝑁send 𝑁spk 𝛿kem +
-                                                                       ∑︁
-                                                                            𝑘<𝑞start Sess𝑘 + 2 𝜀mlkem ( 𝐴) ,
+S4.1. The Composed Model
 
-                          𝐴′
-    where 𝜀KI = KI 𝐻lib ( 𝑅KI ) and Sess𝑘 are as in Lemmas 3 and 2 for the adversary 𝐴′ that runs 𝐴 through
-    the adapter.
-                           𝐴′               𝐴′
- 2. If moreover KI 𝐻lib ( 𝑅KI ) ≤ KI 𝐻ro ( 𝑅KI ) + 𝜀ro (the random-oracle idealization, Appendix C.8), then the
-    bound of clause 1 holds with 2 𝜀KI replaced by 2( 𝛽KI       𝛿
-                                                                  + 𝜀ro ), where 𝛽KI
-                                                                                  𝛿
-                                                                                     is the bound of Lemma 1 for
-            ′
-    𝐵 = 𝑅KI .
-          𝐴
+Each libsignal operation invoked by libsignal-cli (keygen, init, send and recv; Methods)
+maps to atomic transitions in DyLean’s trace monad, so the Diffie–Hellman and SPQR ratchets run
+atomically inside messageDecrypt without exposing half-ratcheted state. Transitions append to a
+single global trace recording fresh randomness, network messages, immutable state snapshots and
+protocol events. Compromises, state exposures and cryptographic breaks log protocol events (such as
+CompromisedIK, ExposedRK and BrokenDH) and place any leaked secret on the network.
+    Supplementary Table S6 lists all 23 transitions of the composed model, which maintains long-term
+and prekey secrets alongside Triple Ratchet session snapshots; any transition whose guards hold may
+fire at any step on attacker-chosen inputs.
 
 
-    The bound is that of Lemma 3, with each AdvSM term replaced by Sess, plus the decapsulation term,
-and with the per-session ML-KEM-768 terms of Lemma 2 replaced by the single term 2 𝜀mlkem ( 𝐴). In
-clause 2, the Kyber1024 decapsulation failure probability enters twice, inside 𝛽KI
-                                                                                𝛿
-                                                                                   and as the separate
-term. These are different bad events, one in the key-indistinguishability game and one in the coupling
-below. Every reachable session record encodes to at most 1,209,331 bytes, whatever 𝑞𝑘 is, and every
-honest input is below 232 bytes, so the size premises of Lemma 4 hold on every run. Injected inputs
-must be below 232 bytes, and the inner message of an injected prekey message below 232 − 2048
-bytes, leaving room for the wrapper. The game refuses other inputs without running the executable.
-The reductions of Lemmas 1 and 2 are fixed before the hooked primitives. The adapter depends only
-on the public-key encoding, and the composition reductions of Lemma 3 depend on all primitives,
-because they run the code of the other sessions.
+S4.2. Machine-Code Events and Key-Generation Bootstrap
+
+Symbolic executions treat each party’s directory as a raw file map, starting from empty directories.
+Alice and Bob each run libsignal-cli keygen (exiting 0 with empty standard output) to generate
+their identity key, signed prekey, last-resort Kyber1024 prekey, 𝑛 one-time X25519 prekeys and 𝑛
+one-time Kyber1024 prekeys (0 ≤ 𝑛 ≤ 100), and then pin each other’s public identity key out of band.
+Subsequent activity forms a sequence of machine-code events (Supplementary Table S7): invocations
+of init, send or recv (recording party, command, input, coins, exit code and stdout), session-
+file deletions (clear), and between-run attacker actions (leak, breakDH, breakKEM, invertDH,
+invertKEM). Key inversions are allowed only after the matching break event and only on honest
+keys created during keygen or drawn from a successful run’s coins.
 
 
-Proof. The Lean proof combines Lemma 1, Lemma 4 and the no-out-of-memory theorem (§4.1),
-used through their statements, with a composition argument that follows Lemmas 3 and 2 but is
-carried out directly, in a game that stops at the first ML-KEM-768 decryption failure. This is needed
-because the ML-KEM-768 term of Lemma 2 is evaluated on adversaries built by the composition
-reductions, which can trigger a failure with probability 1; the halted game charges the failure once,
-on 𝐴 itself.
+S4.3. Concretization
 
-  (i) Correctness of every run. By Lemma 4, every run in the game (init, the first prekey recv, and
-      every later send and recv) has the model’s outcome unless the machine runs out of memory,
-      which the no-out-of-memory theorem rules out. This includes the compiled spqr state machine,
-      which computes what our Lean model of SPQR predicts. Only its ML-KEM-768 and HMAC
-      routines are hooked (§4).
- (ii) Coupling. The binary game stores directories, and the model game stores model states. The
-      coupling invariant is that every directory is enc( 𝜎) for the corresponding reachable 𝜎, and (i)
-      preserves it at every oracle call. It breaks only if a Kyber1024 decapsulation in an honest
-      handshake fails, which costs at most 2 𝑁send 𝑁spk 𝛿kem . Otherwise 𝐴 in 𝐺 ( Σbin ) and 𝐴′ in 𝐺 ( Σmodel
-                                                                                                        𝐻lib
-                                                                                                              )
-                                              ′
-      win with the same probability, and 𝐴 respects the same budgets.
-(iii) Security of the model. Bound the advantage of 𝐴′ by the hybrid argument of Lemma 3 with
-      𝐻 = 𝐻lib , whose lazy-sampling condition holds for every adversary, and each per-session term
-      as in Lemma 2 with 𝑞 = 𝑞𝑘 , in the game halted at the first ML-KEM-768 failure; reaching that
-                                                                                          𝐴′
-      failure costs at most 2 𝜀mlkem ( 𝐴). Clause 2 follows by applying Lemma 1 to 𝑅KI       .               □
+Following Arquint et al. [21, §4.2], the concretization function 𝛾 (Methods section “Refinement”)
+maps symbolic terms to concrete byte strings homomorphically: 𝛾 ( 𝑓 ( 𝑡1 , . . . , 𝑡𝑘 )) applies the byte
+operation for symbol 𝑓 to 𝛾 ( 𝑡1 ) , . . . , 𝛾 ( 𝑡𝑘 ). Bytes are never mapped back to terms.
+    Literals stand for their own bytes, concat appends, trunc8 takes the first 8 bytes and wire-
+message constructors apply libsignal’s protobuf encoding. Cryptographic symbols are interpreted
+by an extern interpretation I required to agree with the executable’s real primitives and satisfy
+algebraic and length laws: X25519 commutativity (matching dh’s sorted arguments), canonical and
+non-low-order public keys, torsion-point insensitivity with zero output only on low-order points,
+rejection of torsion-shifted public keys by the binary’s check (necessary because the MAC omits
+the base key), AES-CBC invertibility with no junk ciphertexts, and 32-byte lengths for X25519 and
+HMAC outputs. Theorem 2 proves in Lean that the executable’s concrete primitives admit such an
+interpretation I, ruling out vacuity.
+    Two remaining parameters complete 𝛾 I ,𝑆,𝑔 . For opaque symbols—SPQR operations, XEdDSA
+signatures, Kyber1024 public keys and decapsulation of non-honest ciphertexts—fixed deterministic
+byte functions 𝑆 = realOpaqueSem(I) evaluate the executable’s real primitives with no injectivity
+assumed. A per-trace ghost 𝑔 assigns concrete bytes to each fresh symbolic value (matching the slices
+of keygen and run coins tapes or sent plaintexts) and to each wire message’s addresses field,
+which the symbolic model does not represent. Only 𝑔 depends on the execution trace.
 
 
 
 
-                                                                                                               51
+                                                                                                      51
 
 ## Page 52
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-C.5. Assumptions in Detail
+Transition                                          Effect on the global symbolic trace
+Network, PKI and prekey upload
+Network                                             Attacker sends any term derivable from its current knowledge onto the
+                                                    network.
+PQXDH.registerIdentity                              Draws a fresh identity secret (once per party), logs honest PKI
+                                                    registration, publishes public/verification keys and stores long-term
+                                                    state.
+PQXDH.registerCorruptIdentity                       Reads an attacker-known secret (once per party), logs dishonest
+                                                    registration and CompromisedIK; stores no local state.
+PQXDH.genSignedPrekey                               Reads stored identity key, draws a signed prekey, logs upload, stores
+                                                    prekey state and publishes key and signature.
+PQXDH.genPQPrekey                                   Reads stored identity key, draws a Kyber1024 prekey (PQPK), logs
+                                                    upload, stores prekey state and publishes key and signature.
+PQXDH.genOneTimePrekey                              Draws an unsigned one-time X25519 prekey, logs upload, stores prekey
+                                                    state and publishes the public key.
+Session start and Triple Ratchet messaging
+aliceStart                                         Verifies Bob’s bundle (process_prekey_bundle), derives PQXDH
+                                                   keys, sends base key and KEM ciphertext, logs AliceDone and stores
+                                                   initial session state.
+bobStart                                           Atomically runs PQXDH and decrypts the opening message
+                                                   (message_decrypt_prekey); consumes one-time prekey(s), logs
+                                                   BobDone and skipped seeds, and stores session state.
+TripleRatchet.messageEncrypt                       Loads current session state, draws plaintext and SPQR coins, publishes
+                                                   SPQR key, advances sender chain, stores updated state and sends wire
+                                                   message.
+TripleRatchet.messageEncryptAbort                  Loads current session state, draws a fresh plaintext on the trace and
+                                                   aborts without modifying state or sending a message.
+TripleRatchet.messageDecrypt                       Loads current session state (DH-ratcheting on a new key), publishes
+                                                   SPQR key, verifies and decrypts message, logs skipped seeds and
+                                                   Received, and updates state.
+TripleRatchet.messageDecryptSkipped                Decrypts an out-of-order message using an unused skipped seed,
+                                                   publishes SPQR key, marks seed used and updates SPQR state.
+Adversarial compromises and cryptographic breaks
+TripleRatchet.exposeKey                            Leaks one key (root, DH ratchet, sending chain or receiving chain) from
+                                                   any stored session snapshot and logs its exposure event.
+TripleRatchet.exposeSpqr                           Leaks the SPQR state from any stored session snapshot and logs
+                                                   ExposedSpqr.
+TripleRatchet.exposeSkipped                        Leaks an unused skipped message-key seed and logs ExposedMK.
+PQXDH.compromiseIK                                 Leaks a stored identity secret and logs CompromisedIK.
+PQXDH.compromiseSPK                                Leaks a stored signed-prekey secret and logs CompromisedSPK.
+PQXDH.compromisePQSPK                              Leaks a stored Kyber-prekey (PQPK) secret and logs
+                                                   CompromisedPQSPK.
+PQXDH.compromiseOPK                                Leaks an unused one-time-prekey secret and logs CompromisedOPK.
+PQXDH.breakDH                                      Logs BrokenDH, enabling quantum breaks of Diffie–Hellman and
+                                                   XEdDSA from this point on.
+PQXDH.breakKEM                                     Logs BrokenKEM, enabling breaks of the KEM from this point on.
+PQXDH.invertDH                                     After BrokenDH, reads an X25519 public key from the network and
+                                                   outputs its discrete-log secret.
+PQXDH.invertKEM                                    After BrokenKEM, reads a KEM public key from the network and
+                                                   outputs its secret key.
 
-Joint security. Because libsignal uses a single Curve25519 scalar per party for both X25519
-Diffie-Hellman and XEdDSA bundle signatures [79], Lemma 1 pairs its signature and Diffie-Hellman
-games following standard joint-security definitions [46, 95]. XEdDSA EUF-CMA gives the adversary the
-X25519 decisional DH oracle (GapSigEufCma), and single-pair X25519 Gap-DH gives the adversary
-an XEdDSA signing oracle on the first challenge key (GapDhWithSign).
-    Outside the trusted base, we mechanize SHA-512 random-oracle reductions from both joint
-assumptions to standalone X25519 Gap-DH for libsignal’s randomized XEdDSA [95, 35, 97] un-
-der an abstract prime-order group-algebra witness (XeddsaCurveLaws, Appendix C.10). These
-are a single-run reduction for GapDhWithSignRo with a factor-2 loss from guessing the Edwards
-sign bit, a two-run DDH-checked√︃ variant with factor 1, and a rewinding Forking-Lemma reduction
-for GapSigEufCmaRo with a 2( 𝑞 𝐻 + 1) AdvGapDH ( 𝐵2 ) bound. Lemma 1 and Theorem 2 retain
-GapDhWithSign and GapSigEufCma directly, for three reasons: 𝛽KI avoids the square-root degrada-
-tion of the Forking Lemma across 𝑁id identities, each reduction in the theorem remains a single-run
-program in the costed language without rewinding, and the theorem avoids assuming a SHA-512
-random oracle or concrete Curve25519/Ed25519 field arithmetic.
+Supplementary Table S6 | State transitions of the composed symbolic model. Each transition runs
+atomically in DyLean. The four TripleRatchet messaging transitions operate on the party’s current
+session snapshot for its role (at most one active session per party and role), whereas exposeKey and
+exposeSpqr may target any stored snapshot.
 
 
-Environment. The statement assumes functional properties of the hooked ML-KEM-768, AES-256-
-CBC and X25519 routines, such as that decryption inverts encryption (Appendices C.7 and C.8).
-Everything else about the environment is part of the trusted base (§5.3):
-
- • the hooked routines of §4 (low-level cryptography, with AES-256-CBC including padding hooked
-   as one function; five libc memory and string routines such as bcmp; the two functions that
-   write files and standard output; and a few small Rust library routines) behave as their Lean
-   specifications say, write only their declared outputs (no other caller-saved register), and fail only
-   as specified (e.g., no full disk);
- • the clock reads the UNIX epoch;
- • each call is a fresh, non-setuid process at a fixed load address (no ASLR), with only standard
-   input, output and error open, an empty environment, an 8 MiB stack, 1 GiB of available memory
-   and fixed kernel random bytes (§4.1); and
- • spqr’s CPU-feature probe reports no AES or PMULL instructions, so the proofs follow the portable
-   code paths.
-
-
-C.6. Restrictions in Detail
-
-Adversary and game. Besides the restrictions in §5.2.5, receive coins are honest, the responder
-does not send first in the first epoch, and injected ratchet keys must lie in the prime-order group. A
-few adversarial actions (revealing any signed-prekey secret, or corrupting the initiator’s identity key
-of any session before its responder accepts) make all later ratchet queries, in every session, return
-a default answer. Wins recorded before such an action still count, and the handshake test remains
-available. However, the theorem does not make claims about attacks that combine such an action
-with queries to an unrelated session. The handshake game is the variant of [52] with registered secret
-keys, no randomness reveals and a peer that is uncorrupted at session start. Smaller restrictions are
-listed in the artifact’s deviation log.
-
-
-Setting. Budgets are fixed per instance. There is no self-session, and Bob’s Kyber prekey is always
-a last-resort key. With 8-byte MACs, the statistical terms are multiples of 𝜇 ≥ 2−64 that grow
-
-
-                                                                                                     52
+                                                                                                                       52
 
 ## Page 53
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-polynomially in 𝑞𝑘 and 𝑞ep (quadratically in each, per session, and summed over sessions; see §5.2.5
-and Appendix C.9).
+Event        Records                            Bytes recorded                               Matched model step
+Post-boot run events (one invocation of libsignal-cli)
+init          Run of init                      Prekey bundle assembled from Bob’s            aliceStart
+              (process_prekey_bundle)          public/ files
+send          Run of send                      Plaintext read on stdin and wire              messageEncrypt (or abort)
+              (message_encrypt)                message printed on stdout
+recv          Run of recv                      Wire message read on stdin and                bobStart or
+              (message_decrypt)                plaintext printed on stdout                   messageDecrypt(Skipped)
+Environment events (actions between runs)
+clear        Session-file deletion              Party whose session file is removed          No model event (updates local
+                                                (enabling a new session)                     tracking)
+leak         Secret compromise                  Long-term/prekey secret currently on         Matching compromise* or
+                                                disk (incl. unused one-time                  expose* transition
+                                                X25519/Kyber1024 keys) or key in
+                                                active session record
+breakDH      Classical DH/sig break             —                                            PQXDH.breakDH
+breakKEM     KEM break                          —                                            PQXDH.breakKEM
+invertDH     Honest X25519 inversion            Public key and its discrete-log secret       PQXDH.invertDH
+invertKEM    Honest Kyber inversion             Public key and its secret key (any of the    PQXDH.invertKEM
+                                                2 + 𝑛 𝐴 + 𝑛 𝐵 keygen Kyber keys)
+
+Supplementary Table S7 | Machine-code events after keygen bootstrap. Each run event also
+records its party, coins tape and exit code; a run exiting non-zero matches no state-changing model
+transition. The attacker observes bundles, wire messages and leaked or inverted secrets (matching
+network messages of the model trace), but not plaintexts or coins.
 
 
-Binary. Prekey messages are covered only in canonical protobuf encoding. The requirement of
-the promotion oracle that the bundle match published keys is argued, not mechanized, to lose no
-generality. The verified executable, on which both the computational and the symbolic theorems are
-stated, is built with rustc’s release profile with one codegen unit and panic=abort, linked at a
-fixed base address, and has each hooked routine linked as a stub of four zero bytes, which traps if
-executed. Each run starts with SPQR’s CPU-feature probe already set to report no AES or PMULL
-support, so SPQR takes its software code paths.
+S4.4. Trace Explanations
+
+Each model transition emits at most one visible symbolic event aligned with Supplementary Table S7:
+encryption corresponds to a send event with fresh plaintext and coin terms producing a wire-message
+term, a compromise corresponds to a leak, and a rejected run leaves model state unchanged. A
+reachable model trace ms matches a machine-code trace 𝜏 if their events correspond one to one in
+order, every byte field of 𝜏 equals 𝛾 I ,𝑆,𝑔 applied to the matching symbolic terms under libsignal’s
+encodings, and keygen’s public/* outputs agree with (I , 𝑆).
+    A model trace explains 𝜏 if it is reachable, matches 𝜏, and agrees with the execution on unlogged
+internal details omitted from 𝜏, namely how stored session files overwrite prior state between runs
+and how incoming messages are decoded and routed internally. Pinning explanations to these details
+stops a model trace from reusing overwritten session records or inventing unexecuted handshakes,
+and rules out degenerate prefix explanations in the collision clause below.
 
 
-Cost model. The wrapper that refuses the corruptions the game forbids, and the glue that runs the
-reductions on the adversary, are plain Lean functions rather than programs in the reduction language;
-they are part of the trusted base. All other reductions in the statement, including the simulators for
-Figure 8 of ACD19, are cost-bounded.
+S4.5. Byte-Collision and Kyber-Correctness Clauses
+
+Because real bytes are finite (and libsignal truncates MAC tags to 8 bytes), strict trace inclusion
+fails whenever an attacker guesses a MAC tag or produces equal bytes from two distinct symbolic
+terms. Our refinement theorem therefore proves trace inclusion up to collisions: every machine-
+code trace either has an explanation or has an explained prefix 𝜏1 followed by a run 𝑒 excused by
+Collision I ,𝑆 ( 𝜏1 , 𝑒).
+   The collision predicate excuses a run only when no explanation can proceed without one of three
+events:
 
 
-C.7. Well-Formedness of the Handshake Primitives
 
-Lemma 1 quantifies over primitives that satisfy the following conditions. They quantify over all inputs,
-in some cases restricted to canonical, on-curve or correctly sized ones as stated; in particular the
-adversary may supply any 32 bytes as an X25519 public key, including small-order and twist points.
-That the real primitives satisfy them is a trusted premise.
-
-  W1 Lengths and totality. Every primitive returns outputs of the expected byte lengths (hashes, AES
-     blocks, X25519 values, scalars, Edwards points, Kyber1024 keys and ciphertexts), Kyber1024
-     encapsulation and decapsulation succeed on well-sized inputs, and SPQR initialization always
-     succeeds.
-  W2 Agreement with reference definitions. SHA-512, the HKDF that derives the session key, the
-     root and chain key derivations, message-key derivation, AES-256-CBC with HMAC, XEdDSA
-     verification and the canonicity check on public keys agree with reference definitions written in
-     Lean.
-  W3 Algebraic laws of X25519. X25519 is invariant under scalar clamping and commutes on base-
-     point products; a product of the base point never yields the all-zero output; whether an output
-     is all-zero does not depend on the scalar; the base point is canonical and canonical inputs give
-     canonical outputs; multiplication by the cofactor 8 commutes with X25519; the signing public
-     key is the X25519 public key; and the Gap-DH oracle agrees with its reference predicate, is
-     symmetric, and is consistent with X25519 in either argument.
-  W4 Cofactor projection. The projection onto the prime-order subgroup is idempotent; X25519
-     outputs depend on a public key only through its projection, and conversely equal outputs
-     under one scalar imply equal projections; scalars with the same public key agree on every
-     on-curve input; the projection is injective on canonical keys; and only 32-byte strings project
-     onto the projection of a public key.
-  W5 Correctness. AES-256 block decryption inverts encryption, the AEAD decrypts what it encrypts,
-     XEdDSA signatures verify, and SPQR’s initial send state has a matching receive state with the
-     same salt; every salt SPQR’s receive initialization produces, on any input, has at most 32 bytes.
-  W6 Key collisions. A fresh X25519 public key has the same projection as a given one with probability
-     at most 2−250 , and a fresh Kyber1024 public key equals a given one with probability at most
-     2−255 . (The bound 2−250 rather than 2−251 is tight for clamped scalars. The bound 2−255 rather
-
-
-                                                                                                     53
+                                                                                                                         53
 
 ## Page 54
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-       than 2−256 is needed because the Kyber1024 public key depends only on the 32-byte seed 𝑑 ,
-       through 𝐺 = SHA3-512. If 𝐺 is a random function, some two of the 2256 seeds collide with
-       probability 1 − 𝑒−1/2 ≈ 0.39, and then the bound 2−256 per target key, a property of the fixed
-       function 𝐺 , fails; three seeds collide only with probability about 2−258.6 , so the bound 2−255
-       holds almost surely.) These give the two collision terms of 𝛽KI .
+1. Two distinct symbolic terms evaluate to identical bytes under 𝛾 , with at least one term headed by
+   a symbol assumed injective (a fresh value, dhPk, dh, kdfExtract, symEnc, trunc8 or Kyber
+   encapsulation; opaque symbols are never assumed injective), or a ratchet-key byte reselection
+   collision occurs.
+2. A received message’s 8-byte MAC equals one computed from an unknown ratchet seed (a guessed
+   MAC) or from a different seed.
+3. Decapsulation under one of Bob’s 1 + 𝑛 𝐵 keygen-generated Kyber1024 secret keys disagrees with
+   honest encapsulation on a received ciphertext. Because both keygen and Kyber1024 run verified
+   machine code without hooks, this case occurs only on an actual Kyber1024 decryption failure
+   (negligible probability, heuristically ≤ 2−174 ). Kyber’s implicit rejection of malformed ciphertexts
+   is modeled symbolically by a secret-keyed rejection symbol and is explained rather than excused.
 
-Kyber1024’s decapsulation correctness is not among these conditions; it enters Lemma 1 separately,
-as the bound 𝛿kem .
-
-
-C.8. Primitive and X25519 Premises
-
-The Diffie-Hellman group is abstract: a type Pt with a zero element, a base point base, a function
-dh : {0, 1}256 × Pt → Pt, an encoding enc : Pt → {0, 1}256 used inside the KDFs, and the encoding
-encT/decoding decT of public keys in libsignal’s wire format. Lemma 2 and Theorem 2 assume
-the following (P1–P3 concern ML-KEM-768, AES and the message length; P4–P10 concern X25519).
-
-   P1 ML-KEM-768’s first encapsulation step succeeds on every 64-byte header (Encaps1Total;
-      libcrux checks only the length).
-   P2 AES-256-CBC decryption inverts encryption: D𝑘 (E𝑘 ( 𝑥 )) = 𝑥 .
-   P3 The message length satisfies ℓ < 106 .
-   P4 dh commutes: dh( 𝑎, dh( 𝑏, base)) = dh( 𝑏, dh( 𝑎, base)).
-   P5 dh is the X25519 function of the model (LibX25519Rel): enc is injective with 32-byte
-      values, enc(0) = 0256 , enc(base) is the X25519 base point, base ≠ 0; the model’s byte-level
-      x25519( 𝑥, enc( 𝑃 )) = enc(dh( 𝑥, 𝑃 )), and likewise for public-key derivation; dh is invariant under
-      clamping of 𝑥 ; 𝑃 ≠ 0 implies dh( 𝑥, 𝑃 ) ≠ 0; and the bytes of encT( 𝑃 ) are enc( 𝑃 ).
-   P6 decT(encT( 𝑃 )) = 𝑃 .
-   P7 encT is injective (immediate from P6, so not a separate hypothesis in Lean).
-   P8 encT( 𝑃 ) is never the dummy key (0xff) 32 .
-   P9 dh( 𝑥, 0) = 0.
-  P10 All scalars have the same kernel on Pt: dh( 𝑥, 𝑄 ) = dh( 𝑥, 𝑄 ′ ) ⇐⇒ dh( 𝑠, 𝑄 ) = dh( 𝑠, 𝑄 ′ ) for all
-      𝑠, 𝑥, 𝑄, 𝑄 ′ (DhKerUniform).
-
-P10 holds for clamped X25519 on the prime-order subgroup (clamping excludes 𝑥 ≡ 0 modulo the
-group order, leaving at most two clamped scalars per x-only point and giving 𝛿 = 2−250 ). Includ-
-ing nonzero torsion points ( 𝐸 [8] \ {0} or twist 𝐸′ [4] \ {0}) in Pt would violate P5’s dh( 𝑥, 𝑃 ) ≠ 0
-under clamped scalars 𝑐 = 8𝑚, and including mixed-order or twist cosets would make CKA trivially
-distinguishable (with advantage at least 7/8) because honest public-key generation lands in the
-prime-order subgroup while challenges sample uniformly from Pt; thus Pt must be the prime-order
-subgroup. As a sanity check, the Lean development proves that P1–P10 and W1–W6, together
-with 𝛿 = 2−250 and 𝛿kem = 0, are jointly satisfiable on a non-trivial x-only group of prime order
-ℓ = 2252 + 27742317777372353535851937790883648493 (|Pt| = ( ℓ + 1)/2 > 2251 ).
+    Three safeguards keep the collision clause from masking bugs: 𝑆 = realOpaqueSem(I) is fixed
+before the trace and opaque symbols are never injective, so 𝑆 cannot be tuned to manufacture collisions;
+a received message counts as a collision only if it collides under every non-colliding explanation of
+the prefix; and a received message never counts as a collision if any attacker-known term explains it
+without colliding, so messages forged after a key leak or break must be explained rather than excused.
+Bounding collision probability belongs to the computational framework (Supplementary Section S3).
 
 
-Random-oracle idealization (not a premise). One further hypothesis enters only clause 2 of
-                                                        𝐴′
-Theorem 2, as a hypothesis on the particular adversary 𝑅KI for a given 𝜀ro ; clause 1 does not use it.
+S4.6. The Ten Formal Security Queries
 
-   G1 KI 𝐻lib ≤ KI 𝐻ro + 𝜀ro (KeyIndRoGap): the random-oracle step, i.e. the named ROM instantiation
-      HkdfRO (DEV-PQ14) of the session-key HKDF on the one-key game. In the random-oracle
-      model HKDF is replaced by HkdfRO, the two games coincide, and one takes 𝜀ro = 0; for the
-      concrete HKDF this is the standard ROM heuristic (the same one Lemma 1 rests on), not a
-      theorem.
+Theorem 2 proves the conjunction 𝑄 (ms, 𝐾 ) of ten formal security statements (called queries in ProVerif
+and DyLean) reproducing the two Triple Ratchet queries of Cheval, Jacomme and Richards [25] and
+the eight PQXDH queries of Bhargavan et al. [23] on the composed model (Supplementary Table S8).
+For example, the HNDL secrecy row reads: if Alice or Bob finishes a handshake at step 𝑖 (Done𝑖 ) and
+neither classical Diffie–Hellman was broken by step 𝑖 (¬DH ≤ 𝑖 ) nor the KEM or any handshake key
+was ever compromised (¬KEM, ¬IK 𝐴 , ¬IK 𝐵 , ¬SPK, ¬PQ), then even if Diffie–Hellman is broken after
+step 𝑖, every handshake output key 𝑘 ∈ keys remains unknown to the attacker (¬ 𝐾 ( 𝑘)) unless 𝑘 itself
+was leaked from session state (Exp( 𝑘)).
 
 
-                                                                                                         54
+Notation for Supplementary Table S8.
+
+ • Handshake parameters: initiator 𝑎 (Alice), responder 𝑏 (Bob), keys ikA, ikB, spk, pqpk, opk (with
+   opk = ⊥ when omitted), handshake output block keys = {rk, ck, pqr}, and trace index 𝑖 of AliceDone𝑖
+   or BobDone𝑖 (Done𝑖 denotes either).
+ • Compromise and break events: IK 𝐴 , IK 𝐵 , SPK, PQ and OPK denote compromise events
+   (Compromised*) for the session’s identity keys and prekeys; DH and KEM denote BrokenDH
+   and BrokenKEM. An unannotated event 𝐸 means 𝐸 occurred anywhere on ms; 𝐸 <𝑖 and 𝐸 ≤ 𝑖 restrict
+   𝐸 to indices before or at/before 𝑖. We abbreviate Auth𝑖 := IK<𝑖          <𝑖
+                                                                  𝐴 ∨ SPK ∨ DH .
+                                                                                   <𝑖
+
+ • Agreement and session exposure: Agree𝑖 holds if some AliceDone 𝑗 by 𝑎 (with any peer) occurred at
+   𝑗 < 𝑖 with the same pqpk and with spk and opk equal up to X25519 re-encoding (). Exp( 𝑘) holds
+   if handshake output key 𝑘 ∈ keys was exposed from a session initialized with keys.
+ • Ratchet derivation and compromised keys: 𝑚 is a used message seed with SPQR salt 𝑠; 𝐾 ( 𝑡 ) denotes
+   attacker knowledge of term 𝑡 ; ck { 𝑚 and rk { ck denote symmetric-chain and root-ratchet
+   derivation; and rk ⪯ rk′ means rk′ descends from rk. 𝐶 ( 𝑥 ) holds if 𝑥 was exposed, or 𝑥 is an initial
+   handshake rk or ck whose every deriving handshake is excused by initiator or responder secrecy,
+   or 𝑥 is an honest DH ratchet secret and DH occurred.
+
+
+
+
+                                                                                                       54
 
 ## Page 55
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-C.9. The Terms of Sess
+Query                 Condition (If )                                      Guarantee / excuse (then)
 
-Fix a prior O and let 𝑅𝑜 be the member of 𝐷 for the context of 𝑜. Besides O, Sess depends on 𝑞,
-𝑞ep , 𝛿 and a fixed point used by the simulators. For an assumption 𝑋 and a reduction 𝐵𝑜 chosen
-per leaf, 𝜀𝑋 ( 𝐵) is the advantage against 𝑋 of the averaged adversary that samples 𝑜 ← O and runs
-𝐵𝑜 (on 𝐴𝑜 , through the simulators of 𝑅𝑜 ), and 𝔼 𝜀 𝑋 ( 𝐵) is 𝔼𝑜←O 𝜀 𝑋 ( 𝐵𝑜 ). All adversaries in 𝑈 below
-run 𝐴𝑜 inside the wrapper that refuses corr- 𝐵 while 𝐵 is in epoch 0 or 𝐴 is in an epoch below 10.
-With 𝑇 ( 𝑡 ) = {−∞} ∪ {0, . . . , 𝑡 − 3} the guesses of the leak epoch, 𝑇2 ( 𝑡 ) = {−∞} ∪ {0, . . . , 𝑡 − 2}, and
-𝑚 ( 𝑞) = 2𝑞 + 25001 the number of forward-secure slots and 𝑞′ = min(2𝑞, 𝑞 + 2),
-                                         PRF                 hop1
-                                                             PRF                  hop3
-                  Sess(O) = 𝑈 (O) + 2 𝜀ext   (𝑅      ) + 2 𝜀ext    (𝑅      )
-                                                    PRG ( 𝑅hop2 ) + 𝜀PRF ( 𝑅hop2 )
-                                (︂          ∑︁   (︁                                     )︁
-                            + 2 𝛾forge + 𝑗<9 𝜀exp           prg, 𝑗     ext      prf , 𝑗
-                                                                         )︂
-                                   + 𝛾create + 𝛾fresh + 𝛾coll + 𝛾guess ,
-                                                       (︁ PRG                )︁            PRG
-                    𝑈 (O) = 2 F8A + F8P + 2 𝜌 + 2 𝜀off        ( 𝐸0 ) + 𝑞 𝜇 0 + 2 HS + 2 𝜀off   ( 𝐸u ) ,
+Forward secrecy       𝑚 used, 𝐾 ( 𝑚) ∨ 𝐾 (cipherKey( 𝑠, 𝑚))                𝐶 ( 𝑚) ∨ ∃ck{ 𝑚. 𝐶 (ck) ∨ ∃rk{ck{ 𝑚. 𝐶 (rk)
+Post-compromise       𝑚 used, 𝐾 ( 𝑚) ∨ 𝐾 (cipherKey( 𝑠, 𝑚)); 𝑥, 𝑦          𝐶 ( 𝑚) ∨ ∃ck{ 𝑚. 𝐶 (ck) ∨ ∃rk ⪰ rkℎ . (rk{ck{ 𝑚 ∧
+                                                                                     (︁                                           )︁
+security              honest DH ratchet secrets,                           𝐶 (rk)) ∨ (∃rk ⪯ rk 𝑝 . 𝐶 (rk)) ∧ ( 𝐶 ( 𝑥 ) ∨ 𝐶 ( 𝑦 ))
+                      (rkℎ , ckℎ ) = createChain(rk 𝑝 , dhPk( 𝑦 ) , 𝑥 ),
+                      ckℎ { 𝑚 or ∃ck. rkℎ {ck{ 𝑚
+Initiator secrecy     AliceDone 𝑖 , 𝑘 ∈ keys, 𝐾 ( 𝑘)                       IK<𝑖                                 <𝑖
+                                                                             𝐵 ∨ (IK 𝐵 ∧ SPK ∧ (PQ ∨ KEM)) ∨ DH ∨ (DH ∧
+                                                                           (PQ ∨ KEM)) ∨ Exp( 𝑘)
+                                                                                    (︁
+Responder secrecy     BobDone 𝑖 , 𝑘 ∈ keys, 𝐾 ( 𝑘)                         Auth𝑖 ∨                           <𝑖
+                                                                                 )︁ IK 𝐵 ∧ SPK ∧ (opk=⊥ ∨ OPK ) ∧ (PQ ∨
+                                                                           KEM) ∨ (DH ∧ (PQ ∨ KEM)) ∨ Exp( 𝑘)
+Authentication        BobDone 𝑖                                            Agree𝑖 ∨ Auth𝑖
+Peer authentication   BobDone 𝑖 , ¬Auth𝑖                                   Agree𝑖
+KCI resistance        BobDone 𝑖 , ¬Auth𝑖 , IK 𝐵                            Agree𝑖
+Handshake forward     Done 𝑖 , ¬IK ≤𝐴 𝑖 , ¬IK 𝐵≤ 𝑖 , ¬SPK, ¬PQ, ¬DH,       ∀𝑘 ∈ keys. Exp( 𝑘) ∨ ¬ 𝐾 ( 𝑘)
+secrecy               ¬KEM
+HNDL secrecy          Done 𝑖 , ¬DH ≤ 𝑖 , ¬KEM, ¬IK 𝐴 , ¬IK 𝐵 , ¬SPK,       ∀𝑘 ∈ keys. Exp( 𝑘) ∨ ¬ 𝐾 ( 𝑘)
+                      ¬PQ
+Session               Done 𝑖 , ¬IK 𝐴 , ¬IK 𝐵 , ¬DH, ¬KEM; any              ∀𝑘 ∈ keys. Exp( 𝑘) ∨ ¬ 𝐾 ( 𝑘)
+independence          compromised prekey of 𝑏 is not spk, pqpk or
+                       opk
 
-where 𝐸0 and 𝐸u are the epoch-0 and uniform-start distinguishers of 𝑅𝑜 , averaged over 𝑜, and
-                                              A              A               A
-                          ∑︁    ∑︁ (︂                                               )︂
-                                      𝜀CKA ( 𝑅cka ) + 𝜀PP ( 𝑅pp ) + 𝑗<𝑞 FS( 𝑅fs, 𝑗 ) ,
-                                                                   ∑︁
-                F8A = 2
-                               𝑡<𝑞ep +3 𝑡 𝐿 ∈ 𝑇 ( 𝑡 )
-                                                                  P               P           P             P
-                                 ∑︁          ∑︁ (︂                                                                )︂
-                    F8P = 2                              2𝜀CKA ( 𝑅cka ) + 2𝜀PP ( 𝑅pp ) + FS( 𝑅fs ) + 2 FS( 𝑅coin ) ,
-                               𝑖<𝑞ep +2 𝑡 𝐿 ∈ 𝑇 ( 𝑖 )
-                                 ∑︁ (︂                                                          )︂
-                                             PRG                PRF             OT-CCA
-                 FS( 𝐵) = 2                 𝜀chain ( 𝐵 𝑗 ) + 2 𝜀salt ( 𝐵 𝑗 ) + 𝜀wire   ( 𝐵 𝑗 ) + 4𝑞 𝜇,
-                               𝑗<𝑚 ( 𝑞′ )
+Supplementary Table S8 | The ten security queries of 𝑄 (ms, 𝐾 ). All symbols are defined in Supple-
+mentary Section S4.6. Each row states that for every session or message seed satisfying the condition,
+at least one disjunct of the guarantee/excuse holds. Consistent with Cheval et al. [25], ExposedSpqr
+appears in no excuse.
 
-                       𝜌 = 𝜎Pt + 𝜎 + ( 𝑞 + 𝑞ep + 2) 2 𝛿,
-                               ∑︁           ∑︁ (︂
-                     HS =                               𝔼 𝜀CKA ( 𝑅H          PP H
-                                                                  cka ) + 𝔼 𝜀 ( 𝑅pp )
-                             𝑡<𝑞ep +3 𝑡 𝐿 ∈ 𝑇2 ( 𝑡 )
-                                                                                           )︂
-                                                 ∑︁                    H              2𝜇
-                                             +          𝑗<𝑞 𝔼 FSDF ( 𝑅 fs, 𝑗 ) + 4𝑞
 
-                           + 𝜎 + ( 𝑞 + 𝑞ep + 2) 2 𝛿,
-                             ∑︁ (︂                                                    )︂
-                                      PRG                PRF             OT-CCA
-               FSDF ( 𝐵) = 2         𝜀chain ( 𝐵 𝑗 ) + 2 𝜀salt ( 𝐵 𝑗 ) + 𝜀wire   ( 𝐵 𝑗) .
-                               𝑗<𝑚 ( 𝑞′ )
+S4.7. Scope of the Executable Symbolic Theorem
 
-Here CKA is the DH-based CKA of [7] over dh (healing after one epoch); PP is PRF-PRNG security
-of the root KDF; PRGoff is the root KDF on a fixed input as a PRG in the root key; PRGchain , PRFsalt
-and OT-CCAwire are the chain-key PRG, the HKDF salt PRF and the OT-CCA security of the message
-encryption (AES-CBC with truncated HMAC); PRFext and PRGexp are HKDF-Extract and HKDF-Expand
-of the root key derivation. The reductions 𝑅A , 𝑅P (Figure 8 authenticity and privacy), 𝑅H (hidden
-salt) and 𝑅hop· are members of 𝐷; in HS they run behind two further members of 𝐷, the deliver-forge
-simulator and a challenge simulator. The statistical terms are suprema over fixed tests, not over
-adversaries:
+While the DyLean model allows unbounded parties and sessions, Theorem 2 covers a two-party CLI
+scenario bootstrapped from empty directories via keygen. Alice and Bob are distinct honest parties
+with canonical Signal account UUIDs and arbitrary device IDs in 1–127, pinning each other’s public
+identity key out of band after keygen. Each party generates 1 signed prekey, 1 last-resort Kyber1024
+prekey (id = 1), 𝑛 one-time X25519 prekeys (1..𝑛) and 𝑛 one-time Kyber1024 prekeys (2..𝑛 + 1),
+with 0 ≤ 𝑛 𝐴 , 𝑛 𝐵 ≤ 100. Only Alice calls init (when she has no active session) using a bundle copied
+verbatim from Bob’s public/ directory—selecting Bob’s last-resort Kyber prekey or any one-time
+Kyber prekey, and optionally any one-time X25519 prekey—and only Bob receives prekey messages.
+Received SPQR header fields come from earlier honest sends.
+    Leaks reveal long-term and prekey secrets currently on disk (unused one-time X25519 and
+Kyber1024 prekeys become un-leakable once deleted by libsignal) and keys inside a party’s active
+session record. Inputs are below 232 bytes (prekey inner message below 232 − 2048), files below
+231 bytes, total sends below 232 − 1, and coins tapes have exact lengths 452 + 352𝑛 (keygen), 192
+(init), 64 (send) and 32 (recv) bytes. Coin freshness requires pairwise distinct clamped 32-byte
+X25519 keys (across keygen, exit-0 init/recv and Kyber encapsulation entropy) and pairwise
+distinct 64-byte keygen XEdDSA nonces and Kyber1024 seeds. After Bob accepts a prekey message
+that does not match his existing session, he makes no further call until the environment clears his
+session file. A SIGABRT ends the trace, and termination holds everywhere outside non-terminating
+SampleNTT seeds. Within this scenario, the attacker schedules every run, controls the network, may
+clear session files between runs, and may leak secrets and trigger DH or KEM breaks and inversions.
 
-  • 𝜇 : the probability that a fixed wire verifies under a uniform message key (8-byte HMAC tag),
-    maximized over identities, wires shorter than 232 bytes and tags; 𝜇 ≥ 2−64 .
-  • 𝜇 0 : the same for a uniform chain key after 𝑐 steps, maximized over 𝑐 < 232 , salt, identities and
-    the wire; 𝛾forge = 𝑞 𝜇 0 .
-  • 𝜎 (𝜎Pt ): 𝑞 ( 𝑞ep + 1) times the supremum, over keys, points and MAC tests, of the PRG advantage
-    of the test against a spurious DH step of libsignal on an evicted epoch’s key (on an arbitrary
-    non-zero point) plus the probability that the test accepts a uniform key.
 
-                                                                                                                       55
+
+
+                                                                                                                                 55
 
 ## Page 56
 
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
+Formally Verifying Signal’s Security at the Machine-Code Level
 
 
 
-  • 𝛾fresh : 𝑞 times the analogous supremum for HKDF-Expand.
-  • 𝛾coll = ( 𝑞 + 1) max𝑎,𝑇 Pr𝑟 [dh( 𝑎, dh( 𝑟, base)) = dh( 𝑎, 𝑇 )], 𝛾create = 48𝑞 max𝑇, 𝑄≠0 Pr𝑟 [dh( 𝑟, 𝑇 ) = 𝑄 ],
-    and 𝛾guess = 6𝑞 max𝑃 Pr𝑥 [dh( 𝑥, base) = 𝑃 ], each at most about 𝑞 · 2−244 for X25519.
+S4.8. Refinement Preservation
 
-The members of 𝐷, including the simulators and the epoch-0 and uniform-start distinguishers, satisfy
-the cost budget of Lemma 2.
-
-
-C.10. SHA-512 Random-Oracle Reductions for XEdDSA
-
-Outside the trusted base, we mechanize SHA-512 random-oracle reductions from GapDhWithSign
-and GapSigEufCma to standalone X25519 Gap-DH modulo the cofactor 8 for libsignal’s random-
-ized XEdDSA signer xeddsaSignRef [79, 95, 35]. Let
-
-                       ℓ = 2252 + 27742317777372353535851937790883648493
-
-be the Curve25519/Ed25519 subgroup prime. Under Appendix C.7 and an abstract prime-order
-group-algebra witness XeddsaCurveLaws pairing the Montgomery and Edwards encodings over
-ℤ/ℓℤ, XeddsaSignRoundtrip proves sign-then-verify correctness both for concrete SHA-512 and in
-the lazy SHA-512 random-oracle model, and shows that instantiating signing with xeddsaSignRef
-preserves Appendix C.7.
-    Loss terms and reduction bounds. Let 𝑟wide = 2512 mod ℓ and let 𝛿wide = 𝑟wide ( ℓ − 𝑟wide )/( ℓ · 2512 ) <
-2 −261 be the total-variation distance between a 512-bit SHA-512 digest reduced modulo ℓ and uniform
-ℤ/ℓℤ. For an adversary making 𝑞ro direct SHA-512 queries, 𝑞ver verification queries, 𝑞psig primitive
-signing queries, and 𝑞𝑆 challenger signing queries, let 𝑞 𝐻 = 𝑞ro + 𝑞ver + 𝑞psig be the effective challenge-
-hash budget, and define the zero-knowledge signing simulation loss and challenge modular-reduction
-loss:
-                                                 𝑞𝑆 (2𝑞 𝐻 + 3𝑞𝑆 )                  𝑞𝑆 ( 𝑞𝑆 + 𝑞 𝐻 )
-                           Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) =                      + 𝑞𝑆 𝛿wide +                   ,
-                                                      2512                                ℓ
-                              Δmod ( 𝑞 𝐻 ) = ( 𝑞 𝐻 + 1) 𝛿wide .
-
-In the SHA-512 random-oracle games GapDhWithSignRo and GapSigEufCmaRo, program-
-ming the Fiat–Shamir oracle yields two reductions from GapDhWithSignRo to standalone
-X25519 Gap-DH: a single-run reduction 𝐵1 (GapDhWithSignRoBound1A, 𝑞ddh ( 𝐵1 ) ≤ 𝑞ddh ( 𝐴),
-𝑞prim ( 𝐵1 ) ≤ 𝑞prim ( 𝐴)) that guesses the challenge key’s Edwards sign bit, and a two-run reduction 𝐵1′
-(GapDhWithSignRoBound1B, 𝑞ddh ( 𝐵1′ ) ≤ 2𝑞ddh ( 𝐴) + 1, 𝑞prim ( 𝐵1′ ) ≤ 2𝑞prim ( 𝐴)) that checks its first
-candidate via the decisional DH oracle:
-                                  GapDH+Sign
-                             AdvRO               ( 𝐴) ≤ 2 AdvGapDH ( 𝐵1 ) + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) ,
-                                  GapDH+Sign
-                             AdvRO               ( 𝐴) ≤ AdvGapDH ( 𝐵1′ ) + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) .
-
-For GapSigEufCmaRo, rewinding 𝐴 at its target challenge query via the VCVio general Forking
-Lemma [97] (𝑞ddh ( 𝐵2 ) ≤ 2𝑞ddh ( 𝐴), 𝑞prim ( 𝐵2 ) ≤ 2𝑞prim ( 𝐴) + 1), extracting the secret scalar modulo ℓ
-up to sign by 2-special soundness, and lifting it to a clamped 32-byte X25519 scalar establishes both
-the quadratic bound (GapSigEufCmaRoBoundQuad)
-      (︂ 𝜀′     1 )︂                                               Sig+DDH
-   𝜀′                ≤ 2 AdvGapDH ( 𝐵2 ) ,      𝜀′ = max 0, AdvRO          ( 𝐴) − Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) − Δmod ( 𝑞 𝐻 ) ,
-                                                          (︁                                                      )︁
-              −
-        𝑞𝐻 + 1 ℓ
-
-and the closed-form bound (GapSigEufCmaRoBound)
-                                                           𝑞𝐻 + 1
-                            √︃
-              Sig+DDH
-          AdvRO       ( 𝐴) ≤ 2( 𝑞 𝐻 + 1) AdvGapDH ( 𝐵2 ) +        + Δsim ( 𝑞𝑆 , 𝑞 𝐻 ) + Δmod ( 𝑞 𝐻 ) .
-                                                                           ℓ
-
-                                                                                                                 56
-
-## Page 57
-
-AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level
-
-
-
-A concrete group model over ℤ/ℓℤ witnesses joint satisfiability of Appendix C.7 and XeddsaCurveLaws,
-and known-answer tests over GF(2255 − 19) with FIPS 180-4 SHA-512 check byte-exact agreement
-with libsignal v0.105.4 test vectors.
-    Model boundaries. Four boundaries separate these standalone reductions from Lemma 1 and
-Theorem 2: (a) Appendix C.7 does not pin the primitive signing function to xeddsaSignRef, since
-libsignal-cli only verifies received bundle signatures; (b) XeddsaCurveLaws is not proved
-for concrete GF(2255 − 19) Curve25519/Ed25519 arithmetic, as curve25519-dalek lies outside
-the binary proof scope (§5.2.4); (c) the primitive bridge in the binary theorem instantiates SHA-
-512
-√︃ as the concrete Merkle–Damgård hash function rather than a lazy random oracle; and (d) the
-  2( 𝑞 𝐻 + 1) AdvGapDH ( 𝐵2 ) Forking-Lemma loss makes the signature reduction qualitative rather than
-concrete-tight at deployment budgets ( 𝑁id = 220 , 𝑞 𝐻 = 264 ).
+Refinement preservation is proved once, generically over the run relation: the ten DyLean model
+theorems together with trace refinement up to collisions imply Theorem 2. Machine code enters only
+through refinement, so recompiling libsignal-cli requires re-proving binary refinement without
+re-proving any symbolic security query.
+    The proof has two parts. First, every model trace ms explaining a machine-code trace 𝜏 is reachable
+in the composed DyLean model, so all ten model theorems apply to ms. Second, every term derivable
+by the machine-code attacker under an explanation—seeded by setup public values, observed bundles,
+wire messages and leaked or inverted secrets—is contained in the model attacker’s knowledge on
+ms. Each leak or invert matches a revealing model transition, and model invariants confirm that
+values resent by libsignal (such as Alice’s ephemeral key and Kyber ciphertext across repeated
+prekey messages, and Bob’s one-time prekey) were already sent earlier on the model trace.
+     All ten queries transfer because of their logical polarity: each either omits attacker knowledge
+altogether (authentication, peer authentication, KCI resistance) or uses knowledge only as a hypothesis
+(“if the attacker knows 𝑘, then a trace-event excuse holds”), while every excuse inspects only logged
+trace events. Knowing less can never break such a query. When a trace reaches a collision at run 𝑒
+after prefix 𝜏1 , the same argument establishes all ten security queries on every explanation of 𝜏1 , so a
+collision voids guarantees only from the colliding run onward.
 
 
 
 
-                                                                                                    57
+                                                                                                        56

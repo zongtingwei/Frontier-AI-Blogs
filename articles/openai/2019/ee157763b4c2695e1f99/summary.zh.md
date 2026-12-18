@@ -1,22 +1,27 @@
 ---
 article_id: ee157763b4c2695e1f99
-source_content_hash: ccf77779ae029585fa8178e9695bf41d7c0996fb911e492ea0f6ba2816da460a
-generated_at: '2026-11-13T07:49:57+00:00'
+source_content_hash: fce611fb096c48ea0d7d45a3f6dd8f488b5873a6df5268c6c66f01ed97560b06
+generated_at: '2026-12-18T02:47:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c3934a80f929b6
-source_anchor: The surprising power of today’s RL algorithms comes at the cost of
-  massive amounts of experience,
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fce611fb096c48ea0d7d
+source_anchor: won two back-to-back games versus the world champion Dota 2 team
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:23+00:00'
+  source_content_hash: fce611fb096c48ea0d7d45a3f6dd8f488b5873a6df5268c6c66f01ed97560b06
+  reading_scope: full_text
 ---
 
-# OpenAI Five 击败 Dota 2 世界冠军
+# OpenAI Five 击败 Dota 2 世界冠军队伍 OG
 
-文章报告 OpenAI Five 在现场连续两局击败世界冠军 OG，并展示了未经专门合作训练便与人类组队的能力。官方将主要进步归于训练规模，称该版本经过十个月、约四万五千年等量的模拟自博弈，训练计算量较此前阶段增加八倍。团队还介绍跨模型与游戏规则变更的持续训练工具，并宣布当时计划通过 Arena 公开实验检验系统能否被稳定击败。
+博客报告 OpenAI Five 在 OpenAI Five Finals 活动中连胜世界冠军 Dota 2 战队 OG 两局，官方称其为首个在直播中击败电竞职业选手的 AI。该版本相比 2018 年 The International 时期使用了 8 倍训练算力，累计消耗 800 petaflop/s-days、约 45,000 年 Dota 自我对弈经验，对 TI 版本胜率达 99.9%。模型自 2018 年 6 月起持续训练，跨模型规模和游戏规则变更实现迁移；合作模式展示了零样本迁移，可与人类组队。博客还宣布 OpenAI Five Arena 公开测试（2019 年 4 月 18–21 日）并宣布退役该竞技版本。
 
-**阅读价值：**为大规模强化学习工程提供长期训练、参数迁移和公开对抗测试的案例，也展示了自博弈策略向人机组队迁移的可能性。
+**阅读价值：**了解当时大规模深度强化学习（Rapid 系统上运行 PPO）在复杂游戏中的实际成果、算力投入、迁移学习做法与公开测试安排，可作为 RL 规模化研究的历史案例参考。
 
-**证据与限制：**决赛版本仅使用 17 名英雄，扩展英雄池尚未达到职业水平；人机合作体验主要来自展示与测试者反馈，且训练所需的大量经验限制了现实推广。
+**证据与限制：**博客为 OpenAI 官方自我报告，Arena 能否被利用等问题在当时尚未验证；扩大到 25 个英雄的训练未能达到职业水平且原因未查明；训练需海量模拟经验，作者承认减少经验量是 RL 的待解难题。
 
 [原文](https://openai.com/index/openai-five-defeats-dota-2-world-champions)

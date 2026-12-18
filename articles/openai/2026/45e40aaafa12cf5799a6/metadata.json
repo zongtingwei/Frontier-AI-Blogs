@@ -52,11 +52,15 @@
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
   "content_updated_at": "2026-12-18T02:28:05+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-18T02:28:05+00:00",
   "report_authority": "official_hub",
-  "tag_evidence": {},
+  "tag_evidence": {
+    "llm": "GPT-6.1 Terra is a fast, efficient model for high-volume professional work, with strong image analysis and computer use capabilities. This system card addendum provides updates on the baseline safety metrics and evaluation results"
+  },
   "ownership": {
     "version": 1,
     "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
@@ -67,5 +71,6 @@
     "evidence": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
     "method": "official_publication_url",
     "checked_at": "2026-12-18T02:28:05+00:00"
-  }
+  },
+  "classification_input_hash": "b2c15ab7919a30d7ff80162361605a0a63c394f794e42cca9a202ff2794a6884"
 }

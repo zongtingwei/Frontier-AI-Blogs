@@ -1,22 +1,27 @@
 ---
 article_id: 881e79a7db84e4ddaf62
-source_content_hash: 27d75c02393df7daeabd70acc45b63beac676405eb4056ec340a937b74b30bed
-generated_at: '2026-11-13T07:52:11+00:00'
+source_content_hash: 6868d9708b1b27c018b2d03ca7aedfd3b1b81f558eece612a38a132ac873ded0
+generated_at: '2026-12-18T02:47:54+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9053809617a4d8
-source_anchor: OpenAI Five plays 180 years worth of games against itself every day,
-  learning via self-play.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 6868d9708b1b27c018b2
+source_anchor: Our team of five neural networks, OpenAI Five, has started to defeat
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T02:47:54+00:00'
+  source_content_hash: 6868d9708b1b27c018b2d03ca7aedfd3b1b81f558eece612a38a132ac873ded0
+  reading_scope: full_text
 ---
 
-# OpenAI Five：通过自我对弈学习团队竞技
+# OpenAI Five：五个神经网络在 Dota 2 中战胜业余人类队伍
 
-文章介绍由五个神经网络组成的 OpenAI Five：它通过大规模 PPO 自我对弈训练，不使用人类对局数据，并在受限规则下击败业余队伍、赢下部分半职业队训练赛。系统为每个英雄配置独立 LSTM，通过奖励设计、训练随机化及逐步提高团队奖励权重，学会协作和长期策略。当时挑战顶尖职业队仍是目标，文中尚未报告该目标实现。
+博客介绍 OpenAI Five（五个神经网络组成的队伍）已开始在有条件限制下击败 Dota 2 业余人类队伍，目标是当年 8 月在受限英雄池下挑战顶级职业选手。系统每天自博弈相当于 180 年的游戏量，使用放大的 Proximal Policy Optimization 在 256 GPU 和 128,000 CPU 核心上训练，每个英雄用独立 LSTM，不使用人类数据或搜索。博客称这表明强化学习在大规模算力下可实现长时程规划，无需根本性新算法，但当前版本存在禁用隐身、仅 5 个无敌信使等限制，且 last-hitting 水平仅约为 Dota 玩家中位数。
 
-**阅读价值：**为研究长时程强化学习、多智能体协作及分布式训练提供具体案例，也展示了历史对手采样和环境随机化如何辅助探索。
+**阅读价值：**可了解 Dota 2 作为 AI 基准的四个难点（长时程、部分可观测、高维动作与观察空间）及对应的技术方案，包括 γ 衰减到半衰期五分钟、随机化训练、20% 对抗历史版本防止策略坍缩、team spirit 超参数协调五个网络，以及 Rapid 通用 RL 训练系统的 rollout/optimizer 架构，对研究大规模自博弈训练有参考价值。
 
-**证据与限制：**结果来自受限英雄与游戏机制下的比赛；出装、技能升级和信使管理仍含脚本。系统直接读取游戏状态且反应快于人类，尚不能据此证明完整职业赛能力或现实任务泛化。
+**证据与限制：**战绩仅限于受限制规则下的业余、半职业队伍及公司内部队伍，未击败顶级职业选手；AI 直接读取结构化游戏状态而非像素，操作速度与反应时间（约80ms）优于人类，与人类条件不完全对等；目标和升级路线（如备战 The International）仅为当时计划，博客未报告最终结果。
 
 [原文](https://openai.com/index/openai-five)

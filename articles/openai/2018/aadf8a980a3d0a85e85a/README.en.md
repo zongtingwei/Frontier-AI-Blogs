@@ -1,17 +1,17 @@
-# OpenAI Scholars 2019: Applications open
+# OpenAI Scholars 2019: Applications Open
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-10-11
 
-The article describes the second OpenAI Scholars cohort, offering 6 to 10 funded spots for individuals from underrepresented groups to study deep learning full-time for three months and complete an open-source project. Support included a monthly stipend of $7,500, $25,000 in AWS credits, weekly mentorship, and an interview for a full-time OpenAI role upon completion. No machine learning experience was required, but applicants needed US work authorization, US residence during the program, Python skills, and relevant math foundations, with selection assessing technical ability, self-direction, and community-building.
+OpenAI announced the second cohort of its Scholars program, offering 6–10 spots to applicants from groups underrepresented in science and engineering to study deep learning full-time for three months and open-source a project. The program provides a $7,500 monthly stipend (February 1 to May 2, 2019), $25,000 in AWS credits, weekly 1:1 video mentorship, Slack community access, and a guaranteed full-time interview at OpenAI upon completion. Applications opened October 11, 2018 and closed November 30, reviewed on a rolling basis, with Demo Day on May 14.
 
 ## Practical use
 
-Useful for comparing that cohort's funding, entry requirements, and selection criteria, and for its design combining mentorship, public projects, and career pathways.
+Helps prospective applicants understand the 2019 program's eligibility requirements, offerings, and timeline so they can check their qualifications and prepare application materials.
 
 ## Evidence and limitations
 
-Content reflects historical application arrangements; the guaranteed interview did not guarantee hire. Descriptions of first-cohort participants working in the field lack systematic employment statistics or program-effect evaluation.
+Applicants must be members of underrepresented groups in science and engineering; have US work authorization and be located in a US timezone during the program, with in-person attendance preferred. Python programming ability and understanding of specified calculus and linear algebra materials are required, though no machine learning experience is needed.
 
 [Source](https://openai.com/index/openai-scholars-2019)

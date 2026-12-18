@@ -1,30 +1,29 @@
 ---
 article_id: e603f49506154d376a1d
-source_content_hash: 9f537766c1ec9f7b19295756ac89c244bf5b8b2b69e27674396a876ad0570ca2
-source_summary_hash: cad6253a57da1e77fadfdcbd8d3e6767fafa578f1e3b79ed6be5dd4f5c4e8b07
-generated_at: '2026-11-13T10:56:13+00:00'
+source_content_hash: e276aacf382dab35c887750fae325fa0203d2f94dbbdd02fbf36b3789fe68bd3
+source_summary_hash: 0890f7f640238fd2c6d6bb70dc52049bf4241f9d82b3b3a1b78e24f9c3c1ee3e
+generated_at: '2026-12-18T02:48:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: MuseNet was not explicitly programmed with our understanding of music,
-  but instead discovered patterns of harmony,
+source_anchor: can generate 4-minute musical compositions with 10 different instruments
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: d836f522c38161fa8cadf8ebb1a093bb12989fead1046b2c48eb23ec449b4d0a
+  checked_at: '2026-12-18T02:49:51+00:00'
+  input_hash: 17398b0398b0c277c24cb7d1f14628e9481e4de058db053496be0a16c4f243f5
 ---
 
 # MuseNet
 
-The article introduces MuseNet, which learns musical patterns by predicting the next token in large collections of MIDI files and can generate four-minute pieces with up to ten instruments while blending different musical styles. The model uses a 72-layer network with a 4096-token context, controls generation via composer and instrumentation tokens, and incorporates structural information such as timing, chords, and piece position. It also covers data augmentation, sample curation, and the simple and advanced modes of the demo interface at the time.
+MuseNet is a Sparse Transformer (72 layers, 24 attention heads, 4096-token context) using GPT-2-style unsupervised next-token prediction to learn harmony, rhythm, and style from hundreds of thousands of MIDI files. It can generate pieces up to 4 minutes long with 10 instruments, blending styles from country to Mozart and the Beatles. Training data came from ClassicalArchives, BitMidi donations, and the MAESTRO dataset, with augmentation via transposition, volume changes, and mixup, plus an inner critic to filter generated samples; at the time, a simple mode played pre-generated samples and an advanced mode let users interact directly with the model.
 
 ## Practical use
 
-Serves as a technical reference for symbolic music generation, covering MIDI encoding, style conditioning, structural embeddings, and data augmentation, and can inspire style experimentation in music creation.
+Useful for understanding long-context music generation with Sparse Transformers, including composer/instrument conditional tokens, MIDI encoding schemes (chordwise, byte pair encoding), embedding designs, and data augmentation techniques—applicable to music generation research or evaluating long-range structural ability.
 
 ## Evidence and limitations
 
-Specified instruments are only probabilistic guidance and may not be strictly followed; uncommon style and instrumentation combinations perform worse, and the showcased samples do not constitute a systematic evaluation of musical quality.
+Published in 2019, the model and online demo reflect that era and may not be accessible or functional today. Requested instruments are only soft preferences, uncommon style-instrument combinations (e.g., Chopin with bass and drums) generate poorly, and the post offers no reproducible evaluation data.
 
 [Source](https://openai.com/index/musenet)

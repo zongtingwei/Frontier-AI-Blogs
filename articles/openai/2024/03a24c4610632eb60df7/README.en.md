@@ -1,17 +1,17 @@
-# Match Group: Using ChatGPT Enterprise for Cross-Team Collaboration
+# Match Group's Enterprise Adoption of ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-03-06
 
-The article describes Match Group rolling out ChatGPT Enterprise to thousands of employees for cross-language communication, cross-functional prototyping, debugging, documentation, and API design. Teams also experimented with having GPT-4 simulate user feedback from UI wireframes and explored custom GPTs retrieving internal documents; managers cited cases such as an engineer developing an iOS app for the first time completing a prototype in a day to illustrate observed learning and collaboration benefits.
+Match Group (parent of Tinder, Hinge, and OkCupid) rolled out ChatGPT Enterprise to thousands of employees and is exploring product features built on the OpenAI API to help users create more authentic dating profiles. Use cases include non-coders building prototypes, design teams running simulated usability tests with GPT-4's multimodal input of wireframes and user personas, engineers fixing bugs, writing documentation, and designing APIs, translation support for Seoul and Japan teams, and custom GPTs for retrieving internal documents. The post cites one engineer building an iOS app prototype in a day, something he had never done before.
 
 ## Practical use
 
-Provides a reference for enterprise AI adoption scenarios, helping identify collaboration barriers in language, coding skills, and knowledge retrieval, and corresponding pilot directions.
+Offers a concrete picture of enterprise-scale ChatGPT rollout scenarios—prototyping, simulated user testing, engineering efficiency, translation collaboration, and internal knowledge retrieval—useful for assessing how companies deploy AI internally.
 
 ## Evidence and limitations
 
-Benefits rest mainly on manager statements and anecdotes without systematic controlled evaluation; simulated user research is not real user testing, and the internal knowledge GPT and some product applications remained exploratory.
+This is a self-reported case from Match Group in partnership with OpenAI; efficiency and employee satisfaction claims are company-reported with no quantitative data or independent verification, and the one-day iOS prototype is anecdotal. Simulated usability testing also cannot replace research with real users.
 
 [Source](https://openai.com/index/match-group)

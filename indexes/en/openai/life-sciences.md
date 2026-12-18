@@ -2,22 +2,22 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**73 blog posts** · English summaries and archived originals
+**75 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 43 |
+| [2026](#2026) | 44 |
 | [2025](#2025) | 14 |
-| [2024](#2024) | 13 |
+| [2024](#2024) | 14 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 2 |
 
 ## 2026
 
 <details>
-<summary>View 43 blog posts</summary>
+<summary>View 44 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 blog post</summary>
@@ -44,12 +44,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 3 blog posts</summary>
+<summary><strong>2026-10</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;23 | [Anima uses GPT-6 and GPT-Live to help clinics cut call wait times by at least 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.en.md) | [↗](https://openai.com/index/anima) | [Chinese](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) |
 | 2026&#8209;10&#8209;21 | [Using thousands of AI agents to uncover new leads in biological data](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.en.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) | [Chinese](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) |
+| 2026&#8209;10&#8209;20 | [OpenAI Acquires Orchestra Bio: A Drug Development Coordination Platform for Biopharma](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.en.md) | [↗](https://openai.com/index/openai-to-acquire-orchestra-bio) | [Chinese](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.md) |
 | 2026&#8209;10&#8209;15 | [Bringing GPT-Rosalind to academic research labs](../../../articles/openai/2026/32165ee6af8945a5bd83/README.en.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) | [Chinese](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) |
 
 </details>
@@ -234,7 +235,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 13 blog posts</summary>
+<summary>View 14 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 1 blog post</summary>
@@ -294,12 +295,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-03</strong> · 2 blog posts</summary>
+<summary><strong>2024-03</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;03&#8209;13 | [Healthify](../../../articles/openai/2024/719ea4e0bf68791853fb/README.en.md) | [↗](https://openai.com/index/healthify) | [Chinese](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) |
 | 2024&#8209;03&#8209;06 | [Lifespan: Using GPT-4 to Simplify Surgical Consent Forms](../../../articles/openai/2024/eef4ca315747d64481f4/README.en.md) | [↗](https://openai.com/index/lifespan) | [Chinese](../../../articles/openai/2024/eef4ca315747d64481f4/README.md) |
+| 2024&#8209;03&#8209;06 | [Paradigm: Using GPT-4 to Parse Medical Records to Accelerate Clinical Trial Enrollment](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.en.md) | [↗](https://openai.com/index/paradigm) | [Chinese](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.md) |
 
 </details>
 

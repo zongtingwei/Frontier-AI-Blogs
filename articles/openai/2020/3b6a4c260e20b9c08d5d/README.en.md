@@ -4,14 +4,14 @@
 
 Published: 2020-06-11
 
-The article introduces the OpenAI API, launched in private beta in 2020, offering a general text-input/text-output interface to GPT-3 family models, adaptable to tasks via few-shot examples, fine-tuning data, or human feedback. OpenAI cited commercialization, lowering barriers to model use, and easier abuse control as the main reasons for choosing an API release. The article also describes the review process, access restrictions, human oversight, and bias research arrangements at the time.
+This is OpenAI's 2020 launch page introducing the OpenAI API. It describes a general "text in, text out" interface where users can prompt the model with a few examples to complete tasks, and can further tune performance on specific tasks with custom datasets or human feedback. At the time the API ran the GPT-3 family of models, launched as a private beta requiring review before production use, and terminated access for uses like harassment, spam, radicalization, and astroturfing.
 
 ## Practical use
 
-Useful for understanding how early language model services interacted with users and the deployment approach combining controlled access, application review, and ongoing monitoring.
+Helps readers understand the three reasons OpenAI gave at the time for choosing an API over open-sourcing the models (commercialization funding research, lowering the barrier for smaller organizations, and easier misuse control), as well as its production review and harmful-bias mitigation measures.
 
 ## Evidence and limitations
 
-This is a historical product and governance description, not a statement of current features or policies; the article itself notes that task performance varies with complexity, models retain bias, and safety measures cannot foresee all consequences.
+This is a historical 2020 page; the API was then in private beta, so current features, models, and access policies should follow official documentation. The commercial and safety statements are OpenAI's own claims.
 
 [Source](https://openai.com/index/openai-api)
