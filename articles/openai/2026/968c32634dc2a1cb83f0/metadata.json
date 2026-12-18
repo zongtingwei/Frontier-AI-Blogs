@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:34.442Z",
+  "sitemap_lastmod": "2026-12-18T02:22:52.292Z",
   "title": "Perplexity trusts GPT‑6 Astra with end-to-end systems",
   "published_at": "2026-09-14",
-  "last_attempt_at": "2026-12-09T00:46:00+00:00",
+  "last_attempt_at": "2026-12-18T02:26:35+00:00",
   "last_error": null,
   "path": "articles/openai/2026/968c32634dc2a1cb83f0",
   "feed_published_at": "2026-09-14",
@@ -26,26 +26,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-09-14",
-  "content_hash": "42c24b01f9a6a401748dacdbb2d99786c9d4928720da7513ce21d05abc8b651c",
-  "word_count": 253,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
+  "content_hash": "e4523ccbde75ef8a45115f08713c3a62fceabca50dba351c041890e96cdeef08",
+  "word_count": 259,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "We’re actually able to trust it with full end-to-end systems and check in on it much less frequently than previous generations of models.",
-    "productivity": "he asks GPT‑6 Astra to build a small testing program around an application."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-  "last_checked_at": "2026-12-09T00:46:06+00:00",
+  "last_checked_at": "2026-12-18T02:26:37+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:42+00:00",
-  "content_updated_at": "2026-11-13T05:15:42+00:00",
-  "classification_input_hash": "e96bfd66b8af96301facc7bb039851114d65286f85db096d0be806a6ac3aaffb",
+  "content_updated_at": "2026-12-18T02:26:37+00:00",
   "aliases": [],
   "resource_links": [
     {

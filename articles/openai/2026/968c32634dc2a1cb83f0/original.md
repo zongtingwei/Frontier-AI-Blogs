@@ -12,6 +12,8 @@ But the real challenge, according to Johnny, is taking those informational aspec
 
 “We can have the model craft communications, edit real-world systems, and monitor our production software in a way that previous generations were not able to.”
 
+## Letting the model do the testing
+
 For Johnny, one of the most useful applications of AI is testing code. With limited time to test manually, he asks GPT‑6 Astra to build a small testing program around an application.
 
 The model generates realistic responses like those another service would send, for example, a language model API or a connector. By standing in for those services, the model can check how the application responds and test the workflow from start to finish.

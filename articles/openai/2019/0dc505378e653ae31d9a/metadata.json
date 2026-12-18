@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-03T08:01:45.942Z",
+  "sitemap_lastmod": "2026-12-18T02:08:35.261Z",
   "title": "OpenAI Scholars 2020: Applications open",
   "published_at": "2019-10-11",
-  "last_attempt_at": "2026-12-13T10:08:32+00:00",
+  "last_attempt_at": "2026-12-18T02:26:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-scholars-2020",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ac08a9aec8839f77112b84cb3cc08a9a35db413b8ec98e1897d72b8a746be10c",
-  "word_count": 730,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "a 4-month full-time program where we provide stipends and mentorship to 8 individuals from underrepresented groups to study deep learning and open-source a project"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "69c0bbd6245f911e722407679af2fd69f3742753a747507e501a1e87d6c6fc51",
+  "word_count": 652,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/openai-scholars-2020",
-  "last_checked_at": "2026-12-13T10:08:35+00:00",
+  "last_checked_at": "2026-12-18T02:26:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:14+00:00",
-  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-12-18T02:26:57+00:00",
   "path": "articles/openai/2019/0dc505378e653ae31d9a",
   "feed_published_at": "2019-10-11",
-  "classification_input_hash": "56353a8e5c90f2a774d1edf81499371bbc2c484fa1aefd6c98f241a682893784",
   "aliases": [],
   "resource_links": [
     {

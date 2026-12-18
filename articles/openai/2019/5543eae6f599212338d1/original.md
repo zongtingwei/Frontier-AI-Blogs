@@ -17,6 +17,8 @@ To address these challenges, we built our Neural MMO to meet the following crite
 - **Efficiency**: The computational barrier to entry is low. We can train effective policies on a single desktop CPU.
 - **Expansion**: Similarily [to(opens in a new window)](https://oldschool.runescape.com/) [existing(opens in a new window)](https://worldofwarcraft.com/en-us/) [MMOs(opens in a new window)](https://en.wikipedia.org/wiki/Massively_multiplayer_online_game), our Neural MMO is designed to update with new content. Current core features include procedural generation of tile-based terrain, a food and water foraging system, and a strategic combat system. There is an opportunity for open-source driven expansion in the future.
 
+## The environment
+
 **Players** *(agents)* may join any available **server** *(environment)*, each containing an automatically generated tile-based game map of configurable size. Some tiles, such as food-bearing forest tiles and grass tiles, are traversable. Others, such as water and solid stone, are not. Agents spawn at a random location along the edges of the environment. They must obtain food and water, and avoid combat damage from other agents, in order to sustain their health. Stepping on a forest tile or next to a water tile refills a portion of the agent’s food or water supply, respectively. However, forest tiles have a limited supply of food, which regenerates slowly over time. This means that agents must compete for food tiles while periodically refilling their water supply from infinite water tiles. Players engage in combat using three combat styles, denoted *Melee, Range,* and *Mage* for flavor.
 
 **Input**: Agents observe a square crop of tiles centered on their current position. This includes tile terrain types and the select properties (health, food, water, and position) of occupying agents.
@@ -25,23 +27,37 @@ To address these challenges, we built our Neural MMO to meet the following crite
 
 ![Grouped visualizations of the game creation process](https://images.ctfassets.net/kftzwdyauwt9/9a823d25-9eed-4951-9f9b167afa65/7d639250b4925ff7641055d1c349d54a/Screen-Shot-2019-02-21-at-10.48.37-AM.png?w=3840&q=90&fm=webp)
 
+## The model
+
 As a simple baseline, we train a small, fully connected architecture using [vanilla policy gradients(opens in a new window)](https://spinningup.openai.com/en/latest/algorithms/vpg.html), with a value function baseline and reward discounting as the only enhancements. Instead of rewarding agents for achieving particular objectives, agents optimize only for their **lifetime** *(trajectory length)*: they receive reward 1 for each tick of their lifetime. We convert variable length observations, such as the list of surrounding players, into a single length vector by computing the maximum across all players ([OpenAI Five](https://openai.com/five/) also utilized this trick). The source release includes our full distributed training implementation, which is based on [PyTorch(opens in a new window)](https://pytorch.org/) and [Ray(opens in a new window)](https://ray.readthedocs.io/en/latest/#).
+
+## Evaluation results
 
 ![Four line graphs compare lifetime in tournament across different opponent population sizes at train time, showing that agents trained with larger opponent populations generally perform better across tournament sizes.](https://images.ctfassets.net/kftzwdyauwt9/1579637b-01b6-4144-e05fcf9c80cb/b162d918031a4bdb52d70c655859b5cf/Screen-Shot-2019-02-21-at-3.56.31-PM.png?w=3840&q=90&fm=webp)
 
 Agents’ policies are sampled uniformly from a number of populations—agents in different populations share architectures, but only agents in the same population share weights. Initial experiments show that agent competence scales with increasing multiagent interaction. Increasing the maximum number of concurrent players magnifies exploration; increasing the number of populations magnifies niche formation—that is, the tendency of populations to spread out and forage within different parts of the map.
 
+### Server merge tournaments: Multiagent magnifies competence
+
 There is no standard procedure among MMOs for evaluating relative player competence across multiple servers. However, MMO servers sometimes undergo merges where the player bases from multiple servers are placed within a single server. We implement “tournament” style evaluation by merging the player bases trained in different servers. This allows us to directly compare the policies learned in different experiment settings. We vary test time scale and find that agents trained in larger settings consistently outperform agents trained in smaller settings.
 
+### Increased population size magnifies exploration
+
 In the natural world, competition among animals can incentivize them to spread out to avoid conflict. We observe that map coverage increases as the number of concurrent agents increases. Agents learn to explore only because the presence of other agents provides a natural incentive for doing so.
+
+### Increased species count magnifies niche formation
 
 ![Three panels compare agent movement patterns on a game map, showing that training with 8 species leads to broader and more diverse visitation across the environment than training with a single species.](https://images.ctfassets.net/kftzwdyauwt9/a40d2564-7360-461b-d9748a069305/7f33e2df5eb4a1ca1fdfb3ba48d11758/Screen-Shot-2019-02-21-at-1.13.45-PM.png?w=3840&q=90&fm=webp)
 
 Given a sufficiently large and resource-rich environment, we found different populations of agents separated across the map to avoid competing with others as the populations increased. As entities cannot out-compete other agents of their own population (i.e., agents with whom they share weights), they tend to seek areas of the map that contain enough resources to sustain their population. Similar effects were also independently observed in [concurrent multiagent research by DeepMind(opens in a new window)](https://arxiv.org/abs/1812.07019).
 
+## Additional insights
+
 ![Heatmaps visualize spatial value distributions around agents.](https://images.ctfassets.net/kftzwdyauwt9/fd8119d1-2ce7-42f5-79ce36f587b7/bb6102a08069b40336899010df8384ee/Screen-Shot-2019-03-04-at-8.24.55-AM.png?w=3840&q=90&fm=webp)
 
 We visualize agent-agent dependencies by fixing an agent at the center of a hypothetical map crop. For each position visible to that agent, we show what the value function would be if there were a second agent at that position. We find that agents learn policies dependent on those of other agents, in both the foraging and combat environments. Agents learn “bull’s eye” avoidance maps to begin foraging more effectively after only a few minutes of training. As agents learn the combat mechanics of the environment, they begin to appropriately value effective engagement ranges and angles of approach.
+
+## Next steps
 
 Our Neural MMO resolves two key limitations of previous game-based environments, but there are still many left unsolved. This Neural MMO strikes a middle ground between [environment](https://openai.com/five/) [complexity(opens in a new window)](https://deepmind.com/blog/alphastar-mastering-real-time-strategy-game-starcraft-ii/) and [population(opens in a new window)](https://arxiv.org/abs/1712.00600) [scale(opens in a new window)](https://arxiv.org/abs/1709.04511). We’ve designed this environment with open-source expansion in mind and for the research community to build upon.
 

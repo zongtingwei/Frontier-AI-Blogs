@@ -24,11 +24,15 @@ Over a hundred thousand employees across Oracle are using ChatGPT Work and Codex
 
 “We’ve built our talent market intelligence tool using ChatGPT Work, and it’s really revolutionized how we do the front end of our recruitment process.”
 
+## Making recruiting research more efficient
+
 The talent acquisition team used ChatGPT Work to build a talent market intelligence tool that takes a job description, researches comparable roles, benchmarks compensation, and assesses the talent pool across relevant locations. The tool arms the recruiter with valuable information that they need going into a conversation with the hiring manager, information that previously took 2–4 days to compile.
 
 “We’ve gone from zero to a hundred,” says Jan Ackerman, Senior Vice President and Global Head of Talent Acquisition at Oracle. “Now we’re able to sit down and prep for about 15 to 20 minutes using the tool that we’ve built using \[ChatGPT\] Work.”
 
 Not only is the process faster, but it’s also more consistent. Recruiters used to run the intake process differently from one search to the next, but with the talent market intelligence tool, the process is consistent, so every hiring manager has the same quality of data and insights, no matter which recruiter they worked with.
+
+## Business users get the answers they need faster
 
 The Oracle Applications Lab team, which helps run many of Oracle’s core business processes, built an ontology of the company’s objects, relationships, and rules, so a plain-language business question can be turned into a reliable SQL query with Codex. A business user describes the outcome they want, and Codex decides which internal systems to call, gathers the information, and returns an analysis, a report, or an application.
 
@@ -40,10 +44,14 @@ Even as Codex takes on more of the work, Lam is careful to note that none of thi
 
 “Business users now describe the outcome they want instead of hunting for a report. That is a major shift. I would even call it a business transformation.”
 
+## Leadership lessons
+
 While AI builds the tools, the people are still responsible for the output. A few lessons stand out:
 
 - **Give the correct guardrails.** “You have to still be very responsible about your system design, your architecture, your security, and how you would like Codex to structure the code for you,” says Lam.
 - **Provide prototypes instead of specs.** “Normally, I put \[my idea\] down on paper, but now I put it down in a prototype,” says Barry Shilmover, Vice President and Technical Advisor to the CIO.
 - **Own the code.** “If you don’t work alongside Codex, you’re going to get into a situation of having lots of code that is not going to be maintainable,” says Lam.
+
+## What’s next
 
 The Oracle team is completely shifting how the company operates with AI. Across recruiting, analytics, and engineering, each line of business described an outcome and let Codex and ChatGPT handle how the work gets done. With thousands of ChatGPT and Codex users already, Oracle employees use AI across countless work tasks. As Shilmover puts it, “I don’t know what the answer is because I don’t know what my next problem to solve will be. I just know that one of the first things I’ll do is I’ll leverage Codex to do that.”

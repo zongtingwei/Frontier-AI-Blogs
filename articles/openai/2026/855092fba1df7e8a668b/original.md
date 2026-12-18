@@ -16,6 +16,8 @@ With GPT‑5.6, GPT‑6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators tu
 
 The team’s first breakthrough was video templates. Now, 30% of creator sessions start from these templates or trending-format workflows. Building on this success, the company’s latest offering is Pollo Agent. It uses OpenAI models, including GPT‑6 Astra and GPT‑Image‑2.5, to provide a fully guided workflow for video creation, including this post-apocalyptic adventure from a Pollo AI user.
 
+## Turning the user’s creative intent into finished content
+
 Pollo Agent interprets the user’s rough ideas and visual references, and then develops storylines, scene flows, and scripts. CTO Peter Zhou says OpenAI models stood out for their ability to understand ambiguous creative inputs and their multimodal capability, sharing: “GPT‑5.6 performed especially well there.” The team also said they value the OpenAI API’s stability and release cadence.
 
 To balance reasoning depth, speed, and cost, Pollo AI uses GPT‑5.6 for routing and GPT‑6 Astra for more challenging work, such as developing a narrative or planning scene revisions. This model mix lets the system match the level of reasoning to the task based on the user’s prompt. Pollo AI reports that users spend more than 50% less time choosing or switching models, giving them more time for creativity.
@@ -23,6 +25,8 @@ To balance reasoning depth, speed, and cost, Pollo AI uses GPT‑5.6 for routing
 Pollo AI tests generative models against real user prompts and workflows, evaluating output quality, consistency, stylistic range, speed, and cost. GPT‑Image‑2.5 was selected to handle image generation, helping creators make posters, storyboards, and campaign visuals.
 
 “If we receive any task from a user to generate an image, we always use GPT-Image-2.5. It’s especially good at working with different types of characters and letters.”
+
+## Converting product photos into videos
 
 Pollo AI’s primary users are content creators, and the platform is especially popular for creating micro dramas with both AI and human actors. However, more marketers and business owners are starting to use Pollo AI to develop video content quickly and easily too.
 
@@ -32,6 +36,8 @@ One Pollo AI user wanted to use a product photo to make a fragrance ad that felt
 
 Using Photo to Video Ad, the user turned their starting image into a roughly 15-second video ad. The tool generated velvet textures, warm spotlights, and close-ups of the bottle to establish the mood across the sequence and ended it with the fragrance framed against deep red fabric.
 
+## Creating a luxury campaign with GPT‑Image‑2.5
+
 Another customer, a jewelry brand, wanted a bold editorial campaign image, but its budget could not stretch to a high-concept studio shoot.
 
 Using Pollo Agent and GPT‑Image‑2.5, the brand was able to turn its creative vision of its statement jewelry on a model seated beside a cheetah into reality. The tool framed the scene with dark drapery and warm lighting and ensured that the brand’s jewelry products were highly visible.
@@ -40,11 +46,15 @@ The customer got a finished luxury campaign visual with lower production effort,
 
 ![A jewelry campaign featuring a model beside a cheetah, framed by dark drapery and warm lighting.](https://images.ctfassets.net/kftzwdyauwt9/32Pcw6TvQIhF1I67ruCZAi/0ead54d5c890bdf29b1dc73237ca01b4/pollo-ai-jewelry-campaign.jpg?w=3840&q=90&fm=webp)
 
+## Turning product shots into magical worlds
+
 Pollo AI also makes it easy for customers to start with a product photo and leverage OpenAI models to turn it into an image that’s far more creative. For example, a beverage brand wanted its peach soda to feel playful and imaginative in an advertising campaign, but a standard studio product shot could not capture what the team had in mind.
 
 Using Pollo Agent and GPT‑Image‑2.5, which brings sharper details and faster generation to creative workflows, the team transformed a simple bottle image into a snowy miniature landscape, complete with a train, lizards, and sparkling droplets. The finished image created a playful scene the brand could use in its campaign.
 
 ![A peach soda bottle transformed into a snowy miniature landscape with a train, lizards, and sparkling droplets.](https://images.ctfassets.net/kftzwdyauwt9/3Hk9zuCKHDPnqEZgcPfypY/d83b6eecc5c764dd7b101b85ee401ae9/pollo-ai-beverage-campaign.jpg?w=3840&q=90&fm=webp)
+
+## What’s next for AI video
 
 Pollo wants AI video to become part of everyday content creation over the next 12 months. For Zhu, that depends on making it even easier to turn an idea into an asset ready to post, test, or use in a campaign, something Pollo AI is enabled to deliver with the continued improvement of OpenAI models and image generation.
 

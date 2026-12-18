@@ -20,9 +20,13 @@ For Parallel’s longest-running research tasks, getting a high-quality answer t
 
 “With Astra, we’ve demonstrated that you can get the same high-quality research much, much faster with fewer research calls and less tokens.”
 
+## Compiling six months of data twice as fast
+
 In one test of GPT‑6 Astra, Parallel asked its agent to research six different labor-market statistics across four states over six months. The agent had to search across multiple websites, collect information, and compile the findings into a single research report.
 
 GPT‑6 Astra was able to complete the work in half the time of prior models, with roughly 50% code cost reduction, while delivering the same quality of research.
+
+## Reaching high-quality answers in fewer steps
 
 Parallel also observed that GPT‑6 Astra made more focused searches and took fewer steps to reach a useful result.
 

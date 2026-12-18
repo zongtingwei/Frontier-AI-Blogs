@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-17T23:56:43.901Z",
+  "sitemap_lastmod": "2026-12-18T01:51:48.202Z",
   "title": "LY Corporation",
   "published_at": "2025-03-12",
-  "last_attempt_at": "2026-11-18T04:35:47+00:00",
+  "last_attempt_at": "2026-12-18T02:26:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ly-corporation",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "8000e3115eaccde404162991e24a250a7c5bfb674e59ea007b4568e640b2361e",
-  "word_count": 900,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "SeekAI leverages RAG to provide answers to employee inquiries by referencing internal workspaces and in-house documentation databases."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9e6e7b58642db9cfe16f12697bba8ecb86efc88cfbab7fe76fd0d266b57fa974",
+  "word_count": 925,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/ly-corporation",
-  "last_checked_at": "2026-11-18T04:35:49+00:00",
+  "last_checked_at": "2026-12-18T02:26:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
-  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-12-18T02:26:40+00:00",
   "path": "articles/openai/2025/ea9377b7c4790f055095",
   "feed_published_at": "2025-03-12",
-  "classification_input_hash": "61851a83f12247ef46d1482056e8b977209805784f60f53846be9530fc52aad9",
   "aliases": [],
   "resource_links": [
     {

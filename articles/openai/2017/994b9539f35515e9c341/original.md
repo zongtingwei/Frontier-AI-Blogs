@@ -10,6 +10,8 @@ We’ve shown that deep linear networks—as implemented using floating-point ar
 
 Neural networks consist of stacks of a linear layer followed by a nonlinearity like tanh or rectified linear unit. Without the nonlinearity, consecutive linear layers would be in theory mathematically equivalent to a single linear layer. So it’s a surprise that floating point arithmetic is nonlinear enough to yield trainable deep networks.
 
+## Background
+
 Numbers used by computers aren’t perfect mathematical objects, but approximate representations using finite numbers of bits. Floating point numbers are commonly used by computers to represent mathematical objects. Each floating point number is represented by a combination of a fraction and an exponent. In the IEEE’s float32 standard, 23 bits are used for the fraction and 8 for the exponent, and one for the sign.
 
 ![Single-precision floating-point format](https://images.ctfassets.net/kftzwdyauwt9/51b46f4b-7d8e-48a0-1a8f685c15fe/c24733ff3e972fca5b2dcd755c924392/image2.png?w=3840&q=90&fm=webp)
@@ -35,6 +37,8 @@ In another example, we can set $a = 2.5 \times min$, $b = -1.6 \times min$, and 
 Then: $(a+b) + c = (0) + 1 \times min = min$.However: $(b+c) + a = (0 \times min) + 2.5 \times min = 2.5 \times min$.
 
 At this smallest scale the fundamental addition operation has become nonlinear!
+
+## Exploiting Nonlinearities with Evolution Strategies
 
 We wanted to know if this inherent nonlinearity could be exploited as a computational nonlinearity, as this would let deep linear networks perform nonlinear computations. The challenge is that modern differentiation libraries are blind to these nonlinearities at the smallest scale. As such, it would be difficult or impossible to train a neural network to exploit them via backpropagation.
 

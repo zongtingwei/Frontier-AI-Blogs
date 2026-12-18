@@ -6,12 +6,16 @@ Source: https://openai.com/index/learning-montezumas-revenge-from-a-single-demon
 
 We’ve trained an agent to achieve a high score of 74,500 on [Montezuma’s Revenge(opens in a new window)](https://www.retrogames.cz/play_124-Atari2600.php?language=EN) from a single human demonstration, better than any previously published result. Our algorithm is simple: the agent plays a sequence of games starting from carefully chosen states from the demonstration, and learns from them by optimizing the game score using [PPO(opens in a new window)](https://blog.openai.com/openai-baselines-ppo/), the same reinforcement learning algorithm that underpins [OpenAI Five(opens in a new window)](https://blog.openai.com/openai-five/).
 
+## Exploration and learning
+
 In order to succeed at a reinforcement learning problem, an AI needs to do two things:
 
 - Find a sequence of actions that leads to positive reward. This is the *exploration* problem.
 - Remember the sequence of actions to take, and generalize to related but slightly different situations. This is the *learning* problem.
 
 The exploration problem can largely be bypassed in Montezuma’s Revenge by starting each RL episode by resetting from a state in a demonstration. By starting from demonstration states, the agent needs to perform much less exploration to learn to play the game compared to when it starts from the beginning of the game at every episode. Doing so enables us to disentangle exploration and learning. Our results suggest that exploration is the hardest of the two problems for games like Montezuma’s Revenge and certain similar Atari games like PrivateEye.
+
+## Why exploration is difficult
 
 Model-free RL methods like policy gradients and Q-learning explore by taking actions randomly. If, by chance, the random actions lead to a reward, they are *reinforced*, and the agent becomes more likely to take these beneficial actions in the future. This works well if rewards are dense enough for random actions to lead to a reward with reasonable probability. However, many of the more complicated games require long sequences of very specific actions to experience any reward, and such sequences are extremely unlikely to occur randomly.
 
@@ -22,6 +26,8 @@ In the case of Montezuma’s Revenge, for example, the probability of getting th
 p(get key) = p(get down ladder 1) \* p(get down rope) \* p(get down ladder 2) \* p(jump over skull) \* p(get up ladder 3).
 
 By multiplying N of these probabilities together, we end up with the resulting probability p(get key) that is exponentially smaller than any of the individual input probabilities. Algorithms with exponential scaling break down very quickly as your problem becomes more challenging, which limits the tasks current reinforcement learning techniques can solve.
+
+## Simplifying exploration with demonstrations
 
 Although model-free RL methods have difficulty finding long sequences of actions, they work well for shorter sequences. Our main insight is that we can make our task easier to solve by decomposing it into a curriculum of subtasks requiring short action sequences; we construct this curriculum by starting each RL episode from a demonstration state. A variant of the same idea was used recently for [reverse curriculum generation for robotics(opens in a new window)](http://bair.berkeley.edu/blog/2017/12/20/reverse-curriculum/), where a curriculum was constructed by iteratively perturbing a set of starting states using random actions, and selecting the resulting states with the right level of difficulty.
 
@@ -35,7 +41,11 @@ Starting episodes by resetting from demonstration states was [previously propos
 
 Impression of our agent learning to reach the first key in Montezuma’s Revenge using RL and starting each episode from a demonstration state. When our agent starts playing the game, we place it right in front of the key, requiring it to only take a single jump to find success. After our agent has learned to do this consistently, we slowly move the starting point back in time. Our agent might then find itself halfway up the ladder that leads to the key. Once it learns to climb the ladder from there, we can have it start at the point where it needs to jump over the skull. After it learns to do that, we can have it start on the rope leading to the floor of the room, etc. Eventually, the agent starts in the original starting state of the game and is able to reach the key completely by itself.
 
+## Comparison to imitation-based approaches
+
 Recently, DeepMind has shown an agent learning Montezuma’s Revenge by imitation learning from a demonstration; [one approach(opens in a new window)](https://arxiv.org/abs/1805.11592v1) trains an agent to achieve the same states seen in a YouTube video of Montezuma’s Revenge, and [another technique(opens in a new window)](https://arxiv.org/abs/1805.11593v1) combines a sophisticated version of Q-learning with maximizing the likelihood of actions taken in a demonstration. The advantage of these approaches is that they do not require as much control over the environment our technique does: they do not reset the environment to states other than the starting state of the game, and they do not presume access to the full game states encountered in the demonstration. Our method differs by directly optimizing what we care about — the game score, rather than making the agent imitate the demonstration; our method will thus not overfit to a potentially sub-optimal demonstration and could offer benefits in multi-player games where we want to optimize performance against other opponents than just the one from the demonstration.
+
+## Remaining challenges
 
 Although the step-by-step learning done by our agent is much simpler than learning to play from scratch, it is still far from trivial. One challenge our RL agent faces is that it is generally unable to reach the exact state from later on in the demo when it starts from an earlier state. This is because the agent plays the game at a different frameskip from what we used for recording the demonstration, but it is also due to the randomness in the actions which make it very unlikely to exactly reproduce any specific sequence of actions. The agent will thus need to be able to generalize between states that are very similar, but not identical. We found that this works well for Montezuma’s Revenge, but much less well for some other Atari games we tried, like Gravitar and Pitfall. One reason for this may be that these latter games require solving a harder vision problem: we found these games difficult to play from a downsampled screen ourselves, and we saw some improvement when using larger and deeper neural network policies.
 

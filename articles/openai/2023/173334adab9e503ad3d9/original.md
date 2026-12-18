@@ -34,6 +34,8 @@ Founded in 2019, AJP is built on the evidence that robust journalism is an essen
 
 Founded in 2015, OpenAI is a research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. The company is governed by a nonprofit and its original charter today.
 
+## About the American Journalism Project
+
 The American Journalism Project is a venture philanthropy dedicated to local news. We believe in civic journalism as a public good and are reimagining its future by building a model to finance and sustain the local news our democracy requires. We make grants to local nonprofit news organizations to build their revenue and business operations, partner with communities to launch new organizations, and mentor leaders as they grow and sustain their newsrooms. To learn more about the American Journalism Project, [visit our website(opens in a new window)](https://www.theajp.org/).
 
 ## Acknowledgments

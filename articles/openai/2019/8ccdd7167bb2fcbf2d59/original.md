@@ -16,6 +16,8 @@ We started working with Dota 2 because we expected it to be a good testbed for d
 
 As part of the event, we’re honored to compete against the reigning Dota 2 world champions, [OG(opens in a new window)](https://liquipedia.net/dota2/OG), who will test OpenAI Five at the limits of human ability. We’ll also be joined by [Blitz(opens in a new window)](https://liquipedia.net/dota2/Blitz), [Capitalist(opens in a new window)](https://liquipedia.net/dota2/Capitalist), [ODPixel(opens in a new window)](https://liquipedia.net/dota2/ODPixel), [Purge(opens in a new window)](<https://liquipedia.net/dota2/Purge_(Kevin_Godec)>), and [Sheever(opens in a new window)](https://liquipedia.net/dota2/Sheever). Games will be played with rules similar to those used for the OpenAI Five matches at [The International 2018](https://openai.com/index/the-international-2018-results/).
 
+## Watch the event
+
 OpenAI Five Finals will be hosted in the Bay Area on April 13. The event will run from 11:30am to about 4pm (exact length depends on game duration). Doors will open at 11am.
 
 ![Person on stage with headphones on, playing a game on a brightly lit screen that illuminates their face while a live audience sits behind them](https://images.ctfassets.net/kftzwdyauwt9/739011df-4a6c-4997-77556c57e246/85b829ffd4f1fc71a61264ab954c1982/DSC_8177.jpg?w=3840&q=90&fm=webp)

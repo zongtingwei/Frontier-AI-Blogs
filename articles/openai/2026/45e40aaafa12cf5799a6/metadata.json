@@ -18,12 +18,12 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2026/45e40aaafa12cf5799a6",
-  "content_hash": "d8f6918e6c932640035b0d71fbfe08b869aa4c8f9dbb63d7ef06fd186a24945b",
-  "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
-  "file_path": "files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf",
-  "pages": 36,
+  "content_hash": "a98147441de1ce2c96950a119dcb0213b553070d0865cac87ef3d5c1ac72d86b",
+  "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
+  "file_path": "files/86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84.pdf",
+  "pages": 54,
   "extraction_quality": {
-    "pages": 36,
+    "pages": 54,
     "low_text_pages": []
   },
   "revisions": [
@@ -32,39 +32,40 @@
       "content_hash": "d8f6918e6c932640035b0d71fbfe08b869aa4c8f9dbb63d7ef06fd186a24945b",
       "path": "files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf",
       "archived_at": "2026-11-13T14:54:06+00:00"
+    },
+    {
+      "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
+      "content_hash": "a98147441de1ce2c96950a119dcb0213b553070d0865cac87ef3d5c1ac72d86b",
+      "path": "files/86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84.pdf",
+      "archived_at": "2026-12-18T02:28:05+00:00"
     }
   ],
-  "word_count": 7732,
+  "word_count": 10446,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:44+00:00",
   "first_archived_at": "2026-11-13T14:54:06+00:00",
-  "last_checked_at": "2026-12-10T07:51:35+00:00",
+  "last_checked_at": "2026-12-18T02:28:05+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/",
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
-  "content_updated_at": "2026-11-13T14:54:06+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-13T14:54:06+00:00",
+  "content_updated_at": "2026-12-18T02:28:05+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-18T02:28:05+00:00",
   "report_authority": "official_hub",
-  "tag_evidence": {
-    "llm": "We evaluated GPT-6.1 Terra’s ability to respond safely in sensitive or unsafe agentic scenarios."
-  },
-  "classification_input_hash": "0fcfd8f6bf1d13ee01fa0dd95bf00874f4db3f3dc20348c33c002b40007d165c",
+  "tag_evidence": {},
   "ownership": {
     "version": 1,
-    "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
+    "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
     "publisher": "openai",
     "authors": [
       "openai"
     ],
     "evidence": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-18T02:28:05+00:00"
   }
 }

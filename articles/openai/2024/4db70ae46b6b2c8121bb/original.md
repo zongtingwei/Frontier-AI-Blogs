@@ -8,6 +8,8 @@ Clinical trials are how we discover new cures, and they can be a life-saving for
 
 ![paradigm](https://images.ctfassets.net/kftzwdyauwt9/4OamB4lO3rgV8jNXXurnZs/3e9c7ac5eec099debfdb5f1f51e88f30/paradigm.png?w=3840&q=90&fm=webp)
 
+## Clinical trial enrollment is broken
+
 The evaluation of patient medical records is a major bottleneck for getting a patient enrolled in a clinical trial that might provide the best possible treatment option. Medical providers rarely have time to search through clinical trials, understand the details of the trial taking place, and then match and qualify patients. The result is that most clinical trials are filled by patients in close proximity to where the trial is taking place, creating bias in the selection process and preventing many patients from accessing the groundbreaking care that could save their lives.
 
 To solve this, Paradigm deployed and optimized traditional best practice, healthcare domain-specific ML and NLP models to extract and interpret medical record data. These models were trained and evaluated on golden data sets curated by expert clinicians. However, this approach was slow and burdensome.
@@ -15,6 +17,8 @@ To solve this, Paradigm deployed and optimized traditional best practice, health
 “We deployed fine-tuned state-of-the-art healthcare models, which we then further optimized. You spend a lot of time, and you have to do everything use case by use case. You have to build, train, and validate a separate model for every piece of information.”
 
 Because traditional models only worked so well, clinicians are required to manually review model output to verify that quality standards have been met.
+
+## Using GPT‑4 to evaluate clinical trial data sets
 
 Paradigm believed that LLMs, with their ability to summarize unstructured text, could be a great fit for their use case and replace the approach of building one-off ML models. They explored two potential paths: integrating with a custom LLM trained on medical use cases, or integrating with GPT‑4 through OpenAI’s API.
 
@@ -27,10 +31,14 @@ Ultimately, they chose OpenAI for several reasons:
 - **Multimodal entry and long context windows:** Both features were key for medical record data.
 - **Security and regulatory compliance:** “What really sold us on working with OpenAI was your serious approach to supporting regulatory compliance, including supporting our need to comply with HIPAA. Since we serve healthcare providers and their patients, regulatory compliance is a non-negotiable requirement for us.”
 
+## GPT‑4 improves product speed, data quality, and costs of operation
+
 - **Extracting new data elements in days, not months:** GPT‑4 has upended how Paradigm thinks about their core infrastructure, completely replacing the process of building ML models one by one for individual data components. This has greatly accelerated Paradigm’s roadmap, allowing them to rapidly expand to new provider partners and types of trials.
 - **90% reduction in expert clinician time needed for model validation:** Paradigm estimates that they only need 1/10th of the data to evaluate GPT‑4’s output, compared to previous specialized ML models.
 - **10% increase in accuracy:** With more accurate data than before—even outperforming human experts in many cases—GPT‑4 has reduced the need for expert human intervention in model results. Doctors and nurses at Paradigm and their healthcare provider partners are able to spend more time on patient care, rather than reading documents.
 - **More equitable access to trials:** While they are still proving this out, Paradigm believes that GPT‑4 can more accurately screen underserved patients for trials. These patients tend to have less structured data in their medical record and more unstructured data (e.g., notes), which GPT‑4 excels at extracting and interpreting.
+
+## Evaluating hundreds of patients per minute
 
 Looking forward, Paradigm is excited about how they can leverage GPT‑4’s natural language understanding to further reduce the burden for clinicians. Rather than needing to write code to analyze data, clinical teams could have a dialog with ChatGPT about a patient’s data, to understand their eligibility for trials, missing information, and next steps.
 

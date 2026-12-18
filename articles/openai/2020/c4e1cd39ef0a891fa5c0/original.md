@@ -18,6 +18,8 @@ Our Scholars have demonstrated core technical skills across various expert domai
 
 *Learn more about our Scholars program**.*
 
+## Final projects
+
 Diversity is core to AI having a positive effect on the world—it’s necessary to ensure the advanced AI systems in the future are built to [benefit everyone](https://openai.com/charter/).
 
 If you’re excited to begin your own journey into ML, check out some of our [educational materials](https://openai.com/resources/). More information about the next class of scholars and how to apply will be announced this fall. Stay tuned!

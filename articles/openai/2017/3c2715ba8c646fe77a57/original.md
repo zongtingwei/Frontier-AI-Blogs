@@ -20,7 +20,11 @@ In most prior work, hierarchical policies have been explicitly hand-engineered. 
 
 We train on a distribution over tasks, sharing the sub-policies while learning a new master policy on each sampled task. By repeatedly training new master policies, this process automatically finds sub-policies that accommodate the master policy’s learning dynamics.
 
+## Experiments
+
 In our AntMaze environment, a Mujoco Ant robot is placed into a distribution of 9 different mazes and must navigate from the starting position to the goal. Our algorithm is successfully able to find a diverse set of sub-policies that can be sequenced together to solve the maze tasks, solely through interaction with the environment. This set of sub-policies can then be used to master a larger task than the ones they were trained on (see video at beginning at post).
+
+## Code
 
 We’re releasing the [code(opens in a new window)](https://github.com/openai/mlsh) for training the MLSH agents, as well as the MuJoCo environments we built to evaluate these algorithms.
 

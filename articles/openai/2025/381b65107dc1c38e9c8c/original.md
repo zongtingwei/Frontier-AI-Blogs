@@ -4,6 +4,8 @@ Source: https://openai.com/index/openai-research-assistant
 
 *This is part of our series sharing internal examples of how OpenAI is using its own technology and APIs. These tools are being used internally, only at OpenAI, and are shared here as illustrative examples of how frontier AI is supporting use cases across our teams. We’re also sharing the internal tool names for a clearer look at how frontier AI helps our teams get work done.*
 
+## Buried in the noise
+
 Millions of support tickets come in every year. Each one carries something valuable: a frustration, an idea, a request.
 
 But until recently, those signals were difficult to understand. Dashboards hinted at trends but missed the why. Deep dives took weeks of work from a data scientist. A product leader might want to know how a new feature landed with a unique audience type. But answering required a data scientist to conduct a detailed analysis.
@@ -11,6 +13,8 @@ But until recently, those signals were difficult to understand. Dashboards hinte
 Curiosity was getting rationed.
 
 “The process required deep technical expertise, and it was cutting off our curiosity,” says Molly Jackman, Head of Business Data.
+
+## A new way to ask
 
 We built a research assistant to unlock curiosity that scales. It combines two modes of exploration: dashboards for patterns and a conversational interface for digging deeper. You can start with a chart of trending issues, then ask follow-up questions in plain language.
 
@@ -26,6 +30,8 @@ In minutes, the system returns a report sizing the problem, showing prevalence, 
 
 “The magic is that you don’t have to predefine your questions, you can just follow your curiosity.”
 
+## Making it reliable
+
 Speed is meaningless without accuracy.
 
 In the early days, ops teams ran manual classifications and data scientists wrote custom models to compare against the assistant. The results lined up.
@@ -33,6 +39,8 @@ In the early days, ops teams ran manual classifications and data scientists wrot
 Over time, confidence grew. Leaders began to cross-check findings against what they were already hearing in the field, and when it matched, they leaned in.
 
 That cycle—ask, check, trust—turned the assistant into a daily habit for teams. What once took a week of SQL queries and classifiers now happens in a few clicks.
+
+## From tickets to turning points
 
 The payoff shows up everywhere.
 
@@ -42,7 +50,11 @@ The payoff shows up everywhere.
 
 When the cost of asking a question drops to minutes, more questions get asked. More issues surface. Teams move faster.
 
+## Compounding curiosity
+
 The tool doesn’t replace data scientists. It frees them to do different work. Instead of one off analyses, they have more time to build new classifiers and invest in automation and tooling. Ops teams now generate launch reports in minutes instead of days, freeing capacity to spend more time with customers. Product teams can learn in real time from customers, informing their roadmaps with faster feedback loops.
+
+## The operating model ahead
 
 This transformation has shifted how we can listen. Instead of rationing scarce analytical cycles, every team can now pursue their questions freely. Curiosity compounds. A product lead spots a friction point, a sales lead sees the same theme in enterprise tickets, and together they create a faster path to action.
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:32.274Z",
+  "sitemap_lastmod": "2026-12-18T02:09:16.993Z",
   "title": "OpenAI acquires Orchestra Bio",
   "published_at": "2026-10-20",
-  "last_attempt_at": "2026-12-13T10:03:47+00:00",
+  "last_attempt_at": "2026-12-18T02:26:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "088a8fd71e74b575366fcee00d73229c82f465c8b3dc9174015064c705e6b347",
-  "word_count": 511,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": "helps biopharma teams coordinate the complex process of drug development"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "47f9ec4d6487deb17d7dd9a84cd8340b5a034fe9ba32a7cddf6e58ef698030a5",
+  "word_count": 485,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-  "last_checked_at": "2026-12-13T10:03:48+00:00",
+  "last_checked_at": "2026-12-18T02:26:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:53+00:00",
-  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-12-18T02:26:35+00:00",
   "path": "articles/openai/2026/1cfb6291fa158d05a5ba",
   "feed_published_at": "2026-10-20",
-  "classification_input_hash": "655136eb778d6b8accebcf2c64158e29d67308109c3d63a2e512a28ae1081cf2",
   "aliases": [],
   "resource_links": [
     {

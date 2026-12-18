@@ -6,6 +6,8 @@ Source: https://openai.com/index/openai-support-model
 
 *This is part of our series sharing internal examples of how OpenAI is using its own technology and APIs. These tools are being used internally, only at OpenAI, and are shared here as illustrative examples of how frontier AI is supporting use cases across our teams. We’re also sharing the internal tool names for a clearer look at how frontier AI helps our teams get work done.*
 
+## More than tickets, a new operating model
+
 Support has historically meant queues, tickets, and throughput. But at OpenAI, that wasn’t enough. We serve hundreds of millions of users, handle millions of requests each year, and see that volume grow by multiples annually.
 
 Lots of organizations deal with scale. Fewer deal with scale **and** hypergrowth. Almost none face both—while also building the very technology that could change the equation. That combination uniquely positioned us to rethink support from the ground up.
@@ -13,6 +15,8 @@ Lots of organizations deal with scale. Fewer deal with scale **and** hypergrowth
 “Support has never really been about replying to just tickets. It’s about whether people get what they need, whether it actually serves them well.”
 
 Support isn’t a volume challenge. It’s an engineering and operational design challenge. So we built something different: an operating model where every interaction improves the next.
+
+## Connecting a system of interactions
 
 The Ops team wanted to go well beyond using a chatbot to deflect support questions. The team has a vision: reimagine support as an AI operating model that continuously learns and improves.
 
@@ -24,6 +28,8 @@ At the center are three building blocks:
 
 These pieces don’t sit in isolation. They form a loop. A pattern spotted in an enterprise conversation can inform a developer FAQ. An eval written for one case strengthens the model for thousands more. And because the same primitives power every surface - chat, email, voice—improvements scale across channels automatically.
 
+## Support reps as systems thinkers
+
 The role of a support rep is changing. Our aim is to shift the model from primarily focusing on processing transactional work to being a part of the overall build. They’re empowered to contribute to the architecture itself, both directly through bottom up shipping of changes and indirectly through the natural motions of their day to day work.
 
 Reps flag interactions that should become test cases, propose and ship classifiers when they see new patterns, and even prototype lightweight automations to close workflow gaps in days. Training shifts too, it’s not just about policies, but about evaluating interactions, identifying structural gaps, and feeding improvements back.
@@ -33,6 +39,8 @@ The new approach strives to ensure that support reps are builders as much as res
 “Agents aren’t just responding to tickets. They’re informing our knowledge base and our policies. They have an ear to the ground that we don’t.”
 
 The result is a support organization defined less by throughput and more by its capacity to evolve. Every person is not only serving users but also actively improving the machinery that serves *all* users.
+
+## From primitives to production
 
 Building support this way is only possible because we’re built on OpenAI’s stack.
 
@@ -45,6 +53,8 @@ Because the platform primitives come ready-made, we spend less time stitching sy
 
 We started with a simple Q&A answerer that worked well. With Agents SDK, we quickly expanded into dynamic actions for things like refunds, invoices, incident lookups. As the models continue to improve with larger context windows, Deep Research, and stronger agentic capabilities, we can adopt those advances immediately.
 
+## Learning that compounds
+
 Evals turn everyday conversations into production tests. They codify what “great” means—not just solving the issue, but doing it politely, clearly, and consistently. Reps play a direct role here, flagging strong and weak examples that become evals, and those evals run continuously in production to steer model behavior.
 
 “Usually when you have a problem, you just want help as quickly as possible. By using our AI tools, we’re able to get those responses much more quickly—and just as importantly, we know when the model shouldn’t answer,” says Jay Patel, Software Engineer, Support Automation.
@@ -52,6 +62,8 @@ Evals turn everyday conversations into production tests. They codify what “gre
 Learning doesn’t stop at resolution. Patterns feed back into knowledge, automation, and product design. The system compounds: faster answers for users, tighter feedback loops for builders, and a consistently higher bar for quality across every surface.
 
 And it’s not just the AI that learns. The organization learns alongside it. Specialists see where models fall short, shape new classifiers, and contribute datasets for fine-tuning. Observability dashboards make quality measurable, showing how performance improves over time.
+
+## A blueprint for the future of support
 
 The most profound shift isn’t the tooling, it’s the people and how the organization measures success. Support specialists are recognized not just for solving problems, but for refining knowledge, improving models, and extending the system itself. Leaders look for a new kind of teammate: someone who pairs frontline empathy with design instincts, combining support craft with curiosity to improve the system.
 

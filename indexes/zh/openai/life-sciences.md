@@ -2,22 +2,22 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 76 篇中文摘要。
+共 73 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 44 |
+| [2026](#2026) | 43 |
 | [2025](#2025) | 14 |
-| [2024](#2024) | 15 |
+| [2024](#2024) | 13 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 2 |
 
 ## 2026
 
 <details>
-<summary>查看 44 篇博客</summary>
+<summary>查看 43 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -44,13 +44,12 @@
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 4 篇</summary>
+<summary><strong>2026-10</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;23 | [Anima 借助 GPT‑6 与 GPT‑Live 帮助诊所将电话等待时间缩短至少 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) | [↗](https://openai.com/index/anima) |
 | 2026&#8209;10&#8209;21 | [用并行智能体解释单细胞扰动数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
-| 2026&#8209;10&#8209;20 | [OpenAI 收购 Orchestra Bio](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.md) | [↗](https://openai.com/index/openai-to-acquire-orchestra-bio) |
 | 2026&#8209;10&#8209;15 | [将 GPT‑Rosalind 引入学术研究实验室](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) |
 
 </details>
@@ -233,7 +232,7 @@
 ## 2024
 
 <details>
-<summary>查看 15 篇博客</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 1 篇</summary>
@@ -293,14 +292,12 @@
 </details>
 
 <details>
-<summary><strong>2024-03</strong> · 4 篇</summary>
+<summary><strong>2024-03</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2024&#8209;03&#8209;29 | [探索合成声音的机遇与挑战](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) |
 | 2024&#8209;03&#8209;13 | [Healthify 与 OpenAI 合作用 AI 改进健康追踪与 coaching](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) | [↗](https://openai.com/index/healthify) |
 | 2024&#8209;03&#8209;06 | [Lifespan：用 GPT‑4 简化手术知情同意书](../../../articles/openai/2024/eef4ca315747d64481f4/README.md) | [↗](https://openai.com/index/lifespan) |
-| 2024&#8209;03&#8209;06 | [Paradigm：用 GPT‑4 辅助临床试验患者筛选](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.md) | [↗](https://openai.com/index/paradigm) |
 
 </details>
 

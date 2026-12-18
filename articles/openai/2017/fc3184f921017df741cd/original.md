@@ -10,6 +10,8 @@ In this post we’ll outline new OpenAI research in which agents develop their o
 
 Our hypothesis is that true language understanding will come from agents that learn words in combination with how they affect the world, rather than spotting patterns in a huge corpus of text. As a first step, we wanted to see if cooperative agents could develop a simple language amongst themselves.
 
+## Training agents to invent a language
+
 We’ve just released [initial results(opens in a new window)](https://arxiv.org/abs/1703.04908) in which we teach AI agents to create language by dropping them into a set of simple worlds, giving them the ability to communicate, and then giving them goals that can be best achieved by communicating with other agents. If they achieve a goal, then they get rewarded. We train them using reinforcement learning and, due to careful experiment design, they develop a shared language to help them achieve their goals.
 
 Our approach yields agents that invent a (simple!) language which is [*grounded*(opens in a new window)](https://www.media.mit.edu/projects/grounded-language-learning-and-understanding/overview/) and [*compositional*(opens in a new window)](https://plato.stanford.edu/entries/compositionality/). Grounded means that words in a language are tied to something directly experienced by a speaker in their environment, for example, a speaker forming an association between the word “tree” and images or experiences of trees. Compositional means that speakers can assemble multiple words into a sentence to represent a specific idea, such as getting another agent to go to a specific location.
@@ -28,6 +30,8 @@ Previous efforts achieved this sort of differentiable communication by having th
 
 In the video that follows, we show how our agents evolve languages to fit the complexity of their situation, with solitary agents not needing to communicate, two agents inventing one-word phrases to coordinate with each other in simple tasks, and three agents composing multiple words in sentences to accomplish more challenging tasks.
 
+## How experimental setup influences how language evolves
+
 All [research projects have complications](https://openai.com/index/faulty-reward-functions/); in this case, our agents frequently invented languages that didn’t display the compositional traits we wanted. And even when they succeeded, their solutions had their own idiosyncrasies.
 
 The first problem we ran into was the agents’ tendency to create a single utterance and intersperse it with spaces to create meaning. This Morse code language was hard to decipher and non-compositional. To correct this, we imposed a slight cost on every utterance and added a preference for achieving the task quickly. This encouraged the agents to use their communication channel concisely, which led to the development of a larger vocabulary.
@@ -36,15 +40,23 @@ Another issue we faced was agents trying to use single words to encode the meani
 
 Lastly, we encountered agents inventing landmark references not based on color, but other cues such as spatial relationships. For example, agents would invent words like “top-most” or “left-most” landmark to refer to locations based on a global 2D coordinate system. While such behavior is very inventive, it is fairly specific to our particular environment implementation, and could cause problems if we substantially changed the geography of the worlds the agents live in. To fix this, we placed agents in an ego-centric coordinate frame (so that there is no single shared coordinate frame). This dealt with the odd directions, and led to them referring to landmarks by their color property.
 
+## Can’t speak? Let me point the way. Can’t hear? Let me guide you.
+
 This method of training also works when agents are unable to communicate with each other via text, and have to instead carry out physical actions actions in the simulated environment. In the animations that follow we show agents improvising in this way by pointing or guiding other agents to targets, or in extreme cases pushing sightless agents to their goal.
+
+## Inferred language and grounded language
 
 Today, many people have applied machine learning to language-related tasks with great success. Large-scale ML techniques have led to significant advances in translation, verbal reasoning, language understanding, sentence generation, and other areas. All of these approaches work by feeding them extremely large amounts of textual data, from which the systems extract features and discover patterns. While this work has yielded numerous inventions and innovations, it has drawbacks relating to the representational quality of the language that is learned. There’s not much indication that if you train a computer on language in this way it will have a deep understanding of how that language is attached to the real world. With our research, we’re trying to deal with this grounding problem by training our agents to invent language which is tied to their perception of the world.
 
 Computers whose language models are trained without grounding are much like the character trapped in John Searle’s [Chinese Room(opens in a new window)](https://plato.stanford.edu/entries/chinese-room/), where they compare incoming text against a kind of dictionary of semantic meaning which has been created through the analysis of large quantities of text. It’s unclear how much of an idea these computers have about what the text represents, as they’ve never left this room and been able to interact with the world the text describes.
 
+## Next steps
+
 We hope that this research into growing a language will let us develop machines that have their own language tied to their own lived experience. We think that if we slowly increase the complexity of their environment, and the range of actions the agents themselves are allowed to take, it’s possible they’ll create an expressive language which contains concepts beyond the basic verbs and nouns that evolved here.
 
 As the complexity of this invented language increases, it’s going to become challenging for us to make these languages interpretable by humans. That’s why for our next project, Ryan Lowe and Igor Mordatch are going to investigate ways to connect the invented languages with English via having the agents communicate with English-speaking agents. This will automate the translation of their language into ours. This is an interdisciplinary undertaking, spanning areas of AI, linguistics, and cognitive science, and as part of it we’ll be collaborating with researchers at UC Berkeley. If you’re interested in developing smarter language models, then consider [working at OpenAI](https://openai.com/careers/).
+
+## For more information
 
 You can find out more information about the technical specifics of our research in this research paper: [Emergence of Grounded Compositional Language in Multi-Agent Populations(opens in a new window)](https://arxiv.org/abs/1703.04908), and more about the motivations for it in: [A Paradigm for Situated and Goal-Driven Language Learning(opens in a new window)](https://arxiv.org/abs/1610.03585).
 

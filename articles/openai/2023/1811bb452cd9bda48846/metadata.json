@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-05-29T00:25:29.508Z",
+  "sitemap_lastmod": "2026-12-18T01:53:52.579Z",
   "title": "March 20 ChatGPT outage: Here’s what happened",
   "published_at": "2023-03-24",
-  "last_attempt_at": "2026-12-13T10:08:13+00:00",
+  "last_attempt_at": "2026-12-18T02:26:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/march-20-chatgpt-outage",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "a7c067c20c1c6929355ed117bf8ac08579ee33780750421d280f8e927a38cc9d",
-  "word_count": 1053,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "The bug was discovered in the Redis client open-source library, redis-py. As soon as we identified the bug, we reached out to the Redis maintainers with a patch to resolve the issue."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d5438e1b0bb7b3b2cdb5f2c255ad7cfb7024193486c02c5fb338b6726c278003",
+  "word_count": 1030,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/march-20-chatgpt-outage",
-  "last_checked_at": "2026-12-13T10:08:13+00:00",
+  "last_checked_at": "2026-12-18T02:26:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:40+00:00",
-  "content_updated_at": "2026-11-13T05:04:40+00:00",
+  "content_updated_at": "2026-12-18T02:26:48+00:00",
   "path": "articles/openai/2023/1811bb452cd9bda48846",
   "feed_published_at": "2023-03-24",
-  "classification_input_hash": "1549c5d78d3560dc489d402458b185b7fcc44494299d344bc893afd651c3ca4f",
   "aliases": [],
   "resource_links": [
     {

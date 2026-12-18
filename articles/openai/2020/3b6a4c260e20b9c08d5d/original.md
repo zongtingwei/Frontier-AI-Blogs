@@ -22,15 +22,23 @@ In addition to being a revenue source to help us [cover costs](https://openai.c
 
 Interested in exploring the API? Join companies like [Algolia(opens in a new window)](https://www.algolia.com/), [Quizlet(opens in a new window)](https://quizlet.com/), and [Reddit(opens in a new window)](https://www.reddit.com/), and researchers at institutions like the [Middlebury Institute(opens in a new window)](https://www.middlebury.edu/institute/academics/centers-initiatives/ctec) in our [private beta(opens in a new window)](https://platform.openai.com/signup).
 
+## Frequently asked questions
+
+#### Why did OpenAI decide to release a commercial product?
+
 Ultimately, what we [care about most](https://openai.com/charter/) is ensuring artificial general intelligence benefits everyone. We see developing commercial products as one of the ways to make sure we have enough funding to succeed.
 
 We also believe that safely deploying powerful AI systems in the world will be hard to get right. In releasing the API, we are working closely with our partners to see what challenges arise when AI systems are used in the real world. This will help guide our efforts to understand how deploying future AI systems will go, and what we need to do to make sure they are safe and beneficial for everyone.
+
+#### Why did OpenAI choose to release an API instead of open-sourcing the models?
 
 There are three main reasons we did this. First, commercializing the technology helps us pay for our ongoing AI research, safety, and policy efforts.
 
 Second, many of the models underlying the API are very large, taking a lot of expertise to develop and deploy and making them very expensive to run. This makes it hard for anyone except larger companies to benefit from the underlying technology. We’re hopeful that the API will make powerful AI systems more accessible to smaller businesses and organizations.
 
 Third, the API model allows us to more easily respond to misuse of the technology. Since it is hard to predict the downstream use cases of our models, it feels inherently safer to release them via an API and broaden access over time, rather than release an open source model where access cannot be adjusted if it turns out to have harmful applications.
+
+#### What specifically will OpenAI do about misuse of the API, given what you’ve previously said about GPT‑2?
 
 With GPT‑2, one of our key concerns was malicious use of the model (e.g., for disinformation), which is difficult to prevent once a model is open sourced. For the API, we’re able to better prevent misuse by limiting access to approved customers and use cases. We have a mandatory production review process before proposed applications can go live. In production reviews, we evaluate applications across a few axes, asking questions like: *Is this a currently supported use case?*, *How open-ended is the application?*, *How risky is the application?*, *How do you plan to address potential misuse?*, and *Who are the end users of your application?*.
 
@@ -39,6 +47,8 @@ We terminate API access for use cases that are found to cause (or are intended t
 One key factor we consider in approving uses of the API is the extent to which an application exhibits open-ended versus constrained behavior with regard to the underlying generative capabilities of the system. Open-ended applications of the API (i.e., ones that enable frictionless generation of large amounts of customizable text via arbitrary prompts) are especially susceptible to misuse. Constraints that can make generative use cases safer include systems design that keeps a human in the loop, end user access restrictions, post-processing of outputs, content filtration, input/output length limitations, active monitoring, and topicality limitations.
 
 We are also continuing to conduct research into the potential misuses of models served by the API, including with third-party researchers via our [academic access program(opens in a new window)](https://share.hsforms.com/1b-BEAq_qQpKcfFGKwwuhxA4sk30). We’re starting with a very limited number of researchers at this time and already have some results from our academic partners at [Middlebury Institute(opens in a new window)](https://www.middlebury.edu/institute/academics/centers-initiatives/ctec/ctec-publications-0/radicalization-risks-gpt-3-and-neural), [University of Washington, and Allen Institute for AI(opens in a new window)](https://arxiv.org/abs/2009.11462). We have tens of thousands of applicants for this program already and are currently prioritizing applications focused on fairness and representation research.
+
+#### How will OpenAI mitigate harmful bias and other negative effects of models served by the API?
 
 Mitigating negative effects such as harmful bias is a hard, industry-wide issue that is extremely important. As we discuss in the [GPT‑3 paper(opens in a new window)](https://arxiv.org/abs/2005.14165) and [model card(opens in a new window)](https://github.com/openai/gpt-3/blob/master/model-card.md), our API models do exhibit biases that will be reflected in generated text. Here are the steps we’re taking to address these issues:
 

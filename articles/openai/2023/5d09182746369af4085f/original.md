@@ -41,6 +41,8 @@ Below are some general project ideas that our team has put forward:
 - Produce threat intelligence with salient and relevant information for defenders tailored to their organization
 - Help developers port code to memory safe languages
 
+## Apply now!
+
 If you share our vision for a secure and innovative AI-driven future, we invite you to submit your proposals and join us in our aim towards enhancing defensive cybersecurity technologies.
 
 OpenAI will evaluate and accept applications for funding or other support on a rolling basis. Strong preference will be given to practical applications of AI in defensive cybersecurity (tools, methods, processes). We will grant in increments of $10,000 USD from a fund of $1M USD, in the form of API credits, direct funding and/or equivalents.

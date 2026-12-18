@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:29.553Z",
+  "sitemap_lastmod": "2026-12-18T02:21:46.688Z",
   "title": "Our approach to alignment research",
   "published_at": "2022-08-24",
-  "last_attempt_at": "2026-12-03T01:50:17+00:00",
+  "last_attempt_at": "2026-12-18T02:26:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/our-approach-to-alignment-research",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "0c66ca571a0f9f4bf16bfe1520cdb953d072fd437188daf9b2a60fbdcb30c6c6",
-  "word_count": 1962,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "RL from human feedback is our main technique for aligning our deployed language models today. We train a class of models called InstructGPT"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c2453e3beaa8bbb7b8865a4f76db791136c7d11eedfe2a238c38ac54c553e2af",
+  "word_count": 1823,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/our-approach-to-alignment-research",
-  "last_checked_at": "2026-12-03T01:50:23+00:00",
+  "last_checked_at": "2026-12-18T02:26:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
-  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-12-18T02:26:51+00:00",
   "path": "articles/openai/2022/d7f602cae828f90de21d",
   "feed_published_at": "2022-08-24",
-  "classification_input_hash": "7f96dec9f6d993e0cf96c0d682cf69b9ad83b057b1fb4030da043a5ba3161e9d",
   "aliases": [],
   "resource_links": [
     {

@@ -16,6 +16,8 @@ Last year our [preliminary Dota system](https://openai.com/index/dota-2/) defe
 
 We’ll kick off the OpenAI Five Benchmark with some warmup games against audience members; please let us know on the [invite request(opens in a new window)](https://docs.google.com/forms/d/e/1FAIpQLScD7voLwWw0maE-K06nZP7rmaoMxAa40YPeSl2FIwGlOqVWRQ/viewform) form if you’d like to volunteer.
 
+## Game rules
+
 Because our training system [Rapid](https://openai.com/index/openai-five/#rapid) is very general, we were able to teach OpenAI Five many complex skills since June simply by integrating new features and randomizations. Many people pointed out that wards and Roshan were particularly important to include—and now we’ve done so. We’ve also increased the hero pool to 18 heroes. Many commenters thought these improvements would [take(opens in a new window)](https://www.reddit.com/r/MachineLearning/comments/8tr11j/r_openai_five/e1ahy9i/) [another(opens in a new window)](https://www.reddit.com/r/MachineLearning/comments/8tr11j/r_openai_five/e19olxa/) [year(opens in a new window)](https://www.reddit.com/r/DotA2/comments/8vr66c/openai_will_be_playing_a_human_team_live_on/e1q0vsa). We’ll see how well these new game mechanics work on August 5th!
 
 ![An aerial view of Rosh4 Healthbars](https://images.ctfassets.net/kftzwdyauwt9/46087103-e97a-4552-500e96787785/599903d524838e711aef144989857f5f/Rosh4_healthbars.png?w=3840&q=90&fm=webp)
@@ -35,11 +37,15 @@ We will play with the following restrictions (the crossed out restrictions are t
 
 We’ve increased the reaction time of OpenAI Five from 80ms to 200ms. This reaction time is much closer to human level, though we haven’t seen evidence of changes in gameplay as OpenAI Five’s strength comes more from teamwork and coordination than reflexes.
 
+## Event schedule
+
 The final date for the match is August 5, and will run as follows:
 
 - 12pm PT: doors open
 - 12:30pm PT: livestream begins with “for fun” audience games
 - 1:15pm PT: main event begins: intro and best-of-three versus 99.95th percentile Dota players
+
+## Want to attend in person?
 
 If you’d like to attend the match in person in San Francisco, please [request an invite(opens in a new window)](https://docs.google.com/forms/d/e/1FAIpQLScD7voLwWw0maE-K06nZP7rmaoMxAa40YPeSl2FIwGlOqVWRQ/viewform) by Friday July 20 at 11:59p PT; invites will be sent by the end of Monday July 23. Our venue is limited to 300 attendees, so we’ll be selecting invitees based on their answers to the request form. If you’ve already requested an invite, you’ll receive an email linking to this form as well.
 

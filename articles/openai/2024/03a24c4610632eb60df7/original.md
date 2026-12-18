@@ -10,6 +10,8 @@ Match Group is the global leader in online dating with a portfolio of products i
 
 ![matchgroup](https://images.ctfassets.net/kftzwdyauwt9/2YDgQ0yZ7qhPz3bkzyCSRY/3febca2f7ef792a59e6ffcd856bdc752/matchgroup.png?w=3840&q=90&fm=webp)
 
+## Building great products is about more than tech
+
 Match Group is constantly working to improve their products and build magical user experiences that spark new connections. In order to do so, they need to continually help employees grow and connect, too.
 
 “People are more innovative when they’re well-rounded and able to collaborate beyond their traditional disciplines.”
@@ -21,6 +23,8 @@ Often the gaps in connection are more an issue of differing skills and knowledge
 ![Screenshot 2024 03 06 At 105 26pm](https://images.ctfassets.net/kftzwdyauwt9/860d97c6-926f-49d2-c0885b3f80ea/cd8edc07478f66ebcdc8d861b81175c7/Screenshot2024-03-06at1.05.26PM.png?w=3840&q=90&fm=webp)
 
 “Our teams are optimistic about their ability to improve productivity, collaboration, and creativity. We really believe in the potential for AI to transform the workplace and employee happiness.”
+
+## Leveraging ChatGPT Enterprise for a happier, more productive company
 
 Match Group wasted no time assessing the potential of ChatGPT Enterprise to not only build better products but empower their workforce. What they found was inspiring: “As soon as we all started really chatting about our AI strategy and playing with ChatGPT to understand the reasoning capabilities of the model, our imaginations ran wild,” Wu said.
 
@@ -37,6 +41,8 @@ Match Group has seen employees use ChatGPT Enterprise to improve:
 “ChatGPT is helping people learn in new ways.”
 
 ![Screenshot 2024 03 06 At 1257 09pm](https://images.ctfassets.net/kftzwdyauwt9/9df7a030-9064-4455-1f84635a0a4f/256958fd63b4821d242d7a122040401f/Screenshot2024-03-06at12.57.09PM.png?w=3840&q=90&fm=webp)
+
+## Supercharging people and products
 
 As they continue to build AI deeper into their products and operations, Match Group is excited to deepen their partnership with OpenAI.
 

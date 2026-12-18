@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:24:38.013Z",
+  "sitemap_lastmod": "2026-12-18T01:46:16.565Z",
   "title": "Jukebox",
   "published_at": "2020-04-30",
-  "last_attempt_at": "2026-12-08T08:19:43+00:00",
+  "last_attempt_at": "2026-12-18T02:26:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/jukebox",
@@ -42,25 +42,20 @@
     "https://github.com/openai/jukebox/"
   ],
   "language": "en-US",
-  "content_hash": "6f77e01cbc770fc06c64e72f4627db17faa8a696324b9e65c5bd9e36c562f622",
-  "word_count": 2150,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We train these as autoregressive models using a simplified variant of Sparse Transformers."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9e6571ce0b88390fdc075b5636a0147581aff71409b7aa33307981bceab5bee7",
+  "word_count": 3097,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/jukebox",
-  "last_checked_at": "2026-12-08T08:19:46+00:00",
+  "last_checked_at": "2026-12-18T02:26:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
-  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-12-18T02:26:55+00:00",
   "path": "articles/openai/2020/3039e4df07aab690a6de",
   "feed_published_at": "2020-04-30",
-  "classification_input_hash": "b3909041ee8d677a46ca656b9bfb2ca271d4fc9bf48a82e2000739d0f4cbf3f4",
   "aliases": [],
   "resource_links": [
     {

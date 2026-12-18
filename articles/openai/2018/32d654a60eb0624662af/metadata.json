@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-20T14:05:20.998Z",
+  "sitemap_lastmod": "2026-12-18T01:48:41.745Z",
   "title": "Learning concepts with energy functions",
   "published_at": "2018-11-07",
-  "last_attempt_at": "2026-12-13T10:08:39+00:00",
+  "last_attempt_at": "2026-12-18T02:26:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-concepts-with-energy-functions",
@@ -27,25 +27,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "7c9df53093015f5f1ce47fde8eaee519db636fe5e662eb6e982c32a2db18cbf9",
-  "word_count": 1214,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "This approach lets us use energy functions to learn a single network that can perform both generation and recognition."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ff5555cd521bb8e68b88d08b572a61d9cc484e343af19a92afedbf3daaef12f4",
+  "word_count": 1083,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/learning-concepts-with-energy-functions",
-  "last_checked_at": "2026-12-13T10:08:42+00:00",
+  "last_checked_at": "2026-12-18T02:27:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:47+00:00",
-  "content_updated_at": "2026-11-13T05:05:47+00:00",
+  "content_updated_at": "2026-12-18T02:27:02+00:00",
   "path": "articles/openai/2018/32d654a60eb0624662af",
   "feed_published_at": "2018-11-07",
-  "classification_input_hash": "b8c7c48343a3ab73a577183d6b092594856f3f87c881337436a9fee5138736eb",
   "aliases": [],
   "resource_links": [
     {

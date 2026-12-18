@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-02T22:20:48.873Z",
+  "sitemap_lastmod": "2026-12-18T01:48:29.948Z",
   "title": "Learning Day",
   "published_at": "2019-08-01",
-  "last_attempt_at": "2026-12-13T10:08:33+00:00",
+  "last_attempt_at": "2026-12-18T02:26:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-day",
@@ -33,25 +33,20 @@
     "https://github.com/openai/sparse_attention"
   ],
   "language": "en-US",
-  "content_hash": "2bc54124bd40a1004c00b9788a4897d6c080916fd3b9b895c2102d6b44739827",
-  "word_count": 1092,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "each Thursday is Learning Day: a day where employees have the option to self-study technical skills that will make them better at their job"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d0bddb0ef76a7d867859be799ee650b762d953a3ade6ab34e82c6d0dbd7089a1",
+  "word_count": 955,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/learning-day",
-  "last_checked_at": "2026-12-13T10:08:36+00:00",
+  "last_checked_at": "2026-12-18T02:26:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
-  "content_updated_at": "2026-11-13T05:09:22+00:00",
+  "content_updated_at": "2026-12-18T02:26:57+00:00",
   "path": "articles/openai/2019/8ace9587a2b910d793ca",
   "feed_published_at": "2019-08-01",
-  "classification_input_hash": "1fdae7a21a5b407328b3293841d0c926c543e93f0c68cedf110fda55cf7db216",
   "aliases": [],
   "resource_links": [
     {

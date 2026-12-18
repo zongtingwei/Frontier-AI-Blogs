@@ -14,7 +14,11 @@ One simple approach to interpretability research is to first understand what the
 
 This work is part of the third pillar of our [approach to alignment research](https://openai.com/index/our-approach-to-alignment-research/): we want to automate the alignment research work itself. A promising aspect of this approach is that it scales with the pace of AI development. As future models become increasingly intelligent and helpful as assistants, we will find better explanations.
 
+## How it works
+
 Our methodology consists of running 3 steps on every neuron.
+
+## What we found
 
 Using our scoring methodology, we can start to measure how well our techniques work for different parts of the network and try to improve the technique for parts that are currently poorly explained. For example, our technique works poorly for larger models, possibly because later layers are harder to explain.
 
@@ -27,6 +31,8 @@ Although the vast majority of our explanations score poorly, we believe we can n
 We are open-sourcing our datasets and visualization tools for GPT‑4‑written explanations of all 307,200 neurons in GPT‑2, as well as code for explanation and scoring [using publicly available models(opens in a new window)](https://github.com/openai/automated-interpretability) on the OpenAI API. We hope the research community will develop new techniques for generating higher-scoring explanations and better tools for exploring GPT‑2 using explanations.
 
 We found over 1,000 neurons with explanations that scored at least 0.8, meaning that according to GPT‑4 they account for most of the neuron’s top-activating behavior. Most of these well-explained neurons are not very interesting. However, we also found many interesting neurons that GPT‑4 didn’t understand. We hope as explanations improve we may be able to rapidly uncover interesting qualitative understanding of model computations.
+
+## Outlook
 
 Our method currently has many [limitations(opens in a new window)](https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html#sec-limitations), which we hope can be addressed in future work.
 

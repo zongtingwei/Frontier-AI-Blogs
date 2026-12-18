@@ -12,7 +12,11 @@ Fellows and Intern programs provide an opportunity for people to work at OpenAI 
 
 \_Applications for the Fellows Winter 2019 are now closed—please check back later in 2019 to apply for our next cohort.\_
 
+## Fellows
+
 OpenAI Fellows for the **February 2019 Cohort** will spend the first 2 months of this program working through a specially-curated curriculum written by OpenAI’s researchers and writing a research proposal based on their interests. Fellows will then work on the project outlined in their research proposal for the following 4 months with guidance from their OpenAI mentor. This 6-month program is specifically designed for people who want to transition into conducting artificial intelligence research and apply their current domain expertise/skills.
+
+## What we’re looking for
 
 **Diverse backgrounds**. Previous fellows have come from various backgrounds spanning across genetics, software engineering, physics, and theoretical computer science.
 
@@ -24,19 +28,27 @@ OpenAI Fellows for the **February 2019 Cohort** will spend the first 2 months 
 
 2018 OpenAI Scholars, Fellows, and Interns relax on a group hike
 
+### Timeframe
+
 | 10/9/2018 | Applications Open | 
 | 11/5/2018 | Applications Close | 
 | 1/3/2019 | Notify all applicants | 
 | 2/4/2019 | Cohort Starts | 
 | 8/2/2019 | Cohort Ends | 
 
+## Interns
+
 OpenAI interns for the **Summer 2019 Cohort** will work with an OpenAI team and contribute to OpenAI’s research over the course of 3 months, starting May 2019. Our interns contribute to large-scale projects like our work on Robotics and conduct their own research into AI. To get a sense of what sort of projects people work on, please check out some of the presentations from our 2018 [Intern Open House(opens in a new window)](https://www.youtube.com/watch?v=1_sYif82CtY).
+
+## What we’re looking for
 
 **Self-Direction**. We want to work with interns who have demonstrated an ability to guide themselves in solo work as well as contribute as a part of a team.
 
 **Practical Skills**. While research is important, we also really value interns who are great at implementing their ideas quickly, working with a shared codebase, and communicating changes to their work with their team.
 
 **Technical & Research Experience**. We value interns with a strong body of scientific work (especially single-author papers) as well as engineering backgrounds that can contribute to our current AI research efforts.
+
+## Timeframe
 
 We offer two decision periods: Early Decision and General Admission.
 
@@ -58,6 +70,8 @@ We offer two decision periods: Early Decision and General Admission.
 | 3/15/2019 | Notify International General Admissions applicants | 
 | 3/15/2019 | General Admission (US) Close | 
 | 4/15/2019 | Notify US General Admission applicants | 
+
+## Selection criteria FAQ
 
 #### **Fellows**
 

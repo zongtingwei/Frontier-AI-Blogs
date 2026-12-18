@@ -19,6 +19,8 @@ While we disagree with the claims in The New York Times lawsuit, we view it as a
 3. “Regurgitation” is a rare bug that we are working to drive to zero
 4. The New York Times is not telling the full story
 
+## 1. We collaborate with news organizations and are creating new opportunities
+
 We work hard in our technology design process to support news organizations. We’ve met with dozens, as well as leading industry organizations like the News/Media Alliance, to explore opportunities, discuss their concerns, and provide solutions. We aim to learn, educate, listen to feedback, and adapt.
 
 Our goals are to support a healthy news ecosystem, be a good partner, and create mutually beneficial opportunities. With this in mind, we have pursued partnerships with news organizations to achieve these objectives:
@@ -29,17 +31,23 @@ Our goals are to support a healthy news ecosystem, be a good partner, and create
 
 Our early partnerships with the [Associated Press(opens in a new window)](https://www.ap.org/press-releases/2023/ap-open-ai-agree-to-share-select-news-content-and-technology-in-new-collaboration), [Axel Springer(opens in a new window)](https://www.axelspringer.com/en/ax-press-release/axel-springer-and-openai-partner-to-deepen-beneficial-use-of-ai-in-journalism), [American Journalism Project(opens in a new window)](https://theajp.org/news-insights/announcements/american-journalism-project-announces-new-partnership-with-openai-to-support-local-news/) and [NYU(opens in a new window)](https://www.nyu.edu/about/news-publications/news/2023/august/arthur-l--carter-journalism-institute-launches-ethics-initiative.html) offer a glimpse into our approach.
 
+## 2. Training is fair use, but we provide an opt-out because it’s the right thing to do
+
 Training AI models using publicly available internet materials is fair use, as supported by long-standing and widely accepted precedents. We view this principle as fair to creators, necessary for innovators, and critical for US competitiveness.
 
 The principle that training AI models is permitted as a fair use is supported by a wide range of [academics(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8854), [library associations(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8452), [civil(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8735) [society(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8554) [groups(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8302), [startups(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-7623), [leading(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8719) [US(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8750) [companies(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8594), [creators(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8426), [authors(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-8976), and [others(opens in a new window)](https://www.regulations.gov/comment/COLC-2023-0006-9057) that recently submitted comments to the US Copyright Office. Other regions and countries, including the [European Union(opens in a new window)](https://eur-lex.europa.eu/eli/dir/2019/790/oj), [Japan(opens in a new window)](https://www.cric.or.jp/english/clj/cl2.html#:~:text=the%20Results%20Thereof)-,Article%2047%2D5,-(1)%E3%80%80A%20person), [Singapore(opens in a new window)](https://sso.agc.gov.sg/Act/CA2021/Uncommenced/20231103112754?DocDate=20211007&ValidDt=20240501&ProvIds=pr243-,pr244-), and [Israel(opens in a new window)](https://www.gov.il/BlobFolder/legalinfo/machine-learning/he/machine-learning.pdf) also have laws that permit training models on copyrighted content—an advantage for AI innovation, advancement, and investment.
 
 That being said, legal right is less important to us than being good citizens. We have led the AI industry in providing a simple opt-out [process(opens in a new window)](https://platform.openai.com/docs/gptbot) for publishers (which The New York Times adopted in August 2023) to prevent our tools from accessing their sites.
 
+## 3. “Regurgitation” is a rare bug that we are working to drive to zero
+
 Our models were designed and trained to learn concepts in order to apply them to [new problems](https://openai.com/index/gpt-4/#capabilities).
 
 Memorization is a rare failure of the learning process that we are continually making progress on, but it’s more common when particular content appears more than once in training data, like if pieces of it appear on lots of different public websites. So we have measures in place to limit inadvertent memorization and prevent regurgitation in model outputs. We also expect our users to act responsibly; intentionally manipulating our models to regurgitate is not an appropriate use of our technology and is against our terms of use.
 
 Just as humans obtain a broad education to learn how to solve new problems, we want our AI models to observe the range of the world’s information, including from every language, culture, and industry. Because models learn from the enormous aggregate of human knowledge, any one sector—including news—is a tiny slice of overall training data, and any single data source—including The New York Times—is not significant for the model’s intended learning.
+
+## 4. The New York Times is not telling the full story
 
 Our discussions with The New York Times had appeared to be progressing constructively through our last communication on December 19. The negotiations focused on a high-value partnership around real-time display with attribution in ChatGPT, in which The New York Times would gain a new way to connect with their existing and new readers, and our users would gain access to their reporting. We had explained to The New York Times that, like any single source, their content didn’t meaningfully contribute to the training of our existing models and also wouldn’t be sufficiently impactful for future training. Their lawsuit on December 27—which we learned about by reading The New York Times—came as a surprise and disappointment to us.
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:05:29.651Z",
+  "sitemap_lastmod": "2026-12-18T01:52:02.914Z",
   "title": "Legora is building the agentic operating system for legal work",
   "published_at": "2026-10-28",
-  "last_attempt_at": "2026-12-16T03:40:56+00:00",
+  "last_attempt_at": "2026-12-18T02:26:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/legora",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2e560471ca001a797ae0996b7a393adcc90e91e0fb27811a73d0405c6e47e874",
-  "word_count": 1314,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Legora’s Tabular Review workflow can analyse thousands of contracts across multiple questions in minutes, allowing lawyers to apply detailed scrutiny much more broadly."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "60aec0f2fd82a4e38a7173da0514b4447ad3db6e41d4b839d0a8ecb8bdafddd3",
+  "word_count": 1351,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/legora",
-  "last_checked_at": "2026-12-16T03:41:02+00:00",
+  "last_checked_at": "2026-12-18T02:26:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:22+00:00",
-  "content_updated_at": "2026-11-13T05:08:22+00:00",
+  "content_updated_at": "2026-12-18T02:26:33+00:00",
   "path": "articles/openai/2026/709cc8e2bd467b791689",
   "feed_published_at": "2026-10-28",
-  "classification_input_hash": "3a240524434f3aac3e1f94bf41690bdfff128409b7b8baed47e51581b4a503f1",
   "aliases": [],
   "resource_links": [
     {

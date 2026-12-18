@@ -6,7 +6,7 @@
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| [OpenAI](../indexes/en/openai/README.md) | 1,602 | 1,602 | 1,602 |
+| [OpenAI](../indexes/en/openai/README.md) | 1,602 | 1,529 | 1,529 |
 | [Anthropic](../indexes/en/anthropic/README.md) | 1,681 | 1,681 | 1,681 |
 | [Google](../indexes/en/google/README.md) | 6,923 | 6,923 | 6,923 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 86 | 86 | 86 |

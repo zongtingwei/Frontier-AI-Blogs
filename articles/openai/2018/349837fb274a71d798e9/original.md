@@ -12,6 +12,10 @@ During this time, we’ve seen how expertise in other scientific fields like the
 
 Research projects from our next class of Fellows are underway and we are in the process of selecting our [next cohort(opens in a new window)](https://blog.openai.com/openai-fellows-interns-2019/). We’re also excited to welcome a number of our Fellows to OpenAI as full-time members of our technical staff.
 
+## Final projects
+
+## Next steps
+
 We’d like to congratulate our Summer 2018 Fellows on their outstanding work and thank them for their contributions to OpenAI. We are excited to see what research they publish next!
 
 As part of our effort to educate and attract more people like our class of Fellows, we recently open sourced part of their introductory curriculum. You can start your ML education today by completing our tutorial, “[Spinning up in Deep RL(opens in a new window)](https://blog.openai.com/spinning-up-in-deep-rl/).” Spinning up consists of crystal-clear examples of RL code, educational exercises, [documentation(opens in a new window)](https://spinningup.openai.com/en/latest/), and tutorials that will help you become a skilled practitioner in RL.

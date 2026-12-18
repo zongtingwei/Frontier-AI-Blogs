@@ -20,6 +20,8 @@ Energy functions let us build systems that can generate (left) and also identify
 
 Energy functions work by encoding a *preference* over states of the world, which allows an agent with different available actions (changing torque vs directly changing position) to learn a policy that works in different contexts—this roughly translates to the development of a conceptual understanding of simple things.
 
+## How it works
+
 To create the energy function, we mathematically represent concepts as [energy models(opens in a new window)](http://yann.lecun.com/exdb/publis/pdf/lecun-06.pdf). The idea of energy models is rooted in physics, with the intuition that observed events and states represent low-energy configurations.
 
 We define an energy function E(x, a, w) for each concept in terms of:
@@ -34,11 +36,17 @@ We construct the energy function as a neural network based on the [relational n
 
 This approach lets us use energy functions to learn a single network that can perform **both generation and recognition**. This allows us to cross-employ concepts learned from generation to identification, and vice versa. (Note: This effect is already observed in animals via [mirror neurons(opens in a new window)](https://www.ncbi.nlm.nih.gov/pubmed/21227300).)
 
+## Single network training
+
 Our training data is composed of trajectories of (attention mask, state), which we generate ahead of time for the specific concepts we’d like our model to learn. We train our model by giving it a set of demonstrations (typically 5) for a given concept set, and then give it a new environment (X0) and ask it to predict the next state (X1) and next attention mask (a). We optimize the energy function such that the next state and next attention mask found in the training data are assigned low energy values. Similar to generative models like [variational autoencoders(opens in a new window)](https://arxiv.org/abs/1606.05908), the model is incentivized to learn values that usefully compress aspects of the task. We trained our model using a variety of concepts involving, visual, spatial, proximal, and temporal relations, and quantification in a two-dimensional particle environment.
+
+## Key results
 
 We evaluated our approach across a suite of tasks designed to see how well our single system could learn to identify and generate things united by the same concept; our system can learn to classify and generate specific sets of spatial relationships, or can navigate entities through a scene in a specific way, or can develop good judgements for concepts like quantity (one, two, three, or more than three) or proximity.
 
 Models perform better when they can share experience between learning to generate concepts (by moving entities within the state vector x) and identify them (by changing the attention mask over a fixed state vector): when we evaluated models trained on *both* of these operations, they performed *better* on each single operation than models trained only on that single operation alone. We also discovered indications of [transfer learning(opens in a new window)](https://en.wikipedia.org/wiki/Transfer_learning)—an energy function trained only on a recognition context performs well on generation, even without being explicitly trained to do so.
+
+## Next steps
 
 In the future we’re excited to explore a wider variety of concepts learned in richer, three-dimensional environments, integrate concepts with the decision-making policies of our agents (we have so far only looked at concepts as things learned from passive experience), and explore connections between concepts and language understanding. If you are interested in this line of research, consider [working at OpenAI](https://openai.com/careers/)!
 

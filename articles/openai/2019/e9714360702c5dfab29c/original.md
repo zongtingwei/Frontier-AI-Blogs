@@ -18,6 +18,8 @@ This is our second class of OpenAI Scholars. Their program began in February and
 - Improving inference and reasoning in natural language processing
 - Applying reinforcement learning algorithms to sentiment analysis
 
+## Meet the Scholars
+
 Our Scholars demonstrate core technical skills across various expert domains and self-motivation—critical competences for a self-directed program like this one. They each entered the field of machine learning as relative newcomers, and we hope their progress shows how accessible machine learning is. To begin your learning journey, check out some of our [educational materials](https://openai.com/index/spinning-up-in-deep-rl/).
 
 *Thanks to AWS for providing compute credits to the scholars. Additional thank you to our dedicated community mentors for their time advising the scholars on their projects.*

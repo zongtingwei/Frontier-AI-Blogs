@@ -22,8 +22,6 @@ These capabilities bring new possibilities and changes to scientific practice. I
 
 We hope this blog helps more people understand how AI is changing science and how they can use it to explore new questions and make discoveries of their own.
 
-- 2026
-
 ## Author
 
 ## Keep reading

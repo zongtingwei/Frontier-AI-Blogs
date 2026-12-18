@@ -18,6 +18,8 @@ Over the past three months, we’ve seen how experienced engineers working in so
 
 ![Two people standing together while one person writes on a piece of paper while the other looks on](https://images.ctfassets.net/kftzwdyauwt9/9f8222d0-9ea0-4e92-9eeb5c1f6ee5/dc0784423403926956224b0b09ae573d/demo-day-writing.jpg?w=3840&q=90&fm=webp)
 
+## Projects
+
 Our Scholars demonstrate core technical skills across various expert domains and self-motivation—critical competences for a self-directed program like this one. They each entered the field of machine learning as relative newcomers, and we hope their progress shows how accessible machine learning is. To begin your learning journey, check out some of our [educational materials](https://openai.com/index/spinning-up-in-deep-rl/). More information about the next class of Scholars and how to apply will be announced in July. Stay tuned!
 
 *Thanks to AWS for providing compute credits to the scholars. Additional thank you to our dedicated community mentors for their time advising the scholars on their projects.*

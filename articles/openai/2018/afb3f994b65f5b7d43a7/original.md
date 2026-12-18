@@ -12,6 +12,8 @@ Illustration: Ben Barry & Eric Haines
 
 Our system, called Dactyl, is trained entirely in simulation and transfers its knowledge to reality, adapting to real-world physics using techniques we’ve been working on for the [past](https://openai.com/index/spam-detection-in-the-physical-world/) [year](https://openai.com/index/generalizing-from-simulation/). Dactyl learns from scratch using the same general-purpose reinforcement learning algorithm and code as [OpenAI Five](https://openai.com/index/openai-five/). Our [results](https://openai.com/index/learning-dexterity/#results) show that it’s possible to train agents in simulation and have them solve real-world tasks, without physically-accurate modeling of the world.
 
+## The task
+
 Dactyl is a system for manipulating objects using a [Shadow Dexterous Hand(opens in a new window)](https://www.shadowrobot.com/products/dexterous-hand/). We place an object such as a block or a prism in the palm of the hand and ask Dactyl to reposition it into a different orientation; for example, rotating the block to put a new face on top. The network observes only the coordinates of the fingertips and the images from three regular RGB cameras.
 
 ![Robot hand with cube](https://images.ctfassets.net/kftzwdyauwt9/a7b8ffc6-71ea-43ef-2f7165b499d8/d5103aff11fd3f1d794e5f9b3adcf162/195A4726-21.jpg?w=3840&q=90&fm=webp)
@@ -24,6 +26,8 @@ Reorienting an object in the hand requires the following problems to be solved:
 - **High-dimensional control.** The Shadow Dexterous Hand has 24 degrees of freedom compared to 7 for a typical robot arm.
 - **Noisy and partial observations.** Dactyl works in the physical world and therefore must handle noisy and delayed sensor readings. When a fingertip sensor is occluded by other fingers or by the object, Dactyl has to work with partial information. Many aspects of the physical system like friction and slippage are not directly observable and must be inferred.
 - **Manipulating more than one object.** Dactyl is designed to be flexible enough to reorient multiple kinds of objects. This means that our approach cannot use strategies that are only applicable to a specific object geometry.
+
+## Our approach
 
 Dactyl learns to solve the object reorientation task entirely in simulation without any human input. After this training phase, the learned policy works on the real robot without any fine-tuning.
 
@@ -45,6 +49,8 @@ The simulation can be made more realistic by calibrating its parameters to match
 
 Instead, we train the policy on a distribution of simulated environments where the physical and visual attributes are chosen randomly. Randomized values are a natural way to represent the uncertainties that we have about the physical system and also prevent overfitting to a single simulated environment. If a policy can accomplish the task across all of the simulated environments, it will more likely be able to accomplish it in the real world.
 
+## Learning to control
+
 By building simulations that support transfer, we have reduced the problem of controlling a robot in the real world to accomplishing a task in simulation, which is a problem well-suited for reinforcement learning. While the task of manipulating an object in a simulated hand is already [somewhat difficult](https://openai.com/index/ingredients-for-robotics-research/), learning to do so across all combinations of randomized physical parameters is substantially more difficult.
 
 To generalize across environments, it is helpful for the policy to be able to take different actions in environments with different dynamics. Because most dynamics parameters cannot be inferred from a single observation, we used an [LSTM(opens in a new window)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/#lstm-networks)—a type of neural network with memory—to make it possible for the network to learn about the dynamics of the environment. The LSTM achieved about twice as many rotations in simulation as a policy without memory.
@@ -52,6 +58,8 @@ To generalize across environments, it is helpful for the policy to be able to ta
 Dactyl learns using [Rapid](https://openai.com/index/openai-five/#rapid), the massively scaled implementation of Proximal Policy Optimization developed to allow OpenAI Five to solve Dota 2. We use a different model architecture, environment, and hyperparameters than OpenAI Five does, but we use the same algorithms and training code. Rapid used 6144 CPU cores and 8 GPUs to train our policy, collecting about one hundred years of experience in 50 hours.
 
 For development and testing, we validated our control policy against objects with embedded motion tracking sensors to isolate the performance of our control and vision networks.
+
+## Learning to see
 
 Dactyl was designed to be able to manipulate arbitrary objects, not just those that have been specially modified to support tracking. Therefore, Dactyl uses regular RGB camera images to estimate the position and orientation of the object.
 
@@ -63,6 +71,8 @@ By combining these two independent networks, the control network that reorients 
 
 Example training images used for learning to estimate the pose of the block.
 
+## Results
+
 When deploying our system, we noticed that Dactyl uses a rich set of [in-hand dexterous manipulation strategies(opens in a new window)](https://www.eng.yale.edu/grablab/pubs/Ma_ICAR2011.pdf) to solve the task. These strategies are commonly used by humans as well. However, we do not teach them to our system explicitly; all behaviors are discovered autonomously.
 
 ![Grasp Types](https://images.ctfassets.net/kftzwdyauwt9/d8a65373-4763-4cda-d159330f4b54/6a9b7732d69db9a2bddc1640b265f92b/grasp-types.jpg?w=3840&q=90&fm=webp)
@@ -70,6 +80,8 @@ When deploying our system, we noticed that Dactyl uses a rich set of [in-hand d
 Dactyl grasp types according to the [GRASP taxonomy(opens in a new window)](https://www.is.mpg.de/uploads_file/attachment/attachment/256/grasp_taxonomy.pdf). Top left to bottom right: Tip Pinch, Palmar Pinch, Tripod, Quadpod, Power grasp, and 5-Finger Precision grasp.
 
 We observed that for precision grasps, such as the Tip Pinch grasp, Dactyl uses the thumb and little finger. Humans tend to use the thumb and either the index or middle finger instead. However, the robot hand’s little finger is more flexible due to an [extra degree of freedom(opens in a new window)](http://www.shadowrobot.com/wp-content/uploads/shadow_dexterous_hand_technical_specification_E1_20130101.pdf), which may explain why Dactyl prefers it. This means that Dactyl can rediscover grasps found in humans, but adapt them to better fit the limitations and abilities of its own body.
+
+## Transfer performance
 
 We tested how many rotations Dactyl could achieve before it dropped the object, timed out, or reached 50 successes. Our policies trained purely in simulation were able to successfully manipulate objects in the real world.
 
@@ -84,13 +96,19 @@ For the task of block manipulation, policies trained with randomization could ac
 | All randomizations | Motion tracking | 50 | 13 | 
 | No randomizations | Motion tracking | 6 | 0 | 
 
+## Learning progress
+
 The vast majority of training time is spent making the policy robust to different physical dynamics. Learning to rotate an object in simulation without randomizations requires about 3 years of simulated experience, while achieving similar performance in a fully randomized simulation requires about 100 years of experience.
 
 Learning progress with and without randomizations over years of simulated experience.
 
+## What surprised us
+
 - **Tactile sensing is not necessary to manipulate real-world objects**. Our robot receives only the locations of the five fingertips along with the position and orientation of the cube. Although the robot hand has touch sensors on its fingertips, we didn’t need to use them. Generally, we found better performance from using a limited set of sensors that could be modeled effectively in the simulator instead of a rich sensor set with values that were hard to model.
 - **Randomizations developed for one object generalize to others with similar properties**. After developing our system for the problem of manipulating a block, we printed an octagonal prism, trained a new policy using its shape, and attempted to manipulate it. Somewhat to our surprise, it achieved high performance using only the randomizations we had designed for the block. By contrast, a policy that manipulated a sphere could only achieve a few successes in a row, perhaps because we had not randomized any simulation parameters that model rolling behavior.
 - **With physical robots, good systems engineering is as important as good algorithms**. At one point, we noticed that one engineer consistently achieved much better performance than others when running the exact same policy. We later discovered that he had a faster laptop, which hid a timing bug that reduced performance. After the bug was fixed, performance improved for the rest of the team.
+
+## What didn’t pan out
 
 We also found to our surprise that a number of commonly employed techniques did not improve our results.
 

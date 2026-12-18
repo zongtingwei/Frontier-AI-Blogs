@@ -87,7 +87,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2020&#8209;09&#8209;04 | [Learning to Summarize with Human Feedback: Training a Text Summarization Model with RLHF](../../../../articles/openai/2020/e5838d162a66e8a61243/README.en.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) | [Chinese](../../../../articles/openai/2020/e5838d162a66e8a61243/README.md) |
+| 2020&#8209;09&#8209;04 | [Learning to summarize with human feedback](../../../../articles/openai/2020/e5838d162a66e8a61243/original.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) | — |
 
 </details>
 

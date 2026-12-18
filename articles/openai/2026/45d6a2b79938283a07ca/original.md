@@ -28,15 +28,21 @@ As adoption took hold, a new challenge emerged: cost control. Unlimited use of h
 
 How could it reduce costs without slowing development? LegalOn Technologies addressed this challenge by selecting among GPT‑6 (Astra, Luna) and GPT‑6.1 Sol based on task complexity and development stage, and aligning budgets with each business’s stage of growth. The company halved costs while maintaining development speed.
 
+## Optimizing models to maintain development speed and reduce costs
+
 The company initially gave developers unlimited access to its main model, GPT‑5.5 in Fast mode. They expanded its use to design, implementation, and everyday work, learning through experimentation how best to divide responsibilities between people and AI.
 
 Continuing to use high-performance models without limits, however, would inevitably exceed the annual budget. The company's AI-powered Development CoE (AID CoE) began developing guidelines for model selection. AID CoE tested and monitored models, while managers shared its findings with their teams. This enabled each engineer to independently choose the most suitable model for each task.
+
+## Matching models to tasks and allocating resources strategically
 
 The new guidelines shifted the company from using the highest-capability model for every task to choosing the right model for the job. Teams started with a lightweight model and moved to more capable models as task complexity increased.
 
 To support governance, the company also introduced system controls through administrator settings, with monthly usage limits for departments and individuals. AID CoE monitors usage and adjusts limits as business needs require.
 
 Internal testing under these controls helped make the selection criteria more specific. GPT‑6 Luna, the lightest model, handles code implementation with clear requirements; GPT‑6.1 Sol supports standard design, data analysis, and document preparation; and GPT‑6 Astra, the most capable model, handles advanced judgment, including architecture design. Matching models to tasks gradually became a shared practice across teams.
+
+## Choosing among three models for different tasks
 
 ## GPT-6 Luna
 
@@ -58,12 +64,16 @@ Yuta Tokitake, Senior Engineering Manager at LegalOn Technologies, explains that
 
 Together, model selection, feature restrictions, and budgets tailored to each business reduced estimated daily costs by approximately 65%. This approach kept the overall budget under control while directing resources toward businesses the company wanted to grow.
 
+## Results at a glance
+
 Model optimization and strategic resource allocation delivered the following results:
 
 - A shift from using the most capable model for every task to selecting GPT‑6 Astra, GPT‑6.1 Sol, or GPT‑6 Luna based on task complexity and development stage.
 - Development performance maintained after restricting Fast mode by default, supported by team practices such as parallel task execution.
 - Budget caps that combined approximately 20% greater efficiency in mature businesses with active investment in new businesses.
 - A 65% reduction in estimated daily costs compared with GPT‑5.5 by choosing among GPT‑6 and 6.1 models.
+
+## Measuring the true ROI of AI investment through feature releases
 
 Through model optimization, the company reduced costs without sacrificing development speed or quality. Teams are also seeing AI steadily shorten the cycle from development to release.
 
@@ -74,6 +84,8 @@ This question prompted the company to develop its own metric, shifting the basis
 Tokitake explains: “When using AI, we can track the cost of individual tasks, but the total cost of a complete piece of work—a feature release—often remains a black box. So we designed the measurement around each feature release as a single unit. By linking the customer value that release delivers to the actual AI costs invested in it, we aim to make the return on investment visible and accurate.”
 
 The company is currently building the pipeline to calculate this metric. Once complete, it will make the true ROI in terms of customer value visible. LegalOn Technologies is moving beyond AI cost management toward directly connecting technology investment with business value.
+
+## Building an organization and governance for the AI era
 
 The next goal is to turn individual engineers' AI know-how into an organization-wide capability. As a first step, the company plans to build a knowledge base to collect and share practical experience. It will capture knowledge such as the best model combinations for design, implementation, and review, and quickly turn individual successes into company-wide best practices.
 

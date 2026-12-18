@@ -6,11 +6,15 @@ Source: https://openai.com/index/localiza-generative-ai
 
 For the company, generative AI is more than a productivity layer: it is a new computing interface. That commitment takes shape across three areas—transforming the business, creating new customer interfaces, and building AI-native products.
 
+## A new kind of computing, not a new tool
+
 When generative AI arrived, Localiza took a view that defined everything that followed: this was more than another piece of software in the toolkit; it was a change in the way the company operates.
 
 Rather than pursuing isolated use cases, the company organized its collaboration with OpenAI around three strategic pillars: transforming the business through experimentation at scale, creating new customer interfaces, and building AI-native products. What connects all three is the decision to redesign processes around intelligence, context, and speed.
 
 “We see this as a powerful tool that helps our teams do what they already do well. They live our culture, understand our customers’ needs, and know how to deliver great service.”
+
+## Pillar 1: scale enables learning
 
 The principle guiding internal adoption is straightforward: scale enables learning, and learning creates better products.
 
@@ -24,6 +28,8 @@ The bottleneck, he says, is human rather than technical.
 
 “The big challenge is helping a large team learn new ways of working and build new skills, while ensuring that all 19 of our tribes and 130 squads work efficiently and consistently.”
 
+## Pillar 2: customers describe their needs in natural language
+
 The second area starts with an observation about behavior: people have begun describing what they need in natural language, creating a new entry point for mobility services—at the very moment they express their intent.
 
 Localiza’s internal data confirms this shift: traffic originating from LLMs has been growing rapidly since 2024, with ChatGPT emerging as the main channel.
@@ -33,6 +39,8 @@ The company chose to establish a presence in this space early. In March 2026, it
 “We believe we’ve been able to serve our customers in these new ways because we took on this challenge early and have kept learning at every step.”
 
 Internally, Localiza’s app in ChatGPT is treated as what it is: an experiment designed to keep the company close to the frontier of customer behavior, accelerate learning from real interactions, and explore how AI complements the existing ecosystem.
+
+## Pillar 3: Liza, a product designed around conversation
 
 The company’s clearest example of an AI-native product is Liza, a conversational assistant that has become an established success story in its operations.
 
@@ -50,6 +58,8 @@ Liza also serves as a continuous learning loop: aggregated, monitored signals fr
 
 “This frees up much of the team to tackle more meaningful problems with greater confidence and ease, helping us deliver on our mission for our customers.”
 
+## Learning together, since GPT‑3.5
+
 The partnership with OpenAI began early: the first version of Liza still ran on GPT‑3.5.
 
 For Petenussi, the central value of the relationship lies in active learning between two companies evolving in parallel, rather than in a specific feature—with the partner understanding Localiza’s challenges and the different maturity levels of its capabilities, both within and outside technology.
@@ -58,6 +68,8 @@ It is an argument he often makes to other companies in the market: with a techno
 
 “We believe we’re still in the early years of a technology that is transforming markets, how we work, and how we use products and services. It will help shape our world over the next 5, 10, and 15 years.”
 
+## Results overview
+
 - In March 2026, Localiza became the first company in Brazil, and one of the first in Latin America, to launch an app integrated directly into ChatGPT; more recently, it joined the platform’s advertising pilot in Brazil as an advertiser.
 - Traffic from LLMs has been growing rapidly since 2024, with ChatGPT as the main channel.
 - The Liza assistant operates with more than 60 specialized agents, built on reasoning models, MCP integration, and specialized tools that orchestrate the rental journey.
@@ -65,17 +77,23 @@ It is an argument he often makes to other companies in the market: with a techno
 - Codex reached the technology department and spread to business areas, with analysts, managers, PMOs, and lawyers building their own prototypes and automations.
 - The technology operation is organized into 19 tribes and 130 squads.
 
+## Lessons for leaders
+
 - Treat AI as a new operating model, rather than a productivity layer. The greatest gains come from redesigning processes around intelligence, context, and speed.
 - Use scale to generate learning. Simultaneous experiments at scale produce more organizational knowledge than a perfect pilot.
 - Take experimentation beyond technology. When lawyers, PMOs, and analysts prototype within their own areas, the nature of upstream work changes.
 - Map and measure your journeys before automating them. Having quality metrics in place enables you to decide where an agent should intervene and where a human is indispensable.
 - The adoption bottleneck is reskilling, not the model. Changing how hundreds of people work is harder—and more decisive—than integrating the technology.
 
+## Tips
+
 - Start with the customer’s problem and journey, rather than a model feature.
 - Allocate licenses as an experimentation budget, rather than an individual benefit.
 - Establish quality metrics before scaling conversational agents.
 - Treat a presence in new conversational channels as a learning experiment, rather than an acquisition campaign.
 - Close the loop: use the signals generated by each interaction to improve the product itself.
+
+## Next steps
 
 Localiza’s ambition is to put AI at the center of its next experiences and processes—whether in how work is produced, the experience created for customers, or the resolution of an operational problem.
 

@@ -16,15 +16,21 @@ We’d like to try instead hosting an event focused on the most valuable part of
 
 The [unconference(opens in a new window)](https://en.wikipedia.org/wiki/Unconference) will be a free event at the OpenAI office in San Francisco on **Friday and Saturday, October 7-8, 2016**. We welcome participants from around the globe. As of August 22, we have finished accepting applications for the unconference.
 
+## Why have an unconference on machine learning?
+
 Conferences play two main roles: social gathering and publication. We feel that these two roles are somewhat orthogonal and can be better served separately.
 
 At most conferences, the unstructured social time, such as mealtimes, is what people find valuable. We want to maximize the amount of interactivity in a social gathering of researchers. A minimally-structured unconference provides an opportunity for an experiment, to see what kinds of new formats attendees will develop, and find out which of these are most effective.
 
 We also have ideas for how to improve the paper reviewing and publication system, which we are developing separately.
 
+## Agenda
+
 It would go against the spirit of the unconference for us to provide a specific schedule, but we suggest attendees use the [Gitter chat(opens in a new window)](https://gitter.im/openai/socml16) to plan a few topics of discussion ahead of time.
 
 All attendees are also encouraged to bring a poster describing machine learning work that would be interesting or useful for other attendees to learn about. (We’ll follow up with more details on format via email.)
+
+## Who should come?
 
 Anyone who is involved in machine learning research or applications is welcome. We especially expect to see:
 
@@ -35,9 +41,13 @@ We’re particularly excited to support women, minorities, and members of other 
 
 This event is primarily intended for people with technical fluency in machine learning to help each other advance the state of the art. If you are interested in learning about the basics of the field, there are plenty of other [great(opens in a new window)](http://ai.withthebest.com/) [events(opens in a new window)](https://www.re-work.co/events/deep-learning-summit-san-francisco-2017) we’d suggest.
 
+## Logistics
+
 OpenAI is sponsoring and hosting the event, but the event itself has no official organization—it’s just people who find this invitation interesting, meeting to discuss machine learning.
 
 OpenAI will provide lunch and snacks. Participants are responsible for arranging their own travel and lodging.
+
+## Attendees
 
 By attending, you agree to abide by our [code of conduct](https://openai.com/events/code-of-conduct.txt).
 

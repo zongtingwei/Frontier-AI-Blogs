@@ -23,6 +23,8 @@ We have reached out to notify affected users that their payment information may 
 
 Everyone at OpenAI is committed to protecting our users’ privacy and keeping their data safe. It’s a responsibility we take incredibly seriously. Unfortunately, this week we fell short of that commitment, and of our users’ expectations. We apologize again to our users and to the entire ChatGPT community and will work diligently to rebuild trust.
 
+## Technical details
+
 The bug was discovered in the Redis client open-source library, redis-py. As soon as we identified the bug, we reached out to the Redis maintainers with a patch to resolve the issue. Here’s how the bug worked:
 
 - We use Redis to cache user information in our server so we don’t need to check our database for every request.
@@ -37,6 +39,8 @@ The bug was discovered in the Redis client open-source library, redis-py. As soo
 
 This bug only appeared in the Asyncio redis-py client for Redis Cluster, and has now been fixed.
 
+## Actions we’ve taken
+
 As our investigation wraps up, supporting and informing our users is our top priority.
 
 We have taken the following actions to improve our systems:
@@ -47,6 +51,8 @@ We have taken the following actions to improve our systems:
 - Correlated several data sources to precisely identify the affected users so that we can notify them.
 - Improved logging to identify when this is happening and fully confirm it has stopped.
 - Improved the robustness and scale of our Redis cluster to reduce the likelihood of connection errors at extreme load.
+
+## Where we go from here
 
 The Redis open-source maintainers have been fantastic collaborators, swiftly addressing the bug and rolling out a patch. Redis, along with other open-source software, plays a crucial role in our research efforts. Their significance cannot be understated—we would not have been able to scale ChatGPT without Redis. We’re dedicated to continually supporting and contributing to the Redis community.
 

@@ -24,6 +24,8 @@ The project’s timeline is the following. For some perspective, 15% of players 
 - **August 10th**: beat Sumail (8.3k pro, top 1v1 player) 6–0, who says it’s unbeatable. Plays the Aug 9th bot, where he goes 2–1.
 - **August 11th**: beat Dendi (7.3k pro, former world champion, old-school crowd favorite) 2–0. Bot has 60% win rate versus August 10th bot.
 
+## The task
+
 The full game is 5v5, but 1v1 also [appears(opens in a new window)](https://www.youtube.com/watch?v=KOlw9SYjr4c) in some [tournaments(opens in a new window)](http://wiki.teamliquid.net/dota2/Dota_2_Asia_Championships/2017/Solo_Tournament#Rules). Our bot played under standard tournament rules—we did not add AI-specific simplifications to 1v1.
 
 The bot operated off the following interfaces:
@@ -33,6 +35,8 @@ The bot operated off the following interfaces:
 - **Feedback:** The bot received incentives for winning and basic metrics like health and [last hits(opens in a new window)](https://dota2.gamepedia.com/Creep_control_techniques#Last-hitting).
 
 We whitelisted a few dozen item builds that bots could use, and picked one for evaluation. We also separately trained the initial creep block using traditional RL techniques, as it happens before the opponent appears.
+
+## The International
 
 Our approach, combining small amounts of “coaching” with self-play, allowed us to massively improve our agent between the Monday and Thursday of The International. On Monday evening, Pajkatt won using an unusual item build (buying an early magic wand). We added this item build to the training whitelist.
 
@@ -44,6 +48,8 @@ Arteezy also played a match against our 7.5k semi-pro tester. Arteezy was winnin
 
 Pajkatt beating Monday’s bot. Note he baits the bot into engaging, and uses regeneration (faerie fires and a magic wand) to heal up. The bot is generally very good at deciding who will win a fight, but it’s never played against someone with early wand before.
 
+## Bot exploits
+
 Though Sumail called the bot “unbeatable”, it can still be confused in situations very different from what it’s seen. We set up the bot at a LAN event at The International, where players played over 1,000 games to beat the bot by any means possible.
 
 The successful exploits fell into three archetypes:
@@ -54,6 +60,8 @@ The successful exploits fell into three archetypes:
 
 Fixing these issues for 1v1 would be similar to fixing the Pajkatt bug. But for 5v5, such issues aren’t exploits at all, and we’ll need a system which can handle totally weird and wacky situations it’s never seen.
 
+## Infrastructure
+
 We’re not ready to talk about agent internals—the team is focused on solving 5v5 first.
 
 The first step in the project was figuring out how to run Dota 2 in the cloud on a physical GPU. The game gave an obscure error message on GPU cloud instances. But when starting it on Greg’s personal GPU desktop (which is the desktop brought onstage during the show), we noticed that Dota booted when the monitor was plugged in, but gave the same error message when unplugged. So we configured our cloud GPU instances to pretend there was a physical monitor attached.
@@ -63,6 +71,8 @@ Dota didn’t support custom dedicated servers at the time, meaning that running
 At the same time, we wrote a scripted bot—we needed a baseline for comparison (especially because the builtin bots don’t work well on 1v1) and to understand all the semantics of the [bot API(opens in a new window)](https://developer.valvesoftware.com/wiki/Dota_Bot_Scripting). The scripted bot reaches 70 last hits in ten minutes on an empty lane, but still loses to reasonable humans. Our current best 1v1 bot reaches more like 97 (it destroys the tower before then, so we can only extrapolate), and the theoretical maximum is 101.
 
 Bot playing versus [SirActionSlacks(opens in a new window)](http://wiki.teamliquid.net/dota2/SirActionSlacks). The strategy of distracting the bot with a courier rush did not work.
+
+## 5v5
 
 1v1 is complicated, but 5v5 is an ocean of complexity. We know we’ll need to further push the limits of AI in order to solve it.
 

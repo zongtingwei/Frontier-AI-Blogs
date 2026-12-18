@@ -26,6 +26,8 @@ Aligning AI systems with human values also poses a range of other significant so
 
 “We want to be transparent about how well our alignment techniques actually work in practice and we want every AGI developer to use the world’s best alignment techniques.”
 
+## Training AI systems using human feedback
+
 [RL from human feedback](https://openai.com/index/deep-reinforcement-learning-from-human-preferences/) is our main technique for aligning our deployed language models today. We train a class of models called [InstructGPT(opens in a new window)](https://web.archive.org/web/20230227112828mp_/https://openai.com/blog/instruction-following/) derived from pretrained language models such as GPT‑3. These models are trained to follow human intent: both explicit intent given by an instruction as well as implicit intent such as truthfulness, fairness, and safety.
 
 Our results show that there is a lot of low-hanging fruit on alignment-focused fine-tuning right now: InstructGPT is preferred by humans over a 100x larger pretrained model, while its fine-tuning costs \<2% of GPT‑3’s pretraining compute and about 20,000 hours of human feedback. We hope that our work inspires others in the industry to increase their investment in alignment of large language models and that it raises the bar on users’ expectations about the safety of deployed models.
@@ -35,6 +37,8 @@ Our results show that there is a lot of low-hanging fruit on alignment-focused f
 Yet today’s versions of InstructGPT are [quite far from fully aligned](https://openai.com/index/instruction-following/#limitations): they sometimes fail to follow simple instructions, aren’t always truthful, don’t reliably refuse harmful tasks, and sometimes give biased or toxic responses. Some customers find InstructGPT’s responses significantly less creative than the pretrained models’, something we hadn’t realized from running InstructGPT on publicly available benchmarks. We are also working on developing a more detailed scientific understanding of RL from human feedback and how to improve the quality of human feedback.
 
 Aligning our API is much easier than aligning AGI since most tasks on our API aren’t very hard for humans to supervise and our deployed language models aren’t smarter than humans. We don’t expect RL from human feedback to be sufficient to align AGI, but it is a core building block for the scalable alignment proposals that we’re most excited about, and so it’s valuable to perfect this methodology.
+
+## Training models to assist human evaluation
 
 RL from human feedback has a fundamental limitation: it assumes that humans can accurately evaluate the tasks our AI systems are doing. Today humans are pretty good at this, but as models become more capable, they will be able to do tasks that are much harder for humans to evaluate (e.g., finding all the flaws in a large codebase or a scientific paper). Our models might learn to tell our human evaluators what they want to hear instead of telling them the truth. In order to scale alignment, we want to use techniques like [recursive reward modeling (RRM)(opens in a new window)](https://deepmindsafetyresearch.medium.com/scalable-agent-alignment-via-reward-modeling-bf4ab06dfd84), [debate](https://openai.com/index/debate/), and [iterated amplification](https://openai.com/index/amplifying-ai-training/).
 
@@ -46,6 +50,8 @@ Currently our main direction is based on RRM: we train models that can assist hu
 - We are creating a set of coding tasks selected to be very difficult to evaluate reliably for unassisted humans. We hope to release this data set soon.
 
 Our alignment techniques need to work even if our AI systems are proposing very creative solutions (like [AlphaGo’s move 37(opens in a new window)](https://www.wired.com/2016/03/two-moves-alphago-lee-sedol-redefined-future/)), thus we are especially interested in training models to assist humans to distinguish correct from misleading or deceptive solutions. We believe the best way to learn as much as possible about how to make AI-assisted evaluation work in practice is to build AI assistants.
+
+## Training AI systems to do alignment research
 
 There is currently no known indefinitely scalable solution to the alignment problem. As AI progress continues, we expect to encounter a number of new alignment problems that we don’t observe yet in current systems. Some of these problems we anticipate now and some of them will be entirely new.
 
@@ -60,6 +66,8 @@ Importantly, we only need “narrower” AI systems that have human-level capabi
 Language models are particularly well-suited for automating alignment research because they come “preloaded” with a lot of knowledge and information about human values from reading the internet. Out of the box, they aren’t independent agents and thus don’t pursue their own goals in the world. To do alignment research they don’t need unrestricted access to the internet. Yet a lot of alignment research tasks can be phrased as natural language or coding tasks.
 
 Future versions of [WebGPT](https://openai.com/index/webgpt/), [InstructGPT](https://openai.com/index/instruction-following/), and [Codex](https://openai.com/index/openai-codex/) can provide a foundation as alignment research assistants, but they aren’t sufficiently capable yet. While we don’t know when our models will be capable enough to meaningfully contribute to alignment research, we think it’s important to get started ahead of time. Once we train a model that could be useful, we plan to make it accessible to the external alignment research community.
+
+## Limitations
 
 We’re very excited about this approach towards aligning AGI, but we expect that it needs to be adapted and improved as we learn more about how AI technology develops. Our approach also has a number of important limitations:
 

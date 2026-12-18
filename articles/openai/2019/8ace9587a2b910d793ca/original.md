@@ -22,11 +22,17 @@ On a typical learning day, people do things like:
 
 We think Learning Day might be useful for other organizations, so we’d like to share how it started and works at OpenAI.
 
+## Backstory
+
 We first tried out Learning Day on our Robotics team. Here’s how our Head of Robotics, Wojciech Zaremba (Woj), came up with the idea:
+
+## How it works
 
 Learning Day happens each Thursday. Woj wrote the following guidelines for the Robotics team, but we’ve adapted these principles across each team that has adopted Learning Day:
 
 To keep people accountable, we ask everyone to post in Slack what they learned that day.
+
+## What we learn on Learning Day
 
 The following are examples of what people learn on a single Learning Day.
 
@@ -73,6 +79,8 @@ The following are examples of what people learn on a single Learning Day.
 
 We also reimburse reasonable self-studying expenses such as books and tutors, used mostly to learn fundamentals in mathematics. These costs are very worthwhile investments!
 
+## How we sustain it
+
 Learning Day’s impact comes from being rigorous about how people use it. It’s not a day for leisure, but instead a day for a specific kind of hard work. We see and try to counteract the following failure modes so that we can sustain it long term:
 
 **Learning Day could be used for work**. Learning Day could turn into a normal working day because people may want to accomplish their main project faster (due to internal or external pressure). We prevent this by having Learning Day on the same day for every team. This creates positive peer pressure and encourages everyone to take advantage of Learning Day.
@@ -82,6 +90,8 @@ Learning Day’s impact comes from being rigorous about how people use it. It’
 **Learning Day could be used for leisure**. Our solution is for every team member to share their progress on Slack via [Geekbot(opens in a new window)](https://geekbot.com/). This keeps the excitement high and provides an accountability mechanism.
 
 ![Learning Day Slack](https://images.ctfassets.net/kftzwdyauwt9/02121261-cd23-4da7-0f8f0076eccb/85bd37362eaf877d98f7dcda496cdfce/learning-day-slack.jpg?w=3840&q=90&fm=webp)
+
+## Learning Day beyond Robotics
 
 We’ve recently expanded Learning Day from a subset of our technical teams to the entire company. It’s become a cultural staple—on our most recent internal survey, Learning Day was the aspect of our culture that people talked about the most. We’re excited to see its impact as we continue to evolve and support Learning Day in the future.
 

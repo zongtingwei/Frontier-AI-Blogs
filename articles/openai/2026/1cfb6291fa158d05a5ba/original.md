@@ -10,9 +10,13 @@ OpenAI has acquired [Orchestra Bio(opens in a new window)](https://orchestra.bio
 
 Developing a new medicine is extraordinarily complex, taking roughly 10 to 15 years on average from target discovery to regulatory approval in the United States. Beyond the science, teams must orchestrate programs across internal departments and external partners, often relying on disconnected systems. We’re now at an inflection point where AI can help take on these specialized tasks and complex workflows.
 
+## Bringing Rosalind and Orchestra together
+
 [Rosalind](https://openai.com/rosalind/) brings our AI models and tools to life sciences researchers. [GPT‑Rosalind](https://openai.com/index/introducing-gpt-rosalind/) helps scientists reason through questions in biology and chemistry. [Rosalind Workbench](https://openai.com/rosalind/#product) connects those capabilities with scientific tools and data to help researchers analyze results and plan experiments.
 
 Orchestra brings a team with experience across biotech, software, and AI, along with a platform built to coordinate drug development. Together, we aim to build agents that help teams connect scientific findings with the studies, decisions, and next steps needed to advance a potential medicine.
+
+## Designed for the way biopharma teams work
 
 Orchestra Bio is a platform where people and AI agents work together to advance drug programs. Scientists and program leaders delegate the monitoring and tracking of studies and campaigns to agents, freeing up time to guide the work, make decisions, and address issues before they cause delays.
 

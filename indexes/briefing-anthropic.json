@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T02:10:38+00:00",
+  "generated_at": "2026-12-18T02:28:52+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-18T01:46:25+00:00",
-    "finished_at": "2026-12-18T01:52:26+00:00",
+    "started_at": "2026-12-18T02:25:02+00:00",
+    "finished_at": "2026-12-18T02:27:28+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11215,
     "archived": 11215,
     "pending": 0,
-    "new": 30,
-    "updated": 159,
+    "new": 0,
+    "updated": 73,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -1190,6 +1190,7 @@
       "publication_label": "November 2026",
       "related_blogs": [
         "https://alignment.anthropic.com/2026/pretraining-misalignment",
+        "https://claude.com/resources/articles/how-teams-evaluate-new-models",
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,

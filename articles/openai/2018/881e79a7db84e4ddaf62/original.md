@@ -14,6 +14,8 @@ OpenAI Five plays 180 years worth of games against itself every day, learning vi
 
 To benchmark our progress, we’ll host a match versus top players on August 5th. [Follow(opens in a new window)](https://www.twitch.tv/openai) us on Twitch to view the live broadcast, or [request(opens in a new window)](https://www.eventbrite.com/e/openai-five-benchmark-tickets-47144438284) an invite to attend in person!
 
+## The problem
+
 One AI milestone is to exceed human capabilities in a complex video game like [StarCraft(opens in a new window)](https://qz.com/1051052/deepmind-goog-and-facebook-fb-have-started-the-global-sprint-for-ai-to-beat-starcraft-ii/) or Dota. Relative to previous AI milestones like [Chess(opens in a new window)](<https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)>) or [Go(opens in a new window)](https://deepmind.com/research/alphago/), complex video games start to capture the messiness and continuous nature of the real world. The hope is that systems which solve complex video games will be highly general, with applications outside of games.
 
 Dota 2 is a real-time strategy game played between two teams of five players, with each player controlling a character called a “hero”. A Dota-playing AI must master the following:
@@ -25,6 +27,8 @@ Dota 2 is a real-time strategy game played between two teams of five players, wi
 
 The Dota rules are also very complex — the game has been actively developed for over a decade, with game logic implemented in hundreds of thousands of lines of code. This logic takes milliseconds per tick to execute, versus nanoseconds for Chess or Go engines. The game also gets an update about once every two weeks, constantly changing the environment semantics.
 
+## Our approach
+
 Our system learns using a massively-scaled version of [Proximal Policy Optimization](https://openai.com/index/openai-baselines-ppo/). Both OpenAI Five and our earlier [1v1 bot](https://openai.com/index/dota-2/) learn entirely from self-play. They start with random parameters and do not use [search(opens in a new window)](https://www.reddit.com/r/DotA2/comments/87up8k/will_open_ai_play_real_5v5_dota_at_ti_8/dwg12om/) or bootstrap from human replays.
 
 RL researchers (including ourselves) have generally [believed(opens in a new window)](https://himanshusahni.github.io/2018/02/23/reinforcement-learning-never-worked.html) that long time horizons would require fundamentally new advances, such as [hierarchical(opens in a new window)](http://www.cs.toronto.edu/~fritz/absps/dh93.pdf) [reinforcement](https://openai.com/index/learning-a-hierarchy/) [learning(opens in a new window)](https://einstein.ai/research/hierarchical-reinforcement-learning). Our results suggest that we haven’t been giving today’s algorithms enough credit — at least when they’re run at sufficient scale and with a reasonable way of [exploring](https://openai.com/index/openai-five/#exploration).
@@ -33,11 +37,15 @@ Our agent is trained to maximize the exponentially decayed sum of future rewards
 
 While the current version of OpenAI Five is weak at [last-hitting(opens in a new window)](https://dota2.gamepedia.com/Creep_control_techniques#Last-hitting) (observing our test matches, the professional Dota commentator [Blitz(opens in a new window)](https://liquipedia.net/dota2/Blitz) estimated it around median for Dota players), its [objective prioritization](https://openai.com/index/openai-five/#observations) matches a common professional strategy. Gaining long-term rewards such as strategic map control often requires sacrificing short-term rewards such as gold gained from [farming(opens in a new window)](https://dota2.gamepedia.com/Farming), since grouping up to attack towers takes time. This observation reinforces our belief that the system is truly optimizing over a long horizon.
 
+## Model structure
+
 Each of [OpenAI Five’s networks(opens in a new window)](https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf) contain a single-layer, 1024-unit [LSTM(opens in a new window)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/#lstm-networks) that sees the current game state (extracted from Valve’s [Bot API(opens in a new window)](https://developer.valvesoftware.com/wiki/Dota_Bot_Scripting)) and emits actions through several possible action heads. Each head has semantic meaning, for example, the number of ticks to delay this action, which action to select, the X or Y coordinate of this action in a grid around the unit, etc. Action heads are computed independently.
 
 *Interactive demonstration of the observation space and action space used by OpenAI Five. OpenAI Five views the world as a list of 20,000 numbers, and takes an action by emitting a list of 8 enumeration values. Select different actions and targets to understand how OpenAI Five encodes each action, and how it observes the world. The image shows the scene as a human would see it.*
 
 OpenAI Five can react to missing pieces of state that correlate with what it does see. For example, until recently OpenAI Five’s observations did not include [shrapnel(opens in a new window)](https://dota2.gamepedia.com/Sniper#Abilities) zones (areas where projectiles rain down on enemies), which humans see on screen. However, we observed OpenAI Five learning to walk out of (though not avoid entering) active shrapnel zones, since it could see its health decreasing.
+
+## Exploration
 
 Given a learning algorithm capable of handling long horizons, we still need to explore the environment. Even with our [restrictions](https://openai.com/index/openai-five/#restricted), there are hundreds of items, dozens of buildings, spells, and unit types, and a long tail of game mechanics to learn about—many of which yield powerful combinations. It’s not easy to explore this combinatorially-vast space efficiently.
 
@@ -51,7 +59,11 @@ Exploration is also helped by a good reward. [Our reward(opens in a new window)
 
 We hardcode item and skill builds (originally written for our [scripted](https://openai.com/index/more-on-dota-2/#infrastructure) baseline), and choose which of the builds to use at random. [Courier(opens in a new window)](https://dota2.gamepedia.com/Courier) management is also imported from the scripted baseline.
 
+## Coordination
+
 OpenAI Five does not contain an explicit communication channel between the heroes’ neural networks. Teamwork is controlled by a hyperparameter we dubbed “team spirit”. Team spirit ranges from 0 to 1, putting a weight on how much each of OpenAI Five’s heroes should care about its individual reward function versus the average of the team’s reward functions. We anneal its value from 0 to 1 over training.
+
+## Rapid
 
 Our system is implemented as a general-purpose RL training system called Rapid, which can be applied to any [Gym(opens in a new window)](https://github.com/openai/gym) environment. We’ve used Rapid to solve other problems at OpenAI, including [Competitive Self-Play](https://openai.com/index/competitive-self-play/).
 
@@ -62,6 +74,8 @@ The training system is separated into *rollout* workers, which run a copy of t
 During synchronous gradient descent, each GPU computes a gradient on its part of the batch, and then the gradients are globally averaged. We originally used [MPI’s(opens in a new window)](https://en.wikipedia.org/wiki/Message_Passing_Interface) [allreduce(opens in a new window)](http://www.mcs.anl.gov/research/projects/mpi/mpi-standard/mpi-report-1.1/node82.htm) for averaging, but now use our own [NCCL2(opens in a new window)](https://developer.nvidia.com/nccl) wrappers that parallelize GPU computations and network data transfer.The latencies for synchronizing 58MB of data (size of OpenAI Five’s parameters) across different numbers of GPUs are shown on the right. The latency is low enough to be largely masked by GPU computation which runs in parallel with it.
 
 We’ve implemented Kubernetes, Azure, and GCP backends for Rapid.
+
+## The games
 
 Thus far OpenAI Five has played (with our [restrictions](https://openai.com/index/openai-five/#restricted)) versus each of these teams:
 
@@ -87,11 +101,15 @@ We observed that OpenAI Five:
 
 Trophies awarded after the match between the best players at OpenAI and our bot team. One trophy for the humans, one trophy for the bots (represented by Susan Zhang from our team!)
 
+## Differences versus humans
+
 OpenAI Five is given access to the same information as humans, but instantly sees data like positions, healths, and item inventories that humans have to check manually. Our method isn’t fundamentally tied to observing state, but just rendering pixels from the game would require thousands of GPUs.
 
 OpenAI Five averages around 150-170 actions per minute (and has a theoretical maximum of 450 due to observing every 4th frame). Frame-perfect timing, while [possible(opens in a new window)](https://www.reddit.com/r/DotA2/comments/493wib/frameperfect_stun_by_swindle_on_enchantress_in_eg/) for skilled players, is trivial for OpenAI Five. OpenAI Five has an average reaction time of 80ms, which is faster than humans.
 
 These differences matter most in 1v1 (where our bot had a reaction time of 67ms), but the playing field is relatively equitable as we’ve seen humans learn from and adapt to the bot. Dozens of [professionals(opens in a new window)](https://www.reddit.com/r/DotA2/comments/6yp5ug/black_just_killed_open_ai/) [used(opens in a new window)](https://www.reddit.com/r/DotA2/comments/6wqf5x/bulldog_gets_jebaited_hard_by_openai_bot/) our 1v1 bot for [training(opens in a new window)](https://www.youtube.com/watch?v=DQ3fPS9345A) in the months after last year’s [TI(opens in a new window)](<https://en.wikipedia.org/wiki/The_International_(Dota_2)>). According to Blitz, the 1v1 bot has changed the way people think about 1v1s (the bot adopted a fast-paced playstyle, and everyone has now adapted to keep up).
+
+## Surprising findings
 
 - **Binary rewards can give good performance.** Our 1v1 model had a shaped reward, including rewards for last hits, kills, and the like. We ran an experiment where we only rewarded the agent for winning or losing, and it trained an order of magnitude slower and somewhat plateaued in the middle, in contrast to the smooth learning curves we usually see. The experiment ran on 4,500 cores and 16 k80 GPUs, training to the level of semi-pros (70 [TrueSkill(opens in a new window)](https://en.wikipedia.org/wiki/TrueSkill)) rather than 90 TrueSkill of our best 1v1 bot).
 - **Creep blocking can be learned from scratch.** For 1v1, we learned [creep blocking](https://openai.com/index/more-on-dota-2/#the-task) using traditional RL with a “creep block” reward. One of our team members left a 2v2 model training when he went on vacation (proposing to his now wife!), intending to see how much longer training would boost performance. To his surprise, the model had [learned to creep block(opens in a new window)](https://cdn.openai.com/dota_2018/cm_creepblock.mp4) without any special guidance or reward.
@@ -100,6 +118,8 @@ These differences matter most in 1v1 (where our bot had a reaction time of 67ms)
 ![A Dota team gathered in a circle around a laptop, each with one hand placed on top of it.](https://images.ctfassets.net/kftzwdyauwt9/66e06e46-c24b-4733-6928fb593757/d58b3d0d6cbeb2109d24fa6945a0f27a/group-laptop.jpg?w=3840&q=90&fm=webp)
 
 A subset of the OpenAI Dota team, holding the laptop that [defeated](https://openai.com/index/dota-2/) the world’s top professionals at Dota 1v1 at The International last year.\*
+
+## What’s next
 
 Our team is focused on making our August goal. We don’t know if it will be achievable, but we believe that with hard work (and some luck) we have a real shot.
 
@@ -112,6 +132,9 @@ Our underlying motivation reaches beyond Dota. Real-world AI deployments will ne
 ## Contributors
 
 ## Current set of restrictions
+
+- No [invisibility(opens in a new window)](https://dota2.gamepedia.com/Invisibility) (consumables and relevant items)
+- 5 invulnerable couriers, no exploiting them by scouting or tanking
 
 The hero set restriction makes the game very different from how Dota is played at world-elite level (i.e. [Captains Mode(opens in a new window)](https://dota2.gamepedia.com/Game_modes#Captains_Mode) drafting from all 100+ heroes). However, the difference from regular “public” games ([All Pick(opens in a new window)](https://dota2.gamepedia.com/Game_modes#All_Pick) / [Random Draft(opens in a new window)](https://dota2.gamepedia.com/Game_modes#Random_Draft)) is smaller.
 

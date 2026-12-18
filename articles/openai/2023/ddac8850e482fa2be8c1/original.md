@@ -16,6 +16,8 @@ We’re making this classifier publicly available to get feedback on whether imp
 
 Try our free work-in-progress classifier yourself:
 
+## Limitations
+
 Our classifier has a number of important limitations. **It should not be used as a primary decision-making tool**, but instead as a complement to other methods of determining the source of a piece of text.
 
 1. The classifier is very unreliable on short texts (below 1,000 characters). Even longer texts are sometimes incorrectly labeled by the classifier.
@@ -25,7 +27,11 @@ Our classifier has a number of important limitations. **It should not be used a
 5. AI-written text can be edited to evade the classifier. Classifiers like ours can be updated and retrained based on successful attacks, but it is unclear whether detection has an advantage in the long-term.
 6. Classifiers based on neural networks are known to be poorly calibrated outside of their training data. For inputs that are very different from text in our training set, the classifier is sometimes extremely confident in a wrong prediction.
 
+## Training the classifier
+
 Our classifier is a language model fine-tuned on a dataset of pairs of human-written text and AI-written text on the same topic. We collected this dataset from a variety of sources that we believe to be written by humans, such as the pretraining data and human demonstrations on prompts submitted to [InstructGPT](https://openai.com/index/instruction-following/). We divided each text into a prompt and a response. On these prompts we generated responses from a variety of different language models trained by us and other organizations. For our web app, we adjust the confidence threshold to keep the false positive rate low; in other words, we only mark text as likely AI-written if the classifier is very confident.
+
+## Impact on educators and call for input
 
 We recognize that identifying AI-written text has been an important point of discussion among educators, and equally important is recognizing the limits and impacts of AI generated text classifiers in the classroom. We have developed a [preliminary resource(opens in a new window)](https://platform.openai.com/docs/chatgpt-education) on the use of ChatGPT for educators, which outlines some of the uses and associated limitations and considerations. While this resource is focused on educators, we expect our classifier and associated classifier tools to have an impact on journalists, mis/dis-information researchers, and other groups.
 

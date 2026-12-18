@@ -4,7 +4,7 @@
 
 | 公司 | 中文摘要 |
 |---|---:|
-| [OpenAI](openai/life-sciences.md) | 76 篇 |
+| [OpenAI](openai/life-sciences.md) | 73 篇 |
 | [Anthropic](anthropic/life-sciences.md) | 70 篇 |
 | [Google](google/life-sciences.md) | 326 篇 |
 | [阿里 Qwen](qwen/life-sciences.md) | 1 篇 |

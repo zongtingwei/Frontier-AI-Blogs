@@ -2,29 +2,29 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**861 blog posts** · English summaries and archived originals
+**829 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 385 |
-| [2025](#2025) | 193 |
-| [2024](#2024) | 113 |
-| [2023](#2023) | 45 |
-| [2022](#2022) | 34 |
-| [2021](#2021) | 15 |
-| [2020](#2020) | 14 |
-| [2019](#2019) | 13 |
-| [2018](#2018) | 13 |
-| [2017](#2017) | 10 |
-| [2016](#2016) | 13 |
+| [2026](#2026) | 379 |
+| [2025](#2025) | 190 |
+| [2024](#2024) | 110 |
+| [2023](#2023) | 38 |
+| [2022](#2022) | 32 |
+| [2021](#2021) | 14 |
+| [2020](#2020) | 10 |
+| [2019](#2019) | 12 |
+| [2018](#2018) | 11 |
+| [2017](#2017) | 8 |
+| [2016](#2016) | 12 |
 | [Undated](#undated) | 13 |
 
 ## 2026
 
 <details>
-<summary>View 385 blog posts</summary>
+<summary>View 379 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 23 blog posts</summary>
@@ -123,7 +123,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 41)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -150,17 +150,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;21 | [Broad Access Through Consistent Standards](../../../articles/openai/2026/3f1a11956436b1673800/README.en.md) | [↗](https://openai.com/index/broad-access-through-consistent-standards) | [Chinese](../../../articles/openai/2026/3f1a11956436b1673800/README.md) |
 | 2026&#8209;10&#8209;20 | [Terminal X matches senior investor judgment 88.6% with GPT-6.1](../../../articles/openai/2026/aa8847d44cbae3328f3c/README.en.md) | [↗](https://openai.com/index/terminal-x) | [Chinese](../../../articles/openai/2026/aa8847d44cbae3328f3c/README.md) |
 | 2026&#8209;10&#8209;19 | [Advancing coding in low-resource programming languages](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.en.md) | [↗](https://openai.com/index/low-resource-programming-languages) | [Chinese](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.md) |
-| 2026&#8209;10&#8209;16 | [How Localiza reorganized work around generative AI](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.en.md) | [↗](https://openai.com/index/localiza-generative-ai) | [Chinese](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.md) |
 | 2026&#8209;10&#8209;16 | [Stack Overflow for Agents triples signups with ChatGPT plugin](../../../articles/openai/2026/9e63539289a31c8631b6/README.en.md) | [↗](https://openai.com/index/stack-overflow-chatgpt-plugin) | [Chinese](../../../articles/openai/2026/9e63539289a31c8631b6/README.md) |
+| 2026&#8209;10&#8209;16 | [How Grupo Boticário uses AI to strengthen human connections](../../../articles/openai/2026/86dbfdb5b436c283839e/README.en.md) | [↗](https://openai.com/index/grupo-boticario) | [Chinese](../../../articles/openai/2026/86dbfdb5b436c283839e/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>2026-10 (26–41 / 41)</strong> · 16 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;16 | [How Grupo Boticário uses AI to strengthen human connections](../../../articles/openai/2026/86dbfdb5b436c283839e/README.en.md) | [↗](https://openai.com/index/grupo-boticario) | [Chinese](../../../articles/openai/2026/86dbfdb5b436c283839e/README.md) |
 | 2026&#8209;10&#8209;15 | [Sullivan &amp; Cromwell brings legal expertise into agreement review](../../../articles/openai/2026/94eadcab22c41e356a1d/README.en.md) | [↗](https://openai.com/index/sullivan-cromwell) | [Chinese](../../../articles/openai/2026/94eadcab22c41e356a1d/README.md) |
 | 2026&#8209;10&#8209;15 | [Bringing GPT-Rosalind to academic research labs](../../../articles/openai/2026/32165ee6af8945a5bd83/README.en.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) | [Chinese](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) |
 | 2026&#8209;10&#8209;14 | [Maintaining software with the GPT-6 family](../../../articles/openai/2026/ae464193ad63ce6d119d/README.en.md) | [↗](https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family) | [Chinese](../../../articles/openai/2026/ae464193ad63ce6d119d/README.md) |
@@ -171,8 +170,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;09 | [Asana cuts model costs 76x in browser tests with GPT-6.1 Sol](../../../articles/openai/2026/9bf93d58cc35db9987f8/README.en.md) | [↗](https://openai.com/index/asana-browser-agent) | [Chinese](../../../articles/openai/2026/9bf93d58cc35db9987f8/README.md) |
 | 2026&#8209;10&#8209;09 | [Sophos cuts threat investigation time by 96% with OpenAI Daybreak](../../../articles/openai/2026/570fe3204556675e8dd9/README.en.md) | [↗](https://openai.com/index/sophos) | [Chinese](../../../articles/openai/2026/570fe3204556675e8dd9/README.md) |
 | 2026&#8209;10&#8209;08 | [Disrupting AI-enabled &quot;false front&quot; operations](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.en.md) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) | [Chinese](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.md) |
-| 2026&#8209;10&#8209;08 | [Pollo AI turns creative ideas into campaigns with OpenAI](../../../articles/openai/2026/855092fba1df7e8a668b/README.en.md) | [↗](https://openai.com/index/pollo-ai) | [Chinese](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) |
-| 2026&#8209;10&#8209;08 | [LegalOn halves Codex costs while maintaining development speed](../../../articles/openai/2026/45d6a2b79938283a07ca/README.en.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) | [Chinese](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) |
 | 2026&#8209;10&#8209;07 | [GPT-6 and Intelligent UI for everyone](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.en.md) | [↗](https://openai.com/index/gpt-6-for-everyone) | [Chinese](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.md) |
 | 2026&#8209;10&#8209;06 | [Advancing computer use with Ironclad](../../../articles/openai/2026/f57eff9c23a4454b476b/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-with-ironclad) | [Chinese](../../../articles/openai/2026/f57eff9c23a4454b476b/README.md) |
 | 2026&#8209;10&#8209;06 | [How Jump Trading is scaling quant research with ChatGPT](../../../articles/openai/2026/ebb413cc5359756bf923/README.en.md) | [↗](https://openai.com/index/jump-trading) | [Chinese](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) |
@@ -183,7 +180,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-09 (1–25 / 48)</strong> · 25 blog posts</summary>
+<summary><strong>2026-09 (1–25 / 45)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -206,22 +203,20 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;22 | [Better prompt caching for GPT-6](../../../articles/openai/2026/f9027d80e820682e90d7/README.en.md) | [↗](https://openai.com/index/better-prompt-caching-for-gpt-6) | [Chinese](../../../articles/openai/2026/f9027d80e820682e90d7/README.md) |
 | 2026&#8209;09&#8209;22 | [Introducing GPT-6 Sol and Luna](../../../articles/openai/2026/73461b3e97af0d93277a/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-sol-and-luna) | [Chinese](../../../articles/openai/2026/73461b3e97af0d93277a/README.md) |
 | 2026&#8209;09&#8209;22 | [OpenAI Proposes Priority Areas and Principles for Effective Third-Party Assessments](../../../articles/openai/2026/60efaf744a4d6c2c20e9/README.en.md) | [↗](https://openai.com/index/priorities-principles-third-party-assessments) | [Chinese](../../../articles/openai/2026/60efaf744a4d6c2c20e9/README.md) |
-| 2026&#8209;09&#8209;22 | [Parallel cut research time and cost in half with GPT-6 Astra](../../../articles/openai/2026/3fcefd9c665fb2c24849/README.en.md) | [↗](https://openai.com/index/parallel-cuts-time-and-cost-with-astra) | [Chinese](../../../articles/openai/2026/3fcefd9c665fb2c24849/README.md) |
 | 2026&#8209;09&#8209;21 | [V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna](../../../articles/openai/2026/d2871d486c61275aa183/README.en.md) | [↗](https://openai.com/index/v7) | [Chinese](../../../articles/openai/2026/d2871d486c61275aa183/README.md) |
 | 2026&#8209;09&#8209;21 | [Building standards for the next phase of AI](../../../articles/openai/2026/10538c022345675d1abd/README.en.md) | [↗](https://openai.com/index/building-standards-next-phase-ai) | [Chinese](../../../articles/openai/2026/10538c022345675d1abd/README.md) |
 | 2026&#8209;09&#8209;21 | [Advisory Group on Mathematics and Artificial Intelligence](../../../articles/openai/2026/08ffdb24bebd9aa2ffda/README.en.md) | [↗](https://openai.com/index/advisory-group-on-mathematics-and-ai) | [Chinese](../../../articles/openai/2026/08ffdb24bebd9aa2ffda/README.md) |
 | 2026&#8209;09&#8209;17 | [Introducing Astra for Law](../../../articles/openai/2026/192794312f979cbd50ee/README.en.md) | [↗](https://openai.com/index/astra-for-law) | [Chinese](../../../articles/openai/2026/192794312f979cbd50ee/README.md) |
 | 2026&#8209;09&#8209;16 | [Our framework for reporting model misalignment](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.en.md) | [↗](https://openai.com/index/model-misalignment-reporting-framework) | [Chinese](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.md) |
+| 2026&#8209;09&#8209;16 | [Hex turns complex analysis into visual reports with GPT-6 Astra](../../../articles/openai/2026/27cd99b1dbe344203177/README.en.md) | [↗](https://openai.com/index/hex-gpt-6-astra) | [Chinese](../../../articles/openai/2026/27cd99b1dbe344203177/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-09 (26–48 / 48)</strong> · 23 blog posts</summary>
+<summary><strong>2026-09 (26–45 / 45)</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;16 | [Hex turns complex analysis into visual reports with GPT-6 Astra](../../../articles/openai/2026/27cd99b1dbe344203177/README.en.md) | [↗](https://openai.com/index/hex-gpt-6-astra) | [Chinese](../../../articles/openai/2026/27cd99b1dbe344203177/README.md) |
-| 2026&#8209;09&#8209;14 | [Perplexity trusts GPT-6 Astra with end-to-end systems](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.en.md) | [↗](https://openai.com/index/perplexity-improving-accuracy-with-astra) | [Chinese](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.md) |
 | 2026&#8209;09&#8209;14 | [How Fyxer Built an AI Executive Assistant People Trust](../../../articles/openai/2026/7f82d995c515e5ba429e/README.en.md) | [↗](https://openai.com/index/fyxer) | [Chinese](../../../articles/openai/2026/7f82d995c515e5ba429e/README.md) |
 | 2026&#8209;09&#8209;11 | [Rethinking skills and prompts for GPT-6 Astra](../../../articles/openai/2026/dae8a87d79470879817e/README.en.md) | [↗](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra) | [Chinese](../../../articles/openai/2026/dae8a87d79470879817e/README.md) |
 | 2026&#8209;09&#8209;11 | [Cognition helps Devin test its own work with GPT-6 Astra](../../../articles/openai/2026/4aeb82da9975e2f5f564/README.en.md) | [↗](https://openai.com/index/cognition-devin-testing-with-astra) | [Chinese](../../../articles/openai/2026/4aeb82da9975e2f5f564/README.md) |
@@ -237,7 +232,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;06 | [Research acceleration: The view inside OpenAI](../../../articles/openai/2026/3784d7aba9718af9aa19/README.en.md) | [↗](https://openai.com/index/research-acceleration-view-inside-openai) | [Chinese](../../../articles/openai/2026/3784d7aba9718af9aa19/README.md) |
 | 2026&#8209;09&#8209;04 | [Building games with Astra](../../../articles/openai/2026/e05814fb818cf860cebf/README.en.md) | [↗](https://developers.openai.com/blog/how-to-build-games-with-astra) | [Chinese](../../../articles/openai/2026/e05814fb818cf860cebf/README.md) |
 | 2026&#8209;09&#8209;03 | [Daybreak for Frontline Defenders: $1B to protect essential services](../../../articles/openai/2026/fc40ddafdd41e0cc6b8e/README.en.md) | [↗](https://openai.com/index/daybreak-for-frontline-defenders) | [Chinese](../../../articles/openai/2026/fc40ddafdd41e0cc6b8e/README.md) |
-| 2026&#8209;09&#8209;03 | [Legora reviewed 41 documents in minutes with GPT-6 Astra](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.en.md) | [↗](https://openai.com/index/legora-financial-statement-review-with-astra) | [Chinese](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.md) |
 | 2026&#8209;09&#8209;03 | [Safety overview: GPT-6 Astra](../../../articles/openai/2026/39210f987919e80e66f6/README.en.md) | [↗](https://openai.com/index/safety-overview-gpt-6-astra) | [Chinese](../../../articles/openai/2026/39210f987919e80e66f6/README.md) |
 | 2026&#8209;09&#8209;03 | [Playco cut manual fixes 50% prototyping games with GPT-6 Astra](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.en.md) | [↗](https://openai.com/index/playco-game-prototyping-with-astra) | [Chinese](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.md) |
 | 2026&#8209;09&#8209;03 | [GPT-6 Astra: A New Generation of Intelligence](../../../articles/openai/2026/039a4975e102cb538c36/README.en.md) | [↗](https://openai.com/index/gpt-6-astra) | [Chinese](../../../articles/openai/2026/039a4975e102cb538c36/README.md) |
@@ -585,7 +579,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 193 blog posts</summary>
+<summary>View 190 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 23 blog posts</summary>
@@ -687,18 +681,16 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 20 blog posts</summary>
+<summary><strong>2025-09</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;09&#8209;30 | [Launching Sora responsibly](../../../articles/openai/2025/c658f25dfd916ec1dc89/README.en.md) | [↗](https://openai.com/index/launching-sora-responsibly) | [Chinese](../../../articles/openai/2025/c658f25dfd916ec1dc89/README.md) |
 | 2025&#8209;09&#8209;30 | [Sora 2 System Card](../../../articles/openai/2025/8530f5b0e216eb6d9b20/README.en.md) | [↗](https://openai.com/index/sora-2-system-card) | [Chinese](../../../articles/openai/2025/8530f5b0e216eb6d9b20/README.md) |
 | 2025&#8209;09&#8209;30 | [Sora 2 is here](../../../articles/openai/2025/661a3476d3d51bb41071/README.en.md) | [↗](https://openai.com/index/sora-2) | [Chinese](../../../articles/openai/2025/661a3476d3d51bb41071/README.md) |
-| 2025&#8209;09&#8209;29 | [Turning contracts into searchable data at OpenAI](../../../articles/openai/2025/deac87915788eb74b00a/README.en.md) | [↗](https://openai.com/index/openai-contract-data-agent) | [Chinese](../../../articles/openai/2025/deac87915788eb74b00a/README.md) |
 | 2025&#8209;09&#8209;29 | [Converting inbound leads into customers at OpenAI](../../../articles/openai/2025/cb62459632ca32363a41/README.en.md) | [↗](https://openai.com/index/openai-inbound-sales-assistant) | [Chinese](../../../articles/openai/2025/cb62459632ca32363a41/README.md) |
 | 2025&#8209;09&#8209;29 | [Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol](../../../articles/openai/2025/33e5e3005ea0eaf66ee2/README.en.md) | [↗](https://openai.com/index/buy-it-in-chatgpt) | [Chinese](../../../articles/openai/2025/33e5e3005ea0eaf66ee2/README.md) |
 | 2025&#8209;09&#8209;29 | [Combating online child sexual exploitation &amp; abuse](../../../articles/openai/2025/1b2240d7e6309041bd5b/README.en.md) | [↗](https://openai.com/index/combating-online-child-sexual-exploitation-abuse) | [Chinese](../../../articles/openai/2025/1b2240d7e6309041bd5b/README.md) |
-| 2025&#8209;09&#8209;29 | [Improving support with every interaction at OpenAI](../../../articles/openai/2025/05f50cbbba641aba7856/README.en.md) | [↗](https://openai.com/index/openai-support-model) | [Chinese](../../../articles/openai/2025/05f50cbbba641aba7856/README.md) |
 | 2025&#8209;09&#8209;25 | [Measuring the performance of our models on real-world tasks](../../../articles/openai/2025/bc53ab6b4deee420937b/README.en.md) | [↗](https://openai.com/index/gdpval) | [Chinese](../../../articles/openai/2025/bc53ab6b4deee420937b/README.md) |
 | 2025&#8209;09&#8209;22 | [Why we built the Responses API](../../../articles/openai/2025/c86f2f6f839859c239c3/README.en.md) | [↗](https://developers.openai.com/blog/responses-api) | [Chinese](../../../articles/openai/2025/c86f2f6f839859c239c3/README.md) |
 | 2025&#8209;09&#8209;22 | [SchoolAI builds an AI platform that empowers teachers](../../../articles/openai/2025/a7ffce3117a3e7901110/README.en.md) | [↗](https://openai.com/index/schoolai) | [Chinese](../../../articles/openai/2025/a7ffce3117a3e7901110/README.md) |
@@ -743,12 +735,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 9 blog posts</summary>
+<summary><strong>2025-07</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;07&#8209;30 | [Intercom&#x27;s three lessons for creating a sustainable AI advantage](../../../articles/openai/2025/107199a2fa92c8066bfe/README.en.md) | [↗](https://openai.com/index/intercom) | [Chinese](../../../articles/openai/2025/107199a2fa92c8066bfe/README.md) |
-| 2025&#8209;07&#8209;24 | [Outtake&#x27;s agents resolve cybersecurity attacks in hours with OpenAI](../../../articles/openai/2025/6181ef1bea32b748607c/README.en.md) | [↗](https://openai.com/index/outtake) | [Chinese](../../../articles/openai/2025/6181ef1bea32b748607c/README.md) |
 | 2025&#8209;07&#8209;23 | [Model ML is helping financial firms rebuild with AI from the ground up](../../../articles/openai/2025/c656f0e8a5153e575368/README.en.md) | [↗](https://openai.com/index/model-ml-chaz-englander) | [Chinese](../../../articles/openai/2025/c656f0e8a5153e575368/README.md) |
 | 2025&#8209;07&#8209;22 | [Pioneering an AI clinical copilot with Penda Health](../../../articles/openai/2025/85bbe066139c673fbb76/README.en.md) | [↗](https://openai.com/index/ai-clinical-copilot-penda-health) | [Chinese](../../../articles/openai/2025/85bbe066139c673fbb76/README.md) |
 | 2025&#8209;07&#8209;17 | [Introducing ChatGPT agent: bridging research and action](../../../articles/openai/2025/b074ccdb2d9ec0277b65/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-agent) | [Chinese](../../../articles/openai/2025/b074ccdb2d9ec0277b65/README.md) |
@@ -890,7 +881,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 113 blog posts</summary>
+<summary>View 110 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 blog posts</summary>
@@ -1060,17 +1051,15 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-03</strong> · 7 blog posts</summary>
+<summary><strong>2024-03</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2024&#8209;03&#8209;29 | [Navigating the Challenges and Opportunities of Synthetic Voices](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.en.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) | [Chinese](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) |
 | 2024&#8209;03&#8209;28 | [Zelma: Using GPT-4 to Lower the Barrier to Querying Education Data](../../../articles/openai/2024/d9603f28b559ea0eb0dc/README.en.md) | [↗](https://openai.com/index/zelma) | [Chinese](../../../articles/openai/2024/d9603f28b559ea0eb0dc/README.md) |
 | 2024&#8209;03&#8209;27 | [OpenAI&#x27;s Comment to the NTIA on Open Model Weights](../../../articles/openai/2024/6cb5d03b4c6cdf994fbf/README.en.md) | [↗](https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights) | [Chinese](../../../articles/openai/2024/6cb5d03b4c6cdf994fbf/README.md) |
 | 2024&#8209;03&#8209;25 | [Sora: first impressions](../../../articles/openai/2024/df6f29d75c5f36d80524/README.en.md) | [↗](https://openai.com/index/sora-first-impressions) | [Chinese](../../../articles/openai/2024/df6f29d75c5f36d80524/README.md) |
 | 2024&#8209;03&#8209;21 | [How JetBrains Built AI Assistant on the OpenAI API](../../../articles/openai/2024/ccb99743224b2c93582e/README.en.md) | [↗](https://openai.com/index/jetbrains) | [Chinese](../../../articles/openai/2024/ccb99743224b2c93582e/README.md) |
 | 2024&#8209;03&#8209;13 | [Healthify](../../../articles/openai/2024/719ea4e0bf68791853fb/README.en.md) | [↗](https://openai.com/index/healthify) | [Chinese](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) |
-| 2024&#8209;03&#8209;06 | [Paradigm: Using GPT-4 to Assist Clinical Trial Patient Screening](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.en.md) | [↗](https://openai.com/index/paradigm) | [Chinese](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.md) |
 
 </details>
 
@@ -1087,7 +1076,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-01</strong> · 7 blog posts</summary>
+<summary><strong>2024-01</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1096,7 +1085,6 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;01&#8209;16 | [Democratic Inputs to AI grant program: lessons learned and implementation plans](../../../articles/openai/2024/6689a9c7c9b2381dc3c4/README.en.md) | [↗](https://openai.com/index/democratic-inputs-to-ai-grant-program-update) | [Chinese](../../../articles/openai/2024/6689a9c7c9b2381dc3c4/README.md) |
 | 2024&#8209;01&#8209;15 | [How OpenAI is approaching 2024 worldwide elections](../../../articles/openai/2024/2b20a8623e337127048f/README.en.md) | [↗](https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections) | [Chinese](../../../articles/openai/2024/2b20a8623e337127048f/README.md) |
 | 2024&#8209;01&#8209;12 | [Digital Green: Assisting Agricultural Extension Services with Farmer.Chat](../../../articles/openai/2024/c1c904922c79c436877b/README.en.md) | [↗](https://openai.com/index/digital-green) | [Chinese](../../../articles/openai/2024/c1c904922c79c436877b/README.md) |
-| 2024&#8209;01&#8209;08 | [OpenAI and journalism](../../../articles/openai/2024/626ef56dc14965450cee/README.en.md) | [↗](https://openai.com/index/openai-and-journalism) | [Chinese](../../../articles/openai/2024/626ef56dc14965450cee/README.md) |
 | 2024&#8209;01&#8209;04 | [WHOOP: An AI Health and Fitness Coach Built on Wearable Data](../../../articles/openai/2024/965bed2ad7ccccf87cd9/README.en.md) | [↗](https://openai.com/index/whoop) | [Chinese](../../../articles/openai/2024/965bed2ad7ccccf87cd9/README.md) |
 
 </details>
@@ -1107,7 +1095,7 @@ Expand a year, then a month to view blog posts.
 ## 2023
 
 <details>
-<summary>View 45 blog posts</summary>
+<summary>View 38 blog posts</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 3 blog posts</summary>
@@ -1121,12 +1109,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2023-11</strong> · 3 blog posts</summary>
+<summary><strong>2023-11</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;11&#8209;09 | [OpenAI Data Partnerships](../../../articles/openai/2023/a20bb63f4b1e2e3c6aaf/README.en.md) | [↗](https://openai.com/index/data-partnerships) | [Chinese](../../../articles/openai/2023/a20bb63f4b1e2e3c6aaf/README.md) |
-| 2023&#8209;11&#8209;06 | [New models and developer products announced at DevDay](../../../articles/openai/2023/e17d0bf107811c3dfa1a/README.en.md) | [↗](https://openai.com/index/new-models-and-developer-products-announced-at-devday) | [Chinese](../../../articles/openai/2023/e17d0bf107811c3dfa1a/README.md) |
 | 2023&#8209;11&#8209;06 | [Introducing GPTs](../../../articles/openai/2023/4de1cea0a8965778fe62/README.en.md) | [↗](https://openai.com/index/introducing-gpts) | [Chinese](../../../articles/openai/2023/4de1cea0a8965778fe62/README.md) |
 
 </details>
@@ -1168,11 +1155,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2023-07</strong> · 5 blog posts</summary>
+<summary><strong>2023-07</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;07&#8209;21 | [Moving AI governance forward](../../../articles/openai/2023/544d184728d7f71ba0e5/README.en.md) | [↗](https://openai.com/index/moving-ai-governance-forward) | [Chinese](../../../articles/openai/2023/544d184728d7f71ba0e5/README.md) |
 | 2023&#8209;07&#8209;20 | [Custom instructions for ChatGPT](../../../articles/openai/2023/4b127611578b917a8f88/README.en.md) | [↗](https://openai.com/index/custom-instructions-for-chatgpt) | [Chinese](../../../articles/openai/2023/4b127611578b917a8f88/README.md) |
 | 2023&#8209;07&#8209;07 | [Viable: Using Language Models to Analyze Customer Feedback](../../../articles/openai/2023/fd704e1f1bd2944d3a94/README.en.md) | [↗](https://openai.com/index/viable) | [Chinese](../../../articles/openai/2023/fd704e1f1bd2944d3a94/README.md) |
 | 2023&#8209;07&#8209;06 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](../../../articles/openai/2023/dccab78d53919bb7bd46/README.en.md) | [↗](https://openai.com/index/frontier-ai-regulation) | [Chinese](../../../articles/openai/2023/dccab78d53919bb7bd46/README.md) |
@@ -1181,7 +1167,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2023-06</strong> · 5 blog posts</summary>
+<summary><strong>2023-06</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1189,35 +1175,23 @@ Expand a year, then a month to view blog posts.
 | 2023&#8209;06&#8209;22 | [Questions for the Record](../../../articles/openai/2023/4327627febfab24d4396/README.en.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) | [Chinese](../../../articles/openai/2023/4327627febfab24d4396/README.md) |
 | 2023&#8209;06&#8209;13 | [Function calling and other API updates](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.en.md) | [↗](https://openai.com/index/function-calling-and-other-api-updates) | [Chinese](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.md) |
 | 2023&#8209;06&#8209;12 | [Comment on NTIA AI Accountability Policy](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.md) |
-| 2023&#8209;06&#8209;01 | [OpenAI Cybersecurity Grant Program](../../../articles/openai/2023/5d09182746369af4085f/README.en.md) | [↗](https://openai.com/index/openai-cybersecurity-grant-program) | [Chinese](../../../articles/openai/2023/5d09182746369af4085f/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2023-05</strong> · 2 blog posts</summary>
+<summary><strong>2023-05</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;05&#8209;31 | [Improving Mathematical Reasoning with Process Supervision](../../../articles/openai/2023/b6a5fdb87e9fa85c46b6/README.en.md) | [↗](https://openai.com/index/improving-mathematical-reasoning-with-process-supervision) | [Chinese](../../../articles/openai/2023/b6a5fdb87e9fa85c46b6/README.md) |
-| 2023&#8209;05&#8209;09 | [Language models can explain neurons in language models](../../../articles/openai/2023/784c8fdf9a876705ba7e/README.en.md) | [↗](https://openai.com/index/language-models-can-explain-neurons-in-language-models) | [Chinese](../../../articles/openai/2023/784c8fdf9a876705ba7e/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2023-04</strong> · 1 blog post</summary>
+<summary><strong>2023-03</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;04&#8209;05 | [Our approach to AI safety](../../../articles/openai/2023/770b565132155c1db526/README.en.md) | [↗](https://openai.com/index/our-approach-to-ai-safety) | [Chinese](../../../articles/openai/2023/770b565132155c1db526/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2023-03</strong> · 9 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2023&#8209;03&#8209;24 | [March 20 ChatGPT Outage: What Happened and How It Was Fixed](../../../articles/openai/2023/1811bb452cd9bda48846/README.en.md) | [↗](https://openai.com/index/march-20-chatgpt-outage) | [Chinese](../../../articles/openai/2023/1811bb452cd9bda48846/README.md) |
 | 2023&#8209;03&#8209;23 | [ChatGPT plugins](../../../articles/openai/2023/97786632d087ad76c7fc/README.en.md) | [↗](https://openai.com/index/chatgpt-plugins) | [Chinese](../../../articles/openai/2023/97786632d087ad76c7fc/README.md) |
 | 2023&#8209;03&#8209;17 | [GPTs are GPTs: An early look at the labor market impact potential of large language models](../../../articles/openai/2023/b66b937dc53f36c57786/README.en.md) | [↗](https://openai.com/index/gpts-are-gpts) | [Chinese](../../../articles/openai/2023/b66b937dc53f36c57786/README.md) |
 | 2023&#8209;03&#8209;14 | [Government of Iceland](../../../articles/openai/2023/e65ca58f6b4be3a5f87a/README.en.md) | [↗](https://openai.com/index/government-of-iceland) | [Chinese](../../../articles/openai/2023/e65ca58f6b4be3a5f87a/README.md) |
@@ -1239,11 +1213,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2023-01</strong> · 4 blog posts</summary>
+<summary><strong>2023-01</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;01&#8209;31 | [New AI Classifier for Indicating AI-Written Text](../../../articles/openai/2023/ddac8850e482fa2be8c1/README.en.md) | [↗](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text) | [Chinese](../../../articles/openai/2023/ddac8850e482fa2be8c1/README.md) |
 | 2023&#8209;01&#8209;23 | [OpenAI and Microsoft extend partnership](../../../articles/openai/2023/33f4997f6e37520f69a6/README.en.md) | [↗](https://openai.com/index/openai-and-microsoft-extend-partnership) | [Chinese](../../../articles/openai/2023/33f4997f6e37520f69a6/README.md) |
 | 2023&#8209;01&#8209;11 | [Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk](../../../articles/openai/2023/31f4e39670c854122a79/README.en.md) | [↗](https://openai.com/index/forecasting-misuse) | [Chinese](../../../articles/openai/2023/31f4e39670c854122a79/README.md) |
 | 2023&#8209;01&#8209;03 | [Waymark: Using Fine-tuned GPT-3 to Generate Custom Ad Scripts](../../../articles/openai/2023/999eb69e8466877542e8/README.en.md) | [↗](https://openai.com/index/waymark) | [Chinese](../../../articles/openai/2023/999eb69e8466877542e8/README.md) |
@@ -1256,16 +1229,15 @@ Expand a year, then a month to view blog posts.
 ## 2022
 
 <details>
-<summary>View 34 blog posts</summary>
+<summary>View 32 blog posts</summary>
 
 <details>
-<summary><strong>2022-12</strong> · 4 blog posts</summary>
+<summary><strong>2022-12</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2022&#8209;12&#8209;23 | [The Power of Continuous Learning](../../../articles/openai/2022/aff00e273aee973d43cb/README.en.md) | [↗](https://openai.com/index/the-power-of-continuous-learning) | [Chinese](../../../articles/openai/2022/aff00e273aee973d43cb/README.md) |
 | 2022&#8209;12&#8209;16 | [Point-E: A system for generating 3D point clouds from complex prompts](../../../articles/openai/2022/28adad6ac48b8ef49f43/README.en.md) | [↗](https://openai.com/index/point-e) | [Chinese](../../../articles/openai/2022/28adad6ac48b8ef49f43/README.md) |
-| 2022&#8209;12&#8209;15 | [New and Improved Embedding Model](../../../articles/openai/2022/aa0466963d7a78244dec/README.en.md) | [↗](https://openai.com/index/new-and-improved-embedding-model) | [Chinese](../../../articles/openai/2022/aa0466963d7a78244dec/README.md) |
 | 2022&#8209;12&#8209;08 | [Discovering the minutiae of backend systems](../../../articles/openai/2022/8502f6942588b5ab33b4/README.en.md) | [↗](https://openai.com/index/discovering-the-minutiae-of-backend-systems) | [Chinese](../../../articles/openai/2022/8502f6942588b5ab33b4/README.md) |
 
 </details>
@@ -1300,12 +1272,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2022-08</strong> · 3 blog posts</summary>
+<summary><strong>2022-08</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2022&#8209;08&#8209;31 | [DALL·E: Introducing outpainting](../../../articles/openai/2022/298e5cc3eb0ae7650844/README.en.md) | [↗](https://openai.com/index/dall-e-introducing-outpainting) | [Chinese](../../../articles/openai/2022/298e5cc3eb0ae7650844/README.md) |
-| 2022&#8209;08&#8209;24 | [Our approach to alignment research](../../../articles/openai/2022/d7f602cae828f90de21d/README.en.md) | [↗](https://openai.com/index/our-approach-to-alignment-research) | [Chinese](../../../articles/openai/2022/d7f602cae828f90de21d/README.md) |
 | 2022&#8209;08&#8209;10 | [New and improved content moderation tooling](../../../articles/openai/2022/4f916dd940512f5ba390/README.en.md) | [↗](https://openai.com/index/new-and-improved-content-moderation-tooling) | [Chinese](../../../articles/openai/2022/4f916dd940512f5ba390/README.md) |
 
 </details>
@@ -1394,7 +1365,7 @@ Expand a year, then a month to view blog posts.
 ## 2021
 
 <details>
-<summary>View 15 blog posts</summary>
+<summary>View 14 blog posts</summary>
 
 <details>
 <summary><strong>2021-12</strong> · 2 blog posts</summary>
@@ -1471,12 +1442,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2021-03</strong> · 2 blog posts</summary>
+<summary><strong>2021-03</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2021&#8209;03&#8209;25 | [GPT-3 Powers the Next Generation of Apps](../../../articles/openai/2021/b148f67806152803c5ee/README.en.md) | [↗](https://openai.com/index/gpt-3-apps) | [Chinese](../../../articles/openai/2021/b148f67806152803c5ee/README.md) |
-| 2021&#8209;03&#8209;04 | [Multimodal neurons in artificial neural networks](../../../articles/openai/2021/93d6498f623347f611c1/README.en.md) | [↗](https://openai.com/index/multimodal-neurons) | [Chinese](../../../articles/openai/2021/93d6498f623347f611c1/README.md) |
 
 </details>
 
@@ -1505,7 +1475,7 @@ Expand a year, then a month to view blog posts.
 ## 2020
 
 <details>
-<summary>View 14 blog posts</summary>
+<summary>View 10 blog posts</summary>
 
 <details>
 <summary><strong>2020-12</strong> · 1 blog post</summary>
@@ -1517,32 +1487,21 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2020-09</strong> · 3 blog posts</summary>
+<summary><strong>2020-09</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2020&#8209;09&#8209;22 | [OpenAI licenses GPT‑3 technology to Microsoft](../../../articles/openai/2020/d1937720d23b7c0042d4/README.en.md) | [↗](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft) | [Chinese](../../../articles/openai/2020/d1937720d23b7c0042d4/README.md) |
 | 2020&#8209;09&#8209;07 | [Generative Language Modeling for Automated Theorem Proving](../../../articles/openai/2020/88e99ce4204ef142f132/README.en.md) | [↗](https://openai.com/index/generative-language-modeling-for-automated-theorem-proving) | [Chinese](../../../articles/openai/2020/88e99ce4204ef142f132/README.md) |
-| 2020&#8209;09&#8209;04 | [Learning to Summarize with Human Feedback: Training a Text Summarization Model with RLHF](../../../articles/openai/2020/e5838d162a66e8a61243/README.en.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) | [Chinese](../../../articles/openai/2020/e5838d162a66e8a61243/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2020-07</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2020&#8209;07&#8209;09 | [OpenAI Scholars 2020: Final projects](../../../articles/openai/2020/c4e1cd39ef0a891fa5c0/README.en.md) | [↗](https://openai.com/index/openai-scholars-2020-final-projects) | [Chinese](../../../articles/openai/2020/c4e1cd39ef0a891fa5c0/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2020-06</strong> · 2 blog posts</summary>
+<summary><strong>2020-06</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2020&#8209;06&#8209;17 | [Image GPT (iGPT): Unsupervised image feature learning with the GPT-2 sequence transformer](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.en.md) | [↗](https://openai.com/index/image-gpt) | [Chinese](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) |
-| 2020&#8209;06&#8209;11 | [OpenAI API](../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.en.md) | [↗](https://openai.com/index/openai-api) | [Chinese](../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.md) |
 
 </details>
 
@@ -1557,11 +1516,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2020-04</strong> · 3 blog posts</summary>
+<summary><strong>2020-04</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2020&#8209;04&#8209;30 | [Jukebox: Generating Music with Rudimentary Singing](../../../articles/openai/2020/3039e4df07aab690a6de/README.en.md) | [↗](https://openai.com/index/jukebox) | [Chinese](../../../articles/openai/2020/3039e4df07aab690a6de/README.md) |
 | 2020&#8209;04&#8209;16 | [Improving Verifiability in AI Development](../../../articles/openai/2020/a77a394cc7a9e9f5ee8b/README.en.md) | [↗](https://openai.com/index/improving-verifiability) | [Chinese](../../../articles/openai/2020/a77a394cc7a9e9f5ee8b/README.md) |
 | 2020&#8209;04&#8209;14 | [OpenAI Microscope](../../../articles/openai/2020/6e6e5524f81a624c193e/README.en.md) | [↗](https://openai.com/index/microscope) | [Chinese](../../../articles/openai/2020/6e6e5524f81a624c193e/README.md) |
 
@@ -1583,7 +1541,7 @@ Expand a year, then a month to view blog posts.
 ## 2019
 
 <details>
-<summary>View 13 blog posts</summary>
+<summary>View 12 blog posts</summary>
 
 <details>
 <summary><strong>2019-12</strong> · 1 blog post</summary>
@@ -1633,11 +1591,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2019-04</strong> · 2 blog posts</summary>
+<summary><strong>2019-04</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2019&#8209;04&#8209;25 | [MuseNet](../../../articles/openai/2019/e603f49506154d376a1d/README.en.md) | [↗](https://openai.com/index/musenet) | [Chinese](../../../articles/openai/2019/e603f49506154d376a1d/README.md) |
 | 2019&#8209;04&#8209;23 | [Generative modeling with sparse transformers](../../../articles/openai/2019/288dc1f2b7856868875c/README.en.md) | [↗](https://openai.com/index/sparse-transformer) | [Chinese](../../../articles/openai/2019/288dc1f2b7856868875c/README.md) |
 
 </details>
@@ -1668,7 +1625,7 @@ Expand a year, then a month to view blog posts.
 ## 2018
 
 <details>
-<summary>View 13 blog posts</summary>
+<summary>View 11 blog posts</summary>
 
 <details>
 <summary><strong>2018-12</strong> · 1 blog post</summary>
@@ -1680,21 +1637,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2018-11</strong> · 2 blog posts</summary>
+<summary><strong>2018-11</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2018&#8209;11&#8209;08 | [Spinning Up in Deep RL](../../../articles/openai/2018/da2451f0c1b3f8782596/README.en.md) | [↗](https://openai.com/index/spinning-up-in-deep-rl) | [Chinese](../../../articles/openai/2018/da2451f0c1b3f8782596/README.md) |
-| 2018&#8209;11&#8209;07 | [Learning concepts with energy functions](../../../articles/openai/2018/32d654a60eb0624662af/README.en.md) | [↗](https://openai.com/index/learning-concepts-with-energy-functions) | [Chinese](../../../articles/openai/2018/32d654a60eb0624662af/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2018-10</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2018&#8209;10&#8209;22 | [Learning complex goals with iterated amplification](../../../articles/openai/2018/650ead310c3dba6f4ea3/README.en.md) | [↗](https://openai.com/index/learning-complex-goals-with-iterated-amplification) | [Chinese](../../../articles/openai/2018/650ead310c3dba6f4ea3/README.md) |
 
 </details>
 
@@ -1761,7 +1708,7 @@ Expand a year, then a month to view blog posts.
 ## 2017
 
 <details>
-<summary>View 10 blog posts</summary>
+<summary>View 8 blog posts</summary>
 
 <details>
 <summary><strong>2017-12</strong> · 1 blog post</summary>
@@ -1769,15 +1716,6 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2017&#8209;12&#8209;06 | [Block-sparse GPU kernels](../../../articles/openai/2017/f0d270fbca2eedeae418/README.en.md) | [↗](https://openai.com/index/block-sparse-gpu-kernels) | [Chinese](../../../articles/openai/2017/f0d270fbca2eedeae418/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2017-09</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2017&#8209;09&#8209;29 | [Nonlinear Computation in Deep Linear Networks](../../../articles/openai/2017/994b9539f35515e9c341/README.en.md) | [↗](https://openai.com/index/nonlinear-computation-in-deep-linear-networks) | [Chinese](../../../articles/openai/2017/994b9539f35515e9c341/README.md) |
 
 </details>
 
@@ -1809,12 +1747,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2017-03</strong> · 2 blog posts</summary>
+<summary><strong>2017-03</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2017&#8209;03&#8209;20 | [Distill: A Journal Valuing Clear Communication of Machine Learning Results](../../../articles/openai/2017/7bccb7e62d7d81bc8afa/README.en.md) | [↗](https://openai.com/index/distill) | [Chinese](../../../articles/openai/2017/7bccb7e62d7d81bc8afa/README.md) |
-| 2017&#8209;03&#8209;16 | [Learning to Communicate](../../../articles/openai/2017/fc3184f921017df741cd/README.en.md) | [↗](https://openai.com/index/learning-to-communicate) | [Chinese](../../../articles/openai/2017/fc3184f921017df741cd/README.md) |
 
 </details>
 
@@ -1843,7 +1780,7 @@ Expand a year, then a month to view blog posts.
 ## 2016
 
 <details>
-<summary>View 13 blog posts</summary>
+<summary>View 12 blog posts</summary>
 
 <details>
 <summary><strong>2016-12</strong> · 1 blog post</summary>
@@ -1894,12 +1831,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2016-06</strong> · 3 blog posts</summary>
+<summary><strong>2016-06</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2016&#8209;06&#8209;21 | [Concrete AI safety problems](../../../articles/openai/2016/99799942438c5408f574/README.en.md) | [↗](https://openai.com/index/concrete-ai-safety-problems) | [Chinese](../../../articles/openai/2016/99799942438c5408f574/README.md) |
-| 2016&#8209;06&#8209;20 | [OpenAI&#x27;s Early Technical Goals](../../../articles/openai/2016/41c470b2e56586016990/README.en.md) | [↗](https://openai.com/index/openai-technical-goals) | [Chinese](../../../articles/openai/2016/41c470b2e56586016990/README.md) |
 | 2016&#8209;06&#8209;16 | [Generative Models](../../../articles/openai/2016/92d63a1380819ff6cd17/README.en.md) | [↗](https://openai.com/index/generative-models) | [Chinese](../../../articles/openai/2016/92d63a1380819ff6cd17/README.md) |
 
 </details>

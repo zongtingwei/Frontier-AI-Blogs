@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:03:39.752Z",
+  "sitemap_lastmod": "2026-12-18T01:55:59.675Z",
   "title": "Multimodal neurons in artificial neural networks",
   "published_at": "2021-03-04",
-  "last_attempt_at": "2026-12-08T08:19:40+00:00",
+  "last_attempt_at": "2026-12-18T02:26:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/multimodal-neurons",
@@ -34,25 +34,20 @@
     "https://www.researchgate.net/profile/Aaron_Courville/publication/265022827_Visualizing_Higher-Layer_Features_of_a_Deep_Network/links/53ff82b00cf24c81027da530.pdf"
   ],
   "language": "en-US",
-  "content_hash": "e6a36e1638248cf2a7d9c399e5381e27515c81e53eab25b6fc8cc0f314651326",
-  "word_count": 1883,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Using the tools of interpretability, we give an unprecedented look into the rich visual concepts that exist within the weights of CLIP."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "edcfe978016eab09c77b750fa444270e731372a962993f4540ad43506df495e2",
+  "word_count": 2324,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/multimodal-neurons",
-  "last_checked_at": "2026-12-08T08:19:43+00:00",
+  "last_checked_at": "2026-12-18T02:26:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
-  "content_updated_at": "2026-11-13T05:09:43+00:00",
+  "content_updated_at": "2026-12-18T02:26:53+00:00",
   "path": "articles/openai/2021/93d6498f623347f611c1",
   "feed_published_at": "2021-03-04",
-  "classification_input_hash": "b012f8619fff83bccee97737a9b07a898d3559872ab1936d2a8b95d2abf95e80",
   "aliases": [],
   "resource_links": [
     {

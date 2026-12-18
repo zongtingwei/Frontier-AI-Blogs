@@ -18,11 +18,15 @@ faster contract turnaround for a Fortune 100 customer
 
 returned per lawyer, per week
 
+## Building for a profession where time—and trust—are scarce
+
 Founded in Stockholm in 2023, [Legora(opens in a new window)](https://www.legora.com/) is building what CEO and co-founder Max Junestrand calls “the agentic operating system for legal work”: bringing AI into the workflows lawyers rely on every day.
 
 The company started with the insight that legal teams are unusually time crunched, meaning some valuable work doesn’t get done. Think of the junior lawyer told to review an impossible number of contracts overnight and only able to focus on a fraction.
 
 Legora can provide those services “on tap”, which is why Junestrand’s ambition is that every piece of legal work in the world should run on his platform. OpenAI has been part of that journey from the beginning: the release of GPT‑3.5 was the moment many of the legal use cases the founding team had been experimenting with became possible. Today, OpenAI is a key model provider for Legora, powering core workflows across its legal AI platform, from agentic legal work to large-scale document review. Legora builds on new OpenAI model capabilities as they become available, translating advances in intelligence into what lawyers can accomplish with its product.
+
+## An AI-native company building an AI-native product
 
 Legora’s use of AI goes beyond the product it sells, and has expanded its use of ChatGPT Work, Codex and dots across its own teams. OpenAI’s technology is becoming part of both the product Legora builds for its customers as well as shaping how the company itself operates. “It’s incredibly important to me that we stay as AI-native as possible,” confirms Junestrand.
 
@@ -31,6 +35,8 @@ For Jacob Lauritzen, CTO at Legora, coding agents have changed how quickly the e
 The same approach changes how Legora responds when something goes wrong. Previously, diagnosing a product issue could mean several engineers investigating different possible causes over a number of hours. Coding agents can now search millions of lines of logs and pursue many possible explanations simultaneously, sometimes taking Legora from bug report to working fix in **around five minutes**.
 
 Customers, of course, don’t see the engineering efficiency itself. But they do experience the results: problems can be resolved faster, feedback can reach product teams sooner, and new ideas can be tested with customers earlier in the development cycle.
+
+## Giving Legora’s own lawyers room to do higher-value work
 
 Legora’s own legal team experiences the same transformation its product is designed to create for customers. General Counsel Emma Kadri Bergström points to the example of NDAs. Her team analysed the agreements they had historically signed and built a playbook that allows Legora to take a first pass at incoming NDAs, highlighting terms that fall outside acceptable parameters.
 
@@ -42,6 +48,8 @@ AI has also allowed the team to take on work that might previously have been out
 
 **“AI doesn’t just make you faster. It also increases quality.”**
 
+
+## From faster review to broader, higher-quality analysis
 
 For Legora’s customers, the opportunity isn’t simply to complete the same work faster. AI has also increased the scope of work that can be taken on.
 
@@ -57,16 +65,22 @@ The results are already measurable. Junestrand cites one Fortune 100 customer th
 
 Through the [Legora plugin for ChatGPT](https://openai.com/business/plugins/legora/), legal teams can also use Legora’s capabilities within their ChatGPT conversations.
 
+## Results at a glance
+
 - **95%+ reduction** in Legora legal-team time spent reviewing NDAs, from \~20% of team capacity to under 1%.
 - **90% faster contract turnaround** for one Fortune 100 Legora customer.
 - **$20M+ saved** on external litigation and diligence for the same customer.
 - **9.5 hours returned per lawyer, per week** for higher-value work.
+
+## Leadership lessons
 
 - **Lead by using.** When more than 75% of leaders actively use Legora, median usage across the organisation is 3× higher.
 - **Start with the problem.** Focus on what people need to accomplish, then determine where AI can improve the workflow.
 - **Build a network of champions.** Internal advocates help turn experimentation into sustained adoption.
 - **Be ready to rebuild.** As models improve, yesterday’s product assumptions can quickly become outdated.
 - **Design for trust.** Build evaluation, testing and transparency into the experience from the start.
+
+## What’s next
 
 For Legora, the next frontier isn’t just making today’s legal workflows faster. It’s expanding the kinds of work AI can take on, while making collaboration between lawyers and AI increasingly natural.
 

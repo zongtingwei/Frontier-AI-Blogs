@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T09:29:23.560Z",
+  "sitemap_lastmod": "2026-12-18T01:46:43.489Z",
   "title": "Khan Academy",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-12-13T10:08:15+00:00",
+  "last_attempt_at": "2026-12-18T02:26:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/khan-academy",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "e96c55c7ba4c4104534cb651cd659535099407cea832bf7e5570f7b719569dfe",
-  "word_count": 777,
+  "word_count": 740,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/khan-academy",
-  "last_checked_at": "2026-12-13T10:08:15+00:00",
+  "last_checked_at": "2026-12-18T02:26:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

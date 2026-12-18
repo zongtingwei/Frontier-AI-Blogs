@@ -248,14 +248,14 @@
       "format": "pdf",
       "final_url": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
       "landing_url": "https://deploymentsafety.openai.com/gpt-6-1-terra",
-      "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
-      "content_hash": "4d32710a090ebf1a024fa307bd756fb0a538d727c9181fa5ecdd68964140618e",
-      "pages": 36,
+      "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
+      "content_hash": "a98147441de1ce2c96950a119dcb0213b553070d0865cac87ef3d5c1ac72d86b",
+      "pages": 54,
       "low_text_pages": [],
       "ocr_pages": [],
       "pdf_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra"
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -271,14 +271,14 @@
     "record_id": "45e40aaafa12cf5799a6",
     "ownership": {
       "version": 1,
-      "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
+      "file_hash": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-18T02:28:05+00:00"
     },
     "discovered_by": [
       "openai"
@@ -1969,7 +1969,7 @@
       "ocr_pages": [],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-10T07:51:52+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -7464,7 +7464,8 @@
       "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
-      "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations"
+      "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+      "https://openai.com/index/global-post-election-report"
     ],
     "contexts": [
       {
@@ -7536,6 +7537,11 @@
         "article_id": "79aae2d11d487c9b57f9",
         "title": "Disrupting deceptive uses of AI by covert influence operations",
         "label": "Read the full report ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "87588e29dd0215bb9508",
+        "title": "Global post-election report",
+        "label": "define ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -8106,7 +8112,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8150,7 +8156,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11322,7 +11328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11689,7 +11695,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18023,7 +18029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18737,7 +18743,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20358,7 +20364,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20537,7 +20543,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21114,7 +21120,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22054,7 +22060,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22238,7 +22244,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22276,7 +22282,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -22471,7 +22477,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22510,7 +22516,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25501,7 +25507,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25552,7 +25558,7 @@
       "ocr_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-12-10T07:51:39+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -26937,7 +26943,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29391,7 +29397,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29487,7 +29493,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30263,7 +30269,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -31781,7 +31787,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33492,7 +33498,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -41164,7 +41170,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -42164,7 +42170,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -48435,7 +48441,7 @@
       "ocr_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -49475,7 +49481,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -50654,7 +50660,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:34+00:00",
+    "last_checked_at": "2026-12-18T02:28:02+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -54498,7 +54504,7 @@
       "pdf_title": ""
     },
     "last_checked_at": "2026-12-10T07:51:31+00:00",
-    "last_error": null,
+    "last_error": "HTTPError: 404 Client Error: Not Found for url: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf/",
     "scope": {
       "include": true,
       "kind": "technical_report",
@@ -55901,12 +55907,18 @@
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation"
+      "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+      "https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation"
     ],
     "contexts": [
       {
         "article_id": "33b0466cbc59e0596fab",
         "title": "Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+        "label": "http://arxiv.org/abs/2507.15493"
+      },
+      {
+        "article_id": "3e254c83791a76899fcd",
+        "title": "GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
         "label": "http://arxiv.org/abs/2507.15493"
       }
     ],
@@ -57296,7 +57308,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -57344,7 +57356,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "discovered_by": [
       "google"
     ]
@@ -63002,7 +63014,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -64471,7 +64483,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64563,7 +64575,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64806,7 +64818,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65251,7 +65263,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -67687,7 +67699,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:17+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -70497,7 +70509,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "discovered_by": [
       "google"
     ]
@@ -70520,7 +70532,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70559,7 +70571,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71265,7 +71277,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72212,7 +72224,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72716,7 +72728,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72755,7 +72767,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72794,7 +72806,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72839,7 +72851,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72883,7 +72895,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72928,7 +72940,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73501,7 +73513,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -73550,7 +73562,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74273,7 +74285,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74477,7 +74489,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75826,7 +75838,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76437,7 +76449,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76739,7 +76751,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:03+00:00",
     "discovered_by": [
       "google"
     ]
@@ -77274,7 +77286,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77786,7 +77798,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77878,7 +77890,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77982,7 +77994,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78348,7 +78360,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78549,7 +78561,7 @@
       "ocr_pages": [],
       "pdf_title": "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry"
     },
-    "last_checked_at": "2026-12-17T03:37:22+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -78680,7 +78692,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:30+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -78745,7 +78757,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:31+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79386,7 +79398,7 @@
       "ocr_pages": [],
       "pdf_title": "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations"
     },
-    "last_checked_at": "2026-12-17T03:37:23+00:00",
+    "last_checked_at": "2026-12-18T02:28:06+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81300,7 +81312,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:04+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81516,7 +81528,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-17T03:37:23+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81572,7 +81584,7 @@
       "ocr_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-17T03:37:22+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81748,7 +81760,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-17T03:37:21+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81996,7 +82008,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-17T03:37:24+00:00",
+    "last_checked_at": "2026-12-18T02:28:06+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83583,7 +83595,7 @@
     "url": "https://arxiv.org/pdf/2403.03218",
     "publisher": "anthropic",
     "first_seen_at": "2026-11-24T06:15:03+00:00",
-    "status": "excluded",
+    "status": "scope_pending",
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
       "https://alignment.anthropic.com/2026/neuron-basis-theory"
@@ -83606,13 +83618,14 @@
       "format": "pdf",
       "final_url": "https://arxiv.org/pdf/2403.03218",
       "landing_url": null,
-      "file_hash": "7eaf67dee3b58b308b6fa65d512e59e1b3d6fba9194c483a92267cd9abeef323",
-      "content_hash": "551c221c93dcf1db6c982acbcec6a4a98e348acfc613e2c2d009d5ae3d114d36",
-      "pages": 31,
+      "file_hash": "0f512d1733d3db2aaa65aa17678d20103b99ef3c7ac28ccff5c60e1d845377bc",
+      "content_hash": "141278ce92a286f242f090f25e640fc31fd5f7da0b002c9c9c8423b979413d3d",
+      "pages": 30,
       "low_text_pages": [],
-      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning"
+      "ocr_pages": [],
+      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning"
     },
-    "last_checked_at": "2026-12-10T07:51:33+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83878,7 +83891,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84554,7 +84567,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84703,7 +84716,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85010,7 +85023,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85317,7 +85330,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-17T06:19:18+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85669,7 +85682,7 @@
       ],
       "pdf_title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models"
     },
-    "last_checked_at": "2026-12-17T03:37:27+00:00",
+    "last_checked_at": "2026-12-18T02:28:09+00:00",
     "scope": {
       "include": true,
       "kind": "technical_report",
@@ -85719,7 +85732,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-17T03:37:23+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85784,7 +85797,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-17T03:37:24+00:00",
+    "last_checked_at": "2026-12-18T02:28:05+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85849,7 +85862,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-17T03:37:24+00:00",
+    "last_checked_at": "2026-12-18T02:28:06+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85979,7 +85992,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-17T03:37:25+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86043,7 +86056,7 @@
       "ocr_pages": [],
       "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
     },
-    "last_checked_at": "2026-12-17T03:37:24+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86098,7 +86111,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Audio Model Card"
     },
-    "last_checked_at": "2026-12-17T03:37:25+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86156,7 +86169,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:49+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -86334,7 +86347,7 @@
       "ocr_pages": [],
       "pdf_title": "Wellbeing and AI use: a study of 2,000 Claude users"
     },
-    "last_checked_at": "2026-12-10T07:51:43+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -86387,7 +86400,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:41+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -86440,7 +86453,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:41+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86506,7 +86519,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:41+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -86559,7 +86572,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:43+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86625,7 +86638,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:43+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86691,7 +86704,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:43+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86757,7 +86770,7 @@
       "ocr_pages": [],
       "pdf_title": "Fine-Tuning Language Models from Human Preferences"
     },
-    "last_checked_at": "2026-12-10T07:51:43+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86823,7 +86836,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:44+00:00",
+    "last_checked_at": "2026-12-18T02:28:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -87815,7 +87828,7 @@
       "ocr_pages": [],
       "pdf_title": "Nano Banana 3 Model Card"
     },
-    "last_checked_at": "2026-12-17T03:37:26+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -87991,7 +88004,7 @@
       "ocr_pages": [],
       "pdf_title": "Inference Water and Energy Use"
     },
-    "last_checked_at": "2026-12-17T03:37:25+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88045,7 +88058,7 @@
       "ocr_pages": [],
       "pdf_title": "Balanced Social Learning"
     },
-    "last_checked_at": "2026-12-10T07:51:58+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -88109,7 +88122,7 @@
       "ocr_pages": [],
       "pdf_title": "Appendix: The political economy of multi-agent governance"
     },
-    "last_checked_at": "2026-12-17T03:37:25+00:00",
+    "last_checked_at": "2026-12-18T02:28:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88181,7 +88194,7 @@
       "ocr_pages": [],
       "pdf_title": "Claude Opus 5.5 System Card"
     },
-    "last_checked_at": "2026-12-10T07:52:06+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88210,7 +88223,8 @@
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://alignment.anthropic.com/2026/pretraining-misalignment"
+      "https://alignment.anthropic.com/2026/pretraining-misalignment",
+      "https://claude.com/resources/articles/how-teams-evaluate-new-models"
     ],
     "discovered_by": [
       "anthropic"
@@ -88225,6 +88239,11 @@
         "article_id": "c8d864f0a976d2229823",
         "title": "Pretraining data can play a large role in misalignment",
         "label": "Claude Mythos 5.2 system card"
+      },
+      {
+        "article_id": "c8d2eaccbab4873387da",
+        "title": "How to evaluate new models: four best practices from six teams",
+        "label": "Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab)"
       }
     ],
     "ownership": {
@@ -88253,7 +88272,7 @@
       "ocr_pages": [],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-10T07:52:01+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88382,7 +88401,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model card"
     },
-    "last_checked_at": "2026-12-17T03:37:26+00:00",
+    "last_checked_at": "2026-12-18T02:28:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88601,7 +88620,7 @@
       "ocr_pages": [],
       "pdf_title": "CryoAnalysisBench"
     },
-    "last_checked_at": "2026-12-17T03:37:40+00:00",
+    "last_checked_at": "2026-12-18T02:28:16+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -89829,7 +89848,7 @@
       "ocr_pages": [],
       "pdf_title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations"
     },
-    "last_checked_at": "2026-12-17T03:37:27+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -90259,7 +90278,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.3 Astra System Card"
     },
-    "last_checked_at": "2026-12-17T03:37:28+00:00",
+    "last_checked_at": "2026-12-18T02:28:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -92451,7 +92470,7 @@
       "ocr_pages": [],
       "pdf_title": "Evidence from scaling agents at Anthropic"
     },
-    "last_checked_at": "2026-12-17T03:37:26+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -93137,7 +93156,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Live 1 Model card"
     },
-    "last_checked_at": "2026-12-17T03:37:29+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -93192,7 +93211,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Live Duplex 1 Model card"
     },
-    "last_checked_at": "2026-12-17T03:37:30+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -93292,7 +93311,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-17T05:49:45+00:00",
+    "last_checked_at": "2026-12-18T02:28:10+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -93391,5 +93410,110 @@
       }
     },
     "record_id": "10834dbb8da00ef2aabc"
+  },
+  "174b7169d6725b8bdb4e": {
+    "id": "174b7169d6725b8bdb4e",
+    "url": "https://cdn.openai.com/pdf/5dfff4fd-7c07-46ce-8387-317e45326d1b/older-americans-jam-after-action-report.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-18T02:28:01+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "b0366f9850a9d166d4a5",
+        "title": "Helping older adults use AI in everyday life",
+        "label": "here ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/5dfff4fd-7c07-46ce-8387-317e45326d1b/older-americans-jam-after-action-report.pdf",
+      "landing_url": null,
+      "file_hash": "ed478bf5f9a71fc3b6e846edf1de55e3053c8a00b1dc83082806db5ac562fa66",
+      "content_hash": "01820692d3e1fb57a1447cee39ee93b2762cff719ab3c88531ab7361c96eda8c",
+      "pages": 9,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Older Americans Jam After Action Report"
+    },
+    "last_checked_at": "2026-12-18T02:28:11+00:00",
+    "last_error": null
+  },
+  "d9e1dc73f96d5b9ffce5": {
+    "id": "d9e1dc73f96d5b9ffce5",
+    "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-18T02:28:01+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://deepmind.google/blog/introducing-alphaproof-code"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "contexts": [
+      {
+        "article_id": "0e9fb0eb84f13acffdc5",
+        "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+        "label": "Read the technical paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+      "landing_url": null,
+      "file_hash": "4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e",
+      "content_hash": "da7a967a9d0ee90b54d637a6619b5635e12015992ec75b949e8de76b20735fb3",
+      "pages": 56,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-18T02:28:11+00:00",
+    "last_error": null
+  },
+  "74b87612b8e76c113a01": {
+    "id": "74b87612b8e76c113a01",
+    "url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-18T02:28:02+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/pbc-impact-report-2026"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "4e266bd1c52bc5147027",
+        "title": "OpenAI Public Benefit Impact Report 2026",
+        "label": "Read the full report (PDF) ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+      "landing_url": null,
+      "file_hash": "3251a8dd4909e7fd54515ce91f52ba1867e9a824d0efbe1e7e4b2fc19b25dcea",
+      "content_hash": "6e12b41aee38e4f9d2f8e423c6e554c20a74c2edf0cb732f1292a83418587e29",
+      "pages": 34,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "2026 PBC Impact Report"
+    },
+    "last_checked_at": "2026-12-18T02:28:12+00:00",
+    "last_error": null
   }
 }

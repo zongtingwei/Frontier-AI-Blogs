@@ -16,6 +16,10 @@ We’ll be hosting a [Scholars Demo Day](https://openai.com/index/openai-schola
 
 We plan to repeat the Scholars program in 2019. The program is open to people from groups underrepresented in the field, and we think that AI will only benefit everyone if the field has better representation. We’ll also release a case study on the first cohort in upcoming months to help other organizations roll out similar initiatives at their own companies.
 
+## Final projects
+
+## Scholars Demo Day
+
 To wrap up this first class of Scholars, we will be bringing all the Scholars together with members of the ML community for a demo day at OpenAI’s offices on September the 20th. Here the Scholars will present their work and discuss their experiences and future ML goals with other attendees. If you are interested and would like to attend, [sign up here(opens in a new window)](https://docs.google.com/forms/d/1ZdK7Q6xPQ-5j5FDIW1X0jHVa_stpZ-q3uTpU_ecpUTg/edit). We’ll be recording their talks to share later.
 
 We can’t wait to see how our Scholars continue to contribute to the ML community in the future!

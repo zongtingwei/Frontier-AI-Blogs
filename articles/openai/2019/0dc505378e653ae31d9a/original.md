@@ -12,6 +12,8 @@ We are now accepting applications for our third class of OpenAI Scholars.
 
 We are now accepting applications for our third class of OpenAI Scholars, a 4-month full-time program where we provide stipends and mentorship to 8 individuals from underrepresented groups to study deep learning and open-source a project. The second class of Scholars recently released their projects and presented their work at the 2019 Scholars Demo Day.
 
+## Why we’re doing this
+
 Diversity is core to AI having a positive effect on the world—it’s necessary to ensure the advanced AI systems in the future are built to benefit everyone. While we hope that some of the scholars will join OpenAI, we want this program to improve diversity in the field at large.
 
 ![Demo Day Janet](https://images.ctfassets.net/kftzwdyauwt9/45225611-b368-41f8-3cc658c0cc13/1b16bf8ccf303fa1713528bb2e290d86/demo-day-janet.jpg?w=3840&q=90&fm=webp)
@@ -22,6 +24,8 @@ Diversity is core to AI having a positive effect on the world—it’s necessary
 
 2019 Spring Scholar Jonathan Michaux presenting Using Intrinsic Motivation to Solve Robotic Tasks with Sparse Rewards
 
+## Timeframe
+
 | 9/23/2019 | Open applications | 
 | 11/15/2019 | Close applications | 
 | 12/13/2019 | Notify all accepted applicants | 
@@ -29,11 +33,15 @@ Diversity is core to AI having a positive effect on the world—it’s necessary
 | 5/29/2020 | Final project due—cohort end | 
 | 6/5/2020 | Demo day (onsite) | 
 
+## What we provide
+
 - $8.5k/mo stipend for 4 months from February 3, 2020 through June 5, 2020.
 - $25,000 worth of credits from Microsoft Azure.
 - Access to a group Slack with the scholars and mentors.
 - For Bay Area participants, we offer an optional desk at the OpenAI office (which our past Scholars have found very valuable).
 - A mentor who will collaborate with you 1:1 weekly via video call, answer your questions via chat/email, and work with you to design and execute a project that will stretch your skills. Mentors for this class include:
+
+## What we’re looking for
 
 We’re open to *all experience levels and backgrounds* that meet the below criteria—it’s a common myth that you need a PhD to work in AI (many OpenAI employees don’t have one).
 

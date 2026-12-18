@@ -17,6 +17,8 @@ response = openai.Embedding.create(
   model="text-embedding-ada-002"
 )
 ```
+## Model improvements
+
 **Stronger performance**. `text-embedding-ada-002` outperforms all the old embedding models on text search, code search, and sentence similarity tasks and gets comparable performance on text classification. For each task category, we evaluate the models on the datasets used in [old embeddings(opens in a new window)](https://arxiv.org/abs/2201.10005).
 
 **Unification of capabilities**. We have significantly simplified the interface of the [/embeddings(opens in a new window)](https://beta.openai.com/docs/api-reference/embeddings) endpoint by merging the five separate models shown above (`text-similarity`, `text-search-query`, `text-search-doc`, `code-search-text` and `code-search-code`) into a single new model. This single representation performs better than our previous embedding models across a diverse set of text search, sentence similarity, and code search benchmarks.
@@ -29,9 +31,13 @@ response = openai.Embedding.create(
 
 Overall, the new embedding model is a much more powerful tool for natural language processing and code tasks. We are excited to see how our customers will use it to create even more capable applications in their respective fields.
 
+## Limitations
+
 The new `text-embedding-ada-002` model is not outperforming `text-similarity-davinci-001` on the SentEval linear probing classification benchmark. For tasks that require training a light-weighted linear layer on top of embedding vectors for classification prediction, we suggest comparing the new model to `text-similarity-davinci-001` and choosing whichever model gives optimal performance.
 
 Check the [Limitations & Risks(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/limitations-risks) section in the embeddings documentation for general limitations of our embedding models.
+
+## Examples of the embeddings API in action
 
 [**Kalendar AI**(opens in a new window)](https://kalendar.ai/) is a sales outreach product that uses embeddings to match the right sales pitch to the right customers out of a dataset containing 340M profiles. This automation relies on similarity between embeddings of customer profiles and sale pitches to rank up most suitable matches, eliminating 40–56% of unwanted targeting compared to their old approach.
 

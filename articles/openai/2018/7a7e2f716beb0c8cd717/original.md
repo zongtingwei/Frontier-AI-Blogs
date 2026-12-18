@@ -16,20 +16,30 @@ We’re providing 6–10 stipends and mentorship to individuals from underrepres
 
 This is a remote program and is open to anyone with US work authorization located in US timezones (we’re happy to provide a desk in our San Francisco office if you happen to be located in the Bay Area). In return, we ask that you document your experiences studying deep learning and hopefully inspire others to do the same.
 
+## Why we’re doing this
+
 Diversity is core to AI having a positive effect on the world—it’s necessary to ensure the advanced AI systems in the future are built to benefit everyone. While we hope that some of the scholars will join OpenAI (where we are actively working on internal diversity & inclusion initiatives), we want this program to improve diversity in the field at large.
 
 Once you’ve decided to join the field, there are many programs (such as our [Fellowship(opens in a new window)](https://jobs.lever.co/openai/54ddfefe-6483-4bba-a828-11a156eae7eb) or [any(opens in a new window)](https://eng.uber.com/uber-ai-residency/) [number(opens in a new window)](https://research.fb.com/programs/facebook-ai-research-residency-program/) [of(opens in a new window)](https://research.google.com/teams/brain/residency/) [residencies(opens in a new window)](https://www.microsoft.com/en-us/research/academic-program/microsoft-ai-residency-program/)) which can help you develop your skills. But these require a longer commitment and some existing machine learning experience, and for many people with families or other obligations it’s not possible to simply pack up and come to the Bay Area.
+
+## Resources we’ll provide
 
 - We’ll provide you with a $7.5k/mo stipend for 3 months from June 4, 2018 to August 31, 2018.
 - Each scholar will receive $25,000 worth of credits from [Amazon Web Services(opens in a new window)](https://aws.amazon.com/).
 - You’ll have a mentor who will provide at least an hour of mentorship via video call each week, answer your questions via chat/email, and work with you to design and execute a good project to stretch your skills.
 - There will be a group Slack with the scholars and mentors. If you’re in the Bay Area, we’ll optionally provide a desk for you at the OpenAI office.
 
+## Meet the mentors
+
 We’ve lined up the following mentors from OpenAI and the community. AWS is donating $25,000 worth of credits to each community mentor.
+
+## Expectations
 
 - You should be studying deep learning full-time during the 3 months.
 - You should write a weekly blog post updating the community on your progress: describe what you learned during the week, what materials you found useful, what questions you find yourself asking, etc.
 - You should complete and open source a project by the end of the program.
+
+## What we’re looking for
 
 You are eligible to apply if:
 
