@@ -334,3 +334,49 @@ def test_image_appendix_ocr_is_complete_and_records_page_provenance(monkeypatch)
     monkeypatch.setattr(m, 'ocr_pdf_pages', lambda raw, pages: {1: 'Too little'})
     with pytest.raises(ValueError, match='incomplete'):
         m.extract_pdf(data.getvalue())
+
+
+def test_revised_official_pdf_keeps_original_date_and_edition_proofs(tmp_path, monkeypatch):
+    old_url, new_url = next(iter(m.REPORT_REPLACEMENTS.items()))
+    old_id = m.article_id(old_url)
+    entry = dict(id=old_id, url=old_url, publisher='google', first_seen_at=m.now(),
+                 discovered_via=['https://deepmind.google/blog/introducing-alphaproof-code'])
+    records = {}
+    inventory = {old_id: entry}
+    assert m.inventory_url(new_url, inventory) == old_url
+    assert m.inventory_url(old_url, {}) == new_url
+    decision = dict(include=True, kind='technical_report', title='Earlier report',
+                    published_at='2026-11-10', reviewed=True, scope_version=m.SCOPE_VERSION)
+    earlier = seed_cache(tmp_path, entry, b'%PDF-old', 'earlier')
+    earlier.update(final_url=old_url, published_at='2026-11-10')
+    monkeypatch.setattr(m, 'REPORT_REPLACEMENTS', {})
+    assert m.persist(entry, earlier, decision, records, tmp_path) == 'new'
+    entry.update(fetched=earlier, scope=decision, last_checked_at=m.now())
+    write_json(tmp_path/'state/catalog.json', records)
+    write_json(tmp_path/'state/report-inventory.json', inventory)
+    monkeypatch.setattr(m, 'REPORT_REPLACEMENTS', {old_url: new_url})
+    calls = []
+    def fetch(candidate, root, force):
+        calls.append((candidate['fetch_url'], force))
+        current = seed_cache(root, candidate, b'%PDF-new', 'revised')
+        current.update(final_url=new_url, published_at='2026-12-16')
+        return current
+    monkeypatch.setattr(m, 'fetch', fetch)
+    monkeypatch.setattr(m, 'render', lambda *args: None)
+    revised = dict(decision, title='Revised report', published_at='2026-12-16')
+    write_json(tmp_path/'.cache/model-reports'/old_id/(m.sha(b'%PDF-new')+'.scope.json'), revised)
+    for attempt in range(2):
+        result = m.sync(root=tmp_path, discover_sources=False, inventory_only=True)
+        assert result['pending'] == 0 and result['reports'] == 1
+        assert result['updated'] == ([old_id] if not attempt else [])
+    assert calls == [(new_url, True)]
+    rec = m.read_json(tmp_path/'state/catalog.json', {})[old_id]
+    assert rec['canonical_url'] == rec['url'] == new_url
+    assert rec['published_at'] == '2026-11-10'
+    assert rec['title'] == 'Revised report'
+    assert set(rec['aliases']) == {old_url, new_url}
+    assert [v['published_at'] for v in rec['revisions']] == ['2026-11-10', '2026-12-16']
+    for edition in rec['revisions']:
+        assert edition['ownership']['evidence'] == edition['source_url']
+        assert edition['file_hash'] == edition['ownership']['file_hash']
+        assert m.sha((tmp_path/rec['path']/edition['path']).read_bytes()) == edition['file_hash']

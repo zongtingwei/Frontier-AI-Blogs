@@ -171,12 +171,28 @@ def merge_pending_aliases(inventory):
         del inventory[key]
 
 
+# Reviewed replacement links from the same official publication. The original
+# inventory key stays stable even when a revised report has a different title.
+REPORT_REPLACEMENTS = {
+    'https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf':
+        'https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf',
+}
+
+
+def inventory_url(url, inventory):
+    current = REPORT_REPLACEMENTS.get(url, url)
+    for previous, replacement in REPORT_REPLACEMENTS.items():
+        if current == replacement and article_id(previous) in inventory:
+            return previous
+    return current
+
+
 def discover(records, inventory, root=ROOT):
     statuses = {}
     previous_states = read_json(root / 'state/report-sources.json', {})
     def add(url, publisher, origin, **details):
         source = normalize(url)
-        url = ORIGINALS.get(source, source)
+        url = inventory_url(ORIGINALS.get(source, source), inventory)
         from archive.report_ownership import official_publisher
         # Discovery has no PDF hash or author text yet. Keep the citing company
         # only as a candidate hint; persist() still requires verified ownership.
@@ -536,6 +552,20 @@ def persist(entry, fetched, decision, records, root=ROOT):
         title = rec.get('title') or title
     report_kind = rec.get('report_kind') if rec.get('report_authority') == 'official_hub' and not entry.get('trusted_report') else decision['kind']
     publisher = report_publisher(entry, fetched, existing)
+    replacement = REPORT_REPLACEMENTS.get(entry['url'])
+    edition_date = published
+    if replacement and existing:
+        if fetched['final_url'] != replacement or publisher != existing['publisher']:
+            raise ValueError('Unexpected replacement document source')
+        # Retain the first release date for trends. Each edition carries its
+        # own source, date and hash-bound author evidence.
+        published = existing.get('published_at') or published
+        for edition in rec.get('revisions', []):
+            if edition['file_hash'] == previous_file_hash:
+                edition.setdefault('source_url', existing['canonical_url'])
+                edition.setdefault('ownership', existing['ownership'])
+                edition.setdefault('published_at', existing.get('published_at'))
+        rec.update(url=replacement, canonical_url=replacement)
     year = (published or '')[:4] or 'undated'
     path = f'articles/{publisher}/{year}/{rid}'
     if rec.get('path') and rec['path'] != path:
@@ -556,6 +586,11 @@ def persist(entry, fetched, decision, records, root=ROOT):
     revisions = rec.get('revisions',[])
     if not any(v['file_hash']==fetched['file_hash'] for v in revisions):
         revisions.append(dict(file_hash=fetched['file_hash'],content_hash=fetched['content_hash'],path=filename,archived_at=now()))
+    if replacement:
+        for edition in revisions:
+            if edition['file_hash'] == fetched['file_hash']:
+                edition.update(source_url=fetched['final_url'], ownership=entry['ownership'])
+                edition.setdefault('published_at', edition_date)
     rec.update(id=rid,publisher=publisher,source='model-reports',kind='model_report',
         report_kind=report_kind,report_authority='official_hub' if authoritative else 'official_reference',format=fmt,title=title,description=None,url=rec.get('url') or entry['url'],
         canonical_url=rec.get('canonical_url') or fetched['final_url'],final_url=fetched['final_url'],
@@ -625,10 +660,15 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
         recent_cutoff = (datetime.now(timezone.utc)-timedelta(hours=20)).isoformat()
         due=refresh or bool(entry.get('last_error')) or entry.get('last_checked_at','') < (recent_cutoff if recent else cutoff)
         old=entry.get('fetched',{})
+        replacement = REPORT_REPLACEMENTS.get(entry['url'])
+        moved = bool(replacement and old.get('final_url') != replacement)
+        due = due or moved
         if old and (entry.get('status') == 'excluded' or entry.get('ownership', {}).get('file_hash') == old.get('file_hash')) and not due and entry.get('scope',{}).get('scope_version')==SCOPE_VERSION and entry.get('scope',{}).get('reviewed') and entry.get('status') in ('archived','excluded'):
             return None,None
         fetch_entry = dict(entry, fetch_url=override['fetch_url']) if override and override.get('fetch_url') else entry
-        fetched=fetch(fetch_entry,root,force=bool(entry.get('last_error')) or (due and bool(old)))
+        if replacement:
+            fetch_entry = dict(fetch_entry, fetch_url=replacement)
+        fetched=fetch(fetch_entry,root,force=moved or bool(entry.get('last_error')) or (due and bool(old)))
         if override and override.get('file_hash'):
             if override['file_hash'] == fetched['file_hash']:
                 return fetched, dict(override, reviewed=True, scope_version=SCOPE_VERSION, method='source_checked_override')
