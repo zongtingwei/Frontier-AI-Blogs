@@ -46,6 +46,8 @@ The team has also gotten more particular about which model they’re using for w
 
 The automated triage system has resulted in faster work (and more of it) getting done. Block’s security team has seen a 50% boost to triage throughput, a 50% increase in intelligence gathering and investigations, and an entirely new autonomous hunting capability. Nettesheim says, “This performs \~1,100 analyst-hours of investigation per quarter, because every alert now gets a full, deep investigation across all elements the alert involves. Our system works every alert like it’s the only alert we’ve got that day.”
 
+## The OpenAI Defense Factory at work
+
 Traditional scanning tools flag a single vulnerability in isolation, but Block’s security team can go much further with Daybreak. The model helps hypothesize about attack patterns and chain together a series of attacks into a full end-to-end compromise path, surfacing vulnerabilities that might have existed for years.
 
 In one case, an alert on a single laptop looked like a minor policy issue on its own. But during peer review, the model followed an indicator that appeared only incidentally in the evidence, joined it against Block’s identity logs, and surfaced a much larger set of issues. “One routine endpoint alert became a campaign takedown. No single tool makes that join. The signal only exists across two products’ logs,” James says.
@@ -56,12 +58,16 @@ Finding the vulnerabilities is only as good as the ability to fix them. Netteshe
 
 While agents are technically capable, they don’t carry an organization’s context or the reasoning behind previous decisions. A human provides that context and strategy, and that’s where his team comes in to provide a human layer of review. As AI’s judgment is proven out in practice, Nettesheim says, “we’ll slowly ladder up the risk level to use it for more sensitive systems.”
 
+## Results at a glance
+
 - Less than one hour to replay a proposed detection change against seven months of telemetry.
 - 18 minutes from submitting a high-level vulnerability to an automated proposed patch in recent red team exercises.
 - Roughly 600 analyst-hours per quarter of false-positive triage handed back.
 - Approximately 1,100 analyst-hours of investigation completed per quarter.
 - 50% boost to triage throughput.
 - 50% increase in intelligence gathering and investigations.
+
+## What’s next
 
 Detection and response work alone has handed back roughly 600 analyst-hours per quarter that used to go toward triaging false positives. With that time back, the team now spends more time on deeper investigations and building more automation responsibly.
 

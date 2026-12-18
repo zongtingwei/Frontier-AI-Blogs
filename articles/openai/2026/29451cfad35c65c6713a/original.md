@@ -12,6 +12,8 @@ GoDaddy relies on Daybreak Blue and Red for different parts of its security work
 
 “OpenAI’s Daybreak Blue model is extremely powerful, and our developers rely on it for code reviews and triage, whereas Daybreak Red plays a critical role for red teaming.”
 
+## Pairing product development with security testing
+
 GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it.
 
 “AI has helped us sustain the pace of product development while ensuring we are not introducing new security risks.”
@@ -19,6 +21,8 @@ GoDaddy engineers are producing code and releasing products at a pace that secur
 GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review.
 
 GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.
+
+## Expanding cyber defense to legacy systems
 
 GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on.
 

@@ -2,14 +2,14 @@
 
 [字节豆包 博客索引](README.md) · [全部博客](all.md) · [English](../../en/bytedance/all.md)
 
-共 70 篇中文摘要。
+共 71 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 20 |
-| [2025](#2025) | 46 |
+| [2025](#2025) | 47 |
 | [2024](#2024) | 4 |
 
 ## 2026
@@ -106,7 +106,7 @@
 ## 2025
 
 <details>
-<summary>查看 46 篇博客</summary>
+<summary>查看 47 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 5 篇</summary>
@@ -160,13 +160,14 @@
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 6 篇</summary>
+<summary><strong>2025-07</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;07&#8209;31 | [Seed Diffusion Preview：离散扩散代码语言模型](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed) |
 | 2025&#8209;07&#8209;24 | [Seed LiveInterpret 2.0：低延迟端到端中英同传](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning) |
 | 2025&#8209;07&#8209;23 | [Seed Prover 获 IMO 2025 认证银牌分数](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025) |
+| 2025&#8209;07&#8209;22 | [GR-3 通用机器人模型及 ByteMini 实验结果](../../../articles/bytedance/2025/3e254c83791a76899fcd/README.md) | [↗](https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) |
 | 2025&#8209;07&#8209;22 | [GR-3：面向泛化与长程操作的通用机器人模型](../../../articles/bytedance/2025/33b0466cbc59e0596fab/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) |
 | 2025&#8209;07&#8209;15 | [POLARIS：面向小模型的模型自适应强化学习方案](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning) |
 | 2025&#8209;07&#8209;14 | [Seed 在 ICML 2025 入选 25 篇论文并介绍六项研究](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted) |

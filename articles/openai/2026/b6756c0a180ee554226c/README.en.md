@@ -4,14 +4,14 @@
 
 Published: 2026-10-16
 
-The article describes portfolio managers at Benefit Street Partners using AI to build a loan valuation comparison tool and a credit agreement analyzer, and using Codex to review code and speed up follow-up on investment committee questions. The valuation tool reads public SEC filings; its first version took about a day to build, with roughly ten to twelve hours of cumulative development after later refinement. The agreement analyzer produces a first-pass analysis in about 20 minutes followed by more than an hour of human review, and the team uses these tools to deepen underwriting review within existing time, with final investment decisions still made by people.
+Credit investment manager Benefit Street Partners portfolio manager Anant Kumar uses Codex for code review and building internal tools. One tool compares valuations of the same loan across institutions based on BDC public SEC filings, with a first version completed in a day (roughly 10–12 hours including refinements); another analyzes credit agreements often exceeding 300 pages, producing preliminary analysis in about 20 minutes followed by over an hour of human review. The team can now respond to investment committee follow-ups within a day, and the firm says the saved time goes toward strengthening underwriting review rather than taking on more deals.
 
 ## Practical use
 
-Offers concrete cases of comparing public disclosures and first-pass screening of long agreements, with a reference for organizing research tools around professional memos, code review, and human review.
+Shows how an investment firm uses Codex to build a BDC valuation tracking dashboard and a credit agreement screening tool, with a workflow that turns law firm memos into review inputs and pairs AI screening with human review.
 
 ## Evidence and limitations
 
-The development times and response speeds are user-reported, and the article does not disclose missed-clause rates, legal analysis accuracy, or investment outcomes. Continuous monitoring across deals and continuous underwriting remain long-term visions.
+Data comes from BSP's own statements and an official OpenAI case study and is not independently verified; agreement analysis is only preliminary, with final investment decisions made by humans; GPT-6 Astra is a product reference as described in the blog post.
 
 [Source](https://openai.com/index/benefit-street-partners)

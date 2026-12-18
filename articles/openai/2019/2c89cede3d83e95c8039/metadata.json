@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T15:50:33.693Z",
+  "sitemap_lastmod": "2026-12-18T01:07:01.476Z",
   "title": "Dota 2 with large scale deep reinforcement learning",
   "published_at": "2019-12-13",
-  "last_attempt_at": "2026-12-13T10:08:31+00:00",
+  "last_attempt_at": "2026-12-18T01:51:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "f48aa978e79c02faa7c44304896521e11bc92b4a20510dffbf98bde24a894bae",
-  "word_count": 165,
+  "word_count": 136,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning",
-  "last_checked_at": "2026-12-13T10:08:34+00:00",
+  "last_checked_at": "2026-12-18T01:51:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -51,5 +51,5 @@
   ],
   "page_published_at": "2019-12-13",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "short_page"
 }

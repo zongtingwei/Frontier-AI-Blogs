@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:28.826Z",
+  "sitemap_lastmod": "2026-12-18T01:26:48.683Z",
   "title": "From assistance to execution: How enterprises put AI to work",
   "published_at": "2026-08-12",
-  "last_attempt_at": "2026-12-15T16:54:48+00:00",
+  "last_attempt_at": "2026-12-18T01:50:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "8370461d4ffafdc31668a51c25619399b5e317c55c35b07756e446e12b3261a0",
-  "word_count": 1397,
+  "word_count": 1290,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
-  "last_checked_at": "2026-12-15T16:54:50+00:00",
+  "last_checked_at": "2026-12-18T01:50:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

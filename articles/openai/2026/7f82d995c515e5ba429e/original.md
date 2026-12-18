@@ -28,6 +28,8 @@ Frontier OpenAI models support key parts of the experience, from understanding t
 
 Fyxer’s approach offers three lessons for founders building highly contextual AI products:
 
+## 1. Break email into smaller jobs
+
 Fyxer built its system around 30–50 specialized models, each responsible for a narrow part of the email workflow. Instead of treating email as a single text-generation task, Fyxer breaks the problem into a system of predictions, like deciding whether a message requires a reply or drafting responses that match a user’s tone and context.
 
 “Breaking the problem into many smaller models works much better than asking one model to write a good email,” Hollingsworth explains.
@@ -40,6 +42,8 @@ Memory is one of the most important parts of the system. Fyxer needs to decide w
 
 OpenAI models power steps across Fyxer’s system. “We use OpenAI models for everything from digesting the email, so we can understand what it is actually about, to pulling in and re-ranking the context we want to include, to the actual email generation,” Shantsila says.
 
+## 2. Train on how great assistants actually work
+
 Before launching its AI product, Fyxer spent years operating a human-powered executive assistant service. Over time, the team accumulated a dataset built from more than 500,000 hours of annotated executive workflows, capturing how real assistants manage professional communication.
 
 Those examples gave Fyxer training data drawn from the job itself. They captured the small judgments behind a good response: when to answer quickly, when to wait, which earlier conversation matters, and how the same request can call for a different response from one person to another.
@@ -49,6 +53,8 @@ Fyxer uses supervised fine-tuning and Low-Rank Adaptation (LoRA) across its broa
 “OpenAI has been pivotal for us in helping us transfer the learning that we have about our customer and successfully incorporate it into how the models work.”
 
 Before any model is deployed, Fyxer evaluates it on validation sets built around its own email tasks, including drafting, classification, and prioritization. The team weighs accuracy alongside response time and cost, since the best choice can vary by job.
+
+## 3. Turn user feedback into a self-training loop
 
 Once deployed, Fyxer’s system continues improving through real user feedback. When someone edits a draft before sending it, the difference between the original and final email shows which output they preferred.
 
@@ -61,6 +67,8 @@ Today, 53% of Fyxer’s AI-generated drafts are accepted as written. That means 
 For Hollingsworth, the stronger signal is retention. Many Fyxer customers are not deeply technical, and for some, Fyxer is the first AI system they use every day.
 
 “Everyone talks about ARR, but I think retention is the real flex. Over 90% of our users are still paying at the 90-day mark with us, and still using us every day.”
+
+## From drafts to a proactive assistant
 
 Looking ahead, Fyxer is building a richer understanding of relationships, preferences, and ongoing work threads. Their assistant continues to evolve beyond drafting replies toward a broader AI assistant that can manage more of a user’s communication and coordination workload.
 

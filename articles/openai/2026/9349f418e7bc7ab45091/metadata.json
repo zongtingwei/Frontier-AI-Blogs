@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:39.515Z",
+  "sitemap_lastmod": "2026-12-17T21:38:52.009Z",
   "title": "An updated Model Spec for more capable and beneficial AI",
   "published_at": "2026-10-29",
-  "last_attempt_at": "2026-12-17T03:21:59+00:00",
+  "last_attempt_at": "2026-12-18T01:50:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/updated-model-spec",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "3fa8c40fd33a04d80cb351b7a3cd7c4f9047788263a05758805697252d7f89bd",
-  "word_count": 1425,
+  "word_count": 1234,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updated-model-spec",
-  "last_checked_at": "2026-12-17T03:21:59+00:00",
+  "last_checked_at": "2026-12-18T01:50:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

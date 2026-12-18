@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:50.389Z",
+  "sitemap_lastmod": "2026-12-17T21:39:08.979Z",
   "title": "Priorities and principles for effective third party assessments",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-12-17T03:22:29+00:00",
+  "last_attempt_at": "2026-12-18T01:50:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/priorities-principles-third-party-assessments",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "89d1065d01d6ff52a1a9073881cc9a598c4cabc28d7c01fc629befde747bd541",
-  "word_count": 2084,
+  "word_count": 2032,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/priorities-principles-third-party-assessments",
-  "last_checked_at": "2026-12-17T03:22:30+00:00",
+  "last_checked_at": "2026-12-18T01:50:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

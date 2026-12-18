@@ -1,0 +1,64 @@
+{
+  "id": "87588e29dd0215bb9508",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:15+00:00",
+  "url": "https://openai.com/index/global-post-election-report",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-12-18T00:54:16.856Z",
+  "title": "Global post-election report",
+  "published_at": "2026-12-17",
+  "aliases": [],
+  "feed_published_at": "2026-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/global-post-election-report",
+  "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+    "https://github.com/openai",
+    "https://www.isdglobal.org/wp-content/uploads/2026/09/Chatbots-and-the-Ballot-Box-US-elections.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.isdglobal.org/wp-content/uploads/2026/09/Chatbots-and-the-Ballot-Box-US-elections.pdf",
+      "label": "study ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+      "label": "define ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-17",
+  "content_hash": "8aea7493818e6cc1b1f651b30799d29c69f2b0ed050f026b1720c0bfde23e3ac",
+  "word_count": 3040,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/global-post-election-report",
+  "last_checked_at": "2026-12-18T01:49:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:33+00:00",
+  "content_updated_at": "2026-12-18T01:49:33+00:00",
+  "path": "articles/openai/2026/87588e29dd0215bb9508",
+  "classification_input_hash": "44ea46a07dfe90f4490bd50d87591216befa63792c05798df8f9bc41c2073fb6"
+}

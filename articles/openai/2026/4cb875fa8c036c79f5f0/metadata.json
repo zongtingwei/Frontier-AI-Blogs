@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-10T09:29:31.995Z",
+  "sitemap_lastmod": "2026-12-17T22:52:29.410Z",
   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
   "published_at": "2026-12-03",
   "aliases": [],
   "feed_published_at": "2026-12-03",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-10T11:21:55+00:00",
+  "last_attempt_at": "2026-12-18T01:49:53+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/intuit",
   "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-03",
-  "content_hash": "a569f91b1bfff2424be1ba7de65eb469cdb968ed033de562793a41e9b07654b5",
-  "word_count": 974,
+  "content_hash": "d68fefb72f57882642b2590a5a2736a3f059a6aa2dbec1adbf2f9981deef5ef5",
+  "word_count": 960,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/intuit",
-  "last_checked_at": "2026-12-10T11:21:56+00:00",
+  "last_checked_at": "2026-12-18T01:49:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,12 +45,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "refining agent instructions, context engineering, and orchestration to guide how the models investigate potential vulnerabilities.",
+    "llm": "Higher-severity findings then undergo adversarial review, with separate agents challenging the evidence.",
     "productivity": "NightFalcon reduces that effort by explaining findings in terms of application workflows and business rules, and having agents debate the evidence before engineering review."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-04T02:16:54+00:00",
-  "content_updated_at": "2026-12-04T02:16:54+00:00",
+  "content_updated_at": "2026-12-18T01:49:56+00:00",
   "path": "articles/openai/2026/4cb875fa8c036c79f5f0",
-  "classification_input_hash": "fadd132fab5ae94cdbd6cc7e42fa23225f96732c3833a782e148082dd24d786e"
+  "classification_input_hash": "b0bb2c3f7e7106213f872ddb2cd18d7ff2754e75609dbe4a5638a7cd38d6ff87"
 }

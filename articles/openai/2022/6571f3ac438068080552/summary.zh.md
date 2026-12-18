@@ -1,22 +1,28 @@
 ---
 article_id: 6571f3ac438068080552
-source_content_hash: f247727080e7099675da02d15965cb45b4496bc4ada4d6578619081cb2c04fd3
-generated_at: '2026-11-13T07:47:41+00:00'
+source_content_hash: 04b41eaaea5aa71dc5105ece029652a9dc9f94f9507e8d8d042ef2a1bdd293f4
+generated_at: '2026-12-18T01:56:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d24642e800dc8
-source_anchor: We are eager to support and conduct research that has the potential
-  to impact decision-making
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 04b41eaaea5aa71dc510
+source_anchor: We are currently seeking submissions from PhD-level researchers, including
+  current doctoral students
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:57+00:00'
+  source_content_hash: 04b41eaaea5aa71dc5105ece029652a9dc9f94f9507e8d8d042ef2a1bdd293f4
+  reading_scope: full_text
 ---
 
-# OpenAI 的经济影响研究
+# OpenAI 大语言模型经济影响研究合作征集
 
-文章发布大型语言模型经济影响研究议程，并征集研究者与企业参与合作，希望通过外部研究和现实使用场景建立测量证据。研究旨在支持 AI 部署政策、系统设计和公共政策干预，关注不同劳动者受到的影响及经济收益分配；当时面向博士层次研究者及在读博士征集意向，合作形式包括研究交流、红队活动和 API 额度支持。
+OpenAI 发布大语言模型经济影响研究议程，并征集研究者与企业的合作意向。面向博士级研究者（含在读博士生），合作形式包括加入研究队列、参与红队演练、获得 API 额度资助等；企业用户可提交支持意愿，帮助研究者接触受影响的从业者和消费者。研究旨在影响 AI 部署政策、系统设计决策和基于实证的公共政策干预。
 
-**阅读价值：**为设计语言模型劳动市场研究、明确决策相关问题，以及组织研究者与采用 AI 的企业合作提供参考。
+**阅读价值：**想研究 Codex、GPT-3、ChatGPT、DALL-E 2 等模型经济影响的研究者可据此了解申请条件、评估标准（背景经验、合作动机、研究兴趣的相关性）和合作形式；企业可了解如何通过表单参与或赞助相关研究。
 
-**证据与限制：**这是研究议程与合作征集，不是已完成的经济影响评估；文中未给出模型对就业、收入或不平等的净效应及因果估计。
+**证据与限制：**这是征集意向的介绍页，未给出具体资助金额、时间表或研究结论；合作方式和后续安排需通过表单或 econ@openai.com 联系确认，文中引用的不平等与就业影响文献仅作背景参考。
 
 [原文](https://openai.com/index/economic-impacts)

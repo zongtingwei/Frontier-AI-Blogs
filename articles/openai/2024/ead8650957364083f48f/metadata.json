@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:33.639Z",
+  "sitemap_lastmod": "2026-12-17T21:39:20.068Z",
   "title": "Operation “STORM-2035”: Iran-origin influence activity",
   "published_at": "2024-10-01",
-  "last_attempt_at": "2026-12-17T03:28:37+00:00",
+  "last_attempt_at": "2026-12-18T01:51:05+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "3695bb0c92df7a0797f4b628ea6a61e3e0b4b06e72cddcac4d7156fbb7f41977",
-  "word_count": 927,
+  "word_count": 807,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
-  "last_checked_at": "2026-12-17T03:28:38+00:00",
+  "last_checked_at": "2026-12-18T01:51:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

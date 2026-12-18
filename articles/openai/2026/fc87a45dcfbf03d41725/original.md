@@ -20,6 +20,8 @@ Property assets analyzed with Codex
 
 Employee adoption within 2-3 months
 
+## The buildings haven’t changed. Everything around them has.
+
 A hundred years ago, managing a residential building meant finding tenants, collecting rent and keeping properties in good condition. Today, these fundamentals remain remarkably similar. What is changing is *how* that work gets done.
 
 For European residential real estate operator [<u>**Heimstaden**</u>(opens in a new window)](https://heimstaden.com/), this presents an opportunity: what if AI could fundamentally change how thousands of homes are managed?
@@ -30,6 +32,8 @@ The ambition is to move towards increasingly self-operating buildings, where AI 
 
 **“We see AI as one of the biggest opportunities to accelerate that transformation.”**
 
+
+## Reimagining the business of letting homes
 
 Consider what happens when a property becomes vacant.
 
@@ -55,6 +59,8 @@ Letting puts all three pillars into practice: tools and training enable colleagu
 **“We started by breaking down our most important business processes and asking where AI could create value. Letting is a good example: it’s not about automating one task, but improving how the whole process works.”**
 
 
+## When domain experts become builders
+
 Some of the most significant changes are happening far from traditional software engineering teams.
 
 Heimstaden needed to assess environmental risks across its portfolio. The information existed, but was scattered across public sources, formats and datasets. Turning it into a usable assessment would have required substantial manual work and technical resources.
@@ -72,6 +78,8 @@ What began as a complex analytical project is becoming a repeatable capability, 
 **“Codex helped us build a solution that would previously have required substantial technical support. We now own the methodology and can continue developing it ourselves.”**
 
 
+## Responsible AI adoption
+
 Heimstaden’s AI adoption focuses on tasks employees need help with. After ChatGPT Enterprise launched in September 2025, half of employees were using it within two to three months. A central AI transformation office maintains a library of use cases so colleagues can learn from examples across the business.
 
 Employees use approved tools within rules for data security. They remain responsible for reviewing AI-generated content before sending it and for approving decisions.
@@ -80,6 +88,8 @@ Adoption extends to real estate caretakers, including some who were initially sc
 
 **“People across the business are finding practical ways to use AI in their daily work. Our job is to scale what works while keeping data secure, responsibilities clear and people in control.”**
 
+
+## The next frontier: From answering questions to taking action
 
 Heimstaden is already preparing for the next stage: AI that can work across systems and coordinate multi-step processes.
 
@@ -91,13 +101,19 @@ Heimstaden is co-developing Amplio Estate, a modern property management system d
 
 This is how Heimstaden begins turning the idea of self-operating buildings into a practical technology roadmap.
 
+## Results at a glance
+
 - **More than 99% lower image production costs** in the Netherlands.
 - **20,112 property assets assessed with Codex**, reducing the estimated delivery requirement from five people over one year to two people over two months.
 - **50% employee adoption within 2–3 months** of rollout.
 
+## Leadership lessons:
+
 - **Focus on people:** Adoption and imagination are the bottlenecks (not tech)
 - **Find your champions:** The biggest returns come from colleagues driving change locally
 - **Get the process right:** AI will not fix a broken process, but it can dramatically scale a good one.
+
+## What’s next
 
 Heimstaden’s vision is not of buildings without people, but of properties supported by increasingly intelligent systems which will improve decision making for employees and increase ability to resolve matters for customers.
 

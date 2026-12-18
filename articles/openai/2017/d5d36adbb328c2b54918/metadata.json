@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T02:59:35.490Z",
+  "sitemap_lastmod": "2026-12-18T01:09:53.467Z",
   "title": "Evolution strategies as a scalable alternative to reinforcement learning",
   "published_at": "2017-03-24",
-  "last_attempt_at": "2026-12-13T10:09:11+00:00",
+  "last_attempt_at": "2026-12-18T01:52:02+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/evolution-strategies",
@@ -34,21 +34,20 @@
     "https://github.com/openai/evolution-strategies-starter"
   ],
   "language": "en-US",
-  "content_hash": "15b8758c80558a44ba352e0f10b1258edbad22d7a6c2dff6370a08c0809a784e",
-  "word_count": 3221,
+  "content_hash": "fe6d143b02e51765d3c5c6c52b2925b853a2507c38abec8c715300e7614042ce",
+  "word_count": 2951,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evolution-strategies",
-  "last_checked_at": "2026-12-13T10:09:13+00:00",
+  "last_checked_at": "2026-12-18T01:52:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:13+00:00",
-  "content_updated_at": "2026-11-13T05:12:13+00:00",
+  "content_updated_at": "2026-12-18T01:52:07+00:00",
   "path": "articles/openai/2017/d5d36adbb328c2b54918",
   "feed_published_at": "2017-03-24",
-  "classification_input_hash": "ae98b3ecb49d39cab3137c324d1b36b0f71eb9b8baa5eee04f18f1357aca8169",
   "aliases": [],
   "resource_links": [
     {
@@ -114,5 +113,6 @@
   ],
   "page_published_at": "2017-03-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cedf1b98108396e4957351ec4f1ea12ac55123eea86ce3f847e139959019e6c8"
 }

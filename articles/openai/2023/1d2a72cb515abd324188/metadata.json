@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T06:01:26.548Z",
+  "sitemap_lastmod": "2026-12-18T01:45:22.594Z",
   "title": "Ironclad",
   "published_at": "2023-10-11",
-  "last_attempt_at": "2026-12-13T10:08:03+00:00",
+  "last_attempt_at": "2026-12-18T01:51:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ironclad",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2345f8a9b110fca858b70af56c5dac543e43e9e602796437c283c79f381fd7ea",
-  "word_count": 527,
+  "content_hash": "1a18044eca1ba7973332ad35d46ec0bde3a4176a4e32548359b8b2abe9eaf848",
+  "word_count": 507,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "What really piqued our interest was GPT-4’s ability to carefully follow instructions. We could use it to make minimal modifications to text, rather than completely rewriting it",
-    "productivity": "AI Assist™ empowers users to automate legal review by identifying and redlining irregularities in contracts"
+    "llm": "What really piqued our interest was GPT-4’s ability to carefully follow instructions. We could use it to make minimal modifications to text",
+    "productivity": "An initial pass at contract redlining usually takes about 40 minutes. With AI Assist™, we’re seeing users complete them in two minutes."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ironclad",
-  "last_checked_at": "2026-12-13T10:08:05+00:00",
+  "last_checked_at": "2026-12-18T01:51:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:53+00:00",
-  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-12-18T01:51:24+00:00",
   "path": "articles/openai/2023/1d2a72cb515abd324188",
   "feed_published_at": "2023-10-11",
-  "classification_input_hash": "9adf6802dfbf37a313be8e71fa1ae6a69bd8a53e2cbcca183223a4bfd2544df1",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "83c2e7b796f16d822047dbd98129d296d266e5990b1c9f311d59c94ecb1ef103"
 }

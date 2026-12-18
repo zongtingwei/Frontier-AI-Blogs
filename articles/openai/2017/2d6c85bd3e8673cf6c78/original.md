@@ -8,9 +8,13 @@ Our latest robotics techniques allow robot controllers, trained entirely in simu
 
 The simulator need not match the real-world in appearance or dynamics; instead, we randomize relevant aspects of the environment, from friction to action delays to sensor noise. Our new results provide more evidence that general-purpose robots can be built by training entirely in simulation, followed by a small amount of self-calibration in the real world.
 
+## Dynamics randomization
+
 We developed [dynamics randomization(opens in a new window)](https://arxiv.org/abs/1710.06537) to train a robot to adapt to unknown real-world dynamics. During training, we randomize a large set of ninety-five properties that determine the dynamics of the environment, such as altering the mass of each link in the robot’s body; the friction and damping of the object it is being trained on; the height of the table the object is on; the latency between actions; the noise in its observations; and so on.
 
 We used this approach to train an [LSTM(opens in a new window)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)-based policy to push a hockey puck around a table. Our feed-forward networks [fail](https://openai.com/index/generalizing-from-simulation/#pusher_fail) at this task, whereas LSTMs can use their past observations to analyze the dynamics of the world and adjust their behavior accordingly.
+
+## From vision to action
 
 We also trained a robot end-to-end in simulation using reinforcement learning (RL), and deployed the resulting policy on a physical robot. The resulting system maps vision directly to action without special sensors, and can adapt to visual feedback.
 
@@ -19,6 +23,8 @@ The abundance of RL results with simulated robots can make it seem like RL easil
 We spent a number of months unsuccessfully trying to get conventional RL algorithms working on pick-and-place tasks before ultimately developing a new reinforcement learning algorithm, [Hindsight Experience Replay(opens in a new window)](https://arxiv.org/pdf/1707.01495.pdf) (HER), which allows agents to learn from a binary reward by pretending that a failure was what they wanted to do all along and learning from it accordingly. (By analogy, imagine looking for a gas station but ending up at a pizza shop. You still don’t know where to get gas, but you’ve now learned where to get pizza.) We also used [domain randomization](https://openai.com/index/spam-detection-in-the-physical-world/) on the visual shapes to learn a vision system robust enough for the physical world.
 
 Our HER implementation uses the actor-critic technique with asymmetric information. (The *actor* is the policy, and the *critic* is a network which receives action/state pairs and estimates their Q-value, or sum of future rewards, providing training signal to the actor.) While the critic has access to the full state of the simulator, the actor only has access to RGB and depth data. Thus the critic can provide fully accurate feedback, while the actor uses only data present in the real world.
+
+## Costs
 
 Both techniques increase the computational requirements: dynamics randomization slows training down by a factor of 3x, while learning from images rather than states is about 5–10x slower.
 

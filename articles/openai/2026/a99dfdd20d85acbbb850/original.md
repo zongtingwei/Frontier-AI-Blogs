@@ -14,11 +14,15 @@ Shield built [<u>Forge</u>(opens in a new window)](https://shieldtp.com/forge), 
 
 “The only time you should have to bring in a human technician is if you need their judgment, not because you’re blocked on access.”
 
+## Access as a bottleneck
+
 “If a customer is locked out of their computer or there’s a phishing attack, speed is paramount,” says Jain. “Whether you’re going to solve their issue or you’re going to escalate to a human, you want to do either as fast as possible.”
 
 Before using GPT‑6 Astra, Forge’s agents could get stuck at systems they could not access. Customers then had to wait for a technician to complete that step.
 
 Shield tried computer use, where an AI model reads the screen, clicks, and types, with earlier models. Jain says they were not reliable or fast enough. “Usually, a system that doesn’t have an API is an old-school system that also doesn’t look very nice and is very hard to use, even by a human,” Jain says.
+
+## Agents that work like a technician
 
 Technicians spend much of their day in portals that manage tickets, devices and software licenses. Many of those systems lack APIs, so an agent needs to navigate the screen much as a person would.
 
@@ -30,9 +34,13 @@ Shield says these browser workflows are live, with thousands of runs each month 
 
 “What shocked me the most was how natural GPT-6 Astra was with computer use. We’d seen models perform computer use before, but you could clearly see them stutter as they try to figure out how to navigate the UI. With GPT-6 Astra, it feels like you’re just watching a human click around.”
 
+## More work technicians can hand off
+
 Jain says GPT‑6 Astra was 35-40% faster on average than the legacy models Shield had used for computer-use tasks. He also says customer satisfaction is higher on tickets where AI is used, with speed of resolution being a critical factor.
 
 Shield reports faster execution, fewer failures and fewer timeouts. Its teams also spend less time writing detailed instructions to an agent or helping it through a task.
+
+## What’s next
 
 Shield is testing remote-desktop workflows that would let agents perform more complex actions directly on a computer’s desktop.
 

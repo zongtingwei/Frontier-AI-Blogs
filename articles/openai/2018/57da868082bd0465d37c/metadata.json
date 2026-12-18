@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-06-03T04:01:52.806Z",
+  "sitemap_lastmod": "2026-12-18T01:25:36.807Z",
   "title": "Improving GANs using optimal transport",
   "published_at": "2018-03-15",
-  "last_attempt_at": "2026-12-13T10:08:50+00:00",
+  "last_attempt_at": "2026-12-18T01:51:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improving-gans-using-optimal-transport",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "30dd56658a05ac58badafb87e683d5309c981a1ebfc58d3372884ea7fea1d7f2",
-  "word_count": 139,
+  "word_count": 116,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-gans-using-optimal-transport",
-  "last_checked_at": "2026-12-13T10:08:53+00:00",
+  "last_checked_at": "2026-12-18T01:52:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -1,22 +1,28 @@
 ---
 article_id: b34c98233be7b51ec97b
-source_content_hash: 30d574506451e2163f27491f5a7b9b860d101b2b477e33d56fcad20b921191d2
-generated_at: '2026-11-13T07:45:38+00:00'
+source_content_hash: c0afbf483bf0dada76a7bd7f9656d1aa1fa863e796dd7079c279d004803017b1
+generated_at: '2026-12-18T01:56:49+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: faec2119e898da
-source_anchor: Their behaviors are learned from a broad range of data, not programmed
-  explicitly.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c0afbf483bf0dada76a7
+source_anchor: allowing more user customization, and getting more public input into
+  our decision-making
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:48+00:00'
+  source_content_hash: c0afbf483bf0dada76a7bd7f9656d1aa1fa863e796dd7079c279d004803017b1
+  reading_scope: full_text
 ---
 
-# AI 系统应如何表现，又该由谁决定？
+# OpenAI 说明 ChatGPT 行为的塑造方式与改进计划
 
-文章解释 ChatGPT 的行为如何由互联网文本预训练及人工评审反馈微调共同塑造，并承认偏见、错误拒答和编造信息等问题。OpenAI 当时提出三项改进方向：完善默认行为、允许用户在广泛边界内定制，以及让公众参与默认设置和硬性限制的制定。文章还介绍评审指导与持续反馈机制，并将第三方审计和更多公众意见列为探索方向。
+OpenAI 介绍 ChatGPT 行为由两步形成：先在大量互联网文本上预训练学习预测下一个词，再由人工审查者按指南对示例输出进行评分来微调。针对用户反馈的政治偏见等问题，官方公开了涉及政治和争议话题的部分指南，并计划改进默认行为、允许用户在一定界限内自定义行为、就默认设置和硬性界限征集公众意见。
 
-**阅读价值：**有助于理解模型行为并非逐条编程的结果，也为讨论评审标准、用户定制和公众参与之间的权责提供参考。
+**阅读价值：**了解 ChatGPT 当时的行为形成机制、审查者反馈流程，以及 OpenAI 在偏见处理、用户自定义和公众参与方面的官方计划。
 
-**证据与限制：**文章主要说明机制与计划，未量化偏见改善或公众参与效果；定制功能和审计安排不能视为已在当时完整落地。
+**证据与限制：**属于官方当时的政策与计划说明，部分内容为未来意图而非已实现功能；偏见等问题的具体改进效果未在文中给出数据。
 
 [原文](https://openai.com/index/how-should-ai-systems-behave)

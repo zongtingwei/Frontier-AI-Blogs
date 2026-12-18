@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-06-03T18:57:35.305Z",
+  "sitemap_lastmod": "2026-12-18T01:01:48.035Z",
   "title": "DALL·E: Introducing outpainting",
   "published_at": "2022-08-31",
-  "last_attempt_at": "2026-12-13T10:08:18+00:00",
+  "last_attempt_at": "2026-12-18T01:51:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e-introducing-outpainting",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "bc9497897f2a84277740ccd42ee4cee6c5b05a88b5dd2cc2e5a1718669bed605",
-  "word_count": 519,
+  "word_count": 331,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-introducing-outpainting",
-  "last_checked_at": "2026-12-13T10:08:19+00:00",
+  "last_checked_at": "2026-12-18T01:51:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

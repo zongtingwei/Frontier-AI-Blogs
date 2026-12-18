@@ -1,27 +1,28 @@
 ---
 article_id: 4e15380ee7ce05b52ce0
-source_content_hash: c816f8447639de434926a978f7609b57f52a3b120d6e21381b16b868434c18af
-generated_at: '2026-12-16T03:45:15+00:00'
+source_content_hash: 02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed
+generated_at: '2026-12-18T01:54:59+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: c816f8447639de434926
-source_anchor: Yet even the superadvisor’s counsel isn’t actually free.
+batch_id: 02bc7080fcdd40c5f4ef
+source_anchor: We cannot be puppets. Superintelligence can’t eliminate the expense
+  of advice; it can only reduce it
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:45:14+00:00'
-  source_content_hash: c816f8447639de434926a978f7609b57f52a3b120d6e21381b16b868434c18af
+  checked_at: '2026-12-18T01:54:59+00:00'
+  source_content_hash: 02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed
   reading_scope: full_text
 ---
 
-# The judgement bubble：论判断力气泡——超级智能无法替我们做的事
+# 判断气泡：超级智能顾问无法取代人类自主判断的经济学分析
 
-两位作者提出"判断力气泡"（judgement bubble）概念：即便存在能力极强的"超级顾问"（superadvisor），把建议传递给人的沟通成本和时间带宽消耗，使过于细粒度的实时指导不经济，因此每个决策者周围总有一圈保留自主判断的空间。文章区分两类任务：备忘录、代码、税务申报等可异步交付成果的工作中气泡会缩小；法庭辩护、现场谈话等需本人实时决策的活动则更受保护，且超级顾问可通过科普医疗、法律等知识扩大气泡，让人在非专业领域自行决策。作者由此论证人类智慧培养仍是实际需要，未来领导角色不会沦为有名无实的传声筒。
+这是作者关于“下一个经济”系列的第三篇评论文章（作者声明仅代表个人观点，不代表 OpenAI）。文章提出“判断气泡”概念：即使存在能力极强的“超级顾问”AI，把建议传达到人脑存在沟通成本与心智带宽消耗，因此在每个人周围存在一个区域，精细指令的传达成本超过其带来的边际改进，人类自身判断反而更有效率。作者区分了三类任务：可异步交付成果的任务（如备忘录、代码、报税）气泡可能缩小；需要实时决策的任务（如庭审、医疗现场）气泡更受保护；而在医疗、法律等非专业领域，好顾问可让缺乏专业知识的人自己做出知情决策，气泡反而扩大。
 
-**阅读价值：**提供分析AI时代人类自主判断边界的经济学框架，可用于讨论哪些工作环节适合委托AI、哪些应保留人的决策权，以及对教育与技能培养方向的思考；观点为作者独立立场，适合作为思辨性参考资料。
+**阅读价值：**帮助读者理解为什么即使 AI 判断力更强，仍需培养自身专业能力：实时沟通、人际关系等难以代劳的技能将保持价值；同时理解AI作为顾问在教育、医疗决策等方面的赋能作用，以及为何广泛的基础教育仍然重要。
 
-**证据与限制：**这是观点性文章，属系列文章第三篇，作者声明不代表OpenAI官方立场；论证基于思想实验和经济直觉，无实证数据支持，对超级智能能力的假设是推测性的。
+**证据与限制：**这是一篇观点性评论文章，属于作者的思辨与经济分析推测，基于假设“AI 成为超级决策者”的情形，未提供实验数据或实证验证；对未来的预测属于作者个人判断，不构成对现有AI系统实际能力的评估。
 
 [原文](https://openai.com/index/the-judgement-bubble)

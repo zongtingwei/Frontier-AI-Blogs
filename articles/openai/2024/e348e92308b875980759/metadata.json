@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-10-22T08:32:58.695Z",
+  "sitemap_lastmod": "2026-12-18T01:22:19.423Z",
   "title": "GPT‑4 API general availability and deprecation of older models in the Completions API",
   "published_at": "2024-04-24",
-  "last_attempt_at": "2026-12-13T10:07:52+00:00",
+  "last_attempt_at": "2026-12-18T01:51:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-4-api-general-availability",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3a9ce5e00bb44f763ef7e72fa384c7b508e977bab215451bc3d6880e015a3f5c",
-  "word_count": 1347,
+  "content_hash": "6fbdefce97ec371400d5e31bf45e81381f6a7f2dbf54fe108047b5de71738c6c",
+  "word_count": 1305,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Starting today, all paying API customers have access to GPT‑4."
+    "llm": "It also helps lower the risk of prompt injection attacks, since user-provided content can be structurally separated from instructions."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4-api-general-availability",
-  "last_checked_at": "2026-12-13T10:07:55+00:00",
+  "last_checked_at": "2026-12-18T01:51:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
-  "content_updated_at": "2026-11-13T05:12:47+00:00",
+  "content_updated_at": "2026-12-18T01:51:16+00:00",
   "path": "articles/openai/2024/e348e92308b875980759",
   "feed_published_at": "2024-04-24",
-  "classification_input_hash": "b1e490477c8bd6851209e5e831e34a5b1cfebd753e0ac06dadf61a0d19fd0c0b",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +49,6 @@
   ],
   "page_published_at": "2024-04-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e92e50971049a400c661a6bc456688aa92968b8b53fc488753cae4cc5c5c210f"
 }

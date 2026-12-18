@@ -28,11 +28,15 @@ Yoshida, CIO of Leave a Nest, had confirmed that the Slack mobile app could open
 
 The message from Yoshida’s dot also suggested a way to correct the information aloud if it was too late to change the deck.
 
+## Testing new ways to work, starting in-house
+
 Founded in Japan in 2002 by science and engineering graduate students, Leave a Nest describes its work as “knowledge manufacturing.” Its TECH PLANTER program, for example, connects researchers with business leaders and local machine shops that can help build prototypes. The program has expanded from Japan into Southeast Asia. In 2026, 341 teams took part.
 
 “Our productivity depends on how much time people can spend creating new knowledge,” says Yoshida, one of the company’s founders. He also serves as president of Leave a Nest Knowledge, a subsidiary that helps customers put IT and AI practices tested within the group to work in their own organizations.
 
 Yoshida started using Codex in May 2025. He had it review the code for an internal tool, then checked potential bugs with the development team. Today, his team uses Codex in meetings with customers to build what they’ve just agreed on while everyone is still in the room.
+
+## What an experienced Codex user turned to dots for
 
 “Getting started is the hardest part,” says Yoshida. Even as he handed more work to Codex, he still had to decide what needed doing and give the first instruction. Between conversations with colleagues in Slack and emails from people outside the company, it was getting harder to keep track of everything.
 
@@ -40,11 +44,15 @@ Yoshida started using Codex in May 2025. He had it review the code for an intern
 
 Yoshida likes getting a single update that draws on several tools. “And I get just the right amount of information,” he says.
 
+## From request to approval in one Slack thread
+
 Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Anyone who reaches their individual usage limit can reply to request a change.
 
 Yoshida reviews each request and directs his dot to change the employee’s individual usage limit. The request, review, and change can all happen in the same Slack thread.
 
 Employees describe IT issues in their own words. Yoshida’s dot uses the Slack thread to clarify what’s wrong. Yoshida reviews any proposed change to a setting before asking his dot to make it.
+
+## Acting while there’s still time
 
 Use of dots spread from Leave a Nest Knowledge to ChatGPT Enterprise users elsewhere in the group. By November 10, 2026, there were 44 active dots across the group. Here’s what changed in Yoshida’s work.
 
@@ -57,6 +65,8 @@ Yoshida remembers waking up one morning to a short note from his dot about a Sla
 “I wasn’t a member of that channel, and I’d never met the person who posted,” Yoshida says. As CIO, he’d been busy addressing security vulnerabilities. He thinks that work prompted his dot to search Slack on its own and bring the post to his attention.
 
 The concern about a leak stemmed from a misunderstanding. “Without my dot, I couldn’t have put their mind at ease that same morning,” Yoshida says.
+
+## Morning walks with his dot and Codex
 
 Early in the morning, Yoshida talks to his dot while he walks. He’s also given his dot access to both of his work Macs, alongside the cloud services he connected. Together, they review what he’s been working on and set priorities for the day. If there’s something Codex can build, he gives the instruction while he’s still out walking.
 

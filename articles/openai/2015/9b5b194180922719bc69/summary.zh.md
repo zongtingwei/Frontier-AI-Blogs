@@ -1,22 +1,28 @@
 ---
 article_id: 9b5b194180922719bc69
-source_content_hash: b24b057f6205ea35c5b571278b799442a82103fd1801bfec15398c7f53f92904
-generated_at: '2026-11-13T08:36:49+00:00'
+source_content_hash: 5de085ca6c9d10daccdb76b7999c21dcd20849332540c95d41995686220309d2
+generated_at: '2026-12-18T01:57:36+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 002ae0adcacf6e
-source_anchor: Our goal is to advance digital intelligence in the way that is most
-  likely to benefit humanity
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5de085ca6c9d10daccdb
+source_anchor: OpenAI is a non-profit artificial intelligence research company. Our
+  goal is to advance digital intelligence
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:36+00:00'
+  source_content_hash: 5de085ca6c9d10daccdb76b7999c21dcd20849332540c95d41995686220309d2
+  reading_scope: full_text
 ---
 
-# OpenAI 创立介绍
+# OpenAI 介绍：非营利人工智能研究公司成立公告
 
-文章宣布 OpenAI 以非营利人工智能研究机构起步，目标是在不受财务回报要求约束的情况下，让数字智能尽可能造福全人类。文章强调公开研究、跨机构合作和广泛分享技术，并介绍创始团队、顾问及资助者。资助者当时承诺合计10亿美元，但机构预计随后几年只支出其中很小一部分；文章也承认人类水平 AI 的实现时间、收益和风险存在不确定性。
+博客介绍 OpenAI 为一家非营利人工智能研究公司，目标是推进数字智能以最有利于全人类的方式发展，不受财务回报需求约束。文中回顾深度学习近年来在图像识别、机器翻译和语音识别等领域取得顶尖成果，并称 AI 能力目前仍较狭窄但可能最终在几乎所有智力任务上达到人类水平。当时官方宣布研究总监为 Ilya Sutskever，CTO 为 Greg Brockman，Sam Altman 与 Elon Musk 担任联席主席，Sam、Greg、Elon、Reid Hoffman、Jessica Livingston、Peter Thiel、AWS、Infosys 与 YC Research 合计承诺捐赠 10 亿美元，但预计未来几年仅花费其中一小部分。
 
-**阅读价值：**可作为理解 OpenAI 创立时使命、组织定位、开放研究主张与资金承诺的一手历史材料。
+**阅读价值：**了解 OpenAI 成立时的定位、组织结构、创始团队与捐赠承诺的官方原始表述，可用于查阅公司早期愿景与承诺的历史记录。
 
-**证据与限制：**非营利定位及人员职务均为创立时表述；资金承诺不等于已到账或已支出，使命与开放计划也不等于后续执行结果。
+**证据与限制：**这是成立公告，无实验或产品结果；捐赠为承诺金额而非已到账资金，团队与承诺情况仅反映发布当时状态。对未来的预测均属公司愿景表述，不构成事实结论。
 
 [原文](https://openai.com/index/introducing-openai)

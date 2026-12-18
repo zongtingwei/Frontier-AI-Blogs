@@ -4,14 +4,14 @@
 
 Published: 2025-07-01
 
-The article describes Genspark's shift from AI search to Super Agent, which uses nine specialized language models and over eighty tools to complete tasks such as phone calls, presentations, and videos. GPT-4.1 handles research and structured output, image models create assets, and the Realtime API works with a background monitoring model to manage calls; a case reports a twenty-person team reaching $36 million in annual recurring revenue within forty-five days of launch.
+In April 2025, Genspark pivoted from AI search to launch Super Agent, a no-code autonomous agent that can make phone calls, create slideshows, and generate videos. The system orchestrates nine large language models and over 80 integrated tools: GPT-4.1 handles research and structured output (1M token context window, strict JSON output, automatic prompt caching), and GPT-image-1 handles image generation. Its Call For Me feature makes real-time calls via the OpenAI Realtime API with speech-to-speech capabilities, while a shadow model monitors and guides the conversation through a message queue. Officially reported figures include $36M ARR within 45 days, eight major agent features shipped in 70 days, a 20-person team, and no paid advertising.
 
 ## Practical use
 
-Offers an implementation reference in model routing, structured output, and two-layer real-time speech collaboration for multimodal agent products, and illustrates a product shift from information retrieval to task execution.
+A useful technical-architecture case study for building no-code agent products on OpenAI's multimodal APIs, covering multi-model orchestration, a two-layer call system design on the Realtime API, and using prompt caching to cut latency and cost in multi-step workflows.
 
 ## Evidence and limitations
 
-Growth and revenue figures are self-reported case data, and ARR does not equal revenue actually earned in forty-five days. The article provides no call success rates, task reliability measures, or independent business audits, and later browser and document features were expansion plans at the time.
+The growth figures (ARR, shipping speed) are company-reported or relayed from an OpenAI blog, without independent audit. Feature descriptions reflect the state at blog publication and may not reflect current availability; the case is a single example and does not guarantee replicability for similar products.
 
 [Source](https://openai.com/index/genspark)

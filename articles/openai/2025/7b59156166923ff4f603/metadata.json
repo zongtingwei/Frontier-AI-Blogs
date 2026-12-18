@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T05:29:46.205Z",
+  "sitemap_lastmod": "2026-12-18T01:23:55.196Z",
   "title": "Hebbia’s deep research automates 90% of finance and legal work, powered by OpenAI",
   "published_at": "2025-03-25",
-  "last_attempt_at": "2026-12-13T10:06:55+00:00",
+  "last_attempt_at": "2026-12-18T01:51:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hebbia",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d68dda602adc0aa1976f73704a691727729ff2fdadaabb458bac17e3e7ddfd1a",
-  "word_count": 801,
+  "content_hash": "b7b4e034e0fa03f5cdce57835513d3ee4ebf7050f7b6d77987f5e001c6cc8f0f",
+  "word_count": 807,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Matrix orchestrates multiple AI agents in parallel, leveraging OpenAI’s o3‑mini, o1, and GPT‑4o all at once",
+    "llm": "The engine overcomes the limitations of RAG and effectively gives OpenAI’s models an “infinite” context window, creating the most accurate deep research agent for high value offline data.",
     "productivity": "Investment bankers save **30–40 hours per deal** creating marketing materials, prepping for client meetings, and responding to counterparties."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hebbia",
-  "last_checked_at": "2026-12-13T10:06:58+00:00",
+  "last_checked_at": "2026-12-18T01:51:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:44+00:00",
-  "content_updated_at": "2026-11-13T05:08:44+00:00",
+  "content_updated_at": "2026-12-18T01:51:04+00:00",
   "path": "articles/openai/2025/7b59156166923ff4f603",
   "feed_published_at": "2025-03-25",
-  "classification_input_hash": "b96a121f53e2321055adf1173094dfa668ed31c45d1542ccb89d049b26f9b1f6",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "71ce1721617c3759327891745fa8c8636a6df83c552fc00594f5ae8d3f1beba7"
 }

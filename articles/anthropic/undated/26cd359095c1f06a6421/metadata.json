@@ -1,0 +1,43 @@
+{
+  "id": "26cd359095c1f06a6421",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/customers/canto",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:34+00:00",
+  "title": "Canto rebuilds its operating model around agents with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/canto",
+  "description": "Canto added 5 points of cash EBITDA in 2026. Read the Q & A to see how they use Claude to do so.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "78eb59cc649c8b87b7d36a1ccc4fc79e8dbe11c25def0314ec416b52d6dd3d7c",
+  "word_count": 1825,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/canto",
+  "last_checked_at": "2026-12-18T01:49:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Agents handle half of our support tickets, and they pick up some tickets on their own, generating and committing the code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:39+00:00",
+  "content_updated_at": "2026-12-18T01:49:39+00:00",
+  "path": "articles/anthropic/undated/26cd359095c1f06a6421",
+  "classification_input_hash": "8494623ac83e7c57cfdf59424c97084c097ac2726d5a957c3af361e6c6dc94c3"
+}

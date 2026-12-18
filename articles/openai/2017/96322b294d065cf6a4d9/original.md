@@ -30,11 +30,15 @@ We use [layer normalization(opens in a new window)](https://arxiv.org/abs/1607.
 
 We tackle the second and third problem by introducing an adaptive scheme to adjust the size of the parameter space perturbations. This adjustment works by measuring the effect of the perturbation on action space and whether the action space noise level is larger or smaller than a defined target. This trick allows us to push the problem of choosing noise scale into action space, which is more interpretable than parameter space.
 
+## Baselines and benchmarks
+
 We’re also releasing [baseline code(opens in a new window)](https://github.com/openai/baselines) that incorporates this technique for DQN, Double DQN, Dueling DQN, Dueling Double DQN, and DDPG.
 
 ![Graph](https://images.ctfassets.net/kftzwdyauwt9/745bcc24-18ce-4d93-6a6e87fbfd42/7896d534ba466938a1c4120c09e81a3f/graph.png?w=3840&q=90&fm=webp)
 
 We’ve included benchmarks of the performance of DDQN with and without parameter noise on a subset of the [Atari games(opens in a new window)](https://github.com/openai/baselines-results/blob/master/param-noise/atari.md) corpus, and of three variants of DDPG on a range of continuous control tasks within the [Mujoco simulator(opens in a new window)](https://github.com/openai/baselines-results/blob/master/param-noise/mujoco.md).
+
+## Development
 
 When we first conducted this research, we found that the perturbations we applied to the Q function of DQN could sometimes be so extreme it would lead to the algorithm repeatedly executing the same action. To deal with this, we added a separate head that explicitly represents the policy as in DDPG (in regular DQN, the policy is only represented implicitly by the Q function) to make the setup more similar to our other experiments. However, when preparing our code for this release we ran an experiment that used parameter space noise *without* the separate policy head. We found that this worked comparably to our version with the separate policy head while being much simpler to implement. Further experiments confirmed that the separate policy head was indeed unnecessary as the algorithm had likely improved since our early experiments due to us altering how we re-scaled the noise. This led to a simpler, easier to implement, and less costly to train algorithm while still achieving very similar results. It’s important to remember that AI algorithms, especially in reinforcement learning, can [fail silently and subtly(opens in a new window)](https://blog.openai.com/openai-baselines-dqn/), which can lead to people engineering solutions around missed bugs.
 

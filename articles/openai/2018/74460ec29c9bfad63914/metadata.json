@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-06-03T03:59:53.996Z",
+  "sitemap_lastmod": "2026-12-18T01:39:24.135Z",
   "title": "Interpretable machine learning through teaching",
   "published_at": "2018-02-15",
-  "last_attempt_at": "2026-12-13T10:08:54+00:00",
+  "last_attempt_at": "2026-12-18T01:51:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/interpretable-machine-learning-through-teaching",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "755cf35ed230105ca88179203351a5195092dcbdda2f90e37b11efafe959629d",
-  "word_count": 810,
+  "word_count": 720,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/interpretable-machine-learning-through-teaching",
-  "last_checked_at": "2026-12-13T10:08:57+00:00",
+  "last_checked_at": "2026-12-18T01:52:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

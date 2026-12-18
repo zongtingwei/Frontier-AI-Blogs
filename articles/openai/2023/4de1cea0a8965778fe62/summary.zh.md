@@ -1,22 +1,27 @@
 ---
 article_id: 4de1cea0a8965778fe62
-source_content_hash: 98f360bed075aa96c17295389533b248f4ac2fdaee88b6dbac4595ea03d54913
-generated_at: '2026-11-13T06:51:05+00:00'
+source_content_hash: 3e8689898d3b5a696d0c713f53513ab760bd0338bcde5fc214f5ffc6e45f6029
+generated_at: '2026-12-18T01:56:33+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4fd75cadc36283
-source_anchor: In addition to using our built-in capabilities, you can also define
-  custom actions
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 3e8689898d3b5a696d0c
+source_anchor: GPTs are a new way for anyone to create a tailored version of ChatGPT
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:33+00:00'
+  source_content_hash: 3e8689898d3b5a696d0c713f53513ab760bd0338bcde5fc214f5ffc6e45f6029
+  reading_scope: full_text
 ---
 
-# GPTs 发布：创建定制版 ChatGPT
+# OpenAI发布GPTs：可自定义的ChatGPT定制版本介绍
 
-文章介绍 GPTs：用户可通过对话组合指令、额外知识及搜索、图像生成、数据分析等能力，无需编程即可创建和分享特定用途的 ChatGPT。开发者还能通过自定义 actions 接入外部 API，企业则可制作内部 GPT 并控制分享范围。文章同时说明当时的数据使用与审核安排，并预告 GPT Store 和按使用情况获得收入的计划。
+博客介绍OpenAI推出的GPTs，用户无需编程即可创建结合指令、额外知识和技能（如搜索网页、生成图像、分析数据）的定制版ChatGPT，并可公开分享。当时示例GPT面向ChatGPT Plus和Enterprise用户开放，GPT Store计划当月晚些时候上线，企业客户可在内部工作区安全发布仅限内部使用的GPT。
 
-**阅读价值：**有助于理解 GPTs 最初的产品定位，以及知识配置、外部动作、企业治理和社区分发各自承担的功能。
+**阅读价值：**了解GPTs的创建方式（对话式给出指令、补充知识、选择能力）、隐私控制（与GPT的对话不共享给创建者、第三方API数据发送需用户同意）以及企业内部部署选项。
 
-**证据与限制：**这是历史发布公告，商店及收益机制在文中仍属未来计划；未提供任务可靠性评测，外部 API 连接也涉及单独的数据发送选择。
+**证据与限制：**博客为产品发布公告，反映发布当时的功能和计划（如GPT Store、按使用量获利、面向更多用户开放均属当时表述）；示例仅涵盖Canva、Zapier AI Actions及Amgen、Bain、Square等早期客户的使用场景，无独立评测数据。
 
 [原文](https://openai.com/index/introducing-gpts)

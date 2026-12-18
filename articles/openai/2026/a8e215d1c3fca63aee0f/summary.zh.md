@@ -1,21 +1,27 @@
 ---
 article_id: a8e215d1c3fca63aee0f
-source_content_hash: 309a7400f6236f7d64bba6cbe8b62b963522e08db13b7f478878501b12e221c7
-generated_at: '2026-11-13T06:14:37+00:00'
+source_content_hash: 1bff88391fa307f4a4df0c1c770b38bab6a6a386afd3f0cdc9cc7a56a4d08240
+generated_at: '2026-12-18T01:55:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 90122f69468f53
-source_anchor: When the team added agents and a semantic layer
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1bff88391fa307f4a4df
+source_anchor: the team put data in a database and connected the models to it
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:29+00:00'
+  source_content_hash: 1bff88391fa307f4a4df0c1c770b38bab6a6a386afd3f0cdc9cc7a56a4d08240
+  reading_scope: full_text
 ---
 
-# 富兰克林邓普顿利用 OpenAI 支持投资研究
+# Franklin Templeton 介绍用 OpenAI 工具支持投资研究的实践
 
-文章介绍富兰克林邓普顿从股票研究入手，使用 Codex 等工具开发连接数据、智能体和语义层的研究工作流；团队称单纯把模型接入数据库无法充分解释数据关系。其目标是汇集研究、风险、合规和交易视角，为组合经理呈现多元意见与投资风险，并通过黑客松、专家支持、安全审查和数据控制推进落地。文中强调持续信息分析应与人的判断结合，避免按个人偏好推荐资料而收窄观点。
+博客介绍 Franklin Templeton 以股票研究为起点，用 Codex 等工具为基金经理开发工作流，用于比较不同研究观点并审视投资想法背后的风险。团队发现仅把模型连到数据库效果不佳，加入代理和语义层后才形成其所称的“互联智能层”，把研究、风险、合规与交易等多视角输入汇总给基金经理。其设计还刻意避免个性化推荐造成观点收窄，并要求 AI 突出投资风险分析。
 
-**阅读价值：**为投资研究系统设计提供参考：先明确数据语义与业务关系，再组织多来源观点、风险提示及人工决策流程。
+**阅读价值：**可了解资产管理机构构建投资研究 AI 工作流的具体做法：先建语义层与代理、按角色定制工作流、通过黑客松和实操实验室推广工具、以安全审查与数据管控推进到生产级，这些流程经验可为类似团队参考。
 
-**证据与限制：**文章混合描述已开展的实验与未来工作流愿景，未提供准确率、生产覆盖范围、节省工时或投资收益数据，不能据此认定 AI 改善了投资回报。
+**证据与限制：**内容为 Franklin Templeton 对其工作流程的官方自述，属企业应用介绍，未给出量化效果数据或独立验证；所述功能为当时在建设中的设想与经验，不代表工具今天仍然可用。
 
 [原文](https://openai.com/index/franklin-templeton)

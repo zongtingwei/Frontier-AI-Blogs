@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-07-25T07:09:16.159Z",
+  "sitemap_lastmod": "2026-12-18T00:58:59.392Z",
   "title": "DALL·E 3 is now available in ChatGPT Plus and Enterprise",
   "published_at": "2023-10-19",
-  "last_attempt_at": "2026-12-13T10:08:02+00:00",
+  "last_attempt_at": "2026-12-18T01:51:18+00:00",
   "last_error": null,
   "path": "articles/openai/2023/9bc8e7751f802c1e63da",
   "feed_published_at": "2023-10-19",
@@ -27,8 +27,8 @@
   ],
   "language": "en-US",
   "page_published_at": "2023-10-19",
-  "content_hash": "673705031faa8a788e47b5e43278f431fba6dace9be78a02bbd76a442d0e02c9",
-  "word_count": 782,
+  "content_hash": "f0127b0146181b6f7bc50192bb95744dcffaf331a3f46415fa28ae9af6195fc3",
+  "word_count": 742,
   "tags": [
     "llm"
   ],
@@ -39,12 +39,11 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise",
-  "last_checked_at": "2026-12-13T10:08:04+00:00",
+  "last_checked_at": "2026-12-18T01:51:23+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:45+00:00",
-  "content_updated_at": "2026-11-13T05:15:45+00:00",
-  "classification_input_hash": "5b49cba972103da3bfb2152f24c41d0564235f1fb54ee3dc2cac7497834986f9",
+  "content_updated_at": "2026-12-18T01:51:23+00:00",
   "aliases": [],
   "resource_links": [
     {
@@ -59,5 +58,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "856da32efed70540c8efea37a39cae3e33ee49a82355ac06cd82218a55cc7812"
 }

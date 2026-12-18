@@ -4,14 +4,14 @@
 
 Published: 2022-07-14
 
-The post describes artistic practice during the DALL·E 2 research preview, with OpenAI stating over 3,000 artists from more than 118 countries had incorporated it into their workflows. Cases include personalized stories for children with cancer, turning poems into visuals, magazine covers, food plating, and character design; several creators emphasized prompt practice, peer exchange, and artists' active steering in the creative process.
+This blog introduces the DALL·E 2 research preview, where more than 3,000 artists from 118 countries incorporated the model into their creative workflows, and presents several artist case studies. Examples include the Orrigo couple making personalized cartoons and music videos for pediatric cancer patients, Stefan Kutzenberger using DALL·E to extend visualizations of painter Egon Schiele's poems, Karen X Cheng creating a Cosmopolitan magazine cover, and chef Tom Aviv using it for menu and plating design. The blog also mentions Don Allen Stevenson III's AR filter work, the creative approaches of Danielle Baskin and August Kamp, and Chad Nelson creating over 100 character images with DALL·E.
 
 ## Practical use
 
-Helps identify concrete entry points for creative projects—visual ideation, character iteration, cross-medium transformation—and understand the role of human curation and steering.
+It shows how real users during the DALL·E 2 research preview applied the tool in illustration, AR design, dining, magazine covers, and museum exhibitions, offering reference ideas for using creative tools.
 
 ## Evidence and limitations
 
-These are selected cases and creator experiences and do not demonstrate general efficiency gains; the children-with-cancer project focused on memory-making and positive distraction and is not evidence of therapeutic effect, and the artistic extensions are creative conjectures.
+This is an official introduction page from the DALL·E 2 research preview period, presenting only early user cases and artist quotes, with no model technical details, evaluation data, or current feature status. Exhibitions and restaurant openings mentioned were plans at the time.
 
 [Source](https://openai.com/index/dall-e-2-extending-creativity)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-06-03T18:57:23.031Z",
+  "sitemap_lastmod": "2026-12-18T00:59:01.524Z",
   "title": "Customizing GPT‑3 for your application",
   "published_at": "2021-12-14",
-  "last_attempt_at": "2026-12-13T10:08:23+00:00",
+  "last_attempt_at": "2026-12-18T01:51:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/customizing-gpt-3",
@@ -23,27 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "1d356374bb7282432d67485ff0d6b4702019b401dafd46f86e48e9790a03e3a2",
-  "word_count": 921,
+  "content_hash": "55a5354086a1328902e6c6223134427280f4e11377bb8ae06b755e4fcb7619df",
+  "word_count": 778,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Developers can now fine-tune GPT‑3 on their own data, creating a custom version tailored to their application.",
-    "productivity": "Viable is able to transform massive amounts of unstructured data into readable natural language reports, highlighting top customer complaints, compliments, requests, and questions."
+    "llm": "Developers can now fine-tune GPT‑3 on their own data, creating a custom version tailored to their application",
+    "productivity": "Keeper Tax adds around 500 new training examples to fine-tune their model, which is leading to about a 1% accuracy improvement each week"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/customizing-gpt-3",
-  "last_checked_at": "2026-12-13T10:08:25+00:00",
+  "last_checked_at": "2026-12-18T01:51:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:57+00:00",
-  "content_updated_at": "2026-11-13T05:12:57+00:00",
+  "content_updated_at": "2026-12-18T01:51:44+00:00",
   "path": "articles/openai/2021/e6c9dffd1960774fbf2b",
   "feed_published_at": "2021-12-14",
-  "classification_input_hash": "2d7dad1ce3bf9cf6418297702d57a70f759f2696dbe418fa9401ae59910cdccc",
   "aliases": [],
   "resource_links": [
     {
@@ -57,5 +56,6 @@
   ],
   "page_published_at": "2021-12-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "291bbf9dfd94037dc62ba5936ae11825d5fe1bc4bd81b04ee895e14805a9f142"
 }

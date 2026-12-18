@@ -1,17 +1,17 @@
-# Accelerating scientific discovery with ChatGPT for Academic Researchers
+# ChatGPT for Academic Researchers: Free Frontier Model Access for Academia
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-29
 
-OpenAI's ChatGPT for Academic Researchers program gives selected academic institutions free access to frontier models (including the GPT-5.6 series) plus Codex and ChatGPT Work, expanding from 10,000 researchers in the summer to 100,000 by 2027. Workspaces default to not training on user data, and the offering includes over 75 life-science skills, connectors to literature and genomic databases, tiered training, and expert support. OpenAI cites GPT-5.6 Sol scoring 83% on FrontierMath Tier 4 (vs. 72.5% for GPT-5.5) and Sol Pro solving 31.5% of tasks on GeneBench Pro, with research examples such as fusion software and a high-dimensional geometry proof.
+OpenAI's ChatGPT for Academic Researchers program gives selected academic institutions free access to frontier models, starting with 10,000 researchers and planning to scale to 100,000 by 2027. Participants get GPT-5.6 series models, Codex, ChatGPT Work, over 75 life-science skills and connectors, tiered training, and research workflow support, with workspaces by default not using data for model training. Applicants must verify institutional affiliation and state a research purpose; once approved, they can invite up to four collaborators within their institution.
 
 ## Practical use
 
-Useful for learning the program's eligibility criteria (accredited, highly research-active degree-granting institutions with verified institutional identity), free benefits, benchmark scores, and available skills and tools, to decide whether to apply or invite collaborators.
+Helps eligible university researchers understand application requirements, available resources (models, usage, context windows, life-science skills, connectors), and institutional coordination, to decide whether to apply and plan workflow integration.
 
 ## Evidence and limitations
 
-The content is OpenAI's own description, and model scores come from its official benchmark reports; usage-intensity and workflow statistics are based on product usage records from June 21 to July 20, 2026 and are company-reported, not independently verified. Proof results in the research examples were verified by the researchers themselves, and effectiveness varies by discipline and usage.
+The program only covers degree-granting institutions selected by OpenAI with high research activity, requiring verified institutional identity. Usage figures (e.g., ~1.3 million weekly users, 8.4 million messages) are self-reported, benchmark scores (FrontierMath Tier 4, GeneBench Pro) are OpenAI-reported without independent verification, and the specific models and features described reflect the program at that time, not guaranteed long-term availability.
 
 [Source](https://openai.com/index/chatgpt-for-academic-researchers)

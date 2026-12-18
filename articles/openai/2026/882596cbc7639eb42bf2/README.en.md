@@ -1,17 +1,17 @@
-# Chatham scales its capital markets expertise with OpenAI
+# Chatham Financial scales its capital markets expertise with OpenAI
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-02
 
-Chatham Financial uses Codex as a development tool and GPT-5.6 to power employee applications and its capital markets platform Onyx, combining process restructuring with evidence traceability and human judgment. Its trade verification application aggregates trade rationales, compares key terms, and flags discrepancies; the company's early measurement said review time dropped from about 30 minutes to under 4 minutes, still being compared against senior reviewers' results. Other applications cover pricing materials, market analysis, and legal document search, with professionals reviewing and deciding what to deliver.
+Chatham Financial uses Codex to build internal and customer tools, with GPT-5.6 powering AI features. Its Process Zero service reworked trade validation: automated gathering of trade evidence, comparison of key terms, and flagging of discrepancies, with early measurements showing review time cut from about 30 minutes to under 4 minutes. The company also lets staff build apps via its internal platform Chatham Vibes, and uses Codex across the full development cycle of its next-generation platform Chatham Onyx (including ChatFIN).
 
 ## Practical use
 
-A process-design reference for finance teams spanning input evidence, structured comparison, and discrepancy review, and an example of connecting employee-built apps with formal product development.
+Shows concretely how a financial firm applies AI to process redesign: defining minimal inputs and human-judgment steps by outcome, building trade validation apps with Codex, and routing tasks among GPT-5.6 Sol/Terra, GPT-5.4, and GPT-4.1 by task complexity — a useful reference for governed enterprise AI workflows.
 
 ## Evidence and limitations
 
-Time savings come from the company's early measurements, without sample sizes or complete accuracy results; expanded trade coverage and further automation remain plans, and higher accuracy cannot be assumed as achieved.
+The trade validation timing figures are Chatham's own early, self-reported measurements; the company is still comparing app results against real trades and senior reviewers before expanding automation. As an official customer case study, the results are not third-party verified, and the expansion plans remain unrealized.
 
 [Source](https://openai.com/index/chatham-financial)

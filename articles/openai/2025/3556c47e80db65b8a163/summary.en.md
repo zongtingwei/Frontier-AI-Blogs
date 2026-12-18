@@ -1,30 +1,29 @@
 ---
 article_id: 3556c47e80db65b8a163
-source_content_hash: 498a22dc6f057d6c99ecf5678c40dd21b0f7021e8ed5902ba906f94259496e8c
-source_summary_hash: fb76c403fd6c9f78a8d861bfc2dac69e2ffd8aa1c1751d30bbdcdae9bf72643a
-generated_at: '2026-11-13T10:49:22+00:00'
+source_content_hash: 90ba102815142ba913438f3cee0251723086dae80a118f8f0a7bd5d5db0c550b
+source_summary_hash: 2da94d66d62739049dad1653f8c380d42ef38586854b16b20fc68d5c423d6a92
+generated_at: '2026-12-18T01:58:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’re taking that idea further by moving Chromium itself out of the
-  main application process
+source_anchor: running Chromium’s browser process outside of the main Atlas app process
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:55+00:00'
-  input_hash: 1ca6fe9a9129c102347d27140f6fb54649ad7379bf2a6629ff5bba5d01f5703f
+  checked_at: '2026-12-18T02:00:33+00:00'
+  input_hash: 2530d8f3257fe0a1c6fea14665d5bf4cd728d7d54ad6a330a7d8966fa70be614
 ---
 
 # How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas
 
-The article describes Atlas's OWL architecture: Chromium browser processes are moved to a separate service layer that a SwiftUI/AppKit app communicates with via Mojo, enabling asynchronous startup, UI-failure isolation, and faster development via a precompiled engine. It further explains cross-process compositing and input forwarding, and how agent mode merges popup surfaces, routes events directly into the renderer, and isolates logged-out sessions with a separate memory store.
+OpenAI describes OWL (OpenAI's Web Layer), the custom architecture layer for its ChatGPT Atlas browser. Chromium's browser process runs outside the main app as a separate OWL Host, with the Atlas app as an OWL Client communicating over Chromium's Mojo IPC via newly written Swift and TypeScript bindings; web pixels are embedded across processes into NSView through a shared compositing container, input events are converted to WebInputEvents and unhandled ones re-synthesized as NSEvents, and the UI was fully rewritten in SwiftUI, AppKit, and Metal with Chromium distributed as a prebuilt binary so most engineers avoid local builds. In Agent mode, popup elements are composited back into a full-screen image for the computer-use model, agent-generated events route directly to the renderer to preserve sandbox boundaries, and agent sessions can launch isolated in-memory storage via StoragePartition, discarding all cookies and site data afterwards.
 
 ## Practical use
 
-Offers design guidance on process boundaries, rendering bridges, and input routing for integrating Chromium into native apps, plus a concrete approach to isolating browser agent sessions.
+Offers concrete techniques for decoupling a browser engine from the application process—IPC bindings, cross-process render compositing, input event forwarding, and Agent-mode compositing and storage isolation—useful as a reference for similar layered architectures and sandboxing designs.
 
 ## Evidence and limitations
 
-It is an official architecture description without systematic performance benchmarks or security test results. Implementation details are macOS-focused and use the private CALayerHost API; applicability to other platforms is not addressed.
+Based on OpenAI's official engineering description of the macOS Atlas/OWL implementation and involves macOS private APIs (e.g., CALayerHost); it reflects the design at time of writing, with no independent performance or behavior benchmarks included.
 
 [Source](https://openai.com/index/building-chatgpt-atlas)

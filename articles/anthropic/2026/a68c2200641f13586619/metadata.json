@@ -1,0 +1,62 @@
+{
+  "id": "a68c2200641f13586619",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "The path to an AI-native SDLC: where and how to start",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "description": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Louis Claxton",
+      "jobTitle": "Forward Deployed Engineer, Anthropic"
+    },
+    {
+      "@type": "Person",
+      "name": "Reshmi Krishna",
+      "jobTitle": "Applied AI Leader, Anthropic"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernard Park",
+      "jobTitle": "Member of Technical Staff, Anthropic"
+    }
+  ],
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a1c2990e0c356f086270b7e710a658ad2e7ef641492e319844c1baa6c12bb611",
+  "word_count": 3898,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "last_checked_at": "2026-12-18T01:49:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Code's sandbox limits where shell commands can write and which sites they can reach.",
+    "productivity": "Speeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:35+00:00",
+  "content_updated_at": "2026-12-18T01:49:35+00:00",
+  "path": "articles/anthropic/2026/a68c2200641f13586619",
+  "classification_input_hash": "1f326d5f2569523df444908f924cd9fe5b8dd6614da43bf359d46ebfa809f11a"
+}

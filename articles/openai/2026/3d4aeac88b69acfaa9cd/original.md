@@ -16,11 +16,15 @@ The promise of simplicity extends to employees too. ChatGPT Enterprise gives the
 
 Liam and his colleague David Lee, Director of Innovation & Growth, shared how they use their dots as assistants and thought partners: to talk through what’s ahead, catch issues they might miss, and do work that would otherwise wait until they got back to their desks.
 
+## A call on the commute, a report at the desk
+
 David named his dot Brian and he calls him on his morning commute. They talk through the meetings ahead, and David can ask Brian to run a report using connected company data. “By the time I get into the office and sit at my desk, the report is there and it’s ready to go,” he says.
 
 When some API keys needed to be retired, Brian flagged the issue, went back through David’s email, and surfaced a list of people who might be affected. David could see who might need a heads-up without having to reconstruct it from old threads.
 
 “The thing I like most about Brian is that he’s thinking about things that I haven’t even thought about.”
+
+## Why Liam talks to his dot for two hours a day
 
 “My dot is my orchestrator of everything,” says Liam. Beast reminds him about replies he hasn’t sent and finds answers from past conversations. Instead of scrolling through his chat history, Liam can ask Beast when they talked about something and what the answer was.
 
@@ -29,6 +33,8 @@ When some API keys needed to be retired, Brian flagged the issue, went back thro
 Liam had tried two other assistants, OpenClaw and Hermes, but says he wasn’t comfortable giving them much information. “With anything OpenAI in our company environment, I know I can trust it,” he says. He gave Beast access to his Slack, inbox, Drive, and laptop, which made it more useful to him.
 
 Liam talks with Beast for his morning and evening briefings. “Voice is my favorite. Bidirectional voice is the game changer for interaction with OpenAI,” he says. “It’s like having a natural conversation. I spend at least two hours a day in a voice conversation with Beast.”
+
+## From days of animation work to about ten minutes
 
 Dots are also a design partner. Liam, who trained as a designer, turned to Beast to animate 3D characters for an app he was working on. He gave Beast access to After Effects and Rive on his laptop, and then watched it work.
 

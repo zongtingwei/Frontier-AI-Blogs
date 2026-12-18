@@ -1,30 +1,30 @@
 ---
 article_id: 3fe372fb2e8166f0e814
-source_content_hash: 87dfcd9aedc0dc12829666b87c7eee54e44c4f6b3d91e47c36bd09deff871313
-source_summary_hash: 595ce3e0bf91bd530f4defc7ce885484ce40a1b2c812df7aa712553b05ed1cd9
-generated_at: '2026-11-13T10:44:03+00:00'
+source_content_hash: 87705b9b21ce41df5a2057009aaa9f44f959b8831b0f250cd004c1ad237934fe
+source_summary_hash: 3a6f0bf7f10a14a08fbfb4dab42af88c50a1899faec200b50119195597b29511
+generated_at: '2026-12-18T01:58:27+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Cloudflare runs automated checks on these proposals, and its team reviews
-  them before sharing them with customers.
+source_anchor: uses OpenAI Daybreak with live traffic and security signals to investigate
+  vulnerabilities and propose fixes for customer review.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: f64fc140a4c36901caff7b9c267ce8204094fd9e45c92cdadc09f39c167bfd4a
+  checked_at: '2026-12-18T02:00:23+00:00'
+  input_hash: d826e6be90ab3e4a5c9770a9ba47001d11cd0cc916e0787c5605642f0a63d072
 ---
 
 # Cloudflare links vulnerability discovery to defense with OpenAI
 
-The article describes Cloudflare's early-access security service, which uses Daybreak models to investigate customer-authorized code and then ranks risk by combining live traffic, security signals, and validation results, proposing code patches or custom WAF rules. Proposals pass automated checks and team review before customers decide whether to implement them, linking source-code issues to actual exposure in production. A Codex engineering case is also cited for efficiency gains: Cloudflare says four developers rebuilt a product in three days for $1,100 in token costs, while further staffing needs are the owner's estimate.
+Cloudflare's early-access Vulnerability Discovery and Remediation service, delivered via Cloudflare Managed Defense, uses OpenAI models invoked through Daybreak to investigate customer-authorized code and identify potential vulnerabilities. Findings are prioritized using live traffic data and security signals, with suggested patches and custom WAF rules prepared for customer review, and customers retain final control over changes. The company also says all of its software developers use Codex to boost output, citing a four-person team that rebuilt a product and tested it to launch in three days at roughly $1,100 in token costs, officially estimated to have otherwise required about 10x the development resources.
 
 ## Practical use
 
-It shows how code-level vulnerability analysis, production reachability, interim protections, and human approval can be connected into one workflow, useful for designing security operations and AI-assisted development processes.
+Shows how an enterprise combines source-code vulnerability investigation with production evidence (whether affected routes are active, whether suspicious traffic was received, existing protections) to prioritize security work, plus a concrete case of using Codex to compress a product rebuild timeline and cost.
 
 ## Evidence and limitations
 
-The security service is in early access, with no independent detection rates or attack-reduction data provided. The engineering efficiency figure comes from a single customer case and counterfactual estimation; token costs do not represent total project cost, and network-wide blocked traffic cannot be attributed to Daybreak.
+The data is company-reported and the product is in early access; the 10x resource savings and token cost figures are Anderson's estimates and have not been independently verified.
 
 [Source](https://openai.com/index/cloudflare-cyber)

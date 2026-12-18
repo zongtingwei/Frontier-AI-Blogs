@@ -1,17 +1,17 @@
-# Franklin Templeton uses OpenAI to support investment research
+# Franklin Templeton describes using OpenAI tools to support investment research
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-05
 
-The article describes Franklin Templeton starting with equity research and using Codex and other tools to build research workflows that connect data, agents, and a semantic layer; the team said that simply wiring models to databases could not adequately explain relationships in the data. The goal is to bring together research, risk, compliance, and trading perspectives so portfolio managers see diverse viewpoints and investment risks, with adoption advanced through hackathons, expert support, security reviews, and data controls. The article stresses that ongoing information analysis should be combined with human judgment to avoid narrowing perspectives by recommending material based on individual preferences.
+The blog describes how Franklin Templeton, starting with equity research, uses tools such as Codex to build workflows for portfolio managers that compare research views and examine the risks behind investment ideas. The team found that simply connecting models to a database worked poorly, and only after adding agents and a semantic layer did they form what they call a 'connected intelligence layer,' aggregating inputs from research, risk, compliance, and trading for portfolio managers. The design deliberately avoids personalized recommendations that narrow perspectives and requires the AI to highlight investment risk analysis.
 
 ## Practical use
 
-Offers a reference for designing investment research systems: clarify data semantics and business relationships first, then organize multi-source viewpoints, risk flags, and human decision processes.
+It shows how an asset manager builds an AI research workflow: building the semantic layer and agents first, tailoring workflows by role, promoting tools through hackathons and hands-on labs, and moving to production via security review and data governance—process experience that similar teams can reference.
 
 ## Evidence and limitations
 
-The article mixes descriptions of experiments already underway with a vision of future workflows and provides no data on accuracy, production coverage, hours saved, or investment returns. It therefore cannot establish that AI improved investment performance.
+The content is Franklin Templeton's official self-description of its workflow, a corporate application introduction without quantitative results or independent verification. The described features were designs and experiences under construction at the time and may not reflect tools available today.
 
 [Source](https://openai.com/index/franklin-templeton)

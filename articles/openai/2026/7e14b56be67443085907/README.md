@@ -1,17 +1,17 @@
-# Intentful 创始人用 OpenAI dots 提效的客户故事
+# Intentful 创始人用 dot 完成研究和提案
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-24
 
-博客介绍 Intentful CEO Marina Petrova 使用 ChatGPT 的 dot（名为 Aria）处理研究与提案工作：筛查约300个网站 sitemap、从 HubSpot 销售数据提取历史定价并共同搭建定价模型，将原本需数天的提案压缩至数小时。Aria 还用于跟进 Gmail 和 Slack 消息、在 Google Docs 中按评论修改草稿、发现日期不符等异常，并在培训后主动发现录制链接无法打开的问题。
+博客介绍了 Intentful 联合创始人兼 CEO Marina Petrova 使用 OpenAI 的 dot（名为 Aria）辅助业务的经历。Aria 按她给定的 URL 表格和标准（如站点地图不超过 3000 页）筛查约 300 个网站，通过 ChatGPT 插件查阅 HubSpot 销售数据和过往协议价格，共同搭建按页数分档的定价模型并生成一页提案，把原本数天的工作缩短到几小时。Aria 还用 Gmail、Slack 插件追踪待办消息，在 Google Docs 中按评论修改草稿，主动发现共享幻灯片更新和培训文件访问问题。
 
 ### 用途
 
-展示小型营销公司如何将 AI 助手接入现有工具链（ChatGPT plugins、Google Drive、Asana）用于研究、定价、提案起草和协作跟进，可作为企业使用 dots 的具体工作流参考。
+展示 dot 在实际小企业场景中的用法：制定筛选标准让其批量评估网站、接入 HubSpot/Gmail/Slack/Asana 等工具、用 Google Drive 模板和早期提案作为参照生成初稿，可直接参考这些具体流程搭建类似工作流。
 
 ### 证据与限制
 
-为 OpenAI 官方客户案例，属单一个体自述，效率提升为当事人报告，无独立验证；产品功能表述基于博客发布时的情况。
+内容为官方客户故事，属于单一用户自述，效率提升（数天缩短为几小时）为当事人自报，无第三方验证；产品功能和接入方式按博客发布时的情况介绍。
 
 [原文](https://openai.com/business/customer-stories/intentful-dots)

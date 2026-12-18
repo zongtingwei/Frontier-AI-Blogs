@@ -1,17 +1,17 @@
-# Discovering types for entity disambiguation
+# Discovering Types for Entity Disambiguation
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-02-07
 
-The article uses roughly one hundred automatically discovered, non-mutually-exclusive types to disambiguate which entity a mention refers to: supervised data is constructed from Wikipedia links and Wikidata category relations, a neural network predicts types from context, and entities are ranked combined with link frequency. The team reported accuracies of 94.88% on CoNLL (YAGO) and 90.85% on TAC KBP 2010, exceeding the existing results listed in the paper.
+OpenAI describes an entity disambiguation system that extracts candidate entities from Wikipedia internal links, uses the Wikidata knowledge graph to determine entity categories, and selects roughly 100 non-mutually-exclusive 'types' via heuristic search or evolutionary algorithms. A bidirectional LSTM is trained to predict, from context, the probability that a word belongs to each type, and Bayes' theorem is used to disambiguate between candidate entities. For data cleaning, Wikidata property graphs convert referential and metonymic links to generic meanings, reducing king's associated entities from 974 to 14 and raising queen-to-monarch links from 32 to 3553. The system reports 94.88% accuracy on CoNLL (YAGO), up from prior bests of 91.50% and 91.70%, and 90.85% on the TAC KBP 2010 challenge, up from 87.20% and 87.70%.
 
 ## Practical use
 
-Offers a concrete scheme for entity linking combining knowledge graphs, type prediction, and probabilistic inference; the type representation also supports adding new entities by specifying their category memberships.
+Useful for understanding the pipeline of type-based entity disambiguation: type selection (learnability scored with AUC, oracle-accuracy heuristics), training data construction (400M tokens each for English and French), and the O(N) inference design (trie lookup with ranking weighted by link frequency and the type classifier). The post includes a code link and an interactive demo of the type system.
 
 ## Evidence and limitations
 
-Results are limited to the listed datasets; link frequency is noisy and requires heuristic correction, and the type system was discovered from a small Wikipedia subset. The accuracy upper bound under perfect type prediction is an idealized estimate, not an actual model result.
+Results are based on benchmark datasets as reported at the time, and the type system was discovered from a subset of about 1,000 Wikipedia articles; the blog notes that extending to all of Wikipedia for a more broadly applicable type system was not yet done. Accuracy figures are self-reported, inference does not use inter-entity coherence, and experiments are limited to English and French data.
 
 [Source](https://openai.com/index/discovering-types-for-entity-disambiguation)

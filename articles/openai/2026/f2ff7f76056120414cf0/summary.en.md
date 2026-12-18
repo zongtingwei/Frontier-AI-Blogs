@@ -1,30 +1,29 @@
 ---
 article_id: f2ff7f76056120414cf0
-source_content_hash: ff366a5b098d39c568807fcc1abe66e0fa5d95c4006b8e9c0966c28d7520b884
-source_summary_hash: 541c505a0d58556c2a97273f3ddbb4d5727ed8373e558628c1d40fe8d03e3519
-generated_at: '2026-11-13T10:45:48+00:00'
+source_content_hash: 65fce1461d303eb0f1786c2268d0556ebca0c0e86b34d51f49d601050d5dd30e
+source_summary_hash: 67d399c0654b5e558ddd0ade04d7698482744efbebdd1d1bce01d470be7aeca5
+generated_at: '2026-12-18T01:58:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The AI agent must translate the editor’s direction into a sequence
-  of steps
+source_anchor: With Astra, the success rate improved about three times
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: 4c0ba51f3c3cddb124d38db6f157089f187bd039841a37c6921b90f332b054a7
+  checked_at: '2026-12-18T02:00:23+00:00'
+  input_hash: 0eaac308a23e15aec1c48e7c8d84acd14d7dc5ce53c905c176e2af39821d08a0
 ---
 
-# How invideo improves color grading 3x with GPT‑6 Astra
+# How invideo improves color grading 3x with GPT-6 Astra
 
-The article describes invideo using GPT‑6 Astra for agentic video editing, translating editorial intent into tool operations, timeline edits, and result checks, while humans retain creative and final-cut control. The team reports the model needs fewer reasoning steps for complex edits and roughly triples the success rate on color grading and correction tasks; a few editors also used it to create about 50 customizable effects ready for further adjustment in a single day.
+The blog describes how invideo, an AI video editing tool, performed after integrating GPT-6 Astra: the model plans complex edits with fewer inference steps, makes frame-accurate changes on the timeline, and preserves the editor's original intent as tasks grow longer. On color grading and color correction tasks, the company reported roughly a 3x improvement in success rate; a few editors also created about 50 editable custom effects in one day using the model.
 
 ## Practical use
 
-Provides a product-design case for video-editing agents, showing how to connect natural-language instructions, shot locating, tool selection, effect code generation, and human adjustment.
+Shows concrete results of using LLMs in video editing for complex edit planning, frame-level change localization, and custom effect generation, offering a reference for evaluating model capabilities in timeline-based tools.
 
 ## Evidence and limitations
 
-The 3x success rate and ~50 effects per day are customer-reported; baseline success rates, sample sizes, specific comparison models, or standardized evaluation criteria are not disclosed, so efficiency gains cannot be extrapolated to all editing tasks.
+The figures are self-reported results from OpenAI and invideo, with no disclosed evaluation methods, baseline models, or task sizes; the 3x gain refers to color grading/correction success rate, not efficiency, and results may not replicate in other products.
 
 [Source](https://openai.com/index/invideo-builds-with-gpt-6-astra)

@@ -1,17 +1,17 @@
-# Healthify: Improving Food Logging and Health Coaching with OpenAI Models
+# Healthify
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-03-13
 
-Healthify integrated GPT-4 Vision, language models, Whisper, and embeddings into its existing system to support food recognition, nutrition Q&A, coach assistance, and food name matching. The company reports that after the upgrade, food logging frequency rose 50%, Ria conversation length doubled, and coach response time was halved; it also describes how personal history is used to tailor advice. Proactively analyzing health data, booking food or classes on users' behalf, and expanding international coverage are future plans outlined in the article.
+Indian health platform Healthify partnered with OpenAI to improve health tracking and AI coaching. Its existing Snap food-photo recognition (~80% accurate on single Indian foods, poor with multiple foods) and AI nutritionist Ria faced performance and scaling bottlenecks. After adopting GPT-4 Vision, GPT-4, Whisper, GPT-3.5, GPT-4 Turbo, and Embeddings, Snap reached human-level recognition accuracy, food-logging frequency rose 50%, Ria conversations doubled in length, coach response time halved, and client engagement increased 18%; the team plans to expand to 20 countries within the year.
 
 ## Practical use
 
-Offers an engineering reference for health apps integrating visual recognition, semantic matching, and human coaches, and shows an approach to evaluating product changes via engagement and service efficiency metrics.
+Shows concrete integration of LLMs, vision models, and Embeddings (cosine-similarity food-name matching) in health tracking, with measured results—a reference for replacing self-built CNN/NLU pipelines with AI.
 
 ## Evidence and limitations
 
-The results are primarily company-reported, with no full clinical or controlled study methodology provided; the projected 50% improvement in weight-loss outcomes is a correlation-based inference. The cited human-vs-AI coach comparison study also cannot directly prove the efficacy of this model upgrade.
+Data comes from Healthify's own reports and a Stanford study based on its data, i.e., company-reported results; the 50% fitness impact and weight-loss outcomes are correlational and projected, not clinical trial results, and the 'one million lives saved' figure is a CEO's risk-adjusted estimate, not measured.
 
 [Source](https://openai.com/index/healthify)

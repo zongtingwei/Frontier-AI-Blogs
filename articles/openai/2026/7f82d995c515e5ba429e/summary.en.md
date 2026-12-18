@@ -1,30 +1,30 @@
 ---
 article_id: 7f82d995c515e5ba429e
-source_content_hash: d661e3ab6c99fa4cd4d2a56db39e02e246892d9525357f70153fa0a5ae3a0edb
-source_summary_hash: 61dd25f4d65b8f5043d420ee316c5bdbabcfb5146f77c3edc6659133a02781ea
-generated_at: '2026-11-13T10:46:07+00:00'
+source_content_hash: 11c457c25bb2d04f7c692ea45fe4da30c7a21ce4208867d19036e71e56354da4
+source_summary_hash: bf11282a013bb3dd1a3b980f6859a55bf309b62230c5de0a8221b4047e57159b
+generated_at: '2026-12-18T01:58:35+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Fyxer converts those comparisons into training data using Direct Preference
-  Optimization (DPO).
+source_anchor: Fyxer pairs OpenAI models with 500,000+ hours of EA workflows and real
+  user feedback
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: a46a64c5e4d86fec35fdafbb496725ee664acff514b2d9064dcd8870c526877f
+  checked_at: '2026-12-18T02:00:48+00:00'
+  input_hash: dcefefedbed7e231ef11de00a5cea040477852393b0c9b43cd8a7c288b6c84a2
 ---
 
-# How Fyxer built an AI executive assistant people trust
+# How Fyxer Built an AI Executive Assistant People Trust
 
-The article describes how Fyxer combined experience from over 500,000 hours of executive assistant workflows with OpenAI models, using 30-50 specialized models to split email classification, intent detection, memory retrieval, and reply generation. The team applied supervised fine-tuning and LoRA for tasks, converted user edits of drafts before and after into DPO preference data, and used A/B testing for release decisions. The company reports 53% of drafts were accepted without edits at the time, and over 90% of users still paid and used the product daily on day 90.
+Fyxer combines OpenAI models with over 500,000 hours of labeled executive assistant workflows, splitting email handling into 30–50 specialized models for reply classification, intent analysis, memory retrieval, and draft generation. The system forms a self-training loop through supervised fine-tuning, LoRA, and Direct Preference Optimization (DPO) based on user edits, with each change rolled out only after reaching statistical significance in A/B tests. The blog reports 53% of AI drafts are accepted unchanged, ARR grew from $1 million to $32 million in 2025, and 90-day retention exceeds 90%.
 
 ## Practical use
 
-A useful reference for products heavily dependent on personal tone and relationship context: iterate by combining real business data, narrow-task models, selective memory, and user edit feedback.
+Offers builders of high-context AI products three concrete methods: splitting a single text generation task into multiple narrow specialized models, fine-tuning on real job workflow data, and converting user edit behavior into DPO training data validated with A/B testing.
 
 ## Evidence and limitations
 
-Acceptance rates, retention, and model advantages are company-reported and from internal evaluations without disclosed sample sizes or test designs; acceptance without edits does not mean content is objectively correct, and broader autonomous coordination remains a development goal.
+The reported figures (53% draft acceptance, retention, ARR) are Fyxer's own self-reported numbers, not third-party evaluations; the approach is limited to an email assistant product and its applicability to other domains is unverified; the future plans section is company vision rather than results.
 
 [Source](https://openai.com/index/fyxer)

@@ -1,30 +1,29 @@
 ---
 article_id: 9ba5e3e1aaf30466f44c
-source_content_hash: 065a3be63401f4969bf7ca7fafd6c690ccddf0b0f3eed0dc1bba5747134e41f1
-source_summary_hash: 137d3237d6978ecb71f027d91dca2d8952ddb4492a213e19f23dc857c29866fb
-generated_at: '2026-11-13T10:46:54+00:00'
+source_content_hash: e7f17b1f78d9d15976082173d34c5144fc0e74ae2eb2fa5b142b803dc1f899ca
+source_summary_hash: 69af5643beb60a3f6fa02c79493aec5928b7d749182461f43c62332c7e3fe279
+generated_at: '2026-12-18T01:58:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: AI is beginning to connect the entire creative process, from idea generation
-  to final presentation.
+source_anchor: Canva uses OpenAI’s APIs to build parts of Magic Studio
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: 7135c736580e19bc44aea7894f15b19c7883d808c35e50fff7d155ca4c1e35ae
+  checked_at: '2026-12-18T02:00:28+00:00'
+  input_hash: e9689c57940c1477276335301becdc49170cf9ad4d704ab03852100973e8cc8d
 ---
 
-# Canva enables creativity with AI
+# OpenAI Interview: Canva Co-founder on AI Design Strategy
 
-This interview describes how Canva extended AI from single features like background removal to the full creative flow of ideation, generation, editing, collaboration, and publishing. Co-founder Cameron Adams says Magic Design combines LLM prompting with proprietary design models to produce still-editable designs, with capabilities expanded through in-house work, partners, and an app ecosystem. Internally, 'AI Everywhere' initiatives and hackathons encourage adoption, with emphasis on keeping humans in creative control and freeing time for concept and strategy work.
+In OpenAI's executive interview series, Canva CPO and co-founder Cameron Adams describes the company's "AI everywhere" strategy. Early AI handled isolated tasks like background removal and whiteboard note sorting; today LLMs and agents connect end-to-end workflows from brainstorming, documents, and presentations to video and website publishing, with Magic Design combining LLM prompts with Canva's own design models to generate editable designs. The company expands AI through in-house design AI, partnerships with OpenAI and Leonardo.Ai, and an app marketplace serving 225 million active users, while internally driving adoption via AI hackathons and team tool training.
 
 ## Practical use
 
-A reference for productizing design tools: generative outputs should remain editable and fit into collaboration and publishing flows, and enterprise adoption can combine open tooling, cross-team experimentation, and concrete business needs.
+Shows how a design platform shifts from single-point AI features to end-to-end human-AI collaborative workflows, with transferable internal rollout tactics (tool access, cross-team experimentation, hackathons) and advice for startups integrating AI: find a real customer problem first, then bring in the technology.
 
 ## Evidence and limitations
 
-Content is mainly executive views and product anecdotes, with no controlled evaluation of design quality or efficiency; a marketer survey lacks sample and methodology details, so it cannot prove AI adoption necessarily improves competitiveness.
+Content is the company's own account and plans from an official interview; products like Magic Design and Visual Suite reflect information as presented at blog publication. Figures such as 78% and 82% come from Canva's own surveys without third-party verification.
 
 [Source](https://openai.com/index/canva-cam-adams)

@@ -4,14 +4,14 @@
 
 Published: 2023-01-11
 
-A joint study by OpenAI, Georgetown University's CSET, and the Stanford Internet Observatory predicts that language models could lower the cost of influence operations, expand their reach, and make them harder to detect, analyzed across actors, behaviors, and content. The report divides intervention points into four stages: model construction, model access, content dissemination, and audience belief formation, and recommends evaluating mitigation measures by technical feasibility, social feasibility, negative risks, and practical impact.
+Researchers at OpenAI, together with Georgetown University's CSET and the Stanford Internet Observatory, released a joint report based on an October 2021 workshop with 30 disinformation researchers and over a year of subsequent research. The report analyzes how language models affect the actors, behaviors, and content of influence operations, concluding they could lower costs, ease scaling, and make campaigns harder to detect. It proposes a four-stage mitigation framework—from model construction and model access to content dissemination and belief formation—plus a question list for evaluating the feasibility and side effects of mitigation measures.
 
 ## Practical use
 
-Serves as a threat-modeling framework for security and policy research, helping compare potential interventions by model developers, distribution platforms, and public institutions within a single chain.
+Helps policy researchers, AI developers, and disinformation researchers understand AI-driven influence operation threat scenarios, design mitigation strategies using the four-stage framework, and assess specific measures against the report's four evaluation criteria: technical feasibility, social feasibility, side-effect risk, and effectiveness.
 
 ## Evidence and limitations
 
-It is a forward-looking analysis that does not prove the predictions have already occurred and does not empirically validate the measures. The authors explicitly do not endorse or rank the listed measures; their feasibility and side effects remain to be studied.
+The report is a forward-looking analysis that its authors themselves describe as far from definitive, with many future factors (such as when tools become publicly available and whether norms form) still uncertain. It does not explicitly endorse or rank any specific mitigation measure; its judgments are research reference value rather than validated results.
 
 [Source](https://openai.com/index/forecasting-misuse)

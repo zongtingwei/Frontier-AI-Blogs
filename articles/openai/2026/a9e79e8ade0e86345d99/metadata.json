@@ -1,0 +1,54 @@
+{
+  "id": "a9e79e8ade0e86345d99",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:15+00:00",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-12-18T00:55:46.865Z",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "published_at": "2026-12-17",
+  "aliases": [],
+  "feed_published_at": "2026-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/perfectted",
+  "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-17",
+  "content_hash": "7b4909489d88d206da572ab2899656f34a57a4d5a1778ab968849d77e15d7e10",
+  "word_count": 1038,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/perfectted",
+  "last_checked_at": "2026-12-18T01:49:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "built a form connected to an agent using the OpenAI API. Following the team's instructions, it gathers information and recommends which events to support"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:32+00:00",
+  "content_updated_at": "2026-12-18T01:49:32+00:00",
+  "path": "articles/openai/2026/a9e79e8ade0e86345d99",
+  "classification_input_hash": "a14e7fc5251595102c58b3b92bad5e8955d2461eb2fa49a2b81e1320cc86e9b2"
+}

@@ -4,14 +4,14 @@
 
 Published: 2026-11-24
 
-This OpenAI customer story describes how Intentful CEO Marina Petrova uses a ChatGPT dot named Aria for research and proposal work: screening about 300 website sitemaps, extracting historical pricing from HubSpot sales data, and co-building a pricing model, compressing proposals that took days into hours. Aria is also used to follow up on Gmail and Slack messages, revise drafts in Google Docs based on comments, flag anomalies like mismatched dates, and—after training—proactively spotted that a recording link wouldn't open.
+This post describes how Marina Petrova, co-founder and CEO of Intentful, uses OpenAI's dot (named Aria) to support her business. Aria screened roughly 300 websites against criteria she set (e.g., sitemaps no larger than 3,000 pages), accessed HubSpot sales data and past engagement pricing via ChatGPT plugins to help build a page-tiered pricing model and generate a one-page proposal, cutting work that previously took days down to hours. Aria also tracked pending messages via Gmail and Slack plugins, revised drafts in Google Docs based on comments, and proactively flagged shared slide updates and training-file access issues.
 
 ## Practical use
 
-Shows how a small marketing company wires an AI assistant into its existing toolchain (ChatGPT plugins, Google Drive, Asana) for research, pricing, proposal drafting, and collaboration follow-up, offering a concrete workflow reference for businesses using dots.
+Shows concrete dot usage in a real small-business setting: defining screening criteria for batch website evaluation, connecting tools like HubSpot/Gmail/Slack/Asana, and using Google Drive templates and past proposals as references for drafts. Readers can directly follow these steps to build similar workflows.
 
 ## Evidence and limitations
 
-It is an official OpenAI customer case based on a single individual's self-report; the efficiency gains are as reported by the person herself with no independent verification, and product features reflect the state described at blog publication time.
+The content is an official customer story based on a single user's self-report; the efficiency gain (days reduced to hours) is unverified by third parties. Product features and integrations reflect the state described at the time of the blog post.
 
 [Source](https://openai.com/business/customer-stories/intentful-dots)

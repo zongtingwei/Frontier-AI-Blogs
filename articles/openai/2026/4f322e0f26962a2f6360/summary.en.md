@@ -1,30 +1,29 @@
 ---
 article_id: 4f322e0f26962a2f6360
-source_content_hash: 66024da35b7d2b0b602001b95a015426cb334ede5ddc930d2549013754e50d96
-source_summary_hash: 6470f32d54a5be223167c3d4ca0884c11d7bcea6fcf250bd533b4ac0bc09b797
-generated_at: '2026-11-13T10:45:45+00:00'
+source_content_hash: 26d55d54d16986ab9b791d1e5b9d932c0a598ec1e51c7e05e8772dc6cddfddcf
+source_summary_hash: ec9fb5448a3503d25d60ecc9311b341f92d08a541aeb995d7eee1f868537f1ed
+generated_at: '2026-12-18T01:58:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: All resources are tailored specifically for the needs of banks, asset
-  managers, insurers,
+source_anchor: evaluate, adopt, and scale AI in regulated environments
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: 664a2471080639edf1e0237ad15e3cf7b0e34775717982271edf335d704f6f3f
+  checked_at: '2026-12-18T02:00:50+00:00'
+  input_hash: f167ce3988af6c0818e8d94f34289ea583e76dfc51498986dd95c14d2c580da1
 ---
 
-# Financial services
+# Financial Services
 
-This page aggregates resources on AI evaluation, adoption, and scaled deployment for banks, asset managers, insurers, and similar institutions. It includes prompts for financial modeling, research synthesis, policy interpretation, contract analysis, and data extraction, plus use cases and deployment guidance emphasizing clarity, consistency, and auditability.
+This page introduces OpenAI Academy's financial services resource hub for banks, asset managers, insurers, and other financial institutions evaluating, adopting, and scaling AI in regulated environments. It includes curated prompt packs for ChatGPT Enterprise covering data analysis and financial modeling, research and synthesis, policy/tax/regulatory interpretation, contract document analysis, and data extraction supporting Excel, BI, and ERP workflows, plus on-demand webinars, guides, and white papers.
 
 ## Practical use
 
-Serves as an entry point for financial institutions seeking everyday-task prompts and AI deployment learning materials.
+Financial institution teams can directly apply vetted prompt templates by use case to quickly handle routine financial analysis, compliance interpretation, and document processing.
 
 ## Evidence and limitations
 
-It is a resource directory without specific prompts, evaluation methods, or demonstrated outcomes, and using these resources does not by itself satisfy regulatory requirements.
+The page is an index-style introduction with no actual prompt content, case data, or evaluation results; some guides and white papers require following the linked sources to access.
 
 [Source](https://openai.com/academy/financial-services)

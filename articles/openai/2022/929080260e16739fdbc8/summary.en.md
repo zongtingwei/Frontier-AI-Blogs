@@ -1,30 +1,30 @@
 ---
 article_id: 929080260e16739fdbc8
-source_content_hash: 5fff7a75f90122dedb457d62751dbdb1692ee06602e912053194be4b19af98bc
-source_summary_hash: 589357e8da9fcf2457537ffc42a49733d3faf76712bbaa17faa9dbf7362f5d3a
-generated_at: '2026-11-13T10:53:10+00:00'
+source_content_hash: 438b2d15c662f5696737eaae34b6b44e37a55c17928854cd744006b348676022
+source_summary_hash: 80d13a058a2e50e192281336f3bf8d4c5f0ed3e04e9bb8f7da627a642964fddd
+generated_at: '2026-12-18T01:59:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: DALL·E’s flexibility allows users to create and edit original images
-  ranging from the artistic to the photorealistic.
+source_anchor: More than 3 million people are already using DALL·E to extend their
+  creativity
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:00+00:00'
-  input_hash: 276d7ea2a9682c81861a4e851abd7936fddfbe8957353d9791381279e11506f3
+  checked_at: '2026-12-18T02:00:37+00:00'
+  input_hash: 113c1263937b36bd48067fdf9d774fd38635dcfce5363532961e56a8f385bf25
 ---
 
-# DALL·E API now available in public beta
+# DALL·E API Now Available in Public Beta
 
-The post announces the DALL·E API opening in public beta, letting developers at the time integrate natural-language image generation and editing into applications with built-in content filtering. OpenAI reported over three million people had used DALL·E with more than four million images generated daily, and described Microsoft's design and image-creation integrations, CALA's design ideation, and Mixtiles' personalized art applications.
+OpenAI announced the public beta of the DALL·E API, letting developers integrate image generation into apps and products. At the time, more than 3 million people were using DALL·E, generating over 4 million images per day; the model creates original images from natural-language descriptions ranging from artistic styles to photorealistic output and supports editing, with built-in moderation filtering hate symbols and gore. Early customers included Microsoft (Designer, and Image Creator in Bing and Edge), CALA (fashion design concepts from text or reference images), and Mixtiles (photo wall art).
 
 ## Practical use
 
-Useful for understanding early productization directions of image-generation APIs, including design assistance, creative ideation, and personalized art services.
+Helps developers understand the API's positioning, built-in moderation, and typical integration scenarios at launch, serving as a reference for evaluating text-to-image features in their own applications.
 
 ## Evidence and limitations
 
-This is a historical release announcement and does not reflect current API availability; user scale and safety capabilities are company-reported, with no independent evaluation of filtering effectiveness or application quality.
+This is a product announcement; feature descriptions and usage figures are official self-reported claims. API availability, pricing, and features may have changed, and the customer integrations cited do not reflect the current state.
 
 [Source](https://openai.com/index/dall-e-api-now-available-in-public-beta)

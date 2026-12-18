@@ -14,6 +14,8 @@ Rather than relying on a single AI model, Matrix orchestrates multiple AI agents
 
 “We’re not just building a chatbot. We’re creating an agentic operating system that tackles the world’s most complex work.”
 
+## Achieving state-of-the-art accuracy for professional tasks
+
 Working with early clients, the Hebbia team recognized the key limitation in today’s AI-powered research isn’t the models themselves - it’s information retrieval over the world’s private information.
 
 While web search almost always retrieves answers from online sources, Retrieval-Augmented Generation (RAG)-based tools struggle for offline documents. Oftentimes, answers aren’t explicitly stated in documents, so traditional search falls short.
@@ -25,6 +27,8 @@ The engine overcomes the limitations of RAG and effectively gives OpenAI’s mod
 Hebbia with o1 achieves 92% accuracy—up from 68% with out-of-the-box RAG—on a rigorous benchmark spanning both quantitative and qualitative tasks across complex legal and financial documents.
 
 Hebbia’s Matrix gives OpenAI models an infinite effective context window.
+
+## Tackling complexity with agent swarms
 
 Powered by OpenAI o1’s advanced reasoning and Hebbia’s agent orchestration engine, their Matrix platform:
 
@@ -38,6 +42,8 @@ Powered by OpenAI o1’s advanced reasoning and Hebbia’s agent orchestration e
 The result is a platform of AI agents that can draft investment committee memos, interpret intricate legal clauses, and extract multi-step insights from an effectively infinite number of documents.
 
 Matrix’s agent swarm architecture.
+
+## Delivering real value to financial and law firms
 
 Hebbia’s approach to multi-agent orchestration—rather than a single-agent chatbot—has delivered significant value to customers:
 
@@ -53,6 +59,8 @@ For example, private equity firms and bankers alike are leveraging more historic
 Across these use cases, Hebbia’s customers are rapidly increasing their AI adoption since Matrix’s launch. In the last month, legal and finance professionals processed more unstructured data with Hebbia’s platform than the previous 12 months combined.
 
 Real value is driving real usage across OpenAI’s model suite.
+
+## Driving deeper insights and faster decisions
 
 Hebbia’s multi-agent system allows professionals to use deep research for nuanced questions over the world’s most complex, secure, and offline data. With OpenAI’s o1 for reasoning, GPT‑4o for general processing, and smaller models for targeted tasks, Hebbia can continuously refine how AI handles professional work at scale.
 

@@ -1,30 +1,29 @@
 ---
 article_id: 3fd5f55a253df7049bda
-source_content_hash: 006659aad589188cdf6af69e2a29057b890dd3bd6b301b98b4649477887a6b58
-source_summary_hash: 5c2f932c14beebab4e9d3e9a62124cc6efb92e35ef24bad7e9cbd5a8605995b4
-generated_at: '2026-11-13T10:48:21+00:00'
+source_content_hash: 89beaf80baf6d43f00862ab0adc1bc91a5ebd84cfb238aaaab949e03036c3895
+source_summary_hash: 57873b6423b22e99c22314f75f727a7e0a59d4f1d88cd3305d116cbcbdaf64c2
+generated_at: '2026-12-18T01:58:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A simple pattern that works well is to intentionally separate idea
-  generation from evaluation.
+source_anchor: Start wide, add structure, then narrow into a direction you can execute
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: cacdb50a2c835ef1cdda847f6c6f8069e40ab73f451147aff79e2d563604218e
+  checked_at: '2026-12-18T02:00:51+00:00'
+  input_hash: b58d73fe9ad89133cd2bbafbe6c81bc662c34a230593689be5fb42c77d0b62e2
 ---
 
 # Brainstorming with ChatGPT
 
-The article presents ChatGPT as a structured thinking partner: first clarify the decision at hand and provide audience, timing, resources, and success criteria, then expand options, group themes, and test assumptions and trade-offs. It recommends separating idea generation from evaluation—diverge first, compare later—and, once a direction is chosen, producing an execution draft with milestones, owners, and timing, refined through scoring, constructive critique, and alternative presentation formats.
+This blog presents ChatGPT as a structured thinking partner and describes a three-step process for turning vague ideas into actionable plans: first clarify the decision to be made, then provide constraints such as audience, timeline, and team size, and finally follow a diverge-then-converge pattern to generate options, group and compare them, and produce a draft plan with milestones and owners. It also offers concrete prompting tips—asking for rationale behind recommendations, forcing trade-offs, scoring by impact/cost/confidence, and changing output formats—along with a table of example prompts.
 
 ## Practical use
 
-Suited to turning marketing ideation, process improvement, or team event planning into comparable options and an actionable preliminary plan.
+The three-step process and example prompts can be directly applied to brainstorming scenarios like team planning, product launch themes, and internal process improvement, quickly yielding grouped options and a draft execution plan.
 
 ## Evidence and limitations
 
-This is a methods guide without quantitative validation of efficiency gains; outputs still need checking against real conditions and cannot replace the user's professional judgment.
+This is an OpenAI Academy introduction page based on official usage guidance, with no quantitative evaluation data. The blog notes ChatGPT cannot replace the user's context and professional judgment, so outputs should be treated as drafts to be verified before acting on them.
 
 [Source](https://openai.com/academy/brainstorming)

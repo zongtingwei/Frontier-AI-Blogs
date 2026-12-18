@@ -20,6 +20,8 @@ Check Point helps secure over 100,000 organizations through its AI, workspace, c
 
 “OpenAI is putting frontier cybersecurity intelligence in the hands of defenders and enabling companies like Check Point to turn this intelligence into threat prevention.”
 
+## Turning vulnerability research into customer protection
+
 “We’re seeing more cyber threats, and those threats are becoming increasingly sophisticated,” Zanger says. For Check Point, keeping pace means quickly turning information about newly disclosed vulnerabilities into protections for customers. “When a new vulnerability emerges, our job is to make sure our customers are protected against it as fast as possible.”
 
 That work depends on expert analysts who investigate vulnerabilities and translate their findings into security signatures or indicators of compromise that Check Point’s systems use to recognize threats. This research requires specialized expertise, and the team’s capacity was previously constrained by the number of analysts available to do it.
@@ -29,6 +31,8 @@ Check Point uses OpenAI Daybreak to automate more of this workflow. “We levera
 “OpenAI Daybreak can understand vulnerabilities, analyze different attack patterns and scan the code to identify gaps.”
 
 Zanger also points to advances in understanding complex code and configurations, and identifying how systems could be exposed to attack. Check Point now considers those capabilities mature enough to incorporate into its cybersecurity workflows. For vulnerability research, Daybreak supports the investigative work that informs the development of a signature or indicator of compromise, giving analysts a faster path from understanding a threat to developing protections.
+
+## Developing autonomous network security with Daybreak
 
 Check Point is also working with OpenAI to develop its Agentic Network Security Orchestration solution using Daybreak. The approach Zanger describes would combine continuous monitoring of customer environments with clearly defined operating boundaries and human approval for consequential actions. Customers would set their security objectives, and the system would explain its findings, recommended actions, and associated risks so they could decide how to proceed.
 

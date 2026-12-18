@@ -10,6 +10,8 @@ As the world of beauty trends toward hyper-personalization, so has the company's
 
 ![A photograph of Jane Lauder, the company's Enterprise Marketing and Chief Data Officer.](https://images.ctfassets.net/kftzwdyauwt9/2PpFkbYGg4bzZPHILyEwXy/1d79df4adcfca4a30ce596ac0d0541cf/01_desktop.png?w=3840&q=90&fm=webp)
 
+## Using AI in a data-rich environment
+
 The global beauty industry moves quickly, and ELC’s product pipeline is influenced by massive amounts of consumer data from surveys, clinical trials, and product usage.
 
 “We were excited to partner with OpenAI because we wanted an enterprise version of ChatGPT that would enable us to protect our most valuable asset, which is 75+ years of data.”
@@ -18,11 +20,15 @@ The ELC team adopted ChatGPT for data processing and analysis at scale. Today, C
 
 ![Estée Lauder > Media > 2 > Desktop](https://images.ctfassets.net/kftzwdyauwt9/4TVPE8hfQoekfzri10ygVi/29a6840dba1d946a8b0e2054cbf2ace6/02_desktop.png?w=3840&q=90&fm=webp)
 
+## Surging AI adoption with the GPT Lab
+
 Central to ELC’s rapid adoption of AI was the company’s core belief that creativity lies in every chair. “When OpenAI came out with ChatGPT, we asked employees to tell us how they would use it,” says Raheel Khan, SVP of Foresight and Growth Intelligence at ELC. “Over one thousand people submitted ideas.”
 
 This interest led ELC to establish their GPT Lab: A cross-functional group empowered to experiment and develop business solutions—“custom GPTs”—with ChatGPT.
 
 “Our job is to uncover high-impact use cases that drive value to our different brands and regions,” said Charmaine Pek, ELC’s Director of ChatGPT Enterprise Adoption. “The GPT Lab aims to identify patterns across meaningful use cases and amplify these successes to scale to more brands and regions.”
+
+## Unlocking consumer insights with ChatGPT
 
 Over the course of just 10 weeks, the Lab members developed multiple custom GPTs, each with their own purpose and scope.
 
@@ -35,6 +41,8 @@ Lab members also launched the **Clinical Trial Data GPT**, which quickly extract
 Other GPTs include a Copywriting GPT that is a customized copywriting assistant for various brands, designed to craft detailed, meaningful and on-brand content across platforms, and a Vendor Snapshot Creator GPT that synthesizes essential insights about each vendor, including their profile, ELC’s purchase history, and other relevant details.
 
 ![Estée Lauder > Media > 3 > Desktop](https://images.ctfassets.net/kftzwdyauwt9/6XGBzovwPqsV8AYuTDnejt/632bb030b7e9c22e5e634acf72a17107/03_desktop.png?w=3840&q=90&fm=webp)
+
+## Taking a product-led approach to GPT creation
 
 The Estée Lauder Companies structures its GPT creation process like a sprint, focusing on quick prototyping and testing to identify success predictors and build for scale.
 
@@ -51,6 +59,8 @@ Within the GPT Lab, “teams” of people—a business user, a subject matter ex
 “Designing the right use cases means asking the right questions,” shares Pek. “Why do we want to build this GPT? What is the problem that we're trying to solve? What impact will it have?”
 
 By working in iterative cycles and sharing insights, the GPT Lab was able to develop AI-powered prototypes in a number of weeks.
+
+## AI’s impact on creativity and speed-to-market
 
 Not only has ChatGPT helped employees work faster, it’s expanded their creative capacity by reducing manual tasks:
 

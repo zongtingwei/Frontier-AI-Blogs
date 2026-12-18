@@ -1,0 +1,43 @@
+{
+  "id": "aefa22c04ca5a8c02389",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/customers/tamko",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "title": "TAMKO puts AI to work on its biggest manufacturing problems with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/tamko",
+  "description": " TAMKO avoided a $60 million plant build by cutting line restarts 95%. Read the CEO Q and A to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c54757dd26a6853b854f6fd6b6d2ad88337615d30dcdd52211fa9a594b92a9e0",
+  "word_count": 1986,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/tamko",
+  "last_checked_at": "2026-12-18T01:49:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Connected Claude to SAP, Salesforce, plant historians, and 47,000 documents through six enterprise MCP integrations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:34+00:00",
+  "content_updated_at": "2026-12-18T01:49:34+00:00",
+  "path": "articles/anthropic/undated/aefa22c04ca5a8c02389",
+  "classification_input_hash": "b5a3e5a8024201f7c0ebe0cfcf95a543d57050d0439792d8eea403c6fece6a3b"
+}

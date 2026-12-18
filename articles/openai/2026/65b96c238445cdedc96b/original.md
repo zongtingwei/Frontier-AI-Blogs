@@ -16,6 +16,8 @@ Gilbert + Tobin began by giving its people room to experiment with AI, then intr
 
 We spoke with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin, about leading adoption from the front, where he’s seeing the value of AI, and his advice for other CEOs.
 
+## Sam, what is Gilbert + Tobin trying to achieve with AI?
+
 We have three objectives: to use AI to deliver better services to our clients, make Gilbert + Tobin a great place to work for our people and firmly establish ourselves as a leader in our market.
 
 The real value we’ve seen from AI so far hasn’t been about reducing cost or needing fewer people, but freeing our people to focus on the more human side of their work, meeting with clients, coaching their teams and mentoring the future leaders of our industry.
@@ -23,11 +25,15 @@ The real value we’ve seen from AI so far hasn’t been about reducing cost or 
 *“It’s been about…freeing them up to then do the more human side of their work.”*
 
 
+## You describe Gilbert + Tobin’s journey in three phases: experimentation, personal productivity, and organisational productivity. How did the firm get started?
+
 When ChatGPT first became available, we encouraged people to experiment with it and think about where it might create value. We were clear that no client data or confidential information should be entered. That gave people a safe, constrained environment to experiment.
 
 The next step was to provide a secure channel to powerful AI. We introduced ChatGPT Enterprise in a controlled environment and expanded from there. Australian data residency, contractual protections, role-based access and administrative controls gave us the confidence to scale while meeting our requirements and those of our clients.
 
 Governance should enable responsible use. Our message was simple: AI is not cheating. It is another tool people can use to apply their judgement. They still need to define the task, check the output and take responsibility for the final work.
+
+## You’ve noticed that adoption is unusually high for your firm, with 87% active usage among enabled ChatGPT users, more than twice the rate Gilbert + Tobin typically sees for other tools. How did leadership shape that culture?
 
 Leaders have to use the technology themselves: experiment, push the boundaries and learn what works. When people see that AI matters to you, it sets the tone and encourages others to engage with it.
 
@@ -38,6 +44,8 @@ Gilbert + Tobin has always been willing to lean into new technology. What has be
 *“Getting started yourself…sets the tone and encourages others.”*
 
 
+## You have made ChatGPT central to your own work. What have you learned from what you’ve built?
+
 To help manage my workload more effectively, I created a “digital twin” through a custom GPT (now shifting to Plugins) using examples of my writing, feedback I had received, context about the firm and the way I like to work. It started as a tool for me and became more valuable when I shared it with my direct reports.
 
 My team is now able to use it to get “my feedback”, effectively, via ChatGPT. It lets them test their thinking against my context and working style before coming to me. It does not make decisions or speak for me; it helps our conversations start from a stronger place.
@@ -45,6 +53,8 @@ My team is now able to use it to get “my feedback”, effectively, via ChatGPT
 I also used ChatGPT Work in a confidential annual review process involving our 120 partners. I asked it to update files with data from a spreadsheet, create PDFs and bundle the finished material. It completed the work in minutes.
 
 With a product as powerful as ChatGPT Work, it’s important to have the right admin controls behind the scenes, and it now provides detailed, granular data on usage. When I checked the usage dashboard afterwards, the cost for that annual review work was about $62. That was a good trade for the time I saved – and for work that would otherwise have required several other people over multiple days.
+
+## What advice would you give other CEOs beginning this journey?
 
 Start by using the technology yourself. Experiment with real work, understand its limitations and show your people that learning matters.
 

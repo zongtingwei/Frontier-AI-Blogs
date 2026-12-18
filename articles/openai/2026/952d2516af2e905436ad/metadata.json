@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:51.900Z",
+  "sitemap_lastmod": "2026-12-18T00:57:35.098Z",
   "title": "Control Room",
   "published_at": "2026-11-09",
-  "last_attempt_at": "2026-12-17T03:21:56+00:00",
+  "last_attempt_at": "2026-12-18T01:50:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/control-room",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "07ea2aaf37312b06455c20138f6b45ad0d4a0af4810a40eecfc6fdd3c70afa62",
-  "word_count": 1071,
+  "word_count": 1008,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/control-room",
-  "last_checked_at": "2026-12-17T03:21:58+00:00",
+  "last_checked_at": "2026-12-18T01:50:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

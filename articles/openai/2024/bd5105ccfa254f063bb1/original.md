@@ -22,6 +22,8 @@ ChatGPT will choose to search the web based on what you ask, or you can manually
 
 Search will be available at [<u>chatgpt.com</u>(opens in a new window)](https://chatgpt.com/?hints=search), as well as on our [<u>desktop and mobile apps</u>](https://openai.com/chatgpt/download/). All ChatGPT Plus and Team users, as well as SearchGPT waitlist users, will have access today. Enterprise and Edu users will get access in the next few weeks. We’ll roll out to all Free users over the coming months.
 
+## Designed to get you to a better answer
+
 Getting useful answers on the web can take a lot of effort. It often requires multiple searches and digging through links to find quality sources and the right information for you.
 
 Now, chat can get you to a better answer: Ask a question in a more natural, conversational way, and ChatGPT can choose to respond with information from the web. Go deeper with follow-up questions, and ChatGPT will consider the full context of your chat to get a better answer for you.
@@ -31,6 +33,8 @@ Now, chat can get you to a better answer: Ask a question in a more natural, conv
 We also partnered with news and data providers to add up-to-date information and new visual designs for categories like weather, stocks, sports, news, and maps.
 
 “ChatGPT search promises to better highlight and attribute information from trustworthy news sources, benefiting audiences while expanding the reach of publishers like ourselves who produce premium journalism.”
+
+## Go straight to the source
 
 Chats now include links to sources, such as news articles and blog posts, giving you a way to learn more. Click the Sources button below the response to open a sidebar with the references.
 
@@ -43,6 +47,8 @@ ChatGPT search connects people with original, high-quality content from the web 
 “As AI reshapes the media landscape, Axel Springer’s partnership with OpenAI opens up tremendous opportunities for innovative advancements. Together, we’re driving new business models that ensure journalism remains both trustworthy and profitable.”
 
 We collaborated extensively with the news industry and carefully listened to feedback from our global publisher partners, including Associated Press, Axel Springer, Condé Nast, Dotdash Meredith, Financial Times, GEDI, Hearst, Le Monde, News Corp, Prisa (El País), Reuters, The Atlantic, Time, and Vox Media. Any website or publisher can [<u>choose to appear</u>(opens in a new window)](https://platform.openai.com/docs/bots) in ChatGPT search. If you’d like to share feedback, please email us at [<u>publishers-feedback@openai.com</u>](mailto:publishers-feedback@openai.com).
+
+## How it works and what comes next
 
 The search model is a fine-tuned version of GPT‑4o, post-trained using novel synthetic data generation techniques, including [<u>distilling outputs</u>](https://openai.com/index/api-model-distillation/) from OpenAI o1‑preview. ChatGPT search leverages third-party search providers, as well as content provided directly by our partners, to provide the information users are looking for. Learn more [<u>here</u>(opens in a new window)](https://help.openai.com/en/articles/9237897).
 

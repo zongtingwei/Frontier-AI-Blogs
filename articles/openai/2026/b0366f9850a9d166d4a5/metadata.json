@@ -9,39 +9,43 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-12-15T23:32:28.768Z",
+  "sitemap_lastmod": "2026-12-17T17:01:23.133Z",
   "title": "Helping older adults use AI in everyday life",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-12-16T03:41:08+00:00",
+  "last_attempt_at": "2026-12-18T01:50:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
   "description": "OpenAI and AARP are bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities to build practical AI skills safely.",
   "author": null,
   "resources": [
+    "https://cdn.openai.com/pdf/5dfff4fd-7c07-46ce-8387-317e45326d1b/older-americans-jam-after-action-report.pdf",
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2bc81b5d2b6487a5944fdb38347faaddd3aed4a5dee9f30d59ad8baeb961af9b",
-  "word_count": 501,
+  "content_hash": "aa2b4a6743add32310196390f3a09751be24d370d911ef4bacf5e70fecde812b",
+  "word_count": 504,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "For older adults, that can mean getting help planning a trip, understanding a confusing letter or bill, spotting a possible scam, pursuing a new hobby, or staying connected with family and loved ones."
+    "productivity": "getting help planning a trip, understanding a confusing letter or bill, spotting a possible scam, pursuing a new hobby, or staying connected with family"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-  "last_checked_at": "2026-12-16T03:41:13+00:00",
+  "last_checked_at": "2026-12-18T01:50:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:44+00:00",
-  "content_updated_at": "2026-11-13T05:10:44+00:00",
+  "content_updated_at": "2026-12-18T01:50:22+00:00",
   "path": "articles/openai/2026/b0366f9850a9d166d4a5",
   "feed_published_at": "2026-09-16",
-  "classification_input_hash": "669423bc6d5ab77e7583e286e95b98153b5c4df7e83dae2f718e0fbba7749c4e",
   "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/5dfff4fd-7c07-46ce-8387-317e45326d1b/older-americans-jam-after-action-report.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
@@ -50,5 +54,6 @@
   "page_published_at": "2026-09-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "511b0ea01e3b5b7d1974b8d924f5db8ba521ac78399fc64cb2d246ce13818ba1"
 }

@@ -10,9 +10,13 @@ Customer success work blends relationship management with operational follow-thr
 
 ChatGPT helps reduce that overhead by turning scattered inputs into clear, structured outputs so teams can focus more on customers and less on coordination.
 
+## Why customer success teams use ChatGPT
+
 - **Turns scattered customer context into a clear plan.** CSMs often have the information—they just don’t have it in one place. ChatGPT can synthesize notes, emails, and product signals into a simple view of goals, current state, risks, and a concrete action plan you can share internally and with the customer.
 - **Makes customer communication clearer and easier to act on.** Follow-ups, escalations, and QBR narratives need to be concise, accurate, and aligned to outcomes. ChatGPT can draft structured first-pass messaging that clearly outlines what was discussed, what’s recommended, and what happens next—so you spend time validating, not formatting.
 - **Run a steadier operating cadence across accounts.** Work like onboarding, health checks, and renewals repeats across accounts. ChatGPT helps standardize templates and outputs so customers get a more consistent experience and internal teams know what to expect.
+
+## Use cases for customer success teams
 
 | **Area** | **Common scenarios** | **What ChatGPT can produce** | 
 |---|---|---|
@@ -24,11 +28,15 @@ ChatGPT helps reduce that overhead by turning scattered inputs into clear, struc
 | Renewals and expansion | Manage renewals and identify growth opportunities. | Renewal plans, value summaries, expansion angles, and stakeholder mapping. | 
 | Voice of customer | Collect feedback, analyze themes, and prioritize requests. | Theme analysis, VOC summaries, impact framing, and request write-ups. | 
 
+## How teams get the most value
+
 Deep research and connected sources are most effective when they help you build a complete picture of the account and turn it into clear communication. Use them to combine inputs like product usage, past conversations, stakeholder context, and recent developments into a single, structured view before a renewal, escalation, or executive check-in.
 
 It’s also especially useful for content creation in the flow of work: turning meeting notes into recaps, adapting updates for different audiences, and drafting success plans or renewal summaries.
 
 The best results come when teams use both sides of the tool—research to understand what’s happening in the account, and content creation to communicate it clearly and move the relationship forward.
+
+## Key features for customer success teams
 
 | **Feature**  | **How customer success teams use it** | 
 |---|---|
@@ -38,6 +46,8 @@ The best results come when teams use both sides of the tool—research to unders
 | [**Apps or files**](https://openai.com/academy/working-with-files/): Bring in internal context. | Build a unified account view across tools. Turn transcripts from customer conversations into actionable follow-ups. Summarize customer email threads into a clean decision brief. | 
 | [**Deep research or search**](https://openai.com/academy/research/): Bring in external context. | Write an account intelligence briefing before a QBR. Draft competitive positioning before a renewal. Diagnosing churn risk based on external market signals. | 
 | [**Image generation**](https://openai.com/academy/image-generation/): Create and refine visual content to make materials more engaging. | Create simple visuals to explain adoption progress, success plans, or account health in internal reviews. Generate polished graphics for customer presentations, business reviews, or enablement materials. Mock up lightweight diagrams that help illustrate a workflow, rollout plan, or stakeholder journey. Produce visual aids for training, onboarding sessions, or internal playbooks used by the success team. | 
+
+## Measuring impact
 
 For customer success leaders, impact often shows up first in the team’s operating rhythm—faster follow-ups, more consistent recaps, stronger renewal and risk summaries, and less time spent stitching together context.
 

@@ -10,6 +10,8 @@ ChatGPT works best when you treat it less like a search box and more like a coll
 
 In this section, you’ll learn two simple ways to personalize ChatGPT so it behaves more like a reliable teammate: **Custom instructions** and **Memory**.
 
+## Custom instructions
+
 **Custom instructions** tell ChatGPT what it should know about you and how you prefer it to respond. These settings apply to new conversations until you change, disable, or remove them.
 
 Even small details can meaningfully improve results, such as:
@@ -25,6 +27,8 @@ Open your [**Personalization**(opens in a new window)](https://chatgpt.com/#sett
 
 See the [**custom instructions FAQ**(opens in a new window)](https://help.openai.com/articles/8096356-chatgpt-custom-instructions) for more details.
 
+## Memory
+
 **Memory** helps ChatGPT remember details you *choose to share* so future replies can feel more tailored—without you re-explaining the basics each time. It can store information you explicitly ask it to remember, and (if enabled) use recent conversation context to respond more helpfully. This can improve relevance over time as ChatGPT builds a clearer picture of what you need.
 
 You can also manage Memory directly in conversation:
@@ -38,6 +42,8 @@ Open **Personalization**(opens in a new window) **> Memory** to see and manage w
 **Tip:** Memory works best for for recurring context (your role, common projects, preferences). Avoid saving one-off details that won’t matter later.
 
 See the [**Memory FAQ**(opens in a new window)](https://help.openai.com/articles/8590148-memory-faq) for more details.
+
+## Other tools
 
 As you get more comfortable with chats, you may notice certain tasks or workflows you repeat often. This is where tools like [skills](https://openai.com/academy/skills/) can help.
 

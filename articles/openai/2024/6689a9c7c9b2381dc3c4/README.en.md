@@ -1,17 +1,17 @@
-# Democratic Inputs to AI Grant Program: Lessons Learned and Implementation Plans
+# Democratic Inputs to AI grant program: lessons learned and implementation plans
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-01-16
 
-The article reviews OpenAI's funding of 10 teams exploring democratic AI governance, covering deliberation interfaces, crowdsourced auditing, preference elicitation, and rule formation for model behavior, with project code released. Pilots found that public opinions shift, digital and language gaps affect recruitment, majority rule can ignore strongly held minority views, and AI involvement in policy formation requires transparency; OpenAI therefore planned a Collective Alignment team to connect public input collection with model behavior shaping.
+OpenAI reports progress on its 'Democratic Inputs to AI' grant program: from nearly 1,000 applications, 10 teams were selected, each receiving $100,000 to design democratic methods for deciding rules for AI systems. Key findings include that public opinions often shift, the digital divide makes participants skew optimistic and recruitment difficult, highly supported policy options can still be found among polarized groups, and there is a tension between reaching consensus and representing diverse views. OpenAI also announced a new 'Collective Alignment' team to build an end-to-end process for collecting public input and using it to shape model behavior.
 
 ## Practical use
 
-Offers practical reference for designing public participatory AI governance, especially on participant coverage, opinion intensity, minority view preservation, process documentation, and the role of final human decisions.
+Provides concrete details on ten public-participation approaches to AI governance (such as video deliberation interfaces, crowdsourced auditing, and algebraic representation guarantees), their test results and limitations, and where the project code is published, useful for designing public consultation or alignment processes.
 
 ## Evidence and limitations
 
-Conclusions come from exploratory pilots by different teams, with recruitment bias and language/tool limitations affecting representativeness; localized support does not represent global consensus, and the end-to-end pipeline from public input to model influence was still in planning.
+Each team's results come from self-reported small-scale pilots, e.g., Collective Dialogues' support-rate data is based on its particular participant sample; some projects face inadequate cross-language tool performance and digital-divide constraints. The implementation plans reflect the blog's timing and do not indicate actual later outcomes.
 
 [Source](https://openai.com/index/democratic-inputs-to-ai-grant-program-update)

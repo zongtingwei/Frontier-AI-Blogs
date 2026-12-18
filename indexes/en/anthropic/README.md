@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,664 blog posts** · **1,664 English summaries**
+**1,681 blog posts** · **1,681 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,27 +12,27 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 1,012 |
-| [💼 Work & productivity](productivity.md) | 937 |
+| [🧠 LLM research & capabilities](llm.md) | 1,018 |
+| [💼 Work & productivity](productivity.md) | 952 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 70 |
 
 ## Browse by year
 
-[2026 (895)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (414)](by-year/undated.md)
+[2026 (909)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (417)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;16 | [Claude for Word Lists Redlines in One Place](../../../articles/anthropic/2026/edc139bf73dc797804fd/README.en.md) | [↗](https://claude.com/changelog/claude-for-word-redlining) | [Chinese](../../../articles/anthropic/2026/edc139bf73dc797804fd/README.md) |
-| 2026&#8209;12&#8209;16 | [Advancing the Model Hardware Standard with Arm](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.en.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) | [Chinese](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md) |
-| 2026&#8209;12&#8209;16 | [Claude for Microsoft 365 Update: Outlook Now Generally Available Plus Word and PowerPoint Improvements](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.en.md) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) | [Chinese](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.md) |
-| 2026&#8209;12&#8209;16 | [How the Claude Code team uses Artifacts](../../../articles/anthropic/2026/a7700370014aade4c01c/README.en.md) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) | [Chinese](../../../articles/anthropic/2026/a7700370014aade4c01c/README.md) |
-| 2026&#8209;12&#8209;16 | [MCP Tunnels Become Generally Available on Claude Enterprise](../../../articles/anthropic/2026/8ea281e59384e48dc265/README.en.md) | [↗](https://claude.com/changelog/mcp-tunnels-is-generally-available) | [Chinese](../../../articles/anthropic/2026/8ea281e59384e48dc265/README.md) |
-| 2026&#8209;12&#8209;16 | [Rethinking Claude Code best practices](../../../articles/anthropic/2026/8a87dc44398f8e832463/README.en.md) | [↗](https://claude.dev/blog/rethinking-claude-code-best-practices) | [Chinese](../../../articles/anthropic/2026/8a87dc44398f8e832463/README.md) |
-| 2026&#8209;12&#8209;16 | [OpenTelemetry Tracing Becomes Generally Available on Claude Platform](../../../articles/anthropic/2026/896d0c6affc8dc186e40/README.en.md) | [↗](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available) | [Chinese](../../../articles/anthropic/2026/896d0c6affc8dc186e40/README.md) |
-| 2026&#8209;12&#8209;16 | [Claude Enterprise Security Center Adds Microsoft 365 Controls](../../../articles/anthropic/2026/8562198e480fc0cae69f/README.en.md) | [↗](https://claude.com/changelog/security-center-covers-microsoft-365) | [Chinese](../../../articles/anthropic/2026/8562198e480fc0cae69f/README.md) |
-| 2026&#8209;12&#8209;16 | [Let users sign up and connect to your plugin with their Claude account](../../../articles/anthropic/2026/6975bd1651651b32638c/README.en.md) | [↗](https://claude.com/resources/articles/connect-plugins-with-claude-account) | [Chinese](../../../articles/anthropic/2026/6975bd1651651b32638c/README.md) |
-| 2026&#8209;12&#8209;16 | [Rust SDK for the Claude API Enters Public Beta](../../../articles/anthropic/2026/6780146caf69b316b600/README.en.md) | [↗](https://claude.com/changelog/rust-sdk-for-claude-api) | [Chinese](../../../articles/anthropic/2026/6780146caf69b316b600/README.md) |
-| 2026&#8209;12&#8209;16 | [Claude Accounts Supported for Plugin Sign-In](../../../articles/anthropic/2026/62bc23751206d6b7feab/README.en.md) | [↗](https://claude.com/changelog/sign-in-with-claude-is-now-available) | [Chinese](../../../articles/anthropic/2026/62bc23751206d6b7feab/README.md) |
-| 2026&#8209;12&#8209;16 | [File Transfers with Managed MCP Servers](../../../articles/anthropic/2026/5d932221e114f9f0878e/README.en.md) | [↗](https://claude.com/changelog/desktop-3p-mcp-file-transfers) | [Chinese](../../../articles/anthropic/2026/5d932221e114f9f0878e/README.md) |
+| 2026&#8209;12&#8209;17 | [Claude Motion Becomes Generally Available with Code-Based Animation Editing](../../../articles/anthropic/2026/ca6e11cf433615c07d10/README.en.md) | [↗](https://claude.com/changelog/claude-motion-is-now-generally-available) | [Chinese](../../../articles/anthropic/2026/ca6e11cf433615c07d10/README.md) |
+| 2026&#8209;12&#8209;17 | [How to evaluate new models: four best practices from six teams](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.en.md) | [↗](https://claude.com/resources/articles/how-teams-evaluate-new-models) | [Chinese](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.md) |
+| 2026&#8209;12&#8209;17 | [Enterprise Frontier Safeguards Beta Supports Zero Data Retention](../../../articles/anthropic/2026/c869d974daff0290c539/README.en.md) | [↗](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta) | [Chinese](../../../articles/anthropic/2026/c869d974daff0290c539/README.md) |
+| 2026&#8209;12&#8209;17 | [Claude Sheets Launches with Dynamic Spreadsheet Features](../../../articles/anthropic/2026/ac1855c3cea396860a1f/README.en.md) | [↗](https://claude.com/changelog/claude-sheets-is-generally-available) | [Chinese](../../../articles/anthropic/2026/ac1855c3cea396860a1f/README.md) |
+| 2026&#8209;12&#8209;17 | [The path to an AI-native SDLC: where and how to start](../../../articles/anthropic/2026/a68c2200641f13586619/README.en.md) | [↗](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) | [Chinese](../../../articles/anthropic/2026/a68c2200641f13586619/README.md) |
+| 2026&#8209;12&#8209;17 | [Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](../../../articles/anthropic/2026/9cf48390637806f7ae5f/README.en.md) | [↗](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards) | [Chinese](../../../articles/anthropic/2026/9cf48390637806f7ae5f/README.md) |
+| 2026&#8209;12&#8209;17 | [Dictate with quick write](../../../articles/anthropic/2026/8e839587748c356de25e/README.en.md) | [↗](https://claude.com/changelog/dictate-with-quick-write) | [Chinese](../../../articles/anthropic/2026/8e839587748c356de25e/README.md) |
+| 2026&#8209;12&#8209;17 | [Smart Reports MCP Beta for Enterprise Analytics](../../../articles/anthropic/2026/7473cbb83c89fd0a0db9/README.en.md) | [↗](https://claude.com/changelog/smart-reports-mcp) | [Chinese](../../../articles/anthropic/2026/7473cbb83c89fd0a0db9/README.md) |
+| 2026&#8209;12&#8209;17 | [Claude Whiteboards Collaboration Reaches General Availability](../../../articles/anthropic/2026/4e13588ce150b46c1989/README.en.md) | [↗](https://claude.com/changelog/claude-whiteboards-is-now-generally-available) | [Chinese](../../../articles/anthropic/2026/4e13588ce150b46c1989/README.md) |
+| 2026&#8209;12&#8209;17 | [Claude Data Certified Queries and Live Sharing Become Generally Available](../../../articles/anthropic/2026/34736dd4fa459ccd4ef4/README.en.md) | [↗](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga) | [Chinese](../../../articles/anthropic/2026/34736dd4fa459ccd4ef4/README.md) |
+| 2026&#8209;12&#8209;17 | [Talk instead of type with Claude in more apps and languages](../../../articles/anthropic/2026/2fc4686162fc2a23d10d/README.en.md) | [↗](https://claude.com/resources/articles/talk-instead-of-type) | [Chinese](../../../articles/anthropic/2026/2fc4686162fc2a23d10d/README.md) |
+| 2026&#8209;12&#8209;17 | [How T-Mobile uses Claude to reimagine the customer experience: T-Mix, NexCode, and MIRA](../../../articles/anthropic/2026/2a02f058de2508065992/README.en.md) | [↗](https://claude.com/resources/articles/how-t-mobile-uses-claude) | [Chinese](../../../articles/anthropic/2026/2a02f058de2508065992/README.md) |

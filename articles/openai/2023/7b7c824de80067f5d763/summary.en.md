@@ -1,30 +1,29 @@
 ---
 article_id: 7b7c824de80067f5d763
-source_content_hash: 06225039e73b01d12782f74e728c3bba1190d64bbac80c740dd733eb41afcd23
-source_summary_hash: 94638e049eb74a6ec4b07a7236db6d00223f76fdefedbbc999ed57cf782125a6
-generated_at: '2026-11-13T10:55:54+00:00'
+source_content_hash: 53ad236511eb2dd6c30085fab8177985be58bf47aeea1197058d9ee10a6845ff
+source_summary_hash: 803d063729fe36040a96ee0c044f1ffc3b6f36bd657db5a8c1d5e667a3d6ff64
+generated_at: '2026-12-18T01:59:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our rewards range from $200 for low-severity findings to up to $20,000
-  for exceptional discoveries.
+source_anchor: rewards range from $200 for low-severity findings to up to $20,000
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: e470f55d81def8a106f51e9830adf26bee30ad476bc25662274db3de8fcb5741
+  checked_at: '2026-12-18T02:00:46+00:00'
+  input_hash: 66e8f4371cac282d01f4d72d84684a02da172c2a13668afbc7974775553fbd17
 ---
 
 # Announcing OpenAI's Bug Bounty Program
 
-OpenAI announced a bug bounty program inviting security researchers, ethical hackers, and tech enthusiasts to report vulnerabilities and security flaws in its systems, supporting coordinated disclosure and security improvements through rewards. At the time, the program was managed via Bugcrowd, which handled submissions and payouts. Rewards were set by severity and impact, ranging from $200 for low-severity findings to up to $20,000 for exceptional discoveries, with detailed participation rules on the program page.
+OpenAI announced a Bug Bounty Program inviting security researchers and ethical hackers to report vulnerabilities, bugs, or security flaws in its systems. The program is run in partnership with the Bugcrowd platform, which manages submissions and rewards, with participation details on the Bugcrowd program page. Rewards are based on the severity and impact of the reported issue, ranging from $200 for low-severity findings to up to $20,000 for exceptionally significant discoveries.
 
 ## Practical use
 
-Helps security researchers understand the reporting channel, reward range, and rules at the time, and offers a reference for organizations designing external vulnerability collaboration mechanisms.
+Helps security researchers understand how to participate, where to submit reports, and the reward range, so they can decide whether to file vulnerability reports on OpenAI systems via Bugcrowd.
 
 ## Evidence and limitations
 
-This is a program announcement; it does not list the full testing scope, exclusions, or detailed reward criteria, and provides no evidence of fix outcomes. Current rules and payouts cannot be confirmed from it.
+The post is an announcement reflecting the program at launch; specific reward criteria and participation rules are governed by the detailed guidelines on the Bugcrowd program page, and the post does not specify which products or services are covered.
 
 [Source](https://openai.com/index/bug-bounty-program)

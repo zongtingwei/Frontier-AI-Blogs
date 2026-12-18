@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:54.847Z",
+  "sitemap_lastmod": "2026-12-18T01:24:21.929Z",
   "title": "Harvey turns legal context into stronger drafts with GPT‑6 Astra",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-12-09T00:45:56+00:00",
+  "last_attempt_at": "2026-12-18T01:50:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
@@ -22,27 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "1ca7bfd19015cb20a0a103ee4a3eca9c34d1c9a5fb60f7f66bd94831a5500ab7",
-  "word_count": 249,
+  "content_hash": "723b4b940e8dcfdda4ed6247f41fc603f3ac390b4c710aaf32327bc6a4e62555",
+  "word_count": 259,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Compared with other models, Harvey has seen substantial improvements in document formatting and context awareness with GPT‑6 Astra",
     "productivity": "Harvey uses GPT‑6 Astra to help lawyers analyze, synthesize, and draft from the information that shapes a matter"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
-  "last_checked_at": "2026-12-09T00:46:01+00:00",
+  "last_checked_at": "2026-12-18T01:50:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
-  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-12-18T01:50:20+00:00",
   "path": "articles/openai/2026/52b80abd4e046c041ffb",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "50f41c18a385adca3793ea4d992cf793a5d548822e10782385e6521e237317d0",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +49,6 @@
   ],
   "page_published_at": "2026-09-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "539df0c2999ec7b89ed1dc185cb76448245cbc1851b88d699e634ec6a067a6ee"
 }

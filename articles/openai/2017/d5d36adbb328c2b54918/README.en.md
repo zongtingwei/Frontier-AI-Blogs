@@ -4,14 +4,14 @@
 
 Published: 2017-03-24
 
-The article introduces evolution strategies (ES), which perturb policy network parameters directly and optimize via black-box search based on cumulative reward, requiring no backpropagation and enabling large-scale parallel training with low communication overhead. OpenAI reports that ES matches some reinforcement learning baselines on Atari and MuJoCo, with simulated humanoid walking trained on 1,440 CPU cores in just 10 minutes. The article distinguishes training time from data efficiency, noting that ES generally requires more environment samples in the comparisons shown.
+OpenAI describes using evolution strategies (ES) to optimize policy network parameters: each iteration perturbs the parameter vector with Gaussian noise to generate roughly 100 candidates, independently evaluates each candidate's total return, and updates parameters as a return-weighted sum, requiring no backpropagation. On MuJoCo and Atari benchmarks, ES trained a 3D humanoid walker in 10 minutes on 1,440 CPU cores (versus about 10 hours for A3C on 32 cores), and 720 cores for 1 hour on Atari matched A3C trained for a day, though ES is at least about 10x less efficient per sample. Advantages include high parallelism (only scalars need to be communicated), fewer hyperparameters, and robustness to sparse rewards; a key limitation is that parameter perturbations must change behavior to produce gradient signal.
 
 ## Practical use
 
-It helps readers evaluate the difference between parameter-space and action-space exploration, and the trade-off of spending more samples for shorter wall-clock experiments when simulation is cheap and parallel resources are plentiful.
+Helps researchers evaluate ES as an alternative in distributed RL settings; the post includes a short code example of the core algorithm and open-sourced a GitHub starter codebase and paper (arXiv:1703.03864) for reproduction.
 
 ## Evidence and limitations
 
-The time comparisons used different scales of compute and do not imply better performance at equal compute; parameter perturbations may also lack effective exploration signals, and the conclusions do not apply to supervised learning where gradients can be computed directly via backpropagation.
+The conclusions apply only to RL settings requiring sampled estimates of expected reward gradients; supervised learning is unaffected, and using ES to estimate gradients on MNIST can be up to 1000x slower than backpropagation. Results were OpenAI's experimental report at the time: ES did not beat TRPO on some MuJoCo tasks and struggled with exploration on tasks like Montezuma's Revenge.
 
 [Source](https://openai.com/index/evolution-strategies)

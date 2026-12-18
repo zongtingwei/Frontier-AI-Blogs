@@ -18,6 +18,8 @@ ES is easy to implement and scale. Running on a computing cluster of 80 machines
 
 In what follows, we’ll first briefly describe the conventional RL approach, contrast that with our ES approach, discuss the tradeoffs between ES and RL, and finally highlight some of our experiments.
 
+## Reinforcement learning
+
 Let’s briefly look at how RL works. Suppose we are given some environment (e.g. a game) that we’d like to train an agent on. To describe the behavior of the agent, we define a policy function (the brain of the agent), which computes how the agent should act in any given situation. In practice, the policy is usually a neural network that takes the current state of the game as an input and calculates the probability of taking any of the allowed actions. A typical policy function might have about 1,000,000 parameters, so our task comes down to finding the precise setting of these parameters such that the policy plays well (i.e. wins a lot of games).
 
 ![First Graphic 1](https://images.ctfassets.net/kftzwdyauwt9/6cb645c7-53be-4883-1c861bf1b012/4ec8139b180cc110dd4fc718953b117e/first-graphic-1.png?w=3840&q=90&fm=webp)
@@ -31,6 +33,8 @@ The training process for the policy works as follows. Starting from a random ini
 This diagram suggests a recipe for how we can improve the policy; whatever we happened to do leading up to the green states was good, and whatever we happened to do in the states leading up to the red areas was bad. We can then use backpropagation to compute a small update on the network’s parameters that would make the green actions more likely in those states in the future, and the red actions less likely in those states in the future. We expect that the updated policy works a bit better as a result. We then iterate the process: collect another batch of episodes, do another update, etc.
 
 **Exploration by injecting noise in the actions**. The policies we usually use in RL are stochastic, in that they only compute probabilities of taking any action. This way, during the course of training, the agent may find itself in a particular state many times, and at different times it will take different actions due to the sampling. This provides the signal needed for learning; some of those actions will lead to good outcomes, and get encouraged, and some of them will not work out, and get discouraged. We therefore say that we introduce exploration into the learning process by injecting noise into the agent’s actions, which we do by sampling from the action distribution at each time step. This will be in contrast to ES, which we describe next.
+
+## Evolution strategies
 
 **On “Evolution”**. Before we dive into the ES approach, it is important to note that despite the word “evolution”, ES has very little to do with biological evolution. Early versions of these techniques may have been inspired by biological evolution and the approach can, on an abstract level, be seen as sampling a population of individuals and allowing the successful individuals to dictate the distribution of future generations. However, the mathematical details are so heavily abstracted away from biological evolution that it is best to think of ES as simply a class of black-box stochastic optimization techniques.
 
@@ -46,6 +50,8 @@ Above: ES optimization process, in a setting with only two parameters and a rewa
 
 **Injecting noise in the parameters**. Notice that the objective is identical to the one that RL optimizes: the expected reward. However, RL injects noise in the action space and uses backpropagation to compute the parameter updates, while ES injects noise directly in the parameter space. Another way to describe this is that RL is a “guess and check” on actions, while ES is a “guess and check” on parameters. Since we’re injecting noise in the parameters, it is possible to use deterministic policies (and we do, in our experiments). It is also possible to add noise in both actions and parameters to potentially combine the two approaches.
 
+## Tradeoffs between ES and RL
+
 ES enjoys multiple advantages over RL algorithms (some of them are a little technical):
 
 - **No need for backpropagation**. ES only requires the forward pass of the policy and does not require backpropagation (or value function estimation), which makes the code shorter and between 2-3 times faster in practice. On memory-constrained systems, it is also not necessary to keep a record of the episodes for a later update. There is also no need to worry about exploding gradients in RNNs. Lastly, we can explore a much larger function class of policies, including networks that are not differentiable (such as in binary networks), or ones that include complex modules (e.g. pathfinding, or various optimization layers).
@@ -55,6 +61,8 @@ ES enjoys multiple advantages over RL algorithms (some of them are a little tech
 - **Credit assignment over long time scales**. By studying both ES and RL gradient estimators mathematically we can see that ES is an attractive choice especially when the number of time steps in an episode is long, where actions have longlasting effects, or if no good value function estimates are available.
 
 Conversely, we also found some challenges to applying ES in practice. One core problem is that in order for ES to work, adding noise in parameters must lead to different outcomes to obtain some gradient signal. As we elaborate on in our paper, we found that the use of virtual batchnorm can help alleviate this problem, but further work on effectively parameterizing neural networks to have variable behaviors as a function of noise is necessary. As an example of a related difficulty, we found that in Montezuma’s Revenge, one is very unlikely to get the key in the first level with a random network, while this is occasionally possible with random actions.
+
+## ES is competitive with RL
 
 We compared the performance of ES and RL on two standard RL benchmarks: MuJoCo control tasks and Atari game playing. Each MuJoCo task (see examples below) contains a physically-simulated articulated figure, where the policy receives the positions of all joints and has to output the torques to apply at each joint in order to move forward. Below are some example agents trained on three MuJoCo control tasks, where the objective is to move forward:
 
@@ -81,6 +89,8 @@ In particular, note that the submarine in Seaquest correctly learns to go up whe
 ES is an algorithm from the neuroevolution literature, which has a long history in AI and a complete literature review is beyond the scope of this post. However, we encourage an interested reader to look at [Wikipedia(opens in a new window)](https://en.wikipedia.org/wiki/Neuroevolution), [Scholarpedia(opens in a new window)](http://www.scholarpedia.org/article/Neuroevolution), and Jürgen Schmidhuber’s [review article (Section 6.6)(opens in a new window)](https://arxiv.org/abs/1404.7828). The work that most closely informed our approach is [Natural Evolution Strategies(opens in a new window)](http://www.jmlr.org/papers/volume15/wierstra14a/wierstra14a.pdf) by Wierstra et al. 2014. Compared to this work and much of the work it has inspired, our focus is specifically on scaling these algorithms to large-scale, distributed settings, finding components that make the algorithms work better with deep neural networks (e.g. [virtual batch norm(opens in a new window)](https://arxiv.org/abs/1606.03498)), and evaluating them on modern RL benchmarks.
 
 It is also worth noting that neuroevolution-related approaches have seen some recent resurgence in the machine learning literature, for example with [HyperNetworks(opens in a new window)](https://arxiv.org/abs/1609.09106), [“Large-Scale Evolution of Image Classifiers”(opens in a new window)](https://arxiv.org/abs/1703.01041) and [“Convolution by Evolution”(opens in a new window)](https://arxiv.org/abs/1606.02580).
+
+## Conclusion
 
 Our work suggests that neuroevolution approaches can be competitive with reinforcement learning methods on modern agent-environment benchmarks, while offering significant benefits related to code complexity and ease of scaling to large-scale distributed settings. We also expect that more exciting work can be done by revisiting other ideas from this line of work, such as indirect encoding methods, or evolving the network structure in addition to the parameters.
 

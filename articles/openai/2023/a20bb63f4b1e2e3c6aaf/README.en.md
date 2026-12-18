@@ -4,14 +4,14 @@
 
 Published: 2023-11-09
 
-The blog introduces OpenAI Data Partnerships, a program to work with organizations to produce public or private datasets for AI model training. At the time, OpenAI reported collaborations with the Icelandic government and Miðeind ehf to improve GPT-4's Icelandic, and with Free Law Project to incorporate legal documents. The program covered open-source and private datasets, supported multiple modalities (text, images, audio, video), and stated it would not accept datasets containing sensitive or personal information or third-party data.
+The post introduces OpenAI Data Partnerships, a program to collaborate with organizations on producing public and private datasets for AI training. It solicits large-scale data reflecting human society that is not yet publicly available, in any modality (text, image, audio, video), with a stated preference for long-form or conversational data expressing human intent; OpenAI says it can use its OCR and ASR technologies to help with digitization and cleaning, and it does not accept content containing sensitive or personal information or third-party data. Collaboration takes two forms—open-source datasets and private datasets—and at the time OpenAI reported partnerships with the Icelandic government and Miðeind ehf, as well as Free Law Project.
 
 ## Practical use
 
-Useful for understanding the program's data collaboration models, existing partnerships, and requirements on data types and formats, as a reference for organizations considering training-data collaborations with AI companies.
+Useful for understanding what data types the program sought, its two collaboration modes, and the scope of data-processing support, helping organizations judge whether their data fits such partnerships.
 
 ## Evidence and limitations
 
-An editor's note stated the program was no longer accepting submissions, so the described arrangements reflect only the blog's publication time. The Icelandic and legal-document outcomes are company-reported, with no independent evaluations attached.
+An editor's note states the program no longer accepts submissions; the cited partnership outcomes (e.g., improved Icelandic in GPT-4) are company-reported, with no evaluation results attached.
 
 [Source](https://openai.com/index/data-partnerships)

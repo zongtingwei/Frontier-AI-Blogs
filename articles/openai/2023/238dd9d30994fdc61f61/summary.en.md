@@ -1,30 +1,30 @@
 ---
 article_id: 238dd9d30994fdc61f61
-source_content_hash: f9bcdf0d9fe255814d54412b173a2f4b09cb22f1a112bea609bfc2f34f924ab9
-source_summary_hash: fbbf0d9133ff837816a60c803faa7401e5ebbcebc3b20eb84e1c70352ba5a381
-generated_at: '2026-11-13T10:51:02+00:00'
+source_content_hash: 34fd358eda2a709485b45bdf149485bcc7f52f5a178449c5a19161412d8ab03e
+source_summary_hash: d574b27f76cc60899408c6126603de1f8e515added72fccc202a23524e7adb3e
+generated_at: '2026-12-18T01:59:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Third, we need the technical capability to make a superintelligence
-  safe.
+source_anchor: any effort above a certain capability (or resources like compute) threshold
+  will need to be subject
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: d9a56977f0a5f0a6dd0f94fa2177fe9f6ee49381fb85042bf59b866b02e1fdf5
+  checked_at: '2026-12-18T02:00:47+00:00'
+  input_hash: 1a591fb4afb697bf5d4d1b69dc8f9e93a195d8c3091cecd93c2ebdea83c03a03
 ---
 
-# Governance of superintelligence
+# Governance of Superintelligence
 
-The article proposes three initial directions for governing superintelligence: coordinating leading developers, building an international oversight body akin to the IAEA, and solving technical safety problems. It recommends inspections, audits, and deployment constraints for projects exceeding capability or compute thresholds, while exempting below-threshold companies and open-source projects from such heavy regulation. For the behavior boundaries and deployment of the most powerful systems, the authors argue for strong public oversight, while acknowledging that democratic decision-making mechanisms remain undecided.
+OpenAI outlines its initial thinking on governing superintelligence—future systems well beyond AGI—claiming AI could exceed expert-level performance in most domains within a decade. It proposes three points: leading developers should coordinate and slow the growth rate of frontier capabilities; an international agency like the IAEA should inspect, audit, and restrict deployment of projects above capability or compute thresholds, using compute and energy tracking; and technical research on making superintelligence safe is still needed. Models below significant capability thresholds and open-source projects would not need such regulation, deployment decisions for the most powerful systems should have democratic oversight, and the authors argue halting development would require global surveillance and may not be feasible.
 
 ## Practical use
 
-Offers a policy framework that scales governance intensity by capability thresholds and places international coordination, technical alignment, and public participation in one structure.
+Shows the concrete governance framework OpenAI proposed at the time (capability/compute thresholds, the international agency's role, compute and energy tracking, and regulatory exclusions), useful for tracing the intellectual origins of later AI regulation in various countries.
 
 ## Evidence and limitations
 
-These are forward-looking claims; the timing and societal impact of superintelligence are author judgments. No executable designs are given for the international institution, thresholds, or democratic mechanisms.
+This is an opinion/position piece, not a technical paper; its timeline predictions and governance proposals are official conceptions with no experimental evidence, and their implementability has not been tested in practice.
 
 [Source](https://openai.com/index/governance-of-superintelligence)

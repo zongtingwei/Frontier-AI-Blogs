@@ -1,30 +1,29 @@
 ---
 article_id: f56c542f57bec4122afe
-source_content_hash: 174d320b082faf785eda4d7efa8a2620bbd3242e2283608ae97ffa9e6b936b98
-source_summary_hash: e2ae49ff7698f121507f209494863662e6dec094679ce9b8adb5d796f1430969
-generated_at: '2026-11-13T10:56:02+00:00'
+source_content_hash: 1f9e1efe45789f2fbd694863479a2b4aeb4ec97910c1d638b53af0c5293c6855
+source_summary_hash: c5f9d789bcf775e2b94b40d502f58b39b83140a7e463d1ea61b9e41203f5c2cb
+generated_at: '2026-12-18T01:58:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Skills turn the way you already work into reusable workflows that ChatGPT
-  can follow consistently
+source_anchor: Create reusable workflows that guide ChatGPT through recurring tasks.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:19+00:00'
-  input_hash: b3ca58b09ec9eff88556d99cf55a2e7c6b55f5488a42cf4f27f50c19b7490e51
+  checked_at: '2026-12-18T02:00:52+00:00'
+  input_hash: 89fe0b2eff4014b7dd841ea41249aafbaa432fcccefc4b8f729d2fa65a355c5f
 ---
 
 # Using Skills
 
-The article explains how Skills turn repetitive tasks into reusable, shareable workflows, typically consisting of a name and description, SKILL.md instructions, and resources like templates. It distinguishes three use cases—multi-step processes, tool operations, and expression conventions—and recommends clearly defining inputs, outputs, boundaries, and final checks, breaking complex work into small composable skills. Usage methods covered at the time included generating and reviewing a draft before installing, automatic matching or explicit invocation, and sharing when workspace permissions allow.
+This post introduces ChatGPT's Skills feature, letting users define reusable workflows with a name, description, a SKILL.md instruction file, and resources like templates, examples, and tool access, so repeated tasks don't need re-explained steps and formats each time. Building a skill takes four steps: identify a repeatable task, prompt ChatGPT with 'Build me a skill...' to draft instructions, review and install it to the workspace, then use it via automatic triggering or @-mention. SKILL.md is an open Markdown standard that can be shared and versioned across tools; skills, GPTs, and projects respectively cover task workflows, goal-oriented customization, and team collaboration.
 
 ## Practical use
 
-Useful for consolidating frequently pasted prompts and templates into standard workflows, with cross-team examples to clarify a skill's inputs, steps, outputs, and quality checks.
+Readers can follow the four-step process to write skills for their own repetitive tasks, and the post's use-case table offers concrete examples for marketing, sales, finance, engineering, legal, and HR across reusable-process, tool-based, and standards-based skill types. The design advice is to break workflows into small composable skills rather than one large end-to-end skill.
 
 ## Evidence and limitations
 
-The article does not quantify improvements in consistency or accuracy from using skills; installation and sharing depend on workspace settings, and writing process documentation does not by itself verify execution correctness.
+The feature description reflects workspace settings as of the post's publication, and skill sharing and installation are controlled by the workspace owner. The departmental use cases are only suggested prompt examples whose results depend on user input and connected data sources; the post provides no measured outcomes.
 
 [Source](https://openai.com/academy/skills)

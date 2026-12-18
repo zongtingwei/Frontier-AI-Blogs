@@ -14,6 +14,8 @@ Deep learning is an empirical science, and the quality of a group’s infrastruc
 
 In this post, we’ll share how deep learning research usually proceeds, describe the infrastructure choices we’ve made to support it, and open-source [kubernetes-ec2-autoscaler(opens in a new window)](https://github.com/openai/kubernetes-ec2-autoscaler), a batch-optimized scaling manager for Kubernetes. We hope you find this post useful in building your own deep learning infrastructure.
 
+## The use case
+
 A typical deep learning advance starts out as an idea, which you test on a small problem. At this stage, you want to run many ad-hoc experiments quickly. Ideally, you can just SSH into a machine, run a script in screen, and get a result in less than an hour.
 
 Making the model really work usually requires seeing it fail in every conceivable way and finding ways to fix those limitations. (This is similar to building any new software system, where you’ll run your code many times to build an intuition for how it behaves.)
@@ -23,6 +25,8 @@ So deep learning infrastructure must allow users to flexibly introspect models, 
 Once the model shows sufficient promise, you’ll scale it up to larger datasets and more GPUs. This requires long jobs that consume many cycles and last for multiple days. You’ll need careful experiment management, and to be extremely thoughtful about your chosen range of hyperparameters.
 
 The early research process is unstructured and rapid; the latter is methodical and somewhat painful, but it’s all absolutely necessary to get a great result.
+
+## An example
 
 The paper [Improved Techniques for Training GANs(opens in a new window)](https://arxiv.org/abs/1606.03498) began with [Tim Salimans(opens in a new window)](http://timsalimans.com/) devising several ideas for improving [Generative Adversarial Network](https://openai.com/index/generative-models/#gan) training. We’ll describe the simplest of these ideas (which happened to produce the best-looking samples, though not the best semi-supervised learning).
 
@@ -42,6 +46,10 @@ With a larger model and dataset, Ian needed to parallelize the model across mult
 
 Ultimately, while the results were good, they were not as good as we hoped. We’ve tested many hypotheses as to why, but still haven’t cracked it. Such is the nature of science.
 
+## Infrastructure
+
+### Software
+
 ![Infra Img 2](https://images.ctfassets.net/kftzwdyauwt9/e7938cea-0f8a-4722-050ef8024687/fe003fd9f59b4b4901c31fb8050c0557/infra_img_2.png?w=3840&q=90&fm=webp)
 
 A sample of our TensorFlow code
@@ -49,6 +57,8 @@ A sample of our TensorFlow code
 The vast majority of our research code is written in Python, as reflected in [our(opens in a new window)](https://github.com/openai/improved-gan) [open(opens in a new window)](https://github.com/openai/vime)-[source(opens in a new window)](https://github.com/openai/iaf) [projects(opens in a new window)](https://github.com/openai/imitation). We mostly use [TensorFlow(opens in a new window)](https://www.tensorflow.org/) (or [Theano(opens in a new window)](http://deeplearning.net/software/theano/) in special cases) for GPU computing; for CPU we use those or [Numpy(opens in a new window)](http://www.numpy.org/). Researchers also sometimes use higher-level frameworks like [Keras(opens in a new window)](https://keras.io/) on top of TensorFlow.
 
 Like much of the deep learning community, we use Python 2.7. We generally use [Anaconda(opens in a new window)](https://www.continuum.io/anaconda-overview), which has convenient packaging for otherwise difficult packages such as [OpenCV(opens in a new window)](http://opencv.org/) and [performance optimizations(opens in a new window)](https://docs.continuum.io/anaconda/#high-performance) for some scientific libraries.
+
+### Hardware
 
 For an ideal batch job, doubling the number of nodes in your cluster will halve the job’s runtime. Unfortunately, in deep learning, people usually see very [sublinear(opens in a new window)](https://research.googleblog.com/2016/04/announcing-tensorflow-08-now-with.html) speedups from many GPUs. Top performance thus requires top-of-the-line GPUs. We also use quite a lot of CPU for [simulators(opens in a new window)](https://gym.openai.com/envs#box2d), [reinforcement learning environments(opens in a new window)](https://gym.openai.com/envs#atari), or small-scale models (which run no faster on a GPU).
 
@@ -62,6 +72,8 @@ nvidia-smi showing fully loaded Titan Xs
 
 htop on the same physical box showing plenty of spare CPU. We generally run our CPU-intensive workloads separately from our GPU-intensive ones.
 
+### Provisioning
+
 We approach infrastructure like many companies treat product: it must present a simple interface, and usability is as important as functionality. We use a consistent set of tools to manage all of our servers and configure them as identically as possible.
 
 ![Infra Img 5](https://images.ctfassets.net/kftzwdyauwt9/d402e835-f111-40e6-28379f980e29/9914c96270cca97d124bee3faba1a0c9/infra_img_5.png?w=3840&q=90&fm=webp)
@@ -71,6 +83,8 @@ Snippet of our Terraform config for managing Auto Scaling groups. Terraform crea
 We use [Terraform(opens in a new window)](https://www.terraform.io/) to set up our AWS cloud resources (instances, network routes, DNS records, etc). Our cloud and physical nodes run [Ubuntu(opens in a new window)](http://www.ubuntu.com/) and are configured with [Chef(opens in a new window)](https://www.chef.io/chef/). For faster spinup times, we pre-bake our cluster AMIs using [Packer(opens in a new window)](https://www.packer.io/). All our clusters use non-overlapping IP ranges and are interconnected over the public internet with [OpenVPN(opens in a new window)](https://openvpn.net/) on user laptops, and [strongSwan(opens in a new window)](https://www.strongswan.org/) on physical nodes (which act as AWS [Customer Gateways(opens in a new window)](http://docs.aws.amazon.com/AmazonVPC/latest/NetworkAdminGuide/Introduction.html)).
 
 We store people’s home directories, data sets, and results on [NFS(opens in a new window)](https://en.wikipedia.org/wiki/Network_File_System) (on physical hardware) and [EFS(opens in a new window)](https://aws.amazon.com/efs/)/[S3(opens in a new window)](https://aws.amazon.com/s3/) (on AWS).
+
+### Orchestration
 
 Scalable infrastructure often ends up making the simple cases harder. We put equal effort into our infrastructure for small- and large-scale jobs, and we’re actively solidifying our toolkit for making distributed use-cases as accessible as local ones.
 
@@ -83,6 +97,8 @@ Kubernetes requires each job to be a Docker container, which gives us dependency
 Model learning curves in TensorBoard
 
 We expose Kubernetes’s [flannel(opens in a new window)](https://coreos.com/flannel/docs/latest/) network directly to researchers’ laptops, allowing users seamless network access to their running jobs. This is especially useful for accessing monitoring services such as [TensorBoard(opens in a new window)](https://www.tensorflow.org/versions/r0.10/how_tos/summaries_and_tensorboard/index.html). (Our initial approach—which is cleaner from a strict isolation perspective—required people to create a Kubernetes [Service(opens in a new window)](http://kubernetes.io/docs/user-guide/services/) for each port they wanted to expose, but we found that it added too much friction.)
+
+## kubernetes-ec2-autoscaler
 
 Our workload is bursty and unpredictable: a line of research can go quickly from single-machine experimentation to needing 1,000 cores. For example, over a few weeks, one experiment went from an interactive phase on a single Titan X, to an experimental phase on 60 Titan Xs, to needing nearly 1600 AWS GPUs. Our cloud infrastructure thus needs to dynamically provision Kubernetes nodes.
 

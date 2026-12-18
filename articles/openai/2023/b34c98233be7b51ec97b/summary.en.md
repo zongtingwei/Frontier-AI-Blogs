@@ -1,30 +1,30 @@
 ---
 article_id: b34c98233be7b51ec97b
-source_content_hash: 30d574506451e2163f27491f5a7b9b860d101b2b477e33d56fcad20b921191d2
-source_summary_hash: 50181214a3c1258297eb3ee34accd1f24a1264d196363a9cd07727549ffc0a21
-generated_at: '2026-11-13T10:51:23+00:00'
+source_content_hash: c0afbf483bf0dada76a7bd7f9656d1aa1fa863e796dd7079c279d004803017b1
+source_summary_hash: 6df57cca5afa81bf6b716f302e7a0c411f0ca6ac0ef1dd6c433966f965f166ff
+generated_at: '2026-12-18T01:59:06+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Their behaviors are learned from a broad range of data, not programmed
-  explicitly.
+source_anchor: allowing more user customization, and getting more public input into
+  our decision-making
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: 66f27aace117548fa9bdd8af8d961a7f792e720b20d0c0b205ee8d570ca77179
+  checked_at: '2026-12-18T02:00:46+00:00'
+  input_hash: 35b43e594fe9625694113bd094f7964e5eba524f1f5066ed67f42afcb8955120
 ---
 
-# How Should AI Systems Behave, and Who Should Decide?
+# How should AI systems behave, and who should decide?
 
-The article explains how ChatGPT's behavior is shaped jointly by pretraining on internet text and fine-tuning with human reviewer feedback, acknowledging problems like bias, wrongful refusals, and fabricated information. OpenAI proposed three improvement directions at the time: improving default behavior, allowing users to customize within broad bounds, and involving the public in setting defaults and hard limits. It also describes reviewer guidance and continuous feedback mechanisms, and lists third-party audits and more public input as areas to explore.
+OpenAI explains that ChatGPT's behavior is shaped in two steps: pretraining on large amounts of internet text to predict the next word, followed by fine-tuning in which human reviewers rate example outputs according to guidelines. In response to user feedback about issues like political bias, the company published parts of its guidelines on politics and controversial topics. It also outlined plans to improve default behavior, allow user customization within certain bounds, and seek public input on defaults and hard limits.
 
 ## Practical use
 
-Helps explain that model behavior is learned rather than explicitly programmed, and offers a reference for discussing the respective roles of reviewer standards, user customization, and public participation.
+Explains how ChatGPT's behavior was formed at the time, the reviewer feedback process, and OpenAI's official plans on bias handling, user customization, and public participation.
 
 ## Evidence and limitations
 
-The article mainly describes mechanisms and plans, without quantifying bias improvements or public participation effects. The customization features and audit arrangements should not be treated as fully implemented at that time.
+This is an official statement of policy and plans; some items describe future intentions rather than implemented features. No data is provided on the actual effectiveness of bias improvements.
 
 [Source](https://openai.com/index/how-should-ai-systems-behave)

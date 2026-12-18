@@ -1,17 +1,17 @@
-# Gemini Agent and Admin Controls Added to Workspace Business Plans
+# Gemini agent and admin controls added to Workspace Business plans
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-16
 
-The blog announced that eligible Workspace Business Standard and Plus plans included Gemini for business on web, mobile, and multiple Workspace apps, while Starter included the web and mobile versions; it could carry context across apps, run multi-step and scheduled tasks, and use admin-approved connectors. New direct self-serve Business accounts were enabled by default as the rollout reached them, while existing accounts required a one-time super-admin opt-in; third-party models and prepaid pay-as-you-go credits remained off by default, and Workspace content was not reviewed by humans or used to train Google generative AI models without permission. Rollout began on December 11, 2026 for new customers and December 16, 2026 for existing customers, expanding through January 2027 in both cases.
+The blog announced Gemini for business for eligible Workspace Business plans: Standard and Plus included the agent on web, mobile, and inside Workspace apps, while Starter included only web and mobile. The agent could carry context across apps, run multi-step and scheduled tasks, and use admin-approved connectors; existing Gemini app chats and Gems were retained. Access was on by default for new customers, while existing customers required a one-time super-admin opt-in, with centralized controls for usage, spending, and connectors.
 
 ## Practical use
 
-Administrators can use the announcement to plan enablement, organizational-unit or group configuration, connectors, usage and spending limits, and deployment conditions for turning Gmail and Drive content into reports, Deep Research, and reusable skills.
+Administrators could use the announcement to compare editions, follow activation paths, assess capacity-expansion options, and control third-party models, prepaid pay-as-you-go credits, and organizational access.
 
 ## Evidence and limitations
 
-It applied only to eligible editions and rolled out in phases. At launch, Google Vault, Data Regions, and self-serve Takeout did not apply, manual exports required Support, and super administrators were advised to review the terms before opting in.
+The phased rollout could take longer than 15 days, beginning December 11, 2026 for new customers and December 16 for existing customers, and expanding through January 2027. At launch, Vault, Data Regions, and self-serve Takeout did not apply; content was not human-reviewed or used for training without permission, but the service was governed by GCP terms that administrators needed to review before opting in.
 
 [Source](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html)

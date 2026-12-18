@@ -4,14 +4,14 @@
 
 Published: 2026-03-03
 
-This page is a brief introduction to the GPT-5.3 Instant system card, describing it as a new model in the GPT-5 series. According to the accompanying blog, it responds faster, gives richer and better-contextualized web search answers, and reduces unnecessary dead ends, gratuitous caveats, and overclaiming. Safety mitigations reportedly largely follow those described in the GPT-5.2 System Card, but no specific evaluations or details are presented on this page.
+This page is a brief introduction to the GPT-5.3 Instant system card. OpenAI describes GPT-5.3 Instant as a new model in the GPT-5 series that responds faster, delivers richer and better-contextualized answers when searching the web, and reduces unnecessary dead ends, added disclaimers, and overclaiming in conversations. Its safety mitigation approach is stated to be largely the same as that described for GPT-5.2 Instant in the GPT-5.2 system card.
 
 ## Practical use
 
-Useful for quickly grasping the scope and pointers of the system card: safety measures reference the GPT-5.2 System Card, with details requiring the full card and related blog.
+Readers can see how the safety evaluation scope references the previous GPT-5.2 system card, and read the official description of the intended improvements in response speed and answer style.
 
 ## Evidence and limitations
 
-This is only an introductory page with limited descriptive content and links, containing no evaluation data, safety test results, or specific figures. The capability descriptions come from the blog and are not independently verified on this page.
+The original is only a short introduction page with no specific safety evaluation data, benchmark results, or mitigation details, requiring reference to the linked GPT-5.2 system card. The improvement claims are official self-descriptions without independent verification data.
 
 [Source](https://openai.com/index/gpt-5-3-instant-system-card)

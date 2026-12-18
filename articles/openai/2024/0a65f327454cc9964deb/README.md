@@ -1,17 +1,17 @@
-# Holiday Extras 全团队推广 ChatGPT Enterprise
+# Holiday Extras 全员部署 ChatGPT Enterprise 的实践与成效
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-03-18
 
-文章介绍旅游服务企业 Holiday Extras 向数百名员工推广 ChatGPT Enterprise，用于多语言文案、数据分析、工程协作、设计反馈和客服。企业报告每周累计节省逾 500 小时、SQL 编写提速 80%、代码调试时间缩短 75%，并称翻译经过内部母语人员核验；当时还已推出保险解释机器人 Syd AI，并计划开发个性化旅行应用。
+欧洲旅行增值服务商 Holiday Extras 向数百名员工部署 ChatGPT Enterprise，用于多语言文案翻译、非技术人员上传 CSV 分析数据、UX Scoring GPT 量化评分设计，以及客服 AI 机器人预处理 30% 的咨询。官方报告称 95% 受访员工每周使用，92% 每周节省 2 小时以上，代码调试提速 75%，全公司每周节省超 500 小时，相当于年省 50 万美元。
 
 ### 用途
 
-为跨市场业务提供从翻译、CSV 分析到定制 GPT 的用例参考，也展示员工口碑与内部核验如何支持推广。
+展示企业在营销、数据、工程、设计、客服五个职能落地 ChatGPT Enterprise 的具体用法（如 UX Scoring GPT、AI 客服前置处理），以及自报的采纳率、节省时长和成本数据，可作企业 AI 部署案例参考。
 
 ### 证据与限制
 
-效率、成本及满意度变化均为企业自报，未提供样本设计或对照组；节省工时折算的金额不等于实际现金收益，设计评分也不能替代真实用户研究。
+成效数据为该公司自报，未经第三方验证；NPS 从 60% 升至 70%、翻译质量等均基于内部评估。博客介绍的是当时部署情况，后续产品形态可能变化。
 
 [原文](https://openai.com/index/holiday-extras)

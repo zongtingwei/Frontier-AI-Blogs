@@ -1,30 +1,29 @@
 ---
 article_id: 5eec2d002d2e97f5261d
-source_content_hash: 1e6c7fb3800dfb4bc70474734e98eb296f13664a3139dfe420c02ec9ec5626a5
-source_summary_hash: f9dacd97f3d3605ebcaf35a18e143160aaa7843ffc43cc399a55134495911671
-generated_at: '2026-11-13T10:56:20+00:00'
+source_content_hash: 8f108c4e07326c23eec02493a47fb8dbcee4f39bc35a5044750d51ffb2b85b58
+source_summary_hash: 44e21b93aed5ccb97c119b6f62b46e70efa9b0d2fffe1fa4846fd513fc5099c9
+generated_at: '2026-12-18T01:59:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: If there’s excess capacity, it drains the relevant nodes and ultimately
-  terminates them.
+source_anchor: the quality of a group’s infrastructure is a multiplier on progress
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:12+00:00'
-  input_hash: 6e47d6ef92fcfe74bfd4bd9e792a070e1ffac0a57af17cb237a2b07bbc451137
+  checked_at: '2026-12-18T02:00:31+00:00'
+  input_hash: 49e93af224bc80afb45c8349f01fa081549b14f9ead47c476f117ba6514e917e
 ---
 
-# Infrastructure for deep learning
+# Infrastructure for Deep Learning: OpenAI's Tech Stack and the Open-Sourced kubernetes-ec2-autoscaler
 
-Using GANs' journey from a small prototype to ImageNet scale as an example, the article argues that research infrastructure must support fast interactive experimentation and model inspection alongside long multi-GPU jobs with experiment logging. It describes a hybrid setup combining owned servers with AWS, containerized Kubernetes scheduling, and the release of kubernetes-ec2-autoscaler for batch workloads, which scales resources based on job requests, drains and terminates nodes when capacity is excess, and falls back to alternate regions when capacity is insufficient.
+The post describes how deep learning research moves from fast, small-scale experiment iteration to large multi-GPU, multi-day jobs, and outlines OpenAI's infrastructure choices at the time: Python/TensorFlow, a hybrid of self-built Titan X servers and AWS, and Terraform/Chef/Packer configuration management, with a GAN minibatch discrimination experiment illustrating resource needs at different stages. OpenAI also open-sourced kubernetes-ec2-autoscaler, a batch-oriented Kubernetes scaling manager that directly resizes AWS Auto Scaling groups to match cluster resource demand, drains nodes before termination, supports multiple Auto Scaling groups, GPU/memory resources, and spillover across AWS regions.
 
 ## Practical use
 
-Offers reference design trade-offs balancing exploration speed with large-scale training, plus scheduling ideas around scaling by task resource requests and protecting running jobs.
+When building your own deep learning training platform, you can reference its software stack (Python, TensorFlow, Anaconda), configuration toolchain (Terraform, Chef, Packer, VPN/NFS), and scheduling approach, or directly try the open-sourced kubernetes-ec2-autoscaler to manage Kubernetes node scaling on AWS based on batch job demand.
 
 ## Evidence and limitations
 
-This reflects engineering practice at the time; tool versions and deployment choices are not current recommendations. No controlled evaluation of infrastructure benefits is provided, and the ImageNet scaling results fell short of the authors' expectations.
+The content reflects technology choices from the post's publication (e.g., Python 2.7, Theano, Titan X), so tool versions and best practices may now be outdated. The scaler requires worker nodes to sit in AWS Auto Scaling groups, and AWS capacity at the time was still limited, so bursty loads needed backup regions.
 
 [Source](https://openai.com/index/infrastructure-for-deep-learning)

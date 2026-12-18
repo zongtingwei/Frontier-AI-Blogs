@@ -1,0 +1,56 @@
+{
+  "id": "3e254c83791a76899fcd",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:49:19+00:00",
+  "url": "https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true"
+  ],
+  "title": "GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+  "published_at": "2025-07-22",
+  "source_language": "en",
+  "source_identity": "seed:1788419707282",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/通用机器人模型-gr-3-发布-支持高泛化-长程任务-柔性物体双臂操作"
+  ],
+  "feed_published_at": "2025-07-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "description": "GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/2507.15493"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2507.15493",
+      "label": "http://arxiv.org/abs/2507.15493"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-07-22",
+  "content_hash": "4969dec8ed37ee2dfbdcd64c45299de96427a588f01a50dd673c837289c830eb",
+  "word_count": 2658,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "last_checked_at": "2026-12-18T01:49:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GR-3 adopts the mixture-of-transformers (MoT) architecture. It integrates the vision-language module and action generation module into a 4B end-to-end model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:32+00:00",
+  "content_updated_at": "2026-12-18T01:49:32+00:00",
+  "path": "articles/bytedance/2025/3e254c83791a76899fcd",
+  "classification_input_hash": "f8cda9e1bd1c25dee5315fae57d58c34378316a79cf7255394e823790c0cff83"
+}

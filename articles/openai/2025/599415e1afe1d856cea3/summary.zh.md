@@ -1,22 +1,27 @@
 ---
 article_id: 599415e1afe1d856cea3
-source_content_hash: 038cf9c9373d51f36d49533b34f00f600a2e6d48c9d2a947e6cedf6caef54746
-generated_at: '2026-11-13T07:32:51+00:00'
+source_content_hash: 04591a467ba544579fc2f9a5e4fa122c81c34457e799c3a588b516211d0bb6d5
+generated_at: '2026-12-18T01:56:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d5464796db6dc
-source_anchor: Factory has integrated OpenAI's models strategically across different
-  stages of the software development lifecycle
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 04591a467ba544579fc2
+source_anchor: 2–4x faster feature development cycles
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:19+00:00'
+  source_content_hash: 04591a467ba544579fc2f9a5e4fa122c81c34457e799c3a588b516211d0bb6d5
+  reading_scope: full_text
 ---
 
-# Factory 利用 OpenAI 推理模型构建软件开发指挥中心
+# Factory 用 OpenAI 推理模型构建软件开发指挥中心
 
-文章介绍 Factory 将 o1、o3‑mini 和 GPT‑4o 嵌入软件开发流程，按任务的推理深度、速度和准确性需求分配模型，覆盖代码探索、优先级判断、架构规划及执行。平台动态汇集代码、文档和问题追踪信息，减少开发者切换工具的负担。企业报告功能开发周期加快至原来的2至4倍、上下文切换耗时减少60%，并探索强化微调与更自主的工程代理。
+博客介绍 Factory 平台在软件开发流程中嵌入 OpenAI o1、o3-mini 和 GPT-4o，按任务特点分配模型：代码库探索和 bug 分诊用响应更快的 o3-mini，架构规划用推理更强的 o1，代码生成与审查混合使用多模型并借助 predicted outputs 降低约 50% 延迟。官方报告称功能开发周期提速 2–4 倍，上下文切换时间减少 60%，每名开发者每周节省 10 小时以上。平台还正试验对 o3-mini 进行强化微调用于代码重排序。
 
-**阅读价值：**适合参考多模型分工与上下文整合方案，尤其是如何把知识检索、规划和代码修改组织成连续工作流。
+**阅读价值：**为选择适合各开发阶段（探索、分诊、规划、执行）的模型及其速度与推理能力权衡提供参考，并展示按任务切换模型的工程实践。
 
-**证据与限制：**效率提升为企业自报，未披露样本、基线或统计方法；强化微调属于实验，更全面的自主开发能力属于后续方向。
+**证据与限制：**效率提升数据为 Factory 官方自报，未经独立验证；博客为厂商案例介绍，未披露具体评测方法。
 
 [原文](https://openai.com/index/factory)

@@ -4,14 +4,14 @@
 
 Published: 2018-07-09
 
-The article introduces the flow-based generative model Glow, which replaces fixed channel permutations with invertible 1x1 convolutions and supports larger-scale training through a simplified architecture and activation normalization. The model enables exact latent inference and log-likelihood computation, demonstrating high-resolution face generation, interpolation, and manipulation of inputs using few attribute labels. The authors report generating a 256x256 image takes about 130 ms on an NVIDIA 1080 Ti, with code and an online demo released.
+The blog introduces Glow, a reversible (flow-based) generative model extending NICE and RealNVP. Its key improvement is replacing fixed permutations with learnable invertible 1x1 convolutions, plus removing checkerboard masking layers and replacing batch normalization with activation normalization to simplify the architecture. On bits per dimension over CIFAR-10, ImageNet 32x32/64x64, and LSUN, Glow outperforms the previous best flow model RealNVP on all benchmarks except CIFAR-10; the model generates 256x256 samples in roughly 130ms on an NVIDIA 1080 Ti, and its latent space supports face interpolation and attribute manipulation, the latter requiring only a small amount of labeled data and no labels during training.
 
 ## Practical use
 
-Well suited for learning invertible convolutions, coupling layers, and latent-space editing, and for weighing trade-offs between exact inference, efficient sampling, and model scale.
+Useful for understanding flow-based generative models' advantages over GANs, VAEs, and autoregressive models (exact latent inference, exact log-likelihood, efficient parallel sampling and inference), as well as implementation details such as invertible 1x1 convolutions and their LU-decomposition form. Code and an online visualization tool were released at the time, making it suitable for implementing and reproducing flow models.
 
 ## Evidence and limitations
 
-Improvements over RealNVP do not cover all benchmarks in the table, with CIFAR-10 as an exception. The article also acknowledges likelihood performance still trails some other models, and the face model, roughly 200M parameters and 600 convolution layers, is costly to train.
+Results reflect blog-era evaluations; cited third-party papers were not verified, and sample quality was obtained at reduced temperature (0.7). The model has roughly 200 million parameters and about 600 convolutional layers with high training cost (the demo model trained on 5 machines with 8 GPUs each); the blog itself notes autoregressive models and VAEs still beat flow models on log-likelihood, and the face generation experiments used unlabeled training plus a small set of labeled attribute vectors.
 
 [Source](https://openai.com/index/glow)

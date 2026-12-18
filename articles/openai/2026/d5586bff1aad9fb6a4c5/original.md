@@ -30,6 +30,8 @@ Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues u
 
 “Codex has been there the whole way for us.”
 
+## Getting a cloud agent running in a week with Codex
+
 Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers.
 
 Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents.
@@ -40,9 +42,13 @@ The team connected Pinecone to Codex’s agent harness through the Codex app ser
 
 The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development.
 
+## Bringing agents into everyday work at Sierra
+
 Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
 
 As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says.
+
+## Shipping a major platform upgrade in two days
 
 Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users.
 

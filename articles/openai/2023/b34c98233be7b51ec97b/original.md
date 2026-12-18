@@ -10,7 +10,7 @@ We’re clarifying how ChatGPT’s behavior is shaped and our plans for improvin
 
 Illustration: Justin Jay Wang
 
-OpenAI’s [mission](https://openai.com/charter/) is to ensure that artificial general intelligence (AGI) <sup>benefits all of humanity. We therefore think a lot about the behavior of AI systems we build in the run-up to AGI, and the way in which that behavior is determined. Since our launch of</sup> [ChatGPT](https://openai.com/index/chatgpt/), users have shared outputs that they consider politically biased, offensive, or otherwise objectionable. In many cases, we think that the concerns raised have been valid and have uncovered real limitations of our systems which we want to address. We’ve also seen a few misconceptions about how our systems and policies work together to shape the outputs you get from ChatGPT.
+OpenAI’s [mission](https://openai.com/charter/) is to ensure that artificial general intelligence (AGI)<sup>[A](https://openai.com#citation-bottom-A)</sup> benefits all of humanity. We therefore think a lot about the behavior of AI systems we build in the run-up to AGI, and the way in which that behavior is determined. Since our launch of [ChatGPT](https://openai.com/index/chatgpt/), users have shared outputs that they consider politically biased, offensive, or otherwise objectionable. In many cases, we think that the concerns raised have been valid and have uncovered real limitations of our systems which we want to address. We’ve also seen a few misconceptions about how our systems and policies work together to shape the outputs you get from ChatGPT.
 
 Below, we summarize:
 
@@ -19,9 +19,13 @@ Below, we summarize:
 - Our intent to allow more system customization; and
 - Our efforts to get more public input on our decision-making.
 
+## Where we are today
+
 Unlike ordinary software, our models are massive neural networks. Their behaviors are learned from a broad range of data, not programmed explicitly. Though not a perfect analogy, the process is more similar to training a dog than to ordinary programming. An initial “pre-training” phase comes first, in which the model learns to predict the next word in a sentence, informed by its exposure to lots of Internet text (and to a vast array of perspectives). This is followed by a second phase in which we “fine-tune” our models to narrow down system behavior.
 
 As of today, this process is imperfect. Sometimes the fine-tuning process falls short of our intent (producing a safe and useful tool) and the user’s intent (getting a helpful output in response to a given input). Improving our methods for aligning AI systems with human values is a top [priority](https://openai.com/alignment/) for our company, particularly as AI systems become more capable.
+
+## A two step process: Pre-training and fine-tuning
 
 The two main steps involved in building ChatGPT work as follows:
 
@@ -29,9 +33,13 @@ First, we “**pre-train**” models by having them predict what comes next in a
 
 Then, we “**fine-tune**” these models on a more narrow dataset that we carefully generate with human reviewers who follow guidelines that we provide them. Since we cannot predict all the possible inputs that future users may put into our system, we do not write detailed instructions for every input that ChatGPT will encounter. Instead, we outline a few categories in the guidelines that our reviewers use to review and rate possible model outputs for a range of example inputs. Then, while they are in use, the models generalize from this reviewer feedback in order to respond to a wide array of specific inputs provided by a given user.
 
+## The role of reviewers and OpenAI’s policies in system development
+
 In some cases, we may give guidance to our reviewers on a certain kind of output (for example, “do not complete requests for illegal content”). In other cases, the guidance we share with reviewers is more high-level (for example, “avoid taking a position on controversial topics”). Importantly, our collaboration with reviewers is not one-and-done—it’s an ongoing relationship, in which we learn a lot from their expertise.
 
 A large part of the fine-tuning process is maintaining a strong feedback loop with our reviewers, which involves weekly meetings to address questions they may have, or provide clarifications on our guidance. This iterative feedback process is how we train the model to be better and better over time.
+
+## Addressing biases
 
 Many are rightly worried about biases in the design and impact of AI systems. We are committed to robustly addressing this issue and being transparent about both our intentions and our progress. Towards that end, we are sharing a [portion of our guidelines(opens in a new window)](https://cdn.openai.com/snapshot-of-chatgpt-model-behavior-guidelines.pdf) that pertain to political and controversial topics. Our guidelines are explicit that reviewers should not favor any political group. Biases that nevertheless may emerge from the process described above are bugs, not features.
 
@@ -41,7 +49,9 @@ We’re always working to improve the clarity of these guidelines—and based on
 
 We are currently researching how to make the [fine-tuning process](https://openai.com/index/instruction-following/) more understandable and controllable, and are building on external advances such as [rule based rewards(opens in a new window)](https://arxiv.org/abs/2209.14375) and [Constitutional AI(opens in a new window)](https://arxiv.org/abs/2212.08073).
 
-In pursuit of our mission, we’re committed to ensuring that access to, benefits from, and influence over AI and AGI are widespread. We believe there are at least three building blocks required in order to achieve these goals in the context of AI system behavior.
+## Where we’re going: The building blocks of future systems
+
+In pursuit of our mission, we’re committed to ensuring that access to, benefits from, and influence over AI and AGI are widespread. We believe there are at least three building blocks required in order to achieve these goals in the context of AI system behavior.[B](https://openai.com#citation-bottom-B)
 
 **1. Improve default behavior**. We want as many users as possible to find our AI systems useful to them “out of the box” and to feel that our technology understands and respects their values.
 
@@ -61,6 +71,8 @@ We believe that many decisions about our defaults and hard bounds should be made
 
 We are in the early stages of piloting efforts to solicit public input on topics like system behavior, disclosure mechanisms (such as watermarking), and our deployment policies more broadly. We are also exploring partnerships with external organizations to conduct third-party audits of our safety and policy efforts.
 
+## Conclusion
+
 Combining the three building blocks above gives the following picture of where we’re headed:
 
 Sometimes we will make mistakes. When we do, we will learn from them and [iterate](https://openai.com/index/language-model-safety-and-misuse/) on our models and systems.
@@ -70,6 +82,10 @@ We appreciate the ChatGPT user community as well as the wider public’s vigilan
 *If you are interested in doing research to help achieve this vision, including but not limited to research on fairness and representation, alignment, and sociotechnical research to understand the impact of AI on society, please apply for subsidized access to our API via the Researcher Access Program*(opens in a new window)*.*
 
 *We are also hiring**for positions across Research, Alignment, Engineering, and more.*
+
+## Footnotes
+
+## Author
 
 ## Related articles
 

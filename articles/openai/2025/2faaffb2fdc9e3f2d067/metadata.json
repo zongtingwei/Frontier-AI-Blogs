@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-04T05:17:40.928Z",
+  "sitemap_lastmod": "2026-12-18T00:52:46.020Z",
   "title": "Booking.com and OpenAI personalize travel at scale",
   "published_at": "2025-03-20",
-  "last_attempt_at": "2026-12-05T00:40:14+00:00",
+  "last_attempt_at": "2026-12-18T01:51:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/booking-com",
@@ -22,25 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e5910c78c09760c4fb6cc62ec6a5a837511eddf984b9d567081841740142c653",
-  "word_count": 1359,
+  "content_hash": "f736691e15e98af102149e4093b81fbc768ac4ccd9279c06c78cc0e85dc03281",
+  "word_count": 1341,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "OpenAI’s LLMs were fine-tuned on Booking.com’s user-generated content and property descriptions. Handles queries like “Is there a crib available?”"
+    "llm": "OpenAI’s LLMs were fine-tuned on Booking.com’s user-generated content and property descriptions.",
+    "productivity": "The model was trained to understand conversational prompts and map them to structured data like dates, locations, and property availability."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/booking-com",
-  "last_checked_at": "2026-12-05T00:40:17+00:00",
+  "last_checked_at": "2026-12-18T01:51:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:39+00:00",
-  "content_updated_at": "2026-11-13T05:05:39+00:00",
+  "content_updated_at": "2026-12-18T01:51:06+00:00",
   "path": "articles/openai/2025/2faaffb2fdc9e3f2d067",
   "feed_published_at": "2025-03-20",
-  "classification_input_hash": "1a21d951da86dff368807447485aaf2fdbc742fce73cee401592ea83fd033ae9",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d6653f9a72ba8f10f550919934c4f00e67d71b9151815e131d9ed78757672966"
 }

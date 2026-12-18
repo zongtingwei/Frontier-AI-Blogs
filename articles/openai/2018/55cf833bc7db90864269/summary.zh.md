@@ -1,22 +1,28 @@
 ---
 article_id: 55cf833bc7db90864269
-source_content_hash: c928f54f9e09f6ffe6992b99fd7ad74376cfd3a4455a0ed8fb5d8b4161a0c767
-generated_at: '2026-11-13T07:50:17+00:00'
+source_content_hash: 885c6ed28449ced53bc5fea12f7459ae27857761303ab62be1146573fe94f0bd
+generated_at: '2026-12-18T01:57:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1442c1ffb9df3f
-source_anchor: There is a “bend” in the curve in the middle, and the gradient noise
-  scale predicts
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 885c6ed28449ced53bc5
+source_anchor: predicts the parallelizability of neural network training on a wide
+  range of tasks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:16+00:00'
+  source_content_hash: 885c6ed28449ced53bc5fea12f7459ae27857761303ab62be1146573fe94f0bd
+  reading_scope: full_text
 ---
 
-# AI 训练如何扩展：用梯度噪声尺度预测并行收益
+# 梯度噪声规模如何预测AI训练的并行化上限
 
-文章报告梯度噪声尺度可近似预测神经网络训练中最大有用批量，并在图像识别、语言建模、Atari和Dota任务上通过不同批量实验验证。该指标帮助定位训练耗时与总计算量之间收益递减的转折点；实验还观察到噪声尺度通常随训练推进而增加，较困难任务可容纳更大批量，据此提出未来训练可能进一步并行化的判断。
+博客介绍OpenAI提出的梯度噪声规模（gradient noise scale）这一统计指标，用于预测神经网络训练中最大有效批大小。实验在图像识别、语言建模、Atari游戏和Dota等多种任务上验证了预测，发现训练过程中噪声规模通常增大一个数量级，且任务越难、模型越强，可容忍的批大小越高。
 
-**阅读价值：**为选择批量大小、规划数据并行算力和减少昂贵调参提供参考，可帮助判断增加并行资源是否仍能有效缩短训练时间。
+**阅读价值：**帮助训练者在开始前估计数据并行的有效批大小上限，避免过度并行导致的算力浪费，并据此在训练时间与总计算成本之间权衡；也可用于推断未来更大模型的可并行化程度。
 
-**证据与限制：**预测是近似关系，实验对不同批量分别调整了学习率；更强模型更易并行的证据仍属初步，未来算力和能力增长是推断，并非保证。
+**证据与限制：**结论基于博客当时的实验任务与初步迹象（如同数据集上更强模型噪声规模更高的证据被标注为初步），预测为近似而非精确；对未来的外推属于作者推测，不构成对具体系统的保证。
 
 [原文](https://openai.com/index/how-ai-training-scales)

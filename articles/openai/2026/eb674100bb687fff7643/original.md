@@ -22,13 +22,19 @@ Approximate improvement in Basis’s internal evaluation scores.
 
 “GPT-6 Astra does a better job of really understanding the intent of the user and the problem.”
 
+## Completing a 50-tab tax workbook in half the time
+
 Basis compared GPT‑6 Astra and GPT‑5.6 Sol on a complicated tax workbook with 50 tabs. The task was to complete the workbook accurately and reliably, and GPT‑6 Astra was markedly faster.
 
 “GPT-6 Astra is able to complete that workbook in half the time that GPT-5.6 Sol is able to.”
 
 Basis also noted that GPT‑6 Astra makes better decisions at the start of a task, helping Basis’s agents take a more direct path through the work with less time spent correcting mistakes. Troyanovsky says that also makes the model more efficient in its use of tokens.
 
+## Matching reasoning effort to the task
+
 Basis also has GPT‑6 Astra adjust how much reasoning it uses as a task progresses, dialing up computation when a step is difficult, and using less when a step is easier. The model can make these adjustments while keeping its cache intact. Troyanovsky says this helps reduce cost and response time, making long-running tasks more economical for Basis and its customers.
+
+## Building confidence in real-world use
 
 Basis saw about a 20% improvement in its internal evaluation scores with GPT‑6 Astra, driven by better understanding of user intent, including when to ask questions, flag assumptions, and follow instructions.
 

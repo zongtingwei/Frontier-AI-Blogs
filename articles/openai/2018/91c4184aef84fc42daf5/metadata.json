@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:49:30.902Z",
+  "sitemap_lastmod": "2026-12-18T01:46:16.250Z",
   "title": "Improving language understanding with unsupervised learning",
   "published_at": "2018-06-11",
-  "last_attempt_at": "2026-12-03T01:50:27+00:00",
+  "last_attempt_at": "2026-12-18T01:51:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/language-unsupervised",
@@ -40,8 +40,8 @@
     "https://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf"
   ],
   "language": "en-US",
-  "content_hash": "99981c70d9d79d017d99ed3e932d22452c3e8b57a4f7f7bb8bfe93344fe23c53",
-  "word_count": 1906,
+  "content_hash": "3c9333241bfae298d7e62313d4d759aeb7b0b8869018bee460a7b55a0e9ce79d",
+  "word_count": 1703,
   "tags": [
     "llm"
   ],
@@ -50,15 +50,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-unsupervised",
-  "last_checked_at": "2026-12-03T01:50:32+00:00",
+  "last_checked_at": "2026-12-18T01:51:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:37+00:00",
-  "content_updated_at": "2026-11-13T05:09:37+00:00",
+  "content_updated_at": "2026-12-18T01:51:57+00:00",
   "path": "articles/openai/2018/91c4184aef84fc42daf5",
   "feed_published_at": "2018-06-11",
-  "classification_input_hash": "26dee235a4ea194e104a1cad336848013c1d28267c50d20c04b170c38ba8992f",
   "aliases": [],
   "resource_links": [
     {
@@ -148,5 +147,6 @@
   ],
   "page_published_at": "2018-06-11",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "27dd97ca5662fceee37da3502bf3d20c8320dccd703a1a62b88274093fce52e6"
 }

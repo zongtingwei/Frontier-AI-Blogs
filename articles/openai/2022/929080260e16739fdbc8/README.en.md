@@ -1,17 +1,17 @@
-# DALL·E API now available in public beta
+# DALL·E API Now Available in Public Beta
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2022-11-03
 
-The post announces the DALL·E API opening in public beta, letting developers at the time integrate natural-language image generation and editing into applications with built-in content filtering. OpenAI reported over three million people had used DALL·E with more than four million images generated daily, and described Microsoft's design and image-creation integrations, CALA's design ideation, and Mixtiles' personalized art applications.
+OpenAI announced the public beta of the DALL·E API, letting developers integrate image generation into apps and products. At the time, more than 3 million people were using DALL·E, generating over 4 million images per day; the model creates original images from natural-language descriptions ranging from artistic styles to photorealistic output and supports editing, with built-in moderation filtering hate symbols and gore. Early customers included Microsoft (Designer, and Image Creator in Bing and Edge), CALA (fashion design concepts from text or reference images), and Mixtiles (photo wall art).
 
 ## Practical use
 
-Useful for understanding early productization directions of image-generation APIs, including design assistance, creative ideation, and personalized art services.
+Helps developers understand the API's positioning, built-in moderation, and typical integration scenarios at launch, serving as a reference for evaluating text-to-image features in their own applications.
 
 ## Evidence and limitations
 
-This is a historical release announcement and does not reflect current API availability; user scale and safety capabilities are company-reported, with no independent evaluation of filtering effectiveness or application quality.
+This is a product announcement; feature descriptions and usage figures are official self-reported claims. API availability, pricing, and features may have changed, and the customer integrations cited do not reflect the current state.
 
 [Source](https://openai.com/index/dall-e-api-now-available-in-public-beta)

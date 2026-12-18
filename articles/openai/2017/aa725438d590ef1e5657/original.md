@@ -26,9 +26,13 @@ Reinforcement learning agents can also be manipulated by adversarial examples, a
 
 If you want to experiment with breaking your own models, you can use [cleverhans(opens in a new window)](https://github.com/openai/cleverhans), an open source library developed jointly by [Ian Goodfellow(opens in a new window)](https://twitter.com/goodfellow_ian) and [Nicolas Papernot(opens in a new window)](https://twitter.com/nicolaspapernot) to test your AI’s vulnerabilities to adversarial examples.
 
+## Adversarial examples give us some traction on AI safety
+
 When we think about the study of AI safety, we usually think about some of the most difficult problems in that field — how can we ensure that sophisticated reinforcement learning agents that are significantly more intelligent than human beings behave in ways that their designers intended?
 
 Adversarial examples show us that even simple modern algorithms, for both supervised and reinforcement learning, can already behave in surprising ways that we do not intend.
+
+## Attempted defenses against adversarial examples
 
 Traditional techniques for making machine learning models more robust, such as weight decay and dropout, generally do not provide a practical defense against adversarial examples. So far, only two methods have provided a significant defense.
 
@@ -37,6 +41,8 @@ Traditional techniques for making machine learning models more robust, such as w
 [**Defensive distillation**(opens in a new window)](https://arxiv.org/abs/1511.04508): This is a strategy where we train the model to output probabilities of different classes, rather than hard decisions about which class to output. The probabilities are supplied by an earlier model, trained on the same task using hard class labels. This creates a model whose surface is smoothed in the directions an adversary will typically try to exploit, making it difficult for them to discover adversarial input tweaks that lead to incorrect categorization. (Distillation was originally introduced in [*Distilling the Knowledge in a Neural Network*(opens in a new window)](https://arxiv.org/abs/1503.02531) as a technique for model compression, where a small model is trained to imitate a large one, in order to obtain computational savings.)
 
 Yet even these specialized algorithms can easily be broken by giving more computational firepower to the attacker.
+
+## A failed defense: “gradient masking”
 
 To give an example of how a simple defense can fail, let’s consider why a technique called “gradient masking” does not work.
 
@@ -60,13 +66,19 @@ A procedure for performing such a model extraction attack was introduced in the 
 
 We find that both adversarial training and defensive distillation accidentally perform a kind of gradient masking. Neither algorithm was explicitly designed to perform gradient masking, but gradient masking is apparently a defense that machine learning algorithms can invent relatively easily when they are trained to defend themselves and not given specific instructions about how to do so. If we transfer adversarial examples from one model to a second model that was trained with either adversarial training or defensive distillation, the attack often succeeds, even when a direct attack on the second model would fail. This suggests that both training techniques do more to flatten out the model and remove the gradient than to make sure it classifies more points correctly.
 
+## Why is it hard to defend against adversarial examples?
+
 Adversarial examples are hard to defend against because it is difficult to construct a theoretical model of the adversarial example crafting process. Adversarial examples are solutions to an optimization problem that is non-linear and non-convex for many ML models, including neural networks. Because we don’t have good theoretical tools for describing the solutions to these complicated optimization problems, it is very hard to make any kind of theoretical argument that a defense will rule out a set of adversarial examples.
 
 Adversarial examples are also hard to defend against because they require machine learning models to produce good outputs *for every possible input*. Most of the time, machine learning models work very well but only work on a very small amount of all the many possible inputs they might encounter.
 
 Every strategy we have tested so far fails because it is not *adaptive*: it may block one kind of attack, but it leaves another vulnerability open to an attacker who knows about the defense being used. Designing a defense that can protect against a powerful, adaptive attacker is an important research area.
 
+## Conclusion
+
 Adversarial examples show that many modern machine learning algorithms can be broken in surprising ways. These failures of machine learning demonstrate that even simple algorithms can behave very differently from what their designers intend. We encourage machine learning researchers to get involved and design methods for preventing adversarial examples, in order to close this gap between what designers intend and how algorithms behave. If you’re interested in working on adversarial examples, consider [joining OpenAI](https://openai.com/careers/).
+
+## For more information
 
 To learn more about machine learning security, follow Ian and Nicolas’s machine learning security blog [cleverhans.io(opens in a new window)](http://cleverhans.io/).
 

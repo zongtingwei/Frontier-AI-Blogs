@@ -4,14 +4,14 @@
 
 Published: 2017-02-24
 
-The article explains how adversarial examples—deliberately crafted small input perturbations—trick image classifiers and reinforcement learning policies, including attack instances that remain effective after being printed and photographed. It analyzes the defenses of its time, such as adversarial training, defensive distillation, and gradient masking, arguing that hiding useful gradients does not eliminate misclassification regions and that attackers can still use surrogate models for transfer attacks. The core issue emphasized is whether a defense can withstand an adaptive attacker who knows its mechanisms.
+This OpenAI blog explains adversarial examples: inputs deliberately crafted to make machine learning models err, such as a panda image perturbed so a classifier labels it a gibbon with high confidence. Citing research available at the time, it notes that adversarial examples can be printed on paper and photographed with a standard smartphone yet still fool classifiers, and can attack widely used reinforcement learning algorithms including DQN, TRPO, and A3C. It describes two then-current defenses (adversarial training and defensive distillation), and explains why gradient masking fails because attackers can train substitute models for transfer attacks.
 
 ## Practical use
 
-Helps distinguish genuine robustness from apparent security caused merely by attacks being hard to optimize, and serves as a reference for designing evaluations that include black-box transfer and adaptive attacks.
+Readers learn how adversarial attacks operate across image, physical, and RL settings, why weight decay and dropout are not effective defenses, and can use the open-source CleverHans library to test model vulnerability plus available implementations and tutorials for adversarial training.
 
 ## Evidence and limitations
 
-Judgments about defense effectiveness reflect the research landscape at the article's time of publication; the self-driving road sign risk is a hypothetical scenario, not a verified real-world incident or attack result demonstrated in the article.
+Claims about attack effectiveness, printable attacks, and RL algorithm vulnerability cite published research from that time and reflect experimental-setting results. The blog states all tested defenses were non-adaptive and could be bypassed by stronger attackers, so conclusions on defense effectiveness apply only to the methods then available.
 
 [Source](https://openai.com/index/attacking-machine-learning-with-adversarial-examples)

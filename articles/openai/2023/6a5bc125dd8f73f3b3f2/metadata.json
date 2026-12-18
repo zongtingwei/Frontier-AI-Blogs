@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:10:12.425Z",
+  "sitemap_lastmod": "2026-12-18T01:15:32.550Z",
   "title": "Frontier Model Forum updates",
   "published_at": "2023-10-25",
-  "last_attempt_at": "2026-12-08T08:19:28+00:00",
+  "last_attempt_at": "2026-12-18T01:51:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/frontier-model-forum-updates",
@@ -23,25 +23,24 @@
     "https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf"
   ],
   "language": "en-US",
-  "content_hash": "bc1717ccb9a0872b79fb57eab5f255b072e9e6e821eeb220b74b66f1077d32de",
-  "word_count": 1202,
+  "content_hash": "efbc4e8c106ba6a33a4b8be437fdaeffec32ccfa6c8d421c199b8ef8268f3907",
+  "word_count": 1156,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "development of new model evaluations and techniques for red teaming AI models to help develop and test evaluation techniques for potentially dangerous capabilities of frontier systems"
+    "llm": "The primary focus of the Fund will be supporting the development of new model evaluations and techniques for red teaming AI models"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-model-forum-updates",
-  "last_checked_at": "2026-12-08T08:19:31+00:00",
+  "last_checked_at": "2026-12-18T01:51:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:07+00:00",
-  "content_updated_at": "2026-11-13T05:08:07+00:00",
+  "content_updated_at": "2026-12-18T01:51:23+00:00",
   "path": "articles/openai/2023/6a5bc125dd8f73f3b3f2",
   "feed_published_at": "2023-10-25",
-  "classification_input_hash": "cf9503c69f271e8c72c934517f08c65f89e01044a72c8df069f967143cffa749",
   "aliases": [],
   "resource_links": [
     {
@@ -55,5 +54,6 @@
   ],
   "page_published_at": "2023-10-25",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "81be7fed17342b2a52a695a52b15b3d47a8badbea534f7924ba2c062cf21d392"
 }

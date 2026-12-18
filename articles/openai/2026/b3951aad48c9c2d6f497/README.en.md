@@ -4,14 +4,14 @@
 
 Published: 2026-01-27
 
-Prism, evolved from Crixet, integrates GPT-5.2 into a cloud-based LaTeX workspace supporting drafting and revising papers with full-project context, finding literature, handling formulas and citations, and real-time collaboration. At the time it was free for individual ChatGPT accounts with unlimited projects and collaborators, with features like whiteboard-to-LaTeX conversion and optional voice editing. A later update notes Prism will shut down on January 1, 2027, and urges users to export projects beforehand.
+The blog introduces Prism, a free cloud-based LaTeX-native scientific writing workspace powered by GPT-5.2, evolved from Crixet, a platform acquired by OpenAI. Features include drafting and revising papers with full-document context, retrieving literature from arXiv and revising text accordingly, handling equations, citations and figures, converting whiteboard equations and diagrams to LaTeX, real-time collaboration, and optional voice editing. Prism supports unlimited collaborators and is available to holders of personal ChatGPT accounts; Business, Enterprise, and Education plans will open later.
 
 ## Practical use
 
-Shows a product approach of embedding the model within paper-project context to reduce switching between editors and chat tools; the shutdown notice also informs export and migration planning for existing projects.
+Readers can learn Prism's specific feature list at launch, its intended audience (personal ChatGPT account holders), and its free scope, useful for evaluating how scientific writing tools integrate AI and collaboration features.
 
 ## Evidence and limitations
 
-It is a feature announcement without controlled evaluations of writing accuracy, research output, or time savings. References to other scientific research do not validate Prism itself, and the historical free and open scope should not be read as a lasting service commitment.
+The blog is an official product announcement; feature descriptions reflect launch time only. OpenAI has announced Prism will shut down on January 1, 2027, so users must export projects before that date; stronger AI features require paid ChatGPT plans, and all effectiveness claims come from official self-description with no independent evaluation.
 
 [Source](https://openai.com/index/introducing-prism)

@@ -1,30 +1,30 @@
 ---
 article_id: 1dcea8b0f8acab144d94
-source_content_hash: 30d79b228001a6c30ced2ffb541775ef46add6fe06c94378ef07a44c20529f58
-source_summary_hash: fa94f1ba69d70fe2b0bc8026321c2f8bd8ad3353e67fb6e2a77539af7fbbfbff
-generated_at: '2026-11-13T10:43:28+00:00'
+source_content_hash: a5e12b9376bb278cbd632945481fb46d315fa2a524c8782946cb1adf9b0626ed
+source_summary_hash: bd6fec391c9aa05c4cbe3c966b0665f42988a496074c58c973fa265a16e8b857
+generated_at: '2026-12-18T01:58:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’ve also reduced image generation latency by up to 50% compared with
-  Images 2.0
+source_anchor: reduced image generation latency by up to 50% compared with Images
+  2.0
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:02+00:00'
-  input_hash: 03becc5df07c4c626a6de8fbc20c3b775c48edd6e7e5c56ee9cb0abf8dc72aa8
+  checked_at: '2026-12-18T02:00:35+00:00'
+  input_hash: bcfe61e15e26adecba355c6215d5ea67887e8a09cb15b61fe7d590f6ffb75ef5
 ---
 
 # Introducing ChatGPT Images 2.5
 
-The article introduces ChatGPT Images 2.5, emphasizing more natural lighting and textures, more stable preservation of reference subjects, and consistency in localized and multi-turn editing, with an official claim of up to 50% lower generation latency compared with Images 2.0. Companion features include sketch guidance, templates, commenting on images, and prompt sharing. The developer interface at the time added Flare and Sunburst: the former focuses on quality, speed, and general applications, while the latter supports fine-grained creation with longer generation times, both retaining content checks, source metadata, and invisible watermarks.
+OpenAI released ChatGPT Images 2.5, with sharper detail, more natural lighting and texture, better preservation of subjects from reference photos, editing of only specified parts, and consistency across multi-turn edits. The company reports generation latency is reduced by up to 50% versus Images 2.0. New ChatGPT features include Sketch hand-drawn references, templates, and shareable prompts; the API adds two models: GPT-Image-2.5 Flare (default, faster) and GPT-Image-2.5 Sunburst (longer generation, finer control).
 
 ## Practical use
 
-Helps readers understand workflows driven by reference images, local edits, and multi-turn asset production, and offers a first comparison of how the two API models are positioned between high-frequency generation and fine editing.
+Readers can learn the specific capability boundaries for reference-image transformation, precise editing, and multi-turn revision, plus how Sketch and templates work; developers can choose between Flare and Sunburst based on speed versus fine control.
 
 ## Evidence and limitations
 
-The quality and speed gains are official product claims, and the provided text does not include full evaluation methodology; the 'up to 50%' reduction is not a guarantee for all requests. The demo video is composed of multiple still images and does not indicate the model can generate video.
+The capability descriptions and latency figures are official company reports, and early customer feedback is included without supporting data. Safety mechanisms (prompt and image checks, C2PA metadata, invisible watermarks) are only outlined, with details deferred to the system card.
 
 [Source](https://openai.com/index/introducing-chatgpt-images-2-5)

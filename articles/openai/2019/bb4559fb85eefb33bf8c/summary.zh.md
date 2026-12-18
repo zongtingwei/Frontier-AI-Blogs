@@ -1,27 +1,27 @@
 ---
 article_id: bb4559fb85eefb33bf8c
-source_content_hash: a2371df62a3a0261d15e5f1642da8b2600d64a3828c43259b87c347d7fea40d2
-generated_at: '2026-12-11T03:02:21+00:00'
+source_content_hash: 2180008f3b31af5373b034d35bcd94590f9f0de4f8e1f663851284f1e6ce177d
+generated_at: '2026-12-18T01:57:12+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: a2371df62a3a0261d15e
-source_anchor: as many as six distinct strategies emerge
+batch_id: 2180008f3b31af5373b0
+source_anchor: agents build a series of six distinct strategies and counterstrategies
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-11T03:02:21+00:00'
-  source_content_hash: a2371df62a3a0261d15e5f1642da8b2600d64a3828c43259b87c347d7fea40d2
+  checked_at: '2026-12-18T01:57:11+00:00'
+  source_content_hash: 2180008f3b31af5373b034d35bcd94590f9f0de4f8e1f663851284f1e6ce177d
   reading_scope: full_text
 ---
 
-# 多智能体博弈中的自发工具使用
+# OpenAI 捉迷藏多智能体环境中的工具使用涌现
 
-博客介绍OpenAI在模拟捉迷藏环境中通过多智能体自博弈训练的研究：藏方与寻方仅有基于团队的奖励，无任何使用物体的显性激励，却在对抗中依次涌现出六种策略与反策略（含使用箱体、坡道等工具行为）。训练沿用OpenAI Five和Dactyl的基础设施，采用实体中心的注意力表征、自博弈和Proximal Policy Optimization，大规模批次训练对策略进阶至关重要。博客报告8k和16k批次规模在给定episode数内未达到第4阶段（ramp defense），而32k及以上可达该阶段；增大批次主要大幅缩短收敛所需墙钟时间，对样本效率影响不大。
+OpenAI 在模拟捉迷藏环境中训练两组智能体对抗：蓝队躲避红队视线，红队追捕。仅靠团队输赢奖励（藏方全员隐藏得 +1，否则 -1），没有直接的工具使用激励，训练中出现六种递进的策略与反策略，如搭建掩体。训练采用 self-play 加 Proximal Policy Optimization、实体中心的注意力表示，并沿用 OpenAI Five 与 Dactyl 的训练设施。
 
-**阅读价值：**可用于理解多智能体竞争如何通过autocurriculum自发产生工具使用行为；文中与基于计数的内在动机探索的对比，以及关于多智能体评测指标局限和迁移任务套件的讨论，对设计无监督技能学习和多智能体环境评测有参考价值。
+**阅读价值：**可用于理解多智能体竞争如何自发产生课程式复杂行为，以及与基于计数的内在动机探索方法的定性对比；博客还开源了一套领域特定的迁移评测任务，可作为衡量多智能体学习进展的参考。
 
-**证据与限制：**结果来自OpenAI当时的模拟物理环境实验，属研究性报告；迁移测试显示隐藏技能难以在少量样本下泛化到其他任务，博客自认迁移效果有限；结论为作者观点，不表示该方法可直接应用于真实场景。
+**证据与限制：**结果来自特定模拟环境与大规模训练，博客提到大批量训练是进入后期策略阶段的关键；迁移测试表现提升有限，技能表示纠缠、难在小样本下微调，作者认为该评测方法的信号尚待更复杂环境验证。
 
 [原文](https://openai.com/index/emergent-tool-use)

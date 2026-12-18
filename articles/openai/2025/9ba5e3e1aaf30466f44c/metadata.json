@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-28T15:45:09.162Z",
+  "sitemap_lastmod": "2026-12-18T00:54:25.896Z",
   "title": "Canva enables creativity with AI",
   "published_at": "2025-04-07",
-  "last_attempt_at": "2026-12-13T10:06:52+00:00",
+  "last_attempt_at": "2026-12-18T01:50:59+00:00",
   "last_error": null,
   "path": "articles/openai/2025/9ba5e3e1aaf30466f44c",
   "feed_published_at": "2025-04-07",
@@ -26,29 +26,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-04-07",
-  "content_hash": "065a3be63401f4969bf7ca7fafd6c690ccddf0b0f3eed0dc1bba5747134e41f1",
-  "word_count": 1390,
+  "content_hash": "e7f17b1f78d9d15976082173d34c5144fc0e74ae2eb2fa5b142b803dc1f899ca",
+  "word_count": 1552,
   "tags": [
+    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "our engineering team uses tools like Cursor, which helps them code more efficiently, while our finance team uses a different set of tools."
+    "llm": "with Magic Design, we tie together LLM prompting with our own design model to generate a unique design that our users can then edit",
+    "productivity": "our engineering team uses tools like Cursor, which helps them code more efficiently"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/canva-cam-adams",
-  "last_checked_at": "2026-12-13T10:06:55+00:00",
+  "last_checked_at": "2026-12-18T01:51:04+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:45+00:00",
-  "content_updated_at": "2026-11-13T05:15:45+00:00",
-  "classification_input_hash": "7a19cb9c200b50e81d40725dae7565d6cc3219d2be8f927d14c72094f2ca6978",
+  "content_updated_at": "2026-12-18T01:51:04+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "4ae17c1d8b44733bea653f0654b2d7dc7dc31409f1e1f23b50878df1ca28c5c0"
 }

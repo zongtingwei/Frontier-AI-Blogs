@@ -1,21 +1,28 @@
 ---
 article_id: c4005453f6ec0617bba5
-source_content_hash: 3c982096a96ca66c45e73e47a26002fd0dd5e14f24a23ed353f21c5448d3d601
-generated_at: '2026-11-13T07:22:18+00:00'
+source_content_hash: cfd38ccc4f595d9e07df2bec4250bf7401c0ce9dda68e81ca9024c5f279d0f9c
+generated_at: '2026-12-18T01:56:09+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dc6ea522bac052
-source_anchor: Each story covers a real problem and the solution we built.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: cfd38ccc4f595d9e07df
+source_anchor: These tools are being used internally, only at OpenAI, and are shared
+  here as illustrative examples
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:08+00:00'
+  source_content_hash: cfd38ccc4f595d9e07df2bec4250bf7401c0ce9dda68e81ca9024c5f279d0f9c
+  reading_scope: full_text
 ---
 
-# 用 OpenAI 技术建设 OpenAI
+# Building OpenAI with OpenAI：OpenAI 内部使用自家 AI 工具的系列介绍
 
-文章开启“OpenAI on OpenAI”内部实践系列，主张从日常工作流和专家经验出发，选取少数高价值系统，在真实部署中定义并检验质量。文中概览五类内部应用：销售准备与问答、合同结构化、支持工单研究、持续改进的客服，以及潜在客户响应与分流。其核心观点是将员工专业经验转化为可跨团队复用的系统，并把组织流程调整视为 AI 应用的重要组成部分。
+这是 OpenAI 官方博客介绍的“OpenAI on OpenAI”系列开篇，由首席商务官 Giancarlo 'GC' Lionetti 撰写，分享 OpenAI 内部使用自家技术与 API 的案例。博客介绍五个内部工具：基于 Slack 的 GTM Assistant（整合客户背景与专家知识，用于销售研究、会议准备和产品问答）、DocuGPT（把合同转成结构化可检索数据供财务审查）、Research Assistant（把数百万支持工单转为对话式洞察）、Support Agent（基于 AI 代理、持续评测与动态知识库的客服运营模式）以及 Inbound Sales Assistant（个性化响应销售线索并将合格客户转给销售）。文中称各团队在真实部署中测试这些工具，并以数周而非数季度为周期迭代。
 
-**阅读价值：**适合企业管理者梳理 AI 应用选题，参考从高频流程、专家标准与实际反馈入手的部署思路，并定位系列中更详细的案例。
+**阅读价值：**读者可了解 OpenAI 内部各业务团队（GTM、产品、工程、财务、销售、客服）如何落地自家 AI 工具的具体用途与工具名称，后续系列文章可作为企业借鉴 AI 部署模式的参考。
 
-**证据与限制：**这是系列导读，所列工具仅用于 OpenAI 内部；文中未提供统一评估方法或独立验证，不能将概括性业务收益当作普遍可复制的结果。
+**证据与限制：**文中声称这些工具仅在 OpenAI 内部使用，属企业自述案例，未提供量化效果数据或第三方验证；各工具详情需参阅系列后续文章。
 
 [原文](https://openai.com/index/building-openai-with-openai)

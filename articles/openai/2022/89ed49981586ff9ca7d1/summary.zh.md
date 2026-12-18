@@ -1,22 +1,27 @@
 ---
 article_id: 89ed49981586ff9ca7d1
-source_content_hash: d827b4e6659a6958a68f1a4ed82d8fe0b262383f4e00a8fac18b75c0806c35ae
-generated_at: '2026-11-13T07:47:41+00:00'
+source_content_hash: 623ec991c3e91995d0ac3faa1418bb18e81a3a709af4501e4504cfcfd3169815
+generated_at: '2026-12-18T01:56:58+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d24642e800dc8
-source_anchor: We iteratively search for new proofs and re-train our neural network
-  on the newly discovered proofs
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 623ec991c3e91995d0ac
+source_anchor: a new state-of-the-art (41.2% vs 29.3%) on the miniF2F
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:58+00:00'
+  source_content_hash: 623ec991c3e91995d0ac3faa1418bb18e81a3a709af4501e4504cfcfd3169815
+  reading_scope: full_text
 ---
 
-# 求解部分形式化数学奥林匹克问题
+# 用神经定理证明器求解部分形式化数学奥赛题
 
-文章介绍面向 Lean 的神经定理证明器，通过语言模型生成证明步骤，并将新发现的证明加入训练数据。其“命题课程学习”人工收集难度不同且不附证明的命题，经过八轮搜索与再训练，官方报告 miniF2F 成绩由此前最佳的 29.3% 提升至 41.2%，并求解了部分 AMC12、AIME 题目及两道由 IMO 题目改编的问题。
+博客介绍 OpenAI 为 Lean 构建的神经定理证明器，采用 statement curriculum learning：手工收集不同难度的待证明命题（无需现成证明），迭代搜索新证明并重新训练模型，共迭代 8 次。该证明器在 miniF2F 基准上取得 41.2% 的新纪录（此前为 29.3%），并能闭合部分 AMC12、AIME 题目及 2 道改编自 IMO 的题目。
 
-**阅读价值：**为结合形式系统验证、语言模型搜索与分层难度训练数据的自动推理研究提供方法参考。
+**阅读价值：**了解如何用语言模型采样策略调用以应对形式化数学的无限动作空间，以及用辅助命题课程替代自我博弈的思路，对自动定理证明与课程学习研究有参考价值。
 
-**证据与限制：**结果针对形式化命题及指定基准，不代表自动理解并解决任意自然语言竞赛题；作者明确表示只能偶尔解决高难题，远未达到优秀参赛学生水平。
+**证据与限制：**效果限于 miniF2F 及部分高中竞赛题，博客明确指出与顶尖学生表现仍有很大差距，只能偶尔而非稳定解出难题；结果基于当时报告，不代表当前系统能力。
 
 [原文](https://openai.com/index/formal-math)

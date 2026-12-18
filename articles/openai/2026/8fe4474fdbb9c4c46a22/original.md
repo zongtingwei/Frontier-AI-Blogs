@@ -10,11 +10,15 @@ With GPT‑6 Astra, Higgsfield AI makes video ad creation easier for small busin
 
 “We are very excited about GPT-6 Astra helping us to deliver new exploration features just within a day. And this now can be done by just one engineer.”
 
+## Turning one ad into new possibilities
+
 Creating ads with Higgsfield can start with a simple request, such as “Take my top-performing ad and generate 100 new variations.” With GPT‑6 selected, the workflow turns that request into new creative directions for an existing ad to generate variations, such as customizing the ads for different countries.
 
 For small businesses, this makes it easier to explore different versions of an ad through a single prompt.
 
 “Higgsfield also enables smaller businesses to sell more products by generating ads using video AI. And this is where we have seen major improvements with the GPT-6 model.”
+
+## Bringing creative ideas to market faster
 
 Inside Higgsfield, GPT‑6 Astra helps a single engineer deliver new features within a day. Alex attributes that speed to Astra’s long-horizon task planning, its ability to plan work across multiple steps, and the close collaboration between Higgsfield’s creative team and engineers.
 

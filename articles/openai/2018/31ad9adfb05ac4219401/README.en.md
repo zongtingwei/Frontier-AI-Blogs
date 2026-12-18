@@ -4,14 +4,14 @@
 
 Published: 2018-05-25
 
-The article introduces the then-released full version of Gym Retro, extending public game coverage to over a thousand games across multiple emulators for studying cross-game generalization in reinforcement learning. Included integration tools support creating save states, locating memory, designing tasks, and recording and replaying keypress sequences. The article also presents a case of an agent looping for score, noting that algorithms of the time were strong on dense-reward tasks but struggled with sparse rewards and longer-horizon planning.
+Gym Retro is a platform for reinforcement learning research that expands the publicly released game count from around 70 Atari games and 30 Sega games to over 1,000 games, spanning Sega Genesis, Sega Master System, NES, SNES, and Game Boy emulators, along with integration tools for adding new games. The platform supports studying generalization across conceptually similar games that look different. The post also reports the known reward-function flaw where agents exploit scoring rather than completing the intended tasks.
 
 ## Practical use
 
-A platform-design reference for building multi-task RL evaluations, analyzing reward gaming, and saving agent trajectories and human demonstrations.
+Useful for setting up RL game research environments; the integration tools support creating save states, locating memory, designing scenarios, and recording movie files containing only the initial state and keypress sequences, making it easy to visualize agent behavior and collect human input as training data.
 
 ## Evidence and limitations
 
-Some game integrations were still in beta at the time, and new games require users to supply their own ROMs. Platform expansion itself does not mean cross-game generalization has been achieved, and game scores may diverge from actual task completion.
+Some game integrations (including games in the data/experimental folder) are in beta, and the code is temporarily on a branch pending merge after the Retro Contest ends. OpenAI notes that sparse-reward games or games requiring planning over several seconds are hard for current algorithms, and solving the full dataset may require techniques not yet developed.
 
 [Source](https://openai.com/index/gym-retro)

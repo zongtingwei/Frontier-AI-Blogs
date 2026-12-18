@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:08:59.522Z",
+  "sitemap_lastmod": "2026-12-18T01:25:38.205Z",
   "title": "How AI training scales",
   "published_at": "2018-12-14",
-  "last_attempt_at": "2026-12-08T08:19:48+00:00",
+  "last_attempt_at": "2026-12-18T01:51:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-ai-training-scales",
@@ -33,21 +33,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c928f54f9e09f6ffe6992b99fd7ad74376cfd3a4455a0ed8fb5d8b4161a0c767",
-  "word_count": 1563,
-  "tags": [],
-  "tag_evidence": {},
+  "content_hash": "885c6ed28449ced53bc5fea12f7459ae27857761303ab62be1146573fe94f0bd",
+  "word_count": 1653,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "by measuring the gradient noise scale, a simple statistic that quantifies the signal-to-noise ratio of the network gradients"
+  },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-ai-training-scales",
-  "last_checked_at": "2026-12-08T08:19:51+00:00",
+  "last_checked_at": "2026-12-18T01:51:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:12+00:00",
-  "content_updated_at": "2026-11-13T05:07:12+00:00",
+  "content_updated_at": "2026-12-18T01:51:55+00:00",
   "path": "articles/openai/2018/55cf833bc7db90864269",
   "feed_published_at": "2018-12-14",
-  "classification_input_hash": "bc5c3237c2acb23326c80462046fff2e52ae28ba3201f889e8302b4df77b2801",
   "aliases": [],
   "resource_links": [
     {
@@ -105,5 +108,6 @@
   ],
   "page_published_at": "2018-12-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d5a8e9f09a81995f88d719e30c062cd1576b18d75931a34fddda118dce7f2557"
 }

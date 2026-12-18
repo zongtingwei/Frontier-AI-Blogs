@@ -1,22 +1,28 @@
 ---
 article_id: 0f0020abcf733229d29f
-source_content_hash: e6f9595a38e61f1d81f579bccb117d095702e3cf8e283faaa7688f66f87b36ce
-generated_at: '2026-11-13T06:11:51+00:00'
+source_content_hash: 498e111e84391f12ab26dc8f432179007d3df68392fb8914092af018c224955c
+generated_at: '2026-12-18T01:55:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2cd452fd327a74
-source_anchor: Participants will also learn how to use AI responsibly, including protecting
-  personal information
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 498e111e84391f12ab26
+source_anchor: free, in-person learning experience designed to help caregivers use
+  ChatGPT confidently
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:19+00:00'
+  source_content_hash: 498e111e84391f12ab26dc8f432179007d3df68392fb8914092af018c224955c
+  reading_scope: full_text
 ---
 
-# 帮助照护者在日常生活中使用 AI
+# OpenAI 在美国五城举办面向照护者的 ChatGPT 免费工作坊
 
-文章介绍 OpenAI Academy 与三家照护及疾病支持组织合作，于家庭照护者主题月在美国五座城市举办免费线下 ChatGPT 实操活动。课程面向家庭照护者、支持机构及慢性或重症疾病患者，涵盖安排日程、整理清单、改写可信科普材料、查找社区资源和准备互助讨论提纲，同时讲解隐私保护、工具局限及何时咨询专业人士。
+博客介绍 OpenAI Academy 于 11 月 10 日在 National Family Caregivers Month 期间，与 Caregiver Action Network、Alzheimer's Association 和 American Diabetes Association 合作，在奥克兰、坦帕、匹兹堡、亚特兰大、底特律五个美国城市举办免费的 AI Skills Jam 线下工作坊。参加者将学习用 ChatGPT 整理照护日程和清单、把教育材料改写为通俗语言、查找社区资源、准备支持小组讨论指南，并学习保护个人信息、何时咨询医疗专业人士。活动不要求编程或技术背景，由 OpenAI 引导师现场提供支持。
 
-**阅读价值：**可作为照护者 AI 入门课程的设计参考，将教学聚焦于信息整理、资源查找和沟通准备等具体日常任务。
+**阅读价值：**为照护者、照护支持组织介绍了可报名参加的免费线下 AI 技能培训，以及 ChatGPT 在照护日程、资源查找等具体场景的使用示例。
 
-**证据与限制：**文章描述活动安排与预期用途，未验证其节省时间、减轻照护负担或改善健康的效果；相关消息量为 OpenAI 估算，AI 也不能替代医疗、法律或财务建议。
+**证据与限制：**OpenAI 分析估计美国每周超过 4000 万条关于医疗健康的 ChatGPT 消息是在替他人提问，该数据为 OpenAI 自家估算；博客强调 AI 工具应补充而非替代医疗、法律或财务建议。
 
 [原文](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life)

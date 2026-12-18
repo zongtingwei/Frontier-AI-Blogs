@@ -12,11 +12,15 @@ Today, we’re making the Decisions API generally available. Built with [<u>GPT�
 
 Since public beta, we’ve added a native GPT‑Live integration, prompt caching for reused context, and inference residency in the US and EU. Developers can also pass native JSON inputs, include images in question instructions, and ask up to 400 questions per request, twice the previous limit. We’ve also continued to improve latency, including additional capacity in several regions in Asia.
 
+## How teams are using the Decisions API
+
 Early adoption of Decisions has shown its applicability across a variety of use cases.
 
 Across OpenAI, teams are applying the Decisions API across product and business workflows. The dots team is using it to reduce response times and improve interactivity. Our Personal Finance team is using it to categorize transaction descriptions, while our Communications team is using Decisions to classify coverage by the themes and scores whether it reinforces or challenges key narratives—helping identify what warrants closer review.
 
 These early examples show how fast, structured decision-making can turn incoming information into useful action across a wide range of use cases. Customers are applying the Decisions API just as broadly, from accurately attributing AI costs to making language-learning experiences more interactive.
+
+## Select the type of decision your application needs
 
 Using the Decisions API is simple: developers define a question and its allowed answers, then provide context as text, images, or native JSON. The API returns one of three supported answer types—a probability, choice, or score—that applications can use to determine what happens next. The variety of answer types allows Decisions to be applicable across a wide variety of use cases. 
 
@@ -28,11 +32,15 @@ Decisions API supports three answer types:
 | choice | Select one of your predefined options, such as whether an agent should continue, retry, or ask for clarification. | choice: one of your supplied values. The response also includes probabilities and confidence. | 
 | score | Rate an input against ordered levels in a rubric, such as the severity of damage. | score: the probability-weighted average of the level indices. | 
 
+## Build real-time voice experiences with the Decisions API and GPT‑Live
+
 With [<u>GPT‑Live</u>](https://openai.com/index/introducing-gpt-live-1-in-the-api/),  you can bring natural, expressive conversation to your voice applications, with smooth interruption handling that keeps conversations flowing. Decisions API now [<u>integrates natively with GPT‑Live</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/decisions-voice), helping applications make fast, focused decisions during live conversations. A customer support agent can decide whether to ask a clarifying question, route a request, or escalate an issue. An avatar can adjust its facial expressions as a user speaks to it, and based on the user’s words, respond with a wink or a smile to create a more interactive experience.
 
 The example below uses transcript updates to select an avatar’s expression. Add this configuration to `session.triggers` in an existing GPT‑Live session.
 
 Live emits a `decision.event`; the application reads the selected `reaction` and animates the character accordingly. <u>Learn more about connecting voice to Decisions API.</u> (opens in a new window)
+
+## Try Decisions with GPT‑Live for yourself
 
 ![](https://openai.com/_next/static/immutable/media/neutral.0e2e43zp24lhc.webp)
 
@@ -59,6 +67,8 @@ Try saying
 I rehearsed my audition for my cat. She walked out halfway through.
 
 This demo is time-limited. By using it, you agree to OpenAI's [Terms](https://openai.com/policies/terms-of-use/) and acknowledge our [Privacy Policy](https://openai.com/policies/privacy-policy/).
+
+## Build and evaluate your first decision
 
 Decisions API is generally available today with GPT‑6 Luna through the dedicated Decisions endpoint. See the [<u>pricing and availability guide</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) for current rates and caching details.
 

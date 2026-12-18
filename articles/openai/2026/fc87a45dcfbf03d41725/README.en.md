@@ -4,14 +4,14 @@
 
 Published: 2026-11-03
 
-The article describes how Heimstaden applies AI to rental pricing support, listing image and text production, ad review, and market feedback, while employees remain responsible for approving decisions. The company reports that per-image costs for virtually staged photos in the Netherlands fell from about 50 euros to under 0.10 euros, and an environmental risk project used Codex to assess 20,112 assets, reducing an expected five-person-year delivery to two people over two months. Its rollout combined employee training, internal champions, and data system changes, with cross-system procurement and property workflows in preparation.
+European residential operator Heimstaden has used OpenAI tools since June 2025 to overhaul leasing and operations: AI generates pricing suggestions, virtually staged images, and listing descriptions, cutting per-image costs in the Dutch market from about €50 to under €0.10 (over a 99% reduction), with an estimated annual saving of roughly €130,000 in that market alone. An environmental sustainability analyst used Codex to run environmental risk assessments across 20,112 assets, generating more than six million rows of data and reducing an estimated five-person-year deliverable to two people over two months. Within two to three months of ChatGPT Enterprise's launch, about half of employees had started using it.
 
 ## Practical use
 
-Shows how to expand from single content-generation tasks to complete business processes, and provides an example of non-programmers building repeatable data analysis workflows.
+Shows how AI can be introduced step by step across the residential leasing workflow (pricing, advertising, vetting, market feedback), including non-software staff building their own data pipelines with Codex; the three-pillar strategy (employee training and enablement, a central transformation office, and data infrastructure) offers an organizational reference for AI rollout.
 
 ## Evidence and limitations
 
-Cost and efficiency figures are company-reported, with the headcount comparison and annual savings potential including estimates. The Dutch image costs do not represent the whole business, and automated building operations remain a long-term goal.
+All figures are company-reported internal results; cost savings and staffing reductions are estimates, not independently audited. The specific validation methods for the environmental risk assessments and climate reporting are not detailed, and the Procurement Intelligence Platform and Amplio Estate are still under construction or rollout with unverified results.
 
 [Source](https://openai.com/index/heimstaden)

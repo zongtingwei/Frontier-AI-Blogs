@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T07:23:38.359Z",
+  "sitemap_lastmod": "2026-12-18T01:02:31.176Z",
   "title": "Decagon and OpenAI deliver high-performance, fully automated customer support at scale",
   "published_at": "2024-10-29",
-  "last_attempt_at": "2026-12-13T10:07:22+00:00",
+  "last_attempt_at": "2026-12-18T01:51:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/decagon",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ce37137894187d20feed9c851f0a054edc6d173051f96b8e9aab62d16bf1e1ea",
-  "word_count": 710,
+  "content_hash": "b63dc0c2edbefe3c339d9aab5cfdea86950a74dd1d26c1b39bbf3294c9501727",
+  "word_count": 702,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Decagon fine-tuned GPT‑3.5 to rewrite customer queries before they enter retrieval-augmented generation (RAG) workflows",
+    "llm": "Decagon fine-tuned GPT‑3.5 to rewrite customer queries before they enter retrieval-augmented generation (RAG) workflows.",
     "productivity": "For one of our largest customers, we handle 91% of all their global support, without a human being involved"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/decagon",
-  "last_checked_at": "2026-12-13T10:07:24+00:00",
+  "last_checked_at": "2026-12-18T01:51:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:45+00:00",
-  "content_updated_at": "2026-11-13T05:03:45+00:00",
+  "content_updated_at": "2026-12-18T01:51:09+00:00",
   "path": "articles/openai/2024/02cd8fad30342ba9fd33",
   "feed_published_at": "2024-10-29",
-  "classification_input_hash": "0b9c8d78526f9a53198ec73242d13408325b1b8c40dd286e31ccc60442b2dc9f",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b9bda49677ac21e47a695835b97c67796cce44411f6f504d36dc3a3d2bbfe765"
 }

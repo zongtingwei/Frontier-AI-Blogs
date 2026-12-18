@@ -4,14 +4,14 @@
 
 Published: 2021-06-10
 
-The article describes fine-tuning GPT-3 models of various sizes on 80 question-answer samples written around specific value orientations, comparing against base models and control models fine-tuned on similar-sized data. OpenAI reported that human evaluation showed significantly improved adherence to target behaviors, with larger models benefiting more, and no degradation on tested downstream tasks. The study stresses that ideal behavior depends on application and social context, and setting value standards requires participation from different groups.
+OpenAI research showing that fine-tuning GPT-3 (125M to 175B parameters) on roughly 80 question-answer format samples expressing targeted values (40–340 words each, about 120KB total) makes model behavior better align with those values. Evaluation used human ratings, Perspective API toxicity scores, and co-occurrence metrics for gender, race, and religion; the value-conditioned models matched target behavior better, with larger models benefiting more, without harming downstream task performance. The value categories were drawn from sources including US and international human rights law, covering eight areas such as violence, health, discrimination, politics, sexual content, and terrorism.
 
 ## Practical use
 
-Offers a reference for small-sample behavior fine-tuning: define behavior categories, write examples, and iterate the dataset with human evaluation, toxicity scoring, and group-association analysis.
+Demonstrates a small-sample fine-tuning approach for adjusting model behavior, useful for researchers studying behavior customization, small-data fine-tuning, and evaluation design; the category taxonomy and evaluation methods can serve directly as a template for behavioral benchmarks.
 
 ## Evidence and limitations
 
-The experiments used English question answering and limited prompts; robustness across languages, other generation modalities, and real prompt distributions is unclear. The value categories are not exhaustive, and toxicity scoring may itself carry bias.
+The work was early-stage: experiments used only question-answer format text, and robustness to real prompt distributions, non-English languages, and other generation modalities was untested; toxicity scoring itself carries demographic biases. The authors note open questions around value design and accountability remain unresolved, and these are research findings, not current product capabilities.
 
 [Source](https://openai.com/index/improving-language-model-behavior)

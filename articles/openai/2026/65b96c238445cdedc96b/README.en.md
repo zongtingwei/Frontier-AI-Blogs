@@ -4,14 +4,14 @@
 
 Published: 2026-11-12
 
-Through an interview with firm leader Sam Nickless, the article describes how Gilbert + Tobin moved from early trials that prohibited entering client confidential information to ChatGPT Enterprise, ChatGPT Work, and multi-step Codex workflows in controlled environments. The leader says AI's value lies mainly in freeing time for client communication and team development, citing a personal-style feedback assistant and processing annual review materials involving 120 partners. Adoption relied on leaders using the tools themselves, role-based demonstrations, and clear governance, with final review and accountability remaining with people.
+This OpenAI Executive Function interview features Sam Nickless, partner and CEO of Australian law firm Gilbert + Tobin. The firm rolled out AI in three phases: first encouraging staff to experiment with ChatGPT under a ban on entering client data, then adopting tools like ChatGPT Enterprise with Australian data residency, contractual protections, role-based permissions and admin controls, and finally moving to multi-step agentic workflows where humans handle review and approval. The post reports 87% active usage among users with ChatGPT enabled, more than twice the rate of other tools; Nickless built a custom GPT 'digital twin' based on her own writing and working style for teams to pre-test ideas, and used ChatGPT Work in a confidential annual review process involving 120 partners to update data, generate PDFs and package materials, at a reported cost of about $62.
 
 ## Practical use
 
-Provides an adoption path reference for professional services firms: driving uptake through controlled trials, role-relevant cases, and leader modeling, while making data permissions, output checking, and approval responsibility explicit.
+Offers a replicable rollout path for firms considering ChatGPT-type tools: phased adoption, clear data-safety boundaries, governance aimed at enabling responsible use, leaders personally modeling usage, and driving adoption through role-based demonstrations and internal hackathons rather than mandates.
 
 ## Evidence and limitations
 
-This is a firm-leader interview; the time savings and the roughly $62 cost are individual self-reported examples without independent controls or assessment of legal service quality, and the so-called digital twin only assists discussion preparation and does not represent the person's decisions.
+This is a case interview produced with OpenAI, so figures like the 87% usage rate and the ~$62 cost are company-reported and independently unverified. The described benefits come from the firm's own experience and may not transfer to other organizations, and tool features reflect the state described at publication.
 
 [Source](https://openai.com/index/gilbert-tobin-sam-nickless)

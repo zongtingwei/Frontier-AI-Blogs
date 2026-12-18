@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:48.209Z",
+  "sitemap_lastmod": "2026-12-18T00:56:07.233Z",
   "title": "Concrete AI safety problems",
   "published_at": "2016-06-21",
-  "last_attempt_at": "2026-12-03T01:50:30+00:00",
+  "last_attempt_at": "2026-12-18T01:52:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/concrete-ai-safety-problems",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "4ee91569bce58ffebfdeb0bd073ab29f93c572ba49bc6836e987116c0cabd832",
-  "word_count": 684,
+  "word_count": 592,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/concrete-ai-safety-problems",
-  "last_checked_at": "2026-12-03T01:50:36+00:00",
+  "last_checked_at": "2026-12-18T01:52:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

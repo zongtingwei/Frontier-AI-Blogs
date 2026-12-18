@@ -1,29 +1,30 @@
 ---
 article_id: 96322b294d065cf6a4d9
-source_content_hash: 4a596385d38bc061f989728067827768bf256b6a44e8f3d2ee22aaf692bc8fe5
-source_summary_hash: 94871ae8d81cc11d43ae78ab1cb42c20c71ff1247510c42ff3e86414851b1f30
-generated_at: '2026-11-13T10:56:16+00:00'
+source_content_hash: 109c594e1e7e49b0e6c0b72171d94de4612e551058544c95de3223c9317bcc70
+source_summary_hash: 8f997aad4bcee1e484327571bebb5ee3f2f7a122910ccae39d5dfb62ce22270c
+generated_at: '2026-12-18T01:59:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We tackle the second and third problem by introducing an adaptive scheme
+source_anchor: adding adaptive noise to the parameters of reinforcement learning algorithms
+  frequently boosts performance
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: 0213f61350085f57c69a3a039359d3067db0d1345877242afc799a84bf0c4d06
+  checked_at: '2026-12-18T02:00:40+00:00'
+  input_hash: 88ff683feb8df07b6cf95d2cf724adeab3f5442c97115ee361d472addc1b2cb7
 ---
 
-# Better exploration with parameter noise
+# Better Exploration with Parameter Noise
 
-The article introduces adding adaptive noise to policy network parameters to produce exploration behavior that is more consistent over time while still observation-dependent. The method uses layer normalization to handle differing perturbation sensitivity across layers and adjusts noise scale based on magnitude of change in action space; according to OpenAI's reported results, after 20 epochs of HalfCheetah training the parameter-noise policy scored about 3,000 versus roughly 1,500 for traditional action noise. The article also notes that upon re-running experiments, DQN's separate policy output head proved unnecessary, simplifying the implementation.
+The blog describes adding adaptive noise to the parameters of a neural network RL policy instead of the traditional action-space noise, keeping exploration consistent across time steps. On HalfCheetah, after 20 episodes of training the policy scored about 3,000 versus roughly 1,500 with action noise. Implementation uses layer normalization to handle differing layer sensitivities and self-adapts noise scale by measuring perturbation effects on the action space; OpenAI released baseline code integrating the technique for DQN, DDPG, and others with Atari and MuJoCo benchmarks.
 
 ## Practical use
 
-Provides a comparable implementation approach for exploration mechanisms in reinforcement learning, and reminds researchers to verify through re-testing so as to eliminate unnecessary structures added because of earlier defects.
+Helps readers understand how parameter-space noise differs from action-space noise and when to use each; those implementing RL exploration can reference the adaptive noise-scaling scheme and open-source baseline code.
 
 ## Evidence and limitations
 
-The performance results come from the listed Atari and MuJoCo experiments and cannot be assumed to generalize; cross-time consistency is the authors' explanation of the benefit mechanism, not a strict causal proof.
+Results are OpenAI-reported research experiments on Gym, a subset of Atari, and MuJoCo simulation tasks; the blog describes the method as of that time and does not address real-world application.
 
 [Source](https://openai.com/index/better-exploration-with-parameter-noise)

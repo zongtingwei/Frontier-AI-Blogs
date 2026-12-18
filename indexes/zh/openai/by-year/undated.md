@@ -4,12 +4,12 @@
 
 [OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**48 篇博客** · 中文摘要与原文链接
+**50 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 12 |
-| [💼 办公与生产力](#productivity) | 32 |
+| [🧠 大模型技术与能力](#llm) | 13 |
+| [💼 办公与生产力](#productivity) | 33 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
 | [📁 其他博客](#other) | 7 |
 
@@ -20,7 +20,7 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期</strong> · 12 篇</summary>
+<summary><strong>未标注日期</strong> · 13 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -31,6 +31,7 @@
 | — | [DALL·E 3：图像生成与创作控制](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) | [↗](https://openai.com/index/dall-e-3) |
 | — | [企业中的智能体安全](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) |
 | — | [OpenAI 打击 AI 恶意使用专题页：案例研究与报告索引](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
+| — | [OpenAI公益影响报告2026：首个PBC架构下年度影响报告介绍](../../../../articles/openai/undated/4e266bd1c52bc5147027/README.md) | [↗](https://openai.com/index/pbc-impact-report-2026) |
 | — | [DALL·E 2：从自然语言生成图像](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
 | — | [Sora：从文本生成视频](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |
@@ -48,7 +49,7 @@
 ## 💼 办公与生产力
 
 <details>
-<summary><strong>未标注日期（1–25 / 32）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 33）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -68,6 +69,7 @@
 | — | [Chip Ganassi Racing × OpenAI 合作介绍页](../../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
 | — | [借助 ChatGPT 准备南极骑行探险](../../../../articles/openai/undated/831c3913d17e57a41189/README.md) | [↗](https://openai.com/index/cycling-across-antarctica) |
 | — | [OpenAI Academy：ChatGPT 日常工作使用入门页](../../../../articles/openai/undated/80c168f090a1b911256d/README.md) | [↗](https://openai.com/academy/chatgpt-work) |
+| — | [Enterprise Signals：企业 AI 使用从问答转向代理执行任务](../../../../articles/openai/undated/6c87652bd65e85b112e6/README.md) | [↗](https://openai.com/business/learn/download-enterprise-signals) |
 | — | [数据团队 ChatGPT 使用指南下载页](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) |
 | — | [ChatGPT 财务团队使用指南下载页](../../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
 | — | [Codex 编程与工作流学习入口](../../../../articles/openai/undated/4660833db3faf95d225b/README.md) | [↗](https://openai.com/academy/codex) |
@@ -76,15 +78,15 @@
 | — | [OpenAI 财务团队使用 ChatGPT 的网络研讨会介绍页](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.md) | [↗](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) |
 | — | [OpenAI Academy 的 AI 构建学习导航](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.md) | [↗](https://openai.com/academy/building-with-ai) |
 | — | [ChatGPT 营销团队指南下载页](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) |
-| — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（26–32 / 32）</strong> · 7 篇</summary>
+<summary><strong>未标注日期（26–33 / 33）</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |
 | — | [工作中的智能：金融服务专题演讲](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) |
 | — | [Nubank 银行业 AI 应用经验网络研讨会报名页](../../../../articles/openai/undated/194978d529b0cab0f95c/README.md) | [↗](https://openai.com/business/learn/ai-in-banking-nubank-webinar) |
 | — | [OpenAI 销售团队如何使用 ChatGPT Work](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.md) | [↗](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) |

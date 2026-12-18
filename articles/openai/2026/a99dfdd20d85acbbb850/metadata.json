@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:44.651Z",
+  "sitemap_lastmod": "2026-12-17T22:53:47.866Z",
   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-09T00:45:19+00:00",
+  "last_attempt_at": "2026-12-18T01:50:00+00:00",
   "last_error": null,
   "path": "articles/openai/2026/a99dfdd20d85acbbb850",
   "modified_at": null,
@@ -32,25 +32,23 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-13",
-  "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
-  "word_count": 646,
+  "content_hash": "6fb92cc4510bd9e2f73f6045c9a774e6d8b0913f3fac23397b93217f8e1541a7",
+  "word_count": 644,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/shield",
-  "last_checked_at": "2026-12-09T00:45:24+00:00",
+  "last_checked_at": "2026-12-18T01:50:05+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks.",
-    "productivity": "Technicians spend much of their day in portals that manage tickets, devices and software licenses. Many of those systems lack APIs, so an agent needs to navigate the screen much as a person would."
+    "productivity": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:47+00:00",
-  "content_updated_at": "2026-11-16T06:28:47+00:00",
-  "classification_input_hash": "7bb879739c0050945a1737ee60c81781fb0987124b48e61b7fa2cf626f8ea25b",
-  "aliases": []
+  "content_updated_at": "2026-12-18T01:50:05+00:00",
+  "aliases": [],
+  "classification_input_hash": "170fab456825174a387fcbcd5425789f60f5278757efc4a021624671424b8692"
 }

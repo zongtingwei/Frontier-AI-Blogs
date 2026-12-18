@@ -4,14 +4,14 @@
 
 Published: 2017-12-06
 
-The article introduces optimized GPU kernels for block-sparse weights, supporting fully connected and convolutional layers, which skip computation on zero blocks to enable wider or deeper networks under fixed parameter and compute budgets. OpenAI reported that a sparse LSTM with similar parameter counts improved text generation and sentiment classification, reducing IMDB document-level error from the prior best of 5.91% to 5.01%, and a modified PixelCNN++ lowered bits per dimension on CIFAR-10 from 2.92 to 2.90. It also proposes follow-up directions such as pruning for speedup and learning sparse structure.
+OpenAI released high-performance GPU kernels for block-sparse weight networks, supporting fully connected and convolutional layers (sparsity only on input/output feature dimensions), optimized for 8x8, 16x16, and 32x32 block sizes, with compute and storage cost proportional to the number of nonzero blocks. The authors report that on an NVIDIA Titan X Pascal with CUDA 8, 12288 hidden units, 32x32 blocks, and minibatch 32, the kernels achieve orders-of-magnitude speedups over cuBLAS and are faster than cuSPARSE. They used them to build small-world-connected LSTMs with nearly 20,000 hidden units (about 5x wider than a comparable dense parameter budget): IMDB document-level sentiment classification error dropped from 5.91% to 5.01%, character-level language modeling improved from 1.059 to 1.048 bits-per-character (~100M parameters), and PixelCNN++ with sparse convolutions improved CIFAR-10 from 2.92 to 2.90 bits-per-dimension.
 
 ## Practical use
 
-Offers implementation ideas and experimental cases for sparse architecture design, especially for studying relationships between network width, connectivity, and compute efficiency under a fixed parameter budget.
+Explains the GPU implementation approach for block-sparse linear algebra, the relationship between sparsity and speedup, and provides concrete experimental numbers for small-world sparse connections in wide LSTMs, sentiment representation learning, and image generative modeling, serving as a reference for sparse architecture design.
 
 ## Evidence and limitations
 
-Speed comparisons are based on specified Titan X Pascal, CUDA 8, batch, and sparsity configurations and cannot be generalized to all hardware or end-to-end tasks; the image experiments changed network depth as well, and the authors explicitly call the initial results promising but not definitive.
+These are initial results the authors explicitly call 'promising but not conclusive'; speedup figures depend on the specific GPU, CUDA version, and test configuration of the time. Suggested research directions such as post-training pruning and learning sparse structures are recommendations, not validated conclusions.
 
 [Source](https://openai.com/index/block-sparse-gpu-kernels)

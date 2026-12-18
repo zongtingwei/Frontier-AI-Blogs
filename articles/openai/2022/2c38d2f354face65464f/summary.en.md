@@ -1,30 +1,30 @@
 ---
 article_id: 2c38d2f354face65464f
-source_content_hash: 7d1eb4d896f2f0e2dfb385328f5a9d473311df623aefc437faa54ccbd8bef0c6
-source_summary_hash: b881a2fe36384d65ffab7a63711b8362ec277d40141468aa1d7c7f1d635a22dd
-generated_at: '2026-11-13T10:53:10+00:00'
+source_content_hash: 8b11dce74fee63c16613b42b3bd9bac411732dca31da9e329ae06445aa84ab71
+source_summary_hash: e11be557d60c1c82999df3909292f51269f272083343b5e76185749fe6caf79d
+generated_at: '2026-12-18T01:59:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We show that explicitly generating image representations improves image
-  diversity with minimal loss in photorealism and caption similarity.
+source_anchor: explicitly generating image representations improves image diversity
+  with minimal loss in photorealism and caption similarity
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:57+00:00'
-  input_hash: 6ed998ed476e413ab2a74b6f64d4beb23353f2885f40b4a5216fef6d5bee1797
+  checked_at: '2026-12-18T02:00:39+00:00'
+  input_hash: 68df6a474a58575121c28f95f14c21b06a9bec1a681c8ad408cc374062353c4d
 ---
 
-# Hierarchical text-conditional image generation with CLIP latents
+# Hierarchical Text-Conditional Image Generation with CLIP Latents
 
-The research proposes a two-stage image generation model: text is first mapped to a CLIP image embedding, then a diffusion decoder conditioned on that embedding generates the image. The authors report that explicitly generating image representations improves diversity with minimal loss in photorealism and caption similarity, and that the approach supports semantically and stylistically preserved image variations plus zero-shot text-guided editing; in prior-model comparisons, the diffusion prior was more compute-efficient and produced better sample quality than an autoregressive one.
+OpenAI proposes a two-stage model: a prior first generates a CLIP image embedding from a text description, then a decoder conditioned on that embedding generates the image. According to the official report, explicitly generating image representations improves image diversity with minimal loss in photorealism and caption similarity; the decoder can also produce image variants that preserve semantics and style, and the CLIP joint embedding space enables zero-shot language-guided image editing. The decoder uses a diffusion model, and the prior compares autoregressive versus diffusion models, finding the diffusion approach more computationally efficient with better sample quality.
 
 ## Practical use
 
-A reference for understanding hierarchical designs linking text, image representations, and image generation, and for analyzing trade-offs between diversity and content preservation.
+Useful for understanding the two-stage "prior + decoder" architecture for text-to-image generation and how CLIP embeddings support image diversity, variant generation, and zero-shot image editing.
 
 ## Evidence and limitations
 
-The abstract gives no concrete benchmark numbers, datasets, or failure cases; the prior-model comparison is limited to the experiments in the paper and cannot be generalized to all generation tasks.
+The original text is a summary-level introduction with no specific data, model sizes, or evaluation results; the conclusions come from the authors' own claims without third-party verification details.
 
 [Source](https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents)

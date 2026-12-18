@@ -4,14 +4,14 @@
 
 Published: 2023-08-22
 
-The article announces supervised fine-tuning availability for GPT-3.5 Turbo, aimed at improving instruction following, output formatting, and brand tone. OpenAI reports that early testing showed fine-tuned versions could match or exceed base GPT-4 on some narrow tasks, with some testers shortening prompts by up to 90%. The post also covers training data review, billing for training and usage, new replacement models for older GPT-3 models with a new fine-tuning endpoint, and retirement plans for the old endpoint.
+OpenAI opened supervised fine-tuning of GPT-3.5 Turbo so developers can customize the model with their own data. According to the company, early tests showed a fine-tuned GPT-3.5 Turbo can match or exceed base GPT-4 on some narrow tasks; fine-tuning improves instruction following, stabilizes output formats (e.g., JSON), customizes tone, and can internalize instructions to shorten prompts, with early testers reducing prompt length by up to 90% and 4k-token support. OpenAI also announced babbage-002 and davinci-002 replacing the original GPT-3 models, and the new /v1/fine_tuning/jobs endpoint replacing the old /v1/fine-tunes, which closed on January 4, 2024.
 
 ## Practical use
 
-Serves as a historical case for evaluating task-specific fine-tuning, covering decision dimensions such as format consistency, prompt length, training costs, and endpoint migration.
+Readers learn the typical fine-tuning use cases at the time (controllability, formatting, tone), pricing (training $0.008/1K tokens, input $0.012/1K, output $0.016/1K), and the endpoint migration and legacy model deprecation timeline, helping assess adoption and estimate costs.
 
 ## Evidence and limitations
 
-Performance and prompt-reduction results come from early tests without full benchmarks and cannot be generalized to general capabilities; pricing, support scope, and future rollout plans are historical information only.
+The 'outperforms GPT-4' and '90% shorter prompts' claims come from official reports by early testers without evaluation details and apply only to specific narrow tasks. GPT-4 fine-tuning, function calling, and gpt-3.5-turbo-16k support were only promised for that fall, not reflecting later actual status, and data privacy statements reflect OpenAI's policy at that time.
 
 [Source](https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates)

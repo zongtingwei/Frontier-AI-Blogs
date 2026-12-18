@@ -1,17 +1,17 @@
-# Canva enables creativity with AI
+# OpenAI Interview: Canva Co-founder on AI Design Strategy
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-04-07
 
-This interview describes how Canva extended AI from single features like background removal to the full creative flow of ideation, generation, editing, collaboration, and publishing. Co-founder Cameron Adams says Magic Design combines LLM prompting with proprietary design models to produce still-editable designs, with capabilities expanded through in-house work, partners, and an app ecosystem. Internally, 'AI Everywhere' initiatives and hackathons encourage adoption, with emphasis on keeping humans in creative control and freeing time for concept and strategy work.
+In OpenAI's executive interview series, Canva CPO and co-founder Cameron Adams describes the company's "AI everywhere" strategy. Early AI handled isolated tasks like background removal and whiteboard note sorting; today LLMs and agents connect end-to-end workflows from brainstorming, documents, and presentations to video and website publishing, with Magic Design combining LLM prompts with Canva's own design models to generate editable designs. The company expands AI through in-house design AI, partnerships with OpenAI and Leonardo.Ai, and an app marketplace serving 225 million active users, while internally driving adoption via AI hackathons and team tool training.
 
 ## Practical use
 
-A reference for productizing design tools: generative outputs should remain editable and fit into collaboration and publishing flows, and enterprise adoption can combine open tooling, cross-team experimentation, and concrete business needs.
+Shows how a design platform shifts from single-point AI features to end-to-end human-AI collaborative workflows, with transferable internal rollout tactics (tool access, cross-team experimentation, hackathons) and advice for startups integrating AI: find a real customer problem first, then bring in the technology.
 
 ## Evidence and limitations
 
-Content is mainly executive views and product anecdotes, with no controlled evaluation of design quality or efficiency; a marketer survey lacks sample and methodology details, so it cannot prove AI adoption necessarily improves competitiveness.
+Content is the company's own account and plans from an official interview; products like Magic Design and Visual Suite reflect information as presented at blog publication. Figures such as 78% and 82% come from Canva's own surveys without third-party verification.
 
 [Source](https://openai.com/index/canva-cam-adams)

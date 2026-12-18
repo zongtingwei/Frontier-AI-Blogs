@@ -10,10 +10,10 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-  "last_attempt_at": "2026-12-17T06:06:04+00:00",
+  "last_attempt_at": "2026-12-18T01:50:01+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-12",
+  "modified_at": "2026-12-17",
   "canonical_url": "https://deepmind.google/blog/introducing-alphaproof-code",
   "description": "AlphaProof Code agents wrote over three million lines of machine-checked proof in Lean to verify the core cryptographic protections in Signal down to machine instructions.",
   "author": [
@@ -27,16 +27,16 @@
     }
   ],
   "resources": [
-    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
     "https://github.com/google-deepmind"
   ],
   "resource_links": [
     {
-      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
       "label": "Read the technical paper"
     },
     {
-      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
       "label": "Read the technical paper"
     },
     {
@@ -50,9 +50,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/introducing-alphaproof-code",
-  "last_checked_at": "2026-12-17T06:06:05+00:00",
+  "last_checked_at": "2026-12-18T01:50:03+00:00",
   "last_error": null,
-  "etag": "\"uxVB_Q\"",
+  "etag": "\"jIbNew\"",
   "http_last_modified": null,
   "tags": [
     "llm"
@@ -66,5 +66,5 @@
   "path": "articles/google/2026/0e9fb0eb84f13acffdc5",
   "classification_input_hash": "9cbdcaf6106ab23e31babedd865d326dd982c853b0dae668b82db876eb6d629c",
   "aliases": [],
-  "sitemap_lastmod": "2026-11-12"
+  "sitemap_lastmod": "2026-12-17"
 }

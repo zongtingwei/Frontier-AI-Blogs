@@ -4,14 +4,14 @@
 
 Published: 2023-05-25
 
-The article describes a grant program from OpenAI's nonprofit offering ten $100,000 grants to explore setting AI behavior rules within the law through democratic deliberation. Grantees must build prototypes, engage at least 500 participants, and publish research reports with code or intellectual property. The program emphasizes representativeness, minority opinions, resistance to manipulation, scalability, and decision usability, with initial results intended to be non-binding.
+OpenAI's nonprofit, OpenAI, Inc., announced ten $100,000 grants to fund teams designing democratic processes for deciding rules AI systems should follow, limited to model behavior policy questions within legal boundaries. Applications were due June 24, 2023; grantees had to run proof-of-concept prototypes involving at least 500 people, publish an open report by October 20, 2023, and release code under an open-source license. The blog lists example policy questions, such as ChatGPT's personalization boundaries, responses to public figures' viewpoints, and conditions for medical/financial/legal advice, plus evaluation factors like inclusiveness, protection of minority views, scalability, and actionability.
 
 ## Practical use
 
-Provides concrete evaluation dimensions for designing public-participation AI governance experiments, applicable to assessing participant recruitment, deliberation mechanisms, and policy output quality.
+Useful for understanding the grant program's application requirements, timeline, evaluation criteria, and candidate policy questions, whether for preparing applications or studying democratic decision-making methods in AI governance.
 
 ## Evidence and limitations
 
-This is a historical grant announcement with no reported implementation outcomes; the scope is mainly limited to model behavior, and the authors position it as a complement to government regulation.
+The blog describes grant program arrangements as they stood at the time, and initial experiment results were not binding on decisions. Scope was limited to model behavior policy questions, excluding broader areas such as AI usage norms and economic impact; the blog also notes these processes supplement rather than replace government regulation.
 
 [Source](https://openai.com/index/democratic-inputs-to-ai)

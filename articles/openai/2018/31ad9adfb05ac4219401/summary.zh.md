@@ -1,21 +1,28 @@
 ---
 article_id: 31ad9adfb05ac4219401
-source_content_hash: 72b784f619d5990340542c5553596afaa59cb73f20e01c2ca653709698d998db
-generated_at: '2026-11-13T07:52:11+00:00'
+source_content_hash: ddeb779f5d42d9029da6f77695cb594535205825fc627f109ffad3849514e0f6
+generated_at: '2026-12-18T01:57:18+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9053809617a4d8
-source_anchor: With Gym Retro, we can study the ability to generalize between games
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ddeb779f5d42d9029da6
+source_anchor: This brings our publicly-released game count from around 70 Atari games
+  and 30 Sega games to over 1,000 games
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:18+00:00'
+  source_content_hash: ddeb779f5d42d9029da6f77695cb594535205825fc627f109ffad3849514e0f6
+  reading_scope: full_text
 ---
 
-# Gym Retro：面向跨游戏泛化的强化学习平台
+# Gym Retro：用于强化学习研究的游戏平台
 
-文章介绍当时发布的 Gym Retro 完整版，将公开游戏覆盖扩展到多个模拟器上的一千余款游戏，用于研究强化学习的跨游戏泛化。配套集成工具支持建立存档、定位内存、设计任务，并记录和回放按键序列。文章还展示智能体循环刷分的案例，指出当时算法在密集奖励任务上较强，却难以处理稀疏奖励和较长时间规划。
+博客介绍 Gym Retro 完整版，将公开游戏数量从约 70 个 Atari 游戏和 30 个 Sega 游戏扩展到 1000 余个，覆盖 Sega Genesis、Sega Master System、NES、SNES、Game Boy 等模拟器，并发布用于接入新游戏的集成工具。平台支持在概念相似但外观不同的游戏之间研究泛化能力。博客还报告了智能体刷分而非完成隐含任务的奖励函数缺陷现象。
 
-**阅读价值：**为构建多任务强化学习评测、分析奖励投机，以及保存智能体轨迹和人类演示提供平台设计参考。
+**阅读价值：**可用于搭建强化学习游戏研究环境；集成工具支持创建存档状态、定位内存、设计场景，并录制仅含起始状态和按键序列的 movie 文件，便于可视化智能体行为和收集人类输入作训练数据。
 
-**证据与限制：**部分游戏集成当时仍处于测试阶段，新增游戏需要自备 ROM。平台扩展本身不代表跨游戏泛化已经实现，游戏得分也可能偏离实际任务完成度。
+**证据与限制：**部分游戏集成（含 data/experimental 文件夹中的游戏）处于 beta 状态；代码暂时只在分支上提供，需等 Retro Contest 结束后才合并。官方指出稀疏奖励或需数秒以上规划的游戏，现有算法难以应对，攻克完整数据集可能需要尚未开发的新技术。
 
 [原文](https://openai.com/index/gym-retro)

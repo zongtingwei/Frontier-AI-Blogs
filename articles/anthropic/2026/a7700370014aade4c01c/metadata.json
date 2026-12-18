@@ -11,7 +11,7 @@
   ],
   "title": "How the Claude Code team uses Artifacts",
   "aliases": [],
-  "last_attempt_at": "2026-12-17T03:21:34+00:00",
+  "last_attempt_at": "2026-12-18T01:49:37+00:00",
   "published_at": "2026-12-16",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -27,12 +27,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "d17b23eea9c76b9a0e59f901de3043d68557c9388921a94cfb4e547da3788249",
-  "word_count": 1817,
+  "content_hash": "7ff1d6313e41f1a2a3b5ef8488edec87bda51863bc636ca0e800a967ee5b83b2",
+  "word_count": 1672,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-  "last_checked_at": "2026-12-17T03:21:35+00:00",
+  "last_checked_at": "2026-12-18T01:49:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,11 +40,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "This post covers the two kinds of artifacts our teams make, examples of each, how routines and live data keep living artifacts current"
+    "productivity": "Routines in Claude Tag keep it up to date and we log each change, so we have a history of how things shift over time."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
-  "content_updated_at": "2026-12-17T03:21:35+00:00",
+  "content_updated_at": "2026-12-18T01:49:41+00:00",
   "path": "articles/anthropic/2026/a7700370014aade4c01c",
-  "classification_input_hash": "57526b24f29448873ae194ead0c7604b2c95dc4e464fb6e715e7ea825bfc546e"
+  "classification_input_hash": "146bc20aab5305e21ff222a0f7f0dc025266ccaf1238efc980052eb683583ad7"
 }

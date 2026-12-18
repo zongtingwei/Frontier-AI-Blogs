@@ -1,21 +1,28 @@
 ---
 article_id: 2d6c85bd3e8673cf6c78
-source_content_hash: ab2b0fdf28b39feefc15869ab940284e529437d39ef6ce60fb6a7a3a935d94bf
-generated_at: '2026-11-13T07:52:24+00:00'
+source_content_hash: e7e1e5e691fa076d6c59e5322a82d43807bfc285c0ba1243c84bc1ea7dd3e5a2
+generated_at: '2026-12-18T01:57:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6c4ae0a508125d
-source_anchor: The simulator need not match the real-world in appearance or dynamics
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e7e1e5e691fa076d6c59
+source_anchor: we randomize a large set of ninety-five properties that determine the
+  dynamics of the environment
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:29+00:00'
+  source_content_hash: e7e1e5e691fa076d6c59e5322a82d43807bfc285c0ba1243c84bc1ea7dd3e5a2
+  reading_scope: full_text
 ---
 
-# 从仿真泛化到现实
+# OpenAI 机器人从仿真到现实：动力学随机化与 HER 方法
 
-文章介绍将完全在仿真中训练的机器人控制器部署到实体机器人，使其通过闭环反馈应对简单任务中的环境变化。动力学随机化覆盖质量、摩擦、延迟和噪声等 95 项属性，配合 LSTM 完成推冰球；另一方案结合 HER、视觉域随机化和非对称 actor-critic，实现基于图像的控制。官方同时报告，动力学随机化使训练约慢三倍，图像输入训练比状态输入约慢五至十倍。
+博客介绍了两种完全在仿真中训练、部署到实体机器人的技术。动力学随机化在训练时随机化95项环境属性（如连杆质量、摩擦、动作延迟、观测噪声），训练的 LSTM 策略可推动冰球并适应未知真实动力学；前馈网络则在该任务上失败。另一个端到端 RL 系统将视觉直接映射为动作，使用 HER 算法从二元奖励中学习，配合 actor-critic 非对称信息结构与视觉域随机化，实现抓取放置任务。
 
-**阅读价值：**可参考其应对仿真与现实差异、稀疏奖励和部分可观测性的组合方法，并将额外训练成本纳入实验规划。
+**阅读价值：**了解无需精确匹配真实外观或动力学的仿真训练方法，包括 dynamics randomization 与 HER 的具体实现细节（如 critic 使用完整状态、actor 仅用 RGB 与深度数据），以及闭环机器人控制的设计思路。
 
-**证据与限制：**证据限于文中简单机器人任务；通用机器人是研究方向，少量现实自校准的路线也不等于已完成通用能力验证。
+**证据与限制：**两种方法提高计算成本：动力学随机化使训练慢约3倍，从图像学习比从状态学习慢约5–10倍。博客介绍的是当时 OpenAI 的研究结果，任务为推冰球等简单任务，作者对通用机器人路线的判断属其观点。
 
 [原文](https://openai.com/index/generalizing-from-simulation)

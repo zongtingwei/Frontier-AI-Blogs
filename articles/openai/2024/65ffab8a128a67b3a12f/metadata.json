@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:24:49.643Z",
+  "sitemap_lastmod": "2026-12-18T00:52:36.737Z",
   "title": "Building an early warning system for LLM-aided biological threat creation",
   "published_at": "2024-01-31",
-  "last_attempt_at": "2026-12-08T08:19:26+00:00",
+  "last_attempt_at": "2026-12-18T01:51:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
@@ -31,27 +31,26 @@
     "https://www.ojp.gov/pdffiles1/nij/grants/248691.pdf"
   ],
   "language": "en-US",
-  "content_hash": "fba759ce292b3f38a7169564cae8ca5b592f8ea024eb4b46cc8d27eba13ca0ff",
-  "word_count": 6677,
+  "content_hash": "2ad205506a745c629ace3b2fcb63be2f31af1e141613408c1dbde49e8b69ccef",
+  "word_count": 6396,
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "we are developing methodologies to empirically evaluate these types of risks",
-    "life-sciences": "the risk that a large language model (LLM) could aid someone in creating a biological threat"
+    "llm": "a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat",
+    "life-sciences": "five research tasks corresponding to the five stages of biological threat creation"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-  "last_checked_at": "2026-12-08T08:19:29+00:00",
+  "last_checked_at": "2026-12-18T01:51:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:56+00:00",
-  "content_updated_at": "2026-11-13T05:07:56+00:00",
+  "content_updated_at": "2026-12-18T01:51:19+00:00",
   "path": "articles/openai/2024/65ffab8a128a67b3a12f",
   "feed_published_at": "2024-01-31",
-  "classification_input_hash": "67898da4af1bfbcca97bfc5a98d447a801106b5f327d1079730ca2343042081e",
   "aliases": [],
   "resource_links": [
     {
@@ -101,5 +100,6 @@
   ],
   "page_published_at": "2024-01-31",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dfdf7b842594637c300f2dbd31d460f57b8a93a086c4f838896aff77a0746337"
 }

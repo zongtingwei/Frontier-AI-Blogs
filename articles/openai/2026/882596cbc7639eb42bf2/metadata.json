@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:05:09.092Z",
+  "sitemap_lastmod": "2026-12-18T00:55:46.254Z",
   "title": "Chatham scales its capital markets expertise with OpenAI",
   "published_at": "2026-10-02",
-  "last_attempt_at": "2026-12-16T03:41:04+00:00",
+  "last_attempt_at": "2026-12-18T01:50:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatham-financial",
@@ -22,27 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "dcce81b8953c4d816354f9fc5c39b4c1fd82cb27b82a04796e9d1920b3d1edb8",
-  "word_count": 887,
+  "content_hash": "2a02f56ac4b41cb806c23138c7cb24ad933b1a48b25ee10743935d7ff3d08a10",
+  "word_count": 869,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "The Onyx platform leverages GPT‑5.6 Sol, GPT‑5.6 Terra, GPT‑5.4, and GPT‑4.1. Tasks like simple analysis and non-production testing are routed to the most cost-effective models",
-    "productivity": "the application reduced review from approximately 30 minutes to under 4 minutes."
+    "productivity": "the application reduced review from approximately 30 minutes to under 4 minutes"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatham-financial",
-  "last_checked_at": "2026-12-16T03:41:09+00:00",
+  "last_checked_at": "2026-12-18T01:50:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:15+00:00",
-  "content_updated_at": "2026-11-13T05:09:15+00:00",
+  "content_updated_at": "2026-12-18T01:50:18+00:00",
   "path": "articles/openai/2026/882596cbc7639eb42bf2",
   "feed_published_at": "2026-10-02",
-  "classification_input_hash": "04b514ffe7c3c558e96b64a9e4243bd5d339805ad6efa396d9aca4dd655374d9",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +49,6 @@
   ],
   "page_published_at": "2026-10-02",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "322e1094bc4d8ad41055eee249627703def6503c3a2f0c638182669e9709d359"
 }

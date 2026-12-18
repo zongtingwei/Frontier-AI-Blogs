@@ -4,14 +4,14 @@
 
 Published: 2026-11-30
 
-Detroit company Smart Biz iT founder Shawn Thornton uses a dot called Alfred as a chief of staff to screen requests, organize schedules, track follow-ups, and coordinate development of SecuriNav, while the team uses ChatGPT for tasks like security architecture and reviewing security controls and evidence. The blog says Alfred spotted a defect before launch that made SecuriNav's payment flow unusable for new users, and helped turn security check questions into short, actionable checklists for business owners. SecuriNav is a cybersecurity coach product that gives priority-based security plans to small businesses without security teams.
+Detroit company Smart Biz iT founder Shawn Thornton uses a dot named Alfred as a chief of staff to screen requests, organize his schedule, track follow-ups, and coordinate development of SecuriNav; the team also uses ChatGPT for security architecture, reviewing security controls and evidence, and troubleshooting. Alfred reportedly caught a pre-launch flaw in SecuriNav's payment flow that assumed customers already had an account, making first purchases impossible, and helped turn security check questions into actionable owner checklists and plans. SecuriNav is a "cyber coach" for small-business owners without security teams, delivering prioritized security tasks with plain-language step-by-step guidance.
 
 ## Practical use
 
-Shows how a small services firm uses dots and ChatGPT to organize client work, coordinate product development, and build a security guidance product.
+Shows how a small service team uses ChatGPT Business Premium and dots to share coordination work: dumping tasks into the dot at any time, having it summarize pending decisions, and translating security consulting experience into product features.
 
 ## Evidence and limitations
 
-The content is the company's self-reported results in an OpenAI customer story; SecuriNav was in beta at the time, with no independent evaluation data or quantified customer outcome metrics.
+The claims are company self-reports from an official customer story (e.g., the dot catching the payment flaw, efficiency gains) and are a single unverified case; SecuriNav was in beta, and described features reflect the blog's publication date.
 
 [Source](https://openai.com/business/customer-stories/smart-biz-it-dots)

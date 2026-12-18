@@ -16,6 +16,8 @@ The Factory Platform is designed to eliminate the bottlenecks in software develo
 
 “The flexibility of offering o1 and o3‑mini for a range of reasoning tasks has helped us win business from customers seeking a software development tool that allows seamless switching between models with varying reasoning capabilities,” says Eno Reyes, Factory’s co-founder and CTO.
 
+## Tackling inefficiencies in software development
+
 Software development has often been constrained by manual research, fragmented knowledge, and slow iteration cycles. Engineers don’t just write code; they spend hours understanding dependencies and verifying system accuracy.
 
 Before OpenAI’s family of reasoning models, Factory relied on a mix of in-house solutions and traditional tooling, but they ran into key limitations:
@@ -25,6 +27,8 @@ Before OpenAI’s family of reasoning models, Factory relied on a mix of in-hous
 - **Ineffective knowledge retrieval**: Standard search tools didn’t surface the right code snippets or documentation efficiently.
 
 Factory saw an opportunity to change this by building a system where AI goes beyond suggesting code to understanding and reasoning about the entire software development process. They work closely with OpenAI to integrate cutting-edge models at every stage of the software development lifecycle.
+
+## Optimizing the software development lifecycle with the right models
 
 Factory has integrated OpenAI's models strategically across different stages of the software development lifecycle, selecting specific models based on their reasoning capabilities, speed, and accuracy requirements for each task:
 
@@ -43,11 +47,15 @@ Factory is also experimenting with reinforcement fine-tuning o3‑mini for code 
 
 *Reasoning models like o1 and o3‑mini power codebase understanding and documentation.*
 
+## Faster developing and better engineering outcomes with OpenAI
+
 With OpenAI, Factory doesn’t just write code—it reasons through engineering problems, retrieves critical knowledge, and optimizes workflows.
 
 Factory’s **context-first architecture** dynamically pulls insights from codebases, documentation, and issue tracking systems, minimizing context-switching and cognitive overhead for developers.
 
 Instead of switching between multiple tools, developers can find everything they need in one place, allowing them to focus on high-leverage work.
+
+## Building for autonomous software development
 
 Factory's next focus is making AI-powered development even more autonomous.
 

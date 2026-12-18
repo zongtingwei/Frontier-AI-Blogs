@@ -1,30 +1,30 @@
 ---
 article_id: 6a0c4b2b4d23d83f7b37
-source_content_hash: 2e1ebc2df0342de6f3d95c9b00292d1c0451c33c737f36a5d455ddff550a2bf8
-source_summary_hash: ae3fe7952cf27547fdad04cf78877310603885e3c9978b686b79936e8d7cf085
-generated_at: '2026-11-13T10:50:47+00:00'
+source_content_hash: d5581a8d8ceabffb8086295f5071e6577c14850ea61e819bea0d88346ce15062
+source_summary_hash: 149c9de413dbf0dd93e2d72439d644880266d7b6bc9b5a1922eae88b33ebb56f
+generated_at: '2026-12-18T01:59:27+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Past trends are not sufficient to predict how long the trend will continue
-  into the future,
+source_anchor: the amount of compute used in the largest AI training runs has been
+  increasing exponentially with a 3.4-month doubling time
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:53+00:00'
-  input_hash: f4c6389b9e6b7d3cf1d94e19b7a0e8a270e822b2f970186b1da255c9b2fd955a
+  checked_at: '2026-12-18T02:00:32+00:00'
+  input_hash: ee6f04e6bcebe9214adeddb5d9c357efdd3db8841a84f0b4d7bb7a79a131d618
 ---
 
-# AI and Compute
+# AI and Compute: Analysis of AI Training Compute Growth Trends
 
-The article analyzes total compute used to train individual models, reporting that since 2012 the compute for the largest training runs studied has doubled roughly every 3.4 months, a cumulative increase of over 300,000x. The authors mainly attribute the trend to larger-scale parallel training and willingness to spend, and discuss specialized hardware, cost, and physical constraints. A supplementary analysis extends the history back to 1959, noting that compute growth before 2012 roughly doubled every two years.
+The blog presents an analysis showing that the compute used in the largest AI training runs has grown exponentially with a 3.4-month doubling time since 2012, increasing more than 300,000-fold over six years—far exceeding Moore's Law's roughly 2-year doubling period. Using petaflop/s-days (compute to train a single model) as the metric, the authors distinguish eras: pre-2012 growth roughly tracked Moore's Law, while post-2012 growth significantly exceeded the macro trend. The growth was driven mainly by algorithmic means of parallelizing across more chips (e.g., large batches, architecture search) and specialized hardware like GPUs and TPUs.
 
 ## Practical use
 
-Helps distinguish per-chip speed, datacenter capacity, and per-training-run compute, providing a historical quantitative reference for research investment, compute allocation, and policy discussions.
+Serves as a reference framework for understanding compute as a quantifiable factor in AI progress, including the eras divided by compute (1959–2012 vs. post-2012), measurement conventions (counting additions and multiplications each as one operation, ignoring numerical precision), and the economic and hardware conditions needed for the trend to continue.
 
 ## Evidence and limitations
 
-This is an analysis of training-investment trends, not causal proof of capability growth or a forecast. Later figures have an estimated target error of roughly 2–3x, earlier data are accurate only to order of magnitude, and the trend's duration cannot be directly extrapolated.
+The analysis covers only compute capability, not algorithmic innovation or data; pre-2012 data points are order-of-magnitude estimates due to historical architectural differences and incomplete paper records (post-2012 targets accurate within 2–3x). The authors explicitly note past trends are insufficient to predict how long growth will continue, and some breakthroughs still used little compute; an updated analysis was later issued as an official report, so conclusions reflect observations at that time.
 
 [Source](https://openai.com/index/ai-and-compute)

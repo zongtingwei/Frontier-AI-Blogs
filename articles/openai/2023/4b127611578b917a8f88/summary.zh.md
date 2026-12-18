@@ -1,22 +1,28 @@
 ---
 article_id: 4b127611578b917a8f88
-source_content_hash: eee677da7a4e243971f05e5a80168f7d2e3c4d599b64211ff635e1d1f8cc7ccd
-generated_at: '2026-11-13T08:34:41+00:00'
+source_content_hash: 5bf569c7672c95fc3810a30501b058c01c1cb006ad6637c86d20d88f59919850
+generated_at: '2026-12-18T01:56:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1ddce41168696f
-source_anchor: Custom instructions allow you to add preferences or requirements that
-  you’d like ChatGPT to consider
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5bf569c7672c95fc3810
+source_anchor: This feature will be available in beta starting with the Plus plan
+  today
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:41+00:00'
+  source_content_hash: 5bf569c7672c95fc3810a30501b058c01c1cb006ad6637c86d20d88f59919850
+  reading_scope: full_text
 ---
 
-# ChatGPT 自定义指令：跨对话保留偏好
+# ChatGPT 自定义指令功能发布
 
-文章介绍 ChatGPT 当时推出的自定义指令功能，允许用户保存背景、偏好和要求，让模型在后续对话中参考，减少重复说明教学年级、编程语言或家庭用餐人数等信息。功能最初向 Plus 用户提供测试版，相关信息也可能传给插件；文章同时说明指令可能被忽略或误用，并介绍安全审核及通过数据控制关闭其模型改进用途的选项。
+博客介绍 ChatGPT 推出自定义指令（custom instructions）功能，用户设置一次偏好后，模型在之后每次对话中都会考虑这些指令，无需重复说明。功能以 beta 形式先向 Plus 订阅用户开放，随后几周扩展到全部用户；自定义指令还可向插件传递相关信息（如所在城市）。官方同时说明安全审核与隐私措施：违规指令不会被保存，用户可通过 data controls 关闭指令用于模型改进。
 
-**阅读价值：**帮助理解跨对话个性化设置的用途，以及保存背景信息、插件传递和数据使用之间的关系。
+**阅读价值：**了解当时如何开启该功能：网页端在 Settings → Beta features 中开启 Custom instructions，iOS 端在 Settings → New Features 中打开；可用于减少重复输入个人偏好、提升插件调用体验。
 
-**证据与限制：**测试阶段不保证正确遵循指令；开放地区、操作路径和数据政策属于当时说明，不能据此判断当前状态。
+**证据与限制：**该功能当时为 beta 版，模型可能漏用或误用指令；功能当时尚未在英国和欧盟提供；文中描述为发布时的产品状态。
 
 [原文](https://openai.com/index/custom-instructions-for-chatgpt)

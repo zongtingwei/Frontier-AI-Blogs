@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:48.519Z",
+  "sitemap_lastmod": "2026-12-17T21:39:01.858Z",
   "title": "Research acceleration: The view inside OpenAI",
   "published_at": "2026-09-06",
-  "last_attempt_at": "2026-12-17T03:22:41+00:00",
+  "last_attempt_at": "2026-12-18T01:50:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/research-acceleration-view-inside-openai",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "f83e6c84b6f56649077aa9d790e47478890d187631ffd2f5dbd7f69e9904b415",
-  "word_count": 2386,
+  "word_count": 2300,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/research-acceleration-view-inside-openai",
-  "last_checked_at": "2026-12-17T03:22:42+00:00",
+  "last_checked_at": "2026-12-18T01:50:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

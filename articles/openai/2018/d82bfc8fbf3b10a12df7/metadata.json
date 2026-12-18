@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-10-24T02:50:21.413Z",
+  "sitemap_lastmod": "2026-12-18T01:39:14.577Z",
   "title": "Ingredients for robotics research",
   "published_at": "2018-02-26",
-  "last_attempt_at": "2026-12-13T10:08:53+00:00",
+  "last_attempt_at": "2026-12-18T01:51:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ingredients-for-robotics-research",
@@ -40,21 +40,20 @@
     "https://github.com/openai/gym/blob/master/gym/envs/mujoco/walker2d.py#L16-L18"
   ],
   "language": "en-US",
-  "content_hash": "f4fb898e8b0f569c3a53945130fa42469eb3b81f56beefee192230b32e6158bb",
-  "word_count": 1970,
+  "content_hash": "f1f9dbe4162a99115e7e777723af02558bc1f9d12db7a417ccf89df523177004",
+  "word_count": 1687,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ingredients-for-robotics-research",
-  "last_checked_at": "2026-12-13T10:08:55+00:00",
+  "last_checked_at": "2026-12-18T01:52:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
-  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-12-18T01:52:00+00:00",
   "path": "articles/openai/2018/d82bfc8fbf3b10a12df7",
   "feed_published_at": "2018-02-26",
-  "classification_input_hash": "f1dafe5767bbb34f551aa30caaac50f517a6f90e1450a37163885f0b3c723326",
   "aliases": [],
   "resource_links": [
     {
@@ -156,5 +155,6 @@
   ],
   "page_published_at": "2018-02-26",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "43587288b3b3abc67c5902f34e3d6907ee781903244ff4e1bc5d393cde5ebcaf"
 }

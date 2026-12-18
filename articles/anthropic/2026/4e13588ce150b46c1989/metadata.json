@@ -1,0 +1,43 @@
+{
+  "id": "4e13588ce150b46c1989",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:33+00:00",
+  "title": "Claude Whiteboards is now generally available",
+  "published_at": "2026-12-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+  "description": "Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "90e704d9ad80e7b16a5a84678091c6b2acb55e340a7a91489bbfc4625cdc1a33",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+  "last_checked_at": "2026-12-18T01:49:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Your team brainstorms with Claude on one shared board, where Claude can map out a plan, group everyone's notes by theme"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:37+00:00",
+  "content_updated_at": "2026-12-18T01:49:37+00:00",
+  "path": "articles/anthropic/2026/4e13588ce150b46c1989",
+  "classification_input_hash": "5a88b89768c4f37f1868c8575016e7471bfa68305b40e334db5b4965c107cdf4"
+}

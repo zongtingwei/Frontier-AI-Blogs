@@ -43,7 +43,7 @@
 | 2026&#8209;12&#8209;14 | [Ollive AI 用 Decisions API 和 Codex 为 AI 责任构建保险层](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) |
 | 2026&#8209;12&#8209;14 | [MIXI 团队使用 Codex 构建软件的实践案例](../../../articles/openai/2026/be7dd943d58146611d41/README.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) |
 | 2026&#8209;12&#8209;14 | [CodeRabbit 设计师用 Codex 将设计直接推进到生产](../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) |
-| 2026&#8209;12&#8209;14 | [保险能否成为前沿 AI 治理的中间道路](../../../articles/openai/2026/07658956d3a447949aaa/README.md) | [↗](https://openai.com/index/is-insurance-the-answer) |
+| 2026&#8209;12&#8209;14 | [Is insurance the answer?——用保险机制治理前沿AI风险](../../../articles/openai/2026/07658956d3a447949aaa/README.md) | [↗](https://openai.com/index/is-insurance-the-answer) |
 | 2026&#8209;12&#8209;14 | [OpenAI 撰文探讨超级智能时代如何保持人类理解力与自主判断](../../../articles/openai/2026/062ab09e0119b326dbd6/README.md) | [↗](https://openai.com/index/preserving-human-understanding) |
 | 2026&#8209;12&#8209;11 | [Mozilla 用 GPT‑6 Cyber 三周发现 146 个 Firefox 漏洞](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：旗舰模型的多模态与工程能力](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |

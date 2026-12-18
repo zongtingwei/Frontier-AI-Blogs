@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-13T19:47:00.135Z",
+  "sitemap_lastmod": "2026-12-18T00:52:44.415Z",
   "title": "Announcing OpenAI’s Bug Bounty Program",
   "published_at": "2023-04-11",
-  "last_attempt_at": "2026-12-16T10:18:00+00:00",
+  "last_attempt_at": "2026-12-18T01:51:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bug-bounty-program",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "06225039e73b01d12782f74e728c3bba1190d64bbac80c740dd733eb41afcd23",
-  "word_count": 387,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "inviting the global community of security researchers, ethical hackers, and technology enthusiasts to help us identify and address vulnerabilities in our systems"
-  },
+  "content_hash": "53ad236511eb2dd6c30085fab8177985be58bf47aeea1197058d9ee10a6845ff",
+  "word_count": 368,
+  "tags": [],
+  "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bug-bounty-program",
-  "last_checked_at": "2026-12-16T10:18:02+00:00",
+  "last_checked_at": "2026-12-18T01:51:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:44+00:00",
-  "content_updated_at": "2026-11-13T05:08:44+00:00",
+  "content_updated_at": "2026-12-18T01:51:31+00:00",
   "path": "articles/openai/2023/7b7c824de80067f5d763",
   "feed_published_at": "2023-04-11",
-  "classification_input_hash": "5fdd45187b93de015ad9e1ab8be2a310ddc23d57ffaccc7fb3c0d53492fc6ba3",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -50,5 +45,6 @@
   "page_published_at": "2023-04-11",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bc2e5b66c93815d325447867cf1282882402a33a8dbc2572a278360cef34143d"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: a193572aa133c67f2d29
-source_content_hash: 402338779a5cb0ddc1de84f37908a4f89072ae8d918b1ac97808da10c5890033
-source_summary_hash: 89bb49b059b186a2b7a729cd3c127de8af47f208bc72abae5c3681ffe31880a7
-generated_at: '2026-11-13T10:53:16+00:00'
+source_content_hash: 19d2867c08d242a7434ac4ab13160a09ab3c43191e229201451ae8ef85d0cb5f
+source_summary_hash: 8222ab6c6fcb1ec6d57851394cbaee4ff7891e7db27e5bbbc69df7374971ce87
+generated_at: '2026-12-18T01:59:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: To generate samples from EBMs, we use an iterative refinement process
-  based on
+source_anchor: Generation in EBMs spends more compute to continually refine its answers
+  and doing so can generate samples competitive with GANs
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:58+00:00'
-  input_hash: 64b32a9ae31820141e0b7762924d1596f90fdabfa9092529b982813d0bfab54b
+  checked_at: '2026-12-18T02:00:42+00:00'
+  input_hash: 5a90ae715ee7682c90862d7ea7438b18db3e9e63c5e055047ceab71f1a1f6814
 ---
 
-# Implicit generation and generalization methods for energy-based models
+# Implicit Generation and Generalization Methods for Energy-Based Models
 
-The article describes training energy-based models via Langevin dynamics to iteratively optimize the energy of samples, without an explicit generator network, with sample quality improving as more computation is spent at generation time. The authors report experiments on image generation, inpainting, class transformation, and robot dynamics trajectory generation, plus advantages on out-of-distribution data and adversarial perturbation evaluations. Composing two energy models to generate shape-size-position combinations never seen together is presented as preliminary evidence of compositional ability.
+This OpenAI blog describes progress on stable and scalable training of energy-based models (EBMs). Sampling uses iterative refinement based on Langevin dynamics, and at low temperatures sample quality can compete with GANs while retaining the mode-coverage characteristics of likelihood-based models. Experiments show EBMs can generate images and perform image completion and inter-class morphing, produce stable multi-step robot dynamics trajectories with diverse futures, outperform Flow and autoregressive likelihood models on out-of-distribution classification tests, and conditional EBM classifiers generalize well to adversarial perturbations.
 
 ## Practical use
 
-Offers a methodological reference for generation-time compute budgets, composing energy functions, and modeling multiple possible futures.
+Readers learn EBM sampling mechanisms, the advantages and disadvantages relative to GANs/VAEs/Flows (adaptive compute time, not constrained by a generator network, composable via product of experts), and practical training lessons that can guide choice of generative modeling approaches and research.
 
 ## Evidence and limitations
 
-The arguments for sampling from the true distribution rely on an infinite-time limit, so finite-step sampling does not directly inherit those guarantees. The compositional evidence is preliminary, and the robot work is trajectory generation only, with no physical deployment validation reported.
+Sample quality comparisons are qualitative without quantitative metrics; adversarial generalization conclusions are limited to the tested datasets. The blog's empirical observations are presented as preliminary evidence whose correctness the authors explicitly state they are uncertain about, and compositional experiments cover only initial synthesis of shape, size, and position.
 
 [Source](https://openai.com/index/energy-based-models)

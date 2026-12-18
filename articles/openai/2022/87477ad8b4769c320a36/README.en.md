@@ -1,17 +1,17 @@
-# InstructGPT: aligning language models to follow instructions with RLHF
+# Aligning language models to follow instructions
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2022-01-27
 
-OpenAI trained InstructGPT using RLHF: collecting human demonstrations and output rankings, training a reward model, then fine-tuning GPT-3 with PPO. The 1.3B-parameter InstructGPT produced outputs preferred over those of 175B GPT-3 by labelers, while reducing fabricated facts and toxic outputs, and it became the default API model. The authors mixed some pretraining data into fine-tuning to reduce the 'alignment tax.'
+OpenAI describes InstructGPT: using prompts submitted by API users, labelers first write demonstrations for supervised fine-tuning, then rank model outputs to train a reward model, and finally fine-tune GPT-3 with PPO using the reward model as the signal. Results show labelers prefer 1.3B InstructGPT outputs over 175B GPT-3, the model fabricates facts less and is slightly less toxic, and performance on academic NLP benchmarks was preserved by mixing in pretraining data. These models were deployed at the time as the default language models on the API.
 
 ## Practical use
 
-Useful for understanding the concrete three-step RLHF pipeline (demonstrations, reward model, PPO fine-tuning) and practical methods for evaluating alignment via human preference and mitigating the alignment tax.
+Explains the concrete three-step RLHF process (demonstration collection, reward model training, PPO fine-tuning) and the method of mitigating the alignment tax (mixing original pretraining data into likelihood training), useful for studying human-feedback alignment.
 
 ## Evidence and limitations
 
-Evaluations rely mainly on OpenAI's own labelers' preferences plus public benchmarks like TruthfulQA and RealToxicityPrompts; the blog admits the model still generates toxic, biased, or fabricated content, alignment reflects labeler and team preferences rather than broader populations, and non-English settings were untested.
+The blog itself states the models still generate toxic, biased, and sexual violence content and fabricate facts; they were trained only on English instructions and skew toward English-speaking cultural values. The models may also be more easily misused to produce unsafe outputs, reliable instruction refusal remains an open problem, performance on broader user preferences and disagreement among human raters needs further study, and some toxicity metrics (e.g., rates of pornographic/violent content) showed no significant improvement over GPT-3.
 
 [Source](https://openai.com/index/instruction-following)

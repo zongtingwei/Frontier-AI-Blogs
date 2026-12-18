@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-17T23:56:25.707Z",
+  "sitemap_lastmod": "2026-12-18T01:22:18.524Z",
   "title": "Grab builds smarter maps for Southeast Asia with vision fine-tuning",
   "published_at": "2024-11-20",
-  "last_attempt_at": "2026-11-18T03:06:49+00:00",
+  "last_attempt_at": "2026-12-18T01:51:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/grab",
@@ -22,25 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "36e1b514592cc2bf3f2c9b6550caded49b992f6a5f3d0a5759cc36bc8fc48fac",
-  "word_count": 681,
+  "content_hash": "ebc4ff748f21912bcfe27b742b4fd47ae496120475acc895333482805304043e",
+  "word_count": 683,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "Starting with a baseline accuracy of 67%, the model improved to 80% after two rounds of fine-tuning—a 13-percentage point gain."
+    "llm": "GPT‑4o’s vision fine-tuning capabilities allowed GrabMaps to localize speed limit signs, turn restrictions, places, and road geometries more accurately.",
+    "productivity": "Fine-tuning GPT‑4o with our data enabled us to handle complex geometries effectively, reducing manual interventions and operational costs"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grab",
-  "last_checked_at": "2026-11-18T03:06:53+00:00",
+  "last_checked_at": "2026-12-18T01:51:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:24+00:00",
-  "content_updated_at": "2026-11-13T05:07:24+00:00",
+  "content_updated_at": "2026-12-18T01:51:07+00:00",
   "path": "articles/openai/2024/5863ed7e543b2daf597c",
   "feed_published_at": "2024-11-20",
-  "classification_input_hash": "3107080c1a925ec59acddb0e43a13d1905a5063980832ce236f2fa7d7128c43a",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "731911d223232cc0ccdeca4b836bc7927fb1fd96b8e4c343ef919ae8ae6a105a"
 }

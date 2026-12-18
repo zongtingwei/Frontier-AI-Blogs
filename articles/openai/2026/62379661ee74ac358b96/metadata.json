@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-10T03:02:36.948Z",
+  "sitemap_lastmod": "2026-12-17T22:51:58.904Z",
   "title": "ChatGPT for research",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:01+00:00",
+  "last_attempt_at": "2026-12-18T01:50:32+00:00",
   "last_error": null,
   "path": "articles/openai/2026/62379661ee74ac358b96",
   "modified_at": null,
@@ -26,29 +26,29 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "755683fc38ae5c3a2d4704c8ab2fdb650cb34c09721d9c17b370f78a97b4c654",
-  "word_count": 314,
+  "content_hash": "21be181e29f0941ff205338f631e0f32f7048bea9f11a73fbe3cbabd791a6154",
+  "word_count": 317,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "Sift through many sources faster and capture the important details with citations."
+    "productivity": "Researching with ChatGPT helps you move from question to evidence to decision more quickly. You can use it to gather and synthesize information, compare sources, and produce structured reports that include citations"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/research",
-  "last_checked_at": "2026-12-13T10:05:03+00:00",
+  "last_checked_at": "2026-12-18T01:50:37+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:45+00:00",
-  "content_updated_at": "2026-11-13T05:17:45+00:00",
-  "classification_input_hash": "e969b5d41d4afe15ac00e2f478fd68f1dbabf44fa42aa04783656dedda108270",
+  "content_updated_at": "2026-12-18T01:50:37+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "dacdd835c02046c669893496d1cf40d4246387a12258e8ab36c08ab04be91d6c"
 }

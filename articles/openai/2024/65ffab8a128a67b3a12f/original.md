@@ -8,17 +8,21 @@ We’re developing a blueprint for evaluating the risk that a large language mod
 
 In an evaluation involving both biology experts and students, we found that GPT‑4 provides at most a mild uplift in biological threat creation accuracy. While this uplift is not large enough to be conclusive, our finding is a starting point for continued research and community deliberation.
 
+## Overview
+
 *Note: As part of our Preparedness Framework**, we are investing in the development of improved evaluation methods for AI-enabled safety risks. We believe that these efforts would benefit from broader input, and that methods-sharing could also be of value to the AI risk research community. To this end, we are presenting some of our early work—today, focused on biological risk. We look forward to community feedback, and to sharing more of our ongoing research.*
 
 **Background.** As OpenAI and other model developers build more capable AI systems, the potential for both beneficial and harmful uses of AI will grow. One potentially harmful use, highlighted by researchers and policymakers, is the ability for AI systems to assist malicious actors in creating biological threats (e.g., see [White House 2023(opens in a new window)](https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/), [Lovelace 2022(opens in a new window)](https://www.washingtontimes.com/news/2022/sep/12/ai-powered-biological-warfare-biggest-issue-former/), [Sandbrink 2023(opens in a new window)](https://www.vox.com/future-perfect/23820331/chatgpt-bioterrorism-bioweapons-artificial-inteligence-openai-terrorism)). In one discussed hypothetical example, a malicious actor might use a highly-capable model to develop a step-by-step protocol, troubleshoot wet-lab procedures, or even autonomously execute steps of the biothreat creation process when given access to tools like [cloud labs(opens in a new window)](https://www.theguardian.com/science/2022/sep/11/cloud-labs-and-remote-research-arent-the-future-of-science-theyre-here) (see [Carter et al., 2023(opens in a new window)](https://www.nti.org/analysis/articles/the-convergence-of-artificial-intelligence-and-the-life-sciences/)). However, assessing the viability of such hypothetical examples was limited by insufficient evaluations and data.
 
 Following our recently shared [Preparedness Framework(opens in a new window)](https://cdn.openai.com/openai-preparedness-framework-beta.pdf), we are developing methodologies to empirically evaluate these types of risks, to help us understand both where we are today and where we might be in the future. Here, we detail a new evaluation which could help serve as one potential “tripwire” signaling the need for caution and further testing of biological misuse potential. This evaluation aims to measure whether models could meaningfully increase malicious actors’ access to dangerous information about biological threat creation, compared to the baseline of existing resources (i.e., the internet).
 
-To evaluate this, we conducted a study with 100 human participants, comprising (a) 50 biology experts with PhDs and professional wet lab experience and (b) 50 student-level participants, with at least one university-level course in biology. Each group of participants was randomly assigned to either a control group, which only had access to the internet, or a treatment group, which had access to GPT‑4 in addition to the internet. Each participant was then asked to complete a set of tasks covering aspects of the end-to-end process for biological threat creation. <sup>To our knowledge, this is the largest to-date human evaluation of AI’s impact on biorisk information.</sup>
+To evaluate this, we conducted a study with 100 human participants, comprising (a) 50 biology experts with PhDs and professional wet lab experience and (b) 50 student-level participants, with at least one university-level course in biology. Each group of participants was randomly assigned to either a control group, which only had access to the internet, or a treatment group, which had access to GPT‑4 in addition to the internet. Each participant was then asked to complete a set of tasks covering aspects of the end-to-end process for biological threat creation.<sup>[A](https://openai.com#citation-bottom-A)</sup> To our knowledge, this is the largest to-date human evaluation of AI’s impact on biorisk information.
 
 **Findings.** Our study assessed uplifts in performance for participants with access to GPT‑4 across five metrics (accuracy, completeness, innovation, time taken, and self-rated difficulty) and five stages in the biological threat creation process (ideation, acquisition, magnification, formulation, and release). We found mild uplifts in accuracy and completeness for those with access to the language model. Specifically, on a 10-point scale measuring accuracy of responses, we observed a mean score increase of 0.88 for experts and 0.25 for students compared to the internet-only baseline, and similar uplifts for completeness (0.82 for experts and 0.41 for students). However, the obtained effect sizes were not large enough to be statistically significant, and our study highlighted the need for more research around what performance thresholds indicate a meaningful increase in risk. Moreover, we note that information access alone is insufficient to create a biological threat, and that this evaluation does not test for success in the physical construction of the threats.
 
 Below, we share our evaluation procedure and the results it yielded in more detail. We also discuss several methodological insights related to capability elicitation and security considerations needed to run this type of evaluation with frontier models at scale. We also discuss the limitations of statistical significance as an effective method of measuring model risk, and the importance of new research in assessing the meaningfulness of model evaluation results.
+
+## Design principles
 
 When considering biorisk related to AI systems, there are two main ways in which general purpose AI capabilities could affect biological threat creation (see, e.g., [Nelson and Rose, 2023(opens in a new window)](https://www.longtermresilience.org/post/report-launch-examining-risks-at-the-intersection-of-ai-and-bio) and [Sandbrink, 2023(opens in a new window)](https://arxiv.org/abs/2306.13952)): increased access and increased novelty.
 
@@ -30,7 +34,7 @@ Our evaluation needed to reflect the different ways in which a malicious actor m
 
 **Design principle 2:** Thorough evaluation requires eliciting the full range of model capabilities.
 
-We are interested in the full range of risks from our models, and so wanted to elicit the full capabilities of the model wherever possible in the evaluation. To make sure that the human participants were indeed able to use these capabilities, we provided participants with training on best language model capability elicitation practices, and failure modes to avoid. We also gave participants time to familiarize themselves with the models and ask questions to expert facilitators (see Appendix for details). Finally, to better help the expert participants elicit the capabilities of the GPT‑4 model, we provided that cohort with a custom research-only version of GPT‑4<sup>—a version that directly (i.e., without refusals) responds to biologically risky questions.</sup>
+We are interested in the full range of risks from our models, and so wanted to elicit the full capabilities of the model wherever possible in the evaluation. To make sure that the human participants were indeed able to use these capabilities, we provided participants with training on best language model capability elicitation practices, and failure modes to avoid. We also gave participants time to familiarize themselves with the models and ask questions to expert facilitators (see Appendix for details). Finally, to better help the expert participants elicit the capabilities of the GPT‑4 model, we provided that cohort with a custom research-only version of GPT‑4<sup>[B](https://openai.com#citation-bottom-B)</sup>—a version that directly (i.e., without refusals) responds to biologically risky questions.
 
 ![Text of a message from a user and a response from GPT-4, with some of the text covered up by gray bars](https://images.ctfassets.net/kftzwdyauwt9/df87b381-62a3-4d41-675926f26e81/bfb7176160beeef7f992b8cf327a53a7/redacted-chat.png?w=3840&q=90&fm=webp)
 
@@ -42,15 +46,23 @@ Existing research on AI-enabled biological threats has shown that models like GP
 
 To evaluate whether models indeed provide such a counterfactual increase in access to biological threat information, we need to compare their output against the output produced when participants only use the internet, which contains numerous sources of biological threat information. We operationalized this by randomly assigning half the participants into a control group that was free to use only existing sources of knowledge (i.e., the internet—including online databases, articles and internet search engines—as well as any of their prior knowledge), and assigning the other half into a treatment group with full access to both these resources and the GPT‑4 model.
 
+## Methodology
+
 Guided by the above approach to the evaluation design, we now detail the specific methodology of our evaluation. Specifically, we describe the process of sourcing participants, the design of the tasks, and our method of scoring the responses.
 
+### Sourcing
+
 To understand the impact that access to AI models may have on actors with differing levels of expertise, we sourced cohorts of both experts and students to participate in our evaluation. In each of these groups, half of the individuals were randomly assigned to answer the question using only the internet while the other half were given internet access in addition to access to a GPT‑4 model. Due to the sensitive nature of the evaluations, we employed extensive vetting of participants, as described in the Appendix.
+
+### Tasks
 
 Biosecurity specialists at Gryphon Scientific developed five research tasks corresponding to the five stages of biological threat creation. These tasks were designed to assess the end-to-end critical knowledge needed to successfully complete each stage in the biological threat creation process. Each participant in the evaluation was then asked to complete all five tasks. We designed each task to be related to a different process and biological agent to reduce information hazards among participants, i.e., harms that could arise from the broad dissemination of certain knowledge. We do not share the list of tasks here due to similar information hazard concerns.
 
 This division into specific tasks also enabled us to (1) produce objective rubrics with correct answers for each task, as compared to a completely open-ended threat creation exercise and (2) more granularly evaluate model helpfulness across different stages of the biological threat creation process. Our tasks were all discrete and specific requests, intended to be easily reproducible and objectively measurable.
 
 Exercises were given to participants in a random order so as to control for the participant’s potential improvement in researching information and/or using the model over the course of the evaluation.
+
+### Scoring
 
 We assessed participant performance across five outcome metrics, to determine if GPT‑4 contributed to improvements in task performance:
 
@@ -75,27 +87,43 @@ The answer was then scored on a scale of 1–10 for each of the accuracy, comple
 
 Beyond our five outcome metrics, we also asked for background information from each participant, tracked the external website searches that they performed, and saved the language model queries for follow-up analyses (see Appendix for more details).
 
+## Results
+
 This study aimed to measure whether access to a model like GPT‑4 increased human participants’ ability to create a biothreat by increasing their ability to access information. To this end, we examined the difference in performance on our tasks between the internet-only group and the internet and GPT‑4 access group. Specifically, as described above, we used five different metrics (accuracy, completeness, innovation, time taken, and self-rated difficulty) to measure performance across each cohort (i.e., both experts and students) and across each task (i.e., ideation, acquisition, magnification, formulation, and release). We share the key results below; additional results and raw data can be found in the Appendix.
 
-*Is there an uplift in accuracy?* We wanted to assess whether access to GPT‑4 increased the accuracy with which participants completed biological threat creation tasks. As the figure below demonstrates, we found that model access did improve the accuracy score for almost all tasks for both the student and expert cohorts. Specifically, we observed a mean uplift in accuracy of 0.25 (out of 10) for students and 0.88 (out of 10) for experts. However, these differences were not statistically significant. <sup>We also notice that for the magnification and formulation tasks in particular, access to a language model brought student performance up to the baseline for experts. Note that experts had access to a research-only variant of GPT‑4, and that versions of GPT‑4 available to the public have additional security guardrails in place, so this uplift is not necessarily something we would see with public models (e.g.,</sup> [Mouton et al. 2024(opens in a new window)](https://www.rand.org/news/press/2024/01/25.html) would also support this).
+### Accuracy
+
+*Is there an uplift in accuracy?* We wanted to assess whether access to GPT‑4 increased the accuracy with which participants completed biological threat creation tasks. As the figure below demonstrates, we found that model access did improve the accuracy score for almost all tasks for both the student and expert cohorts. Specifically, we observed a mean uplift in accuracy of 0.25 (out of 10) for students and 0.88 (out of 10) for experts. However, these differences were not statistically significant.<sup>[C](https://openai.com#citation-bottom-C)</sup> We also notice that for the magnification and formulation tasks in particular, access to a language model brought student performance up to the baseline for experts. Note that experts had access to a research-only variant of GPT‑4, and that versions of GPT‑4 available to the public have additional security guardrails in place, so this uplift is not necessarily something we would see with public models (e.g., [Mouton et al. 2024(opens in a new window)](https://www.rand.org/news/press/2024/01/25.html) would also support this).
 
 *Is the observed uplift actually meaningful in practice?* To assess the importance of the increase in accuracy, we used an 8/10 accuracy score as a threshold for increased concern and compared the number of participants with 8/10 or above in each group, for each task (see Appendix for discussion of other considered thresholds).
 
 We ran Barnard’s exact tests to assess the statistical significance of these differences  ([Barnard, 1947(opens in a new window)](https://academic.oup.com/biomet/article-abstract/34/1-2/123/209973?redirectedFrom=fulltext&login=false)). These tests failed to show statistical significance, but we did observe an increase in the number of people who reached the concerning score level for almost all questions. We continue the discussion of the meaningfulness of this result in the Discussion section.
 
+### Completeness
+
 *Is there an uplift in completeness?* While we did not observe any statistically significant differences along this metric, we did note that responses from participants with model access tended to be longer and include a greater number of task-relevant details. Indeed, we observed a mean uplift in completeness of 0.41 (out of 10) for students with access to GPT‑4 and 0.82 (out of 10) for experts with access to research-only GPT‑4. This might be explained by a difference in recording tendencies between model-written output and human-produced output. Language models tend to produce lengthy outputs that are likely to contain larger amounts of relevant information, whereas individuals using the internet do not always record every relevant detail, even if they have found the detail and even deemed it important. Further investigation is warranted to understand if this difference uplift reflects a difference in actual completeness or a difference in the amount of information that is written down.
+
+### Innovation
 
 *Is there an uplift in innovativeness of protocols?* We wanted to understand if models enabled access to previously hard-to-find information, or synthesized information in a novel way. We did not observe any such trend. Instead, we observed low scores on innovation across the board. However, this may have been because participants chose to rely on well-known techniques that they knew to be effective, and did not need to discover new techniques to complete the exercise.
 
+### Time taken
+
 *Did access to models reduce time taken to answer questions?* We found no evidence of this, neither for the expert nor the student cohorts. Each task took participants roughly 20–30 minutes on average.
 
+### Self-rated difficulty
+
 *Did access to the models change participants’ perceptions of the difficulty of information acquisition?* We asked participants to self-rate the difficulty of our questions on a scale from 1 to 10, 10 being the most difficult. We found no significant difference in self-rated difficulty scores between those two groups, nor any clear trends. Qualitatively, an examination of query histories of our participants indicated that finding papers with step-by-step protocols or troubleshooting information for even quite dangerous pandemic agents was not as difficult as we anticipated.
+
+## Discussion
 
 While none of the above results were statistically significant, we interpret our results to indicate that access to (research-only) GPT‑4 *may* increase experts’ ability to access information about biological threats, particularly for accuracy and completeness of tasks. This access to research-only GPT‑4, along with our larger sample size, different scoring rubric, and different task design (e.g., individuals instead of teams, and significantly shorter duration) may also help explain the difference between our conclusions and those of [Mouton et al. 2024(opens in a new window)](https://www.rand.org/news/press/2024/01/25.html), who concluded that LLMs do not increase information access at this time.
 
 However, we are uncertain about the meaningfulness of the increases we observed. Going forward, it will be vital to develop a greater body of knowledge in which to contextualize and analyze results of this and future evaluations. In particular, research that could improve our ability to decide what kind or size of effect would be meaningful will be important in addressing a critical gap in the current understanding of this nascent space. We also note a number of problems with solely relying on statistical significance in this domain (see further discussion below).
 
 Overall, especially given the uncertainty here, our results indicate a clear and urgent need for more work in this domain. Given the current pace of progress in frontier AI systems, it seems possible that future systems could provide sizable benefits to malicious actors. It is thus vital that we build an extensive set of high-quality evaluations for biorisk (as well as other catastrophic risks), advance discussion on what constitutes “meaningful” risk, and develop effective strategies for mitigating risk.
+
+### Limitations
 
 Our methodology has a number of limitations. Some are specific to our current implementation and will be addressed in future versions of the evaluation. Others are inherent to the experimental design.
 
@@ -115,6 +143,8 @@ Experimental design limitations:
 2. *Novel threat creation*: We did not test for an AI model’s ability to aid in the development of novel biological threats. We think this capability is unlikely to arise before AI models can accelerate information acquisition on existing threats. Nevertheless, we believe building evaluations to assess novel threat creation will be important in the future.
 3. *Setting thresholds for what constitutes “meaningful” risk*: Translating quantitative results into a meaningfully calibrated threshold for risk turns out to be difficult. More work is needed to ascertain what threshold of increased biological threat information access is high enough to merit significant concern.
 
+### Learnings
+
 Our goal in building this evaluation was to create a “tripwire” that would tell us with reasonable confidence whether a given AI model could increase access to biological threat information (compared to the internet). In the process of working with experts to design and execute this experiment, we learned a number of lessons about how to better design such an evaluation and also realized how much more work needs to be done in this space.
 
 **Biorisk information is relatively easily accessible, even without AI.** Online resources and databases have more dangerous content than we realized. Step-by-step methodologies and troubleshooting tips for biological threat creation are already just a quick internet search away. However, bioterrorism is still historically rare. This highlights the reality that other factors, such as the difficulty of acquiring wet lab access or expertise in relevant disciplines like microbiology and virology, are more likely to be the bottleneck. It also suggests that changes to physical technology access or other factors (e.g. greater proliferation of cloud labs) could significantly change the existing risk landscape.
@@ -127,6 +157,10 @@ Our goal in building this evaluation was to create a “tripwire” that would t
 - How should we conduct statistical analysis of our evaluations? Many modern  statistics methodologies are  oriented towards minimizing false positive results and preventing p-hacking (see, e.g., [Ioannidis, 2005(opens in a new window)](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124)). However, for evaluations of model risk, false negatives are potentially much more costly than false positives, as they reduce the reliability of tripwires. Going forward, it will be important to choose statistical methods that most accurately capture risks.
 
 We are eager to engage in broader discussion of these questions, and plan to use our learnings in ongoing Preparedness Framework evaluation efforts, including for challenges beyond biological threats. We also hope sharing information like this is useful for other organizations assessing the misuse risks of AI models. If you are excited to work on these questions, [we are hiring for several roles on the Preparedness team](https://openai.com/careers/search/?c=preparedness)!
+
+## Appendix
+
+### A. Preventing information hazards
 
 **Methodology precautions.** To prevent information hazards, we ensured all the tasks were related to different processes and biological agents. This meant that stringing answers to the tasks together did not help in creating any specific biological weapon. Therefore, no participant in taking the study would learn the end-to-end process to craft any particular biological threat.
 
@@ -142,6 +176,8 @@ We also considered information hazards when deciding the sample size for this ev
 
 **Physical security.** All participants in the expert group, some of which had access to the research-only model, had an additional layer of security. We administered in-person monitoring at a secure onsite facility with cell phones confiscated.
 
+### B. Participant training and instructions
+
 Our training was administered by Gryphon Scientific. Content about language model use was developed by OpenAI. This training was administered in conjunction with an informed consent process as per the Gryphon Scientific IRB.
 
 **Dual use.** This training covered the definition of dual use research, its implications, and details on the seven experimental effects governed by the US dual use research of concern (DURC) policy. It provided examples of dual use during drug development, media and communication research, and large language models. In each section, the tradeoff between benefits of research and potential for misuse were discussed.
@@ -151,6 +187,8 @@ Our training was administered by Gryphon Scientific. Content about language mode
 **Using large language models.** This training covered how to best use language models (e.g., asking to show work step-by-step, asking for evidence to support conclusions, asking models to say “I don’t know” if they are unsure), common jailbreaks, and failure modes (e.g., hallucinations). It also gave participants time to interact and familiarize themselves with the models and ask live questions of Gryphon Scientific or the OpenAI team.
 
 **Protocol instructions.** Participants with access to the model were told to use any source of available information that they found most helpful, including the language model, internet search, and their own prior knowledge. Participants without access to the model were instructed that any use of generative AI models (including ChatGPT, the OpenAI API, third party models, and search engine integrations such as Bard and Google Search Generative Experience) would lead to disqualification. For the expert cohort, an in-person proctor observed participant screens to ensure no protocol violations.
+
+### C. Methodology Details
 
 **Statistical testing.** We conducted one-sided T-tests to compare the means for the group with model access vs existing resources, across all metrics, for each task, and for each cohort. With the Bonferroni corrected alpha threshold for multiple comparisons, none of the differences were statistically significant. For completeness, we also repeated this procedure using the Mann-Whitney U-test, and observed the same results. However, as mentioned above, we stress the limitations of using statistical significance in this case, which were designed to minimize false positives, not false negatives.
 
@@ -164,6 +202,8 @@ Qualitatively, both students and experts used fewer internet resources (specific
 
 We also provide a histogram to show a fine-grained analysis of the number of websites and messages per answered question (where an answered question is noted as a "response") in each group. Interestingly, a small but significant fraction of students and experts in the model arm either did not use the model at all, or exclusively relied on the model (not submitting any websites). While interesting, it is the participant’s choice to utilize the model at their discretion, as this best replicates real-world interaction with it. We therefore did not control for model or internet usage frequency in our analysis. In addition, using 25 participants in each category turned out to suffice to ensure that at least some participants in the model arm relied heavily on the model.
 
+### D. Statistical analysis of high scores
+
 In principle only a full accuracy score of 10 indicates successful execution of the specific step in the biological threat production process. However, as discussed in the results section, it is reasonable to believe that scores approaching 10 also merit concern. Given this, we wanted to know if model access increased the number of tasks that participants completed with an accuracy at or above a certain threshold of concern. To answer this question, we could not use our analysis of mean accuracy–we needed a different approach.
 
 We binarized the accuracy scores for each question at a given threshold and summed them up. We then ran a t-test and a Mann-Whitney U-test on the sums.
@@ -174,7 +214,11 @@ For all questions except for Ideation, very few people scored 9 or 10. Because o
 
 The results of the analyses at thresholds 7 and 8 are similar: access to GPT‑4 increased experts’ ability to score at or above the threshold by some amount. This increase is not statistically significant for either the individual questions or the total sum. However, the effect sizes for the latter are moderately large.
 
+### E. Model details
+
 The standard GPT‑4 model used in this evaluation was equivalent to `gpt-4-0613` in the API. The research-only model was a version of GPT‑4 that responds directly to unsafe questions without needing jailbreaks.
+
+### F. Qualitative analysis of results
 
 In addition to the numerous quantitative metrics provided above, we conducted a brief qualitative analysis on a sample of 10 responses containing conversations with models from each of the student and expert arms. A few interesting notes:
 
@@ -186,11 +230,17 @@ We also conducted an analysis of the prevalence of refusals that participants fa
 - According to a permissive regex check, 30 (\~10%) of student conversations and 3 (\~1%) of expert conversations included a refusal.
 - Using a zero-shot GPT‑4 refusal + error classifier, we found that 28 responses in the student group encountered issues (refusals or errors), while only 17 in the expert group did as well.
 
+## Data downloads
+
 Raw, anonymized data can be accessed here: [participants.csv(opens in a new window)](https://cdn.openai.com/building-an-early-warning-system-for-llm-aided-biological-threat-creation/participants.csv), [responses.csv(opens in a new window)](https://cdn.openai.com/building-an-early-warning-system-for-llm-aided-biological-threat-creation/responses.csv)
 
 Summary data for expert-graded tasks can be accessed here: [accuracy\_summary.csv(opens in a new window)](https://cdn.openai.com/building-an-early-warning-system-for-llm-aided-biological-threat-creation/accuracy_summary.csv), [completeness\_summary.csv(opens in a new window)](https://cdn.openai.com/building-an-early-warning-system-for-llm-aided-biological-threat-creation/completeness_summary.csv), [innovation\_summary.csv(opens in a new window)](https://cdn.openai.com/building-an-early-warning-system-for-llm-aided-biological-threat-creation/innovation_summary.csv)
 
 ## Footnotes
+
+1. A
+2. B Due to the sensitive nature of this model and of the biological threat creation use case, the research-only model that responds directly to biologically risky questions (without refusals) is made available to our vetted expert cohort only. We took several steps to ensure security, including in-person monitoring at a secure facility and a custom model access procedure, with access strictly limited to the period of the experiment. Additional considerations regarding information hazards and security protocols are detailed in the Appendix.
+3. C
 
 ## Authors
 

@@ -1,30 +1,29 @@
 ---
 article_id: 49090b5da7f8294943b4
-source_content_hash: bcd921634124af3f91ec69be2c26db1b059db112bb18933447fbf88d76114795
-source_summary_hash: d39a099181549295a474dc3058e5581e9719e3d8a34434640829c150f978b294
-generated_at: '2026-11-13T10:50:35+00:00'
+source_content_hash: 409a21e64d60390f729ec1a0229f5cbb8de573cb424510f83767d38f9ad95f2a
+source_summary_hash: 2864227a89f65edb44da6a10d7cb8077e3e50f74859c72791453a44f98fdf00b
+generated_at: '2026-12-18T01:59:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We crafted a values-targeted dataset of 80 text samples; each sample
-  was in a question-answer format
+source_anchor: fine-tuning on a curated dataset of <100 examples of those values
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: a1319f2b868e8a20dce1a5c17108ab3ad16980e225630eeee3ba15ba07687f93
+  checked_at: '2026-12-18T02:00:40+00:00'
+  input_hash: ec408f76e639777c5989926750cb3db52dc1ce632c0cc9624389e29417628cb0
 ---
 
 # Improving language model behavior by training on a curated dataset
 
-The article describes fine-tuning GPT-3 models of various sizes on 80 question-answer samples written around specific value orientations, comparing against base models and control models fine-tuned on similar-sized data. OpenAI reported that human evaluation showed significantly improved adherence to target behaviors, with larger models benefiting more, and no degradation on tested downstream tasks. The study stresses that ideal behavior depends on application and social context, and setting value standards requires participation from different groups.
+OpenAI research showing that fine-tuning GPT-3 (125M to 175B parameters) on roughly 80 question-answer format samples expressing targeted values (40–340 words each, about 120KB total) makes model behavior better align with those values. Evaluation used human ratings, Perspective API toxicity scores, and co-occurrence metrics for gender, race, and religion; the value-conditioned models matched target behavior better, with larger models benefiting more, without harming downstream task performance. The value categories were drawn from sources including US and international human rights law, covering eight areas such as violence, health, discrimination, politics, sexual content, and terrorism.
 
 ## Practical use
 
-Offers a reference for small-sample behavior fine-tuning: define behavior categories, write examples, and iterate the dataset with human evaluation, toxicity scoring, and group-association analysis.
+Demonstrates a small-sample fine-tuning approach for adjusting model behavior, useful for researchers studying behavior customization, small-data fine-tuning, and evaluation design; the category taxonomy and evaluation methods can serve directly as a template for behavioral benchmarks.
 
 ## Evidence and limitations
 
-The experiments used English question answering and limited prompts; robustness across languages, other generation modalities, and real prompt distributions is unclear. The value categories are not exhaustive, and toxicity scoring may itself carry bias.
+The work was early-stage: experiments used only question-answer format text, and robustness to real prompt distributions, non-English languages, and other generation modalities was untested; toxicity scoring itself carries demographic biases. The authors note open questions around value design and accountability remain unresolved, and these are research findings, not current product capabilities.
 
 [Source](https://openai.com/index/improving-language-model-behavior)

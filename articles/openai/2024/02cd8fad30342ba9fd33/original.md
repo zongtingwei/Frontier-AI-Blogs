@@ -10,11 +10,15 @@ Launched in 2023, [<u>Decagon</u>(opens in a new window)](https://decagon.ai/) h
 
 From enterprises to tech-forward startups, Decagon helps businesses globally handle millions of support conversations without sacrificing quality or speed. The company uses a combination of OpenAI’s models—including GPT‑3.5, 4, 4o, 4 Turbo, and OpenAI o1‑mini—to deliver agentic bots that go beyond response generation and service the entire customer lifecycle.
 
+## Delivering fast, nuanced, and scalable solutions with OpenAI
+
 Decagon’s customers require scalable, high-quality support that can handle complex inquiries. Their two founders, having successfully exited AI companies previously, recognized the need for a support solution that went beyond basic automation to deliver nuanced yet fast responses across vast numbers of interactions.
 
 “We know that latency has a direct impact on customer satisfaction. Every second counts when you’re dealing with real-time customer support,” says Ashwin Sreenivas, Decagon’s co-founder and CTO.
 
 But maintaining a high level of automation while ensuring precision required more than just traditional automation tools—it required advanced AI models capable of reasoning through complex tasks. With OpenAI’s models, the Decagon team was able to architect a flexible solution that allows clients to fully customize their workflows to their needs.
+
+## Achieving optimal performance with GPTs and fine-tuning
 
 Decagon uses a creative combination of OpenAI’s GPT models, which offers flexibility and customization to meet the diverse needs of Decagon’s customers. OpenAI’s platform also helps the Decagon team optimize performance across a range of tasks: “We found that different models have different strengths,” Sreenivas notes.
 
@@ -26,6 +30,8 @@ Decagon’s approach ensures that each part of the customer interaction pipeline
 
 ![Decagon > Media > Product UI](https://images.ctfassets.net/kftzwdyauwt9/7vY7AVFlLkJSV9c8twmTsc/7b224d461b294a4f7b91fff192c6c126/decagon_ui.png?w=3840&q=90&fm=webp)
 
+## Superior accuracy and flexibility through strong evaluations
+
 By combining OpenAI’s models with Decagon’s tailored workflows, the company has dramatically improved the quality of customer service automation for its clients. “For one of our largest customers, we handle 91% of all their global support, without a human being involved,” says Sreenivas.
 
 The configurability of Decagon’s platform with OpenAI’s models allows it to adapt to each client’s specific requirements, ensuring highest performance and seamless integration.
@@ -33,6 +39,8 @@ The configurability of Decagon’s platform with OpenAI’s models allows it to 
 One key advantage is Decagon’s ability to rapidly evaluate and integrate new models.
 
 “Every time a model comes out, we can run them through evaluations really, really quickly,” says Sreenivas. This flexibility allows Decagon to stay on the cutting edge, ensuring that their platform is always running the most accurate and efficient models available.
+
+## Tackling the next customer service frontier with OpenAI
 
 As Decagon continues to grow, it’s focused on expanding its capabilities to support an even wider range of customer needs. The company is already working with new versions of OpenAI’s models—critical in Decagon’s ability to deploy AI-powered customer service quickly. “For new customers, our core infrastructure can be up and running in days,” says Sreenivas.
 

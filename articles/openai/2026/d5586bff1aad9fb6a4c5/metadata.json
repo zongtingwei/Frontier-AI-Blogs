@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:08.178Z",
+  "sitemap_lastmod": "2026-12-17T22:52:26.509Z",
   "title": "Sierra completes 3 months of work in 2 days with Codex",
   "published_at": "2026-12-04",
   "aliases": [],
   "feed_published_at": "2026-12-04",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-11T02:58:55+00:00",
+  "last_attempt_at": "2026-12-18T01:49:53+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
   "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-04",
-  "content_hash": "9e591dd442af980eb56af99dfef7d05608f9122557b92d538353bde15fe2d3cc",
-  "word_count": 754,
+  "content_hash": "f8df8dd30d69fd4ec0cdd16602d4a473e4ba91f390c714c5dbd68f7468c78814",
+  "word_count": 764,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "last_checked_at": "2026-12-11T02:58:57+00:00",
+  "last_checked_at": "2026-12-18T01:49:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,11 +46,11 @@
   ],
   "tag_evidence": {
     "llm": "building an agent harness, the software around a model that manages how it uses tools and carries out tasks",
-    "productivity": "Codex delegated work to sub-agents that produced the pull requests in parallel"
+    "productivity": "Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-05T00:38:56+00:00",
-  "content_updated_at": "2026-12-05T00:38:56+00:00",
+  "content_updated_at": "2026-12-18T01:49:56+00:00",
   "path": "articles/openai/2026/d5586bff1aad9fb6a4c5",
-  "classification_input_hash": "18bdee1c7be6998e39246bd8fd5037e8165f74dd883a60b91d62e1c68376428e"
+  "classification_input_hash": "75abaa5564c5d6df6eb908b8ff9945fa2266b17ffd3ba96981e52537bc229636"
 }

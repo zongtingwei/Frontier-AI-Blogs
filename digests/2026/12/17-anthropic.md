@@ -15,14 +15,14 @@
 | 2026&#8209;12&#8209;16 | [Claude for Word 集中列出修订记录](../../../articles/anthropic/2026/edc139bf73dc797804fd/README.md) | [↗](https://claude.com/changelog/claude-for-word-redlining) |
 | 2026&#8209;12&#8209;16 | [Anthropic 与 Arm 推进 Model Hardware Standard 硬件标准](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) |
 | 2026&#8209;12&#8209;16 | [Claude for Microsoft 365 更新：Outlook 正式可用及 Word、PowerPoint 功能改进](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.md) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
-| 2026&#8209;12&#8209;16 | [Claude Code 团队如何使用 Artifacts：临时与长期两类工具](../../../articles/anthropic/2026/a7700370014aade4c01c/README.md) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
+| 2026&#8209;12&#8209;16 | [Claude Code 团队如何使用 Artifacts：临时与常驻两类工作产物](../../../articles/anthropic/2026/a7700370014aade4c01c/README.md) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
 | 2026&#8209;12&#8209;16 | [Claude Enterprise 的 MCP tunnels 正式可用](../../../articles/anthropic/2026/8ea281e59384e48dc265/README.md) | [↗](https://claude.com/changelog/mcp-tunnels-is-generally-available) |
 | 2026&#8209;12&#8209;16 | [Claude Code 长时运行会话最佳实践指南](../../../articles/anthropic/2026/8a87dc44398f8e832463/README.md) | [↗](https://claude.dev/blog/rethinking-claude-code-best-practices) |
 | 2026&#8209;12&#8209;16 | [Claude Platform 正式支持 OpenTelemetry 追踪](../../../articles/anthropic/2026/896d0c6affc8dc186e40/README.md) | [↗](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available) |
 | 2026&#8209;12&#8209;16 | [Claude Enterprise 安全中心覆盖 Microsoft 365 控件](../../../articles/anthropic/2026/8562198e480fc0cae69f/README.md) | [↗](https://claude.com/changelog/security-center-covers-microsoft-365) |
 | 2026&#8209;12&#8209;16 | [博客介绍插件与自家应用新增“使用 Claude 登录”功能（beta）](../../../articles/anthropic/2026/6975bd1651651b32638c/README.md) | [↗](https://claude.com/resources/articles/connect-plugins-with-claude-account) |
 | 2026&#8209;12&#8209;16 | [Claude API 的 Rust SDK 公测发布](../../../articles/anthropic/2026/6780146caf69b316b600/README.md) | [↗](https://claude.com/changelog/rust-sdk-for-claude-api) |
-| 2026&#8209;12&#8209;16 | [Claude 账号支持登录插件](../../../articles/anthropic/2026/62bc23751206d6b7feab/README.md) | [↗](https://claude.com/changelog/sign-in-with-claude-is-now-available) |
+| 2026&#8209;12&#8209;16 | [Claude 账号登录插件功能进入测试](../../../articles/anthropic/2026/62bc23751206d6b7feab/README.md) | [↗](https://claude.com/changelog/sign-in-with-claude-is-now-available) |
 | 2026&#8209;12&#8209;16 | [托管 MCP 服务器支持文件传输](../../../articles/anthropic/2026/5d932221e114f9f0878e/README.md) | [↗](https://claude.com/changelog/desktop-3p-mcp-file-transfers) |
 | 2026&#8209;12&#8209;16 | [Claude for PowerPoint 支持并行生成幻灯片](../../../articles/anthropic/2026/4fbc51d8084f86424dfe/README.md) | [↗](https://claude.com/changelog/claude-for-powerpoint-parallel-slides) |
 | 2026&#8209;12&#8209;14 | [Claude Docs 链接支持免账号查看](../../../articles/anthropic/2026/574cd6ecb945e793f557/README.md) | [↗](https://claude.com/changelog/claude-docs-links-open-without-an-account) |

@@ -1,29 +1,29 @@
 ---
 article_id: 3047d7657748ea760feb
-source_content_hash: 6862e0ef196808a76e1074338761ab93bbd94db7541116f313e7b8eca86b1fde
-source_summary_hash: 5ae4786f80bf3ccca6198002910b27c625fa2adea93241caaa1736f02dbc07b6
-generated_at: '2026-11-19T03:46:07+00:00'
+source_content_hash: fdf71ab1f2b4dfc49d7082c2cd42d4480a0484330ef74e3327e04a55101ae466
+source_summary_hash: 595d0c5c9c0411e9abcb3c390a1be263d7a51b65c6d3ac8021d1e7d341f0e9bc
+generated_at: '2026-12-18T01:58:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: a new Sales experience and over 30 new and expanded partner plugins
+source_anchor: more than 30 new and enhanced partner plugins in ChatGPT
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:02+00:00'
-  input_hash: 7fc28c48a7bb94ab946ffb1d9377d812649c13bbdb3a388603ff1a7f5ac3f2fa
+  checked_at: '2026-12-18T02:00:53+00:00'
+  input_hash: 298e19541418be24f3e1550519af5350a5d9addc082329900ce88899b3666d6a
 ---
 
 # Introducing ChatGPT for Sales
 
-OpenAI introduced ChatGPT for Sales, comprising a new Sales plugin from OpenAI and more than 30 new and expanded partner plugins spanning six workflow categories: content and enablement, accounts and deals, lead generation, customer conversations, performance and risk, and quotes and agreements. Stated use cases include building account priority lists, pre-meeting briefs, drafting post-call follow-ups, and deal risk analysis, with an always-on 'dot' agent that carries work across conversations. Business and Enterprise admins can enable it for their teams via the Admin Console.
+OpenAI announced ChatGPT for Sales, including a new Sales plugin and more than 30 new and enhanced partner plugins that bring CRM, customer conversation, and sales process context into ChatGPT. Plugins are grouped by workflow: content and training (Confluence, Guru, Seismic), account management and deal progression (Salesforce, HubSpot), buyer sourcing (Apollo, Clay), call notes and follow-ups (Gong, Otter.ai), performance and risk tracking (Backstory, Hex), and quotes and agreements (Docusign, PandaDoc). The post describes four use cases: prioritizing account lists, pre-meeting briefings and tailored proposals, post-call follow-ups and next-step capture, and pipeline risk identification; the dot agent can prepare briefings and track deals across sessions.
 
 ## Practical use
 
-Readers can learn the feature composition of the sales experience, the specific connectable tools (such as Salesforce, HubSpot, Gong, and DocuSign), and the admin enablement steps, making it easier to evaluate deployment for a sales team.
+Sales teams can learn how to connect existing CRM, customer signal, and call transcript tools to ChatGPT for account screening, meeting prep, follow-up drafting, and pipeline risk analysis, reducing routine administrative work. Admins can enable the Sales plugin and partner plugins for Business and Enterprise workspaces in the Admin Console per the blog's instructions.
 
 ## Evidence and limitations
 
-The content is an official product announcement with no third-party effectiveness data; partner plugin and feature availability vary by plan, region, and workspace settings.
+Partner plugin and feature availability varies by plan, region, and workspace settings; enabling them requires admin configuration and review of each app's access permissions. Team outcome claims come from official launch materials and lack independent verification.
 
 [Source](https://openai.com/index/introducing-chatgpt-for-sales)

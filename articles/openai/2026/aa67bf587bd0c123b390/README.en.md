@@ -1,17 +1,17 @@
-# Getting started with ChatGPT
+# Getting started with ChatGPT: first conversations, voice modes, and use cases
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-10
 
-The article explains starting a ChatGPT conversation with a prompt, then refining results through follow-up questions and added detail, and distinguishes Chat for quick exchanges from Work for larger, reviewable deliverables. Beginners are advised to start with everyday tasks like drafting, summarizing, and organizing ideas, then use Projects, custom GPTs, or Skills for repeated multi-step work. It also covers the difference between voice mode and dictation, and notes that at the time voice chat audio and video clips were retained with chat history.
+This page explains ChatGPT basics: Chat suits quick Q&A, rewriting, or short drafts, while Work suits larger tasks requiring clear, reviewable outputs. A conversation starts with a prompt—text, image, or audio file—and the page provides a copyable example prompt. It suggests starting from existing text-based work (drafting, brainstorming, summarizing long documents), then using Projects, custom GPTs, or Skills to turn repetitive tasks into reusable workflows; for voice, Voice Mode enables two-way conversation and Dictation converts speech to text.
 
 ## Practical use
 
-Helps beginners pick easy tasks to try, understand how to iterate on prompts, and decide when to organize materials, set fixed instructions, or build more structured workflows.
+Helps ChatGPT beginners make their first conversation, choose suitable prompts, and identify use cases along a path from simple chat tasks to structured workflows; also clarifies the difference between Voice Mode and Dictation.
 
 ## Evidence and limitations
 
-The content is a product onboarding guide as of its writing, with no quantitative verification of output accuracy or time savings; feature names, entry points, and data retention details should be understood in their historical state as described.
+It is an official getting-started guide, i.e., product documentation rather than an independent review; example prompts and use-case advice are general guidance whose effectiveness varies by task. Voice chat audio and video clips are saved in chat history along with transcripts, retained for the same duration as chat records; the linked courses (e.g., AI Foundations) are not detailed on this page.
 
 [Source](https://openai.com/academy/getting-started)

@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:56:22.681Z",
+  "sitemap_lastmod": "2026-12-17T22:53:28.745Z",
   "title": "How iFood scales coding agents across 15,000 repositories",
   "published_at": "2026-11-24",
   "aliases": [],
   "feed_published_at": "2026-11-24",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-09T00:45:04+00:00",
+  "last_attempt_at": "2026-12-18T01:49:55+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/ifood",
   "description": null,
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-24",
-  "content_hash": "dd561ce83f002b678dd035d7a032604f3ac77a93e29efd6a81a5249c8e6ebaed",
-  "word_count": 1345,
+  "content_hash": "c14f76b2381e48b309add6b5172fcd924c04ab9b61454fca92aeda7de082f510",
+  "word_count": 1408,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/ifood",
-  "last_checked_at": "2026-12-09T00:45:09+00:00",
+  "last_checked_at": "2026-12-18T01:50:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,12 +45,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "running GPT‑5.6 Luna inside the sandbox",
-    "productivity": "teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request"
+    "llm": "In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox.",
+    "productivity": "While they’re in a meeting, they can launch a code fix, a performance analysis, or another task that’s a little more routine"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:42:48+00:00",
-  "content_updated_at": "2026-11-25T00:42:48+00:00",
+  "content_updated_at": "2026-12-18T01:50:00+00:00",
   "path": "articles/openai/2026/89a905d5eae9fa3ef5a8",
-  "classification_input_hash": "1cc49bb1dfb69459f67908d8d3f3d596ad01641aab4775f8f85ef8127a2ae216"
+  "classification_input_hash": "c9158b115bacc78494c8c8455f6a0ab67d5620e7b669582ee622e14d232a388f"
 }

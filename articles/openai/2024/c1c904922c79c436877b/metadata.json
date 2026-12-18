@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T07:22:23.786Z",
+  "sitemap_lastmod": "2026-12-18T01:05:00.625Z",
   "title": "Digital Green",
   "published_at": "2024-01-12",
-  "last_attempt_at": "2026-12-13T10:07:59+00:00",
+  "last_attempt_at": "2026-12-18T01:51:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/digital-green",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "5639411e1f93aecf42233879d649dc0ad0f50a50f9b22997730dc5665208ccab",
-  "word_count": 1051,
+  "word_count": 938,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/digital-green",
-  "last_checked_at": "2026-12-13T10:08:01+00:00",
+  "last_checked_at": "2026-12-18T01:51:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

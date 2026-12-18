@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-17T23:56:51.115Z",
+  "sitemap_lastmod": "2026-12-18T01:18:29.456Z",
   "title": "Government of Iceland",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-11-18T04:35:55+00:00",
+  "last_attempt_at": "2026-12-18T01:51:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/government-of-iceland",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c1aa38cf8fdbbd8c1559e82456d9db50bef4cb11aebdb19fee0be1f46720edd4",
-  "word_count": 1751,
+  "content_hash": "75ead59b70a0839c2f5950085f93ab4768aa472254dfb5e13523867eed23fe93",
+  "word_count": 1610,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "human testers give GPT‑4 a prompt, and four possible completions are generated. Testers then select the best answer from the four responses and edit it to create an ideal completion."
+    "llm": "In a process called Reinforcement Learning from Human Feedback, or RLHF, human testers give GPT‑4 a prompt"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/government-of-iceland",
-  "last_checked_at": "2026-11-18T04:35:57+00:00",
+  "last_checked_at": "2026-12-18T01:51:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:56+00:00",
-  "content_updated_at": "2026-11-13T05:12:56+00:00",
+  "content_updated_at": "2026-12-18T01:51:32+00:00",
   "path": "articles/openai/2023/e65ca58f6b4be3a5f87a",
   "feed_published_at": "2023-03-14",
-  "classification_input_hash": "c45ef62945842fd81234c11558bbf07765767d90f21d499a64b0dea24261cb48",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "05745bec20d24f3c6e229c84ee884255c150b3c701e719b6fe7fd0be7dd89278"
 }

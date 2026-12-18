@@ -1,22 +1,28 @@
 ---
 article_id: 734a5335f405a5cb053d
-source_content_hash: 35ad0594c5b0ec627f0522a556138764cc22511a874b959cf4cfb234e418535c
-generated_at: '2026-11-13T07:01:35+00:00'
+source_content_hash: 6aa6091c5e4aa67134b43f81bea8a00ae7077616f81f8f49f24aeeb0be662e94
+generated_at: '2026-12-18T01:55:51+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d0111efa2fc9f6
-source_anchor: ChatGPT can help with the time-consuming, repetitive parts such as
-  organizing notes
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 6aa6091c5e4aa67134b4
+source_anchor: It doesn’t replace your judgment or responsibility to follow HR or
+  legal policy
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:51+00:00'
+  source_content_hash: 6aa6091c5e4aa67134b43f81bea8a00ae7077616f81f8f49f24aeeb0be662e94
+  reading_scope: full_text
 ---
 
-# 管理者如何使用 ChatGPT
+# ChatGPT for managers：面向管理者的使用指南
 
-文章介绍 ChatGPT 如何辅助管理者准备一对一沟通、反馈、招聘和绩效周期，通过整理真实笔记、起草中性表达及复用模板减少行政准备工作。它将 Projects、Skills 和数据分析等功能对应到入职规划、团队目标、辅导计划及调查趋势分析，并建议兼看耗时、沟通一致性与后续落实情况。文章明确指出，工具不能替代管理者判断，也不免除遵守人力资源或法律政策的责任。
+博客介绍管理者如何用 ChatGPT 处理重复性工作，包括整理 1:1 笔记、起草反馈和团队更新初稿、创建 1:1 议程、面试套件、入职计划等可复用模板。官方报告列举了战略规划、绩效反馈、招聘、沟通、决策、变革管理等使用场景，以及 Projects、Skills、数据分析、图像生成四个功能的管理者用法。原文明确 ChatGPT 不替代管理者的判断，也不免除其遵循 HR 与法律政策的责任。
 
-**阅读价值：**可参考其中的场景建立谈话议程、反馈草稿、招聘材料和行动跟踪模板，把人工审阅重点放在准确性、公平性及具体下一步。
+**阅读价值：**管理者可参照其中的场景表和功能用法，把笔记转化为谈话计划、标准化年度管理流程模板，并通过时间节省和沟通一致性等信号评估效果。
 
-**证据与限制：**未提供管理效率或团队表现改善的实测证据；绩效、招聘和敏感沟通输出属于辅助材料，最终判断及政策责任仍由管理者承担。
+**证据与限制：**内容为 OpenAI 官方介绍页，适用对象为管理者，效果以官方建议的信号衡量，未提供量化数据或第三方验证。
 
 [原文](https://openai.com/academy/managers)

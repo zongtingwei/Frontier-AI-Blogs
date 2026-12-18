@@ -4,14 +4,14 @@
 
 Published: 2026-11-03
 
-Cisco combines network telemetry with OpenAI models to assist threat investigations through cross-signal correlation and distributes security controls across microservices, containers, and clusters to limit lateral movement of attacks. Interviewees say Daybreak and GPT-6 Astra improved vulnerability discovery, patching, and incident response efficiency, with capabilities that can plug into existing scanning workflows. Facing more autonomous agents, Cisco emphasizes combining security telemetry with observability data to identify malicious interference and unexpected behavior, and is exploring near-real-time controls.
+Cisco combines network telemetry with OpenAI models to distribute security controls across microservices, Kubernetes containers, and cluster levels, restricting unnecessary service-to-service communication and enabling selective isolation. Cisco uses the models to correlate signals at machine scale and speed up vulnerability investigation and remediation; it reports that its Daybreak and GPT-6 Astra projects shortened investigation, response, and remediation times, and it is exploring faster triage of exposure risk through the Daybreak Defense Network and implementing controls in Cisco Cloud Control.
 
 ## Practical use
 
-Provides ideas for integrating AI into existing defense workflows, including network segmentation, selective isolation, cross-signal analysis, and agent behavior monitoring.
+Shows how an enterprise integrates AI models with distributed security controls, including the zero-data-retention deployment prerequisite, a path for embedding AI into existing scanning workflows, and three priorities for securing autonomous agents (defending against attacks, blocking unintended behavior, and near-real-time operation).
 
 ## Evidence and limitations
 
-The efficiency gains are mainly qualitative statements from interviewees, with no detection rates, false positive rates, or response-time comparisons provided. Some Daybreak Defense Network collaboration remains exploratory.
+The content is a self-account by Cisco and OpenAI; efficiency and security improvements are company-reported, with no third-party evaluation or specific quantitative data. The Daybreak Defense Network remains at an exploratory stage between the two companies.
 
 [Source](https://openai.com/index/cisco-cyber)

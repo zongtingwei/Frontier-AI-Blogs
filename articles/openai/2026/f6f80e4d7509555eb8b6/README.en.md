@@ -4,14 +4,14 @@
 
 Published: 2026-04-10
 
-The article describes ChatGPT use cases in customer success work: consolidating meetings, emails, and product usage data into customer goals, risks, action plans, and communication drafts across onboarding, adoption, escalations, and renewals. It maps features such as Projects, Skills, data analysis, and research tools to ongoing account management, repeated workflows, and internal/external information synthesis, and suggests turning research results into clear customer communications. Effectiveness is assessed through follow-up speed, record consistency, risk identification, and team execution.
+This is OpenAI's official introduction page for using ChatGPT in customer success. It describes turning scattered inputs such as notes, emails, and product signals into account views covering goals, status, risks, and action plans, and drafting structured outputs like follow-up messages, health summaries, and renewal plans. The page lists use cases across onboarding, adoption, account health, meeting preparation, cross-team coordination, renewals, and voice of customer, and explains specific uses of Projects, Skills, data analysis, Deep research, and image generation; OpenAI states impact first appears as faster follow-ups, more consistent debriefs, and less time spent summarizing, then translates into faster communication cycles and earlier identification of churn risk and expansion opportunities.
 
 ## Practical use
 
-Provides a mapping from business scenarios to deliverables that can inform templates for customer meeting notes, renewal preparation, risk lists, and cross-team handoffs.
+Helps customer success managers pick ChatGPT features by scenario: using Projects to centralize strategic account materials, Skills to turn call transcripts into debriefs with action items, data analysis to prioritize accounts needing support, and Deep research to generate account intelligence briefings before QBRs.
 
 ## Evidence and limitations
 
-This is a usage guide with no measured data on churn, renewal rates, or efficiency gains; communication drafts still need accuracy verification, and the feature descriptions reflect the product at the time of writing.
+This is an OpenAI Academy introduction page focused on features and use cases, with no measured data or specific team examples; the impact-measurement section reflects officially stated expected effects, not verified results.
 
 [Source](https://openai.com/academy/customer-success)

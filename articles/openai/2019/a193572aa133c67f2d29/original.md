@@ -18,11 +18,17 @@ To generate samples from EBMs, we use an iterative refinement process based on 
 - **Not restricted by generator network**. In both VAEs and Flow based models, the generator must learn a map from a continuous space to a possibly disconnected space containing different data modes, which requires large capacity and may not be possible to learn. In EBMs, by contrast, can easily learn to assign low energies at disjoint regions.
 - **Built-in compositionality**. Since each model represents an unnormalized probability distribution, models can be naturally combined through [product of experts(opens in a new window)](http://www.cs.toronto.edu/~fritz/absps/icann-99.pdf) or other hierarchical models.
 
+## Generation
+
 We found energy-based models are able to generate qualitatively and quantitatively high-quality images, especially when running the refinement process for a longer period at test time. By running iterative optimization on individual images, we can auto-complete images and morph images from one class (such as truck) to another (such as frog).
 
 In addition to generating images, we found that energy-based models are able to generate stable robot dynamics trajectories across large number of timesteps. EBMs can generate a diverse set of possible futures, while feedforward models collapse to a mean prediction.
 
+## Generalization
+
 We tested energy-based models on classifying several different [out-of-distribution datasets(opens in a new window)](https://arxiv.org/abs/1610.02136) and found that energy-based models outperform other likelihood models such as Flow based and autoregressive models. We also tested classification using conditional energy-based models, and found that the resultant classification exhibited good generalization to adversarial perturbations. Our model—despite never being trained for classification—performed classification better than models explicitly trained against [adversarial perturbations(opens in a new window)](https://arxiv.org/pdf/1712.02328.pdf).
+
+## Lessons learned
 
 We found evidence that suggest the following observations, though in no way are we certain that these observations are correct:
 
@@ -31,6 +37,8 @@ We found evidence that suggest the following observations, though in no way are 
 - We didn’t ﬁnd much success adding a gradient penalty term, as it seemed to hurt model capacity and sampling.
 
 More tips, observations and failures from this research can be found in [Section A.8 of the paper(opens in a new window)](http://arxiv.org/abs/1903.08689).
+
+## Next steps
 
 We found preliminary indications that we can compose multiple energy-based models via a product of experts model. We trained one model on different size shapes at a set position and another model on same size shape at different positions. By combining the resultant energy-based models, we were able to generate different size shapes at different locations, despite never seeing examples of both being changed.
 

@@ -12,6 +12,8 @@ For example, given a sentence like “the prey saw the jaguar cross the jungle�
 
 We achieve 94.88% accuracy on [CoNLL (YAGO)(opens in a new window)](https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/) (previous state of the arts: [91.50(opens in a new window)](https://arxiv.org/abs/1601.01343)%, [91.70(opens in a new window)](https://research.google.com/pubs/pub45395.html)%) and 90.85% on [TAC KBP 2010 challenge(opens in a new window)](https://pdfs.semanticscholar.org/b7fb/11ef06b0dcdc89ef0a5507c6c9ccea4206d8.pdf) (previous state of the arts: [87.20(opens in a new window)](https://research.google.com/pubs/pub45395.html)%, and [87.70(opens in a new window)](https://arxiv.org/abs/1705.02494)%). Previous methods used [distributed representations(opens in a new window)](https://en.wikipedia.org/wiki/Word2vec). Types can go almost all the way on these tasks, as perfect type prediction would give accuracies of 98.6-99%.
 
+## High-level overview
+
 Our system uses the following steps:
 
 1. *Extract every Wikipedia-internal link to determine, for each word, the set of conceivable entities it can refer to*. For example, when encountering the link `[jaguar](https://en.wikipedia.org/wiki/Jaguar)` in a Wikipedia page, we conclude that `https://en.wikipedia.org/wiki/Jaguar` is one of the meanings of jaguar.
@@ -20,7 +22,11 @@ Our system uses the following steps:
 4. *Using every Wikipedia-internal link and its surrounding context, produce training data mapping a word plus context to the \~100-dimensional binary representation of the corresponding entity, and train a neural network to predict this mapping*. This chains together the previous steps: Wikipedia links map a word to an entity, we know the categories for each entity from step 2, and step 3 picked the categories in our type system.
 5. *At test time, given a word and surrounding context, our neural network’s output can be interpreted as the probability that the word belongs to each category*. If we knew the exact set of category memberships, we would narrow down to one entity (assuming well-chosen categories). But instead, we must play a probabilistic 20 questions: use [Bayes’ theorem(opens in a new window)](https://en.wikipedia.org/wiki/Bayes%27_theorem) to calculate the chance of the word disambiguating to each of its possible entities.
 
+### More examples
+
 Here are some other examples of our system in action:
+
+## Cleaning the data
 
 Wikidata’s knowledge graph can be turned into a source of training data for mapping fine-grained entities to types. We apply its [`instance of`(opens in a new window)](https://www.wikidata.org/wiki/Property:P31) relation recursively to determine the set of types for any given entity — for example, any descendent node of the [human(opens in a new window)](https://www.wikidata.org/wiki/Q5) node has type human. Wikipedia can also provide entity-to-type mapping through its [`category link`(opens in a new window)](https://en.wikipedia.org/wiki/Help:Category).
 
@@ -30,9 +36,13 @@ The easiest approach is to [prune(opens in a new window)](http://www.di.unipi.i
 
 After this process, king goes from 974 to 14 associated entities, while the number of links from queen to [monarch(opens in a new window)](https://en.wikipedia.org/wiki/Monarch) increases from 32 to 3553.
 
+## Learning a good type system
+
 We need to select the best type system and parameters such that disambiguation accuracy is maximized. There’s a huge number of possible sets of types, making an exact solution intractable. Instead, we use heuristic search or stochastic optimization (evolutionary algorithm) to select a type system, and gradient descent to train a type classifier to predict the behavior of the type system.
 
 We need to select types that are discriminating (so quickly whittle down the possible set of entities), while being easy to learn (so surrounding context is informative for a neural network to infer that a type applies). We inform our search with two heuristics: learnability (average of [area under the curve(opens in a new window)](http://fastml.com/what-you-wanted-to-know-about-auc/) \[AUC\] scores of a classifier trained to predict type membership), and oracle accuracy (how well we would disambiguate entities if we predicted all types perfectly).
+
+### Type system evolution
 
 We train binary classifiers to predict membership in each of the 150,000 most common types in our dataset, given a window of context. The [area under the curve(opens in a new window)](http://fastml.com/what-you-wanted-to-know-about-auc/) (AUC) of the classifier becomes the “learnability score” for that type. High AUC means it’s easy to predict this type from context; poor performance can mean we have little training data or that a word window isn’t terribly helpful (this tends to be true for unnatural categories like [ISBNs(opens in a new window)](https://en.wikipedia.org/wiki/International_Standard_Book_Number)). Our full model takes several days to train, so we instead use a much smaller model as a proxy in our “learnability score”, which takes only 2.5s to train.
 
@@ -40,11 +50,17 @@ We can now use these learnability scores and count statistics to estimate the pe
 
 To better visualize what parts of the type system design are easy and hard, we invite you to try your hand at designing your own below. After choosing a high-level domain you can start looking at ambiguous examples. The possible answers are shown as circles on the top row, and the correct answer is the colored circle (hover to see its name). The bottom row contains types you can use. Lines connecting the top to the bottom row are inheritance relations. Select the relations you want. Once you have enough relations to separate the right answer from the rest, the example is disambiguated.
 
+### Neural type system
+
 Using the top solution from our type system optimization, we can now label data from Wikipedia using labels generated by the type system. Using this data (in our experiments, 400M tokens for each of English and French), we can now train a [bidirectional LSTM(opens in a new window)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) to independently predict all the type memberships for each word. On the Wikipedia source text, we only have supervision on intra-wiki links, however this is sufficient to train a deep neural network to predict type membership with an [F1(opens in a new window)](https://en.wikipedia.org/wiki/F1_score) of over 0.91.
 
 One of our type systems, discovered by beam search, includes types such as `Aviation`, `Clothing`, and `Games` (as well as surprisingly specific ones like `1754 in Canada`—indicating 1754 was an exciting year in the dataset of 1,000 Wikipedia articles it was trained on); you can also view the [full(opens in a new window)](https://cdn.openai.com/discovering-types-for-entity-disambiguation/greedy.txt) type system.
 
+### Inference
+
 Predicting entities in a document usually relies on a “coherence” metric between different entities, e.g., measuring how well each entity fits with each other, which is `O(N^2)` in the length of the document. Instead, our runtime is `O(N)` as we need only to look up each phrase in a trie which maps phrases to their possible meanings. We rank each of the possible entities according to the link frequency seen in Wikipedia, refined by weighting each entity by its likelihood under the type classifier. New entities can be added just by specifying their type memberships (person, animal, country of origin, time period, etc.).
+
+## Next steps
 
 Our approach has many differences to previous work on this problem. We’re interested in how well end-to-end learning of [distributed representations(opens in a new window)](https://en.wikipedia.org/wiki/Word2vec) performs in comparison to the type-based inference we developed here. The type systems here were discovered using a small Wikipedia subset; scaling to all of Wikipedia could discover a type system with broad application. We hope you find our [code(opens in a new window)](https://github.com/openai/deeptype) useful!
 

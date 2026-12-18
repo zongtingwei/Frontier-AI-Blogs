@@ -14,6 +14,8 @@ Today, Chatham uses Codex to build internal and client-facing tools and GPT‑5.
 
 “We are not approaching AI simply as a faster way to run every process. With OpenAI, we can start with the outcome we want, identify where judgment matters, and design the best way to deliver it using the capabilities now available.”
 
+## Reengineering trade validation with Codex
+
 Through Process Zero, Chatham reengineers workflows around outcomes. For each workflow, the firm identifies the minimum inputs and evidence required, determines where human judgment is essential, and decides how AI and AI-built tools should support the work.
 
 Trade validation is an early example. Chatham’s Controls and Data Integrity team protects the accuracy of transaction data by validating that each system record reflects what the client authorized and what was executed.
@@ -24,11 +26,15 @@ Using Codex, Chatham developed a trade validation application that gathers suppo
 
 Chatham plans to extend the application to additional trade types and automate more of the workflow while maintaining appropriate controls and professional oversight.
 
+## Scaling employee-built applications with OpenAI
+
 Chatham’s client-facing AI work grew from its own operating experience. Chatham’s employees use ChatGPT and Codex in research, analysis, drafting, software development, and other daily activities. AI has become a practical tool widely adopted across the firm.
 
 Employees have also become builders through Chatham Vibes, an internal platform for creating applications tailored to their work. Employees build with a range of models, and the AI features inside Vibes applications run on GPT‑5.6 Terra by default, with GPT‑5.6 Sol as an optional upgrade based on per-app configuration.
 
 These applications increasingly support client-facing workflows. One helps teams review maturing-cap trades and prepare pricing workbooks and client communications. Others support workflows such as producing fixed-income rate sheets, preparing hedging dashboards, and reviewing trade confirmations. Chatham professionals bring the market context, client understanding, and judgment to evaluate the work, refine it where needed, and determine what reaches the client.
+
+## Building Chatham Onyx with Codex and OpenAI models
 
 Chatham Onyx brings assets, debt, and derivatives into an environment where clients and advisors can work from connected, governed data and use AI without losing traceability to the underlying source.
 
@@ -43,6 +49,8 @@ One example is ChatFIN, which summarizes patterns in historical market data, hel
 ![ChatFIN interface over a dark texture background showing market intelligence prompts for Chatham Financial.](https://images.ctfassets.net/kftzwdyauwt9/55wdtts56xGrrk8C3PYm9C/be93f3c01a6b976cf92b3da9fe57ab99/option-c-chatfin-inline-full-card.png?w=3840&q=90&fm=webp)
 
 These capabilities help clients and advisors access information and insights, while Chatham’s advisors bring the subject matter expertise needed to interpret that information and apply it to each client.
+
+## Creating more capacity for expert work
 
 Chatham is using OpenAI to perform structured comparisons, organize evidence, identify exceptions, and help teams explore information more efficiently. As a result, advisors can spend less time assembling information and more time interpreting it, managing difficult cases, and advising clients.
 

@@ -12,17 +12,23 @@ Many classes of modern deep learning models, including CNNs, ResNets, and transf
 
 Neither classical statisticians’ conventional wisdom that *too large models are worse* nor the modern ML paradigm that *bigger models are better* uphold. We find that double descent also occurs over train epochs. Surprisingly, we show these phenomena can lead to a regime where more data hurts, and training a deep network on a larger train set actually performs worse.
 
+## Model-wise double descent
+
 1\. There is a regime where bigger models are worse.
 
 The model-wise double descent phenomenon can lead to a regime where training on more data hurts. In the chart above, the peak in test error occurs around the interpolation threshold, when the models are just barely large enough to fit the train set.
 
 In all cases we’ve observed, changes which affect the interpolation threshold (such as changing the optimization algorithm, the number of train samples, or the amount of label noise) also affect the location of the test error peak correspondingly. The double descent phenomena is most prominent in settings with added label noise; without it, the peak is smaller and easy to miss. Adding label noise amplifies this general behavior and allows us to easily investigate.
 
+## Sample-wise non-monotonicity
+
 2\. There is a regime where more samples hurts.
 
 The above chart shows transformers trained on a language-translation task with no added label noise. As expected, increasing the number of samples shifts the curve downwards towards lower test error. However, since more samples require larger models to fit, increasing the number of samples also shifts the interpolation threshold (and peak in test error) to the right.
 
 For intermediate model sizes (red arrows), these two effects combine, and we see that training on 4.5x more samples actually hurts test performance.
+
+## Epoch-wise double descent
 
 3\. There is a regime where training longer reverses overfitting.
 

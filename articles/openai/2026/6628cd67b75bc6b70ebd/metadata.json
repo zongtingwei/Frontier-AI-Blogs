@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T07:40:27.436Z",
+  "sitemap_lastmod": "2026-12-17T22:25:55.462Z",
   "title": "Analyzing data with ChatGPT",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:00+00:00",
+  "last_attempt_at": "2026-12-18T01:50:31+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/data-analysis",
   "description": "Learn how to explore datasets, generate insights, create visualizations, and turn findings into actionable decisions with ChatGPT.",
@@ -24,31 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "245299a4b870c2d46add2fcc5576e7394f9dc5875708578d68cfc41eed612af6",
-  "word_count": 1029,
+  "content_hash": "6ce3e476b2c3f69755e47319c8fb9524f331cb67a2b4891937248abb56b5289e",
+  "word_count": 994,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "you can quickly explore data, clean up tables, generate simple visualizations, and extract key takeaways in a format that’s easy to share"
+    "productivity": "Explore, analyze, and turn data into clear insights and actions in ChatGPT, Excel, or Google Sheets."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/data-analysis",
-  "last_checked_at": "2026-12-13T10:05:03+00:00",
+  "last_checked_at": "2026-12-18T01:50:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:29+00:00",
-  "content_updated_at": "2026-11-13T05:15:29+00:00",
+  "content_updated_at": "2026-12-18T01:50:37+00:00",
   "path": "articles/openai/2026/6628cd67b75bc6b70ebd",
-  "classification_input_hash": "58c4ea20c49c10d40751aafac68cba4d556903ff485c98acf7c6f83405351b2c",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "e65b85c6d87821031f238fb5704cb88b7dfdf5fb329889a4428d32e3ac666cbb"
 }

@@ -1,29 +1,30 @@
 ---
 article_id: 92d63a1380819ff6cd17
-source_content_hash: c2eafbbea1b03f5874f435b0c5b795bda84177a7c0a39a29866f4612151d4946
-source_summary_hash: 4b51485562ac01a7235b800c8c936bad799d6cdfaaeaee5be59b6f72741ff3b3
-generated_at: '2026-11-13T10:56:36+00:00'
+source_content_hash: 900d298ff2cda6dfa26abde864d25b20e2db7ef4d9accf273b676da12a6fc0d6
+source_summary_hash: d6937aee9ed37e1f4edc3be68d827439dfaad5f4d2f1bbcc4a387e865ac8adac
+generated_at: '2026-12-18T01:59:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Most generative models have this basic setup, but differ in the details.
+source_anchor: four projects that share a common theme of enhancing or using generative
+  models
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:13+00:00'
-  input_hash: 99d03adc243336f993ce19d65d88f4ea71732b657294020af6a51e55286007f2
+  checked_at: '2026-12-18T02:00:43+00:00'
+  input_hash: cfd49f96e16044338a8948e2b31079da72ee73225ce62f4baf8aa8b97bd8b01e
 ---
 
 # Generative Models
 
-Using image generation as an example, the article explains how generative models learn data distributions and compares GANs, VAEs, and autoregressive models on image quality, training stability, and inference/sampling efficiency. It then covers stable GAN training and semi-supervised learning, improving variational inference with IAF, InfoGAN for interpretable representations, VIME's use of model uncertainty for exploration, and generative adversarial imitation learning from expert demonstrations, with outlooks toward applications like image processing.
+An introductory post on generative models, a branch of unsupervised learning where neural networks trained on large datasets of images, sentences, or sounds generate similar samples, with far fewer parameters than the data forcing networks to internalize its essence. It explains the principles and trade-offs of GANs (adversarial training of generator and discriminator), VAEs (maximizing a lower bound on log-likelihood), and autoregressive models like PixelRNN. The post also introduces five OpenAI projects of the time: Improving GANs (stabilized training, 128x128 ImageNet samples, 21.3% human error rate on CIFAR-10), Improving VAEs (inverse autoregressive flows for parallelizable, more flexible approximate posteriors), InfoGAN (unsupervised disentangled representations via mutual information maximization), VIME curiosity-driven exploration using Bayesian neural networks, and generative adversarial imitation learning (GAIL).
 
 ## Practical use
 
-Useful for building a conceptual framework for generative models and understanding links between representation learning, low-label learning, and reinforcement learning, guiding further reading choices.
+Useful as an introduction to the principles and trade-offs of GANs, VAEs, and PixelRNN, and to related applications such as semi-supervised GAN learning (99.14% accuracy on MNIST with only 10 labeled examples per class), unsupervised representation learning, and exploration in reinforcement learning.
 
 ## Evidence and limitations
 
-The performance comparisons reflect the state of research at the time, with different tasks and metrics across items; understanding the world and future applications are research aspirations, not verified general capabilities.
+The content reflects the state of research when the blog was published and does not represent current capabilities. The semi-supervised and imitation learning figures are paper-reported results on benchmark datasets, not validated in real production environments.
 
 [Source](https://openai.com/index/generative-models)

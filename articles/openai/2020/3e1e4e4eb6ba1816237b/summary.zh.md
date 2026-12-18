@@ -1,22 +1,28 @@
 ---
 article_id: 3e1e4e4eb6ba1816237b
-source_content_hash: 3fd0dd66c241ab6fad96ca0e2a8e0fb4b0da103f4df1fd098bee2563e937385a
-generated_at: '2026-11-13T08:35:03+00:00'
+source_content_hash: 942c69ab979ec2936017a8871dd613e98384a318f5ea30cb185f097eab027d4c
+generated_at: '2026-12-18T01:57:10+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d22ca92dcc104e
-source_anchor: Compared to 2012, it now takes 44 times less compute to train a neural
-  network
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 942c69ab979ec2936017
+source_anchor: the amount of compute needed to train a neural net to the same performance
+  on ImageNet
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:09+00:00'
+  source_content_hash: 942c69ab979ec2936017a8871dd613e98384a318f5ea30cb185f097eab027d4c
+  reading_scope: full_text
 ---
 
-# AI 与算法效率
+# AI 与效率：算法效率提升趋势分析
 
-文章以达到固定性能所需的训练计算量衡量算法效率，报告自 2012 年以来，在 ImageNet 上达到 AlexNet 水平的算力需求约每 16 个月减半，截至分析时降至原来的约 1/44。作者还列举翻译和游戏任务的效率进展，主张将算法改进与硬件进步共同纳入 AI 发展评估，并宣布当时开始公开追踪视觉和翻译任务的效率纪录。
+OpenAI 发布的分析显示，自2012年以来，在 ImageNet 分类上达到同等性能所需的训练算力每16个月下降一半；相比2012年，达到 AlexNet 水平所需算力减少44倍，同期 Moore 定律仅能带来11倍改进。分析主要基于开源复现实现，ResNet-50 水平上观测到17个月的倍减周期；在翻译、围棋和 Dota 2 等任务上，较短时间尺度内效率提升更快，如 Transformer 比 seq2seq 少用61倍算力达到 WMT'14 英法翻译同等性能。官方提出算法效率与硬件效率增益是相乘关系，并宣布开始公开追踪 ImageNet 和 WMT14 的效率 SOTA。
 
-**阅读价值：**为比较不同年代模型的计算成本提供固定性能口径，可用于设计效率基准及分析科研资源投入。
+**阅读价值：**可用于估算在高度投入的 AI 任务中算法进步相对硬件进步的贡献幅度，为训练成本预测、研究资源规划和 AI 政策中的算力测量讨论提供量化参考。
 
-**证据与限制：**数据仅覆盖少数任务和测量点，统计的是优化后最终训练运行的成本，未计入全部研发成本；作者明确不保证趋势能够跨任务推广或长期延续。
+**证据与限制：**原文指出数据点仅来自少数任务，趋势对其他 AI 任务的普适性不明；分析只关注优化模型的最终训练运行成本而非总开发成本，也未量化首次实现新能力所需的算法突破；文中明确不对趋势能否外推作猜测。相关预测属于官方估算与分析，非实验验证结果。
 
 [原文](https://openai.com/index/ai-and-efficiency)

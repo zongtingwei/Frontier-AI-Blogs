@@ -16,15 +16,21 @@ At a high level, OpenAI currently supports AI applications in two ways:
 
 The sections below summarize the most common OpenAI products and what they’re designed for.
 
+## ChatGPT
+
 ChatGPT is OpenAI’s main user-facing product—a conversational interface that helps people write, think, learn, and solve problems. It’s designed for general-purpose use and supports tasks like summarization, brainstorming, tutoring, planning, and more.
 
 There are also versions of ChatGPT designed for organizations and institutions, such as ChatGPT Enterprise or ChatGPT Business, which offer enhanced administrative controls, privacy features, collaboration, and deployment support.
 
 Learn more about [ChatGPT(opens in a new window)](https://chatgpt.com/).
 
+## Codex
+
 Codex is OpenAI’s product for AI-assisted software development. It is optimized for understanding code, writing code, refactoring, debugging, and helping users navigate programming tasks—often through an IDE- or workflow-style interface rather than a general chat experience.
 
 Learn more about [Codex(opens in a new window)](https://chatgpt.com/codex/).
+
+## OpenAI API (Developer Platform)
 
 The OpenAI API provides programmable access to OpenAI models. Developers can build applications that generate text or images, analyze content, write or interpret code, reason through problems, and interact with tools. The API is how OpenAI supports custom AI applications at scale—from internal automation to consumer products.
 

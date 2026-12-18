@@ -4,14 +4,14 @@
 
 Published: 2019-09-17
 
-This post describes OpenAI's hide-and-seek research, where hiders and seekers trained via multi-agent self-play receive only team-based rewards with no explicit incentive to use objects, yet six strategies and counter-strategies emerge sequentially, including tool use with boxes and ramps. Training reused infrastructure from OpenAI Five and Dactyl, with entity-centric attention representations, self-play, and Proximal Policy Optimization; large batch sizes were critical to progression. The post reports that 8k and 16k batch sizes failed to reach stage 4 (ramp defense) within a given number of episodes while 32k and above did, and that larger batches mainly shortened wall-clock convergence time with little effect on sample efficiency.
+OpenAI trained two competing teams of agents in a simulated hide-and-seek environment: the blue team hides from the red team's line of sight, and the red team pursues. Using only team win/loss rewards (+1 if all hiders are hidden, otherwise -1), with no direct incentive for tool use, training produced six progressively escalating strategies and counterstrategies, such as building shelters. Training used self-play with Proximal Policy Optimization, entity-centric attention representations, and the training infrastructure from OpenAI Five and Dactyl.
 
 ## Practical use
 
-Useful for understanding how multi-agent competition can spontaneously produce tool use via autocurriculum; the comparison with count-based intrinsic motivation, and the discussion of multi-agent evaluation metric limitations and the transfer task suite, are valuable for designing unsupervised skill learning and multi-agent environment evaluations.
+Useful for understanding how multi-agent competition spontaneously generates curriculum-like complex behavior, and for a qualitative comparison with count-based intrinsic motivation exploration methods. The blog also released a set of domain-specific transfer evaluation tasks that can serve as a reference for measuring multi-agent learning progress.
 
 ## Evidence and limitations
 
-Results come from OpenAI's simulated physics environment at the time and are a research report; transfer tests showed hiding skills were hard to generalize to other tasks with few samples, and the post itself acknowledges limited transfer. Conclusions are the authors' views and do not imply the method applies directly to real-world scenarios.
+Results come from a specific simulated environment and large-scale training; the blog notes that large-batch training was key to reaching later strategy phases. Transfer test gains were limited, skill representations were entangled and hard to fine-tune with few samples, and the authors consider the evaluation method's signal still needing validation in more complex environments.
 
 [Source](https://openai.com/index/emergent-tool-use)

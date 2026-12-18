@@ -1,17 +1,17 @@
-# Competitive Self-Play
+# Competitive Self-Play: Simulated Robots Emerge Movement Skills
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2017.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2017-10-11
 
-The article describes agents learning complex soccer-like movements in a simulated 3D robot competition through self-play, with each agent trained independently using PPO. Rewards are phased from auxiliary tasks like standing and moving to match outcomes. Emergent behaviors include diving, dodging, feinting, and ball kicking and trapping, and a sumo policy kept its balance when transferred to unseen wind disturbances. To reduce overfitting to a single opponent, training used a diverse opponent pool combining parallel policies and historical policies.
+The blog describes training multiple 3D robots in the MuJoCo simulation environment on adversarial games like sumo, chase, and soccer. Each agent is trained independently with Proximal Policy Optimization, and the reward is annealed from a dense auxiliary reward down to zero, scoring only by win/loss. Agents thereby emerge skills such as tackling, ducking, faking, kicking, catching, and diving without hand-designed environments; the blog also reported transfer learning (standing under unseen wind disturbances) and a method against overfitting: having agents play against ensembles of parallel-trained opponents plus earlier policies.
 
 ## Practical use
 
-Its approach—using competition to generate training difficulty, gradually removing auxiliary rewards, and mixing in historical opponents—can inform the design of multi-agent skill learning experiments.
+Shows how self-play with simple objectives and competitive pressure can yield complex behaviors, and demonstrates the practical use of diverse opponent ensembles to reduce overfitting to specific opponents. The blog open-sourced the MuJoCo environments and trained policies for reproducing the experiments.
 
 ## Evidence and limitations
 
-The evidence comes mainly from specific simulated competitions and a single transfer example. Emergence of complex behaviors does not imply general physical competence, and generalization to arbitrary new opponents is not guaranteed.
+Results are from simulated MuJoCo environments and simple adversarial tasks—an experimental report of the time, with no real robots or clinical validation. The complexity of agent behavior remains constrained by the task setup.
 
 [Source](https://openai.com/index/competitive-self-play)

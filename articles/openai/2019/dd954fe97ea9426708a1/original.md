@@ -10,13 +10,17 @@ We’ve fine-tuned the 774M parameter GPT‑2 language model using human feedbac
 
 We believe language is a key ingredient in making reinforcement learning practical and safe for real-world tasks. [Previous](https://openai.com/index/learning-from-human-preferences/) [work(opens in a new window)](https://arxiv.org/abs/1811.06521) on learning models of human preferences has focused on simple simulated environments (Atari games or robotics tasks) which do not capture the complexity of language. Language is also a necessary ingredient for algorithms such as [amplification](https://openai.com/index/learning-complex-goals-with-iterated-amplification/) and [debate](https://openai.com/index/debate/), which target the reasoning behind preferences.
 
-This work applies human preference learning to several natural language tasks: continuing text with positive sentiment or physically descriptive language using the [BookCorpus(opens in a new window)](https://github.com/soskek/bookcorpus), and summarizing content from the [TL;DR(opens in a new window)](https://www.aclweb.org/anthology/W17-4508) and [CNN/Daily Mail(opens in a new window)](https://github.com/abisee/cnn-dailymail) datasets. Each of these tasks can be viewed as a text completion problem: starting with some text *X*, we ask what text *Y* should follow.
+This work applies human preference learning to several natural language tasks: continuing text with positive sentiment or physically descriptive language using the [BookCorpus(opens in a new window)](https://github.com/soskek/bookcorpus), and summarizing content from the [TL;DR(opens in a new window)](https://www.aclweb.org/anthology/W17-4508) and [CNN/Daily Mail(opens in a new window)](https://github.com/abisee/cnn-dailymail) datasets. Each of these tasks can be viewed as a text completion problem: starting with some text *X*, we ask what text *Y* should follow.[A](https://openai.com#citation-bottom-A)
 
 We start with a pretrained language model ([the 774M parameter version of GPT‑2](https://openai.com/index/gpt-2-6-month-follow-up/)) and fine-tune the model by asking [human labelers(opens in a new window)](https://scale.ai/) which of four samples is best. Fine-tuning for the stylistic continuation tasks is sample efficient: 5,000 human samples suffice for strong performance according to humans. For summarization, models trained with 60,000 comparisons learn to copy whole sentences from the input while skipping irrelevant preamble; this copying is an easy way to ensure accurate summaries, but may exploit the fact that labelers rely on simple heuristics.
 
-For the stylistic continuation tasks, samples comparing the raw 774M GPT‑2 model and our fine-tuned versions are shown below.
+## Stylistic text continuation
+
+For the stylistic continuation tasks, samples comparing the raw 774M GPT‑2 model and our fine-tuned versions are shown below.[B](https://openai.com#citation-bottom-B)
 
 According to the same human labelers used to train them, our fine-tuned models are preferred to the base GPT‑2 model (zero-shot) 88% and 86% of the time for sentiment and descriptiveness, respectively.
+
+## Summarization
 
 We also applied human fine-tuning to two summarization tasks: summarization of articles from the CNN/Daily Mail dataset, and summarization of Reddit snippets from the TL;DR dataset.
 
@@ -55,6 +59,10 @@ There are at least two ways of interpreting these results. The first is that cop
 
 However, this does not fully explain the results of human evaluation: both our model and a simple lead-3 baseline which copies the first three sentences are strongly preferred by the labelers to the human reference summaries in both datasets. The authors do not agree: we find the reference summaries are accurate and better capture the overall message. This reveals a mismatch between the notion of quality we wanted our model to learn, and what the humans labelers actually evaluated. Labelers want to work as quickly as possible, and they can work very quickly by following the heuristic of “if the summary copies, then select it.”
 
+## Challenges and lessons learned
+
+### Online data collection is hard
+
 Online data collection was necessary to achieve the best results on summarization, but led to multiple difficulties:
 
 1. **Software complexity**. Interleaving data gathering, reward model training, and RL fine-tuning led to a far more complex system than if each component was separate.
@@ -63,9 +71,15 @@ Online data collection was necessary to achieve the best results on summarizatio
 
 We believe the right middle ground between offline and online data collection is *batched* data collection: we would alternate between collecting large batches of data (with higher latency) and training on collected data. The cost of human data means that volume will always be low, so it is easy to retrain from scratch (or rather, from the GPT‑2 starting point) each time.
 
+### Ambiguous tasks make labeling hard
+
 A single human may have a clear notion of whether a given sample is separately accurate, grammatical, nonredundant, or hits the key points, but comparing two summaries often requires subjective weighing of different kinds of deficiencies. When possible, it seems better to design less ambiguous labeling tasks that get at the same information. For example, rather than asking a person to compare summaries, we could ask for a verbal description of the problems with a summary, or a suggested correction. Even if two people disagree on the most important problem, they may agree that the other picked *some* problem, and more agreement eases data quality control and the overall experimental process.
 
+### Bugs can optimize for bad behavior
+
 One of our code refactors introduced a bug which flipped the sign of the reward. Flipping the reward would usually produce incoherent text, but the same bug also flipped the sign of the KL penalty. The result was a model which optimized for negative sentiment while preserving natural language. Since our instructions told humans to give very low ratings to continuations with sexually explicit text, the model quickly learned to output only content of this form. This bug was remarkable since the result was not gibberish but maximally bad output. The authors were asleep during the training process, so the problem was noticed only once training had finished. A mechanism such as Toyota’s [Andon cord(opens in a new window)](<https://en.wikipedia.org/wiki/Andon_(manufacturing)>) could have prevented this, by allowing any labeler to stop a problematic training process.
+
+## Looking forward
 
 We’ve demonstrated reward learning from human preferences on two kinds of natural language tasks, stylistic continuation and summarization. Our results are mixed: for continuation we achieve good results with very few samples, but our summarization models are only “smart copiers”: they copy from the input text but skip over irrelevant preamble. The advantage of smart copying is truthfulness: the zero-shot and supervised models produce natural, plausible-looking summaries that are often lies. We believe the limiting factor in our experiments is data quality exacerbated by the online data collection setting, and plan to use batched data collection in the future.
 

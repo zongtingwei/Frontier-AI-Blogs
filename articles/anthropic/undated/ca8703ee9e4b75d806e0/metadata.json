@@ -1,0 +1,43 @@
+{
+  "id": "ca8703ee9e4b75d806e0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/customers/t-mobile",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "title": "How T-Mobile engineers use Claude to work across the systems behind every tap",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/t-mobile",
+  "description": "See how T-Mobile engineers work with Claude across thousands of connected systems to trace what breaks in minutes and ship new features twice as fast.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "442bee9ed8ee3473846b5dfcb21738d1f2d75a43af5692b05edbf4ad81830754",
+  "word_count": 1419,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/t-mobile",
+  "last_checked_at": "2026-12-18T01:49:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Triage agents built on Claude review system logs and diagnostic information, trace the issue through T-Mobile's systems and code to its root cause, and open a merge request with a proposed fix"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:33+00:00",
+  "content_updated_at": "2026-12-18T01:49:33+00:00",
+  "path": "articles/anthropic/undated/ca8703ee9e4b75d806e0",
+  "classification_input_hash": "ce25f5dc8bdb9262e26dc62614d77e4c87c352300b21cd877f12955e27675aa4"
+}

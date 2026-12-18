@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:23.917Z",
+  "sitemap_lastmod": "2026-12-17T21:38:48.845Z",
   "title": "Safety and alignment in an era of long-horizon models",
   "published_at": "2026-07-20",
-  "last_attempt_at": "2026-12-17T03:23:07+00:00",
+  "last_attempt_at": "2026-12-18T01:50:23+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-alignment-long-horizon-models",
@@ -30,7 +30,7 @@
   ],
   "language": "en-US",
   "content_hash": "8b9162816cdb9bb6e3838ff45250cceea5fd5b2473e42c6c0d06b9950758c552",
-  "word_count": 1709,
+  "word_count": 1594,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/safety-alignment-long-horizon-models",
-  "last_checked_at": "2026-12-17T03:23:08+00:00",
+  "last_checked_at": "2026-12-18T01:50:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

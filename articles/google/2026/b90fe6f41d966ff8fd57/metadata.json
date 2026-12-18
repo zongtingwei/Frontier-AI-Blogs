@@ -1,0 +1,47 @@
+{
+  "id": "b90fe6f41d966ff8fd57",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:48:39+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
+  "published_at": "2026-12-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8116501964857402160",
+  "aliases": [],
+  "feed_published_at": "2026-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-17",
+  "content_hash": "13c8a7474a32ebff2d70ec587eca3850115a6af680d68689d27b88bb8cdcb4a2",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+  "last_checked_at": "2026-12-18T01:49:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you are reviewing technical documentation, revising project specs, or managing AI-generated drafts on the go, you can now interact with Markdown files directly from your mobile device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:30+00:00",
+  "content_updated_at": "2026-12-18T01:49:30+00:00",
+  "path": "articles/google/2026/b90fe6f41d966ff8fd57",
+  "classification_input_hash": "a68142316ff84832569bcc909cedd27f1796034ab97103374ada8ca807d98505"
+}

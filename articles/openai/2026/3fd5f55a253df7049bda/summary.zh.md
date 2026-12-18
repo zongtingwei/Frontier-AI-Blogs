@@ -1,22 +1,27 @@
 ---
 article_id: 3fd5f55a253df7049bda
-source_content_hash: 006659aad589188cdf6af69e2a29057b890dd3bd6b301b98b4649477887a6b58
-generated_at: '2026-11-13T07:01:54+00:00'
+source_content_hash: 89beaf80baf6d43f00862ab0adc1bc91a5ebd84cfb238aaaab949e03036c3895
+generated_at: '2026-12-18T01:56:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b99b6095cb1a4f
-source_anchor: A simple pattern that works well is to intentionally separate idea
-  generation from evaluation.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 89beaf80baf6d43f0086
+source_anchor: Start wide, add structure, then narrow into a direction you can execute
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:59+00:00'
+  source_content_hash: 89beaf80baf6d43f00862ab0adc1bc91a5ebd84cfb238aaaab949e03036c3895
+  reading_scope: full_text
 ---
 
-# 用 ChatGPT 开展头脑风暴
+# 用 ChatGPT 头脑风暴：从发散到可执行计划的方法
 
-文章介绍如何把 ChatGPT 当作结构化思考伙伴：先明确待决策问题，提供受众、时间、资源和成功标准，再扩展备选方案、归纳主题并检验假设与取舍。推荐将创意生成与评价分开，先发散、后比较，选定方向后再形成包含里程碑、负责人和时间安排的执行草案，并通过评分、友善批评和不同展示形式持续改进。
+博客介绍用 ChatGPT 作为结构化思考伙伴，通过三步流程把模糊想法变成可执行计划：先明确要做的决策，再提供受众、时间、团队规模等约束条件，最后按“先发散、后收敛”的模式生成选项、归类比较并产出含里程碑与责任人的执行草案。文中还给出要求解释推荐理由、强制取舍、按影响/成本/信心打分、更换呈现格式等具体提示技巧和示例提示表。
 
-**阅读价值：**适合将营销构思、流程改进或团队活动策划转化为可比较的选项与可执行的初步计划。
+**阅读价值：**可直接套用其三步流程和示例提示，用于团队规划、产品发布主题、内部流程改进等场景的头脑风暴，快速获得分组后的选项和执行计划草案。
 
-**证据与限制：**这是工作方法指南，没有提供效率提升的量化验证；输出仍需结合实际条件检查，不能替代使用者的专业判断。
+**证据与限制：**这是 OpenAI Academy 的介绍页，方法基于官方使用建议，无量化评测数据；博客明确说明 ChatGPT 不能替代用户的背景、专业判断，输出应作为草稿并自行核实后再执行。
 
 [原文](https://openai.com/academy/brainstorming)

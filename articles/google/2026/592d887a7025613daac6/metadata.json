@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-17T03:21:34+00:00",
+  "last_attempt_at": "2026-12-18T01:49:40+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
   "description": null,
@@ -24,12 +24,12 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-12-16",
-  "content_hash": "7e0c0b5f7176545ca2b6083da8b9edf70ad6b05030ea2ae387a69cafadc0d245",
-  "word_count": 840,
+  "content_hash": "471bdbb3dea724e2fdd22fa1a15210fdda6deb6e46853cd7847079342a20e6b3",
+  "word_count": 739,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
-  "last_checked_at": "2026-12-17T03:21:34+00:00",
+  "last_checked_at": "2026-12-18T01:49:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,11 +37,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "teams can turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills"
+    "productivity": "like drafting replies, scheduling meetings, and organizing files"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
-  "content_updated_at": "2026-12-17T03:21:34+00:00",
+  "content_updated_at": "2026-12-18T01:49:40+00:00",
   "path": "articles/google/2026/592d887a7025613daac6",
-  "classification_input_hash": "4e1b362ef46418b8d8f9fbaf65214cf1411823dd111254b99af9be2e47563f8c"
+  "classification_input_hash": "85960153e8146bba320e54b466b20c608653c187588052beeb1bd4137180bf0d"
 }

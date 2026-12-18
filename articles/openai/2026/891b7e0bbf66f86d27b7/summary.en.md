@@ -1,30 +1,30 @@
 ---
 article_id: 891b7e0bbf66f86d27b7
-source_content_hash: 588a57e05f2c054b58ad32b46afe66171c6bb8d18abb7e9cfad5da342289dda2
-source_summary_hash: 4a1403f7606c300de9350ef51254cbb45082a86640cdad6c4bd2ef3d636a413a
-generated_at: '2026-11-13T10:42:43+00:00'
+source_content_hash: 42e091319a3432df6d47f5c17eb28ccccf0489b63410036d21330f7fc8049fad
+source_summary_hash: 325728cc250ac3dc7a7eaba3626e28a128537b7b21161f2dfe8600c3a586275c
+generated_at: '2026-12-18T01:58:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: developers define a question and its allowed answers, then provide
-  context as text, images, or native JSON.
+source_anchor: helping applications and agents make near real-time decisions from
+  text, images, and structured inputs up to 10x faster
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 11ea2996c05f0b6df3c070d270e837ae350f3d03ea615257efb348e101f1d709
+  checked_at: '2026-12-18T02:00:35+00:00'
+  input_hash: 5aa74c81782b5ee871d046622e60f64376e2a6a918dc2760c1fffe9b243074d6
 ---
 
 # Build more responsive apps with the Decisions API
 
-The article introduces the Decisions API, based on GPT-6 Luna and generally available at the time, aimed at tasks with clearly bounded answer sets such as classification, routing, and next-step actions; it accepts text, images, and native JSON and returns probabilities, options, or scores. The company reports speed up to 10 times higher than calling the same model through the Responses API, and adds GPT-Live native integration, prompt caching, US and EU regional inference, and up to 400 questions per call to support fast judgments in real-time conversations.
+OpenAI announced the Decisions API, built on GPT-6 Luna via the Responses API, delivering up to 10x faster near-real-time decision speeds than GPT-6 Luna for bounded-answer tasks like classification, routing, and next-action judgment. Developers define questions and allowed answers and supply text, image, or native JSON context; the API returns three answer types: predicate (a 0-to-1 probability), choice (predefined options with probabilities and confidence), and score (weighted average by scoring tiers). New additions over the beta include native GPT-Live integration, cached-input pricing, US and EU inference residency, up to 400 questions per request (double the previous cap), and expanded availability across several Asian regions. Pricing is $0.10 per million input tokens ($0.01 per million cached input tokens), billed only on input tokens with no output token charges.
 
 ## Practical use
 
-Useful for identifying high-frequency, limited-answer decision points in an application and designing classification labels, judgment criteria, or scoring rules for them, then validating performance against real business samples.
+Helps developers build low-latency, low-cost real-time decision features such as transaction categorization, customer support agent routing and escalation, and expression or clarification decisions in GPT-Live voice sessions. The post provides guidance on choosing among predicate/choice/score, a Decisions Playground entry point, developer docs, and pricing to estimate costs directly.
 
 ## Evidence and limitations
 
-The 10x speed figure is a company-reported maximum, and the article does not provide full test conditions or an accuracy comparison; pricing, regional support, and availability reflect information at the time of writing.
+The 10x speedup is OpenAI self-reported, measured against GPT-6 Luna via the Responses API. Pricing and regional availability (US, EU, parts of Asia) follow the official pricing guide at publication time; the GPT-Live demo was time-limited, and specific rates and caching details should be confirmed in the developer documentation.
 
 [Source](https://openai.com/index/decisions-api)

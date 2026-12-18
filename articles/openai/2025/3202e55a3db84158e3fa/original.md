@@ -30,11 +30,15 @@ Today, more than 70% of users log in weekly, with a disagree rate of fewer than 
 
 “We moved quickly because we already knew the problem and how to solve it. OpenAI gave us the model quality we needed to make that expertise scalable.”
 
+## Leveraging domain expertise to build the solution no one else can
+
 Blue J’s tax research solution is built using a Retrieval-Augmented Generation (RAG) system, combining GPT‑4.1 with a proprietary library of millions of curated documents, including authoritative primary sources and expert commentary from sources like Tax Notes.
 
 When a user asks a tax question like, “What is the SALT torpedo created by OBBBA and how can it be mitigated?” Blue J instantly retrieves the source material and GPT‑4.1 synthesizes it into a clear, fully-cited answer that feels more like guidance from a trusted colleague than a model output. It’s a system that only a team fluent in both tax and technology could build.
 
 “We’ve tested a lot of models, and GPT‑4.1 is the one that consistently does what we need,” says Janssen. “It follows instructions, respects the context, and handles edge cases better than anything else we’ve seen.”
+
+## Scale trust through user feedback
 
 In tax, even small mistakes can trigger audits, delay filings, or cost clients real money. Blue J’s team knew from experience that even rare edge cases could erode trust if not caught and fixed quickly. So from day one, they designed the product to capture feedback and improve at scale, guided by the expertise of their tax research team.
 
@@ -48,9 +52,13 @@ The iterative product development also helps Blue J stay ahead of change. When a
 
 In a field where rules shift and precision is everything, this closed-loop system is what keeps Blue J fast, trusted, and ahead of the market.
 
+## Design evaluations that raise the bar, not just test it
+
 Model quality is not just a feature, it’s a gating function. Blue J evaluates every new model release using a benchmark suite of over 350 prompts across U.S., Canadian, and U.K. tax law. Each model is tested for instruction adherence, source alignment, and answer clarity, ensuring improvements to prompts or retrieval logic are reinforced by predictable, real-world behavior.
 
 “Despite testing them all, we’ve never shipped a non-OpenAI model,” says Janssen. “OpenAI models have consistently outperformed against our internal benchmarks, especially when it comes to instruction-following and delivering answers that meet our bar for real-world use.”
+
+## Leverage your domain expertise as your advantage
 
 Customers rely on Blue J as their default tax research tool year-round, not just during tax season. More than 70% of users log in weekly, saving 2.7 hours per user per week on research and client communication – time they reinvest into higher-margin planning and advisory work.
 

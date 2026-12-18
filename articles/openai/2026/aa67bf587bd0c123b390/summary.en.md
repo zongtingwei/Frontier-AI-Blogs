@@ -1,30 +1,30 @@
 ---
 article_id: aa67bf587bd0c123b390
-source_content_hash: 0104dd45f0dbd685492c68631ce0ae3ffeb7bc8447cef34a3e9adc40f459c8b3
-source_summary_hash: 74027ddac6cf688ebcf60e872fb7fe230d54807ae674e2c6f8de20483ba21b4a
-generated_at: '2026-11-13T10:55:48+00:00'
+source_content_hash: 9d20446f5003379b43fa36e05909d47d6728c5dbfbc511ea8844e82e700148b7
+source_summary_hash: 7a133ce95466bb67089a9b28ad22c29877fb463f002868a9b63adb7390dff4be
+generated_at: '2026-12-18T01:58:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Read the response, then refine it by asking follow-up questions or
-  adding more detail.
+source_anchor: A prompt is the question or instruction you type or share with ChatGPT
+  to start a conversation
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: 4cc43400209df25528ec57c73c049da2a8e2bc8ad3f8499a3e9dbc477f9de8dd
+  checked_at: '2026-12-18T02:00:51+00:00'
+  input_hash: bedae3f43205d302ba7348daddd13158d46fc70c21b66cbcacfe6f5321762118
 ---
 
-# Getting started with ChatGPT
+# Getting started with ChatGPT: first conversations, voice modes, and use cases
 
-The article explains starting a ChatGPT conversation with a prompt, then refining results through follow-up questions and added detail, and distinguishes Chat for quick exchanges from Work for larger, reviewable deliverables. Beginners are advised to start with everyday tasks like drafting, summarizing, and organizing ideas, then use Projects, custom GPTs, or Skills for repeated multi-step work. It also covers the difference between voice mode and dictation, and notes that at the time voice chat audio and video clips were retained with chat history.
+This page explains ChatGPT basics: Chat suits quick Q&A, rewriting, or short drafts, while Work suits larger tasks requiring clear, reviewable outputs. A conversation starts with a prompt—text, image, or audio file—and the page provides a copyable example prompt. It suggests starting from existing text-based work (drafting, brainstorming, summarizing long documents), then using Projects, custom GPTs, or Skills to turn repetitive tasks into reusable workflows; for voice, Voice Mode enables two-way conversation and Dictation converts speech to text.
 
 ## Practical use
 
-Helps beginners pick easy tasks to try, understand how to iterate on prompts, and decide when to organize materials, set fixed instructions, or build more structured workflows.
+Helps ChatGPT beginners make their first conversation, choose suitable prompts, and identify use cases along a path from simple chat tasks to structured workflows; also clarifies the difference between Voice Mode and Dictation.
 
 ## Evidence and limitations
 
-The content is a product onboarding guide as of its writing, with no quantitative verification of output accuracy or time savings; feature names, entry points, and data retention details should be understood in their historical state as described.
+It is an official getting-started guide, i.e., product documentation rather than an independent review; example prompts and use-case advice are general guidance whose effectiveness varies by task. Voice chat audio and video clips are saved in chat history along with transcripts, retained for the same duration as chat records; the linked courses (e.g., AI Foundations) are not detailed on this page.
 
 [Source](https://openai.com/academy/getting-started)

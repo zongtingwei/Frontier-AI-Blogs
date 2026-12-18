@@ -1,22 +1,27 @@
 ---
 article_id: 6a5bc125dd8f73f3b3f2
-source_content_hash: bc1717ccb9a0872b79fb57eab5f255b072e9e6e821eeb220b74b66f1077d32de
-generated_at: '2026-11-13T06:51:05+00:00'
+source_content_hash: efbc4e8c106ba6a33a4b8be437fdaeffec32ccfa6c8d421c199b8ef8268f3907
+generated_at: '2026-12-18T01:56:47+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4fd75cadc36283
-source_anchor: The primary focus of the Fund will be supporting the development of
-  new model evaluations
+method: api_reading
+generator: glm-5.3-flash
+batch_id: efbc4e8c106ba6a33a4b
+source_anchor: Together this amounts to over $10 million in initial funding
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:47+00:00'
+  source_content_hash: efbc4e8c106ba6a33a4b8be437fdaeffec32ccfa6c8d421c199b8ef8268f3907
+  reading_scope: full_text
 ---
 
-# 前沿模型论坛进展：负责人任命与 AI 安全基金
+# Frontier Model Forum 动态：任命首任执行总监并设立逾千万美元 AI 安全基金
 
-文章联合宣布 Chris Meserole 出任 Frontier Model Forum 首任执行主任，并由成员公司及慈善伙伴承诺超过一千万美元，设立支持独立研究者的 AI 安全基金。基金重点面向前沿模型评估和红队测试方法，计划由 Meridian Institute 管理。论坛还发布红队术语与案例工作组更新，并介绍正在制定的漏洞及危险能力信息负责任披露流程。
+OpenAI、Anthropic、Google 和 Microsoft 联合宣布 Chris Meserole 出任 Frontier Model Forum 首任执行总监，他此前在布鲁金斯学会负责 AI 与新兴技术倡议。论坛成员与慈善伙伴共同承诺逾1000万美元设立 AI Safety Fund，资助学术机构、研究机构和初创公司的独立研究者开发模型评估与红队测试技术。论坛还发布了首个技术工作组更新，给出 AI 红队测试的通用定义及案例研究，并计划建立漏洞负责任披露流程。
 
-**阅读价值：**可用于了解当时产业联合安全治理的组织安排、研究资助重点，以及红队测试和跨实验室披露机制的建设方向。
+**阅读价值：**了解前沿 AI 行业组织的治理结构、安全研究资助渠道及红队测试的行业标准定义；独立研究者可关注该基金的提案征集，Meridian Institute 将负责基金管理。
 
-**证据与限制：**资金属于初始承诺，征集与拨款在文中尚待开展；公告未提供受资助项目成果，也未证明这些机制已降低模型风险。
+**证据与限制：**内容为四家公司联合的官方公告，属行业自我承诺；逾千万美元为初始资金，提案征集和资助在当时尚未落地，实际效果取决于后续执行。
 
 [原文](https://openai.com/index/frontier-model-forum-updates)

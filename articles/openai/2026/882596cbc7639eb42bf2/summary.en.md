@@ -1,30 +1,29 @@
 ---
 article_id: 882596cbc7639eb42bf2
-source_content_hash: dcce81b8953c4d816354f9fc5c39b4c1fd82cb27b82a04796e9d1920b3d1edb8
-source_summary_hash: 0d7b2865a5a565fbf93133702eaffc2ec5fa6d766d7eae1bcfeaa45719f8ef4d
-generated_at: '2026-11-13T10:45:34+00:00'
+source_content_hash: 2a02f56ac4b41cb806c23138c7cb24ad933b1a48b25ee10743935d7ff3d08a10
+source_summary_hash: e908927f031ab4b795449df923e94863ddce8eec4bff469153ebf82ff57ea5cd
+generated_at: '2026-12-18T01:58:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In early measurement, the application reduced review from approximately
-  30 minutes to under 4 minutes.
+source_anchor: cutting trade validation from 30 minutes to under 4
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: e18d5141b6552a27078399561000db57760117dfe234647265cbc5e5d7f1555f
+  checked_at: '2026-12-18T02:00:24+00:00'
+  input_hash: 21db6295df74879ef810eced6d475f8d44df075a09c11793a9936e64a98aa609
 ---
 
-# Chatham scales its capital markets expertise with OpenAI
+# Chatham Financial scales its capital markets expertise with OpenAI
 
-Chatham Financial uses Codex as a development tool and GPT-5.6 to power employee applications and its capital markets platform Onyx, combining process restructuring with evidence traceability and human judgment. Its trade verification application aggregates trade rationales, compares key terms, and flags discrepancies; the company's early measurement said review time dropped from about 30 minutes to under 4 minutes, still being compared against senior reviewers' results. Other applications cover pricing materials, market analysis, and legal document search, with professionals reviewing and deciding what to deliver.
+Chatham Financial uses Codex to build internal and customer tools, with GPT-5.6 powering AI features. Its Process Zero service reworked trade validation: automated gathering of trade evidence, comparison of key terms, and flagging of discrepancies, with early measurements showing review time cut from about 30 minutes to under 4 minutes. The company also lets staff build apps via its internal platform Chatham Vibes, and uses Codex across the full development cycle of its next-generation platform Chatham Onyx (including ChatFIN).
 
 ## Practical use
 
-A process-design reference for finance teams spanning input evidence, structured comparison, and discrepancy review, and an example of connecting employee-built apps with formal product development.
+Shows concretely how a financial firm applies AI to process redesign: defining minimal inputs and human-judgment steps by outcome, building trade validation apps with Codex, and routing tasks among GPT-5.6 Sol/Terra, GPT-5.4, and GPT-4.1 by task complexity — a useful reference for governed enterprise AI workflows.
 
 ## Evidence and limitations
 
-Time savings come from the company's early measurements, without sample sizes or complete accuracy results; expanded trade coverage and further automation remain plans, and higher accuracy cannot be assumed as achieved.
+The trade validation timing figures are Chatham's own early, self-reported measurements; the company is still comparing app results against real trades and senior reviewers before expanding automation. As an official customer case study, the results are not third-party verified, and the expansion plans remain unrealized.
 
 [Source](https://openai.com/index/chatham-financial)

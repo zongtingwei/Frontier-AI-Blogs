@@ -4,14 +4,14 @@
 
 Published: 2022-02-02
 
-The article describes a neural theorem prover for Lean that uses language models to generate proof steps and adds newly discovered proofs to training data. Its 'statement curriculum learning' involves manually collecting problems of varying difficulty without attached proofs; after eight search-and-retrain rounds, OpenAI reports miniF2F performance improved from the previous best of 29.3% to 41.2%, plus solving some AMC12 and AIME problems and two problems adapted from IMO problems.
+This post describes OpenAI's neural theorem prover for Lean, which uses statement curriculum learning: manually collecting statements of varying difficulty (without requiring existing proofs), iteratively searching for new proofs and retraining the model over 8 iterations. The prover set a new miniF2F benchmark record of 41.2% (previous 29.3%) and closes some AMC12 and AIME problems plus 2 problems adapted from the IMO.
 
 ## Practical use
 
-Offers a methodological reference for automatic reasoning research combining formal-system verification, language-model search, and difficulty-stratified training data.
+Useful for understanding how language-model sampling policies handle the unbounded action space of formal mathematics and how auxiliary-statement curricula can substitute for self-play, with relevance to automated theorem proving and curriculum learning research.
 
 ## Evidence and limitations
 
-The results apply to formalized statements and specified benchmarks, not automatic understanding and solving of arbitrary natural-language competition problems; the authors state they only occasionally solve the hardest problems, far below the level of strong human competitors.
+Results are limited to miniF2F and some high-school competition problems; the post acknowledges a large gap to top students, with hard problems solved only occasionally rather than reliably. Findings reflect the time of reporting and do not necessarily represent current system capabilities.
 
 [Source](https://openai.com/index/formal-math)

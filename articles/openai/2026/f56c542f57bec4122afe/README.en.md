@@ -4,14 +4,14 @@
 
 Published: 2026-04-10
 
-The article explains how Skills turn repetitive tasks into reusable, shareable workflows, typically consisting of a name and description, SKILL.md instructions, and resources like templates. It distinguishes three use cases—multi-step processes, tool operations, and expression conventions—and recommends clearly defining inputs, outputs, boundaries, and final checks, breaking complex work into small composable skills. Usage methods covered at the time included generating and reviewing a draft before installing, automatic matching or explicit invocation, and sharing when workspace permissions allow.
+This post introduces ChatGPT's Skills feature, letting users define reusable workflows with a name, description, a SKILL.md instruction file, and resources like templates, examples, and tool access, so repeated tasks don't need re-explained steps and formats each time. Building a skill takes four steps: identify a repeatable task, prompt ChatGPT with 'Build me a skill...' to draft instructions, review and install it to the workspace, then use it via automatic triggering or @-mention. SKILL.md is an open Markdown standard that can be shared and versioned across tools; skills, GPTs, and projects respectively cover task workflows, goal-oriented customization, and team collaboration.
 
 ## Practical use
 
-Useful for consolidating frequently pasted prompts and templates into standard workflows, with cross-team examples to clarify a skill's inputs, steps, outputs, and quality checks.
+Readers can follow the four-step process to write skills for their own repetitive tasks, and the post's use-case table offers concrete examples for marketing, sales, finance, engineering, legal, and HR across reusable-process, tool-based, and standards-based skill types. The design advice is to break workflows into small composable skills rather than one large end-to-end skill.
 
 ## Evidence and limitations
 
-The article does not quantify improvements in consistency or accuracy from using skills; installation and sharing depend on workspace settings, and writing process documentation does not by itself verify execution correctness.
+The feature description reflects workspace settings as of the post's publication, and skill sharing and installation are controlled by the workspace owner. The departmental use cases are only suggested prompt examples whose results depend on user input and connected data sources; the post provides no measured outcomes.
 
 [Source](https://openai.com/academy/skills)

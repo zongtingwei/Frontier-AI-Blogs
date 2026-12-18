@@ -25,6 +25,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers: Free Frontier Model Access for Academia](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 
 </details>

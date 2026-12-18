@@ -1,0 +1,43 @@
+{
+  "id": "ac1855c3cea396860a1f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "title": "Claude Sheets is now generally available",
+  "published_at": "2026-12-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+  "description": "Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "23ef7f7c843cd265e5b575ce682bdc6a00df3540ac9ded2a91ca469bfc585f6b",
+  "word_count": 165,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+  "last_checked_at": "2026-12-18T01:49:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ask Claude for a tracker, budget, or model in any chat, and you get a spreadsheet with tabs and formulas"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:34+00:00",
+  "content_updated_at": "2026-12-18T01:49:34+00:00",
+  "path": "articles/anthropic/2026/ac1855c3cea396860a1f",
+  "classification_input_hash": "6ae2f75ef709dcbd088d8edb3b9f4489fb664cbe516c3c985f2947f6209a9fdf"
+}

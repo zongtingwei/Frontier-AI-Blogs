@@ -4,14 +4,14 @@
 
 Published: 2023-12-13
 
-The article announces a global partnership between OpenAI and Axel Springer under which ChatGPT will provide curated news summaries from outlets including POLITICO, BUSINESS INSIDER, BILD, and WELT, covering some paywalled content, with attribution and links to the original articles. The partnership also includes using the company's media content to advance model training and supporting Axel Springer's existing AI projects built on OpenAI technology. Both parties frame it as a way to improve news access and explore new revenue opportunities for journalism.
+Axel Springer and OpenAI announced a global partnership under which ChatGPT users get summaries of selected news content from Axel Springer brands including POLITICO, BUSINESS INSIDER, BILD, and WELT, including some paywalled content, with attribution and links to the original articles in answers. The two parties will also use Axel Springer's high-quality content to advance training of OpenAI's large language models and support Axel Springer's existing AI projects built on that technology.
 
 ## Practical use
 
-Provides the concrete structure of a publisher content partnership, useful for comparing how summary distribution, source attribution, training use, and media outlets' own AI applications relate.
+Shows an early deep partnership model between a publisher and an AI company: the scope of content licensing, how summaries are displayed, attribution and linking mechanisms, and thinking on revenue models for journalism.
 
 ## Evidence and limitations
 
-The announcement does not disclose financial terms, content coverage ratios, summary accuracy, or actual revenue effects; the stated user experience and commercial benefits are partnership goals.
+The blog covers the announcement as made at the time, without later implementation details or performance data; actual available content and features depend on the latest official information.
 
 [Source](https://openai.com/index/axel-springer-partnership)

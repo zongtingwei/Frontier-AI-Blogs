@@ -1,17 +1,17 @@
-# ChatGPT for marketing teams
+# A guide for marketing teams using ChatGPT: scenarios, features, and measuring impact
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-10
 
-The article describes how marketing teams can use ChatGPT across ideation, campaign briefs, multi-channel assets, launch, and retrospectives, covering copywriting, competitor and audience research, brainstorming, and marketing data analysis. It maps Projects, Skills, data analysis, and image generation to organizing materials, standardizing repetitive tasks, interpreting performance, and visual drafts, and recommends evaluating value through outcomes like campaign velocity, content delivery, and creative testing rather than counting logins or prompts.
+The blog explains how marketing teams can use ChatGPT across the campaign lifecycle: drafting landing pages, emails, and ad copy; competitive analysis and audience insights; brainstorming campaign concepts; and analyzing campaign data and A/B test results. It lists marketing uses of four features—Projects (organizing multi-step work), Skills (standardizing repetitive work), Data analysis (data insights), and Image generation (creating visual assets)—and recommends treating ChatGPT as a thinking partner, iterating in multiple directions, and having humans do final review.
 
 ## Practical use
 
-Can be used to map pilot scenarios for a marketing team and design adoption metrics around delivery cycles, rework, and testing capability.
+Marketing teams can map the four scenarios described (writing, deep research, brainstorming, data analysis) onto their workflows, and follow the guidance to measure value by outcomes such as campaign speed, content output, and number of tests rather than usage volume.
 
 ## Evidence and limitations
 
-Efficiency and quality gains are official general characterizations without samples, controls, or quantified results; marketing judgment, factual accuracy, and final approvals remain human responsibilities.
+This is OpenAI's own description of ChatGPT's marketing uses, with no specific data, case studies, or quantified results; claims like 'teams often see faster campaign cycles' are general statements, not verifiable statistics.
 
 [Source](https://openai.com/academy/marketing)

@@ -1,22 +1,27 @@
 ---
 article_id: 4aeb82da9975e2f5f564
-source_content_hash: ffb360632a440e4ff860f6404b99d4064ce47be5ef564f354a4050f1761d0d05
-generated_at: '2026-11-13T06:31:29+00:00'
+source_content_hash: d189308661337ff313a3f8a3a9da04cbe96f731e77394198a5e17cbd5a4451af
+generated_at: '2026-12-18T01:55:50+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4cd003dc1bcb2d
-source_anchor: The recording shows the application’s behavior, while the report documents
-  the scope of the testing.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d189308661337ff313a3
+source_anchor: test and prove that its work actually functions the way you expect
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:50+00:00'
+  source_content_hash: d189308661337ff313a3f8a3a9da04cbe96f731e77394198a5e17cbd5a4451af
+  reading_scope: full_text
 ---
 
-# Cognition 借助 GPT-6 Astra 帮助 Devin 测试自身工作
+# Cognition 用 GPT-6 Astra 帮助 Devin 测试自己的工作
 
-文章介绍 Cognition 将 GPT-6 Astra 应用于 Devin 及其 CLI、桌面产品，重点是让智能体测试软件并展示验证证据。示例中，Devin 测试 iPhone 游戏 Otter Run，返回模拟器运行录像，以及列明通过检查和未测范围的报告；另一流程根据客户的缺陷截图修复问题并返回结果截图。公司希望这些材料能减少工程师的人工审查负担。
+博客介绍 Cognition 将 GPT-6 Astra 应用于其产品线，包括核心云代理 Devin、CLI 和桌面产品，以提升 Devin 测试软件并证明其功能的能力。示例中 Devin 用 Astra 测试 iPhone 游戏 Otter Run，返回模拟器运行录像及标注已通过检查与未测试范围的报告；处理客户 bug 截图时，Devin 修复问题后返回一张展示结果的截图。
 
-**阅读价值：**为编码智能体的交付验收提供具体参考：将运行录像、检查结果和未测试范围一起交给审阅者。
+**阅读价值：**了解自主编程代理如何通过测试录像和测试范围报告为代码改动提供证据，可用于参考减少人工代码审查、加快客户 bug 反馈的工程实践。
 
-**证据与限制：**证据来自产品示例与企业陈述，未提供缺陷检出率、测试覆盖率或审查耗时的量化比较；减少人工审查和增加交付量仍是预期。
+**证据与限制：**内容为企业自述的应用场景与预期效果，减少人工审查属于其期望而非已验证的量化结果；测试能力仍存在未覆盖范围，报告会明确标注未测试区域。
 
 [原文](https://openai.com/index/cognition-devin-testing-with-astra)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:56:05.889Z",
+  "sitemap_lastmod": "2026-12-18T01:22:20.215Z",
   "title": "How Grupo Boticário uses AI to strengthen human connections",
   "published_at": "2026-10-16",
-  "last_attempt_at": "2026-12-09T00:45:46+00:00",
+  "last_attempt_at": "2026-12-18T01:50:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/grupo-boticario",
@@ -22,25 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4260831e5a5b8c0334aebe80234922ec826e5279a8a48cd1625b095fda09e297",
-  "word_count": 1493,
+  "content_hash": "9895e1bfa120c7d1664db379b75e2de55db6d2fc6417b24aacb8ec821ee8cb35",
+  "word_count": 1530,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "For reseller support, agents autonomously resolve day-to-day operational requests: sending catalogs, answering questions about payment slips"
+    "llm": "OpenAI provides the technology in the group’s proprietary agent orchestration platform, which combines foundation models with business rules to democratize the creation of agents",
+    "productivity": "agents autonomously resolve day-to-day operational requests: sending catalogs, answering questions about payment slips, handling app questions"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grupo-boticario",
-  "last_checked_at": "2026-12-09T00:45:51+00:00",
+  "last_checked_at": "2026-12-18T01:50:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:12+00:00",
-  "content_updated_at": "2026-11-13T05:09:12+00:00",
+  "content_updated_at": "2026-12-18T01:50:16+00:00",
   "path": "articles/openai/2026/86dbfdb5b436c283839e",
   "feed_published_at": "2026-10-16",
-  "classification_input_hash": "3781988ff8e3db7537b09d58f67efa969ec2e5f0920798040e77782c53ec8b54",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +51,6 @@
   ],
   "page_published_at": "2026-10-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0658825b3dd90c6a63f1a95015e7ba9fd4a1be46f1607a5ad38a7759e6d4ad7f"
 }

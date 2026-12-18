@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:31.130Z",
+  "sitemap_lastmod": "2026-12-17T22:52:29.894Z",
   "title": "Hebbia sees improvements in financial research with GPT‑6 Astra",
   "published_at": "2026-11-20",
   "aliases": [],
   "feed_published_at": "2026-11-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-09T00:45:08+00:00",
+  "last_attempt_at": "2026-12-18T01:49:56+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/hebbia",
   "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-20",
-  "content_hash": "9d847359d05ab64a3331c10274618b9a4469e920bbcc2dc5c5538e0a209e3f39",
-  "word_count": 990,
+  "content_hash": "dff49d58f9994a9af59de6ab979d42f712c93ffbaa07c08a5c06bf1135235d61",
+  "word_count": 944,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/hebbia",
-  "last_checked_at": "2026-12-09T00:45:13+00:00",
+  "last_checked_at": "2026-12-18T01:50:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,12 +45,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Hebbia tested a prerelease build in August-September 2026, using the same financial research cases and grading criteria for each model.",
-    "productivity": "Hebbia’s Matrix helps bring that research together, linking answers to the documents behind them."
+    "llm": "It scored 13.6 percentage points above the best alternative tested on citing the required types of sources, while 99.5% of the excerpts it cited were relevant to the question.",
+    "productivity": "finding the sources a question requires and building a presentation that follows the banker’s brief"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
-  "content_updated_at": "2026-11-21T03:14:15+00:00",
+  "content_updated_at": "2026-12-18T01:50:01+00:00",
   "path": "articles/openai/2026/8145fefb47ff1ca9fa55",
-  "classification_input_hash": "247647ca53f0b89ecd0e5d1c1609d35044ff5709802706ed404b1402341514da"
+  "classification_input_hash": "8e56ea95052636a1c0c32a26ba546422f10de23dd0f6f1d10d7b55fb277f37c4"
 }

@@ -1,17 +1,17 @@
-# Generalizing from simulation
+# Generalizing from Simulation
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2017.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2017-10-19
 
-The article describes deploying robot controllers trained entirely in simulation onto physical robots, which use closed-loop feedback to handle environmental variation in simple tasks. Domain randomization covers 95 dynamics properties such as mass, friction, latency, and noise, combined with an LSTM for puck pushing; another approach combines HER, visual domain randomization, and asymmetric actor-critic for image-based control. OpenAI also reported that domain randomization makes training roughly three times slower, and image-based training roughly five to ten times slower than state-based input.
+OpenAI describes two techniques for training robots entirely in simulation and deploying them on real hardware. Dynamics randomization varies 95 environment properties during training (link masses, friction, action delays, observation noise), enabling an LSTM policy to push a puck and adapt to unknown real-world dynamics, while a feedforward network failed on this task. A separate end-to-end RL system maps vision directly to actions, using the HER algorithm to learn from binary rewards with an asymmetric actor-critic setup (critic sees full state, actor sees only RGB and depth) plus visual domain randomization, for a fetch-and-place task.
 
 ## Practical use
 
-Readers can reference its combination of methods for the sim-to-real gap, sparse rewards, and partial observability, and factor the extra training costs into experiment planning.
+Explains simulation-to-reality training methods that don't require matching real-world appearance or dynamics, including implementation details of dynamics randomization and HER, and design ideas for closed-loop robot control.
 
 ## Evidence and limitations
 
-The evidence is limited to the simple robot tasks in the article; general-purpose robotics remains an open research direction, and a few real-world self-calibration routes do not amount to demonstrated general capability.
+Both methods raise compute costs: dynamics randomization slows training roughly 3x, and learning from images is about 5–10x slower than from state. This reflects OpenAI research at the time on simple tasks like puck pushing, and the authors' views on a path to general robotics are opinions.
 
 [Source](https://openai.com/index/generalizing-from-simulation)

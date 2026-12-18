@@ -1,0 +1,47 @@
+{
+  "id": "a11748c236b16dcaa02f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:48:39+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Filter data to a single value in one click in Google Sheets",
+  "published_at": "2026-12-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1553183741886368990",
+  "aliases": [],
+  "feed_published_at": "2026-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-17",
+  "content_hash": "0e41ba8b1c1199b2659121ded18091dacf113acd999dd700f5dd7990ca80cdcc",
+  "word_count": 242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+  "last_checked_at": "2026-12-18T01:49:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:30+00:00",
+  "content_updated_at": "2026-12-18T01:49:30+00:00",
+  "path": "articles/google/2026/a11748c236b16dcaa02f",
+  "classification_input_hash": "91e1c3795601a9daf9e07fdda19d2b4f1037687f9309a5f33e8536b4394fc7c8"
+}

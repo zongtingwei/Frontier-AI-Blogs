@@ -16,6 +16,8 @@ Every company depends on expertise. The salesperson who builds trust, the suppor
 
 This is how we build. Our GTM, product, and engineering teams study their everyday workflows, define what good looks like and deliver changes in weeks instead of quarters. We decided to focus on a few high-leverage systems with outsized impact. Each team tests them in live deployments, building the same muscles our customers do.
 
+## OpenAI on OpenAI
+
 Today we’re launching OpenAI on OpenAI, a series that shows how we use AI inside our business. Each story covers a real problem and the solution we built. Our goal is to share patterns companies can adapt.
 
 We start with a few examples:
@@ -25,6 +27,8 @@ We start with a few examples:
 - [**Research Assistant**](https://openai.com/index/openai-research-assistant/): a system that turns millions of support tickets into conversational insights. Teams surface trends and act on customer feedback in minutes, not weeks.
 - [**Support Agent**](https://openai.com/index/openai-support-model/): an operating model built on AI agents, continuous evals, and dynamic knowledge loops. It turns every interaction into training data, raises quality, and positions reps as system builders rather than ticket handlers.
 - [**Inbound Sales Assistant**](https://openai.com/index/openai-inbound-sales-assistant/): a system that personalizes responses for every lead, answers product and compliance questions instantly, and routes qualified prospects to reps with full context. It turns missed opportunities into revenue.
+
+## A preview of the future of work
 
 Every company has craft. AI scales it. The future belongs to organizations where employees capture their expertise and distribute it across the company. The companies that marry craft and code will set the frontier.
 

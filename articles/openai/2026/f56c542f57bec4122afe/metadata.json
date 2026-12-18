@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:57:32.095Z",
+  "sitemap_lastmod": "2026-12-17T22:52:15.798Z",
   "title": "Using skills",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:04:57+00:00",
+  "last_attempt_at": "2026-12-18T01:50:29+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/skills",
   "description": "Learn how to create and use ChatGPT skills to build reusable workflows, automate recurring tasks, and ensure consistent, high-quality outputs.",
@@ -24,31 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "174d320b082faf785eda4d7efa8a2620bbd3242e2283608ae97ffa9e6b936b98",
-  "word_count": 1662,
+  "content_hash": "1f9e1efe45789f2fbd694863479a2b4aeb4ec97910c1d638b53af0c5293c6855",
+  "word_count": 1708,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "Skills turn the way you already work into reusable workflows that ChatGPT can follow consistently—so you spend less time re-explaining steps, formats, and requirements"
+    "productivity": "Skills turn the way you already work into reusable workflows that ChatGPT can follow consistently"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/skills",
-  "last_checked_at": "2026-12-13T10:04:59+00:00",
+  "last_checked_at": "2026-12-18T01:50:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:16+00:00",
-  "content_updated_at": "2026-11-13T05:16:16+00:00",
+  "content_updated_at": "2026-12-18T01:50:34+00:00",
   "path": "articles/openai/2026/f56c542f57bec4122afe",
-  "classification_input_hash": "41986b59e49428aa410ef78e37cb1a4cc23c8e34d3a2080ca38abd6c5469d5e7",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "c02fef6b2a29f04676fd151c7c4cb0358579b605876fa3f75dade9fdcc477408"
 }

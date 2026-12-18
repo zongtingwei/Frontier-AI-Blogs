@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:57:01.933Z",
+  "sitemap_lastmod": "2026-12-17T22:53:55.570Z",
   "title": "Basis completes a tax workbook 2x faster with GPT‑6 Astra",
   "published_at": "2026-09-28",
-  "last_attempt_at": "2026-12-09T00:45:55+00:00",
+  "last_attempt_at": "2026-12-18T01:50:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/basis-tax-workbook-with-astra",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e411426dc537aeb129b3a7a46d0e173efe0a455948b6b4ccaf868548a7979977",
-  "word_count": 418,
+  "content_hash": "831db29b1f38f78c0733ae7fe18bcf49e48b6c29564ff1e83bf3ccaeec62d0e3",
+  "word_count": 436,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Basis also has GPT‑6 Astra adjust how much reasoning it uses as a task progresses, dialing up computation when a step is difficult",
-    "productivity": "builds AI agents to automate much of the manual work that accountants do each day, helping them shift their time from repetitive tasks to strategic work"
+    "productivity": "Basis builds AI agents to automate much of the manual work that accountants do each day"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/basis-tax-workbook-with-astra",
-  "last_checked_at": "2026-12-09T00:46:00+00:00",
+  "last_checked_at": "2026-12-18T01:50:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:07+00:00",
-  "content_updated_at": "2026-11-13T05:13:07+00:00",
+  "content_updated_at": "2026-12-18T01:50:19+00:00",
   "path": "articles/openai/2026/eb674100bb687fff7643",
   "feed_published_at": "2026-09-28",
-  "classification_input_hash": "3ee20b8a8abfa47379dcfdc7c07813e6f4a722ff26bfd4cc6f8c9906aee46221",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2026-09-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "36c0a9d19047b6eb30963aa87b306142aec9cf97d2994d7cb02759c2abbbf96e"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-12-03
 
-Intuit and OpenAI jointly built NightFalcon, an AI security review system based on OpenAI models (provided via Daybreak Red and Daybreak Blue). The system first maps an application's services, data, and workflows using a code graph, then uses agents to investigate business logic flaws such as authorization gaps, excessive permissions, and missing authentication; high-severity findings are re-reviewed through adversarial review. Intuit reports 87% of findings were confirmed vulnerabilities that were fixed, most commonly authorization gaps (about 3 in 10) and excessive permissions (nearly 2 in 10); the system has been open-sourced.
+Intuit and OpenAI jointly built NightFalcon, an AI security review system built on OpenAI models provided by Daybreak Red and Daybreak Blue. It first maps an application's services, data, and workflows via a code graph, with teams supplying policies and authorization rules as review context; agents then trace business workflows to find authorization gaps, excessive permissions, and missing authentication, and high-severity findings undergo adversarial review by an independent agent. Intuit reports 87% of its findings were confirmed vulnerabilities that were fixed, most commonly authorization gaps (~30%), excessive permissions (~20%), and missing authentication (~1/7).
 
 ## Practical use
 
-Security teams can reference its workflow review approach: code graph mapping, agent investigation, adversarial evidence review, and report generation with reproduction steps. It is open-sourced, so its ideas can be reused or contributed to, and it suits pre-release and evolving cross-service business flow security review.
+Security teams can reference the workflow design (code graph, policy context, adversarial review) to find authorization-type vulnerabilities in complex business workflows spanning services and codebases; NightFalcon is open sourced, so other teams can build on the method and contribute workflow examples, feedback, and code improvements.
 
 ## Evidence and limitations
 
-The 87% and other figures are Intuit self-reported data, not third-party evaluation. The report offers no baseline comparisons, false positive rates, or external deployment results, and effectiveness may depend on Intuit's own business context and configuration.
+The 87% fix rate and finding-type breakdown are Intuit self-reported figures, not independent evaluations. The system targets authorization, permission, and authentication vulnerabilities that depend on business context, does not cover all vulnerability types, and was validated in Intuit's environment, so results may differ for teams reusing it.
 
 [Source](https://openai.com/business/customer-stories/intuit)

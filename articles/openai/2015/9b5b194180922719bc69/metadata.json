@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-10-21T06:48:15.664Z",
+  "sitemap_lastmod": "2026-12-18T01:43:16.650Z",
   "title": "Introducing OpenAI",
   "published_at": "2015-12-11",
-  "last_attempt_at": "2026-12-13T10:09:24+00:00",
+  "last_attempt_at": "2026-12-18T01:52:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-openai",
@@ -22,21 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "b24b057f6205ea35c5b571278b799442a82103fd1801bfec15398c7f53f92904",
-  "word_count": 797,
+  "content_hash": "5de085ca6c9d10daccdb76b7999c21dcd20849332540c95d41995686220309d2",
+  "word_count": 680,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai",
-  "last_checked_at": "2026-12-13T10:09:27+00:00",
+  "last_checked_at": "2026-12-18T01:52:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
-  "content_updated_at": "2026-11-13T05:09:59+00:00",
+  "content_updated_at": "2026-12-18T01:52:13+00:00",
   "path": "articles/openai/2015/9b5b194180922719bc69",
   "feed_published_at": "2015-12-11",
-  "classification_input_hash": "04c57cd383ff545225d4d41b9e695f23fc7fefae14c74aa717cd03ac84e4e190",
   "aliases": [],
   "resource_links": [
     {
@@ -46,5 +45,6 @@
   ],
   "page_published_at": "2015-12-11",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6bc0c8f9bddfd0b3833d2517416e1e8e1a03a19cfcd8a3365562222497c9483d"
 }

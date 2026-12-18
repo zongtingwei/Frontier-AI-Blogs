@@ -1,30 +1,29 @@
 ---
 article_id: 53d809d7420a3923e8ba
-source_content_hash: f3224e5c8e55f3f3670d75b15856a36d2141bc09c5e0240a69b068ee65135cea
-source_summary_hash: 93e876c6f21b6dd9d360b9f360a1d0d6ce6ba60991ae36af849b6273cbb3ea60
-generated_at: '2026-11-19T03:46:02+00:00'
+source_content_hash: afcbcee784d5626c695305c05b0a51c540d85c7a22bb260c07405dc89bc1f956
+source_summary_hash: 6f4cba33bbd32b66eac7f3490061f6ae9173819df4ed2625199136fc54b4eb38
+generated_at: '2026-12-18T01:58:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Estimated ROI averaged 524% for employees who used ChatGPT at least
-  101 times a month
+source_anchor: Weekly usage rate for ChatGPT Enterprise
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:05+00:00'
-  input_hash: cda577613ff0a0c5f4bbeb79736b700e5109179a3033b83231c5782031436972
+  checked_at: '2026-12-18T02:00:53+00:00'
+  input_hash: 97297ac224393410d4f4e3d44e266d50cc417a451663cb8c4693aea52e9ba7f6
 ---
 
 # How Sumitomo Life's leaders helped teams adopt ChatGPT Enterprise
 
-The blog describes how Japanese life insurer Sumitomo Life began trialing generative AI in 2023, piloted ChatGPT Business with roughly 100–150 people in 2025, and migrated to ChatGPT Enterprise in June 2026. The planning team uses it to research domestic and international insurance industry trends and prepare proposal materials, while the investment team uses it to help draft code for risk analysis. The company reports weekly usage above 80%, and self-reported time savings yield estimated ROI of 524% for employees using it more than 101 times a month, with an overall average of 203%.
+The Japanese life insurer Sumitomo Life began using generative AI at work in 2023, piloted ChatGPT Business with about 100–150 people in 2025, upgraded to ChatGPT Enterprise in June 2026, and plans broader rollout in the second half of FY2026. The planning team uses it to research Japanese and overseas insurers and draft executive proposals; the investment team uses it to write statistical analysis code. Leadership adopted the tool first, with the president encouraging employees to try it; the company reports a weekly usage rate above 80%, with self-reported time savings yielding an estimated ROI averaging 524% among employees using it more than 101 times per month and 203% overall.
 
 ## Practical use
 
-Shows a concrete path for a financial company moving from pilot to company-wide AI rollout, including executive-led modeling, security and compliance assessment, ROI quantification by usage frequency, and defining human-AI division of labor by role—useful reference for organizational AI adoption plans.
+Shows how an insurance/financial institution rolled out ChatGPT Enterprise, including security review (workspace permission controls and default exclusion of business data from model training), executive-led adoption practices, and a frequency-tiered ROI measurement method.
 
 ## Evidence and limitations
 
-The ROI figures are estimates based on employee self-reported time savings; the 524% applies only to employees using ChatGPT more than 101 times a month and is not a financial audit result. Data comes from an official OpenAI customer story, so results are company-reported without independent verification and may not persist.
+ROI is estimated entirely from employee self-reported time savings; the 524% figure applies only to employees using the tool 101+ times per month. This is an OpenAI-published customer story with company-reported results and no independent verification.
 
 [Source](https://openai.com/business/customer-stories/sumitomo-life)

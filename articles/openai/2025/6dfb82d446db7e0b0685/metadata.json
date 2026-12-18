@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:42:49.133Z",
+  "sitemap_lastmod": "2026-12-18T01:13:21.717Z",
   "title": "How Figma integrates AI to transform design and empower creatives",
   "published_at": "2025-08-01",
-  "last_attempt_at": "2026-12-13T10:06:20+00:00",
+  "last_attempt_at": "2026-12-18T01:50:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/figma-david-kossnick",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "36f3f9356c52399d3d3785e823d310aa2db1a7e91948c37fa63154f3549d952b",
-  "word_count": 1841,
+  "word_count": 1795,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/figma-david-kossnick",
-  "last_checked_at": "2026-12-13T10:06:22+00:00",
+  "last_checked_at": "2026-12-18T01:50:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

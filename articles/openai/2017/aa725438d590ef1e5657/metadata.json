@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:28.958Z",
+  "sitemap_lastmod": "2026-12-17T22:52:33.944Z",
   "title": "Attacking machine learning with adversarial examples",
   "published_at": "2017-02-24",
-  "last_attempt_at": "2026-12-03T01:50:28+00:00",
+  "last_attempt_at": "2026-12-18T01:52:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/attacking-machine-learning-with-adversarial-examples",
@@ -34,8 +34,8 @@
     "https://github.com/openai/cleverhans/blob/master/tutorials/mnist_tutorial_tf.md"
   ],
   "language": "en-US",
-  "content_hash": "002e2c1b785f1e427c73326e9e723e2bac77f0a4d7fd0131d38949b8a82a3be9",
-  "word_count": 2097,
+  "content_hash": "400eb9492ede238cb01d06ca583533dbdcfe41ad6f91c61504e719e7882287c5",
+  "word_count": 1922,
   "tags": [
     "llm"
   ],
@@ -44,15 +44,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/attacking-machine-learning-with-adversarial-examples",
-  "last_checked_at": "2026-12-03T01:50:34+00:00",
+  "last_checked_at": "2026-12-18T01:52:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:32+00:00",
-  "content_updated_at": "2026-11-13T05:10:32+00:00",
+  "content_updated_at": "2026-12-18T01:52:08+00:00",
   "path": "articles/openai/2017/aa725438d590ef1e5657",
   "feed_published_at": "2017-02-24",
-  "classification_input_hash": "119259ce71251e0c1c251792162ff38dda11176ef8e829322948c77c71e3262e",
   "aliases": [],
   "resource_links": [
     {
@@ -118,5 +117,6 @@
   ],
   "page_published_at": "2017-02-24",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "02d7cf30dbdb2435590f322641ceea4bc2676d693931b7f21856fb15f9aaff8b"
 }

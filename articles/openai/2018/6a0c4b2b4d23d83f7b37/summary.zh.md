@@ -1,22 +1,28 @@
 ---
 article_id: 6a0c4b2b4d23d83f7b37
-source_content_hash: 2e1ebc2df0342de6f3d95c9b00292d1c0451c33c737f36a5d455ddff550a2bf8
-generated_at: '2026-11-13T07:52:11+00:00'
+source_content_hash: d5581a8d8ceabffb8086295f5071e6577c14850ea61e819bea0d88346ce15062
+generated_at: '2026-12-18T01:57:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9053809617a4d8
-source_anchor: Past trends are not sufficient to predict how long the trend will continue
-  into the future,
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d5581a8d8ceabffb8086
+source_anchor: the amount of compute used in the largest AI training runs has been
+  increasing exponentially with a 3.4-month doubling time
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:22+00:00'
+  source_content_hash: d5581a8d8ceabffb8086295f5071e6577c14850ea61e819bea0d88346ce15062
+  reading_scope: full_text
 ---
 
-# AI 与计算量：大型模型训练投入的历史趋势
+# AI and Compute：AI训练算力增长趋势分析
 
-文章分析单个模型训练所用的总计算量，报告自 2012 年起，所考察最大规模训练的计算量约每 3.4 个月翻倍，累计增长超过三十万倍。作者将趋势主要联系到更大规模并行训练及投入意愿，并讨论专用硬件、成本和物理约束。补充分析把历史追溯至 1959 年，指出 2012 年前的计算量增长大致呈现两年翻倍。
+博客介绍一项分析：自2012年以来，最大规模AI训练所用的算力以约3.4个月的倍增时间指数增长，六年间增长超过300,000倍，远超摩尔定律的约2年倍增周期。作者将训练单个模型所消耗的算力（以pfs-day计）作为衡量指标，并划分出2012年前后的不同发展阶段：2012年前大体符合摩尔定律，之后则显著超越宏观趋势。增长主要由并行使用更多芯片的算法手段（如大batch、architecture search）及GPU/TPU等专用硬件推动。
 
-**阅读价值：**帮助区分单芯片速度、数据中心容量与单次训练计算量，为研究投入、计算资源配置和政策讨论提供历史量化参考。
+**阅读价值：**可用作理解AI进展中算力这一可量化因素的参考框架，了解按算力划分的历史阶段划分（1959-2012年与2012年后）、统计口径（如将加法和乘法各计一次操作、不计数值精度）以及趋势延续的经济与硬件条件。
 
-**证据与限制：**这是训练投入趋势分析，并非能力增长的因果证明或未来预测。文中后期数据估算目标误差为约二至三倍，更早数据仅力求数量级准确，不能直接外推趋势持续时间。
+**证据与限制：**分析仅覆盖算力能力，不衡量算法创新和数据；2012年前数据点因历史架构差异和论文记载不全，仅为数量级估计（2012年后目标误差在2-3倍内）。作者明确指出过去趋势不足以预测未来持续时间，且部分突破仍用较少算力实现；更新分析以官方报告形式补充，结论属当时观察。
 
 [原文](https://openai.com/index/ai-and-compute)

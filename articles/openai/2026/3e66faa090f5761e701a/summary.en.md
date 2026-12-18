@@ -1,30 +1,29 @@
 ---
 article_id: 3e66faa090f5761e701a
-source_content_hash: fd4a86eecd634864eae7fca725c80acc95c2b1a193db2405202c09afa1effb7c
-source_summary_hash: 7dcf86ed47c2fb8448752c4296bac0563bd3ef6e555ac728ade75937e5caf5bf
-generated_at: '2026-12-04T02:21:44+00:00'
+source_content_hash: 8bc583a004f00472a5575c1c63d1286dde6e9cf12aebfffa688b8be2f3437e9f
+source_summary_hash: 6e4cce1c2e33e4bbdd4f3ae5f20ad3c4e600477ce4ed7c7865c86c5139b34b90
+generated_at: '2026-12-18T01:58:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example points to
-  a more specific ambition
+source_anchor: Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-04T02:22:43+00:00'
-  input_hash: a6f9caea26937a8c82c2474b69cf5f6f014b03ae12b273f547ac6e5577816e19
+  checked_at: '2026-12-18T02:00:55+00:00'
+  input_hash: 8842743cbe1f7279745f698d2900e24c8c1d1139bdc7ce71a36491b183100701
 ---
 
-# Pillsbury is rethinking access to its collective legal knowledge
+# Pillsbury law firm uses ChatGPT Enterprise to unlock in-house legal knowledge
 
-The blog describes how Pillsbury Winthrop Shaw Pittman LLP uses ChatGPT Enterprise to help lawyers retrieve and compare the firm's past work. Chief AI Officer Oz Benamram gives an example: lawyers can query how a clause was worded in comparable M&A deals over the past five years, and the AI finds matching matters from a richer dataset, compares clauses, and surfaces the most common phrasing as input for lawyer judgment. He also offers adoption advice—explain to lawyers why the change is happening and ensure clients can feel the improved service—with a long-term goal of redesigning the M&A process itself.
+This post describes how Pillsbury Winthrop Shaw Pittman LLP uses ChatGPT Enterprise to help lawyers retrieve and compare clause language from the firm's past M&A deals, identifying the most common wording as a reference. Chief AI Officer Oz Benamram stresses that every answer includes sources for lawyers to verify and that legal judgment remains with the lawyers. He also shares advice on driving change, such as explaining the reasons to lawyers and ensuring clients feel an improved experience.
 
 ## Practical use
 
-It offers a concrete example of a law firm applying AI to internal knowledge retrieval and clause comparison, plus two adoption recommendations (lawyer buy-in and client-perceived improvement), serving as a reference case for firm-level AI deployment.
+It offers a concrete use case for applying AI to search internal historical deal clauses, the practice of anchoring answers to sources, and practical lessons on getting lawyer teams to adopt AI tools.
 
 ## Evidence and limitations
 
-The content is a company-reported customer story describing vision and direction, with no quantitative data such as efficiency gains; the M&A process redesign is explicitly framed as a future direction, not an achieved outcome. Source verifiability does not guarantee accuracy, and the article notes lawyers must still verify results themselves.
+It is a customer story page, i.e., company self-reported content with no quantitative performance data; the idea of rewriting the M&A process is only Benamram's vision of a future direction, not an achieved result.
 
 [Source](https://openai.com/business/customer-stories/pillsbury)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:34.332Z",
+  "sitemap_lastmod": "2026-12-18T01:45:21.514Z",
   "title": "How invideo improves color grading 3x with GPT‑6 Astra",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-12-09T00:45:56+00:00",
+  "last_attempt_at": "2026-12-18T01:50:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ff366a5b098d39c568807fcc1abe66e0fa5d95c4006b8e9c0966c28d7520b884",
-  "word_count": 393,
+  "content_hash": "65fce1461d303eb0f1786c2268d0556ebca0c0e86b34d51f49d601050d5dd30e",
+  "word_count": 412,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "“Astra is using far fewer reasoning sets and thus output tokens to complete complex work.”",
-    "productivity": "In one day, a few Invideo editors used the model to create about 50 effects."
+    "llm": "Astra is using far fewer reasoning sets and thus output tokens to complete complex work.",
+    "productivity": "With the invideo agent using GPT‑6 Astra, creative professionals retain control of the story, their taste, and the final cut without losing hours to the tedious planning and frame-by-frame work."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
-  "last_checked_at": "2026-12-09T00:46:01+00:00",
+  "last_checked_at": "2026-12-18T01:50:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:26+00:00",
-  "content_updated_at": "2026-11-13T05:13:26+00:00",
+  "content_updated_at": "2026-12-18T01:50:19+00:00",
   "path": "articles/openai/2026/f2ff7f76056120414cf0",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "f836cb3006a885cd345c6af6cbd8bbe11eabef9219308fbad62533cb515ecb70",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2026-09-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8bb1415d5dc98107ee757ed26980396bcf074269a8a4a415d0bf5af98f42e933"
 }

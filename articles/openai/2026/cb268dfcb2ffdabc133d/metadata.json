@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-10T14:09:25.390Z",
+  "sitemap_lastmod": "2026-12-17T22:53:47.351Z",
   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-11T02:58:56+00:00",
+  "last_attempt_at": "2026-12-18T01:49:54+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/leave-a-nest",
   "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-02",
-  "content_hash": "488a91755dabdf580f8276f0a720456e2ab43fa773dd14cca07ed37ef471343c",
+  "content_hash": "4c1e11719e3658c9b731ecd4b54b8a7e866850163fd9a7e37ebccb2c0a4806b7",
   "word_count": 989,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/leave-a-nest",
-  "last_checked_at": "2026-12-11T02:58:58+00:00",
+  "last_checked_at": "2026-12-18T01:49:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,11 +44,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Yoshida’s dot uses the Slack thread to clarify what’s wrong. Yoshida reviews any proposed change to a setting before asking his dot to make it."
+    "productivity": "Staff can request more ChatGPT credits, get approval, and have their limit raised in a single Slack thread."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-03T01:48:01+00:00",
-  "content_updated_at": "2026-12-03T01:48:01+00:00",
+  "content_updated_at": "2026-12-18T01:49:57+00:00",
   "path": "articles/openai/2026/cb268dfcb2ffdabc133d",
-  "classification_input_hash": "a0858034415c9f55490a6784150df3ea59bc3a448567e7a1781e6252ade1513e"
+  "classification_input_hash": "397957e739cdeec03ca32d1125c4c1155379a05bb34f31d16aea30ab5a1d9319"
 }

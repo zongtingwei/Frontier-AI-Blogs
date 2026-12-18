@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-07-29T03:12:59.646Z",
+  "sitemap_lastmod": "2026-12-18T01:23:20.146Z",
   "title": "Report from the OpenAI hackathon",
   "published_at": "2018-03-15",
-  "last_attempt_at": "2026-12-13T10:08:50+00:00",
+  "last_attempt_at": "2026-12-18T01:51:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hackathon-follow-up",
@@ -31,21 +31,24 @@
     "https://github.com/tensorflow/magenta-demos/tree/master/sketch-rnn-js"
   ],
   "language": "en-US",
-  "content_hash": "63ba7cfe843c11b6a0c2bf4c27c006c9f7e9d7f76be2e6d3a6853286b0ddfa4e",
-  "word_count": 969,
-  "tags": [],
-  "tag_evidence": {},
+  "content_hash": "1d21d36f71fd2e492624a9007c802e06a41d3a1120e537d4d653afac5809d40d",
+  "word_count": 691,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Alec Radford provided a tutorial and survey of the many different kinds of GANs"
+  },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hackathon-follow-up",
-  "last_checked_at": "2026-12-13T10:08:53+00:00",
+  "last_checked_at": "2026-12-18T01:52:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:25+00:00",
-  "content_updated_at": "2026-11-13T05:07:25+00:00",
+  "content_updated_at": "2026-12-18T01:52:00+00:00",
   "path": "articles/openai/2018/592f876b4312db926f15",
   "feed_published_at": "2018-03-15",
-  "classification_input_hash": "d052350addff90377ab0b3ae0a6c0f9c76952a0f2a3bdbb694c7eb1f95068ff5",
   "aliases": [],
   "resource_links": [
     {
@@ -91,5 +94,6 @@
   ],
   "page_published_at": "2018-03-15",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8c35b7dc9e811987ec8e42c39f3047c612c5d1c31b1e187b2c731b40b36e970a"
 }

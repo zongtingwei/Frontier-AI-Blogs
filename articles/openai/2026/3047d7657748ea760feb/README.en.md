@@ -4,14 +4,14 @@
 
 Published: 2026-11-17
 
-OpenAI introduced ChatGPT for Sales, comprising a new Sales plugin from OpenAI and more than 30 new and expanded partner plugins spanning six workflow categories: content and enablement, accounts and deals, lead generation, customer conversations, performance and risk, and quotes and agreements. Stated use cases include building account priority lists, pre-meeting briefs, drafting post-call follow-ups, and deal risk analysis, with an always-on 'dot' agent that carries work across conversations. Business and Enterprise admins can enable it for their teams via the Admin Console.
+OpenAI announced ChatGPT for Sales, including a new Sales plugin and more than 30 new and enhanced partner plugins that bring CRM, customer conversation, and sales process context into ChatGPT. Plugins are grouped by workflow: content and training (Confluence, Guru, Seismic), account management and deal progression (Salesforce, HubSpot), buyer sourcing (Apollo, Clay), call notes and follow-ups (Gong, Otter.ai), performance and risk tracking (Backstory, Hex), and quotes and agreements (Docusign, PandaDoc). The post describes four use cases: prioritizing account lists, pre-meeting briefings and tailored proposals, post-call follow-ups and next-step capture, and pipeline risk identification; the dot agent can prepare briefings and track deals across sessions.
 
 ## Practical use
 
-Readers can learn the feature composition of the sales experience, the specific connectable tools (such as Salesforce, HubSpot, Gong, and DocuSign), and the admin enablement steps, making it easier to evaluate deployment for a sales team.
+Sales teams can learn how to connect existing CRM, customer signal, and call transcript tools to ChatGPT for account screening, meeting prep, follow-up drafting, and pipeline risk analysis, reducing routine administrative work. Admins can enable the Sales plugin and partner plugins for Business and Enterprise workspaces in the Admin Console per the blog's instructions.
 
 ## Evidence and limitations
 
-The content is an official product announcement with no third-party effectiveness data; partner plugin and feature availability vary by plan, region, and workspace settings.
+Partner plugin and feature availability varies by plan, region, and workspace settings; enabling them requires admin configuration and review of each app's access permissions. Team outcome claims come from official launch materials and lack independent verification.
 
 [Source](https://openai.com/index/introducing-chatgpt-for-sales)

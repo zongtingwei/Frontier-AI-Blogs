@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T01:05:59.186Z",
+  "sitemap_lastmod": "2026-12-18T01:13:20.978Z",
   "title": "Factory builds the Command Center for software development with OpenAI’s reasoning models",
   "published_at": "2025-03-06",
-  "last_attempt_at": "2026-12-13T10:06:59+00:00",
+  "last_attempt_at": "2026-12-18T01:51:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/factory",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "038cf9c9373d51f36d49533b34f00f600a2e6d48c9d2a947e6cedf6caef54746",
-  "word_count": 720,
+  "content_hash": "04591a467ba544579fc2f9a5e4fa122c81c34457e799c3a588b516211d0bb6d5",
+  "word_count": 723,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Factory is also experimenting with reinforcement fine-tuning o3‑mini for code reranking and auto-injecting lightweight guidance to improve model compliance",
-    "productivity": "Engineers don’t just write code; they spend hours understanding dependencies and verifying system accuracy."
+    "productivity": "60% reduction in context switching time."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/factory",
-  "last_checked_at": "2026-12-13T10:07:02+00:00",
+  "last_checked_at": "2026-12-18T01:51:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:26+00:00",
-  "content_updated_at": "2026-11-13T05:07:26+00:00",
+  "content_updated_at": "2026-12-18T01:51:05+00:00",
   "path": "articles/openai/2025/599415e1afe1d856cea3",
   "feed_published_at": "2025-03-06",
-  "classification_input_hash": "6019997be634f8bb3869c8a1787ed08cc848880ec4fcedce85cccd04c20db6c6",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bee93459b49c2c89ff89ebb243471efa1b3e9de7ce9a4fcfa9063a9b828b2960"
 }

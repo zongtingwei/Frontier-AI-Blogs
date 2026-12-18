@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:26:40.674Z",
+  "sitemap_lastmod": "2026-12-18T00:52:32.580Z",
   "title": "Better language models and their implications",
   "published_at": "2019-02-14",
-  "last_attempt_at": "2026-12-08T08:19:48+00:00",
+  "last_attempt_at": "2026-12-18T01:51:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/better-language-models",
@@ -31,25 +31,24 @@
     "https://github.com/openai/gpt-2/"
   ],
   "language": "en-US",
-  "content_hash": "d5a01b2ecf58189f3a265e899a83493cc0fb18933d4db4fe35b8c507fdbcc5ef",
-  "word_count": 2500,
+  "content_hash": "7f5d64412838751b9d58c7b5c194445fe771ca9a56e2c4a4dc116a15ede1d720",
+  "word_count": 2481,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "GPT‑2 is a large transformer-based language model with 1.5 billion parameters, trained on a dataset of 8 million web pages."
+    "llm": "We’ve trained a large-scale unsupervised language model which generates coherent paragraphs of text, achieves state-of-the-art performance on many language modeling benchmarks"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/better-language-models",
-  "last_checked_at": "2026-12-08T08:19:51+00:00",
+  "last_checked_at": "2026-12-18T01:51:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:48+00:00",
-  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-12-18T01:51:54+00:00",
   "path": "articles/openai/2019/1b5948ab02410cc11a7e",
   "feed_published_at": "2019-02-14",
-  "classification_input_hash": "dc6dcc075dad85fcebc63700e752477780456a8d8d5736da0571e3062efe6908",
   "aliases": [],
   "resource_links": [
     {
@@ -107,5 +106,6 @@
   ],
   "page_published_at": "2019-02-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3afd9580f31425a1cd3814be38a9941e95341fbcf6b5e08ec34386b246dc8b50"
 }

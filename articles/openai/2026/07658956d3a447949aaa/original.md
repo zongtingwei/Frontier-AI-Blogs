@@ -57,8 +57,6 @@ To be sure, no insurance system can exist without complementary regulation. Insu
 
 There is much we have yet to understand about the trajectory of machine intelligence, the dynamics of recursive self-improvement, and, indeed, frontier AI systems themselves. What we need, more than anything, is an incentive structure that pushes every participant in the AI field toward good judgment and sound epistemics. Insurance relies on an age-old mechanism for doing just that. Insurance is not the answer to all of the vexing questions AI poses to human society, but it may well be the answer to several of the most difficult ones.
 
-- 2026
-
 ## Author
 
 ## Keep reading

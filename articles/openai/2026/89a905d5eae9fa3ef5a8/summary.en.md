@@ -1,29 +1,30 @@
 ---
 article_id: 89a905d5eae9fa3ef5a8
-source_content_hash: dd561ce83f002b678dd035d7a032604f3ac77a93e29efd6a81a5249c8e6ebaed
-source_summary_hash: 24018442e78c3610ff257cf498f16840c97a5747052e0367d01e5856b98ab658
-generated_at: '2026-11-25T00:47:28+00:00'
+source_content_hash: c14f76b2381e48b309add6b5172fcd924c04ab9b61454fca92aeda7de082f510
+source_summary_hash: c741c66444a80e2942e78ef341048c7af8bc5ecdada63dfef6939b7b0b3cba7e
+generated_at: '2026-12-18T01:58:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: the number of vulnerabilities fixed more than doubled
+source_anchor: 'The Remote Agents Platform turned engineering tasks into API calls:
+  teams delegate the work'
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-25T00:48:19+00:00'
-  input_hash: 54dde8b97b05463a9611878d9c0dc4c389dacd684a98d3b5021d3f954113c5e7
+  checked_at: '2026-12-18T02:00:54+00:00'
+  input_hash: 7e902a03290b3f474868d7349588d92369d7be2836cb4a2c4364dff8c5c06efc
 ---
 
 # How iFood scales coding agents across 15,000 repositories
 
-The blog describes iFood's Remote Agents Platform: teams submit tasks via a REST API, and the platform runs GPT-5.6 Luna remotely in an isolated sandbox, handling repository cloning, agent execution, and merge request publication, with Structured Outputs validating results against predefined contracts. The platform has executed over 25,000 tasks at an average cost of $0.04 per run. After its internal security platform migrated to it, the number and accuracy of vulnerability fixes more than doubled, covering more than 15,000 repositories.
+iFood built an internal Remote Agents Platform on OpenAI's GPT-5.6 Luna model, delegating coding tasks via REST API to isolated sandboxed environments that return results as merge requests. The platform has completed over 25,000 tasks at an average cost of $0.04 per run, covering more than 15,000 repositories. Workflows alternate deterministic steps (cloning repos, publishing results) with in-sandbox agent execution, and Structured Outputs constrain results so task success can be judged automatically; the internal security product connected to the platform more than doubled both vulnerability fix counts and accuracy.
 
 ## Practical use
 
-Shows how to unify agent-execution infrastructure across teams behind an internal API layer, offering a reference for sandbox isolation, combining deterministic steps with agent execution, structured output validation, and per-run cost-based architecture decisions at scale.
+Offers an architectural reference for deploying automated coding tasks across large codebases: designing an internal agent runtime, combining deterministic steps with agent execution, validating results with structured outputs, and treating per-run cost as an architectural input. The Lessons and Tips sections provide directly reusable practices, such as exposing agent capabilities via internal APIs, isolating each run in its own sandbox, and starting with high-pain internal users (here, the security platform).
 
 ## Evidence and limitations
 
-Data comes from OpenAI's customer story page and iFood's own account (e.g., doubled fix accuracy), so it is company-reported and not independently verified; the 'GPT-5.6 Luna' model name and performance trade-off judgments reflect the blog's statement at the time, and costs and results are specific to iFood's context, so applicability varies by organization.
+The figures are iFood's self-reported internal metrics (task counts, cost, fix accuracy gains), presented unilaterally in an official customer story without independent verification. The "doubled" vulnerability-fixing claim is a before-and-after comparison within its internal security platform, not a general benchmark of model capability; GPT-5.6 Luna was the model version at the time of the blog post.
 
 [Source](https://openai.com/business/customer-stories/ifood)

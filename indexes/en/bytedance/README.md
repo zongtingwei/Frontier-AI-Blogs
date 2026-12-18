@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/bytedance/README.md)
 
-**70 blog posts** · **70 English summaries**
+**71 blog posts** · **71 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,13 +12,13 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 62 |
+| [🧠 LLM research & capabilities](llm.md) | 63 |
 | [💼 Work & productivity](productivity.md) | 5 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 2 |
 
 ## Browse by year
 
-[2026 (20)](by-year/2026.md) · [2025 (46)](by-year/2025.md) · [2024 (4)](by-year/2024.md)
+[2026 (20)](by-year/2026.md) · [2025 (47)](by-year/2025.md) · [2024 (4)](by-year/2024.md)
 
 ## Latest blog posts
 

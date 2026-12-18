@@ -1,21 +1,28 @@
 ---
 article_id: 62379661ee74ac358b96
-source_content_hash: 755683fc38ae5c3a2d4704c8ab2fdb650cb34c09721d9c17b370f78a97b4c654
-generated_at: '2026-11-13T07:01:35+00:00'
+source_content_hash: 21be181e29f0941ff205338f631e0f32f7048bea9f11a73fbe3cbabd791a6154
+generated_at: '2026-12-18T01:55:58+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d0111efa2fc9f6
-source_anchor: It’s useful for both quick orientation and for deeper, multi-step investigations.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 21be181e29f0941ff205
+source_anchor: Search is best for fast orientation. It pulls in up-to-date information
+  from the web and summarizes it with citations
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:58+00:00'
+  source_content_hash: 21be181e29f0941ff205338f631e0f32f7048bea9f11a73fbe3cbabd791a6154
+  reading_scope: full_text
 ---
 
-# 使用 ChatGPT 开展资料研究
+# ChatGPT for research：用 ChatGPT 辅助研究的方法指南
 
-文章介绍 ChatGPT 辅助资料研究的基本流程，包括澄清问题、制定子问题、搜集和比较来源，以及形成带引用的简报或报告。它将 Search 定位为快速了解最新信息的方式，将 Deep research 定位为需要拆解问题、评估多个来源并综合结果的多步骤研究。文中建议先提出研究提纲和来源策略，为关键论断提供引用，并单列未知事项、争议及数据限制。
+这是 OpenAI Academy 上介绍如何用 ChatGPT 做研究的指南页。博客介绍两种方法：Search 适合快速了解，从网络获取最新信息并带引用总结；Deep research 适合多步骤问题，可拆分子问题、跨线索收集评估来源并合成结构化交付物。文中给出实操建议：先要研究大纲、要求关键论断附引用并做来源质量检查、请求“缺失内容”部分、并可用“深入 X”“验证 Y”“比较 A 与 B”等跟进提示。
 
-**阅读价值：**适合用作研究委托模板，明确子问题、来源质量标准、证据缺口和摘要交付要求，方便复核与定向追问。
+**阅读价值：**可按页面列出的步骤和提示模板快速上手用 ChatGPT 做研究，例如生成研究大纲、要求引用、输出一页摘要，以及用针对性追问深化或对比结论。
 
-**证据与限制：**这是简要功能与方法介绍，没有研究准确率、覆盖率或速度的实测结果；引用和结构化输出本身不能保证来源可靠或结论正确。
+**证据与限制：**该页面为简短的官方介绍性指南，只描述功能定位和使用建议，未提供具体案例、评测数据或应用效果验证。
 
 [原文](https://openai.com/academy/research)

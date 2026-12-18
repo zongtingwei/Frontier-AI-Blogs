@@ -1,30 +1,30 @@
 ---
 article_id: 9bf93d58cc35db9987f8
-source_content_hash: 1ff761410c0cb5794a5f152542cb39660dde4899c18a524269abaf5a253bbe04
-source_summary_hash: 870cf8bfd0fd71c3aeb6ea53ddab1502d77a29c50dde78390797e2a46a3fb914
-generated_at: '2026-11-13T10:45:43+00:00'
+source_content_hash: aadf358a6245e85603e4d03905f2a02b6135b873d5d8c1910da70665a0db93c5
+source_summary_hash: 58880a867c45811614a69d18babbf33463061d19bb2b9b0ec6b167920aed99fe
+generated_at: '2026-12-18T01:58:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'Each configuration performed the same task: collecting six fields
-  for each of 32 books'
+source_anchor: averaged $0.47 in estimated model costs and about four minutes per
+  run
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: 15976176596e9a0788813e482d9f103b488d815bdc66047333a7d065d76a6208
+  checked_at: '2026-12-18T02:00:23+00:00'
+  input_hash: f6a11c265905fc69331e6a367273540f3d37448d439fbe2dcda3c8a7be75e1f7
 ---
 
 # Asana cuts model costs 76x in browser tests with GPT-6.1 Sol
 
-The article describes Asana's browser agent experiments using GPT-6 Astra in Codex, optimizing the workflow by caching browsing history, increasing text retention, and batch-deleting screenshots. Across 144 tests of a fixed book-catalog collection task, optimized GPT-6.1 Sol had an average estimated model cost of $0.47 and took about four minutes. Relative to the original Model B production configuration, the company reported cost reduced to roughly 1/76 and about five times faster.
+Asana's StackAI CTO Frank Hidalgo used GPT-6 Astra in Codex to investigate and optimize its browser agent workflow, comparing GPT-6.1 Sol with three other frontier models across 144 test runs. Optimizations included extending caching to browsing history, expanding retained history text to 480,000 characters, and deleting screenshots in batches (accumulating to 20 and keeping only the most recent) rather than step by step. The optimized GPT-6.1 Sol workflow averaged an estimated $0.47 in model costs and about four minutes per run—76x cheaper and 5x faster than the original production Model B (at least $36.21 and about 22.5 minutes), with all runs completing tasks and producing correct answers.
 
 ## Practical use
 
-Provides reusable cost-optimization ideas: design history trimming together with cache hits, and use controlled-variable experiments to check cost, duration, and answer correctness simultaneously.
+Shows how caching history, adjusting screenshot deletion strategy, and enlarging the history budget can cut browser agent inference costs and improve success rates: GPT-6.1 Sol's correct-answer runs rose from 3 of 18 to all 18 with the larger history budget. The article also demonstrates a process of using AI agents to refactor code in parallel, run experiments, and record reviews via the Command platform, useful as a reference for teams running similar model and workflow comparisons.
 
 ## Evidence and limitations
 
-Results come from a corporate case with a task limited to collecting six fields for 32 books, each configuration repeated three times; the 76x figure combines workflow changes and model switching, the baseline included incomplete runs, and costs are estimated model costs only.
+Costs and speed are estimates and averages (3 runs per configuration), and the baseline includes unfinished runs that hit the step limit, making its average only a lower bound. Testing used a single task (collecting 6 fields for each of 32 books from a public demo catalog), results reflect the test environment at the time and may not generalize to all workloads. The research is company-reported and was published in full on Asana's and StackAI's blogs; this is an official blog report.
 
 [Source](https://openai.com/index/asana-browser-agent)

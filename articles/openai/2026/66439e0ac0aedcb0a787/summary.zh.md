@@ -1,22 +1,28 @@
 ---
 article_id: 66439e0ac0aedcb0a787
-source_content_hash: aa2f2764c10279d984632f7a2a602501033fa23fb52bd316df07b40fc16cce28
-generated_at: '2026-11-13T06:22:49+00:00'
+source_content_hash: bafe2eb519444d8d4488e75c54735b3f86ff18206c1fd3e336c738efb9511a5d
+generated_at: '2026-12-18T01:56:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 8d2d8ad350a3c6
-source_anchor: The prompt templates below illustrate how clinicians can use ChatGPT
-  for Healthcare in common workflows.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: bafe2eb519444d8d4488
+source_anchor: is a secure workspace built for hospital providers and designed for
+  HIPAA-compliant use
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:11+00:00'
+  source_content_hash: bafe2eb519444d8d4488e75c54735b3f86ff18206c1fd3e336c738efb9511a5d
+  reading_scope: full_text
 ---
 
-# 医疗工作流中的 AI 应用资源
+# OpenAI Academy Healthcare：面向临床工作流的 AI 提示模板与指南
 
-文章汇集面向临床人员的 ChatGPT for Healthcare 提示词模板，覆盖检查选择、鉴别诊断、诊疗计划、病历记录、患者教育、转诊交接及指南检索。模板强调提供患者背景、症状、就诊场景和具体问题，部分要求引用机构批准的流程；页面将当时的产品描述为面向医院、为符合 HIPAA 要求的使用而设计的安全工作区。
+页面汇集支持日常临床工作的 AI 资源，核心是 ChatGPT for Healthcare——一个面向医院服务方、按 HIPAA 合规设计的 secure workspace，可从可信医学来源提供带引用的答案，支持起草临床文书、准备事先授权和汇总患者信息等任务。页面提供九类临床场景的示例提示与可填空模板，涵盖诊断检查选择、鉴别诊断、制定诊疗计划、书写病历、患者教育与随访交代、出院交接、指南证据核查、临床文献检索应用，以及结合本机构诊疗路径指导决策。
 
-**阅读价值：**可作为临床团队设计提示词和辅助文书流程的参考，帮助明确输入信息、输出结构与所需证据来源。
+**阅读价值：**临床医生可直接套用这些提示模板，将其角色、患者情况、诊疗场景填入后生成结构化的诊断思路、病历文书、交接摘要或患者版随访说明，减少行政文书负担，把更多时间用于患者。
 
-**证据与限制：**示例是使用模板，没有展示真实患者验证、诊断准确率或临床结局；不能据此确认诊疗建议正确、行政负担已下降，或具体部署已符合全部合规要求。
+**证据与限制：**页面为提示模板与使用指南，不含模型性能评测数据或临床结局验证；输出为带引用的参考性内容，诊断与治疗决策仍需临床医生审核确认；HIPAA 合规使用面向美国医院环境。
 
 [原文](https://openai.com/academy/healthcare)

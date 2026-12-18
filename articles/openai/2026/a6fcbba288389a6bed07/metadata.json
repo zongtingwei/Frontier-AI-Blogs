@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:42.705Z",
+  "sitemap_lastmod": "2026-12-17T21:39:06.067Z",
   "title": "Introducing Trusted Contact in ChatGPT",
   "published_at": "2026-05-07",
-  "last_attempt_at": "2026-12-17T03:23:48+00:00",
+  "last_attempt_at": "2026-12-18T01:50:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "c7f92171c7832092eb1d6473ac5bf5801643778f7f066527498c8f9753d69709",
-  "word_count": 1250,
+  "word_count": 1082,
   "tags": [
     "llm",
     "life-sciences"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
-  "last_checked_at": "2026-12-17T03:23:49+00:00",
+  "last_checked_at": "2026-12-18T01:50:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

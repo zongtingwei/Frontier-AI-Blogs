@@ -1,17 +1,17 @@
-# Governance of superintelligence
+# Governance of Superintelligence
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-05-22
 
-The article proposes three initial directions for governing superintelligence: coordinating leading developers, building an international oversight body akin to the IAEA, and solving technical safety problems. It recommends inspections, audits, and deployment constraints for projects exceeding capability or compute thresholds, while exempting below-threshold companies and open-source projects from such heavy regulation. For the behavior boundaries and deployment of the most powerful systems, the authors argue for strong public oversight, while acknowledging that democratic decision-making mechanisms remain undecided.
+OpenAI outlines its initial thinking on governing superintelligence—future systems well beyond AGI—claiming AI could exceed expert-level performance in most domains within a decade. It proposes three points: leading developers should coordinate and slow the growth rate of frontier capabilities; an international agency like the IAEA should inspect, audit, and restrict deployment of projects above capability or compute thresholds, using compute and energy tracking; and technical research on making superintelligence safe is still needed. Models below significant capability thresholds and open-source projects would not need such regulation, deployment decisions for the most powerful systems should have democratic oversight, and the authors argue halting development would require global surveillance and may not be feasible.
 
 ## Practical use
 
-Offers a policy framework that scales governance intensity by capability thresholds and places international coordination, technical alignment, and public participation in one structure.
+Shows the concrete governance framework OpenAI proposed at the time (capability/compute thresholds, the international agency's role, compute and energy tracking, and regulatory exclusions), useful for tracing the intellectual origins of later AI regulation in various countries.
 
 ## Evidence and limitations
 
-These are forward-looking claims; the timing and societal impact of superintelligence are author judgments. No executable designs are given for the international institution, thresholds, or democratic mechanisms.
+This is an opinion/position piece, not a technical paper; its timeline predictions and governance proposals are official conceptions with no experimental evidence, and their implementability has not been tested in practice.
 
 [Source](https://openai.com/index/governance-of-superintelligence)

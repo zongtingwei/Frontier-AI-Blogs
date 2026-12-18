@@ -1,0 +1,44 @@
+{
+  "id": "2a02f058de2508065992",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "How T-Mobile uses Claude to reimagine the customer experience",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:34+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+  "description": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "49bdc9699d7a136396bd87a020dda0ad92c76fe59650f7ea106651787ce7645e",
+  "word_count": 1199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+  "last_checked_at": "2026-12-18T01:49:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude helps turn those requirements into code that follows T-Mobile's standards, along with unit tests that check each piece works as intended."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:39+00:00",
+  "content_updated_at": "2026-12-18T01:49:39+00:00",
+  "path": "articles/anthropic/2026/2a02f058de2508065992",
+  "classification_input_hash": "05fdbb59f8a86dd0294e162418bb6f2f96ae8a71eb6af1855ab874f1c57310e0"
+}

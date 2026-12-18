@@ -1,30 +1,30 @@
 ---
 article_id: aa725438d590ef1e5657
-source_content_hash: 002e2c1b785f1e427c73326e9e723e2bac77f0a4d7fd0131d38949b8a82a3be9
-source_summary_hash: 922e1218914582d6e40640dd72a3cddabc3960deea7b446b3cc0f31423da9cce
-generated_at: '2026-11-13T10:56:19+00:00'
+source_content_hash: 400eb9492ede238cb01d06ca583533dbdcfe41ad6f91c61504e719e7882287c5
+source_summary_hash: ec85c2cd60b5d0d85020539308198377e275c4a3e31b6939f66e581a412e1026
+generated_at: '2026-12-18T01:59:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Yet even these specialized algorithms can easily be broken by giving
-  more computational firepower to the attacker.
+source_anchor: adversarial examples can be printed out on standard paper then photographed
+  with a standard smartphone, and still fool
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: cfd603ee44da83579e23c721d04eaed7f7cedb29b59bd5c44d97bd54f047c6a9
+  checked_at: '2026-12-18T02:00:31+00:00'
+  input_hash: 78606f39e7a4683b715cac09dbe46f12c68c4a24b6f81168118339dce7206f7b
 ---
 
 # Attacking machine learning with adversarial examples
 
-The article explains how adversarial examples—deliberately crafted small input perturbations—trick image classifiers and reinforcement learning policies, including attack instances that remain effective after being printed and photographed. It analyzes the defenses of its time, such as adversarial training, defensive distillation, and gradient masking, arguing that hiding useful gradients does not eliminate misclassification regions and that attackers can still use surrogate models for transfer attacks. The core issue emphasized is whether a defense can withstand an adaptive attacker who knows its mechanisms.
+This OpenAI blog explains adversarial examples: inputs deliberately crafted to make machine learning models err, such as a panda image perturbed so a classifier labels it a gibbon with high confidence. Citing research available at the time, it notes that adversarial examples can be printed on paper and photographed with a standard smartphone yet still fool classifiers, and can attack widely used reinforcement learning algorithms including DQN, TRPO, and A3C. It describes two then-current defenses (adversarial training and defensive distillation), and explains why gradient masking fails because attackers can train substitute models for transfer attacks.
 
 ## Practical use
 
-Helps distinguish genuine robustness from apparent security caused merely by attacks being hard to optimize, and serves as a reference for designing evaluations that include black-box transfer and adaptive attacks.
+Readers learn how adversarial attacks operate across image, physical, and RL settings, why weight decay and dropout are not effective defenses, and can use the open-source CleverHans library to test model vulnerability plus available implementations and tutorials for adversarial training.
 
 ## Evidence and limitations
 
-Judgments about defense effectiveness reflect the research landscape at the article's time of publication; the self-driving road sign risk is a hypothetical scenario, not a verified real-world incident or attack result demonstrated in the article.
+Claims about attack effectiveness, printable attacks, and RL algorithm vulnerability cite published research from that time and reflect experimental-setting results. The blog states all tested defenses were non-adaptive and could be bypassed by stronger attackers, so conclusions on defense effectiveness apply only to the methods then available.
 
 [Source](https://openai.com/index/attacking-machine-learning-with-adversarial-examples)

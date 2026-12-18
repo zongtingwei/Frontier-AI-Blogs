@@ -8,6 +8,8 @@ AI resources for clinical workflows and decision support.
 
 This page brings together practical examples of how AI can support day-to-day clinical work. Whether you’re exploring early use cases or supporting teams already deploying AI, these prompts and guides are designed to help you move forward with confidence.
 
+## Prompts for clinicians
+
 Clinicians spend significant time searching for evidence, reconciling guidelines, and documenting care—time that could be spent with patients. [ChatGPT for Healthcare](https://openai.com/solutions/healthcare/) is a secure workspace built for hospital providers and designed for HIPAA-compliant use, providing cited answers from trusted medical sources.
 
 It can support tasks like drafting clinical documentation, preparing prior authorizations, and summarizing patient information—helping reduce administrative overhead and improve focus on care.

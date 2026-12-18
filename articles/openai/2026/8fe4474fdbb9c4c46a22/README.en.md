@@ -4,14 +4,14 @@
 
 Published: 2026-09-21
 
-Higgsfield AI uses GPT-6 Astra in its video advertising creative workflows and internal feature development. Customers can use prompts to explore new directions from existing ads and country-specific versions, illustrated in the article by a request to generate 100 variants. The company says a single engineer can deliver new exploratory features within a day, attributing the speed to the model's multi-step, long-horizon task planning and close collaboration between its creative team and engineers.
+The post describes how Higgsfield AI uses GPT-6 Astra to improve video ad creation: users can make requests like generating 100 new variants of the top-performing ad, and the model produces customized ad versions for different countries. Internally, the company relies on Astra's long-horizon task planning, with a single engineer delivering new exploration features within one day.
 
 ## Practical use
 
-Provides a concrete example of applying the model to ad variant exploration and product development, useful for small businesses and creative tool teams designing workflows.
+Shows how a video ad platform applies GPT-6 Astra to ad variant generation and internal feature development acceleration, offering a reference case for small-business video ad creation and engineering task planning.
 
 ## Evidence and limitations
 
-The one-day delivery figure is company self-reported, with no details on feature complexity, quality, or maintenance costs. The 100 variants are an example request, and there is no verification of ad conversion rates or sales growth.
+The content is a company self-reported case published by OpenAI; delivery speed and ad effectiveness are company-reported, with no independent evaluation data, and the statements at the time do not reflect current product status.
 
 [Source](https://openai.com/index/higgsfield-from-prompt-to-production-with-astra)

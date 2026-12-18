@@ -1,29 +1,30 @@
 ---
 article_id: 62379661ee74ac358b96
-source_content_hash: 755683fc38ae5c3a2d4704c8ab2fdb650cb34c09721d9c17b370f78a97b4c654
-source_summary_hash: cf9188f53a4cc4e991d5c32c47033049e21c67e528c786b93f928780021cbfae
-generated_at: '2026-11-13T10:48:21+00:00'
+source_content_hash: 21be181e29f0941ff205338f631e0f32f7048bea9f11a73fbe3cbabd791a6154
+source_summary_hash: ef8369bdf0b749c45e642798aa7fa60b8969d8374c5033f6b6aff0cfe04a5ed6
+generated_at: '2026-12-18T01:58:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It’s useful for both quick orientation and for deeper, multi-step investigations.
+source_anchor: Search is best for fast orientation. It pulls in up-to-date information
+  from the web and summarizes it with citations
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: b27eefd4baaeb084e5a8bf5f89820b15dce3098cb10c867c2c97de091204d1a5
+  checked_at: '2026-12-18T02:00:50+00:00'
+  input_hash: 346e0c1ea506565c4fbd321b48a530147141d4af19076b514a94ef8186083d82
 ---
 
-# ChatGPT for research
+# ChatGPT for Research: A Guide to Using ChatGPT to Support Research
 
-The article outlines a basic workflow for using ChatGPT to support research: clarifying the question, formulating sub-questions, gathering and comparing sources, and producing cited briefs or reports. It positions Search as a way to quickly catch up on current information and Deep research as multi-step investigation that decomposes questions, evaluates multiple sources, and synthesizes results. It suggests proposing a research outline and source strategy up front, providing citations for key claims, and separately listing unknowns, disputes, and data limitations.
+This is a guide page on OpenAI Academy about using ChatGPT for research. It describes two methods: Search, suited for quick orientation, which pulls up-to-date information from the web and summarizes it with citations; and Deep Research, suited for multi-step questions, which can break a question into sub-questions, gather and evaluate sources across threads, and synthesize structured deliverables. Practical tips include first requesting a research outline, asking for citations on key claims and checking source quality, requesting a "what's missing" section, and using follow-up prompts such as "dig deeper on X," "verify Y," and "compare A with B."
 
 ## Practical use
 
-Works as a research-delegation template, making sub-questions, source-quality criteria, evidence gaps, and summary deliverables explicit for easier review and targeted follow-up.
+Readers can quickly get started using ChatGPT for research by following the steps and prompt templates listed on the page, such as generating a research outline, requesting citations, producing a one-page summary, and deepening or comparing conclusions with targeted follow-ups.
 
 ## Evidence and limitations
 
-It is a brief feature and method introduction with no measured results on research accuracy, coverage, or speed; citations and structured output do not by themselves guarantee source reliability or correct conclusions.
+The page is a brief official introductory guide that only describes the features and usage advice; it provides no concrete case studies, evaluation data, or validation of application results.
 
 [Source](https://openai.com/academy/research)

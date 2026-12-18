@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-10T17:20:09.400Z",
+  "sitemap_lastmod": "2026-12-18T01:36:41.718Z",
   "title": "Improving language model behavior by training on a curated dataset",
   "published_at": "2021-06-10",
-  "last_attempt_at": "2026-12-11T02:59:41+00:00",
+  "last_attempt_at": "2026-12-18T01:51:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improving-language-model-behavior",
@@ -25,25 +25,24 @@
     "https://github.com/openai/gpt-3/blob/master/model-card.md"
   ],
   "language": "en-US",
-  "content_hash": "bcd921634124af3f91ec69be2c26db1b059db112bb18933447fbf88d76114795",
-  "word_count": 1345,
+  "content_hash": "409a21e64d60390f729ec1a0229f5cbb8de573cb424510f83767d38f9ad95f2a",
+  "word_count": 1416,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "we can improve language model behavior with respect to specific behavioral values by fine-tuning on a curated dataset"
+    "llm": "improve language model behavior with respect to specific behavioral values by fine-tuning on a curated dataset of \\<100 examples"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-language-model-behavior",
-  "last_checked_at": "2026-12-11T02:59:46+00:00",
+  "last_checked_at": "2026-12-18T01:51:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:44+00:00",
-  "content_updated_at": "2026-11-13T05:06:44+00:00",
+  "content_updated_at": "2026-12-18T01:51:45+00:00",
   "path": "articles/openai/2021/49090b5da7f8294943b4",
   "feed_published_at": "2021-06-10",
-  "classification_input_hash": "73ab25208aaf55b158d253ed8022ee7161dc735320612c3076e93987ce2674fa",
   "aliases": [],
   "resource_links": [
     {
@@ -73,5 +72,6 @@
   ],
   "page_published_at": "2021-06-10",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "58d80d7f3080f51c3123ee31d32aa1496f19a6f737f5a2336f43e61bfea8815c"
 }

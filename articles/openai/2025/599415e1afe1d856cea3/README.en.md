@@ -4,14 +4,14 @@
 
 Published: 2025-03-06
 
-The article describes Factory embedding o1, o3-mini, and GPT-4o into software development workflows, assigning models by task needs for reasoning depth, speed, and accuracy across code exploration, prioritization, architecture planning, and execution. The platform dynamically aggregates code, documentation, and issue-tracking information to reduce developers' tool switching. The company reported 2-4x faster feature development cycles and 60% less time spent on context switching, and is exploring reinforcement fine-tuning and more autonomous engineering agents.
+Factory embeds OpenAI o1, o3-mini, and GPT-4o into its software development workflow, assigning models by task: o3-mini for faster codebase exploration and bug triage, o1 for architecture planning, and a mix of models for code generation and review, using predicted outputs to cut latency by about 50%. The company reports 2–4x faster feature development cycles, 60% less context-switching time, and over 10 hours saved per developer per week. It is also experimenting with reinforcement fine-tuning of o3-mini for code re-ranking.
 
 ## Practical use
 
-Useful for studying multi-model task allocation and context aggregation, especially how to organize retrieval, planning, and code changes into a continuous workflow.
+Offers a reference for matching models to development stages (exploration, triage, planning, execution) and balancing speed versus reasoning ability, plus a concrete example of per-task model routing in engineering practice.
 
 ## Evidence and limitations
 
-Efficiency gains are company-reported without disclosed samples, baselines, or statistical methods; reinforcement fine-tuning is experimental, and broader autonomous development is a future direction.
+The efficiency gains are Factory's own self-reported figures, not independently verified; the post is a vendor case study without disclosed evaluation methods.
 
 [Source](https://openai.com/index/factory)

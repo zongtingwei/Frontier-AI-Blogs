@@ -1,0 +1,43 @@
+{
+  "id": "d17bd20c43cb31883adb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:46+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "title": "Inside our project to curb stop-and-go traffic",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction",
+  "description": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+  "author": {
+    "@type": "Person",
+    "name": "Hannah Hunt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1af56d1fe97dd5018fdfd9b79070863c37779ad1069a6740c1b696fa96542390",
+  "word_count": 714,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction",
+  "last_checked_at": "2026-12-18T01:49:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:32+00:00",
+  "content_updated_at": "2026-12-18T01:49:32+00:00",
+  "path": "articles/google/2026/d17bd20c43cb31883adb",
+  "classification_input_hash": "6e79433bffc2bb460b652af517f60611953af5e20844a4bc4590c5dd8a313f87"
+}

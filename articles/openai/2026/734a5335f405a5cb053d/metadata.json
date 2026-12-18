@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-07T04:17:03.155Z",
+  "sitemap_lastmod": "2026-12-17T22:26:02.352Z",
   "title": "ChatGPT for managers",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:04:59+00:00",
+  "last_attempt_at": "2026-12-18T01:50:30+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/managers",
   "description": "Learn how managers use ChatGPT to prepare for conversations, write clear feedback, stay organized, and improve team effectiveness.",
@@ -24,31 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "35ad0594c5b0ec627f0522a556138764cc22511a874b959cf4cfb234e418535c",
-  "word_count": 825,
+  "content_hash": "6aa6091c5e4aa67134b43f81bea8a00ae7077616f81f8f49f24aeeb0be662e94",
+  "word_count": 819,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "ChatGPT helps standardize templates and checklists so nothing falls through the cracks"
+    "productivity": "creating reusable templates for recurring tasks like 1:1 agendas, interview kits, onboarding plans, and performance documentation."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/managers",
-  "last_checked_at": "2026-12-13T10:05:01+00:00",
+  "last_checked_at": "2026-12-18T01:50:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:33+00:00",
-  "content_updated_at": "2026-11-13T05:15:33+00:00",
+  "content_updated_at": "2026-12-18T01:50:36+00:00",
   "path": "articles/openai/2026/734a5335f405a5cb053d",
-  "classification_input_hash": "e64dbaf84007ef5ee0565064eba603d0a16f805e0c632158852934466634e2cd",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "c6d3230332f064ff0a64031377c46c2e2ca227b9cae6a10ce2dd9a3469b2dcf1"
 }

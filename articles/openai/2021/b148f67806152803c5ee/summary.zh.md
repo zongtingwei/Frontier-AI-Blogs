@@ -1,22 +1,28 @@
 ---
 article_id: b148f67806152803c5ee
-source_content_hash: 9a5166dfda0b4f32419bd67463f6752972ff6c752d8c9cf276f755d41a2d5910
-generated_at: '2026-11-13T06:42:40+00:00'
+source_content_hash: 72923fa7ff2b93b7d54c97403cb1f97941a7d1442c6091afecab90a141b2234a
+generated_at: '2026-12-18T01:57:30+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 835fb86f10d02a
-source_anchor: Over 300 applications are delivering GPT‑3–powered search, conversation,
-  text completion, and other advanced AI features
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 72923fa7ff2b93b7d54c
+source_anchor: more than 300 applications are now using GPT-3, and tens of thousands
+  of developers around the globe are building on our platform
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:30+00:00'
+  source_content_hash: 72923fa7ff2b93b7d54c97403cb1f97941a7d1442c6091afecab90a141b2234a
+  reading_scope: full_text
 ---
 
-# GPT‑3 驱动新一代应用
+# GPT-3 驱动超 300 个应用的官方介绍页
 
-文章介绍 OpenAI API 推出九个月后的应用生态：当时已有超过300款应用使用 GPT‑3，覆盖搜索、对话、文本补全等场景。Viable 用它归纳客户反馈，Fable Studio 生成虚拟角色对话，Algolia 将其用于自然语言检索，并报告了特定新闻语料测试中的效果。文章还介绍当时的问答、分类和增强搜索端点，以及上线审核、内容过滤和提示词示例库。
+博客介绍 OpenAI API 上线九个月后，已有超过 300 个应用使用 GPT-3，全球数万名开发者在其平台上构建，平台日均生成 45 亿词。文中举例：Viable 用 GPT-3 从客户反馈中提炼主题与情感摘要；Fable Studio 用其生成虚拟角色对话；Algolia Answers 在 210 万篇新闻文章测试中达到 91% 以上精度，回答复杂自然语言问题的准确率是 BERT 的四倍。博客同时介绍了 Answers、Classifications、增强搜索等端点、内容过滤器、提示示例库，并征集生产力、医疗生物、气候能源、教育科技四类新应用。
 
-**阅读价值：**提供反馈分析、互动叙事和语义搜索三类产品案例，可参考其通过少量示例和检索上下文组织模型输入的方式。
+**阅读价值：**可了解 GPT-3 API 早期在客户反馈分析、对话角色、语义搜索等场景的具体用法，以及无需微调的端点功能和安全审核机制，用于评估基于提示的应用设计思路。
 
-**证据与限制：**应用规模和检索表现来自官方及合作方报告；Algolia 的测试结果不能泛化为所有搜索任务的性能，当时的端点与接入政策也不代表当前状态。
+**证据与限制：**数据为官方自报，截至博客发布时；Algolia 的精度结果来自其在自有新闻文章集上的测试，属企业自报效果，不构成独立评测。
 
 [原文](https://openai.com/index/gpt-3-apps)

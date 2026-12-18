@@ -4,14 +4,14 @@
 
 Published: 2026-11-05
 
-The article describes Cult.fit using Codex to unify engineering development standards and extending it to incident investigation, security checks, employee data analysis, and internal tool building, with engineers still reviewing suggested fixes. The company reports that non-engineering teams built more than 20 internal apps within months, rebuilding one internal software capability saved over $100,000 in annual software fees, and AI customer service workflows cut support costs by more than 50%. The article also covers voice fitness coaching built through the OpenAI API and rollout measures such as training, Q&A sessions, and engineering support.
+Indian fitness company Cult.fit adopted Codex as its unified software development platform and later extended it beyond engineering: non-engineering teams now do their own data analysis and have built more than 20 internal applications, and one engineer rebuilt internal dashboard features in a weekend. The company says it saves over $100,000 per year in software costs. It also built a voice-interactive AI Trainer using GPT Realtime via the OpenAI API and connected AI agents to the Sprinklr customer service platform to handle requests such as penalty waivers, officially reporting customer support costs down by more than 50%.
 
 ## Practical use
 
-Shows the organizational scaffolding enterprises need to roll out coding agents, offering a reference for unified repository standards, leadership practices, fixed Q&A sessions, and engineers supporting business teams.
+Shows concrete practices for rolling coding agents out from engineering to the whole organization: unified repos and coding standards, SRE and security agents, spec-driven development, hackathons and leadership training, twice-weekly office hours, and embedding engineers in business teams.
 
 ## Evidence and limitations
 
-The application counts, cost savings, and customer service reductions are company-reported, with no full cost accounting or comparison methods disclosed. The claim that a project would originally have taken more than a year is the owner's estimate, and the voice fitness feature has no health or training effectiveness validation.
+All figures (20+ apps, $100k savings, 50% cost reduction, roughly 20% of gym members using the AI Trainer) are company-reported and independently unverified. The post is an official OpenAI case study and does not generalize to typical tool effectiveness or costs.
 
 [Source](https://openai.com/index/cultfit-builds-with-codex)

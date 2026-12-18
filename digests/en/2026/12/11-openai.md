@@ -51,7 +51,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2022&#8209;06&#8209;13 | [AI-written critiques help humans notice flaws](../../../../articles/openai/2022/6c478793ad50e2d4bb92/README.en.md) | [↗](https://openai.com/index/critiques) | [Chinese](../../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) |
+| 2022&#8209;06&#8209;13 | [AI-Written Critiques Help Humans Notice Flaws](../../../../articles/openai/2022/6c478793ad50e2d4bb92/README.en.md) | [↗](https://openai.com/index/critiques) | [Chinese](../../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) |
 
 </details>
 
@@ -60,7 +60,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2022&#8209;01&#8209;27 | [InstructGPT: aligning language models to follow instructions with RLHF](../../../../articles/openai/2022/87477ad8b4769c320a36/README.en.md) | [↗](https://openai.com/index/instruction-following) | [Chinese](../../../../articles/openai/2022/87477ad8b4769c320a36/README.md) |
+| 2022&#8209;01&#8209;27 | [Aligning language models to follow instructions](../../../../articles/openai/2022/87477ad8b4769c320a36/README.en.md) | [↗](https://openai.com/index/instruction-following) | [Chinese](../../../../articles/openai/2022/87477ad8b4769c320a36/README.md) |
 
 </details>
 
@@ -96,7 +96,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2020&#8209;06&#8209;17 | [Image GPT (iGPT): Unsupervised image feature learning with GPT-2 architecture over raw pixel sequences](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.en.md) | [↗](https://openai.com/index/image-gpt) | [Chinese](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) |
+| 2020&#8209;06&#8209;17 | [Image GPT (iGPT): Unsupervised image feature learning with the GPT-2 sequence transformer](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.en.md) | [↗](https://openai.com/index/image-gpt) | [Chinese](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) |
 
 </details>
 

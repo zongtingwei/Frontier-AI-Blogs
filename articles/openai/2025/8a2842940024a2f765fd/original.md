@@ -14,6 +14,8 @@ Channel NewsAsia (CNA) is a global news network based in Singapore that reaches 
 
 We spoke to Walter Fernandez about the journey CNA is taking with AI, how it’s transforming the way its journalists work with AI and what the future looks like within the newsroom with AI.
 
+### Walter, today, every part of the newsroom at CNA is using AI. Looking back to when you were first starting this journey, what was the vision you had, and how does it compare to where you are today?
+
 We started experimenting with AI back in 2019—long before ChatGPT took the world by storm. Even then, we saw tremendous potential for AI to transform newsrooms. At that time, most editors saw AI as an assistive technology, something on the side to help them.
 
 I have a more aggressive view. First, AI capabilities are growing exponentially. Second, AI will fundamentally reshape how newsrooms operate—more so than the social media disruption two decades ago. Third, AI will become a foundational backbone technology.
@@ -34,6 +36,8 @@ Second, we used OpenAI’s advanced reasoning models to analyze election campaig
 
 That’s what excites us about ChatGPT—the ability to do things in the newsroom we simply couldn’t do before.
 
+### That’s a powerful example. And for citizens, having accurate, timely information during elections is critical. But I remember that at the beginning, there was some hesitation in your newsroom about AI tools. How did you shift the culture and get buy-in?
+
 The turning point was finding the first real newsroom use case. We asked journalists “what is your biggest pain point”. There were many, but one stood out—covering Parliament.
 
 Parliament sittings can be long and arduous. So we built “Parliament AI.” It could recognize the faces of over 90 MPs, transcribe speeches, generate searchable summaries—all of which helped our journalists cover Parliament more efficiently.
@@ -41,6 +45,8 @@ Parliament sittings can be long and arduous. So we built “Parliament AI.” It
 “When reporters saw AI solving a real challenge, everyone came on board. Then it became a matter of prioritizing which pain points to address next.”
 
 To date, it’s incredible to see that the team has created over twenty custom GPTs, including a general purpose GPT “Newsroom Buddy” to help journalists brainstorm ideas and check against the CNA style guide. This has been one of the most popular GPTs so far.
+
+### One of the things I’ve noticed is how your newsroom has changed—not just workflows, but culture. Looking ahead, not just for CNA but for the media industry globally, how do you see AI adoption evolving?
 
 “Enablement and culture are critical pillars of how you use AI in the newsroom, and they take time. The most important thing is mass adoption.”
 

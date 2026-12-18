@@ -1,30 +1,30 @@
 ---
 article_id: 7b59156166923ff4f603
-source_content_hash: d68dda602adc0aa1976f73704a691727729ff2fdadaabb458bac17e3e7ddfd1a
-source_summary_hash: 354008ff03fc36405a0dd12bb2273c2dd39ef319e7d08306fc06d63588a48d6c
-generated_at: '2026-11-13T10:58:13+00:00'
+source_content_hash: b7b4e034e0fa03f5cdce57835513d3ee4ebf7050f7b6d77987f5e001c6cc8f0f
+source_summary_hash: 39c09c13b388acef3511e03a9a8636da6999ce7d0a7813aa4b8ad286980fe64c
+generated_at: '2026-12-18T01:58:49+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Matrix orchestrates multiple AI agents in parallel, leveraging OpenAI’s
-  o3‑mini, o1, and GPT‑4o all at once.
+source_anchor: Hebbia with o1 achieves 92% accuracy—up from 68% with out-of-the-box
+  RAG
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:58:14+00:00'
-  input_hash: 5f26add90946800ee75af988e2c4ed98dc4566d88f410c3f1a594f0f95266345
+  checked_at: '2026-12-18T02:00:27+00:00'
+  input_hash: 1741f8a42210256f9796be787350ab74023777df8763b0fbbac31ae9759ea2ec
 ---
 
-# Hebbia Says OpenAI-Powered Deep Research Automates 90% of Finance and Legal Work
+# Hebbia Matrix Automates Finance and Legal Research Using OpenAI Models
 
-The article describes Hebbia's Matrix platform, which orchestrates multiple agents in parallel with OpenAI models to decompose tasks, process offline finance and legal documents in full text, and produce cited syntheses. The company reports that in its stated benchmark, accuracy combined with o1 reached 92%, versus 68% for out-of-the-box RAG, and cites time savings in deal analysis and contract review. The headline claim of 90% work automation and 'infinite' effective context are company statements from this case.
+The post describes Hebbia's multi-agent platform Matrix, which runs OpenAI's o3-mini, o1, and GPT-4o in parallel through a distributed orchestration engine that replaces traditional RAG, offering an effectively unlimited context window for offline documents. Combined with o1, Hebbia reports 92% accuracy on a benchmark covering quantitative and qualitative tasks, versus 68% for out-of-the-box RAG. The blog claims it can automate 90% of finance and legal work, citing customer figures such as investment bankers saving 30–40 hours per deal and a law firm cutting credit agreement review time by 75%.
 
 ## Practical use
 
-Offers a design reference for private-document analysis using multi-agent orchestration, per-task model assignment, and full-text evidence integration, useful for thinking through complex due diligence and contract analysis workflows.
+Shows how multi-agent orchestration addresses retrieval over offline professional documents, with concrete efficiency gains and quantified results in finance, private credit, private equity, and legal review.
 
 ## Evidence and limitations
 
-Benchmark sample size, scoring details, and independent verification are not disclosed; the automation percentage and customer time-savings cannot be generalized to the whole industry, and 'infinite' context is not a proven absence of resource limits.
+The accuracy and automation figures come from Hebbia's own benchmarks and customer cases and are not independently verified; time savings vary by use case, and features and data reflect the blog's publication date, not the current state.
 
 [Source](https://openai.com/index/hebbia)

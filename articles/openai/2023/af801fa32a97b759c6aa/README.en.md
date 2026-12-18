@@ -4,14 +4,14 @@
 
 Published: 2023-02-01
 
-The article recounts the initial pilot launch of the ChatGPT Plus subscription, priced at $20 per month, with benefits including general access even during peak hours, faster response times, and priority access to new features and improvements. OpenAI stated it would continue offering free access, using subscription revenue to support availability. The post also summarized user purposes such as content writing, coding, and learning, teased an API waitlist, and said it was exploring lower-cost plans, business plans, and data packs.
+OpenAI announced a pilot subscription plan, ChatGPT Plus, for ChatGPT at $20 per month, offering general access even during peak hours, faster response times, and priority access to new features and improvements. OpenAI stated it would continue offering free access, with subscription revenue supporting free-service availability, and that it planned to refine and expand the offering based on feedback. At the time, a ChatGPT API waitlist was being prepared, and lower-priced plans, business plans, and data packs were being explored.
 
 ## Practical use
 
-Serves as a historical record of ChatGPT's early subscription model, showing how paid benefits were designed around access, speed, and priority for new features.
+Documents the original pricing, subscription benefits, and the stated coexistence of free and paid tiers at launch, useful as a record of the plan's initial official positioning.
 
 ## Evidence and limitations
 
-The page explicitly covers the original launch; the price and benefits should not be treated as current plan information, and the future plans and user purposes do not constitute performance guarantees.
+This is the original launch post; the official blog notes that current plans and features should be checked in the latest documentation. The benefits described reflect launch-time conditions, and lower-priced plans and data packs were explicitly still under exploration and not yet available.
 
 [Source](https://openai.com/index/chatgpt-plus)

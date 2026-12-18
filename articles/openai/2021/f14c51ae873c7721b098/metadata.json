@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-09T23:37:07.474Z",
+  "sitemap_lastmod": "2026-12-18T01:02:30.317Z",
   "title": "DALL·E: Creating images from text",
   "published_at": "2021-01-05",
-  "last_attempt_at": "2026-12-10T07:38:01+00:00",
+  "last_attempt_at": "2026-12-18T01:51:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e",
@@ -43,25 +43,24 @@
     "https://www.ijcai.org/Proceedings/91-1/Papers/006.pdf"
   ],
   "language": "en-US",
-  "content_hash": "0b093b7707cc84373cfc79527884caf6aa3f551079188499da3bf3e9036a7e7a",
-  "word_count": 1764,
+  "content_hash": "e4bf1245daf8c8af8c972ecdb6804acc6a6d0f670ad24680cced74e5b4ee6812",
+  "word_count": 2282,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "DALL·E is a simple decoder-only transformer that receives both the text and the image as a single stream of 1280 tokens—256 for the text and 1024 for the image—and models all of them autoregressively."
+    "llm": "DALL·E is a 12-billion parameter version of GPT‑3 trained to generate images from text descriptions, using a dataset of text–image pairs."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e",
-  "last_checked_at": "2026-12-10T07:38:04+00:00",
+  "last_checked_at": "2026-12-18T01:51:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:22+00:00",
-  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-12-18T01:51:47+00:00",
   "path": "articles/openai/2021/f14c51ae873c7721b098",
   "feed_published_at": "2021-01-05",
-  "classification_input_hash": "4e1193279eda5e51376150108cb8af088feb3f6a72630a4a69345af5f6c7d216",
   "aliases": [],
   "resource_links": [
     {
@@ -159,5 +158,6 @@
   ],
   "page_published_at": "2021-01-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1a99f765dd00dd665f6cd52563156de21d2236b7fc92cd197fd4dcf9f73a2046"
 }

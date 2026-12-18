@@ -1,21 +1,28 @@
 ---
 article_id: 4ceca03d184bca539b67
-source_content_hash: 556fcb04bdb9125d6ac837b360c3e26ebf46df3e445a3a11eeed680c3643c539
-generated_at: '2026-11-13T06:42:04+00:00'
+source_content_hash: fbc09a153ee05f406730dced5a28fed6faed5a8a5d7c710c7b435f37111bc819
+generated_at: '2026-12-18T01:56:43+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 483766c2265e10
-source_anchor: We are sharing what we learned from our conversations across 22 countries
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fbc09a153ee05f406730
+source_anchor: an OpenAI team led by our CEO Sam Altman traveled to 25 cities across
+  6 continents
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:43+00:00'
+  source_content_hash: fbc09a153ee05f406730dced5a28fed6faed5a8a5d7c710c7b435f37111bc819
+  reading_scope: full_text
 ---
 
-# OpenAI全球交流之旅的观察与后续工作方向
+# OpenAI 全球对话见闻：22 国交流的收获与后续计划
 
-文章总结OpenAI团队在四周内走访六大洲、22个国家和25座城市，与用户、开发者、政策制定者及公众交流的观察。受访者期待AI改善教育、医疗和工作效率，也担忧错误信息、就业冲击及安全风险。公司据此提出加强本地文化适配、非英语表现和可负担性，完善部署前评估、内容来源追踪与公众参与，并支持AI素养、创作者和社会经济影响研究。
+博客介绍 OpenAI 团队在五六月用四周时间到访 6 大洲 25 个城市、覆盖 22 个国家，与用户、开发者、政策制定者和公众交流。文中总结了四点收获：各地用户已用其工具做出有价值的应用（如尼日利亚学生用 ChatGPT 拆解学习难点、新加坡公务员提升公共服务效率）；各社区对教育、医疗、经济增长抱有共同期待，同时担忧错误信息、经济冲击和安全风险；各国政策制定者关注安全部署并希望与 AI 实验室持续对话、探索全球治理框架；公众关心其数据使用等核心价值。官方报告后续将聚焦产品本地化与多语言改进、强基础模型的治理实践（如部署前安全评估和对抗测试），以及扩展 AI 素养与创作者支持。
 
-**阅读价值：**帮助理解产品本地化、公共参与和前沿模型治理如何进入企业议程，可为整理不同地区利益相关方的需求与风险关切提供参考。
+**阅读价值：**了解 OpenAI 当时从全球用户、开发者与政策制定者处收集的主要反馈，以及其官方宣布的产品本地化、模型治理和 AI 素养三方面工作方向，可作为了解该公司全球交流过程与治理立场的原始材料。
 
-**证据与限制：**内容是公司对交流活动的定性总结，没有代表性抽样、完整访谈资料或量化民意结果；后续工作多为方向与承诺，不能视为已实现成效。
+**证据与限制：**这是 OpenAI 官方一手叙述，引用的用户案例多为公开报道链接，未提供系统的调研方法或量化数据；所述后续计划为当时表态，实际执行情况需另行核实。
 
 [原文](https://openai.com/index/insights-from-global-conversations)

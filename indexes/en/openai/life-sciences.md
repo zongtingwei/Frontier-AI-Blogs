@@ -82,7 +82,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers: Free Frontier Model Access for Academia](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;28 | [Scientific Computing in the Age of Agentic AI](../../../articles/openai/2026/824b5ba22f1e74f57103/README.en.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) | [Chinese](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) |
 | 2026&#8209;07&#8209;23 | [Launching Health in ChatGPT](../../../articles/openai/2026/bf70d809f9542eeef4af/README.en.md) | [↗](https://openai.com/index/health-in-chatgpt) | [Chinese](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty: Reward Program for Universal Biological-Risk Jailbreaks](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
@@ -125,7 +125,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;04&#8209;23 | [Introducing GPT-5.5](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-5) | [Chinese](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) |
 | 2026&#8209;04&#8209;22 | [Making ChatGPT better for clinicians](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.en.md) | [↗](https://openai.com/index/making-chatgpt-better-for-clinicians) | [Chinese](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.md) |
 | 2026&#8209;04&#8209;16 | [Introducing GPT-Rosalind for life sciences research](../../../articles/openai/2026/078f0d540d88f110b4f1/README.en.md) | [↗](https://openai.com/index/introducing-gpt-rosalind) | [Chinese](../../../articles/openai/2026/078f0d540d88f110b4f1/README.md) |
-| 2026&#8209;04&#8209;10 | [AI resources for healthcare workflows](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.en.md) | [↗](https://openai.com/academy/healthcare) | [Chinese](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.md) |
+| 2026&#8209;04&#8209;10 | [OpenAI Academy Healthcare: AI Prompt Templates and Guides for Clinical Workflows](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.en.md) | [↗](https://openai.com/academy/healthcare) | [Chinese](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.md) |
 
 </details>
 
@@ -300,7 +300,7 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;03&#8209;29 | [Navigating the Challenges and Opportunities of Synthetic Voices](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.en.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) | [Chinese](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) |
-| 2024&#8209;03&#8209;13 | [Healthify: Improving Food Logging and Health Coaching with OpenAI Models](../../../articles/openai/2024/719ea4e0bf68791853fb/README.en.md) | [↗](https://openai.com/index/healthify) | [Chinese](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) |
+| 2024&#8209;03&#8209;13 | [Healthify](../../../articles/openai/2024/719ea4e0bf68791853fb/README.en.md) | [↗](https://openai.com/index/healthify) | [Chinese](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) |
 | 2024&#8209;03&#8209;06 | [Lifespan: Using GPT-4 to Simplify Surgical Consent Forms](../../../articles/openai/2024/eef4ca315747d64481f4/README.en.md) | [↗](https://openai.com/index/lifespan) | [Chinese](../../../articles/openai/2024/eef4ca315747d64481f4/README.md) |
 | 2024&#8209;03&#8209;06 | [Paradigm: Using GPT-4 to Assist Clinical Trial Patient Screening](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.en.md) | [↗](https://openai.com/index/paradigm) | [Chinese](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.md) |
 

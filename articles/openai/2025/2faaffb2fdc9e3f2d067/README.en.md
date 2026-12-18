@@ -4,14 +4,14 @@
 
 Published: 2025-03-20
 
-Booking.com combines OpenAI models with its own listing, pricing, inventory, and review data to build travel planning experiences that understand natural-language requests. The company says the first AI Trip Planner prototype launched within 10 weeks, followed by smart filters, listing Q&A, review summaries, and reply assistance. Reported improvements include engagement, search efficiency, and support needs, though long-term performance data is still being collected.
+The blog describes how Booking.com integrated OpenAI's GPT models with its structured data (accommodations, pricing, inventory) and unstructured data like user reviews, launching an AI Trip Planner prototype in 10 weeks that supports open-ended travel requests in natural language and generates destination suggestions and itineraries. It later added Smart Filters (using GPT-4o mini to understand natural-language filters like 'sunset views'), Property Q&A (answering questions such as whether a crib is available), AI Review Summaries (summarizing thousands of reviews by themes like cleanliness and location), and Help Me Reply (auto-drafting host replies to guest messages with a reply score metric). Booking.com reports that the AI Trip Planner increased user dwell time, Smart Filters shortened search time, Property Q&A reduced customer service contacts, and review summaries improved booking decision efficiency.
 
 ## Practical use
 
-Shows how to map natural-language intent onto structured business data while incorporating unstructured content like reviews, informing product design for travel search, Q&A, and merchant communication.
+Shows engineering approaches for connecting LLMs to existing ML infrastructure and business data, mapping natural-language queries to structured fields (dates, locations, inventory), and the rollout paths and early metrics for features like review summaries and smart filters.
 
 ## Evidence and limitations
 
-Results are mainly company-reported, with no specific lift numbers, sample sizes, or controlled analysis; end-to-end capabilities like automatic rebooking or finding hotels after delays remain future ambitions.
+Effect data is self-reported by Booking.com, which says it is still collecting long-term performance data and provides no specific quantitative magnitudes; the content is promotional in nature and feature descriptions reflect the state at time of publication.
 
 [Source](https://openai.com/index/booking-com)

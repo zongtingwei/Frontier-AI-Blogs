@@ -1,30 +1,29 @@
 ---
 article_id: 86dbfdb5b436c283839e
-source_content_hash: 4260831e5a5b8c0334aebe80234922ec826e5279a8a48cd1625b095fda09e297
-source_summary_hash: 607b126793cb07d153f22a404deffad5021ee7a48b2e7c6cc2b5b8a98659df5c
-generated_at: '2026-11-13T10:45:42+00:00'
+source_content_hash: 9895e1bfa120c7d1664db379b75e2de55db6d2fc6417b24aacb8ec821ee8cb35
+source_summary_hash: d9197eedba0d7e00808ec846eb1c3ee4f2b7092953e438c2678b0ae9ca7f6497
+generated_at: '2026-12-18T01:58:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The reseller journey alone has more than 30 agents, covering everything
-  from registration
+source_anchor: autonomously resolves up to 80% of resellers’ operational requests
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: 5a8d48dc7fe4ddc6ebcd2a6f0c9a420a9d0ae6cf243886c08d56345f672f00b1
+  checked_at: '2026-12-18T02:00:26+00:00'
+  input_hash: 1147218faec727a9fa1f249a7c0f6e53e8f2fb5049bd312bf6ed127c225844db
 ---
 
 # How Grupo Boticário uses AI to strengthen human connections
 
-Grupo Boticário integrates OpenAI models with business rules into its own agent platform serving reseller recruitment and daily support, with the reseller journey alone involving over 30 agents. The company reports that since November 2025 the platform has covered all conversations across the app chat and WhatsApp Enterprise, with up to 80% autonomous resolution of operational requests and initial intake and screening of 90% of direct-sales leads. Business teams directly manage prompts and run A/B tests, with human handoff when purchase intent appears, freeing staff time for consultative service.
+Brazilian beauty group Grupo Boticário serves its reseller and franchise network via an in-house agent orchestration platform combining OpenAI foundation models with business rules and both generative and predictive AI. The reseller journey uses over 30 agents covering registration, first orders, and daily operations support; since November 2025 it handles all sessions on appchat and WhatsApp Enterprise, with AI autonomously resolving up to 80% of operational requests. AI also handles initial intake and qualification of 90% of direct-sales leads with 24-hour responses, escalating to humans when purchase intent appears, while sales, customer service, and support teams directly manage and iterate prompts daily with A/B testing.
 
 ## Practical use
 
-A process-design reference for multi-brand, multi-channel enterprises: separate lead screening from operational support, define human handoff conditions, and involve frontline teams in prompt iteration and answer validation.
+Offers a reference model for enterprise multi-agent customer service: separating lead qualification from operational support, defining handoff-to-human conditions early, using dedicated agents to verify other agents' output quality, and giving prompt management to front-line teams close to customers.
 
 ## Evidence and limitations
 
-Coverage and autonomous-resolution rates are company-reported, with no independent evaluation, error rates, or customer satisfaction comparisons provided. Covering all conversations does not mean all requests are resolved by AI.
+The figures are company-reported operational results specific to its multi-brand, multi-channel vertically integrated business; the 80% autonomous resolution rate and 90% lead coverage are official figures with no stated evaluation methodology, and results may not transfer to other companies.
 
 [Source](https://openai.com/index/grupo-boticario)

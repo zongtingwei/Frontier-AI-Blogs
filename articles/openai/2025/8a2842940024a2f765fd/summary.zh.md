@@ -1,22 +1,27 @@
 ---
 article_id: 8a2842940024a2f765fd
-source_content_hash: 848865bd9da41444895f93dab47d4cb6488986ec20a4605ff33aa5920671a59b
-generated_at: '2026-11-13T07:21:29+00:00'
+source_content_hash: fa17f5dcf1deeb3532a10599da2fc46b5cd590d5cbfe1e538ebd188ce5d6f44b
+generated_at: '2026-12-18T01:56:10+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ae36eea47ebf98
-source_anchor: We built internal GPTs with verified information to provide context
-  for stories.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fa17f5dcf1deeb3532a1
+source_anchor: it acted as a "second brain" for reporters. We built internal GPTs
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:10+00:00'
+  source_content_hash: fa17f5dcf1deeb3532a10599da2fc46b5cd590d5cbfe1e538ebd188ce5d6f44b
+  reading_scope: full_text
 ---
 
-# CNA 如何用 AI 改造新闻编辑室
+# CNA 主编谈新闻编辑部 AI 转型实践
 
-文章通过总编辑 Walter Fernandez 的访谈，介绍 CNA 将 AI 用于议会报道、选举资料分析及新闻编辑辅助的实践。团队以核实过的信息构建内部 GPT，并开发可识别议员、转录发言和生成可检索摘要的 Parliament AI；访谈还描述了模型发现可疑社交账号关联的案例。CNA 同时建立跨部门监督和人工参与流程，禁止在新闻报道及纪录片中使用克隆声音或 AI 生成画面。
+新加坡亚洲新闻台 CNA 主编 Walter Fernandez 在 OpenAI Executive Function 系列访谈中介绍其编辑部 AI 应用：2019 年开始试验，花一年制定 AI 准则并设跨职能监督与人机审核流程，禁止在新闻报道和纪录片中使用 AI 克隆语音和 AI 生成画面。新加坡大选报道中，团队用内部 GPT 提供已核实信息背景，并用 OpenAI 推理模型分析社媒操纵行为，ChatGPT 发现了两个改名可疑账号间的关联；此前为解决国会报道痛点，开发了能识别 90 多名议员面孔、转录演讲并生成可检索摘要的 Parliament AI，目前已创建超过 20 个自定义 GPT，包括按 CNA 文体指南辅助构思和校对的 Newsroom Buddy。
 
-**阅读价值：**为新闻机构提供围绕实际报道难题推进采用的案例，尤其适合参考内部可信资料、编辑规范检查、员工培训与人工监督的组合。
+**阅读价值：**为媒体机构规划 AI 应用提供具体案例和流程参考：从痛点切入选择首个用例、制定编辑部 AI 使用准则、推广培训（CNA 内部部署 500 多个企业许可，集团层面 2000 个）以及大规模采用与跨部门参与的文化建设做法。
 
-**证据与限制：**内容是管理者访谈，未提供准确率、错误率或效率提升的独立测量；账号关联发现属于具体案例，不能据此认定模型具备普遍可靠的调查能力。
+**证据与限制：**内容为 CNA 主编的个人经验分享和自述效果，属单一机构案例，无第三方评估数据；访谈基于当时（新加坡大选报道等）场景，未提供系统量化结果。
 
 [原文](https://openai.com/index/cna-walter-fernandez)

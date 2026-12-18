@@ -18,6 +18,8 @@ To turn seven years of design documentation into AI-readable context
 
 Saved on security code review with Codex
 
+## Moving faster on the everyday
+
 [<u>Revolut</u>(opens in a new window)](http://www.revolut.com) was built to challenge the way people interact with money. That ambition now stretches across more than 40 markets, 800,000 businesses and a consumer base that’s grown by 23% in the last 12 months.
 
 Add to that a company culture that expects small, lean teams to move quickly and it’s no surprise that ChatGPT and Codex have proven a natural fit.
@@ -27,6 +29,8 @@ Add to that a company culture that expects small, lean teams to move quickly and
 “Partnering with OpenAI enables us to build a lot of these solutions in a way that’s incredibly lean, cost-efficient and really tailored to the unique way that we work.”
 
 But moving faster is only part of the opportunity. For Revolut, the bigger question is what becomes possible when talented people spend less time on the mechanics of getting things done—and more time tackling problems that could fundamentally change financial services.
+
+## Starting where scale meets impact
 
 As Revolut grows, so does the complexity of protecting its customers. According to [<u>one report</u>(opens in a new window)](https://gasa.org/knowledge-base/blog/global-scams-on-the-rise-over-half-of-adults-worldwide-report-scam-encounters), over half of adults worldwide reported a scam encounter in 2025.
 
@@ -44,6 +48,8 @@ That, adds Information Security Engineer Mo Amiri, “translates directly into s
 
 “We have a systematic framework where anyone in the company who’s building anything with AI has the same set of standards across development, A/B testing, and business metric prediction,” he says. “So every engineer is held to the same standard of quality across the company. We started to get enough intelligence for reasonable costs where we could increasingly delegate initial investigations and screenings to the agent.”
 
+## Delegating implementation, not accountability
+
 For Senior Platform Engineer Dmitry Pitik, that 30-60% reduction in coding time became tangible while he was building an internal code-review service. He designed the system, broke it into features and initially assumed he’d need a development team to implement it.
 
 “I realised I don’t need a whole team of developers to implement this,” he recalls. “I can just launch different agents and assign each of them a particular task.” Codex became his implementation team, while Dmitry spent more time designing the system, planning the work and reviewing what came back.
@@ -60,6 +66,8 @@ Or turning seven years of design documentation into AI-readable context in a sin
 
 “I realised I don’t need a whole team of developers. I can just launch different agents and assign them a task.”
 
+## Building trust into the system
+
 Mo Amiri’s job is to make sure all of this speed is matched by security—not just for customers but for Revolut’s own employees. That gives him two views of AI at once: how it can help Revolut investigate a problem, and what teams need before they can deploy it safely.
 
 In a phishing investigation, for example, an analyst once had to gather an email, inspect its links and attachments, trace the sender and assemble the evidence manually. “With stronger AI tools, we can uncover those connections instantly, and dig deeper into the questions that really matter,” he says.
@@ -74,17 +82,23 @@ For Revolut, safeguards aren’t separate from innovation. They help establish t
 
 “You earn real confidence in AI by making thoughtful decisions upfront and testing as you go.”
 
+## Results at a glance
+
 - 30–60% reduction in coding time from task start to feature merge
 - One engineer built an internal code-review service by delegating implementation tasks to multiple Codex agents
 - One day to transform existing design-system documentation developed over roughly seven years into AI-readable context
 - One to two days saved on one substantial security code-review task
 - More transactions screened through the FinCrime agent without scaling investigators one for one
 
+## Leadership lessons
+
 - **Start with a problem worth solving.** Revolut has put AI to work where demand is growing fastest and the stakes for customers are highest.
 - **Use speed to raise ambition, not lower standards.** Time saved on coding and investigation creates room for better design, harder questions and more consequential work.
 - **Keep people on the hook.** AI can gather evidence, write code and recommend action. A person still needs to understand the work well enough to stand behind it.
 - **Build trust before you scale.** Be clear about what a system can see, what it can do and what happens when it fails—then test those decisions as you go.
 - **Make your knowledge usable.** AI works better when it can reach clear, well-organised context. The same exercise often shows where the organisation itself needs to be clearer.
+
+## What’s next
 
 Revolut has already shown how AI can increase the amount and complexity of work its teams can attempt. Its next opportunity is to carry that combination of capability, judgment and design into the way customers interact with their money.
 

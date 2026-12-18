@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:29.263Z",
+  "sitemap_lastmod": "2026-12-17T21:39:06.182Z",
   "title": "Why teens deserve access to safe AI",
   "published_at": "2026-07-16",
-  "last_attempt_at": "2026-12-17T03:23:08+00:00",
+  "last_attempt_at": "2026-12-18T01:50:23+00:00",
   "last_error": null,
   "path": "articles/openai/2026/a907415b440a72c97ae1",
   "feed_published_at": "2026-07-16",
@@ -30,7 +30,7 @@
   "language": "en-US",
   "page_published_at": "2026-07-16",
   "content_hash": "468a2fca1ec3337dd4be67a4132c1aedcbad49ff75ce101a147713f3079160f8",
-  "word_count": 1820,
+  "word_count": 1438,
   "tags": [
     "productivity"
   ],
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
-  "last_checked_at": "2026-12-17T03:23:08+00:00",
+  "last_checked_at": "2026-12-18T01:50:29+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:52+00:00",

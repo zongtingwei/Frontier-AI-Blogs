@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;30 | [OpenAI 官方立场文章：人类必须保持对未来的控制](../../../articles/openai/2026/ed36a6f663ddfbb00cf6/README.md) | [↗](https://openai.com/index/people-must-remain-in-control-of-the-future) |
 | 2026&#8209;11&#8209;30 | [Netomi 介绍面向企业的 Agentic Digital Experience Studio](../../../articles/openai/2026/c342853d324ffd162b14/README.md) | [↗](https://openai.com/business/customer-stories/netomi-2026) |
-| 2026&#8209;11&#8209;30 | [Smart Biz iT 用 dot 搭建小型企业网络安全教练](../../../articles/openai/2026/a435f3dde9cf1dba2e55/README.md) | [↗](https://openai.com/business/customer-stories/smart-biz-it-dots) |
+| 2026&#8209;11&#8209;30 | [Smart Biz iT 用 ChatGPT dot 协助小型企业网络安全服务与 SecuriNav 开发](../../../articles/openai/2026/a435f3dde9cf1dba2e55/README.md) | [↗](https://openai.com/business/customer-stories/smart-biz-it-dots) |
 
 </details>
 

@@ -4,14 +4,14 @@
 
 Published: 2026-09-11
 
-The article describes Cognition applying GPT-6 Astra to Devin and its CLI and desktop products, focusing on having agents test software and present verification evidence. In one example, Devin tests the iPhone game Otter Run and returns a simulator recording plus a report listing checks passed and areas not tested; another workflow fixes issues based on customer bug screenshots and returns screenshots of the results. The company hopes these materials reduce engineers' manual review burden.
+Cognition applies GPT-6 Astra across its product line, including the core cloud agent Devin, CLI, and desktop products, to improve Devin's ability to test software and demonstrate that it works. In one example, Devin uses Astra to test the iPhone game Otter Run, returning a recording of the simulator run plus a report noting which checks passed and which areas went untested; when handling a customer bug screenshot, Devin fixes the issue and returns a screenshot showing the result.
 
 ## Practical use
 
-Provides a concrete reference for acceptance of coding-agent deliverables: hand reviewers a recording of the run, check results, and explicitly listed untested scope together.
+Shows how an autonomous coding agent can provide evidence for code changes via test recordings and coverage reports, useful as a reference for reducing manual code review and speeding feedback on customer bugs.
 
 ## Evidence and limitations
 
-Evidence comes from product demos and company statements, with no quantitative comparisons of bug detection rates, test coverage or review time. Reduced manual review and increased delivery volume remain expectations.
+The content is company-reported use cases and expected benefits; reduced manual review is a goal rather than a verified quantitative result, and testing still has gaps, with reports explicitly flagging untested areas.
 
 [Source](https://openai.com/index/cognition-devin-testing-with-astra)

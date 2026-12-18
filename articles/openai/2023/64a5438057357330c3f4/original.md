@@ -16,9 +16,13 @@ Laws encode values and norms to regulate behavior. Beyond a legal framework, AI,
 
 The [governance of the most powerful systems](https://openai.com/index/governance-of-superintelligence/), as well as decisions regarding their deployment, must have strong public oversight. This grant represents a step to establish democratic processes for overseeing AGI and, ultimately, superintelligence. It will be provided by the OpenAI non-profit organization, and the results of the studies will be freely accessible.
 
-By “democratic process,” we mean a process in which a broadly representative group of people <sup>exchange opinions, engage in deliberative discussions,</sup> <sup>and ultimately decide on an outcome via a transparent decision making process.</sup> <sup>There are many ways such a process could be structured—we encourage applicants to be innovative, building off known methodologies, and coming up with wholly new approaches. Examples of creative approaches that inspire us include</sup> [Wikipedia(opens in a new window)](https://en.wikipedia.org/wiki/Wikipedia:Policies_and_guidelines), [Twitter Community Notes(opens in a new window)](https://techcrunch.com/2022/12/12/twitter-begins-rolling-out-its-community-notes-feature-globally/), [DemocracyNext(opens in a new window)](https://demnext.org/), [Platform Assemblies(opens in a new window)](https://www.belfercenter.org/publication/towards-platform-democracy-policymaking-beyond-corporate-ceos-and-partisan-pressure), [MetaGov(opens in a new window)](https://gateway.metagov.org/), [RadicalxChange(opens in a new window)](https://www.radicalxchange.org/), [People Powered(opens in a new window)](https://www.peoplepowered.org/), [Collective Response Systems(opens in a new window)](https://arxiv.org/pdf/2302.00672.pdf), and [pol.is(opens in a new window)](https://compdemocracy.org/Case-studies/). Another notable ongoing effort is led by the [Collective Intelligence Project(opens in a new window)](https://cip.org/) (CIP), with whom we are partnering on public input to AI, contributing to their upcoming [Alignment Assemblies(opens in a new window)](https://cip.org/alignmentassemblies). We also encourage applicants to envision how AI could [enhance(opens in a new window)](https://arxiv.org/pdf/2302.00672.pdf) the democratic process. For example, AI could [enable(opens in a new window)](https://arxiv.org/abs/2211.15006) more efficient communication among numerous people.
+## What do we mean by a “democratic process”?
+
+By “democratic process,” we mean a process in which a broadly representative group of people<sup>[A](https://openai.com#citation-bottom-A)</sup> exchange opinions, engage in deliberative discussions,<sup>[B](https://openai.com#citation-bottom-B)</sup> and ultimately decide on an outcome via a transparent decision making process.<sup>[C](https://openai.com#citation-bottom-C)</sup> There are many ways such a process could be structured—we encourage applicants to be innovative, building off known methodologies, and coming up with wholly new approaches. Examples of creative approaches that inspire us include [Wikipedia(opens in a new window)](https://en.wikipedia.org/wiki/Wikipedia:Policies_and_guidelines), [Twitter Community Notes(opens in a new window)](https://techcrunch.com/2022/12/12/twitter-begins-rolling-out-its-community-notes-feature-globally/), [DemocracyNext(opens in a new window)](https://demnext.org/), [Platform Assemblies(opens in a new window)](https://www.belfercenter.org/publication/towards-platform-democracy-policymaking-beyond-corporate-ceos-and-partisan-pressure), [MetaGov(opens in a new window)](https://gateway.metagov.org/), [RadicalxChange(opens in a new window)](https://www.radicalxchange.org/), [People Powered(opens in a new window)](https://www.peoplepowered.org/), [Collective Response Systems(opens in a new window)](https://arxiv.org/pdf/2302.00672.pdf), and [pol.is(opens in a new window)](https://compdemocracy.org/Case-studies/). Another notable ongoing effort is led by the [Collective Intelligence Project(opens in a new window)](https://cip.org/) (CIP), with whom we are partnering on public input to AI, contributing to their upcoming [Alignment Assemblies(opens in a new window)](https://cip.org/alignmentassemblies). We also encourage applicants to envision how AI could [enhance(opens in a new window)](https://arxiv.org/pdf/2302.00672.pdf) the democratic process. For example, AI could [enable(opens in a new window)](https://arxiv.org/abs/2211.15006) more efficient communication among numerous people.
 
 Several issues can undermine democratic processes, such as the failure to adequately represent minority or majority groups, manipulation by special interest groups, insufficiently informed participants, or [participation(opens in a new window)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4266250) [washing(opens in a new window)](https://arxiv.org/abs/2007.02423). We are looking for teams who proactively address these failure modes, and demonstrate awareness of the potential flaws and downsides of various approaches. Ultimately, designing truly democratic processes is a high bar to meet, and we view our efforts as complements rather than substitutes for regulation of AI by governments; this program encourages best-effort, democratic-in-spirit processes involving deliberation and broad public input as stepping stones.
+
+## Instructions for participation
 
 To apply for a grant, we invite you to submit the required application material by 9:00 pm PDT June 24, 2023. You can access the application portal [here(opens in a new window)](https://openai.smapply.org/). You will be prompted to answer a series of questions regarding your team’s background, your choice of questions, high level details of your proposed tool as well as your plan for conducting and evaluating the democratic process with [these factors](https://openai.com#application-review-factors) in mind. We would like you to design your approach to address one or more of the policy questions from the [list provided](https://openai.com#policy-statements-under-consideration). Anyone (individuals or organizations) can apply for this opportunity, regardless of their background in social science or AI.
 
@@ -26,9 +30,13 @@ Once the application period closes, we hope to select ten successful grant recip
 
 [Apply and start the submission process(opens in a new window)](https://openai.smapply.org/).
 
+## Timeline
+
 - June 24, 2023 9:00 pm Pacific Time: Deadline to submit grant application
 - July 14, 2023: Successful applicants will be selected and notified
 - October 20, 2023: Complete public report of working prototype and results
+
+## Policy statements under consideration
 
 To participate, teams should choose one or more questions from the provided list to showcase their proposed approach. They may also create their own questions if desired. Importantly, we encourage teams to consider questions for which a simple “yes” or “no” answer would be inadequate, necessitating a nuanced policy proposal instead.
 
@@ -45,6 +53,10 @@ The scope of this grant pertains to policy questions concerning model behavior, 
 
 The primary objective of this grant is to foster innovation in processes—we need improved democratic methods to govern AI behavior. The specific answers to the questions matter less than the advancements made in the process itself.
 
+## Application advisory committee
+
+## Application review factors
+
 - **Evaluation**: We encourage participants to establish metrics for evaluating the quality of their methods, such as participant satisfaction, shifts in polarization, scalability, or other relevant indicators, and to invent new metrics for a healthy democratic process.
 - **Robustness**: Measures to prevent or address inappropriate behavior, such as trolling and fake accounts.
 - **Inclusiveness and representativeness**: Strategies for including individuals from diverse backgrounds and levels of familiarity with AI systems in the democratic process.
@@ -55,6 +67,10 @@ The primary objective of this grant is to foster innovation in processes—we ne
 - **Legibility**: How easy it is to understand and trust the process.
 
 ## Footnotes
+
+1. A How one selects the group of participants is a critical design question. Part of this grant challenge lies in determining questions about participation. For instance, policy questions involving minority groups may require an increased representation of group members, while questions about the impact of technology on children might necessitate the involvement of domain experts such as educators and psychologists. Moreover, certain questions might be better suited for responses from populations within specific geographical boundaries in order to address localized policy issues.
+2. B Deliberation can be described as a process that uncovers opinions, helping the discussants understand each other's views and reconsider and update their viewpoints. Well-designed deliberation ensures that arguments are well understood by all sides, and are based on people's values rather than superficial misunderstandings. Successful deliberation results in participants reaching a higher level of consensus, and/or reaching deeper levels of understanding for differing perspectives.
+3. C There are many decision-making algorithms to be considered here, such as electing representatives, majority voting, employing [liquid democracy(opens in a new window)](https://www.nber.org/papers/w30794), and making decisions by a [random population sample(opens in a new window)](https://www.theguardian.com/australia-news/2018/oct/14/voting-undermines-the-will-of-the-people-its-time-to-replace-it-with-sortition), also known as a jury or [sortition(opens in a new window)](https://harvardpolitics.com/sortition-in-america/).
 
 ## Authors
 

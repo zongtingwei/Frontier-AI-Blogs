@@ -4,14 +4,14 @@
 
 Published: 2025-10-29
 
-The article introduces gpt-oss-safeguard-120b and 20b, released at the time as research previews under Apache 2.0, which can read developer-provided policies at inference time to classify messages, responses, or full conversations with stated reasons. In official evaluations, both models outperformed gpt-5-thinking on simultaneous multi-policy judgment tasks but slightly underperformed it and the internal Safety Reasoner on ToxicChat, reflecting a trade-off between policy flexibility and compute cost.
+OpenAI has released gpt-oss-safeguard as a research preview, in 120b and 20b sizes—safety-classification fine-tunes of the gpt-oss open-weight models under the Apache 2.0 license, downloadable from Hugging Face. The models read developer-provided policy text directly at inference time to classify messages, completions, and full conversations, outputting conclusions with chain-of-thought reasoning, so policies can be iterated without retraining. OpenAI reports that multi-policy accuracy exceeds gpt-5-thinking and the gpt-oss base models, slightly outperforming all tested models on a 2022 moderation dataset, while performing slightly below its internal Safety Reasoner and gpt-5-thinking on ToxicChat.
 
 ## Practical use
 
-Useful as a reference for the policy-plus-content classification design, especially for moderation workflows with frequently changing rules, scarce labeled examples, or a need for explained verdicts.
+Useful for safety scenarios requiring classification under custom policies, such as detecting cheating discussions in game forums or screening suspected fake reviews on e-commerce platforms—especially when risks evolve quickly, domains are nuanced, labeled samples are scarce, and explainability matters more than latency. Developers can download the models and consult the official technical report on safety performance.
 
 ## Evidence and limitations
 
-This was a research preview at the time; specialized classifiers trained on high-quality large-scale labeled data may be more accurate, and inference latency and compute cost limit full-scale use. Some evaluation differences were not statistically significant.
+Traditional classifiers trained on large amounts of high-quality labeled samples can still outperform the model's direct inference on some tasks; its time and compute costs are high, making full-content coverage difficult, so OpenAI suggests pre-screening with small fast classifiers or calling asynchronously. Results are company-reported, with some comparisons to gpt-oss-safeguard not reaching statistical significance, and this is a research preview that OpenAI says it will iterate on based on community feedback.
 
 [Source](https://openai.com/index/introducing-gpt-oss-safeguard)

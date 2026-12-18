@@ -4,14 +4,14 @@
 
 Published: 2024-10-31
 
-ChatGPT search, launched in 2024, can automatically search the web based on the question or be triggered manually, with sources shown via links and a sidebar. The search model is a fine-tuned GPT-4o combined with third-party search services and partner content, supporting follow-up questions on news, weather, stocks, and more. The article records the initial staged rollout, with updates noting that as of February 2025 it is available to users in regions where ChatGPT is offered, without registration.
+OpenAI announced ChatGPT search in 2024, letting users ask questions in natural language; ChatGPT automatically chooses to search the web, or users can click the search icon manually. Answers include source links such as news articles and blogs, covering weather, stocks, sports, news, and maps. The search model is a fine-tuned version of GPT-4o, post-trained using synthetic data generation techniques (including distillation of OpenAI o1-preview outputs), and it uses third-party search providers and partner content. At launch it was available to ChatGPT Plus, Team, and SearchGPT waitlist users, with later updates extending it to all logged-in users and then logged-out users.
 
 ## Practical use
 
-Helps understand source presentation, contextual follow-up, and information delivery in conversational search, and traces the feature's historical rollout process.
+Useful for understanding ChatGPT search's launch background and workings (fine-tuned model, search sources, data partners) and the user availability at the time, for studying the evolution of AI search products.
 
 ## Evidence and limitations
 
-This is a product announcement and update log, so current availability cannot be confirmed from it; no search accuracy or citation reliability evaluations are provided, and shopping, travel, and other mode integrations were plans at the time.
+Reflects only the 2024 launch and updates up to February 5, 2025; current feature coverage, available regions, and later evolution should be checked against official sources. Launch timing and rollout pace follow the blog's statements at that time.
 
 [Source](https://openai.com/index/introducing-chatgpt-search)

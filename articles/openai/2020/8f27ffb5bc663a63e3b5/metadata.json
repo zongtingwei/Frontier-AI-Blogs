@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:10:22.687Z",
+  "sitemap_lastmod": "2026-12-18T01:46:29.328Z",
   "title": "Language models are few-shot learners",
   "published_at": "2020-05-28",
-  "last_attempt_at": "2026-12-13T10:08:29+00:00",
+  "last_attempt_at": "2026-12-18T01:51:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/language-models-are-few-shot-learners",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "f1ffc1dcee6006d667e9ab8c3898f3ee5742ac644b08be7314c2b131b0225f55",
-  "word_count": 297,
+  "word_count": 293,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-models-are-few-shot-learners",
-  "last_checked_at": "2026-12-13T10:08:31+00:00",
+  "last_checked_at": "2026-12-18T01:51:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

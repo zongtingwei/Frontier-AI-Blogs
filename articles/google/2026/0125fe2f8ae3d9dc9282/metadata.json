@@ -1,0 +1,47 @@
+{
+  "id": "0125fe2f8ae3d9dc9282",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:48:39+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
+  "published_at": "2026-12-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6478828520438641122",
+  "aliases": [],
+  "feed_published_at": "2026-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-17",
+  "content_hash": "03f153f49162a1cce8c41b437317e3f9fd6a7c4f52a13c6c699bd5e85e1a0bb4",
+  "word_count": 382,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+  "last_checked_at": "2026-12-18T01:49:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:30+00:00",
+  "content_updated_at": "2026-12-18T01:49:30+00:00",
+  "path": "articles/google/2026/0125fe2f8ae3d9dc9282",
+  "classification_input_hash": "b452b585237aff509562c1b371ef145e98e90b17d7b8f14788fd77f249cfacf5"
+}

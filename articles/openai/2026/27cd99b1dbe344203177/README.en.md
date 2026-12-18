@@ -4,14 +4,14 @@
 
 Published: 2026-09-16
 
-The article describes how Hex at the time used GPT-6 Astra to turn data analysis into written conclusions, trend comparisons, and interactive dashboards, including the data transformations and underlying library calls needed for geographic visualizations. Its co-founder says the model was also used to probe whether numbers are sensible and whether analyses answer the user's question and business goals, improving analytical judgment and how results are expressed rather than just checking that code runs.
+The blog describes how Hex, an agentic data platform, uses GPT-6 Astra to improve its data agent's visualization capabilities. According to Hex co-founder and CTO Caitlin Colgrove, the model can operate underlying libraries and perform the complex data transformations needed for geospatial visualizations, producing interactive dashboards that are both functional and attractive—for example, showing sales-channel trends over time, rankings, and geographic breakdowns. Hex also uses the model to review whether answers are reasonable, address the user's question, and align with business goals.
 
 ## Practical use
 
-Offers concrete ideas for designing data agents: after generating analyses and charts, add review steps for business goals, numerical plausibility, and clarity of presentation.
+Shows how an enterprise applies a large model to data-visualization generation and self-review of analysis results, with example prompts such as asking about sales-channel performance, which channels to discontinue, and generating interactive dashboards exploring key metrics, rankings, and geography.
 
 ## Evidence and limitations
 
-Evidence comes mainly from the company's leadership commentary and scenario examples, with no quantitative comparisons, accuracy figures, or independent testing. This does not guarantee that any given business analysis or chart is correct.
+The content is a case study published by Hex and OpenAI, based on the company's own statements and quotes, with no independent evaluations or specific performance metrics provided. It describes product capabilities as of the blog's publication and may no longer apply.
 
 [Source](https://openai.com/index/hex-gpt-6-astra)

@@ -55,7 +55,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2022&#8209;06&#8209;13 | [AI撰写批评意见帮助人类发现摘要缺陷](../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) | [↗](https://openai.com/index/critiques) |
+| 2022&#8209;06&#8209;13 | [OpenAI 研究博客：AI 撰写的批判帮助人类发现摘要缺陷](../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) | [↗](https://openai.com/index/critiques) |
 
 </details>
 
@@ -64,7 +64,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2022&#8209;01&#8209;27 | [InstructGPT：用RLHF使语言模型更好遵循指令](../../../articles/openai/2022/87477ad8b4769c320a36/README.md) | [↗](https://openai.com/index/instruction-following) |
+| 2022&#8209;01&#8209;27 | [InstructGPT：用 RLHF 让语言模型遵循指令](../../../articles/openai/2022/87477ad8b4769c320a36/README.md) | [↗](https://openai.com/index/instruction-following) |
 
 </details>
 
@@ -82,7 +82,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2021&#8209;01&#8209;05 | [OpenAI 官方博客介绍 CLIP：用自然语言监督连接文本与图像的零样本视觉模型](../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) | [↗](https://openai.com/index/clip) |
+| 2021&#8209;01&#8209;05 | [CLIP:通过自然语言监督连接文本与图像的零样本视觉分类模型](../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) | [↗](https://openai.com/index/clip) |
 
 </details>
 
@@ -100,7 +100,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2020&#8209;06&#8209;17 | [Image GPT（iGPT）：用 GPT‑2 架构直接建模像素序列实现无监督图像特征学习](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) | [↗](https://openai.com/index/image-gpt) |
+| 2020&#8209;06&#8209;17 | [Image GPT（iGPT）：用 GPT-2 序列 transformer 做无监督图像特征学习](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) | [↗](https://openai.com/index/image-gpt) |
 
 </details>
 
@@ -109,7 +109,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2019&#8209;09&#8209;17 | [多智能体博弈中的自发工具使用](../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) | [↗](https://openai.com/index/emergent-tool-use) |
+| 2019&#8209;09&#8209;17 | [OpenAI 捉迷藏多智能体环境中的工具使用涌现](../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) | [↗](https://openai.com/index/emergent-tool-use) |
 
 </details>
 

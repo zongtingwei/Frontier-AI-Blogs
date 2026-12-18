@@ -1,22 +1,28 @@
 ---
 article_id: 6628cd67b75bc6b70ebd
-source_content_hash: 245299a4b870c2d46add2fcc5576e7394f9dc5875708578d68cfc41eed612af6
-generated_at: '2026-11-13T07:01:35+00:00'
+source_content_hash: 6ce3e476b2c3f69755e47319c8fb9524f331cb67a2b4891937248abb56b5289e
+generated_at: '2026-12-18T01:55:59+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d0111efa2fc9f6
-source_anchor: It also helps translate findings into summaries others can review and
-  act on.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 6ce3e476b2c3f69755e4
+source_anchor: You can upload a CSV or Excel file directly in ChatGPT, paste in a
+  table, or connect a data source
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:58+00:00'
+  source_content_hash: 6ce3e476b2c3f69755e47319c8fb9524f331cb67a2b4891937248abb56b5289e
+  reading_scope: full_text
 ---
 
-# 使用 ChatGPT 分析数据
+# 用 ChatGPT 分析数据：ChatGPT、Excel 与 Google Sheets 操作指南
 
-文章介绍通过上传表格、粘贴数据或连接数据源开展探索、清理、可视化和摘要，并说明当时可在设置允许且启用插件后于 Excel 或 Google Sheets 内协作。推荐先明确决策目标、字段含义和时间范围，再要求分析方案与可复用结果；编辑工作簿时应限定可改页签及保留内容。文中强调区分观察、解释假设和后续测试，展示计算依据，并在使用结果前抽查关键数字。
+博客介绍如何用 ChatGPT 从原始数据得出洞见：可在 ChatGPT 中上传 CSV/Excel 文件、粘贴表格或连接数据源，用自然语言提问；也可在 Excel 或 Google Sheets 的侧边栏中使用 ChatGPT（需在工作区设置中启用插件）。文中给出五步操作流程——先明确要支持的决策、提供数据与上下文、先要方法再要答案、显式要求可视化、索取可复用输出——并附销售漏斗分析、流程瓶颈排查等提示词示例表格。博客还建议指定保留的标签页和输出格式，并通过要求展示假设和公式、抽查关键数字来保证分析可信。
 
-**阅读价值：**提供可直接转化为分析任务书的步骤，适合探索销售漏斗、运营瓶颈或工作簿逻辑，并设置页签修改范围和结果核查要求。
+**阅读价值：**可直接套用文中的五步分析框架和提示词表格（如清理工作簿、更新假设、构建 KPI 汇总）来做数据探索、表格清理和可视化，适合需要快速从数据得出初步结论的用户参考操作步骤。
 
-**证据与限制：**文章未给出数据分析准确率评测；相关关系不能作为因果结论，关键数字需核验，数据源连接和表格内功能受当时工作区设置限制。
+**证据与限制：**这是官方教程页，属于通用使用建议；在 Excel/Google Sheets 中使用需按帮助文档安装并启用插件，且取决于工作区设置是否允许。文中示例输出为博客给出的预期描述，非实际评测结果。
 
 [原文](https://openai.com/academy/data-analysis)

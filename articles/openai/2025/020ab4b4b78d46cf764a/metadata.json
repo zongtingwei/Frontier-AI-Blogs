@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:35.940Z",
+  "sitemap_lastmod": "2026-12-17T21:39:00.888Z",
   "title": "Updating our Model Spec with teen protections",
   "published_at": "2025-12-18",
-  "last_attempt_at": "2026-12-17T03:25:10+00:00",
+  "last_attempt_at": "2026-12-18T01:50:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "275be8f89ec410ac3dd6908e3aa157564b45d6deab42b792a3bee0636b4079b7",
-  "word_count": 1166,
+  "word_count": 998,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
-  "last_checked_at": "2026-12-17T03:25:11+00:00",
+  "last_checked_at": "2026-12-18T01:50:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

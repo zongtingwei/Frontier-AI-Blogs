@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T11:31:42.571Z",
+  "sitemap_lastmod": "2026-12-18T01:07:10.706Z",
   "title": "Duolingo",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-12-13T10:08:15+00:00",
+  "last_attempt_at": "2026-12-18T01:51:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/duolingo",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "6886bf0bb1cc7571e5ed45698f1b4ef1a7d25f66fa8c36469c8fbff77236bd0c",
-  "word_count": 787,
+  "word_count": 735,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/duolingo",
-  "last_checked_at": "2026-12-13T10:08:15+00:00",
+  "last_checked_at": "2026-12-18T01:51:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

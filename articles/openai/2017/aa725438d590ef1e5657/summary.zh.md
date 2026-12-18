@@ -1,22 +1,28 @@
 ---
 article_id: aa725438d590ef1e5657
-source_content_hash: 002e2c1b785f1e427c73326e9e723e2bac77f0a4d7fd0131d38949b8a82a3be9
-generated_at: '2026-11-13T07:54:29+00:00'
+source_content_hash: 400eb9492ede238cb01d06ca583533dbdcfe41ad6f91c61504e719e7882287c5
+generated_at: '2026-12-18T01:57:33+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2e8e01345af147
-source_anchor: Yet even these specialized algorithms can easily be broken by giving
-  more computational firepower to the attacker.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 400eb9492ede238cb01d
+source_anchor: adversarial examples can be printed out on standard paper then photographed
+  with a standard smartphone, and still fool
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:33+00:00'
+  source_content_hash: 400eb9492ede238cb01d06ca583533dbdcfe41ad6f91c61504e719e7882287c5
+  reading_scope: full_text
 ---
 
-# 用对抗样本攻击机器学习模型
+# 对抗样本如何攻击机器学习模型及其防御难题
 
-文章解释对抗样本如何通过刻意设计的小幅输入扰动，诱使图像分类器和强化学习策略犯错，并讨论打印拍摄后仍有效的攻击实例。作者分析当时的对抗训练、防御蒸馏及梯度掩蔽，指出隐藏有用梯度并不等于消除错误分类区域，攻击者仍可借助替代模型迁移攻击。防御能否抵抗知晓其机制的自适应攻击者，是文章强调的核心问题。
+博客介绍对抗样本是攻击者特意构造的输入，可使机器学习模型出错，如给熊猫图片加扰动后以高置信度被识别为长臂猿。博客当时引用研究称对抗样本可打印在纸上并用普通手机拍摄后仍欺骗分类器，也可攻击DQN、TRPO、A3C等常用强化学习算法。文中说明两类当时有效的防御（对抗训练、防御性蒸馏）以及梯度掩蔽为何失败：攻击者可训练替代模型迁移攻击。
 
-**阅读价值：**帮助区分真正的鲁棒性与攻击难以优化造成的表面安全，为设计包含黑箱迁移和自适应攻击的评估提供参考。
+**阅读价值：**帮助读者理解对抗样本在不同媒介（图像、物理打印、强化学习智能体）中的攻击机制，以及为何传统方法如权重衰减和dropout不构成有效防御；cleverhans开源库可用于测试自己模型的脆弱性，对抗训练有开源实现和教程。
 
-**证据与限制：**防御效果判断属于文章发表时的研究范围；自动驾驶路牌风险是潜在情景，不能当成文中已验证的现实事故或攻击结果。
+**证据与限制：**博客关于攻击效果、可打印攻击和RL算法脆弱性的表述均引用当时已发表研究，属于实验环境结果；文中明确指出所有已测试防御均非自适应、可能被更强的攻击者绕过，对防御有效性的结论限定于当时方法。
 
 [原文](https://openai.com/index/attacking-machine-learning-with-adversarial-examples)

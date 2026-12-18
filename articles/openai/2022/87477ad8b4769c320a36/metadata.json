@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-10T18:00:43.241Z",
+  "sitemap_lastmod": "2026-12-18T01:39:19.726Z",
   "title": "Aligning language models to follow instructions",
   "published_at": "2022-01-27",
-  "last_attempt_at": "2026-12-11T02:59:40+00:00",
+  "last_attempt_at": "2026-12-18T01:51:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/instruction-following",
@@ -24,22 +24,22 @@
     "https://github.com/openai/following-instructions-human-feedback"
   ],
   "language": "en-US",
-  "content_hash": "d732d65377531057d63602b18046502ac5697d264721ca1ba04349d34aad52b2",
-  "word_count": 1857,
+  "content_hash": "00de1fa303d849cfc4aeb827f7b99c3ca4ac16396d4eeac3feefca6bd77d5671",
+  "word_count": 1813,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "fine-tune our GPT‑3 policy to maximize this reward using the PPO algorithm"
+    "llm": "To train InstructGPT models, our core technique is reinforcement learning from human feedback (RLHF), a method we helped pioneer in our earlier alignment research"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/instruction-following",
-  "last_checked_at": "2026-12-11T02:59:44+00:00",
+  "last_checked_at": "2026-12-18T01:51:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:13+00:00",
-  "content_updated_at": "2026-12-11T02:59:44+00:00",
+  "content_updated_at": "2026-12-18T01:51:43+00:00",
   "path": "articles/openai/2022/87477ad8b4769c320a36",
   "feed_published_at": "2022-01-27",
   "aliases": [],
@@ -60,5 +60,5 @@
   "page_published_at": "2022-01-27",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "aff423c6e481366630c15bb43cbfd235dda45c1425118795d3132a7e796ba39a"
+  "classification_input_hash": "c059d00b1867c7b0bc69df724b4311a6b8ba8504e5b5022535f7e0b13b61b8f4"
 }

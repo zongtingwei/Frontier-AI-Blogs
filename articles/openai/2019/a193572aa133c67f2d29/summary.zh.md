@@ -1,22 +1,28 @@
 ---
 article_id: a193572aa133c67f2d29
-source_content_hash: 402338779a5cb0ddc1de84f37908a4f89072ae8d918b1ac97808da10c5890033
-generated_at: '2026-11-13T08:35:03+00:00'
+source_content_hash: 19d2867c08d242a7434ac4ab13160a09ab3c43191e229201451ae8ef85d0cb5f
+generated_at: '2026-12-18T01:57:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d22ca92dcc104e
-source_anchor: To generate samples from EBMs, we use an iterative refinement process
-  based on
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 19d2867c08d242a7434a
+source_anchor: Generation in EBMs spends more compute to continually refine its answers
+  and doing so can generate samples competitive with GANs
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:15+00:00'
+  source_content_hash: 19d2867c08d242a7434ac4ab13160a09ab3c43191e229201451ae8ef85d0cb5f
+  reading_scope: full_text
 ---
 
-# 能量模型的隐式生成与泛化方法
+# 能量模型（EBMs）的隐式生成与泛化方法
 
-文章介绍通过 Langevin 动力学迭代优化样本的能量模型，无需显式生成网络，并可通过增加生成时的计算改善样本质量。官方报告了图像生成、补全、类别转换和机器人动力学轨迹生成的实验，以及分布外数据和对抗扰动评测中的优势；将两个能量模型组合后生成未共同见过的形状大小与位置组合，则被列为组合能力的初步证据。
+博客介绍OpenAI在能量模型稳定与可扩展训练上的进展：采样采用基于Langevin dynamics的迭代精炼，在低温下样本质量可与GAN竞争，同时具备似然类模型的模式覆盖特性。实验显示EBM可生成图像并补全、类间形变，生成多步稳定的机器人动力学轨迹并给出多样化未来；在分布外分类测试中优于Flow和自回归似然模型，条件EBM分类对对抗扰动具有较好泛化。
 
-**阅读价值：**为研究生成时计算预算、能量函数组合和多种可能未来的建模提供方法参考。
+**阅读价值：**了解EBM的采样机制、相对GAN/VAE/Flow的优劣势（自适应计算时间、不受生成器网络限制、可通过product of experts组合），以及训练实践中的经验教训，可指导生成建模方法选择与研究参考。
 
-**证据与限制：**真实分布采样的论述依赖无限时间极限，有限步采样不能直接获得同等保证；组合性证据仍属初步结果，机器人部分是轨迹生成实验，未报告实体部署验证。
+**证据与限制：**样本质量比较为定性描述，未见具体量化指标；对抗泛化结论限于所测数据集；博客自述经验观察属初步证据，作者明确表示不确定其正确性；组合性实验仅限形状大小与位置的初步合成。
 
 [原文](https://openai.com/index/energy-based-models)

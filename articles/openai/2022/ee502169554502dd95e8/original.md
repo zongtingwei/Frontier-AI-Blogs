@@ -25,6 +25,8 @@ We’re releasing three families of embedding models, each tuned to perform well
 | Text search: Semantic information retrieval over documents. | text-search-{ada, babbage, curie, davinci}-{query, doc}-001 | Search, context relevance, information retrieval | 
 | Code search: Find relevant code with a query in natural language. | code-search-{ada, babbage}-{code, text}-001 | Code search and relevance | 
 
+## Text similarity models
+
 Text similarity models provide embeddings that capture the semantic similarity of pieces of text. These models are useful for many tasks including [clustering(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/clustering), [data visualization(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/data-visualization-in-2d), and [classification(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/classification-using-the-embedding-features).
 
 The following interactive visualization shows embeddings of text samples from the DBpedia dataset:
@@ -33,19 +35,31 @@ To compare the similarity of two pieces of text, you simply use the [dot produc
 
 One popular use of embeddings is to use them as features in machine learning tasks, such as classification. In machine learning literature, when using a linear classifier, this classification task is called a “linear probe.” Our text similarity models achieve new state-of-the-art results on linear probe classification in [SentEval(opens in a new window)](https://github.com/facebookresearch/SentEval) ([Conneau et al., 2018(opens in a new window)](https://arxiv.org/abs/1803.05449)), a commonly used benchmark for evaluating embedding quality.
 
+## Text search models
+
 Text search models provide embeddings that enable large-scale search tasks, like finding a relevant document among a collection of documents given a text query. Embedding for the documents and query are produced separately, and then cosine similarity is used to compare the similarity between the query and each document.
 
 Embedding-based search can generalize better than word overlap techniques used in classical keyword search, because it captures the semantic meaning of text and is less sensitive to exact phrases or words. We evaluate the text search model’s performance on the [BEIR(opens in a new window)](https://github.com/UKPLab/beir) ([Thakur, et al. 2021(opens in a new window)](https://arxiv.org/abs/2104.08663)) search evaluation suite and obtain better search performance than previous methods. Our [text search guide(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/text-search-using-embeddings) provides more details on using embeddings for search tasks.
 
+## Code search models
+
 Code search models provide code and text embeddings for code search tasks. Given a collection of code blocks, the task is to find the relevant code block for a natural language query. We evaluate the code search models on the [CodeSearchNet(opens in a new window)](https://github.com/github/CodeSearchNet) ([Husain et al., 2019(opens in a new window)](https://arxiv.org/abs/1909.09436)) evaluation suite where our embeddings achieve significantly better results than prior methods. Check out the [code search guide(opens in a new window)](https://beta.openai.com/docs/guides/embeddings/code-search-using-embeddings) to use embeddings for code search.
+
+## Examples of the embeddings API in action
+
+### JetBrains Research
 
 JetBrains Research’s [Astroparticle Physics Lab(opens in a new window)](https://research.jetbrains.org/groups/astroparticle-physics/) analyzes data like [The Astronomer’s Telegram(opens in a new window)](https://en.wikipedia.org/wiki/The_Astronomer%27s_Telegram) and NASA’s [GCN Circulars(opens in a new window)](https://gcn.gsfc.nasa.gov/), which are reports that contain astronomical events that can’t be parsed by traditional algorithms.
 
 Powered by OpenAI’s embeddings of these astronomical reports, researchers are now able to search for events like “crab pulsar bursts” across multiple databases and publications. Embeddings also achieved 99.85% accuracy on data source classification through k-means clustering.
 
+### FineTune Learning
+
 [FineTune Learning(opens in a new window)](https://finetunelearning.com/) is a company building hybrid human-AI solutions for learning, like [adaptive learning loops(opens in a new window)](https://en.wikipedia.org/wiki/Adaptive_learning) that help students reach academic standards.
 
 OpenAI’s embeddings significantly improved the task of finding textbook content based on learning objectives. Achieving a top-5 accuracy of 89.1%, OpenAI’s text-search-curie embeddings model outperformed previous approaches like Sentence-BERT (64.5%). While human experts are still better, the FineTune team is now able to label entire textbooks in a matter of seconds, in contrast to the hours that it took the experts.
+
+### Fabius
 
 [Fabius(opens in a new window)](https://www.fabius.io/) helps companies turn customer conversations into structured insights that inform planning and prioritization. OpenAI’s embeddings allow companies to more easily find and tag customer call transcripts with feature requests.
 

@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:59:31.407Z",
+  "sitemap_lastmod": "2026-12-17T22:11:30.720Z",
   "title": "Applications of AI at OpenAI",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:03+00:00",
+  "last_attempt_at": "2026-12-18T01:50:33+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/applications-of-ai",
   "description": "Explore how OpenAI products like ChatGPT, Codex, and APIs bring AI into real-world use for work, development, and everyday tasks.",
@@ -24,31 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "a18884bcf39b5bf238e12b974c1e1d47e7b0f3d79fde766f9a50badec61c12c5",
-  "word_count": 374,
+  "content_hash": "a7b3aadb530725b93ee55f3ffe5951bbb977aedec941a3c3ba760eb6b8400945",
+  "word_count": 365,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "allowing individuals, teams, and organizations to apply AI to their work"
+    "productivity": "It’s designed for general-purpose use and supports tasks like summarization, brainstorming, tutoring, planning, and more."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/applications-of-ai",
-  "last_checked_at": "2026-12-13T10:05:06+00:00",
+  "last_checked_at": "2026-12-18T01:50:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:17+00:00",
-  "content_updated_at": "2026-11-13T05:15:17+00:00",
+  "content_updated_at": "2026-12-18T01:50:40+00:00",
   "path": "articles/openai/2026/2ffc54a54257793e4aba",
-  "classification_input_hash": "9bab1a890334aa2cd6673f2a6a3b0bb3922caca90554c78033eaebab5fdadbf2",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "d30103f17e68738239fde9d2ae159f047f1106706d69c7b8eeb9f56f548aa8ea"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T03:35:12.052Z",
+  "sitemap_lastmod": "2026-12-18T01:39:20.720Z",
   "title": "Improving verifiability in AI development",
   "published_at": "2020-04-16",
-  "last_attempt_at": "2026-12-13T10:08:29+00:00",
+  "last_attempt_at": "2026-12-18T01:51:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improving-verifiability",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "80a4d66b3e99d4a6a4229bb6a620a8d89aeb1e2428e3b56044045c0afd222ed6",
-  "word_count": 1209,
+  "word_count": 1148,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-verifiability",
-  "last_checked_at": "2026-12-13T10:08:32+00:00",
+  "last_checked_at": "2026-12-18T01:51:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

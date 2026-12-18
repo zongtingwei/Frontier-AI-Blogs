@@ -4,12 +4,12 @@
 
 [OpenAI blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/openai/by-year/undated.md)
 
-**48 blog posts** · English summaries and archived originals
+**50 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](#llm) | 12 |
-| [💼 Work & productivity](#productivity) | 32 |
+| [🧠 LLM research & capabilities](#llm) | 13 |
+| [💼 Work & productivity](#productivity) | 33 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
 | [📁 Other blog posts](#other) | 7 |
 
@@ -20,7 +20,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 🧠 LLM research & capabilities
 
 <details>
-<summary><strong>Undated</strong> · 12 blog posts</summary>
+<summary><strong>Undated</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -31,6 +31,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [DALL·E 3](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.en.md) | [↗](https://openai.com/index/dall-e-3) | [Chinese](../../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) |
 | — | [Agent security in the enterprise](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.en.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) | [Chinese](../../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) |
 | — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
+| — | [OpenAI Public Benefit Impact Report 2026](../../../../articles/openai/undated/4e266bd1c52bc5147027/README.en.md) | [↗](https://openai.com/index/pbc-impact-report-2026) | [Chinese](../../../../articles/openai/undated/4e266bd1c52bc5147027/README.md) |
 | — | [DALL·E 2](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.en.md) | [↗](https://openai.com/index/dall-e-2) | [Chinese](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) |
 | — | [Creating video from text](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.en.md) | [↗](https://openai.com/index/sora) | [Chinese](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) |
 | — | [Building with GPT-Live-1 and Cognition](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.en.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) | [Chinese](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) |
@@ -48,7 +49,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 💼 Work & productivity
 
 <details>
-<summary><strong>Undated (1–25 / 32)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 33)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -68,6 +69,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [Chip Ganassi Racing × OpenAI](../../../../articles/openai/undated/83e2fe829b885a768448/README.en.md) | [↗](https://openai.com/index/chip-ganassi-racing) | [Chinese](../../../../articles/openai/undated/83e2fe829b885a768448/README.md) |
 | — | [Training to cycle across Antarctica with ChatGPT](../../../../articles/openai/undated/831c3913d17e57a41189/README.en.md) | [↗](https://openai.com/index/cycling-across-antarctica) | [Chinese](../../../../articles/openai/undated/831c3913d17e57a41189/README.md) |
 | — | [ChatGPT](../../../../articles/openai/undated/80c168f090a1b911256d/README.en.md) | [↗](https://openai.com/academy/chatgpt-work) | [Chinese](../../../../articles/openai/undated/80c168f090a1b911256d/README.md) |
+| — | [Enterprise Signals: Enterprise AI Use Shifts from Q&amp;A to Agentic Task Execution](../../../../articles/openai/undated/6c87652bd65e85b112e6/README.en.md) | [↗](https://openai.com/business/learn/download-enterprise-signals) | [Chinese](../../../../articles/openai/undated/6c87652bd65e85b112e6/README.md) |
 | — | [Download the ChatGPT work guide for data teams](../../../../articles/openai/undated/681b4eeb117e135e38de/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) | [Chinese](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) |
 | — | [Download the ChatGPT guide for finance teams](../../../../articles/openai/undated/5f779041761db7b32844/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) | [Chinese](../../../../articles/openai/undated/5f779041761db7b32844/README.md) |
 | — | [Codex](../../../../articles/openai/undated/4660833db3faf95d225b/README.en.md) | [↗](https://openai.com/academy/codex) | [Chinese](../../../../articles/openai/undated/4660833db3faf95d225b/README.md) |
@@ -76,15 +78,15 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [How our finance team uses ChatGPT](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.en.md) | [↗](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) | [Chinese](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.md) |
 | — | [Building with AI](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.en.md) | [↗](https://openai.com/academy/building-with-ai) | [Chinese](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.md) |
 | — | [Download the ChatGPT guide for marketing teams](../../../../articles/openai/undated/263bb20ab847d00a475d/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) | [Chinese](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) |
-| — | [Frontier Builders](../../../../articles/openai/undated/258410d92c940e824782/README.en.md) | [↗](https://openai.com/index/frontier-builders) | [Chinese](../../../../articles/openai/undated/258410d92c940e824782/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (26–32 / 32)</strong> · 7 blog posts</summary>
+<summary><strong>Undated (26–33 / 33)</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [Frontier Builders](../../../../articles/openai/undated/258410d92c940e824782/README.en.md) | [↗](https://openai.com/index/frontier-builders) | [Chinese](../../../../articles/openai/undated/258410d92c940e824782/README.md) |
 | — | [Intelligence at Work: Financial Services](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) | [Chinese](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) |
 | — | [Lessons from Nubank and what&#x27;s next in banking](../../../../articles/openai/undated/194978d529b0cab0f95c/README.en.md) | [↗](https://openai.com/business/learn/ai-in-banking-nubank-webinar) | [Chinese](../../../../articles/openai/undated/194978d529b0cab0f95c/README.md) |
 | — | [How Our Sales Team Uses ChatGPT Work](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.en.md) | [↗](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) | [Chinese](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.md) |

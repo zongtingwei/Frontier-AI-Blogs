@@ -2,14 +2,14 @@
 
 [ByteDance Seed blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/bytedance/all.md)
 
-**70 blog posts** · English summaries and archived originals
+**71 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 20 |
-| [2025](#2025) | 46 |
+| [2025](#2025) | 47 |
 | [2024](#2024) | 4 |
 
 ## 2026
@@ -107,7 +107,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 46 blog posts</summary>
+<summary>View 47 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 5 blog posts</summary>
@@ -161,13 +161,14 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 6 blog posts</summary>
+<summary><strong>2025-07</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;07&#8209;31 | [Seed Diffusion Preview: A Discrete Diffusion Language Model for Code](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed) | [Chinese](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.md) |
 | 2025&#8209;07&#8209;24 | [Seed LiveInterpret 2.0: Low-Latency End-to-End Chinese-English Interpretation](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning) | [Chinese](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.md) |
 | 2025&#8209;07&#8209;23 | [Seed Prover Receives an IMO-Certified Silver-Medal Score in 2025](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025) | [Chinese](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.md) |
+| 2025&#8209;07&#8209;22 | [GR-3 generalist robot model and ByteMini experimental results](../../../articles/bytedance/2025/3e254c83791a76899fcd/README.en.md) | [↗](https://seed.bytedance.com/en/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) | [Chinese](../../../articles/bytedance/2025/3e254c83791a76899fcd/README.md) |
 | 2025&#8209;07&#8209;22 | [GR-3: A Generalist Robot Model for Generalization and Long-Horizon Manipulation](../../../articles/bytedance/2025/33b0466cbc59e0596fab/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) | [Chinese](../../../articles/bytedance/2025/33b0466cbc59e0596fab/README.md) |
 | 2025&#8209;07&#8209;15 | [POLARIS: A Model-Adaptive Reinforcement Learning Recipe for Small Models](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning) | [Chinese](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.md) |
 | 2025&#8209;07&#8209;14 | [Seed Presents 25 Accepted Papers and Six Research Highlights at ICML 2025](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.en.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted) | [Chinese](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.md) |

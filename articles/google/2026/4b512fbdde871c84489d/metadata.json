@@ -1,0 +1,96 @@
+{
+  "id": "4b512fbdde871c84489d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:46+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+  "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+  "author": {
+    "@type": "Person",
+    "name": "Pranav Palleti"
+  },
+  "resources": [
+    "https://github.com/Google-Health/embeddinggemma-biomed/tree/main/notebooks",
+    "https://huggingface.co/blog/matryoshka",
+    "https://huggingface.co/ggml-org/embeddinggemma-biomed-GGUF",
+    "https://huggingface.co/google/embeddinggemma-biomed",
+    "https://huggingface.co/litert-community/embeddinggemma-biomed-740m-litert-lm/",
+    "https://huggingface.co/spaces/google/embeddinggemma-biomed-clinical-guideline-search",
+    "https://huggingface.co/spaces/google/embeddinggemma-biomed-cxr-classification",
+    "https://huggingface.co/spaces/google/embeddinggemma-biomed-path-demo",
+    "https://huggingface.co/spaces/google/embeddinggemma-biomed-similar-case-search"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/blog/matryoshka",
+      "label": "Matryoshka Representation Learning"
+    },
+    {
+      "url": "https://huggingface.co/spaces/google/embeddinggemma-biomed-cxr-classification",
+      "label": "CXR Classification"
+    },
+    {
+      "url": "https://huggingface.co/spaces/google/embeddinggemma-biomed-similar-case-search",
+      "label": "Similar Case Search"
+    },
+    {
+      "url": "https://huggingface.co/spaces/google/embeddinggemma-biomed-clinical-guideline-search",
+      "label": "Clinical Guideline Search"
+    },
+    {
+      "url": "https://huggingface.co/spaces/google/embeddinggemma-biomed-path-demo",
+      "label": "Digital Pathology"
+    },
+    {
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/litert-community/embeddinggemma-biomed-740m-litert-lm/",
+      "label": "LiteRT Community on Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/ggml-org/embeddinggemma-biomed-GGUF",
+      "label": "llama.cpp"
+    },
+    {
+      "url": "https://github.com/Google-Health/embeddinggemma-biomed/tree/main/notebooks",
+      "label": "quickstart and fine-tuning notebooks"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "aedf5aadd212551abea927cdae21b112f7cf36043579704c5dcb211c01dccaeb",
+  "word_count": 1042,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+  "last_checked_at": "2026-12-18T01:49:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval",
+    "life-sciences": "Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:33+00:00",
+  "content_updated_at": "2026-12-18T01:49:33+00:00",
+  "path": "articles/google/2026/4b512fbdde871c84489d",
+  "classification_input_hash": "82c334737930d27cbd05e83b9c38f68c0595cd7f04b7bf73ad65841bbb31b3c8"
+}

@@ -1,8 +1,8 @@
 ---
 article_id: b4a245738a8f15bbdeba
-source_content_hash: e22e60e2f57e9dc84fcedc0b92f85d6e952fed3bdc9ec47adb10e9ff20b23220
-source_summary_hash: d1850dcf3e24a6b1d821c279f279dfc5fa0dcd5970d9b8446978a0c095f6dd25
-generated_at: '2026-12-13T12:41:27+00:00'
+source_content_hash: 6076e90a5e963fa613766fd776cbcdb64350e30abbd348ac4172618500fbbe75
+source_summary_hash: 8cc832f82ed3ffd72db33eb69ca4b850ad61e2df06115887d7493c7dd3803ad8
+generated_at: '2026-12-18T01:58:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: responds faster, delivers richer and better-contextualized answer
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-13T12:44:02+00:00'
-  input_hash: 742008243f53530a2b548b01ef16c5025ddd01961423076bdc79d18f28b89ce7
+  checked_at: '2026-12-18T02:00:44+00:00'
+  input_hash: 4bc2a307880ea3019b79f2641422fcafd168adb58511822d0d3a6075efd1c61b
 ---
 
 # GPT-5.3 Instant System Card
 
-This page is a brief introduction to the GPT-5.3 Instant system card, describing it as a new model in the GPT-5 series. According to the accompanying blog, it responds faster, gives richer and better-contextualized web search answers, and reduces unnecessary dead ends, gratuitous caveats, and overclaiming. Safety mitigations reportedly largely follow those described in the GPT-5.2 System Card, but no specific evaluations or details are presented on this page.
+This page is a brief introduction to the GPT-5.3 Instant system card. OpenAI describes GPT-5.3 Instant as a new model in the GPT-5 series that responds faster, delivers richer and better-contextualized answers when searching the web, and reduces unnecessary dead ends, added disclaimers, and overclaiming in conversations. Its safety mitigation approach is stated to be largely the same as that described for GPT-5.2 Instant in the GPT-5.2 system card.
 
 ## Practical use
 
-Useful for quickly grasping the scope and pointers of the system card: safety measures reference the GPT-5.2 System Card, with details requiring the full card and related blog.
+Readers can see how the safety evaluation scope references the previous GPT-5.2 system card, and read the official description of the intended improvements in response speed and answer style.
 
 ## Evidence and limitations
 
-This is only an introductory page with limited descriptive content and links, containing no evaluation data, safety test results, or specific figures. The capability descriptions come from the blog and are not independently verified on this page.
+The original is only a short introduction page with no specific safety evaluation data, benchmark results, or mitigation details, requiring reference to the linked GPT-5.2 system card. The improvement claims are official self-descriptions without independent verification data.
 
 [Source](https://openai.com/index/gpt-5-3-instant-system-card)

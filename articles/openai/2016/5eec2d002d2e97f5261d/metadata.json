@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-10-21T09:50:35.322Z",
+  "sitemap_lastmod": "2026-12-18T01:39:25.577Z",
   "title": "Infrastructure for deep learning",
   "published_at": "2016-08-29",
-  "last_attempt_at": "2026-12-13T10:09:19+00:00",
+  "last_attempt_at": "2026-12-18T01:52:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/infrastructure-for-deep-learning",
@@ -28,25 +28,24 @@
     "https://github.com/openai/vime"
   ],
   "language": "en-US",
-  "content_hash": "1e6c7fb3800dfb4bc70474734e98eb296f13664a3139dfe420c02ec9ec5626a5",
-  "word_count": 2410,
+  "content_hash": "8f108c4e07326c23eec02493a47fb8dbcee4f39bc35a5044750d51ffb2b85b58",
+  "word_count": 1955,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "GANs consist of a generator and a discriminator network. The generator tries to fool the discriminator, and the discriminator tries to distinguish between generated data and real data."
+    "llm": "The paper Improved Techniques for Training GANs began with Tim Salimans devising several ideas for improving Generative Adversarial Network training"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/infrastructure-for-deep-learning",
-  "last_checked_at": "2026-12-13T10:09:22+00:00",
+  "last_checked_at": "2026-12-18T01:52:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:37+00:00",
-  "content_updated_at": "2026-11-13T05:07:37+00:00",
+  "content_updated_at": "2026-12-18T01:52:11+00:00",
   "path": "articles/openai/2016/5eec2d002d2e97f5261d",
   "feed_published_at": "2016-08-29",
-  "classification_input_hash": "76dd5bfd279a3143a943660e8207413ae00536a921f557d7aaf2837928e4d5b1",
   "aliases": [],
   "resource_links": [
     {
@@ -84,5 +83,6 @@
   ],
   "page_published_at": "2016-08-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "92cf1c4264d1b568b0fc61adc1959f266cf65fd4a0e3835cf0c03d25fc466fdb"
 }

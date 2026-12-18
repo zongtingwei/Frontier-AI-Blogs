@@ -1,22 +1,28 @@
 ---
 article_id: 9bc8e7751f802c1e63da
-source_content_hash: 673705031faa8a788e47b5e43278f431fba6dace9be78a02bbd76a442d0e02c9
-generated_at: '2026-11-13T06:51:05+00:00'
+source_content_hash: f0127b0146181b6f7bc50192bb95744dcffaf331a3f46415fa28ae9af6195fc3
+generated_at: '2026-12-18T01:56:34+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4fd75cadc36283
-source_anchor: Safety checks run over user prompts and the resulting imagery before
-  it is surfaced to users.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f0127b0146181b6f7bc5
+source_anchor: it is over 99% accurate at identifying whether an image was generated
+  by DALL·E when the image has not been modified
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:33+00:00'
+  source_content_hash: f0127b0146181b6f7bc50192bb95744dcffaf331a3f46415fa28ae9af6195fc3
+  reading_scope: full_text
 ---
 
-# DALL·E 3 向 ChatGPT Plus 和 Enterprise 用户开放
+# DALL·E 3 上线 ChatGPT Plus 与 Enterprise，官方介绍图像生成能力与安全措施
 
-文章宣布 DALL·E 3 当时接入 ChatGPT Plus 和 Enterprise，支持通过对话生成、修改图像，并将细节与提示遵循能力的改善归因于更好的训练图像描述。文章介绍输入与输出的多层安全检查、红队测试及内容限制。官方还报告内部来源分类器在未修改图像和常见修改图像上分别超过 99% 与 95% 的识别准确率，但明确其只能提供来源概率判断。
+OpenAI 当时宣布 DALL·E 3 向 ChatGPT Plus 和 Enterprise 用户开放，可在对话中生成图像并要求修改。博客介绍该模型在细节渲染（文字、手、面部）、遵循详细提示词及支持横竖版比例方面较前代提升，方法是用图像描述器生成更优训练标注。同时说明多层安全系统、限制在世艺术家风格和公众人物图像、创作者可选择退出未来训练，以及内部溯源分类器的初步评测结果。
 
-**阅读价值：**可用于了解对话式图像生成的交互设计、训练描述质量的作用，以及内容防护与生成来源识别之间的区别。
+**阅读价值：**了解当时 DALL·E 3 在 ChatGPT 中的使用方式（对话生成、迭代修改）、其能力改进的技术思路，以及创作者退出训练选项的入口。
 
-**证据与限制：**分类器结果来自早期内部评估，不代表任意编辑或实际传播环境下的可靠性，也不能确证来源；图像能力与安全措施未构成零错误保证。
+**证据与限制：**评测数字为官方内部评估：未修改图像识别准确率超99%，经裁剪、缩放、JPEG压缩或叠加文字等常见修改后仍超95%，但只能表明图像可能由 DALL·E 生成，不能下确定性结论；内容基于博客发布时的情况。
 
 [原文](https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise)

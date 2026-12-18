@@ -1,0 +1,44 @@
+{
+  "id": "9cf48390637806f7ae5f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "description": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "24cbad6ecfa70806788f89bb2fba1208d8d67da9886f64e39d639659a32c9739",
+  "word_count": 1124,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "last_checked_at": "2026-12-18T01:49:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "automated safety monitoring analyzes data stored entirely on infrastructure controlled by your customers or your company."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:36+00:00",
+  "content_updated_at": "2026-12-18T01:49:36+00:00",
+  "path": "articles/anthropic/2026/9cf48390637806f7ae5f",
+  "classification_input_hash": "2bbb89375fa6d07211b15223cf09ea1dfa537334bebaaa114374cf3244a313a9"
+}

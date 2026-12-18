@@ -12,6 +12,8 @@ Franklin Templeton wants AI to help portfolio managers examine different researc
 
 “The biggest unlock from using OpenAI’s tools is the ability to merge continuous intelligence with human judgment. It has really transitioned because, beforehand, AI was automating our human-led process. Now AI is actually automating the ability to surface intelligent insights, and that intelligence layer plus human judgment is just a fantastic unlock.”
 
+## Creating connected, continuous intelligence
+
 When Franklin Templeton first tried using AI, the team put data in a database and connected the models to it. But it didn’t produce the answers the teams needed because the models didn’t understand how the data fit together. When the team added agents and a semantic layer, a structured model of what the firm’s data means and how it’s connected, the results changed. The team is using Codex and other tools to develop this connected intelligence layer. "We've been able to build what we think of as a connected intelligence layer," Dudley says. "We're bringing the data into the tools, and we're surfacing insights that make a difference."
 
 Research, risk, compliance, and trading offer different perspectives on an investment. Franklin Templeton’s ambition is to bring those inputs together for portfolio managers. “We're able to bring that all in and then use that to surface insights to the people who are making decisions, which are our portfolio managers,” Dudley says.
@@ -20,9 +22,13 @@ Dudley describes the earlier equity-research workflow as human-led and sequentia
 
 In the workflow Franklin Templeton envisions, its investment teams will have access to a governed, reusable intelligence foundation that brings together trusted connectors, portfolio and workflow context, and agentic capabilities that surface actionable insights for its analysts and portfolio managers.
 
+## Creating workflows specific to each role
+
 Franklin Templeton has used Codex in hackathons, bringing experts alongside investment practitioners as they develop their own tools. Its Investment AI champions are working to turn experiments into production-ready workflows, with security review, expert support, and data controls as part of that process.
 
 Dudley says, “We have moved from augmenting our research process to reimagining the investment research workflow.”
+
+## Building AI around how investing works
 
 Some of what makes AI helpful in other settings doesn't work in asset management. Many tools learn a user's preferences and show them more of the same, so if someone favors one research provider, the tool surfaces more of that provider's reports. For an investment team, that narrowing potentially brings a biased perspective into the investment process. Franklin Templeton wants the opposite. "We want to make sure that they're accessing that diversity of research and diversity of opinion," Dudley says.
 

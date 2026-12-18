@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:21.617Z",
+  "sitemap_lastmod": "2026-12-18T01:10:12.586Z",
   "title": "Expert Council on Well-Being and AI",
   "published_at": "2025-10-14",
-  "last_attempt_at": "2026-12-17T03:26:01+00:00",
+  "last_attempt_at": "2026-12-18T01:50:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "fa95b7cb0d27a49c2795eef390942544cf65aa88655b2d994240a6a4923084ac",
-  "word_count": 884,
+  "word_count": 831,
   "tags": [
     "llm",
     "life-sciences"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
-  "last_checked_at": "2026-12-17T03:26:02+00:00",
+  "last_checked_at": "2026-12-18T01:50:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

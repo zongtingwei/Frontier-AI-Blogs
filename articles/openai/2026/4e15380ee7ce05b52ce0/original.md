@@ -2,10 +2,6 @@
 
 Source: https://openai.com/index/the-judgement-bubble
 
-# The judgement bubble
-
-What superintelligence cannot do for us.
-
 ![A person walks inside a large, iridescent soap bubble.](https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 **Authors’ note:** *This is the third essay in our series on the next economy. It reflects our independent views, not those of OpenAI or our colleagues.*
@@ -138,9 +134,6 @@ In every medium where advice travels cheaply, we should expect output that is fi
 For all history this has limited the totality of our governance. We cannot be puppets. Superintelligence can’t eliminate the expense of advice; it can only reduce it. Our empowerment—and our drive for human self-improvement—will be bulwarked by this sphere of what only we can do, as it always has.
 
 ![A folded paper bird spreads its wings on a twig beside a stack of paper with folding diagrams.](https://images.ctfassets.net/kftzwdyauwt9/4a1r3gExfPnrIEoOx3EWXD/9af3fd9da0bc5ecb5cbef78a98f9e361/judgement-bubble-11.png?w=3840&q=90&fm=webp) Made with ChatGPT
-
-- 2026
-- The Next Economy
 
 ## Authors
 

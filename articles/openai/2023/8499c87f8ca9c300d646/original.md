@@ -10,6 +10,8 @@ Developers can now bring their own data to customize GPT‑3.5 Turbo for their u
 
 Fine-tuning for GPT‑3.5 Turbo is now available, with fine-tuning for GPT‑4 coming this fall. This update gives developers the ability to customize models that perform better for their use cases and run these custom models at scale. Early tests have shown a fine-tuned version of GPT‑3.5 Turbo can match, or even outperform, base GPT‑4‑level capabilities on certain narrow tasks. As with all our APIs, data sent in and out of the fine-tuning API is owned by the customer and is [not used by OpenAI](https://openai.com/api-data-privacy/), or any other organization, to train other models.
 
+## Fine-tuning use cases
+
 Since the release of GPT‑3.5 Turbo, developers and businesses have asked for the ability to customize the model to create unique and differentiated experiences for their users. With this launch, developers can now run supervised fine-tuning to make this model perform better for their use cases.
 
 In our private beta, fine-tuning customers have been able to meaningfully improve model performance across common use cases, such as:
@@ -22,7 +24,11 @@ In addition to increased performance, fine-tuning also enables businesses to **s
 
 Fine-tuning is most powerful when combined with [other techniques(opens in a new window)](https://platform.openai.com/docs/guides/gpt-best-practices) such as prompt engineering, information retrieval, and function calling. Check out our [fine-tuning guide(opens in a new window)](https://platform.openai.com/docs/guides/fine-tuning) to learn more. Support for fine-tuning with function calling and `gpt-3.5-turbo-16k` will be coming later this fall.
 
+## Safety
+
 It is very important to us that the deployment of fine-tuning is safe. To preserve the default model's safety features through the fine-tuning process, fine-tuning training data is passed through our Moderation API and a GPT‑4 powered moderation system to detect unsafe training data that conflict with our safety standards.
+
+## Pricing
 
 Fine-tuning costs are broken down into two buckets: the initial training cost and usage cost:
 
@@ -31,6 +37,8 @@ Fine-tuning costs are broken down into two buckets: the initial training cost an
 - Usage output: $0.016 / 1K Tokens
 
 For example, a `gpt-3.5-turbo` fine-tuning job with a training file of 100,000 tokens that is trained for 3 epochs would have an expected cost of $2.40.
+
+## Updated GPT‑3 models
 
 In July, [we announced](https://openai.com/index/gpt-4-api-general-availability/) that the original GPT‑3 base models (`ada`, `babbage`, `curie`, and `davinci`) would be turned off on January 4th, 2024. Today, we are making `babbage-002` and `davinci-002` available as replacements for these models, either as base or fine-tuned models. Customers can access those models by querying the [Completions API(opens in a new window)](https://platform.openai.com/docs/api-reference/completions).
 

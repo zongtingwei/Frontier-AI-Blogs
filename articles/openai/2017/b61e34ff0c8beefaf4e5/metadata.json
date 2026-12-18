@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:28.892Z",
+  "sitemap_lastmod": "2026-12-17T22:49:15.672Z",
   "title": "Adversarial attacks on neural network policies",
   "published_at": "2017-02-08",
-  "last_attempt_at": "2026-12-03T01:50:29+00:00",
+  "last_attempt_at": "2026-12-18T01:52:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/adversarial-attacks-on-neural-network-policies",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "ef291bd9ee4e09523d9deeff798b2c2306111743ae20bdd854271e19ca7df4bd",
-  "word_count": 190,
+  "word_count": 162,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/adversarial-attacks-on-neural-network-policies",
-  "last_checked_at": "2026-12-03T01:50:34+00:00",
+  "last_checked_at": "2026-12-18T01:52:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

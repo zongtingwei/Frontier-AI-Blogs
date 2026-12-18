@@ -1,21 +1,28 @@
 ---
 article_id: b0366f9850a9d166d4a5
-source_content_hash: 2bc81b5d2b6487a5944fdb38347faaddd3aed4a5dee9f30d59ad8baeb961af9b
-generated_at: '2026-11-13T06:17:25+00:00'
+source_content_hash: aa2b4a6743add32310196390f3a09751be24d370d911ef4bacf5e70fecde812b
+generated_at: '2026-12-18T01:55:42+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 36103b017dbb44
-source_anchor: Online safety is a core part of the program.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: aa2b4a6743add3231019
+source_anchor: bringing free, hands-on ChatGPT workshops to 1,000 older adults across
+  10 U.S. cities
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:42+00:00'
+  source_content_hash: aa2b4a6743add32310196390f3a09751be24d370d911ef4bacf5e70fecde812b
+  reading_scope: full_text
 ---
 
-# 帮助老年人在日常生活中使用 AI
+# OpenAI 与 OATS 合作帮助老年人使用 ChatGPT
 
-文章介绍 OpenAI Academy 与 AARP 旗下 OATS 合作的免费线下 AI 技能活动，面向美国十个城市的一千名老年人，帮助其学习用 ChatGPT 规划旅行、理解信件和处理日常信息。课程将网络安全作为重点，讲解催促措辞、保密要求和可疑链接等诈骗信号，并倡导先暂停、思考、求助；该活动属于双方多年合作及 Senior Planet 项目的一部分。
+OpenAI Academy 与 AARP 旗下 OATS 合作举办 Older Adults AI Skills Jam，在 10 个美国城市为 1,000 名老年人提供免费的 ChatGPT 线下工作坊，帮助其规划出行、理解账单、识别诈骗和发展爱好。博客介绍工作坊讲解诈骗警示信号（紧迫措辞、要求保密、可疑链接）及“暂停、思考、询问”的简单规则，并提到美国 55 岁以上用户的 ChatGPT 消息占比一年内从 6% 增至近 10%。官方报告称每周有数千万人次向 ChatGPT 咨询可疑信息、邮件和网站。
 
-**阅读价值：**为社区和老年教育机构设计 AI 入门课程提供参考，可把具体生活任务与诈骗识别练习结合。
+**阅读价值：**了解面向老年人的 AI 教学内容与防诈骗教育方法，其课程设计与本地合作模式可供社区组织或家人教长辈使用 AI 时参考。
 
-**证据与限制：**文章介绍活动安排和使用趋势，未报告培训后的技能提升或诈骗损失变化；向 ChatGPT 求助的频率不等于其识诈准确率。
+**证据与限制：**参与人数、城市名单及使用数据均来自 OpenAI 与 OATS 的官方介绍，属项目自报信息；诈骗拦截频次为平台侧统计，未给出独立验证；2026 年 12 月 17 日更新的活动总结报告细节需另行查阅原报告。
 
 [原文](https://openai.com/index/helping-older-adults-use-ai-in-everyday-life)

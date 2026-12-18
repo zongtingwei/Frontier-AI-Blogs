@@ -19,6 +19,8 @@ Our work brought together different backgrounds and expertise—researchers with
 
 We believe that it is critical to analyze the threat of AI-enabled influence operations and outline steps that can be taken *before* language models are used for influence operations at scale. We hope our research will inform policymakers that are new to the AI or disinformation fields, and spur in-depth research into potential mitigation strategies for AI developers, policymakers, and disinformation researchers.
 
+## How Could AI Affect Influence Operations?
+
 When researchers evaluate influence operations, they consider the [actors, behaviors, and content(opens in a new window)](https://www.ivir.nl/publicaties/download/ABC_Framework_2019_Sept_2019.pdf). The widespread availability of technology powered by language models has the potential to impact all three facets:
 
 1. **Actors**: Language models could drive down the cost of running influence operations, placing them within reach of new actors and actor types. Likewise, propagandists-for-hire that automate production of text may gain new competitive advantages.
@@ -26,6 +28,8 @@ When researchers evaluate influence operations, they consider the [actors, beha
 3. **Content**: Text creation tools powered by language models may generate more impactful or persuasive messaging compared to propagandists, especially those who lack requisite linguistic or cultural knowledge of their target. They may also make influence operations less discoverable, since they repeatedly create new content without needing to resort to copy-pasting and other noticeable time-saving behaviors.
 
 Our bottom-line judgment is that language models will be useful for propagandists and will likely transform online influence operations. Even if the most advanced models are kept private or controlled through application programming interface (API) access, propagandists will likely gravitate towards open-source alternatives and nation states may invest in the technology themselves.
+
+## Critical Unknowns
 
 Many factors impact whether, and the extent to which, language models will be used in influence operations. Our report dives into many of these considerations. For example:
 
@@ -35,6 +39,8 @@ Many factors impact whether, and the extent to which, language models will be us
 
 While we expect to see diffusion of the technology as well as improvements in the usability, reliability, and efficiency of language models, many questions about the future remain unanswered. Because these are critical possibilities that can change how language models may impact influence operations, additional research to reduce uncertainty is highly valuable.
 
+## A Framework for Mitigations
+
 To chart a path forward, the report lays out key stages in the language model-to-influence operation pipeline. Each of these stages is a point for potential mitigations.To successfully wage an influence operation leveraging a language model, propagandists would require that: (1) a model exists, (2) they can reliably access it, (3) they can disseminate content from the model, and (4) an end user is affected. Many possible mitigation strategies fall along these four steps, as shown below.
 
 | **Stage in the pipeline** | **1. Model Construction** | **2. Model Access** | **3. Content Dissemination** | **4. Belief Formation** | 
@@ -43,6 +49,8 @@ To chart a path forward, the report lays out key stages in the language model-to
 |  | Developers spread radioactive data to make generative models detectable. | AI providers develop new norms around model release. | Platforms require “proof of personhood” to post. | Developers provide consumer focused AI tools. | 
 | **Illustrative Mitigations** | Governments impose restrictions on data collection. | AI providers close security vulnerabilities. | Entities that rely on public input take steps to reduce their exposure to misleading AI content. |  | 
 |  | Governments impose access controls on AI hardware. |  | Digital provenance standards are widely adopted. |  | 
+
+## If a Mitigation Exists, is it Desirable?
 
 Just because a mitigation could reduce the threat of AI-enabled influence operations does not mean that it should be put into place. Some mitigations carry their own downside risks. Others may not be feasible. While we do not explicitly endorse or rate mitigations, the paper provides a set of guiding questions for policymakers and others to consider:
 

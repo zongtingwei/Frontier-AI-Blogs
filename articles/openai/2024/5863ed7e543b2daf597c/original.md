@@ -12,6 +12,8 @@ With more than 6 million driver-partners registered on the platform and 3.5 bill
 
 GPT‑4o vision fine-tuning enables the service to correctly localize traffic signs and count lane dividers to refine the mapping data. Today, GrabMaps not only supports Grab’s services but also powers enterprises with its location intelligence capabilities.
 
+## Mapping Southeast Asia for better mobility
+
 Southeast Asia presents a uniquely challenging environment for mapping. Its road networks include narrow, one-way streets optimized for motorbikes and pedestrians, rapidly changing urban landscapes, and limited coverage from conventional mapping providers.
 
 “To meet the needs of the region, we had to build something hyperlocal and dynamic—mapping Southeast Asia as it evolves.”
@@ -21,6 +23,8 @@ Grab turned to OpenAI’s GPT‑4o with vision fine-tuning to overcome these obs
 By using its network of motorbike drivers and pedestrian partners, each equipped with 360-degree cameras, GrabMaps collected millions of street-level images to train and fine-tune models for detailed mapmaking.
 
 GPT‑4o’s vision fine-tuning capabilities allowed GrabMaps to localize speed limit signs, turn restrictions, places, and road geometries more accurately.
+
+## Using vision fine-tuning to automate mapmaking
 
 Grab’s initial experiments focused on matching speed limit signs to their corresponding roads.
 
@@ -32,6 +36,8 @@ The model excelled in handling complex scenarios such as elevated roads and occl
 
 “Fine-tuning GPT‑4o with our data enabled us to handle complex geometries effectively, reducing manual interventions and operational costs,” says Adrian Margin, Head of Data Science for Geo Mapping at Grab.
 
+## Reducing costs and driving trust in data
+
 Implementing vision fine-tuning significantly boosted GrabMaps' efficiency and accuracy:
 
 - Lane count accuracy increased by 20%
@@ -42,6 +48,8 @@ Implementing vision fine-tuning significantly boosted GrabMaps' efficiency and a
 These improvements translate to a more reliable platform for Grab’s internal operations and enterprise customers. Hyper-detailed maps now better serve the needs of millions of users and driver-partners every day, empowering economic activity across the region.
 
 “GrabMaps is not just a tool for us—it’s a reflection of our commitment to Southeast Asia. OpenAI’s vision fine-tuning made our mapmaking process faster, smarter, and more cost-effective,” adds Margin.
+
+## Expanding to greater accessibility and responsiveness
 
 Grab continues to expand its AI capabilities to make its platform more accessible and responsive. A voice assistant offering conversational, multilingual support for visually impaired and elderly users is in development to make navigating the app easier for everyone.
 

@@ -14,17 +14,25 @@ Creative professionals using DALL·E today range from illustrators, AR designers
 
 Below are just a few examples of how artists are making use of this new technology.
 
+## The Orrigos
+
 James and his wife Kristin Orrigo created the [Big Dreams Virtual Tour(opens in a new window)](https://childrenscancer.org/resources-for-families/big-dreams-tour/) which focuses on creating special memories and a positive distraction for pediatric cancer patients around the world. The Orrigos have worked in top children’s hospitals around the country and now virtually meet up with families, bringing children’s ideas to life through personalized cartoons, music videos, and mobility friendly video games. Orrigo says children and teens light up when they see their DALL·E-generated creations, and they are ready to be the star of a story brought to life from their imaginations.
 
 Most recently, Orrigo and his team have been working with a young cancer survivor named Gianna to create a music video featuring herself as Wonder Woman fighting her enemy: the cancer cells.
 
 "We didn’t know what an osteosarcoma villain would look like so we turned to DALL·E as our creative outlet. DALL·E gave us a huge amount of inspiration,” Orrigo said. “Unfortunately, Gianna knows this battle all too well. But we are celebrating her victory by bringing her cartoon music video to real life to spread awareness about pediatric cancer and to give Gianna an unforgettable memory.”
 
+## Stefan Kutzenberger
+
 In a project conceived by Austrian artist Stefan Kutzenberger and Clara Blume, Head of the Open Austria Art + Tech Lab in San Francisco, DALL·E was used to bring the poetry of revolutionary painter [Egon Schiele(opens in a new window)](https://www.leopoldmuseum.org/en/collection/egon-schiele) into the visual world. Schiele died at 28, but Kutzenberger—a curator at the Leopold Museum in Vienna, which houses the world’s largest collection of Schiele’s works—believes that DALL·E gives the world a glimpse of what Schiele’s later work might have been like if he had had a chance to keep painting. The DALL·E works will be exhibited alongside Schiele’s collection in the Leopold Museum in the coming months.
+
+## Karen X Cheng
 
 [Karen X Cheng(opens in a new window)](https://www.instagram.com/karenxcheng/), a director known for sharing her creative experiments on Instagram, created the latest [cover of Cosmopolitan Magazine(opens in a new window)](https://www.instagram.com/p/CfEwohiJdXW/) using DALL·E. In her post unveiling the process, Karen compared working with DALL·E to a musician playing an instrument.
 
 "Like any musical instrument, you get better with practice…and knowing what words to use to communicate? That’s a community effort—it’s come from the past few months of me talking to other DALL·E artists on Twitter, Discord, DM. I learned from other artists that you could ask for specific camera angles. Lens types. Lighting conditions. We’re all figuring it out together, how to play this beautiful new instrument.”
+
+## Tom Aviv
 
 Israeli chef and MasterChef winner [Tom Aviv(opens in a new window)](https://www.instagram.com/tom_aviv/?hl=en) is debuting his [first U.S. restaurant in Miami(opens in a new window)](https://www.instagram.com/branjamiami/?hl=en) in a few months and has used DALL·E for menu, decor, and ambiance inspiration—and his team have also used DALL·E to in designing the way they plate dishes.
 
@@ -34,19 +42,27 @@ It was Tom’s sister and business partner Kim’s idea to run a family recipe f
 
 Branja is expected to open in October.
 
+## Don Allen Stevenson III
+
 XR creator Don Allen Stevenson III has used DALL·E to [paint physical paintings(opens in a new window)](https://www.instagram.com/tv/Cc1bC8RjGgv/?igshid=NDBlY2NjN2I=), [design wearable sneakers(opens in a new window)](https://www.instagram.com/reel/Cehg3WbpaN5/?igshid=NDBlY2NjN2I=), and create characters to transform into 3D renders for AR filters. “It feels like having a genie in a bottle that I can collaborate with,” he said.
 
 Stevenson’s real passion is education—specifically making technology accessible to more people. He hosts a weekly Instagram Live teaching people about DALL·E and other tools for creative innovation.
 
 "Digital tools freed me up to have a life that I am proud of and love,” Stevenson says. “I want to help other people to see creative technology like DALL·E the way that I see it—so they can become free as well.”
 
+## Danielle Baskin
+
 [Danielle Baskin(opens in a new window)](https://twitter.com/djbaskin), a multimedia artist, says she plans to incorporate DALL·E generations across a number of different art forms: product design, illustration, theater, and alternative realities.
 
 "It’s a mood board, vibe generator, illustrator, art curator, and museum docent,” Baskin says. “It’s an infinite museum where I can choose which private collections I want to visit. Sometimes I need to repair the private collections (tweak my prompt writing). Sometimes the collection isn’t quite there. But sometimes the docent (DALL·E 2) shows me a surprising new collection I didn’t know existed.”
 
+## August Kamp
+
 August Kamp, a multimedia artist and musician, says she views DALL·E as a sort of imagination interpreter.
 
 "Conceptualizing one’s ideas is one of the most gatekept processes in the modern world,” Kamp says. “Everyone has ideas—not everyone has access to training or encouragement enough to confidently render them. I feel empowered by the ability to creatively iterate on a feeling or idea, and I deeply believe that all people deserve that sense of empowerment.
+
+## Chad Nelson
 
 Chad Nelson has been using DALL·E to create highly detailed creatures—and he’s made more than 100 of them.
 

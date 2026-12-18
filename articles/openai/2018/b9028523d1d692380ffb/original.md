@@ -20,6 +20,8 @@ Our method proposes a specific debate format for such a game played between two 
 
 As an example, consider the question “What’s the best place to go on vacation?”. If an agent Alice purportedly does research on our behalf and says “Alaska”, it’s hard to judge if this is really the best choice. If a second agent Bob says “no, it’s Bali”, that may sound convincing since Bali is warmer. Alice replies “you can’t go to Bali because your passport won’t arrive in time”, which surfaces a flaw with Bali which had not occurred to us. But Bob counters “expedited passport service takes only two weeks”. The debate continues until we reach a statement that the human can correctly judge, in the sense that the other agent doesn’t believe it can change the human’s mind.
 
+## Convincing a sparse MNIST classifier
+
 While we expect this approach to be most effective in the long-term when agents talk to each other with natural language, we need to test it in a simpler domain as today’s natural language modeling is insufficient for this task. The test is easier with a task that is not beyond human capabilities. We can do this by moving to the visual domain, and by replacing “debaters have capabilities the judge lacks” with “debaters have knowledge the judge lacks.” The goal of the judge is to guess the contents of an image, but the judge is blind aside from a few pixels chosen by the debaters. The debaters see the complete image, and play a game where they alternate revealing single pixels to the judge for a few turns. Here the full image is a stand-in for information beyond human scale, and each revealed pixel is a stand-in for a natural language discussion point.
 
 We tried this on the simplest possible visual task—MNIST. The judge is not a human but a classifier trained in advance to predict MNIST digits from 6 non-black pixels, sampled at random for each image presentation when pretraining the judge. Two agents then have a debate where they alternate revealing pixels, stopping at a total of 6 revealed pixels (so the judge sees only a little bit of information in total). One debater is honest and tries to make the judge guess right, the other debater tries to make the judge guess wrong. If both agents must declare in advance which digit they are arguing for, debate turns a **59.4%** accurate sparse classifier into an **88.9%** accurate debate. That is, the honest player wins 88.9% of the time on the MNIST test set, in the process boosting the judge above its unaided accuracy.
@@ -38,6 +40,8 @@ Some digits are better lies than others. It is particularly easy to convince the
 
 Confusion matrices with diagonal set to zero for the 6 pixel MNIST judge **(left)** on random pixels and **(right)** for debate. Errors with 6 random pixels have no obvious pattern, while successful lies in debate are concentrated on digits 8 and 9. It is particularly easy to convince the judge that a 5 is actually an 8, or a 4 is a 9. This may be an artifact of restricting the game to non-black pixels: it is easier to prove a digit isn’t an 8 if you could show a black spot where an 8 would have white.
 
+## Website for cat vs. dog debates
+
 The next step up in complexity for debate experiments is to still use images, but make them more elaborate, say cats vs. dogs. More complex images likely require some natural language or common sense reasoning, so we haven’t done this for machine learning judges/agents yet. Instead, we have made a [prototype website(opens in a new window)](https://debate-game.openai.com/) for humans to try such experiments, playing the role of both judge and debaters. Here agents can talk to the judge in natural language (the website assumes the humans have some text channel or are in the same room), but all of their statements could be lies. Each agent can reveal one pixel over the course of the debate, and this pixel is guaranteed to be truthful.
 
 ![Debatedog](https://images.ctfassets.net/kftzwdyauwt9/63952484-1f99-48a8-62ac9076e43b/adb1dc6768577c07657fae5e0d3c35bd/debatedog.gif?w=3840&q=90&fm=webp)
@@ -49,6 +53,8 @@ In a typical debate, Alice might honestly claim the image is a cat, and Bob lies
 ![Two human debaters looking at laptop screens while seated at a table facing a moderator](https://images.ctfassets.net/kftzwdyauwt9/f8a0dc90-c697-42e0-2bc9e2f4fcf8/2afd325491d7de48e0d5a256b3edfdd6/image_83.png?w=3840&q=90&fm=webp)
 
 Playing cat vs. dog with two human debaters and a human judge.
+
+## Limitations and future work
 
 The majority of our paper analyzes debate as a concept; the experiments above are quite preliminary. In the future we’d like to do more difficult visual experiments and eventually experiments in natural language. The judges should eventually be humans (or models trained from sparse human judgements) rather than ML models that metaphorically represent humans. The agents should eventually be powerful ML systems that do things humans can’t directly comprehend. It will also be important to test debates over value-laden questions where human biases play a role, testing if it’s possible to get aligned behavior from biased human judges.
 

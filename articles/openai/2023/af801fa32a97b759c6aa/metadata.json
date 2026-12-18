@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:32:04.711Z",
+  "sitemap_lastmod": "2026-12-18T00:55:41.759Z",
   "title": "Introducing ChatGPT Plus",
   "published_at": "2023-02-01",
-  "last_attempt_at": "2026-12-08T08:19:34+00:00",
+  "last_attempt_at": "2026-12-18T01:51:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-plus",
@@ -22,21 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e414995cb70d224ec10e14c2d6744398ed7148d68ae3a7a3edac13320dfd6bde",
-  "word_count": 296,
+  "content_hash": "218d5babadbbb3b654b962253a0b506aacd1273a7ce4553d6669fe0c13cad68c",
+  "word_count": 268,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-plus",
-  "last_checked_at": "2026-12-08T08:19:37+00:00",
+  "last_checked_at": "2026-12-18T01:51:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
-  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-12-18T01:51:33+00:00",
   "path": "articles/openai/2023/af801fa32a97b759c6aa",
   "feed_published_at": "2023-02-01",
-  "classification_input_hash": "796e4e3578bcfdf23e7a0896659ace2b8936c9d08737dbb1444437d714c2c192",
   "aliases": [],
   "resource_links": [
     {
@@ -46,5 +45,6 @@
   ],
   "page_published_at": "2023-02-01",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f3be7c4db1e6de2b05c7a6eeac98fabdf365071faa8a3588428e882b195f3ff5"
 }

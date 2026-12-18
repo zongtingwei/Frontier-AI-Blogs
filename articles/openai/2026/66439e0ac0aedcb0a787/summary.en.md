@@ -1,30 +1,30 @@
 ---
 article_id: 66439e0ac0aedcb0a787
-source_content_hash: aa2f2764c10279d984632f7a2a602501033fa23fb52bd316df07b40fc16cce28
-source_summary_hash: ef3a1b69c6492e9e9e1c8f77deaf7529b05646290a8a30135106f9f9d42910aa
-generated_at: '2026-11-13T10:46:47+00:00'
+source_content_hash: bafe2eb519444d8d4488e75c54735b3f86ff18206c1fd3e336c738efb9511a5d
+source_summary_hash: cfd03a9f445753e1aad1313b0f9fd16a992356635083f1c4770e1942054e8895
+generated_at: '2026-12-18T01:58:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The prompt templates below illustrate how clinicians can use ChatGPT
-  for Healthcare in common workflows.
+source_anchor: is a secure workspace built for hospital providers and designed for
+  HIPAA-compliant use
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: e8f41d08acd00be4d7cfb739d66dfaf4cde84fb35aacb05249e3d8a05b36aa43
+  checked_at: '2026-12-18T02:00:50+00:00'
+  input_hash: 2b3889ab887c82333fa1ea806e79b967351f96a2f41def8e3d7044f06dd325a5
 ---
 
-# AI resources for healthcare workflows
+# OpenAI Academy Healthcare: AI Prompt Templates and Guides for Clinical Workflows
 
-The article collects ChatGPT for Healthcare prompt templates for clinicians, covering test selection, differential diagnosis, care planning, documentation, patient education, referrals and handoffs, and guideline lookup. The templates stress providing patient background, symptoms, visit context and specific questions, with some requiring references to institution-approved protocols. The page described the product at the time as a secure workspace for hospitals designed for HIPAA-compliant use.
+This page collects AI resources for everyday clinical work, centered on ChatGPT for Healthcare—a secure workspace built for hospital providers and designed for HIPAA-compliant use, which provides cited answers from trusted medical sources and supports tasks like drafting clinical documentation, preparing prior authorizations, and summarizing patient information. It offers example prompts and fill-in-the-blank templates for nine clinical scenarios: diagnostic test selection, differential diagnosis, treatment planning, writing clinical notes, patient education and follow-up instructions, discharge handoffs, guideline and evidence verification, clinical literature search and application, and decision-making aligned with institutional care pathways.
 
 ## Practical use
 
-Serves as a reference for clinical teams designing prompts and documentation-support workflows, clarifying required inputs, output structure and evidence sources.
+Clinicians can directly apply these prompt templates by inserting their role, patient situation, and clinical scenario to generate structured diagnostic reasoning, documentation, handoff summaries, or patient-facing follow-up instructions, reducing administrative paperwork and freeing more time for patients.
 
 ## Evidence and limitations
 
-The examples are template usage only, with no real-patient validation, diagnostic accuracy or clinical outcomes shown. They do not establish that care advice is correct, that administrative burden has fallen, or that any specific deployment meets all compliance requirements.
+The page contains only prompt templates and usage guides, with no model performance benchmarks or clinical outcome validation; outputs are reference material with citations, and diagnostic and treatment decisions still require clinician review. HIPAA-compliant use applies to the US hospital setting.
 
 [Source](https://openai.com/academy/healthcare)

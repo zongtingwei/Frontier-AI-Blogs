@@ -4,14 +4,14 @@
 
 Published: 2026-04-10
 
-The article covers workplace writing uses of ChatGPT—drafting from scratch, condensing rewrites, adjusting tone for audiences, and turning scattered notes into clear communications—within a plan-draft-revise-package workflow. Users should state the goal, readers, desired action, and necessary facts, specify length, tone, and channel format, then iterate with specific feedback round by round; numbers, policies, and factual claims still require the user's own verification.
+The blog explains how to use ChatGPT to draft workplace writing from scratch, condense and rewrite text, adapt tone for different audiences, and turn rough notes into emails, internal briefs, FAQs, slide copy, or scripts. It recommends a “plan, draft, revise, package” workflow: first define the goal, readers, and next actions; then provide drafts, key points, meeting notes, and constraints such as terminology and length; finally, iterate using specific feedback.
 
 ## Practical use
 
-Provides a writing workflow directly applicable to meeting follow-up emails, executive briefs, and internal announcements, helping turn vague revision requests into actionable feedback.
+It can help build prompts and revision processes for workplace writing, such as generating a post-meeting email with a subject, summary, owners, and next steps, or turning notes into a one-page update for management covering progress, risks, and plans.
 
 ## Evidence and limitations
 
-The article offers practical advice rather than controlled effectiveness evaluation; generated text is a draft for review and cannot serve as a final basis for facts or policy.
+Outputs should be treated as drafts requiring review, not as final authoritative versions, and specific figures, policies, or claims must be fact-checked. Results depend on the context, source materials, format, and constraints provided; vague requests to “make it better” are less effective than explicit revision instructions.
 
 [Source](https://openai.com/academy/writing)

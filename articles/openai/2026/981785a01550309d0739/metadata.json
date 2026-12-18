@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:00.362Z",
+  "sitemap_lastmod": "2026-12-18T01:04:58.912Z",
   "title": "DevRev delivers autonomous self-service with GPT‑6.1 Sol",
   "published_at": "2026-11-04",
-  "last_attempt_at": "2026-12-10T07:37:04+00:00",
+  "last_attempt_at": "2026-12-18T01:50:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/devrev-enterprise-self-service",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d3edde5cd52fc2db4e8f524a2d668a1c26d509b2a5887130ea7abc9f84934175",
-  "word_count": 636,
+  "content_hash": "bf41673df9223d20b40b9a82011844e10af483dd073cbf6b624217a25dd79641",
+  "word_count": 652,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "OpenAI models power the reasoning, planning, and tool selection behind both Computer and Operator.",
-    "productivity": "DevRev’s sales engineers also use GPT‑6 Astra to create demos for the company’s booths at international conferences."
+    "llm": "OpenAI models power the reasoning, planning, and tool selection behind both Computer and Operator",
+    "productivity": "finding a knowledge-base answer, upgrading a plan, or getting a refund"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/devrev-enterprise-self-service",
-  "last_checked_at": "2026-12-10T07:37:10+00:00",
+  "last_checked_at": "2026-12-18T01:50:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:53+00:00",
-  "content_updated_at": "2026-11-13T05:09:53+00:00",
+  "content_updated_at": "2026-12-18T01:50:09+00:00",
   "path": "articles/openai/2026/981785a01550309d0739",
   "feed_published_at": "2026-11-04",
-  "classification_input_hash": "d95cef07adb552618a2994c38ef1cb866678e8c38e97e57401ec4e19de3b7f92",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2026-11-04",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6b1aa8f3eda5a055204bdcb7e8092d6d808763a7d05e073281bcae95c2c134dd"
 }

@@ -8,6 +8,8 @@ Source: https://openai.com/index/glow
 
 We introduce *Glow*, a reversible generative model which uses invertible 1x1 convolutions. It extends [previous(opens in a new window)](https://arxiv.org/abs/1410.8516) [work(opens in a new window)](https://arxiv.org/abs/1605.08803) on reversible generative models and simplifies the architecture. Our model can generate realistic high resolution images, supports efficient sampling, and discovers features that can be used to manipulate attributes of data. We’re releasing code for the model and an online visualization tool so people can explore and build on these results.
 
+## Motivation
+
 Generative modeling is about observing data, like a set of pictures of faces, then learning a model of how this data was generated. Learning to approximate the data-generating process requires learning *all structure* present in the data, and successful models should be able to synthesize outputs that look similar to the data. Accurate generative models have broad applications, including [speech synthesis(opens in a new window)](https://arxiv.org/abs/1609.03499), [text analysis and synthesis(opens in a new window)](https://blog.openai.com/language-unsupervised/), [semi-supervised learning(opens in a new window)](https://arxiv.org/abs/1406.5298) and [model-based control(opens in a new window)](https://arxiv.org/abs/1803.10122). The technique we propose can be applied to those problems as well.
 
 Glow is a type of reversible generative model, also called *flow-based generative model*, and is an extension of the [NICE(opens in a new window)](https://arxiv.org/abs/1410.8516) and [RealNVP(opens in a new window)](https://arxiv.org/abs/1605.08803) techniques. Flow-based generative models have so far gained little attention in the research community compared to [GANs(opens in a new window)](https://en.wikipedia.org/wiki/Generative_adversarial_network) and [VAEs(opens in a new window)](https://arxiv.org/abs/1312.6114).
@@ -18,6 +20,8 @@ Some of the merits of flow-based generative models include:
 - Efficient inference and efficient synthesis. Autoregressive models, such the [PixelCNN(opens in a new window)](https://arxiv.org/abs/1606.05328), are also reversible, however synthesis from such models is difficult to parallelize, and typically inefficient on parallel hardware. Flow-based generative models like Glow (and RealNVP) are efficient to parallelize for both inference and synthesis.
 - Useful latent space for downstream tasks. The hidden layers of autoregressive models have unknown marginal distributions, making it much more difficult to perform valid manipulation of data. In GANs, datapoints can usually not be directly represented in a latent space, as they have no encoder and might not have full support over the data distribution. This is not the case for reversible generative models and VAEs, which allow for various applications such as interpolations between datapoints and meaningful modifications of existing datapoints.
 - Significant potential for memory savings. Computing gradients in reversible neural networks requires an amount of memory that is constant instead of linear in their depth, as explained in the [RevNet paper(opens in a new window)](https://arxiv.org/abs/1707.04585).
+
+## Results
 
 Using our techniques we achieve significant improvements on standard benchmarks compared to RealNVP, the previous best published result with flow-based generative models.
 
@@ -33,11 +37,17 @@ Quantitative performance in terms of bits per dimension evaluated on the test se
 
 Glow models can generate realistic-looking high-resolution images, and can do so efficiently. Our model takes about 130ms to generate a 256 x 256 sample on a NVIDIA 1080 Ti GPU. Like [previous(opens in a new window)](https://arxiv.org/abs/1802.05751) work, we found that sampling from a reduced-temperature model often results in higher-quality samples. The samples above were obtained by scaling the standard deviation of the latents by a temperature of 0.7.
 
+### Interpolation in latent space
+
 We can also interpolate between arbitrary faces, by using the encoder to encode the two images and sample from intermediate points. Note that the inputs are arbitrary faces and not samples from the model, thus providing evidence that the model has support over the full target distribution.
+
+### Manipulation in latent space
 
 We can train a flow-based model, without labels, and then use the learned latent reprentation for downstream tasks like manipulating attributes of your input. These semantic attributes could be the color of hair in a face, the style of an image, the pitch of a musical sound, or the emotion of a text sentence. Since flow-based models have a perfect encoder, you can encode inputs and compute the average latent vector of inputs with and without the attribute. The vector direction between the two can then be used to manipulate an arbitrary input towards that attribute.
 
 The above process requires a relatively small amount of labeled data, and can be done after the model has been trained (no labels are needed while training). [Previous(opens in a new window)](https://arxiv.org/abs/1606.03657) [work(opens in a new window)](https://arxiv.org/abs/1711.05415) using GAN’s requires training an encoder separately. [Approaches(opens in a new window)](https://arxiv.org/abs/1804.03599) [using(opens in a new window)](https://arxiv.org/abs/1803.05428) VAE’s only guarantee that the decoder and encoder are compatible for in-distribution data. Other approaches involve directly learning the function representing the transformation, like [Cycle-GAN’s(opens in a new window)](https://arxiv.org/abs/1703.10593), however they require retraining for every transformation.
+
+## Contribution
 
 Our main contribution and also our departure from the earlier RealNVP work is the addition of a reversible 1x1 convolution, as well as removing other components, simplifying the architecture overall.
 
@@ -58,7 +68,11 @@ Our main contribution, invertible 1x1 convolutions, leads to significant modelin
 
 In addition, we remove batch normalization and replace it with an activation normalization layer. This layer simply shifts and scales the activations, with [data-dependent initialization(opens in a new window)](https://arxiv.org/abs/1602.07868) that normalizes the activations given an initial minibatch of data. This allows scaling down the minibatch size to 1 (for large images) and scaling up the size of the model.
 
+## Scale
+
 Our architecture combined with various optimizations, such as [gradient checkpointing(opens in a new window)](https://github.com/openai/gradient-checkpointing), allows us to train flow-based generative models on a larger scale than usual. We used [Horovod(opens in a new window)](https://github.com/uber/horovod) to easily train our model on a cluster of multiple machines; the model used in our demo was trained on 5 machines with each 8 GPUs. Using this setup we train models with over a hundred million parameters.
+
+## Directions for research
 
 Our work suggests that it’s possible to train flow-based models to generate realistic high-resolution images, and learned latent representations that can be easily used for downstream tasks like manipulation of data. We suggest a few directions for future work:
 

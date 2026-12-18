@@ -1,17 +1,17 @@
-# Invideo AI enables anyone with an idea to produce high-quality videos
+# Invideo AI: a multi-agent video generation tool built on OpenAI models
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-07-17
 
-The article describes how Invideo AI uses a multi-agent system to divide video production work: o3 handles planning and orchestration, GPT-4.1 composes scripts, a search-augmented model supplies research material, and image and voice models generate assets and narration. At the time, users could generate or edit platform-targeted videos in natural language; case studies reported large reductions in production time and claimed some users doubled revenue, without describing the statistical methodology behind those business metrics.
+The post describes how invideo AI uses multiple OpenAI models in its video production pipeline: o3 for planning and orchestration, GPT-4.1 for scriptwriting and tone/pacing adjustments, a search-augmented model for research material, a review model for content compliance checks, gpt-image-1 for backgrounds and brand assets, and text-to-speech models for multilingual narration. The company reports users spend 10x less time on production, cutting a full day's work to under 30 minutes, and that the platform was generating 7 million videos per month for over 50 million users at the time.
 
 ## Practical use
 
-Offers a concrete example of model role division for video product development, showing how planning, research, scripting, imagery, and voiceover can be chained together.
+Helps marketing, sales, and social media creators understand how to generate and edit TikTok ads, product demos, or explainer videos via natural-language prompts in minutes, serving as a reference case for combining multiple AI models by task.
 
 ## Evidence and limitations
 
-The timing, revenue, and user-scale figures come from official customer stories and lack independent controls, sample details, and quality assessments; they cannot be treated as replicable gains for all creators.
+Production efficiency gains and user revenue doubling are company-reported figures without independent verification; features and usage scale reflect the time of publication and may not represent current availability.
 
 [Source](https://openai.com/index/invideo-ai)

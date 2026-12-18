@@ -1,21 +1,28 @@
 ---
 article_id: f27e81386276dea887e6
-source_content_hash: cb678620ac4667be19127f8e02e388aa4ebc628e4a7c38145708e9eb10b35507
-generated_at: '2026-11-13T07:01:35+00:00'
+source_content_hash: 57b9207b1b453aa6137a3696355259a949716e714ec3220c5a9d8c71409427f7
+generated_at: '2026-12-18T01:55:54+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d0111efa2fc9f6
-source_anchor: Operations teams get the most value by bringing in real inputs
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 57b9207b1b453aa6137a
+source_anchor: turning fragmented inputs into decision-ready summaries, documenting
+  outcomes as reusable SOPs
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:54+00:00'
+  source_content_hash: 57b9207b1b453aa6137a3696355259a949716e714ec3220c5a9d8c71409427f7
+  reading_scope: full_text
 ---
 
-# 运营团队如何使用 ChatGPT
+# ChatGPT 运营团队使用指南：状态更新、SOP 与事件协作场景
 
-文章介绍 ChatGPT 如何把运营工作中分散的笔记、跟踪表和消息整理成决策摘要、负责人清单、状态更新及标准操作流程草稿。应用覆盖业务复盘、流程交接、事件升级、供应商管理、产能规划和指标核对，并强调提供目标、利益相关方、时间、约束及真实资料。文中建议通过材料制作耗时、协调速度、文档一致性及后续交接和执行情况评估价值。
+博客介绍运营团队用 ChatGPT 把分散的笔记、追踪表和消息整理成包含已知信息、待决策事项和责任人的行动清单，并生成带责任人和时间线的状态更新。应用场景涵盖周会与月度业务回顾、流程交接与 SOP 草稿、事件升级跟踪、供应商评分卡、容量规划模型和指标定义。文中还列出 Projects、Skills、数据分析、深度研究和图像生成等功能在运营工作中的用途，并建议用重复产出耗时、协调周转速度和交接顺畅度来衡量效果。
 
-**阅读价值：**可用于设计周报、交接检查表、事件复盘和指标核验流程，并选取可观测的速度与执行质量指标开展试用。
+**阅读价值：**运营人员可按博客给出的六大场景对照表选择具体用法，例如用原始笔记生成状态更新、用会议产出起草 SOP 和交接清单；管理者可参考其衡量指标评估团队使用效果。
 
-**证据与限制：**所列改善方向是建议采用的评估指标，未给出实际部署结果或因果证据；产能模型、差异解释及流程草稿仍需结合业务核验。
+**证据与限制：**内容为官方 Academy 页面对运营场景的介绍性说明，未提供具体团队案例数据或效果数字；所述产出均为 ChatGPT 生成草稿，需人工核对后再用于实际流程。
 
 [原文](https://openai.com/academy/operations)

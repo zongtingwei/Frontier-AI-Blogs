@@ -1,30 +1,30 @@
 ---
 article_id: 4b127611578b917a8f88
-source_content_hash: eee677da7a4e243971f05e5a80168f7d2e3c4d599b64211ff635e1d1f8cc7ccd
-source_summary_hash: 96c2f39f19b2920e97633a6af3fb0510feb8c3479dcda8826e705515477b1b23
-generated_at: '2026-11-13T10:56:32+00:00'
+source_content_hash: 5bf569c7672c95fc3810a30501b058c01c1cb006ad6637c86d20d88f59919850
+source_summary_hash: 9edc073e35a64fb677107d4ae58aab90d6142242a6871e49aaa43949c80b7762
+generated_at: '2026-12-18T01:59:01+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Custom instructions allow you to add preferences or requirements that
-  you’d like ChatGPT to consider
+source_anchor: This feature will be available in beta starting with the Plus plan
+  today
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: a32f9a614b6126228c534bcaf0172e342f1b577e4ceac61d389e37874aa40b21
+  checked_at: '2026-12-18T02:00:37+00:00'
+  input_hash: 5b63a7708c24e1314e5a7d1d4718f3b288f41e46017c87fa226484391b85f0f5
 ---
 
-# Custom Instructions for ChatGPT
+# Custom instructions for ChatGPT
 
-The article describes ChatGPT's custom instructions feature, introduced at the time, which lets users save background, preferences, and requirements for the model to reference in later conversations, reducing repeated statements of things like teaching grade, programming language, or family size for meals. It was initially available as a beta to Plus subscribers, and saved information could also be shared with plugins. The article notes instructions may be ignored or misused, and covers safety moderation plus a data-controls option to opt out of using the feature for model improvement.
+OpenAI announced custom instructions for ChatGPT: users set preferences once, and the model considers them in all subsequent conversations without repeated prompting. The feature launched in beta for Plus subscribers first, rolling out to all users over the following weeks, and can pass relevant information (like your city) to plugins. OpenAI noted safety review and privacy measures: disallowed instructions aren't saved, and users can disable use of instructions for model improvement via data controls.
 
 ## Practical use
 
-Helps readers understand the purpose of cross-conversation personalization and how saved background information relates to plugin sharing and data usage.
+Explains how to enable the feature at the time: on web via Settings → Beta features, on iOS via Settings → New Features. Useful for avoiding repeatedly stating personal preferences and improving plugin interactions.
 
 ## Evidence and limitations
 
-During the beta, the model was not guaranteed to follow instructions correctly; details on available regions, setup steps, and data policies reflect statements made at the time and do not indicate current status.
+The feature was in beta, and the model might omit or misuse instructions; it was not yet available in the UK or EU. The description reflects the product state at launch.
 
 [Source](https://openai.com/index/custom-instructions-for-chatgpt)

@@ -4,14 +4,14 @@
 
 Published: 2022-03-03
 
-The article proposes studying the economic impacts of code generation models using Codex as an entry point, inviting external researchers to collaborate with OpenAI and its customers. The research agenda covers six outcome areas—productivity, employment, skill development, inter-firm competition, consumer prices, and economic inequality—intended to inform deployment policy, AI system design, and public policy. It cites Codex generating correct code on 28.8% of a set of evaluation problems, as motivation rather than a conclusion about economic effects.
+OpenAI proposes a research agenda for assessing the economic impacts of large language models trained on code, for individuals, firms, and society. Using Codex as an example—a model fine-tuned from GPT-3 on billions of lines of public GitHub code that generated functionally correct code 28.8% of the time on a sample of evaluation problems—it outlines research across six focus areas: productivity, employment, skill development, inter-firm competition, consumer prices, and economic inequality, with evidence intended to inform deployment policy, AI system design, and public policy. OpenAI also invites external researchers to submit expressions of interest to collaborate on measuring the economic impacts of code generation models and other LLMs.
 
 ## Practical use
 
-Provides an outcome-variable framework for designing economic-impact studies of code generation tools, and helps distinguish technical capability benchmarks from research questions at the firm, worker, and societal levels.
+Gives researchers six priority research directions, key questions, and example studies using Codex, serving as a reference for selecting topics for this collaboration program.
 
 ## Evidence and limitations
 
-This is a research agenda, not completed economic empirical research. Code correctness rates cannot be directly converted into productivity gains, employment changes, or welfare effects.
+The document is a research agenda and reports no completed empirical results on economic impacts; the 28.8% figure is the evaluation accuracy reported by Chen et al. 2021 and does not reflect real-world software development performance. Concrete findings await future research.
 
 [Source](https://openai.com/index/economic-impacts-research)

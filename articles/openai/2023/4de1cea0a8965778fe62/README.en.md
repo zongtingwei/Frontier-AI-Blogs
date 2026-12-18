@@ -4,14 +4,14 @@
 
 Published: 2023-11-06
 
-The article introduces GPTs: users can create and share purpose-specific versions of ChatGPT without coding by combining instructions, extra knowledge, and capabilities like search, image generation, and data analysis through conversation. Developers can also connect external APIs via custom actions, and enterprises can build internal GPTs with controlled sharing scope. The article describes the data-use and review arrangements of the time and previews the GPT Store and a plan for revenue based on usage.
+OpenAI introduced GPTs, customizable versions of ChatGPT that anyone can create without coding by combining instructions, extra knowledge, and skills such as web searching, image generation, and data analysis, and share publicly. At launch, example GPTs were available to ChatGPT Plus and Enterprise users, with a GPT Store planned for later that month, and enterprise customers able to publish internal-only GPTs within their workspaces.
 
 ## Practical use
 
-Helps understand GPTs' original product positioning and the respective roles of knowledge configuration, external actions, enterprise governance, and community distribution.
+Explains how to build GPTs (conversational instructions, added knowledge, chosen capabilities), the privacy controls (conversations are not shared with creators, user consent required before sending data to third-party APIs), and enterprise internal deployment options.
 
 ## Evidence and limitations
 
-This is a historical launch announcement; the store and revenue mechanisms were still future plans in the text. No task-reliability benchmarks are provided, and connecting external APIs involves a separate opt-in for data transmission.
+This is a product announcement reflecting features and plans as of launch; items like the GPT Store, revenue based on usage, and broader availability were stated intentions at the time. Examples cover only early customers such as Canva, Zapier AI Actions, Amgen, Bain, and Square, with no independent evaluation data.
 
 [Source](https://openai.com/index/introducing-gpts)

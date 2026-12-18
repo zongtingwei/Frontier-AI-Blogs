@@ -12,6 +12,8 @@ Holiday Extras rolls out ChatGPT Enterprise across every team, boosting producti
 
 ![Photograph of man with a backpack in his hand closing the trunk of a hatchback car in a parking lot.](https://images.ctfassets.net/kftzwdyauwt9/66B3CfuB0k44V8CJ3uVtem/b598b6dcff0134114a2adcee966bcf1e/holidayextras.jpeg?w=3840&q=90&fm=webp)
 
+## Empowering employees in a competitive industry
+
 As the leading travel extras provider in Europe, Holiday Extras serves an international user base, which comes with a slew of challenges. Giving one example, Annette Reuther, Head of Growth (Europe), explained, “We have a single marketing team that’s responsible for many markets, which means we need marketing copy in many languages, from German to Italian to Polish.” Other areas of the business, like customer support, also face these challenges of scale.
 
 An additional challenge has been data fluency. Holiday Extras has a data-driven culture and relies on dashboards and metrics frequently. But while many employees are comfortable writing SQL to do their own data analysis, those employees who are less technical or data-literate might struggle. And some parts of the organization—like design, which has traditionally been a more qualitative function—are looking to become more metrics-driven and rigorous to magnify their impact within the company.
@@ -19,6 +21,8 @@ An additional challenge has been data fluency. Holiday Extras has a data-driven 
 “Our ambition is to be known as the leading travel-tech innovator, and AI is key to that story. Our leadership sees the OpenAI partnership as critical to maintaining our innovation moat.”
 
 ![Screenshot 2024 03 12 At 958 02am](https://images.ctfassets.net/kftzwdyauwt9/bca52671-180f-42aa-fd0ca4fbc067/5ebecaf12411a82c0e331e2620b652c7/Screenshot2024-03-12at9.58.02AM.png?w=3840&q=90&fm=webp)
+
+## Building a data-driven, efficient culture with AI
 
 ChatGPT Enterprise has fundamentally changed the capabilities of the Holiday Extras team, and every function has experienced their own superpowers with this technology.
 
@@ -33,6 +37,8 @@ Within a few short months of adoption, teams across the company have used ChatGP
 “Early ChatGPT users in the organization were so proud of the work they were doing, they couldn’t help but tell colleagues. Employee word-of-mouth on the quality of work became an instant driver of ChatGPT adoption.”
 
 ![Slide2](https://images.ctfassets.net/kftzwdyauwt9/c04a4a13-1380-4bca-a51a80143939/238676782aff0b93310e877c4ffee125/Slide2.png?w=3840&q=90&fm=webp)
+
+## Achieving real productivity gains with ChatGPT Enterprise
 
 As Holiday Extras invests in bringing powerful AI abilities to their employees, they measured AI’s impact on the workforce. Here are the results:
 

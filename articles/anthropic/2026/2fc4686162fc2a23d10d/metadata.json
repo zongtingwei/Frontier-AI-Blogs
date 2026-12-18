@@ -1,0 +1,46 @@
+{
+  "id": "2fc4686162fc2a23d10d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Talk instead of type with Claude in more apps and languages",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:33+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c5f911e00ee77c05335c15ff5bc82fa15301f7a5fbd112efb586c95a206be463",
+  "word_count": 756,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "last_checked_at": "2026-12-18T01:49:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language",
+    "productivity": "Now you can also give Claude a task, like making a presentation, writing a document, or updating a spreadsheet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:38+00:00",
+  "content_updated_at": "2026-12-18T01:49:38+00:00",
+  "path": "articles/anthropic/2026/2fc4686162fc2a23d10d",
+  "classification_input_hash": "b9570c3583712075f673541f26f4adfa31279760224ddee879f317fdf687c71c"
+}

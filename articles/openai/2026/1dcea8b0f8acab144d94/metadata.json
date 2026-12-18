@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-10-25T16:43:28.466Z",
+  "sitemap_lastmod": "2026-12-17T19:09:41.733Z",
   "title": "Introducing ChatGPT Images 2.5 Introducing C h a t G P T I m a g e s 2 . 5 C h a t G P T I m a g e s 2 . 5",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-12-13T10:04:02+00:00",
+  "last_attempt_at": "2026-12-18T01:50:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-images-2-5",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "30d79b228001a6c30ced2ffb541775ef46add6fe06c94378ef07a44c20529f58",
-  "word_count": 1288,
+  "content_hash": "a5e12b9376bb278cbd632945481fb46d315fa2a524c8782946cb1adf9b0626ed",
+  "word_count": 1284,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Images 2.5 produces more natural lighting and richer textures, is better at preserving the subjects in your reference photos"
+    "llm": "GPT‑Image‑2.5 Flare brings the same improvements in quality, editing, and speed to the API and is the default choice for most applications, delivering higher-quality images than GPT‑Image‑2 at 50% lower latency."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-images-2-5",
-  "last_checked_at": "2026-12-13T10:04:03+00:00",
+  "last_checked_at": "2026-12-18T01:50:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:55+00:00",
-  "content_updated_at": "2026-11-13T05:04:55+00:00",
+  "content_updated_at": "2026-12-18T01:50:24+00:00",
   "path": "articles/openai/2026/1dcea8b0f8acab144d94",
   "feed_published_at": "2026-09-08",
-  "classification_input_hash": "c211c3744d23534aae9559956de1915ca3264e1664d71f6bf59edba34474978d",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +49,6 @@
   ],
   "page_published_at": "2026-09-08",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1521f9133c06767be4a8eb8934d5263d6344fe8075b5b2e9f0d2a784d3ed80f1"
 }

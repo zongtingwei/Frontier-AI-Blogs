@@ -1,22 +1,28 @@
 ---
 article_id: 7b59156166923ff4f603
-source_content_hash: d68dda602adc0aa1976f73704a691727729ff2fdadaabb458bac17e3e7ddfd1a
-generated_at: '2026-11-13T07:30:38+00:00'
+source_content_hash: b7b4e034e0fa03f5cdce57835513d3ee4ebf7050f7b6d77987f5e001c6cc8f0f
+generated_at: '2026-12-18T01:56:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 89ffffc6a8186d
-source_anchor: Matrix orchestrates multiple AI agents in parallel, leveraging OpenAI’s
-  o3‑mini, o1, and GPT‑4o all at once.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b7b4e034e0fa03f5cdce
+source_anchor: Hebbia with o1 achieves 92% accuracy—up from 68% with out-of-the-box
+  RAG
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:16+00:00'
+  source_content_hash: b7b4e034e0fa03f5cdce57835513d3ee4ebf7050f7b6d77987f5e001c6cc8f0f
+  reading_scope: full_text
 ---
 
-# Hebbia称借助OpenAI的深度研究可自动化90%的金融与法律工作
+# Hebbia Matrix 借助 OpenAI 模型自动化金融与法律研究
 
-文章介绍Hebbia的Matrix平台，通过并行编排多个智能体和OpenAI模型，对离线金融、法律文档进行任务拆解、全文处理与带引用的综合分析。企业报告，在其所述基准中，结合o1的准确率为92%，高于开箱即用RAG的68%，并列举交易分析与合同审查的时间节省。标题所称90%工作自动化及“无限”有效上下文，均是该案例中的企业表述。
+博客介绍 Hebbia 的多智能体平台 Matrix，并行调用 OpenAI 的 o3-mini、o1 和 GPT-4o，通过分布式编排引擎替代传统 RAG，为离线文档提供近似无限的上下文窗口。Hebbia 与 o1 结合在覆盖定量与定性任务的基准上达到 92% 准确率，高于开箱即用 RAG 的 68%。博客称其可自动化 90% 的金融与法律工作，并报告投资银行家每笔交易节省 30–40 小时、律所将信贷协议审查时间缩短 75% 等客户数据。
 
-**阅读价值：**为私有文档分析提供多智能体编排、按任务分配模型和全文证据整合的设计参考，适合用于思考复杂尽调与合同分析流程。
+**阅读价值：**了解多智能体编排如何解决离线专业文档检索难题，以及金融、私募信贷、私募股权和法律审查等场景的具体效率改进方式与量化效果。
 
-**证据与限制：**基准样本、评分细节及独立验证未披露；自动化比例和客户节时数据不可直接推广至整个行业，“无限”上下文也不是已证明无资源上限。
+**证据与限制：**准确率和自动化比例来自 Hebbia 自报的基准与客户案例，为官方报告数据，未经独立验证；具体节省时间随场景而异，博客发布时的功能与数据不代表当前状态。
 
 [原文](https://openai.com/index/hebbia)

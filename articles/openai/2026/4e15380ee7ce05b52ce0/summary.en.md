@@ -1,29 +1,30 @@
 ---
 article_id: 4e15380ee7ce05b52ce0
-source_content_hash: c816f8447639de434926a978f7609b57f52a3b120d6e21381b16b868434c18af
-source_summary_hash: 312fcb3d6ac046dbf1c3ae1818e12673dcd28c2e2994901fab45567a27c03f69
-generated_at: '2026-12-16T03:46:45+00:00'
+source_content_hash: 02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed
+source_summary_hash: 5944a5cd5a73d309c0d80c673c6eb01f3c34c72db25d818959d447566b020a2e
+generated_at: '2026-12-18T01:58:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Yet even the superadvisor’s counsel isn’t actually free.
+source_anchor: We cannot be puppets. Superintelligence can’t eliminate the expense
+  of advice; it can only reduce it
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:48:21+00:00'
-  input_hash: 71149af0f3eeaa975b1837c87f43073cef47f31411bf400ebd76501b5f82ccfe
+  checked_at: '2026-12-18T02:00:57+00:00'
+  input_hash: ca4beba01cd03ae306a4d596e7dbcd0b839da4ff5d05289913fac818cf2a2b02
 ---
 
 # The Judgement Bubble
 
-The authors introduce the concept of a "judgement bubble": even with a highly capable "superadvisor," the communication costs and time bandwidth needed to relay advice make fine-grained, real-time guidance uneconomical, so a zone of preserved human judgement will always remain around every decision-maker. They distinguish two task types: for async deliverable work like memos, code, and tax filings the bubble shrinks, while activities requiring the person's real-time decisions, such as courtroom advocacy and live conversations, stay more protected. A superadvisor could also expand the bubble by educating people in fields like medicine and law, letting them decide independently in non-expert domains, leading the authors to argue that cultivating human judgement remains practically necessary and that future leaders will not become figurehead mouthpieces.
+The third essay in the author's 'next economy' series (personal views, not OpenAI's) introduces the 'judgement bubble': even with a highly capable 'super-advisor' AI, conveying advice to a human brain costs communication effort and mental bandwidth, so around each person there is a zone where transmitting detailed instructions costs more than the marginal improvement, making one's own judgment more efficient. The author distinguishes three task types: for asynchronously deliverable outputs (memos, code, tax filing) the bubble may shrink; for real-time decisions (court hearings, medical settings) the bubble is more protected; while in non-specialist domains like medicine and law, a good advisor can let people without expertise make informed decisions themselves, so the bubble expands.
 
 ## Practical use
 
-Offers an economic framework for analyzing the boundaries of human autonomous judgement in the AI era, useful for deciding which work tasks to delegate to AI versus keep under human decision-making, and for thinking about education and skill development. It is an independent author position suited as a thought-provoking reference.
+Helps readers understand why human expertise still needs cultivating even if AI judgment is stronger: real-time communication and interpersonal skills that cannot be delegated will retain value; it also clarifies AI's advisory role in enabling education and medical decisions, and why broad basic education remains important.
 
 ## Evidence and limitations
 
-This is an opinion piece, the third in a series, and the authors state it does not represent OpenAI's official position. The argument rests on thought experiments and economic intuition with no empirical data, and its assumptions about superintelligence capability are speculative.
+This is an opinion essay presenting speculative economic analysis based on the hypothetical scenario of 'AI becoming a super-decision-maker,' with no experimental data or empirical validation. Its future predictions are the author's personal judgment and do not assess the actual capabilities of current AI systems.
 
 [Source](https://openai.com/index/the-judgement-bubble)

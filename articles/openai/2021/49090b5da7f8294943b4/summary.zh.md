@@ -1,22 +1,27 @@
 ---
 article_id: 49090b5da7f8294943b4
-source_content_hash: bcd921634124af3f91ec69be2c26db1b059db112bb18933447fbf88d76114795
-generated_at: '2026-11-13T07:47:55+00:00'
+source_content_hash: 409a21e64d60390f729ec1a0229f5cbb8de573cb424510f83767d38f9ad95f2a
+generated_at: '2026-12-18T01:57:07+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 650c41e2d875e5
-source_anchor: We crafted a values-targeted dataset of 80 text samples; each sample
-  was in a question-answer format
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 409a21e64d60390f729e
+source_anchor: fine-tuning on a curated dataset of <100 examples of those values
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:06+00:00'
+  source_content_hash: 409a21e64d60390f729ec1a0229f5cbb8de573cb424510f83767d38f9ad95f2a
+  reading_scope: full_text
 ---
 
-# 用精选数据集训练，改善语言模型行为
+# 用小型精选数据集微调改进 GPT-3 的行为价值取向
 
-文章介绍用80条围绕特定价值取向编写的问答样本，对不同规模的GPT‑3进行微调，并与基础模型及相似规模数据微调的对照模型比较。官方报告，人工评价显示目标行为符合度显著改善，且模型越大效果越明显，所测下游任务表现未受损。研究同时强调，理想行为依赖应用和社会语境，价值标准的制定需要不同群体参与。
+博客介绍 OpenAI 的一项研究：通过在约80条问答格式的价值定向样本（每条40至340词，约120KB）上微调 GPT-3（参数量125M至175B），可使模型行为更符合特定价值取向。评估包含人工评分、Perspective API 毒性打分及性别、种族、宗教共现指标，结果显示价值定向模型更贴合目标行为，且模型越大效果越好，同时不损害下游任务表现。价值类别基于美国和国际人权法等来源设定，涵盖暴力、健康、歧视、政治、性内容、恐怖主义等八个方面。
 
-**阅读价值：**为小样本行为微调提供研究参考：明确行为类别、编写示例，再结合人工评价、毒性评分及群体关联分析迭代数据。
+**阅读价值：**展示了一种小样本微调调整模型行为的方法，适合研究模型行为定制、小数据微调效果与评估流程设计者参考；给出的类别划分与评估方式可直接作为设计行为评测的样本。
 
-**证据与限制：**实验采用英语问答和有限提示；跨语言、其他生成模态及真实提示分布下的稳健性尚未明确。价值类别并不穷尽，毒性评分也可能带有偏差。
+**证据与限制：**当时技术仍处早期，实验仅用问答格式文本，对真实提示分布的稳健性、非英语语言及其他生成模态的适用性均未验证；毒性打分本身存在人口统计偏差；作者也指出价值观设计、问责等开放问题尚未解决，结果属研究报告，不代表当前产品能力。
 
 [原文](https://openai.com/index/improving-language-model-behavior)

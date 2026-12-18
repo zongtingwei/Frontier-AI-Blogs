@@ -14,11 +14,15 @@ Driven by its mission to remove tedious tasks from developers’ workflows, JetB
 
 ![Three people sitting in the grass in conversation.](https://images.ctfassets.net/kftzwdyauwt9/13KH6mwft2Tyzg8L93i7QY/8361922122a4405d2ee7b56697f23a2f/jetbrains.png?w=3840&q=90&fm=webp)
 
+## Embedding AI into developer software
+
 JetBrains IDEs have historically included features such as code completion and code inspection that make developers more productive. These features help developers through the lifecycle of software development, including writing code, testing code, and building projects in various environments.
 
 These tools were based on heuristic models that are smart and context-aware. Since JetBrains was already building tools that provide intelligent suggestions, exploring AI was a natural extension—especially given the recent advancements in generative AI, where features like autocomplete-style code completions and contextual code suggestions are transforming how developers work.
 
 JetBrains recognized the opportunity to take a significant leap forward and developed its AI Assistant, a new product that integrates with OpenAI’s API into Jetbrains’ IDE products.
+
+## Using OpenAI’s API to fast-track the software development process
 
 JetBrains believed that LLMs could provide immense value to their customers if integrated into their IDEs, but wanted to explore their options before committing to a chosen provider.
 
@@ -40,6 +44,8 @@ Having decided on OpenAI's API as their LLM provider, JetBrains was then able to
 
 ![Jetbrains Ai 1280x720](https://images.ctfassets.net/kftzwdyauwt9/8fe8a156-003e-43bf-498895704643/8a67982d199507a402f3e4a147765d6b/JetBrains_AI_1280x7202x.png?w=3840&q=90&fm=webp)
 
+## JetBrains AI Assistant accelerates developer performance
+
 JetBrains AI Assistant has become **the fastest-growing product in the company’s 24-year history** with outstanding levels of customer satisfaction. Developers who use the product highlight:
 
 - **Unprecedented productivity gains**: “I’ve been a developer for 30 years. I can’t think of anything that has provided a bigger productivity boost than JetBrains AI Assistant,” one respondent said.
@@ -47,6 +53,8 @@ JetBrains AI Assistant has become **the fastest-growing product in the company�
 - **Reduced switching costs:** “JetBrains AI Assistant operates inside the IDE, unlike other assistants that require an open browser,” one engineer said, which simplifies the developer workflow and makes it easier to complete tasks.
 - **Increased efficiency:** 77% of polled developers report feeling more productive with their time, while 71% report being able to complete tasks more quickly.
 - **A brainstorming tool:** One engineer emphasized how JetBrains AI Assistant has become a helpful tool for getting unstuck: “I love it. It helps with imposter syndrome because you can just ask the LLM for help.”
+
+## Building the next generation of context-aware AI coding tools
 
 JetBrains is working on several new features to further accelerate software development:
 

@@ -1,21 +1,28 @@
 ---
 article_id: eb674100bb687fff7643
-source_content_hash: e411426dc537aeb129b3a7a46d0e173efe0a455948b6b4ccaf868548a7979977
-generated_at: '2026-11-13T06:26:47+00:00'
+source_content_hash: 831db29b1f38f78c0733ae7fe18bcf49e48b6c29564ff1e83bf3ccaeec62d0e3
+generated_at: '2026-12-18T01:55:37+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2514e8fbcf9449
-source_anchor: Basis saw about a 20% improvement in its internal evaluation scores
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 831db29b1f38f78c0733
+source_anchor: GPT‑6 Astra took 50% less time to finish complex tasks vs. GPT‑5.6
+  Sol
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:37+00:00'
+  source_content_hash: 831db29b1f38f78c0733ae7fe18bcf49e48b6c29564ff1e83bf3ccaeec62d0e3
+  reading_scope: full_text
 ---
 
-# Basis 报告：GPT‑6 Astra 完成税务工作簿耗时减半
+# Basis 官方案例：GPT-6 Astra 完成税务工作簿速度提升一倍
 
-文章介绍 Basis 对 GPT‑6 Astra 与 GPT‑5.6 Sol 的比较：在其包含50个标签页的复杂税务工作簿测试中，Astra 完成任务的耗时减少50%，内部评测得分约提高20%。Basis 将改善归因于更准确理解用户意图、更好的初始决策和更少返工，并称可在保留缓存的同时按步骤难度调整推理计算量。评测同时检查最终答案与执行过程，包括模板遵循、查阅税务一手来源和自查。
+Basis 在其智能体中对比了 GPT-6 Astra 与 GPT-5.6 Sol：完成含 50 个标签页的复杂税务工作簿时，GPT-6 Astra 耗时减少约 50%，内部评测分数提升约 20%。该公司让模型按任务难度动态调整推理量，并保持缓存完整，从而降低成本与响应时间。模型还能从更宽的上下文推断用户意图（如何时提问、标注假设、遵循模板），减少为单个场景编写规则的需要。
 
-**阅读价值：**为长流程会计智能体的评估提供维度，包括耗时、过程合规、意图理解和推理成本，而不仅是最终答案。
+**阅读价值：**了解在长任务智能体场景中，通过对比测试和动态调整推理力度来评估模型效率与成本的具体做法，可参考其评测维度：是否遵循模板、查证一手税务资料、自查结果。
 
-**证据与限制：**数字来自 Basis 自报的工作簿测试与内部评测，未公开样本规模、评分细则或统计不确定性，不能外推为所有税务任务均有相同收益。
+**证据与限制：**数据来自 Basis 的内部评测与单一工作簿任务，属企业自报结果，仅反映其智能体场景，不代表通用能力；20% 为近似值；博客未提供第三方验证。
 
 [原文](https://openai.com/index/basis-tax-workbook-with-astra)

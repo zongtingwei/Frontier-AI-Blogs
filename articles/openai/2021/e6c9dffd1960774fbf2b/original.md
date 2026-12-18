@@ -20,6 +20,8 @@ Customizing GPT‑3 improves the reliability of output, offering more consistent
 
 Whether text generation, summarization, classification, or any other natural language task GPT‑3 is capable of performing, customizing GPT‑3 will improve performance.
 
+## Apps powered by customized versions of GPT‑3
+
 ![Keeper Tax mobile interface with post-customized GPT-3](https://images.ctfassets.net/kftzwdyauwt9/fef9ca31-1c0b-4716-59f816f5b3c4/c294a562556da833aacf96a7751707bc/post-customized-gpt3-keeper-tax.png?w=3840&q=90&fm=webp)
 
 **Keeper Tax** helps independent contractors and freelancers with their taxes. After a customer links their financial accounts, Keeper Tax uses various models to extract text and classify transactions. Using the classified data, Keeper Tax identifies easy-to-miss tax write-offs and helps customers file their taxes directly from the app. By customizing GPT‑3, Keeper Tax is able to continuously improve results. Once a week, Keeper Tax adds around 500 new training examples to fine-tune their model, which is leading to about a 1% accuracy improvement each week, increasing accuracy from 85% to 93%.

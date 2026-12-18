@@ -4,14 +4,14 @@
 
 Published: 2022-01-25
 
-The article introduces three then-released embedding models—text similarity, text search, and code search—that map text or code into vectors for retrieval, clustering, and classification. OpenAI reports they outperformed prior methods on three standard benchmarks, with code search improving relative performance by 20%. Cases include retrieving astronomy reports, matching textbooks to learning objectives, and labeling customer requests, illustrating applications of vector representations beyond keyword matching.
+OpenAI announced a new /embeddings endpoint in its API, releasing three model families: text similarity (text-similarity-{ada,babbage,curie,davinci}-001), text search (text-search-{ada,babbage,curie,davinci}-{query,doc}-001), and code search (code-search-{ada,babbage}-{code,text}-001). Embeddings map text or code into a high-dimensional space, where semantic similarity is compared via dot product (cosine similarity), enabling clustering, classification, information retrieval, and code search. At launch, the company reported results on SentEval linear-probe classification, BEIR search benchmarks, and CodeSearchNet that outperformed prior methods, with a 20% relative improvement in code search.
 
 ## Practical use
 
-Helps select embedding use cases for text comparison, document retrieval, and finding code from natural language, and understand the basic workflow of precomputing vectors and comparing similarities.
+Readers can learn the specific model families supported by the endpoint, applicable use cases (clustering, regression, anomaly detection, visualization, document retrieval, and finding code from natural language), and how cosine similarity comparison works, helping them evaluate whether to adopt embeddings in their applications.
 
 ## Evidence and limitations
 
-Benchmark scores and customer cases are different kinds of evidence; accuracy and efficiency gains in the cases do not guarantee transfer to other data, and the model series and interface descriptions are historical release information.
+The benchmark results are official self-reported figures from launch time (SentEval, BEIR, CodeSearchNet), and the product and model names reflect that era; the post does not give full metric details for each benchmark. Customer examples (JetBrains, FineTune, Fabius) are reported by the users themselves.
 
 [Source](https://openai.com/index/introducing-text-and-code-embeddings)

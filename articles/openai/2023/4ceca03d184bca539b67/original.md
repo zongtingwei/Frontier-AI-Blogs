@@ -14,6 +14,8 @@ We know that in order to fulfill our mission to build AI systems that benefit ev
 
 Photo: Tom Isaacson
 
+## What we learned
+
 **Our users and developers are already building valuable applications.**We were inspired by the creativity and resourcefulness we saw on the trip. In Nigeria, [high school students(opens in a new window)](http://lflp-lagos.com/meeting-sam-altman-creator-of-chatgpt/) told us how they used ChatGPT to help break down complicated study topics. In Singapore, civil servants are [incorporating OpenAI tools(opens in a new window)](https://www.straitstimes.com/tech/civil-servants-to-soon-use-chatgpt-to-help-with-research-speech-writing) to provide [public services(opens in a new window)](https://betterprogramming.pub/writing-a-chatgpt-plugin-with-go-c5a70764915d) more efficiently. In France, a grocery chain is using our tools [to help customers reduce food waste(opens in a new window)](https://www.carrefour.com/en/news/2023/carrefour-integrates-openai-technologies-and-launches-generative-ai-powered-shopping) and developers are using our tools [to make code more efficient and secure(opens in a new window)](https://www.quack-ai.com/). (We’re eager to hear more about how our services are making an impact—if you’ve got a story you think we should know about, please [contact us](https://openai.com/form/for-good-use-cases/).)
 
 **There are common hopes and concerns for AI’s impact among communities.**Many people shared their enthusiasm for the promise of the tools to expand and improve access to personalized education and healthcare, boost economic growth, and enable professionals across the board to reduce administrative tasks and focus on the [highest-impact aspects(opens in a new window)](https://unlocked.microsoft.com/ai-anthology/robert-wachter/) of their work. There’s growing demand for code and services around the world, and more natural user interfaces can reduce literacy barriers and [expand access to services(opens in a new window)](https://indianexpress.com/article/explained/explained-sci-tech/chatgpt-on-whatsapp-bhashini-welfare-schemes-8442622/). At the same time, many people we spoke to raised concerns related to misinformation, economic displacement, and safety and security risks of increasingly powerful models.
@@ -25,6 +27,8 @@ Photo: Tom Isaacson
 ![OpenAI employees and policymakers at a conference table](https://images.ctfassets.net/kftzwdyauwt9/3123ace2-9b01-4ffe-6401ab1384a7/185ca3f041f85ea6504ea9c53042de2f/3J2A3941_4096.jpg?w=3840&q=90&fm=webp)
 
 Photo: Tom Isaacson
+
+## What’s next
 
 The trip has helped us better understand the perspectives of users, developers, and government leaders around the world. With their feedback in mind, we are placing additional focus on these areas:
 

@@ -1,30 +1,29 @@
 ---
 article_id: 599415e1afe1d856cea3
-source_content_hash: 038cf9c9373d51f36d49533b34f00f600a2e6d48c9d2a947e6cedf6caef54746
-source_summary_hash: 60401007019de2dfff416ab7f795460010b1d0308fbe132c6c74855fb278daf1
-generated_at: '2026-11-13T10:50:39+00:00'
+source_content_hash: 04591a467ba544579fc2f9a5e4fa122c81c34457e799c3a588b516211d0bb6d5
+source_summary_hash: ddf2b29f0b997afcc74e92f20b1e2cb7917f69fab932b69e8f5660352def2378
+generated_at: '2026-12-18T01:58:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Factory has integrated OpenAI's models strategically across different
-  stages of the software development lifecycle
+source_anchor: 2–4x faster feature development cycles
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: 1a5e8f6d9facf9b71da32432a2ce7fcfe607b4ab3472d38802b5d0c8cf92ab8b
+  checked_at: '2026-12-18T02:00:28+00:00'
+  input_hash: b036319bab5eabc1cf51a1c76c15766a25d13394a7dbb796c5e10bd16f8f84f2
 ---
 
 # Factory builds the Command Center for software development with OpenAI's reasoning models
 
-The article describes Factory embedding o1, o3-mini, and GPT-4o into software development workflows, assigning models by task needs for reasoning depth, speed, and accuracy across code exploration, prioritization, architecture planning, and execution. The platform dynamically aggregates code, documentation, and issue-tracking information to reduce developers' tool switching. The company reported 2-4x faster feature development cycles and 60% less time spent on context switching, and is exploring reinforcement fine-tuning and more autonomous engineering agents.
+Factory embeds OpenAI o1, o3-mini, and GPT-4o into its software development workflow, assigning models by task: o3-mini for faster codebase exploration and bug triage, o1 for architecture planning, and a mix of models for code generation and review, using predicted outputs to cut latency by about 50%. The company reports 2–4x faster feature development cycles, 60% less context-switching time, and over 10 hours saved per developer per week. It is also experimenting with reinforcement fine-tuning of o3-mini for code re-ranking.
 
 ## Practical use
 
-Useful for studying multi-model task allocation and context aggregation, especially how to organize retrieval, planning, and code changes into a continuous workflow.
+Offers a reference for matching models to development stages (exploration, triage, planning, execution) and balancing speed versus reasoning ability, plus a concrete example of per-task model routing in engineering practice.
 
 ## Evidence and limitations
 
-Efficiency gains are company-reported without disclosed samples, baselines, or statistical methods; reinforcement fine-tuning is experimental, and broader autonomous development is a future direction.
+The efficiency gains are Factory's own self-reported figures, not independently verified; the post is a vendor case study without disclosed evaluation methods.
 
 [Source](https://openai.com/index/factory)

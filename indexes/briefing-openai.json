@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T06:24:07+00:00",
+  "generated_at": "2026-12-18T02:10:38+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-17T06:03:50+00:00",
-    "finished_at": "2026-12-17T06:06:27+00:00",
+    "started_at": "2026-12-18T01:46:25+00:00",
+    "finished_at": "2026-12-18T01:52:26+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11185,
-    "archived": 11185,
+    "discovered": 11215,
+    "archived": 11215,
     "pending": 0,
-    "new": 0,
-    "updated": 4,
+    "new": 30,
+    "updated": 159,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -29,7 +29,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/0f01adb2acab0a67ba71",
-      "word_count": 3829,
+      "word_count": 3462,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -58,7 +58,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/952d2516af2e905436ad",
-      "word_count": 1071,
+      "word_count": 1008,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -71,6 +71,60 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/952d2516af2e905436ad/README.md",
       "summary_en_path": "articles/openai/2026/952d2516af2e905436ad/README.en.md"
+    },
+    {
+      "id": "a9e79e8ade0e86345d99",
+      "source": "openai",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17",
+      "first_seen_at": "2026-12-18T01:47:15+00:00",
+      "content_updated_at": "2026-12-18T01:49:32+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/perfectted",
+      "content_hash": "7b4909489d88d206da572ab2899656f34a57a4d5a1778ab968849d77e15d7e10",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a9e79e8ade0e86345d99",
+      "word_count": 1038,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a9e79e8ade0e86345d99/README.md",
+      "summary_en_path": "articles/openai/2026/a9e79e8ade0e86345d99/README.en.md"
+    },
+    {
+      "id": "87588e29dd0215bb9508",
+      "source": "openai",
+      "title": "Global post-election report",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published_at": "2026-12-17",
+      "first_seen_at": "2026-12-18T01:47:15+00:00",
+      "content_updated_at": "2026-12-18T01:49:33+00:00",
+      "canonical_url": "https://openai.com/index/global-post-election-report",
+      "content_hash": "8aea7493818e6cc1b1f651b30799d29c69f2b0ed050f026b1720c0bfde23e3ac",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/87588e29dd0215bb9508",
+      "word_count": 3040,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/87588e29dd0215bb9508/README.md",
+      "summary_en_path": "articles/openai/2026/87588e29dd0215bb9508/README.en.md"
     },
     {
       "id": "de693ba68a6cf5aa4e68",
@@ -86,7 +140,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/de693ba68a6cf5aa4e68",
-      "word_count": 600,
+      "word_count": 519,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -113,7 +167,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/b9e09e746230010f2793",
-      "word_count": 1808,
+      "word_count": 1801,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -223,7 +277,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/e86aae62215a24bc76a7",
-      "word_count": 2372,
+      "word_count": 2185,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -253,7 +307,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/4e8d7ac29fe69b03c9dc",
-      "word_count": 625,
+      "word_count": 606,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -309,7 +363,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/db0dc8bb8f4891559202",
-      "word_count": 1683,
+      "word_count": 1591,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -338,7 +392,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/cf43bdf1328935a67eb6",
-      "word_count": 644,
+      "word_count": 623,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -365,7 +419,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/be7dd943d58146611d41",
-      "word_count": 1320,
+      "word_count": 1230,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -392,7 +446,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/5410625b4f9dcddccce5",
-      "word_count": 844,
+      "word_count": 836,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -412,14 +466,14 @@
       "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "published_at": "2026-12-14",
       "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:46+00:00",
+      "content_updated_at": "2026-12-18T01:49:51+00:00",
       "canonical_url": "https://openai.com/index/is-insurance-the-answer",
-      "content_hash": "bdbf2fd4f04524e8fdd90032076b62c071d082996b8e83ce070c0f9f25b4eb16",
+      "content_hash": "110a1f28c881c2d589d2b1e2d9188618f7fb25c8491c6f8263b30b833b45c7ab",
       "tags": [
         "llm"
       ],
       "path": "articles/openai/2026/07658956d3a447949aaa",
-      "word_count": 2342,
+      "word_count": 2337,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -447,7 +501,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/062ab09e0119b326dbd6",
-      "word_count": 1561,
+      "word_count": 1500,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -477,7 +531,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/b7baee2645b4c7251106",
-      "word_count": 4145,
+      "word_count": 3733,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -489,6 +543,57 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
       "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
+    },
+    {
+      "id": "4e15380ee7ce05b52ce0",
+      "source": "openai",
+      "title": "The judgement bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-16T03:38:11+00:00",
+      "content_updated_at": "2026-12-18T01:49:47+00:00",
+      "canonical_url": "https://openai.com/index/the-judgement-bubble",
+      "content_hash": "02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed",
+      "tags": [],
+      "path": "articles/openai/2026/4e15380ee7ce05b52ce0",
+      "word_count": 2753,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/intelligence-age/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.md",
+      "summary_en_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md"
+    },
+    {
+      "id": "974ad9b2839a5e5f6e74",
+      "source": "openai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:02:32+00:00",
+      "content_updated_at": "2026-12-15T06:04:53+00:00",
+      "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "content_hash": "653a69644c4507b780e11aaa354a83192bbec6af1121fb991193270381142727",
+      "tags": [],
+      "path": "articles/openai/2026/974ad9b2839a5e5f6e74",
+      "word_count": 319,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.md",
+      "summary_en_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md"
     },
     {
       "id": "e81222d1930030d56abf",
@@ -532,7 +637,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/c530ccf1893932c2fbed",
-      "word_count": 1977,
+      "word_count": 1907,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -588,7 +693,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/4e6348debdc5c0112f79",
-      "word_count": 1939,
+      "word_count": 1899,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -600,57 +705,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/4e6348debdc5c0112f79/README.md",
       "summary_en_path": "articles/openai/2026/4e6348debdc5c0112f79/README.en.md"
-    },
-    {
-      "id": "4e15380ee7ce05b52ce0",
-      "source": "openai",
-      "title": "The judgement bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:11+00:00",
-      "content_updated_at": "2026-12-16T03:40:23+00:00",
-      "canonical_url": "https://openai.com/index/the-judgement-bubble",
-      "content_hash": "c816f8447639de434926a978f7609b57f52a3b120d6e21381b16b868434c18af",
-      "tags": [],
-      "path": "articles/openai/2026/4e15380ee7ce05b52ce0",
-      "word_count": 2766,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.md",
-      "summary_en_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md"
-    },
-    {
-      "id": "974ad9b2839a5e5f6e74",
-      "source": "openai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-15T06:04:53+00:00",
-      "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
-      "content_hash": "653a69644c4507b780e11aaa354a83192bbec6af1121fb991193270381142727",
-      "tags": [],
-      "path": "articles/openai/2026/974ad9b2839a5e5f6e74",
-      "word_count": 380,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.md",
-      "summary_en_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md"
     },
     {
       "id": "cf030aa2cfc262793e89",
@@ -779,7 +833,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/9aaa3714ce73d7126d38",
-      "word_count": 1426,
+      "word_count": 1249,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -966,15 +1020,15 @@
       "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "published_at": "2026-12-04",
       "first_seen_at": "2026-12-05T00:35:20+00:00",
-      "content_updated_at": "2026-12-05T00:38:56+00:00",
+      "content_updated_at": "2026-12-18T01:49:56+00:00",
       "canonical_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "content_hash": "9e591dd442af980eb56af99dfef7d05608f9122557b92d538353bde15fe2d3cc",
+      "content_hash": "f8df8dd30d69fd4ec0cdd16602d4a473e4ba91f390c714c5dbd68f7468c78814",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/openai/2026/d5586bff1aad9fb6a4c5",
-      "word_count": 754,
+      "word_count": 764,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1001,7 +1055,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/7dd96501f27b5a89d487",
-      "word_count": 521,
+      "word_count": 462,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1065,62 +1119,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.md",
       "summary_en_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md"
-    },
-    {
-      "id": "945434b71ed25cba0649",
-      "source": "openai",
-      "title": "How we measure alignment",
-      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-17T03:21:54+00:00",
-      "canonical_url": "https://openai.com/index/how-we-measure-alignment",
-      "content_hash": "81ad7dd5d0e870be461e767175d1a7f342bfb4bf3f592344a1b02019d4d0dcfe",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/945434b71ed25cba0649",
-      "word_count": 1530,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/945434b71ed25cba0649/README.md",
-      "summary_en_path": "articles/openai/2026/945434b71ed25cba0649/README.en.md"
-    },
-    {
-      "id": "4cb875fa8c036c79f5f0",
-      "source": "openai",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-04T02:16:54+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/intuit",
-      "content_hash": "a569f91b1bfff2424be1ba7de65eb469cdb968ed033de562793a41e9b07654b5",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/4cb875fa8c036c79f5f0",
-      "word_count": 974,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.md",
-      "summary_en_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md"
     }
   ],
   "report_candidates": [

@@ -20,6 +20,8 @@ as many vulnerabilities fixed through the security platform
 
 The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled.
 
+## The challenge isn’t the task—it’s the scale
+
 iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis.
 
 None of these tasks is difficult on its own. The challenge comes when those tasks multiply.
@@ -34,6 +36,8 @@ What was missing wasn’t intelligence or a use case. It was execution infrastru
 
 “Teams can focus on solving their business problems and delegate execution to our platform.”
 
+## A coding agent in the cloud, accessible through an API
+
 The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later.
 
 “The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time.
@@ -46,6 +50,8 @@ Deterministic steps bookend the workflow: cloning the repository, importing the 
 
 The sandbox runs Ubuntu and includes the toolchains iFood’s ecosystem requires—Python, Java, Kotlin, C#, TypeScript, Rust, JavaScript, and Go—along with general-purpose tools. Beyond the sandbox, the agent can access Nexus, GitLab, Docker, Snyk, Kubernetes, and AWS.
 
+## Why GPT‑5.6 Luna
+
 The model choice came down to three factors considered together, rather than just one.
 
 “We chose GPT‑5.6 Luna because, among models at the same checkpoint, the benchmarks showed it offered a great balance of intelligence, efficiency, and execution speed—how quickly it could complete tasks. Those three qualities together led us to choose GPT‑5.6 Luna.”
@@ -54,17 +60,23 @@ That balance matters more for a platform built to scale than it would for a one-
 
 “Given our plans to scale the platform across many use cases at iFood, the balance of efficiency and intelligence that OpenAI’s model provides ensures we can scale sustainably.”
 
+## How to tell whether the agent completed the task
+
 Delegating execution at scale creates a new challenge: automatically determining whether the agent did what it was supposed to do.
 
 iFood’s answer comes in the step after the session. Once execution is complete, the result is processed using OpenAI’s Structured Outputs, which requires the output to conform to a predefined contract.
 
 “We process the result using Structured Outputs, which ensures the response follows a predefined contract. From the agent’s session, we can identify the outputs within the response structure we expect. This helps reduce uncertainty and ensures we can always get a response from the agent’s session, whether positive or negative.”
 
+## The first major user: security
+
 The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them.
 
 The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” says Coelho.
 
 This use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API.
+
+## Asynchronous execution gives developers their time back
 
 The team emphasizes what asynchronous execution frees developers to do, rather than replacement.
 
@@ -76,6 +88,8 @@ Routine work no longer competes for the team’s attention. That leaves time for
 
 “You can unlock those productivity gains without necessarily having to monitor the work as it happens.”
 
+## Modeled on the APIs that inspired it
+
 The Remote Agents Platform was designed as an internal layer with similarities to the way OpenAI makes this type of task available to external customers.
 
 “The Remote Agents Platform drew a lot of inspiration from OpenAI’s APIs, both the Batch API and the Agents API, which is an even more recent OpenAI product. We built a platform that resembles those products, but is internal to iFood.”
@@ -84,6 +98,8 @@ The inspiration went beyond the concept. It extends to the design of the interfa
 
 “These products directly inspired how we built our solution.”
 
+## Results at a glance
+
 - The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run.
 - After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved.
 - Coverage extends across iFood’s more than 15,000 code repositories.
@@ -91,16 +107,22 @@ The inspiration went beyond the concept. It extends to the design of the interfa
 - Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative.
 - Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API.
 
+## Lessons for leaders
+
 - **The bottleneck is often the runtime, not the use case.** Several teams already knew what they wanted to automate; they lacked an environment in which to run it.
 - **Combine deterministic steps with agentic execution.** Cloning, publishing, and making artifacts available don’t require a model; the complex task in between does.
 - **Treat cost per run as an architectural decision.** At scale, the cost per task determines what is feasible to automate.
 - **Require outputs to follow a contract.** Without a structured response, there’s no way to know at scale whether the agent achieved its objective.
 - **Asynchronous execution is the real productivity gain.** The value lies in not having to monitor the work, rather than completing it faster while watching over it.
 
+## Tips
+
 - Expose agentic capabilities through an internal API so other teams can use them without rebuilding the infrastructure.
 - Isolate each run in its own sandbox, with your ecosystem’s toolchains already installed.
 - Choose a model by considering intelligence, cost, and speed together, rather than a single benchmark.
 - Use structured outputs to classify success and failure automatically.
 - Start with an internal user with a clear pain point and high volume—at iFood, that was the security platform.
+
+## Next steps
 
 The team plans to bring the platform to many more use cases across iFood, expanding the range of internal products that delegate agentic execution to it—with cost per task determining whether that expansion can be sustained.

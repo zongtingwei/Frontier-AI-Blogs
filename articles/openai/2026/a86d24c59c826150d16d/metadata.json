@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:46.052Z",
+  "sitemap_lastmod": "2026-12-17T21:38:51.197Z",
   "title": "Community safety report and new protections for teens",
   "published_at": "2026-10-30",
-  "last_attempt_at": "2026-12-17T03:21:58+00:00",
+  "last_attempt_at": "2026-12-18T01:50:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "367f632c2e879edb156f298de09fede78dde3590d5a2426ff6ed737e598f1814",
-  "word_count": 1289,
+  "word_count": 1179,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-  "last_checked_at": "2026-12-17T03:21:59+00:00",
+  "last_checked_at": "2026-12-18T01:50:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

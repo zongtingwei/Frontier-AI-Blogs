@@ -1,30 +1,30 @@
 ---
 article_id: a20bb63f4b1e2e3c6aaf
-source_content_hash: 2ac9cf6715f363a86424dc8948ea70890945f99319b86517bb41b9c2a5e49a67
-source_summary_hash: 1ffce5974635fd475bd78dd31a1455aca5899e5ce03bae1265b8af5d15656a90
-generated_at: '2026-11-20T00:37:32+00:00'
+source_content_hash: 8d6b79cfb2843690508fe3148606ee12741f014ad907f51ad380205aabbd45d7
+source_summary_hash: 0bfa2548934c6a6f0b1bf893faa30f713c89b4d3ed9e2190bf12a08d7b195cea
+generated_at: '2026-12-18T01:58:59+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we'll work together with organizations to produce public and private
-  datasets
+source_anchor: Working together to create open-source and private datasets for AI
+  training.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:38:14+00:00'
-  input_hash: af3ece1bb3f1d170e67b94130117543ebb02517048a474aedad174f100edc45b
+  checked_at: '2026-12-18T02:00:30+00:00'
+  input_hash: 728e95ce2f03af88312d0e210a34d400c1ed2c7a10d5573324c85258893e307c
 ---
 
 # OpenAI Data Partnerships
 
-The blog introduces OpenAI Data Partnerships, a program to work with organizations to produce public or private datasets for AI model training. At the time, OpenAI reported collaborations with the Icelandic government and Miðeind ehf to improve GPT-4's Icelandic, and with Free Law Project to incorporate legal documents. The program covered open-source and private datasets, supported multiple modalities (text, images, audio, video), and stated it would not accept datasets containing sensitive or personal information or third-party data.
+The post introduces OpenAI Data Partnerships, a program to collaborate with organizations on producing public and private datasets for AI training. It solicits large-scale data reflecting human society that is not yet publicly available, in any modality (text, image, audio, video), with a stated preference for long-form or conversational data expressing human intent; OpenAI says it can use its OCR and ASR technologies to help with digitization and cleaning, and it does not accept content containing sensitive or personal information or third-party data. Collaboration takes two forms—open-source datasets and private datasets—and at the time OpenAI reported partnerships with the Icelandic government and Miðeind ehf, as well as Free Law Project.
 
 ## Practical use
 
-Useful for understanding the program's data collaboration models, existing partnerships, and requirements on data types and formats, as a reference for organizations considering training-data collaborations with AI companies.
+Useful for understanding what data types the program sought, its two collaboration modes, and the scope of data-processing support, helping organizations judge whether their data fits such partnerships.
 
 ## Evidence and limitations
 
-An editor's note stated the program was no longer accepting submissions, so the described arrangements reflect only the blog's publication time. The Icelandic and legal-document outcomes are company-reported, with no independent evaluations attached.
+An editor's note states the program no longer accepts submissions; the cited partnership outcomes (e.g., improved Icelandic in GPT-4) are company-reported, with no evaluation results attached.
 
 [Source](https://openai.com/index/data-partnerships)

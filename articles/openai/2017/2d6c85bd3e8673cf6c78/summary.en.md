@@ -1,29 +1,30 @@
 ---
 article_id: 2d6c85bd3e8673cf6c78
-source_content_hash: ab2b0fdf28b39feefc15869ab940284e529437d39ef6ce60fb6a7a3a935d94bf
-source_summary_hash: 3f08b4b12754e472be079bf2927f1b4f3cfc62825d9688a76bf17f88ac4f9d2b
-generated_at: '2026-11-13T10:51:31+00:00'
+source_content_hash: e7e1e5e691fa076d6c59e5322a82d43807bfc285c0ba1243c84bc1ea7dd3e5a2
+source_summary_hash: f7daebe63822444879ab130500af3ba3ba5fad6e8c616eaed5acbfec78b9cf1d
+generated_at: '2026-12-18T01:59:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The simulator need not match the real-world in appearance or dynamics
+source_anchor: we randomize a large set of ninety-five properties that determine the
+  dynamics of the environment
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: 59050f55d1cb7042826c72485da53b3d8ccd9be55f4b3c04c5e84ee8397c9c48
+  checked_at: '2026-12-18T02:00:42+00:00'
+  input_hash: b69eb1fe474ddfd52aa79ede4b31f2ab1d8f6d4edc3411ed05eed4e74acc2280
 ---
 
-# Generalizing from simulation
+# Generalizing from Simulation
 
-The article describes deploying robot controllers trained entirely in simulation onto physical robots, which use closed-loop feedback to handle environmental variation in simple tasks. Domain randomization covers 95 dynamics properties such as mass, friction, latency, and noise, combined with an LSTM for puck pushing; another approach combines HER, visual domain randomization, and asymmetric actor-critic for image-based control. OpenAI also reported that domain randomization makes training roughly three times slower, and image-based training roughly five to ten times slower than state-based input.
+OpenAI describes two techniques for training robots entirely in simulation and deploying them on real hardware. Dynamics randomization varies 95 environment properties during training (link masses, friction, action delays, observation noise), enabling an LSTM policy to push a puck and adapt to unknown real-world dynamics, while a feedforward network failed on this task. A separate end-to-end RL system maps vision directly to actions, using the HER algorithm to learn from binary rewards with an asymmetric actor-critic setup (critic sees full state, actor sees only RGB and depth) plus visual domain randomization, for a fetch-and-place task.
 
 ## Practical use
 
-Readers can reference its combination of methods for the sim-to-real gap, sparse rewards, and partial observability, and factor the extra training costs into experiment planning.
+Explains simulation-to-reality training methods that don't require matching real-world appearance or dynamics, including implementation details of dynamics randomization and HER, and design ideas for closed-loop robot control.
 
 ## Evidence and limitations
 
-The evidence is limited to the simple robot tasks in the article; general-purpose robotics remains an open research direction, and a few real-world self-calibration routes do not amount to demonstrated general capability.
+Both methods raise compute costs: dynamics randomization slows training roughly 3x, and learning from images is about 5–10x slower than from state. This reflects OpenAI research at the time on simple tasks like puck pushing, and the authors' views on a path to general robotics are opinions.
 
 [Source](https://openai.com/index/generalizing-from-simulation)

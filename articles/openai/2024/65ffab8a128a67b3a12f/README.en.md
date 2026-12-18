@@ -4,14 +4,14 @@
 
 Published: 2024-01-31
 
-A randomized, controlled evaluation with 100 participants assigned biology experts and students to internet-only or internet-plus-GPT-4 conditions, comparing performance on biological threat information tasks. The company reports average accuracy gains of 0.88 for experts and 0.25 for students (out of 10), with slight completeness gains, none reaching statistical significance. The study was an exploratory early-warning exercise, and the authors stress that information access performance does not equal actual capability to create biological threats.
+OpenAI presents a blueprint for biological risk evaluation under its Preparedness Framework: 100 participants (50 PhD-level biology experts and 50 students with undergraduate biology coursework) were randomly assigned to an internet-only control group or an internet-plus-GPT-4 group (experts used a research-access model without refusals), completing tasks across five stages of biological threat creation designed by Gryphon Scientific. Results showed accuracy uplifts of 0.88 for experts and 0.25 for students, and completeness uplifts of 0.82 for experts and 0.41 for students, with no notable differences in novelty, time taken, or self-rated difficulty—but none reached statistical significance. The evaluation only measured information access, not actual physical construction of threats, and did not test creation of novel threats.
 
 ## Practical use
 
-A reference for biosecurity evaluation design using internet controls, human participants, blind scoring, and multi-dimensional metrics; it also shows risk thresholds and statistical power require separate justification.
+Provides a reference for designing AI misuse risk 'tripwire' evaluations with human-subject controlled experiments, including task design, blind-scoring rules, screening and safety measures to prevent information hazards, and methodological discussion of statistical significance and risk thresholds.
 
 ## Evidence and limitations
 
-Sample size and student representativeness were limited; experts used a research-only, refusal-reduced model without tools. The study did not validate physical execution or novel threat creation, and non-significant results do not prove absence of risk.
+The sample was only 100 people, with a highly educated student group (median age 25), limiting statistical power; the experiment was time-limited to 5 hours, without tool use, and individuals-only. Experts used a research-only GPT-4 not available to the public, so results may not apply to public models; the observed uplifts were not statistically significant, indicating at most a possible mild uplift in information access and carrying no proof of causality or real threat capability.
 
 [Source](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation)

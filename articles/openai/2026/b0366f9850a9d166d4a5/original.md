@@ -6,6 +6,8 @@ Source: https://openai.com/index/helping-older-adults-use-ai-in-everyday-life
 
 In collaboration with OATS, bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities
 
+**Update on December 17, 2026:** *Our after-action report features highlights from the OpenAI Academy AI Skills Jam for Older Adults, including participant use cases and key takeaways on responsible AI adoption. A copy of the report is available here*(opens in a new window)*.*
+
 AI should be useful and accessible to everyone. That means making sure people of every age have the support they need to use these tools to help make everyday life easier. For older adults, that can mean getting help planning a trip, understanding a confusing letter or bill, spotting a possible scam, pursuing a new hobby, or staying connected with family and loved ones.
 
 Today, OpenAI Academy, in collaboration with Older Adults Technology Services (OATS) from AARP is hosting the Older Adults AI Skills Jam: a free, in-person learning experience designed to help older adults use ChatGPT confidently and safely. The Jam is part of a multi-year effort OpenAI launched with OATS to help older adults build practical AI skills and stay safe online through its flagship program, Senior Planet.

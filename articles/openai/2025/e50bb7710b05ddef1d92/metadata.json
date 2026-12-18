@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:32:43.015Z",
+  "sitemap_lastmod": "2026-12-18T01:18:28.876Z",
   "title": "Genspark ships no-code personal agents with GPT‑4.1 and OpenAI Realtime API",
   "published_at": "2025-07-01",
-  "last_attempt_at": "2026-12-13T10:06:29+00:00",
+  "last_attempt_at": "2026-12-18T01:50:55+00:00",
   "last_error": null,
   "path": "articles/openai/2025/e50bb7710b05ddef1d92",
   "feed_published_at": "2025-07-01",
@@ -26,8 +26,8 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-07-01",
-  "content_hash": "7e1ea5d89e2183411f42bbbfadb75b1dae222b46aa5cb5b6e856ad32758a2a75",
-  "word_count": 968,
+  "content_hash": "9e6f7ec7f925f041cae1371f5a35937facded123eea725a6c1e7b61a2b4c99be",
+  "word_count": 961,
   "tags": [
     "llm",
     "productivity"
@@ -35,22 +35,22 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": "the platform orchestrates nine specialized large language models and more than 80 integrated tools, dynamically assigning each task to the best-suited component",
-    "productivity": "Super Agent, a no-code, customizable AI agent that helps users automate real-world tasks like making a phone call, generating a presentation, or turning a recipe into a short video"
+    "llm": "GPT‑4.1 handles research and structured outputs with improved instruction following and a 1M-token context window",
+    "productivity": "Super Agent, a no-code, customizable AI agent that helps users automate real-world tasks like making a phone call, generating a presentation"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/genspark",
-  "last_checked_at": "2026-12-13T10:06:31+00:00",
+  "last_checked_at": "2026-12-18T01:51:00+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:11+00:00",
-  "content_updated_at": "2026-11-13T05:16:11+00:00",
-  "classification_input_hash": "c9f46315e1428ed56044d909b22e6e816d12b55026b6e84321a4cc8dff87cc2f",
+  "content_updated_at": "2026-12-18T01:51:00+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "fda0cafb488d9a493222810f3df4c6367f13f6dfc024bb4393e645143a9a9395"
 }

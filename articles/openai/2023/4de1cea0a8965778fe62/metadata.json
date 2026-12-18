@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:26:22.139Z",
+  "sitemap_lastmod": "2026-12-18T01:43:06.136Z",
   "title": "Introducing GPTs",
   "published_at": "2023-11-06",
-  "last_attempt_at": "2026-12-04T02:18:13+00:00",
+  "last_attempt_at": "2026-12-18T01:51:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpts",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "98f360bed075aa96c17295389533b248f4ac2fdaee88b6dbac4595ea03d54913",
-  "word_count": 1260,
+  "content_hash": "3e8689898d3b5a696d0c713f53513ab760bd0338bcde5fc214f5ffc6e45f6029",
+  "word_count": 1247,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "You can now create custom versions of ChatGPT that combine instructions, extra knowledge, and any combination of skills.",
-    "productivity": "aid support staff with answering customer questions, or help new software engineers with onboarding"
+    "llm": "Creating one is as easy as starting a conversation, giving it instructions and extra knowledge, and picking what it can do, like searching the web, making images or analyzing data.",
+    "productivity": "craft marketing materials embodying their brand, aid support staff with answering customer questions, or help new software engineers with onboarding."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpts",
-  "last_checked_at": "2026-12-04T02:18:17+00:00",
+  "last_checked_at": "2026-12-18T01:51:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:56+00:00",
-  "content_updated_at": "2026-11-13T05:06:56+00:00",
+  "content_updated_at": "2026-12-18T01:51:22+00:00",
   "path": "articles/openai/2023/4de1cea0a8965778fe62",
   "feed_published_at": "2023-11-06",
-  "classification_input_hash": "29d9e1f4005d9ead372d9f13dd6c45263da18207fcacfec766991c809eb64b40",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2023-11-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d920acee77ca876bb44feeb963d07ac68ed680afab462ac8ed06ecb66f9a425c"
 }

@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-07T04:14:25.334Z",
+  "sitemap_lastmod": "2026-12-17T22:26:05.382Z",
   "title": "ChatGPT for marketing teams",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:04+00:00",
+  "last_attempt_at": "2026-12-18T01:50:34+00:00",
   "last_error": null,
   "path": "articles/openai/2026/0f5953f545f0f0bc4d0a",
   "modified_at": null,
@@ -26,29 +26,29 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "c2eba09c5211f5ba3e9e4d0dbc6cf0f412907718e53dd3df469046775ee039af",
-  "word_count": 788,
+  "content_hash": "2f5d89d554d67f9877d841c0e59d29b3382d99ab8c05326ed74fd3b82e98131c",
+  "word_count": 776,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "Analyze campaign performance data to see what is driving the strongest results."
+    "productivity": "Marketing teams often use ChatGPT to move smoothly from idea to brief to assets to launch—and then back again to review what worked."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/marketing",
-  "last_checked_at": "2026-12-13T10:05:07+00:00",
+  "last_checked_at": "2026-12-18T01:50:41+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:38+00:00",
-  "content_updated_at": "2026-11-13T05:17:38+00:00",
-  "classification_input_hash": "d3a6eb8880cb77a810dee3eb1008aefe16104533fe44112b7d563e7942428c3e",
+  "content_updated_at": "2026-12-18T01:50:41+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "5f41d5a34dada1d905496497f4fb45d29614b9ee196a596e80f45e257d0dc078"
 }

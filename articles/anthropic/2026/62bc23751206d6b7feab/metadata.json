@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-17T03:21:36+00:00",
+  "last_attempt_at": "2026-12-18T01:49:38+00:00",
   "title": "Sign in to plugins with your Claude account",
   "published_at": "2026-12-16",
   "date_source": "visible_article_header",
@@ -20,20 +20,24 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "a61af1376a8262e4fec4466494f2c15ae4ccd154f9ad15a700413f02888d902a",
-  "word_count": 105,
+  "content_hash": "0d68d62b27e6fc16476112c9ee9827c6c2873b665e597302776c4b228d48eaab",
+  "word_count": 122,
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
-  "last_checked_at": "2026-12-17T03:21:38+00:00",
+  "last_checked_at": "2026-12-18T01:49:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can now sign in with Claude to plugins from Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest"
+  },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:38+00:00",
-  "content_updated_at": "2026-12-17T03:21:38+00:00",
+  "content_updated_at": "2026-12-18T01:49:43+00:00",
   "path": "articles/anthropic/2026/62bc23751206d6b7feab",
-  "classification_input_hash": "1f9ee0b37eb94e7b4a122ff3baffe2f76c68e1b73ecc929515c4ec3249a2c6a7"
+  "classification_input_hash": "7ef88c886188f66132afc3ecfee673b2edb7edbc29c1bcdf3827251571c2caab"
 }

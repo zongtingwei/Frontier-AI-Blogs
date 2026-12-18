@@ -4,14 +4,14 @@
 
 Published: 2026-12-15
 
-The authors introduce the concept of a "judgement bubble": even with a highly capable "superadvisor," the communication costs and time bandwidth needed to relay advice make fine-grained, real-time guidance uneconomical, so a zone of preserved human judgement will always remain around every decision-maker. They distinguish two task types: for async deliverable work like memos, code, and tax filings the bubble shrinks, while activities requiring the person's real-time decisions, such as courtroom advocacy and live conversations, stay more protected. A superadvisor could also expand the bubble by educating people in fields like medicine and law, letting them decide independently in non-expert domains, leading the authors to argue that cultivating human judgement remains practically necessary and that future leaders will not become figurehead mouthpieces.
+The third essay in the author's 'next economy' series (personal views, not OpenAI's) introduces the 'judgement bubble': even with a highly capable 'super-advisor' AI, conveying advice to a human brain costs communication effort and mental bandwidth, so around each person there is a zone where transmitting detailed instructions costs more than the marginal improvement, making one's own judgment more efficient. The author distinguishes three task types: for asynchronously deliverable outputs (memos, code, tax filing) the bubble may shrink; for real-time decisions (court hearings, medical settings) the bubble is more protected; while in non-specialist domains like medicine and law, a good advisor can let people without expertise make informed decisions themselves, so the bubble expands.
 
 ## Practical use
 
-Offers an economic framework for analyzing the boundaries of human autonomous judgement in the AI era, useful for deciding which work tasks to delegate to AI versus keep under human decision-making, and for thinking about education and skill development. It is an independent author position suited as a thought-provoking reference.
+Helps readers understand why human expertise still needs cultivating even if AI judgment is stronger: real-time communication and interpersonal skills that cannot be delegated will retain value; it also clarifies AI's advisory role in enabling education and medical decisions, and why broad basic education remains important.
 
 ## Evidence and limitations
 
-This is an opinion piece, the third in a series, and the authors state it does not represent OpenAI's official position. The argument rests on thought experiments and economic intuition with no empirical data, and its assumptions about superintelligence capability are speculative.
+This is an opinion essay presenting speculative economic analysis based on the hypothetical scenario of 'AI becoming a super-decision-maker,' with no experimental data or empirical validation. Its future predictions are the author's personal judgment and do not assess the actual capabilities of current AI systems.
 
 [Source](https://openai.com/index/the-judgement-bubble)

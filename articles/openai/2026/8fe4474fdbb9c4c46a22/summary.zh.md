@@ -1,22 +1,28 @@
 ---
 article_id: 8fe4474fdbb9c4c46a22
-source_content_hash: 5936ca893ecd870d24c6b352156af48082bcd5c86cb3a96f40d62f3562f0ee78
-generated_at: '2026-11-13T06:17:19+00:00'
+source_content_hash: 367349d20407b334dfdc7aa5b6772e4852da535e5d9ab40b60428cf8e3f9e712
+generated_at: '2026-12-18T01:55:38+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 78679614bfdf52
-source_anchor: Inside Higgsfield, GPT‑6 Astra helps a single engineer deliver new
-  features within a day.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 367349d20407b334dfdc
+source_anchor: deliver new exploration features just within a day. And this now can
+  be done by just one engineer
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:55:38+00:00'
+  source_content_hash: 367349d20407b334dfdc7aa5b6772e4852da535e5d9ab40b60428cf8e3f9e712
+  reading_scope: full_text
 ---
 
-# Higgsfield AI 称借助 GPT‑6 Astra 可在一天内推出视频新功能
+# Higgsfield AI 借助 GPT-6 Astra 一天内上线视频新功能
 
-文章介绍 Higgsfield AI 将 GPT‑6 Astra 用于视频广告创意工作流和内部功能开发。客户可通过提示词围绕已有广告探索新方向及不同国家的版本，文中以生成100个变体的请求说明操作方式。企业称单名工程师可在一天内交付新的探索功能，并将速度归因于模型的多步骤长期任务规划能力，以及创意团队与工程师的密切协作。
+博客介绍 Higgsfield AI 使用 GPT-6 Astra 改进视频广告创作：用户可提出如“为表现最好的广告生成100个新变体”的请求，模型据此生成不同国家定制的广告版本。公司内部则借助 Astra 的长程任务规划能力，由一名工程师在一天内交付新的探索功能。
 
-**阅读价值：**提供将模型用于广告变体探索和产品开发的具体案例，适合小企业及创意工具团队参考工作流设计。
+**阅读价值：**了解视频广告平台如何将 GPT-6 Astra 用于广告变体生成和内部功能开发加速，为小型企业的视频广告创作和工程团队的任务规划提供参考案例。
 
-**证据与限制：**一天交付属于企业自报，未交代功能复杂度、质量或维护成本；100个变体是示例请求，没有广告转化率或销售增长的验证。
+**证据与限制：**内容为 OpenAI 发布的企业自述案例，功能交付速度和广告效果为企业自行报告，未提供独立评测数据；当时表述不代表产品现状。
 
 [原文](https://openai.com/index/higgsfield-from-prompt-to-production-with-astra)

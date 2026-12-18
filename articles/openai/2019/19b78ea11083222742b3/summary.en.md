@@ -1,30 +1,30 @@
 ---
 article_id: 19b78ea11083222742b3
-source_content_hash: e9077869837437aa620d6e566bf0a6962e0b1f84a341a226327816de877bad67
-source_summary_hash: 6c87716f35c18781ffa7e66b48726a93beac2f0c0c212f52310b1d4e44d6f4fe
-generated_at: '2026-11-13T10:53:17+00:00'
+source_content_hash: fc237f7b78f1c8b52c9d021658fa2ff3a06df53bc4a7c15cd912e596381ccc3b
+source_summary_hash: 55c2cd9cf9ed86b6642eccc2c670ab9037a50372d0b96c31693f5859ceec3861
+generated_at: '2026-12-18T01:59:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The peak occurs predictably at a “critical regime,” where the models
-  are barely able to fit
+source_anchor: performance first improves, then gets worse, and then improves again
+  with increasing model size, data size, or training time
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:58+00:00'
-  input_hash: 1e69b17c3265fecc8b57bb12eb35d72b03d6813c65fc750dd2122818086229be
+  checked_at: '2026-12-18T02:00:44+00:00'
+  input_hash: e62252e101474c3032764313e40b941ba380a72627d0d1f9cea826c2b4ae9a2e
 ---
 
-# Deep Double Descent
+# Deep double descent
 
-The article reports double descent in CNNs, ResNets, and Transformers: as model size or training duration increases, test error may first fall, then rise, then fall again, with the peak typically in the critical regime where models can barely fit the training set. Adding data shifts this threshold, so the paper's translation experiments show cases where using 4.5x more samples worsened test performance for some medium-sized models; the authors note appropriate regularization often avoids the phenomenon.
+The blog describes the double descent phenomenon observed in CNNs, ResNets, and transformers: as model size, data amount, or training time increases, test error first falls, then rises, then falls again, with the peak occurring in the critical regime where the model just barely fits the training set. It presents three cases: model-wise double descent, sample non-monotonicity (at some intermediate model size, increasing training data to 4.5x actually hurts test performance), and epoch-wise double descent where training longer can reverse overfitting. Label noise amplifies the phenomenon, and SGD's implicit biases are thought to explain why well-performing models emerge in the overparameterized regime.
 
 ## Practical use
 
-It helps explain non-monotonic performance after scaling models, adding data, or training longer, and supports jointly examining model capacity, training time, and regularization.
+It helps explain why both 'bigger models are worse' and 'bigger models are better' are incomplete; when training large models, one can watch for test error peaks near the interpolation threshold, avoid letting early stopping or regularization mask the phenomenon, and explain cases where more data hurts.
 
 ## Evidence and limitations
 
-The results do not imply more data or larger models are generally harmful; the effect depends on the regime, label noise amplifies the peak, and the paper's mechanistic explanations of interpolation thresholds and SGD remain insufficiently verified intuitions.
+The blog is an OpenAI research report consisting of experimental observations and preliminary intuitions; the authors state the mechanism is not fully understood and list it as an important open problem. The phenomenon is most pronounced without early stopping or regularization, and the sample non-monotonicity result is based on transformer experiments on a language translation task, not a universal conclusion.
 
 [Source](https://openai.com/index/deep-double-descent)

@@ -14,6 +14,8 @@ Shawn uses his dot, which he named Alfred, as a chief of staff to help manage cl
 
 “My dot filters out the noise and brings me the things that actually need my attention. I still make the calls, but I get to spend more of my time with clients and on the product decisions that need me.”
 
+## Using dots for client work and product development
+
 Shawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes.
 
 Before dots, Shawn was often jumping between AI chats, tracking progress, and carrying information from one conversation to the next. Keeping work moving required too much manual work.
@@ -30,6 +32,8 @@ While the team was getting SecuriNav ready for launch, Alfred noticed that the p
 
 “ChatGPT Business Premium and our dots made it easier for our small team to get SecuriNav to beta,” said Shawn. “They helped us shape the product, coordinate the work, and review what we built.”
 
+## Turning cybersecurity expertise into a plan owners can follow
+
 Smart Biz iT asks clients practical questions like, “If someone got into your business email tomorrow, would you know what to do first?” Alfred helped turn those questions into a short checkup and a plan a business owner can actually work through.
 
 Most small businesses don’t have a security team to call. That’s why Smart Biz iT built SecuriNav, a cyber coach that helps owners decide what to tackle first and walks them through it in plain language.
@@ -39,6 +43,8 @@ Most small businesses don’t have a security team to call. That’s why Smart B
 SecuriNav helps owners respond in the moment and handle the everyday work that makes security issues less likely, like securing email, removing access when someone leaves, or checking that backups actually work. Owners can work through one step at a time and come back to where they left off.
 
 ![SecuriNav My Plan demo showing prioritized security tasks.](https://images.ctfassets.net/kftzwdyauwt9/AWaBC4TqAgLOkz7BLcc4o/4ec8956f4dc410ff104006edbc741485/embedded-2.png?w=3840&q=90&fm=webp)
+
+## What Smart Biz iT hopes to delegate to dots next
 
 Shawn hopes to build on his setup in the future with dots dedicated to engineering, marketing, and security architecture, coordinated through his chief-of-staff dot. He also imagines a dedicated dot for each client, with the context and guidelines for that account.
 

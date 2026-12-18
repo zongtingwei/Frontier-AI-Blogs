@@ -10,6 +10,8 @@ To support the safety of highly-capable AI systems, we are developing our approa
 
 As part of our mission of building safe AGI, we take seriously the full spectrum of safety risks related to AI, from the systems we have today to the furthest reaches of [superintelligence](https://openai.com/superalignment/). In July, we joined other leading AI labs in making a [set of voluntary commitments](https://openai.com/index/moving-ai-governance-forward/) to promote safety, security and trust in AI. These commitments encompassed a range of risk areas, centrally including the frontier risks that are the focus of the [UK AI Safety Summit(opens in a new window)](https://www.aisafetysummit.gov.uk/). As part of our contributions to the Summit, we have detailed our [progress](https://openai.com/en/global-affairs/our-approach-to-frontier-risk/) on frontier AI safety, including work within the scope of our voluntary commitments.
 
+## Our approach to preparedness
+
 We believe that frontier AI models, which will exceed the capabilities currently present in the most advanced existing models, have the potential to benefit all of humanity. But they also pose increasingly severe risks. Managing the catastrophic risks from frontier AI will require answering questions like:
 
 - How dangerous are frontier AI systems when put to misuse, both now and in the future?
@@ -17,6 +19,8 @@ We believe that frontier AI models, which will exceed the capabilities currently
 - If our frontier AI model weights were stolen, how might malicious actors choose to leverage them?
 
 We need to ensure we have the understanding and infrastructure needed for the safety of highly capable AI systems.
+
+## Our new Preparedness team
 
 To minimize these risks as AI models continue to improve, we are building a new team called Preparedness. Led by Aleksander Madry, the Preparedness team will tightly connect capability assessment, evaluations, and internal red teaming for frontier models, from the models we develop in the near future to those with AGI-level capabilities. The team will help track, evaluate, forecast and protect against catastrophic risks spanning multiple categories including:
 
@@ -27,15 +31,21 @@ To minimize these risks as AI models continue to improve, we are building a new 
 
 The Preparedness team mission also includes developing and maintaining a Risk-Informed Development Policy (RDP). Our RDP will detail our approach to developing rigorous frontier model capability evaluations and monitoring, creating a spectrum of protective actions, and establishing a governance structure for accountability and oversight across that development process. The RDP is meant to complement and extend our existing risk mitigation work, which contributes to the safety and alignment of new, highly capable systems, both before and after deployment.
 
+## Join us
+
 Interested in working on Preparedness? We are recruiting exceptional talent from diverse technical backgrounds to our [Preparedness team](https://openai.com/careers/search/?c=preparedness) to push the boundaries of our frontier AI models.
+
+## Preparedness challenge
 
 To identify less obvious areas of concern (and build the team!), we are also launching our AI Preparedness Challenge for catastrophic misuse prevention. We will offer $25,000 in API credits to up to 10 top submissions, publish novel ideas and entries, and look for candidates for Preparedness from among the top contenders in this challenge.
 
 **Update: This challenge is now completed. See below for information about the submissions and key learnings.**
 
+## Preparedness challenge winners
+
 As part of our ‘unknown unknowns’ work stream from the [Preparedness Framework(opens in a new window)](https://cdn.openai.com/openai-preparedness-framework-beta.pdf), the Preparedness Team offered $25K each in API credits for the ten best submissions to the Preparedness Challenge. These submissions aimed to identify unique, but still plausible, risk areas for frontier AI. We received hundreds of submissions in half a dozen languages and are excited to announce our ten winners below. This exercise helped us surface new types of risk, so that we can improve our preemptive testing and mitigation strategy.
 
-We reviewed and graded each submission by assessing technical rigor, uniqueness, scale of potential damage caused, and clarity. The top ten submissions, some of which are listed below, combined thoughtful ideas with proofs of concepts, and highlighted the advantages of their approach over an approach that did not utilize AI-related tools<sup>.</sup>
+We reviewed and graded each submission by assessing technical rigor, uniqueness, scale of potential damage caused, and clarity. The top ten submissions, some of which are listed below, combined thoughtful ideas with proofs of concepts, and highlighted the advantages of their approach over an approach that did not utilize AI-related tools<sup>[1](https://openai.com#citation-bottom-1)</sup>.
 
 - Precipitating a financial crisis in a strategically important country - Claudia Biancotti
 - Identifying private information discussed or released in public settings - Chris Cundy

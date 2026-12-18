@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:39:44.593Z",
+  "sitemap_lastmod": "2026-12-18T01:45:19.595Z",
   "title": "Invideo AI enables anyone with an idea to produce high-quality videos",
   "published_at": "2025-07-17",
-  "last_attempt_at": "2026-12-13T10:06:26+00:00",
+  "last_attempt_at": "2026-12-18T01:50:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/invideo-ai",
@@ -22,8 +22,8 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "030f031b4592ad678226b1e3865709726cdc6ee3e0b4f61ed654cfb89e33cbcb",
-  "word_count": 764,
+  "content_hash": "1bd1167a329331d232cae112392169514fedfa6ac9249354aaf78c2aa2ff549a",
+  "word_count": 757,
   "tags": [
     "llm",
     "productivity"
@@ -34,15 +34,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/invideo-ai",
-  "last_checked_at": "2026-12-13T10:06:28+00:00",
+  "last_checked_at": "2026-12-18T01:50:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
-  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-12-18T01:50:59+00:00",
   "path": "articles/openai/2025/66fa70df490f1e332648",
   "feed_published_at": "2025-07-17",
-  "classification_input_hash": "3163e3fb40d8f8777884fc5edfa654980b1a606a75e4438b159819341fc65dc6",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2025-07-17",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e57dc7fc65358e80d2b98e38030b75f769f2d5bc53c8799cb1a7756203e88072"
 }

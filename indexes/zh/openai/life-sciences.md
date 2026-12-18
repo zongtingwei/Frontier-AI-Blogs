@@ -37,7 +37,7 @@
 | 2026&#8209;11&#8209;20 | [MedChemBench：测试 AI 在药物化学推理上的基准介绍](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
 | 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新功能：计算机使用代理、临床搜索与医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 面向医疗团队的 computer-use agent：评测结果与伙伴应用](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
-| 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
+| 2026&#8209;11&#8209;10 | [OpenAI 在美国五城举办面向照护者的 ChatGPT 免费工作坊](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;06 | [BioBasicsBench：衡量AI智能体处理日常湿实验分析能力的基准](../../../articles/openai/2026/5f721228af3682c2417b/README.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) |
 
@@ -82,7 +82,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：面向10万名学术研究人员的免费前沿模型计划](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：向学术研究者免费开放前沿模型](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;23 | [ChatGPT Health 上线：连接 Apple Health 与医疗记录辅助理解健康信息](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物风险通用越狱悬赏计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
@@ -97,7 +97,7 @@
 | 2026&#8209;06&#8209;30 | [深入了解 GeneBench-Pro：十个代表性案例](../../../articles/openai/2026/617f45738c65d6baaf10/README.md) | [↗](https://openai.com/index/genebench-pro/case-studies) |
 | 2026&#8209;06&#8209;30 | [GeneBench-Pro：评估计算生物学研究判断能力](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) | [↗](https://openai.com/index/introducing-genebench-pro) |
 | 2026&#8209;06&#8209;23 | [GPT‑5 如何帮助免疫学家 Derya Unutmaz 重新理解困扰三年的实验谜题](../../../articles/openai/2026/072c0c3973379946c848/README.md) | [↗](https://openai.com/index/gpt-5-immunology-mystery) |
-| 2026&#8209;06&#8209;18 | [利用 AI 帮助医生寻找儿童罕见遗传病的诊断线索](../../../articles/openai/2026/edcdc2401b35c3702c68/README.md) | [↗](https://openai.com/index/diagnose-rare-childhood-diseases) |
+| 2026&#8209;06&#8209;18 | [OpenAI o3 Deep Research 辅助重分析376例未解儿童罕见遗传病案例](../../../articles/openai/2026/edcdc2401b35c3702c68/README.md) | [↗](https://openai.com/index/diagnose-rare-childhood-diseases) |
 | 2026&#8209;06&#8209;18 | [提升 ChatGPT 的健康问答能力](../../../articles/openai/2026/9f4dbdd37bfa3bd34250/README.md) | [↗](https://openai.com/index/improving-health-intelligence-in-chatgpt) |
 | 2026&#8209;06&#8209;17 | [近自主 AI 化学家改进药物化学中的一项困难反应](../../../articles/openai/2026/5ff2f715f1e6274165f0/README.md) | [↗](https://openai.com/index/ai-chemist-improves-reaction) |
 | 2026&#8209;06&#8209;17 | [介绍 LifeSciBench：面向真实生命科学研究任务的评测基准](../../../articles/openai/2026/381e7f583722c98d0f69/README.md) | [↗](https://openai.com/index/introducing-life-sci-bench) |
@@ -125,7 +125,7 @@
 | 2026&#8209;04&#8209;23 | [OpenAI 发布 GPT-5.5：官方博客介绍模型能力、评测与安全措施](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) | [↗](https://openai.com/index/introducing-gpt-5-5) |
 | 2026&#8209;04&#8209;22 | [让 ChatGPT 更好地支持临床专业人员](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.md) | [↗](https://openai.com/index/making-chatgpt-better-for-clinicians) |
 | 2026&#8209;04&#8209;16 | [面向生命科学研究的 GPT‑Rosalind 发布介绍](../../../articles/openai/2026/078f0d540d88f110b4f1/README.md) | [↗](https://openai.com/index/introducing-gpt-rosalind) |
-| 2026&#8209;04&#8209;10 | [医疗工作流中的 AI 应用资源](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.md) | [↗](https://openai.com/academy/healthcare) |
+| 2026&#8209;04&#8209;10 | [OpenAI Academy Healthcare：面向临床工作流的 AI 提示模板与指南](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.md) | [↗](https://openai.com/academy/healthcare) |
 
 </details>
 
@@ -298,7 +298,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;03&#8209;29 | [探索合成声音的机遇与挑战](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) |
-| 2024&#8209;03&#8209;13 | [Healthify：用 OpenAI 模型改进饮食记录与健康指导](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) | [↗](https://openai.com/index/healthify) |
+| 2024&#8209;03&#8209;13 | [Healthify 与 OpenAI 合作用 AI 改进健康追踪与 coaching](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) | [↗](https://openai.com/index/healthify) |
 | 2024&#8209;03&#8209;06 | [Lifespan：用 GPT‑4 简化手术知情同意书](../../../articles/openai/2024/eef4ca315747d64481f4/README.md) | [↗](https://openai.com/index/lifespan) |
 | 2024&#8209;03&#8209;06 | [Paradigm：用 GPT‑4 辅助临床试验患者筛选](../../../articles/openai/2024/4db70ae46b6b2c8121bb/README.md) | [↗](https://openai.com/index/paradigm) |
 
@@ -318,7 +318,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2024&#8209;01&#8209;31 | [建立大语言模型辅助生物威胁形成的早期预警评估体系](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.md) | [↗](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation) |
+| 2024&#8209;01&#8209;31 | [构建LLM辅助生物威胁创建风险的早期预警评估系统](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.md) | [↗](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation) |
 
 </details>
 

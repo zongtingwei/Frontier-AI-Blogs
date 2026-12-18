@@ -1,22 +1,28 @@
 ---
 article_id: 1a0ef88fc84c239abed2
-source_content_hash: 87f60c0f95f517532202e389e0b55f1ff1e02ded6c1dcdec717130af6444c231
-generated_at: '2026-11-13T06:51:05+00:00'
+source_content_hash: 25b33e7580bbb5b796aaedd3b523663df7af9ec48dfbddf2d8be2c2de03417da
+generated_at: '2026-12-18T01:56:28+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4fd75cadc36283
-source_anchor: ChatGPT’s answers to user queries will include attribution and links
-  to the full articles
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 25b33e7580bbb5b796aa
+source_anchor: summaries of selected global news content from Axel Springer’s media
+  brands including POLITICO, BUSINESS INSIDER
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:28+00:00'
+  source_content_hash: 25b33e7580bbb5b796aaedd3b523663df7af9ec48dfbddf2d8be2c2de03417da
+  reading_scope: full_text
 ---
 
-# 与 Axel Springer 合作，深化 AI 在新闻业中的应用
+# Axel Springer 与 OpenAI 达成新闻内容合作
 
-文章宣布 OpenAI 与 Axel Springer 建立全球合作，计划让 ChatGPT 提供 POLITICO、BUSINESS INSIDER、BILD 和 WELT 等媒体的精选新闻摘要，涵盖部分付费内容，并附署名与原文链接。合作还包括利用旗下媒体内容推进模型训练，以及支持 Axel Springer 基于 OpenAI 技术的既有 AI 项目。双方将其定位为改善新闻获取体验、探索新闻业新收入机会的举措。
+Axel Springer 与 OpenAI 宣布全球合作，ChatGPT 用户可获得来自 POLITICO、BUSINESS INSIDER、BILD、WELT 等品牌选定新闻内容的摘要，包括部分付费内容，回答中附来源归属和原文链接。双方还将使用 Axel Springer 的高质量内容推进 OpenAI 大语言模型训练，并支持 Axel Springer 基于该技术的现有 AI 项目。
 
-**阅读价值：**提供出版商内容合作的具体结构，可用于比较新闻摘要分发、来源归属、训练使用与媒体自身 AI 应用之间的关系。
+**阅读价值：**了解当时出版方与 AI 公司首个深度合作模式：内容授权范围、摘要展示方式、归属与链接机制，以及新闻业收入模型探索思路。
 
-**证据与限制：**公告未披露财务条款、内容覆盖比例、摘要准确率或实际收入效果；所述用户体验与商业收益主要是合作目标。
+**证据与限制：**博客介绍的是当时合作公告内容，未提供后续执行细节或效果数据；具体可用内容和功能以官方最新信息为准。
 
 [原文](https://openai.com/index/axel-springer-partnership)

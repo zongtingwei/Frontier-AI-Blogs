@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:19:51.639Z",
+  "sitemap_lastmod": "2026-12-18T01:01:44.530Z",
   "title": "DALL·E now available in beta",
   "published_at": "2022-07-20",
-  "last_attempt_at": "2026-12-08T08:19:35+00:00",
+  "last_attempt_at": "2026-12-18T01:51:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e-now-available-in-beta",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "87a1377db6e5a9cab2dbaeec7bcd366a99bd76c10cd50ac1d3523cdbfe40b81f",
-  "word_count": 798,
+  "content_hash": "4ca7be0776ad2992dbe91311eda2b2983f34e621dc2a6d658ee17b4f6517d1a7",
+  "word_count": 742,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "the AI system that creates realistic images and art from a description in natural language, is now available in beta"
+    "llm": "DALL·E, the AI system that creates realistic images and art from a description in natural language, is now available in beta."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-now-available-in-beta",
-  "last_checked_at": "2026-12-08T08:19:38+00:00",
+  "last_checked_at": "2026-12-18T01:51:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:35+00:00",
-  "content_updated_at": "2026-11-13T05:04:35+00:00",
+  "content_updated_at": "2026-12-18T01:51:37+00:00",
   "path": "articles/openai/2022/16a1a1dc486e496d7896",
   "feed_published_at": "2022-07-20",
-  "classification_input_hash": "db1c75a8da82d96ba2926ce2651120f19436c2a66d5388ad12c9dc1e976aa5e6",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +49,6 @@
   ],
   "page_published_at": "2022-07-20",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ab900712a8042d1d0b1ed90b62cb6301a895189067f82393dd75d3e0e69efd7c"
 }

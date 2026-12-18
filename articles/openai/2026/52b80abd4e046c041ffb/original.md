@@ -10,9 +10,13 @@ Harvey helps law firms and in-house legal teams securely deploy AI across comple
 
 “We can give more context to the model and produce better and better structured outputs.”
 
+## Getting more complete documents with better formatting
+
 Harvey uses GPT‑6 Astra to help lawyers analyze, synthesize, and draft from the information that shapes a matter, including court information, law firm documents, case law research, and other sources of legal context.
 
 Compared with other models, Harvey has seen substantial improvements in document formatting and context awareness with GPT‑6 Astra, helping customers get more complete documents that better reflect the material behind them.
+
+## Bringing lawyers’ preferences into the drafting process
 
 Harvey’s memory panel brings individual preferences directly into the drafting workflow. A lawyer can encode preferences such as using numbered lists, prioritizing EDGAR as a source, or color coding issues by priority.
 

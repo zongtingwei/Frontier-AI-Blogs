@@ -1,22 +1,28 @@
 ---
 article_id: 8499c87f8ca9c300d646
-source_content_hash: b7c8ddca76470b1301657a327ee1b4e7ec688051d3c35e1648e8b00d22d3115c
-generated_at: '2026-11-13T08:34:41+00:00'
+source_content_hash: f750080ce1820b1831310bb3ce0815bc9d837f0f0f778ea02a325a30fe20bbaa
+generated_at: '2026-12-18T01:56:42+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1ddce41168696f
-source_anchor: Early testers have reduced prompt size by up to 90% by fine-tuning
-  instructions into the model itself
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f750080ce1820b183131
+source_anchor: Early tests have shown a fine-tuned version of GPT‑3.5 Turbo can match,
+  or even outperform
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:42+00:00'
+  source_content_hash: f750080ce1820b1831310bb3ce0815bc9d837f0f0f778ea02a325a30fe20bbaa
+  reading_scope: full_text
 ---
 
-# GPT‑3.5 Turbo 微调与 API 更新
+# GPT‑3.5 Turbo 微调功能与 API 更新介绍
 
-文章宣布当时开放 GPT‑3.5 Turbo 监督微调，用于改善指令遵循、输出格式与品牌语气，并报告早期测试在部分狭窄任务上可达到或超过基础 GPT‑4 水平，部分测试者将提示词缩短最多 90%。文中还说明训练数据审核、训练及调用计费，并介绍替代旧 GPT‑3 模型的新模型与微调接口，以及旧接口的退役安排。
+博客介绍 GPT‑3.5 Turbo 的监督微调功能开放，开发者可用自有数据定制模型。官方称早期测试中微调后的 GPT‑3.5 Turbo 在某些窄任务上可达到或超过 base GPT‑4 水平；微调可用于提升指令遵循、稳定输出格式（如生成 JSON）、定制语气，并可把指令内化到模型中以缩短提示词，早期测试者最多减少 90% 提示长度，且支持 4k tokens。同时官方报告了替代 GPT‑3 原始模型的 babbage-002 和 davinci-002，以及新端点 /v1/fine_tuning/jobs 取代旧 /v1/fine-tunes（后者于 2024 年 1 月 4 日关闭）。
 
-**阅读价值：**为评估任务专用微调提供历史案例，可参考格式一致性、提示词长度、训练成本和接口迁移等决策维度。
+**阅读价值：**可了解当时微调的典型用途（可控性、格式化、语气）、定价结构（训练 $0.008/1K tokens，输入 $0.012/1K，输出 $0.016/1K）以及端点迁移与旧模型停用时间表，便于评估是否采用微调及估算成本。
 
-**证据与限制：**性能与提示词缩短结果限于早期测试，未提供完整基准，不能推及一般能力；价格、支持范围和未来上线计划均为历史信息。
+**证据与限制：**文中“超过 GPT‑4”与“减少 90% 提示”均来自官方早期测试者自报，未附评测细节，仅适用于特定窄任务；GPT‑4 微调、function calling 和 gpt-3.5-turbo-16k 支持当时仅承诺于今秋推出，不代表后续实际状态。数据隐私表述以 OpenAI 当时政策为准。
 
 [原文](https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates)

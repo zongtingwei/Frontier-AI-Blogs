@@ -1,30 +1,30 @@
 ---
 article_id: 27cd99b1dbe344203177
-source_content_hash: 3560195f0111321db2f95665eb40ab6bd16a339962b4e29ce6849b8acfa91402
-source_summary_hash: ba930fbc77cececae6f2f908dd189fd482515b39e478acfc615bb99bd1960dde
-generated_at: '2026-11-13T10:52:27+00:00'
+source_content_hash: 82960c9a55c191b16e6eeaa5c0df6c83e1feb09a3dec56114989d504781301ac
+source_summary_hash: dd996fe9b79643a68d0aa050a5faead8c7ace6264e34acb78acbad46166eaf92
+generated_at: '2026-12-18T01:58:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Even technically correct code can produce an answer that misses the
-  point
+source_anchor: turn answers into interactive visualizations that employees are proud
+  to share
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: 2661951f91fddf9a147596d0047451543f292cfc6a785a729319f10e24f4c99d
+  checked_at: '2026-12-18T02:00:47+00:00'
+  input_hash: d3a83d26b3fa85ba0df44e533041311387081ead1de0afd1343771f419f3b002
 ---
 
 # Hex turns complex analysis into visual reports with GPT-6 Astra
 
-The article describes how Hex at the time used GPT-6 Astra to turn data analysis into written conclusions, trend comparisons, and interactive dashboards, including the data transformations and underlying library calls needed for geographic visualizations. Its co-founder says the model was also used to probe whether numbers are sensible and whether analyses answer the user's question and business goals, improving analytical judgment and how results are expressed rather than just checking that code runs.
+The blog describes how Hex, an agentic data platform, uses GPT-6 Astra to improve its data agent's visualization capabilities. According to Hex co-founder and CTO Caitlin Colgrove, the model can operate underlying libraries and perform the complex data transformations needed for geospatial visualizations, producing interactive dashboards that are both functional and attractive—for example, showing sales-channel trends over time, rankings, and geographic breakdowns. Hex also uses the model to review whether answers are reasonable, address the user's question, and align with business goals.
 
 ## Practical use
 
-Offers concrete ideas for designing data agents: after generating analyses and charts, add review steps for business goals, numerical plausibility, and clarity of presentation.
+Shows how an enterprise applies a large model to data-visualization generation and self-review of analysis results, with example prompts such as asking about sales-channel performance, which channels to discontinue, and generating interactive dashboards exploring key metrics, rankings, and geography.
 
 ## Evidence and limitations
 
-Evidence comes mainly from the company's leadership commentary and scenario examples, with no quantitative comparisons, accuracy figures, or independent testing. This does not guarantee that any given business analysis or chart is correct.
+The content is a case study published by Hex and OpenAI, based on the company's own statements and quotes, with no independent evaluations or specific performance metrics provided. It describes product capabilities as of the blog's publication and may no longer apply.
 
 [Source](https://openai.com/index/hex-gpt-6-astra)

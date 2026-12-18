@@ -1,17 +1,17 @@
-# Custom Instructions for ChatGPT
+# Custom instructions for ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-07-20
 
-The article describes ChatGPT's custom instructions feature, introduced at the time, which lets users save background, preferences, and requirements for the model to reference in later conversations, reducing repeated statements of things like teaching grade, programming language, or family size for meals. It was initially available as a beta to Plus subscribers, and saved information could also be shared with plugins. The article notes instructions may be ignored or misused, and covers safety moderation plus a data-controls option to opt out of using the feature for model improvement.
+OpenAI announced custom instructions for ChatGPT: users set preferences once, and the model considers them in all subsequent conversations without repeated prompting. The feature launched in beta for Plus subscribers first, rolling out to all users over the following weeks, and can pass relevant information (like your city) to plugins. OpenAI noted safety review and privacy measures: disallowed instructions aren't saved, and users can disable use of instructions for model improvement via data controls.
 
 ## Practical use
 
-Helps readers understand the purpose of cross-conversation personalization and how saved background information relates to plugin sharing and data usage.
+Explains how to enable the feature at the time: on web via Settings → Beta features, on iOS via Settings → New Features. Useful for avoiding repeatedly stating personal preferences and improving plugin interactions.
 
 ## Evidence and limitations
 
-During the beta, the model was not guaranteed to follow instructions correctly; details on available regions, setup steps, and data policies reflect statements made at the time and do not indicate current status.
+The feature was in beta, and the model might omit or misuse instructions; it was not yet available in the UK or EU. The description reflects the product state at launch.
 
 [Source](https://openai.com/index/custom-instructions-for-chatgpt)

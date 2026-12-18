@@ -10,9 +10,15 @@ Starting today, developers can begin building apps with the DALL·E API.
 
 Developers can now integrate [DALL·E](https://openai.com/index/dall-e-2/) directly into their apps and products through our API. More than 3 million people are already using DALL·E to extend their creativity and speed up their workflows, generating over 4 million images a day. Developers can start building with this same technology in a matter of minutes.
 
+## State-of-the-art image generation
+
 DALL·E’s flexibility allows users to create and edit original images ranging from the artistic to the photorealistic. DALL·E excels at following natural language descriptions so users can plainly describe what they want to see. As our research evolves, we will continue to bring the state of the art into the API, including advances in image quality, latency, scalability, and usability.
 
+## Built-in moderation
+
 Incorporating the trust & safety lessons we’ve learned while deploying DALL·E to 3 million artists and users worldwide, developers can ship with confidence knowing that built-in mitigations—like filters for hate symbols and gore—will handle the challenging aspects of moderation. As a part of OpenAI’s commitment to responsible deployment, we will continue to make trust & safety a top priority so that developers can focus on building.
+
+## DALL·E applications
 
 We’ve worked closely with a few early customers who have already built DALL·E into their apps and products across a variety of use cases.
 
@@ -25,6 +31,8 @@ Microsoft is also integrating DALL·E in Bing and Microsoft Edge with Image Crea
 [**Mixtiles**(opens in a new window)](https://www.mixtiles.com/) is a fast-growing photo startup. They use software and an easy hanging experience to help millions of people create beautiful photo walls. Mixtiles uses the DALL·E API to create and frame emotionally resonating artwork, by guiding users through a creative process that captures childhood memories, dream destinations, and more.
 
 We’re excited to see what our customers will do with DALL·E and what creative ideas they’ll come up with.
+
+## Build with OpenAI’s powerful models
 
 DALL·E joins [GPT‑3(opens in a new window)](https://beta.openai.com/docs/guides/completion), [Embeddings(opens in a new window)](https://beta.openai.com/docs/guides/embeddings), and [Codex(opens in a new window)](https://beta.openai.com/docs/guides/code) in our API platform, adding a new building block that developers can use to create novel experiences and applications. All API customers can use the DALL·E API today.
 

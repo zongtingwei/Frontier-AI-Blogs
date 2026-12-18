@@ -1,17 +1,17 @@
-# 与 Axel Springer 合作，深化 AI 在新闻业中的应用
+# Axel Springer 与 OpenAI 达成新闻内容合作
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2023.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2023-12-13
 
-文章宣布 OpenAI 与 Axel Springer 建立全球合作，计划让 ChatGPT 提供 POLITICO、BUSINESS INSIDER、BILD 和 WELT 等媒体的精选新闻摘要，涵盖部分付费内容，并附署名与原文链接。合作还包括利用旗下媒体内容推进模型训练，以及支持 Axel Springer 基于 OpenAI 技术的既有 AI 项目。双方将其定位为改善新闻获取体验、探索新闻业新收入机会的举措。
+Axel Springer 与 OpenAI 宣布全球合作，ChatGPT 用户可获得来自 POLITICO、BUSINESS INSIDER、BILD、WELT 等品牌选定新闻内容的摘要，包括部分付费内容，回答中附来源归属和原文链接。双方还将使用 Axel Springer 的高质量内容推进 OpenAI 大语言模型训练，并支持 Axel Springer 基于该技术的现有 AI 项目。
 
 ### 用途
 
-提供出版商内容合作的具体结构，可用于比较新闻摘要分发、来源归属、训练使用与媒体自身 AI 应用之间的关系。
+了解当时出版方与 AI 公司首个深度合作模式：内容授权范围、摘要展示方式、归属与链接机制，以及新闻业收入模型探索思路。
 
 ### 证据与限制
 
-公告未披露财务条款、内容覆盖比例、摘要准确率或实际收入效果；所述用户体验与商业收益主要是合作目标。
+博客介绍的是当时合作公告内容，未提供后续执行细节或效果数据；具体可用内容和功能以官方最新信息为准。
 
 [原文](https://openai.com/index/axel-springer-partnership)

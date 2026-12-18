@@ -4,14 +4,14 @@
 
 Published: 2026-04-10
 
-The article describes two personalization methods: custom instructions, which set stable preferences such as role, tone, format, and behavioral boundaries, and Memory, which retains long-term background the user chooses to share and, when enabled, draws on recent conversation context. It notes that at the time of writing, memories could be queried, saved, or deleted through conversation and managed in personalization settings. The author suggests keeping one-off task details in the current prompt and using Skills to structure frequently repeated work.
+This OpenAI Academy page introduces two ways to make ChatGPT fit your needs. Custom instructions set stable preferences such as role, tone, output format, and guardrails for new conversations, and can be edited, disabled, or deleted in the Personalization menu. Memory remembers information you choose to share and supports querying ('What do you remember about me?'), saving ('Remember that…'), and deleting ('Forget that.'), managed under Personalization > Memory.
 
 ## Practical use
 
-Helps distinguish long-term preferences, durable background information, and current task requirements, reducing repeated explanations and choosing an appropriate way to organize recurring tasks.
+Serves as a beginner's guide to personalizing ChatGPT: put stable preferences (role, tone, format) into custom instructions, and give recurring context to Memory while avoiding saving one-off details; for repetitive tasks, the skills feature linked in the page can turn workflows into reusable processes.
 
 ## Evidence and limitations
 
-The article offers no evaluation of personalization effectiveness or a full explanation of data handling. Use of recent conversation context is conditional on the feature being enabled, so it cannot be assumed that everything will be remembered.
+This is only an official overview page describing features and basic access points, with no interface screenshots or evaluation data; actual availability and behavior depend on the official FAQs for Custom instructions and Memory and the product itself.
 
 [Source](https://openai.com/academy/personalization)

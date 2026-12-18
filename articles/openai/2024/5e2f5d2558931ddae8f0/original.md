@@ -14,6 +14,8 @@ Yang, now Altera’s CEO, envisions a future where AI agents don’t just assist
 
 ![The image invites users to "Come play with Altera friends," showing block-style characters and offering login options with Discord and Google. The background features blurred game titles.](https://images.ctfassets.net/kftzwdyauwt9/pviY0UFGqOxYFQAl1jRbb/5efdac0f01dac15a74573918d44bdd2a/altera_product_1.png?w=3840&q=90&fm=webp)
 
+## Tackling data degradation for long-term autonomy
+
 Just as automation helps increase human capacity by supporting repetitive tasks, digital humans—the Altera team believes—will be able to collaborate productively and even form bonds with people. This may look like:
 
 - Digital “coworkers” who can collaborate for days or weeks to proactively solve problems
@@ -25,6 +27,8 @@ But Altera ran into unique challenges as they set out to build. The most pressin
 
 ![Altera > Media > Product 2](https://images.ctfassets.net/kftzwdyauwt9/5cKRg54XlNTp76abrWclgl/8c79027a22629f731b8b3a9ce6178de6/altera_product_2.png?w=3840&q=90&fm=webp)
 
+## Harnessing GPT‑4 to enhance cognitive and emotional AI
+
 To combat data degradation and increase the long-term autonomy of their AI agents, Altera turned to OpenAI’s language models, which proved pivotal in maintaining the integrity of decision-making processes.
 
 OpenAI’s advanced models allowed Altera to build the first AI agents that play games with people, just like their friends. These agents achieve longer, more complex interactions without the rapid decline in performance that had been limiting the agents’ potential.
@@ -34,6 +38,8 @@ By combining OpenAI’s GPT models with Altera’s parallel multi-module system 
 “This allows our agents to think faster, process emotions, and ultimately build a long-term sense of self.”
 
 Altera observed that when powered by OpenAI, their digital humans exhibited greater stability and could handle complex tasks more effectively. Even when using less expensive models, OpenAI provided superior performance compared to others on the market.
+
+## Creating the future: Building digital humans with purpose
 
 As of mid-2024, Altera's digital humans can operate autonomously for up to four hours at a time—a substantial increase compared to other AI models on the market.
 

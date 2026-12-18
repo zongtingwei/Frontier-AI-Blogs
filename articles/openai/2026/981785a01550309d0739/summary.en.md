@@ -1,30 +1,29 @@
 ---
 article_id: 981785a01550309d0739
-source_content_hash: d3edde5cd52fc2db4e8f524a2d668a1c26d509b2a5887130ea7abc9f84934175
-source_summary_hash: 4e62a80b5c2d364b7fe300f40782e7d6d4ac4bbad9c3dea4bd0e57b178e734c1
-generated_at: '2026-11-13T10:41:54+00:00'
+source_content_hash: bf41673df9223d20b40b9a82011844e10af483dd073cbf6b624217a25dd79641
+source_summary_hash: ac117cda34494831341625ab59da2f932ad2fe89ff054b1da1fa620a28d06d09
+generated_at: '2026-12-18T01:58:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: OpenAI models power the reasoning, planning, and tool selection behind
-  both Computer and Operator.
+source_anchor: DevRev combines OpenAI models, including GPT‑6 Astra and GPT‑6.1 Sol
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: a3a164e8b1138213b694eb7b2b2158bef40fa99d2d8f7ade70fdadac8963b2f1
+  checked_at: '2026-12-18T02:00:48+00:00'
+  input_hash: 4ee587cf71d835c68b458d367e84c0784de9e348b476ae3022d798fb79b522b3
 ---
 
 # DevRev delivers autonomous self-service with GPT-6.1 Sol
 
-The article describes how DevRev combines GPT-6.1 Sol and other models with enterprise knowledge connections, permission management, and action controls to power the reasoning, planning, and tool selection behind Computer and Operator, handling customer and employee requests. Its Enterprise-Bench jointly evaluates models and companion software under conditions of multi-version data, cross-system integration, and role-based permissions, and the company's technology lead says Sol balances reasoning, speed, and cost. The team had fully adopted Codex at the time and plans to have Operator take on longer, more complex tasks that are traceable and revocable.
+DevRev uses GPT-6.1 Sol and other OpenAI models in its Computer and Operator products to handle customer and employee requests for support and operations teams. The models handle reasoning, planning, and tool selection, while DevRev built its own Enterprise-Bench benchmark to test performance across multi-version data, cross-system information, and role-based permission scenarios. Internal engineering teams have fully switched to coding with Codex, and sales engineers used GPT-6 Astra to build booth demos for international conferences.
 
 ## Practical use
 
-Provides an architecture reference for enterprise service agents that fold knowledge access, permission constraints, reversible operations, and system-level evaluation into the design together.
+Shows how an enterprise evaluates frontier models against its own knowledge base, permissions, and action controls (Enterprise-Bench), and how to trade off latency, cost, and reasoning capability when selecting models; useful for building self-service agents with reversible actions and traceable sources.
 
 ## Evidence and limitations
 
-The model performance and tool preferences come mainly from statements by the company's executives, with no benchmark scores, cost, or latency data provided; more complex autonomous service and new interface applications remain a future vision.
+The content is a company self-account from the OpenAI blog, including CTO Ahmed Bashir's praise (e.g., that GPT-6.1 Sol performed well in his evaluations), with no specific benchmark data provided; the reported outcomes are company-reported and do not constitute independent verification of product effectiveness.
 
 [Source](https://openai.com/index/devrev-enterprise-self-service)

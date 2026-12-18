@@ -1,27 +1,28 @@
 ---
 article_id: a7700370014aade4c01c
-source_content_hash: d17b23eea9c76b9a0e59f901de3043d68557c9388921a94cfb4e547da3788249
-generated_at: '2026-12-17T05:38:34+00:00'
+source_content_hash: 7ff1d6313e41f1a2a3b5ef8488edec87bda51863bc636ca0e800a967ee5b83b2
+generated_at: '2026-12-18T01:54:59+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: d17b23eea9c76b9a0e59
-source_anchor: living artifacts current, and what to save from ephemeral ones
+batch_id: 7ff1d6313e41f1a2a3b5
+source_anchor: ask how long it will stay relevant. A living artifact, one a team depends
+  on
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-17T05:38:33+00:00'
-  source_content_hash: d17b23eea9c76b9a0e59f901de3043d68557c9388921a94cfb4e547da3788249
+  checked_at: '2026-12-18T01:54:59+00:00'
+  source_content_hash: 7ff1d6313e41f1a2a3b5ef8488edec87bda51863bc636ca0e800a967ee5b83b2
   reading_scope: full_text
 ---
 
-# Claude Code 团队如何使用 Artifacts：临时与长期两类工具
+# Claude Code 团队如何使用 Artifacts：临时与常驻两类工作产物
 
-博客介绍 Claude Code 团队将 Artifacts 分为两类：临时性（ephemeral）服务于单个短时场景，如评审简报、会议白板、假设检验时间线，用后即弃；长期性（living）如项目跟踪器和常设仪表盘，需指定负责人，并通过定时任务、连接器拉取实时数据保持更新。文中给出区分方法——问“这个 artifact 会保持有效多久”，并建议弃置临时 artifact 前保留提示词或版式以便复用，例如团队把设计决策清单格式保存为可重跑的 skill。
+博客介绍 Claude Code 团队将 Artifacts 分为两类：临时产物服务于会议简报、评审简介、原型（midputs）等短期用途，用后即弃；常驻产物如项目追踪器、常设仪表板和评审队列，通过 connectors 拉取实时数据或 scheduled tasks 定期更新来保持最新。判断标准是先问该 artifact 能保持多久相关。文中还建议在丢弃临时产物前保存其 prompt 或版式以便复用。
 
-**阅读价值：**可借鉴该分类方法决定团队内哪些 Claude 生成物需要维护，并按文中入门示例提示词（如指定连接器和显示刷新时间）快速创建日常使用的跟踪器或仪表盘。
+**阅读价值：**提供区分和维护两类 Artifacts 的具体方法：用 connectors 让产物每次访问时拉取实时数据（默认使用查看者自己的 connectors）、用 scheduled tasks 定期更新、存储上限默认 100MB、需在云端运行定时任务以免依赖本地电脑，并附可直接使用的创建 prompt 模板。
 
-**证据与限制：**文中截图仅为示意，不含真实数据；部分功能（如 Claude Meetings 白板、scheduled tasks）当时处于测试或预览阶段，且多数功能仅限付费计划的 Claude Code 与网页/桌面端 Claude 应用。
+**证据与限制：**文中截图仅为示意，不含真实数据；多数功能仅适用于付费计划的 Claude Code 与网页和桌面版 Claude 应用；scheduled tasks（原 routines）当时处于 research preview；Cloud 官方在 Claude Tag 中维护追踪器的做法属于团队自述工作流。
 
 [原文](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)

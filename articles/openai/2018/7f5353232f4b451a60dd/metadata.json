@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-20T08:11:58.756Z",
+  "sitemap_lastmod": "2026-12-18T01:05:00.328Z",
   "title": "Discovering types for entity disambiguation",
   "published_at": "2018-02-07",
-  "last_attempt_at": "2026-12-13T10:08:55+00:00",
+  "last_attempt_at": "2026-12-18T01:51:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
@@ -29,25 +29,24 @@
     "https://www.researchgate.net/profile/Faegheh_Hasibi/publication/299394512_On_the_Reproducibility_of_the_TAGME_Entity_Linking_System/links/588fa3f192851c9794c49a71/On-the-Reproducibility-of-the-TAGME-Entity-Linking-System.pdf"
   ],
   "language": "en-US",
-  "content_hash": "1c7a5641a3fe7cfd4709189d29a67f8b739a877f7be6992cd0672048d73c3588",
-  "word_count": 1889,
+  "content_hash": "f402b2fbf5dae32fa5efb647bbf946d125d65fe54b0900d71533bfc7eae5d951",
+  "word_count": 1610,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "train a neural network to predict this mapping"
+    "llm": "train a bidirectional LSTM(opens in a new window) to independently predict all the type memberships for each word"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
-  "last_checked_at": "2026-12-13T10:08:58+00:00",
+  "last_checked_at": "2026-12-18T01:52:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:55+00:00",
-  "content_updated_at": "2026-11-13T05:08:55+00:00",
+  "content_updated_at": "2026-12-18T01:52:01+00:00",
   "path": "articles/openai/2018/7f5353232f4b451a60dd",
   "feed_published_at": "2018-02-07",
-  "classification_input_hash": "eb4b2ceba2d63e9cacb7e3cc1f802087a7f2caed75cafaaf371b94826fb34b0c",
   "aliases": [],
   "resource_links": [
     {
@@ -89,5 +88,6 @@
   ],
   "page_published_at": "2018-02-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0aaea1f1ad142681915984d644950e1ecd68973e897b1e627f3d0e57c2e8c67c"
 }

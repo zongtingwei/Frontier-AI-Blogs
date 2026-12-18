@@ -16,6 +16,8 @@ We’re introducing **Prism**, a free, AI-native workspace for scientists to wri
 
 Prism will be available soon to organizations using ChatGPT Business, Enterprise, and Education plans.
 
+## From isolated tools to integrated workflows
+
 Over the past year, we’ve begun to see AI accelerate scientific work across domains. Advanced reasoning systems like GPT‑5 are [helping push the frontiers](https://openai.com/index/gpt-5-mathematical-discovery/) of mathematics, [accelerating the analysis](https://openai.com/index/accelerating-science-gpt-5/) of human immune-cell experiments, and [speeding up experimental iteration](https://openai.com/index/accelerating-biological-research-in-the-wet-lab/) in molecular biology.
 
 We’re still early, but it’s clear that AI will play a meaningful role in how science advances.
@@ -23,6 +25,8 @@ We’re still early, but it’s clear that AI will play a meaningful role in how
 At the same time, much of the everyday work of research—drafting papers, revising arguments, managing equations and citations, and coordinating with collaborators —remains fragmented across disconnected tools. Researchers often move between editors, PDFs, LaTeX compilers, reference managers, and separate chat interfaces, losing context and interrupting focus.
 
 Prism is our first step toward addressing this fragmentation.
+
+## What Prism is
 
 **Prism is a free workspace for scientific writing and collaboration**, with [GPT‑5.2](https://openai.com/index/gpt-5-2-for-science-and-math/)—our most advanced model for mathematical and scientific reasoning—integrated directly into the workflow.
 
@@ -43,17 +47,23 @@ With Prism, researchers can:
 
 ![Wide view of Prism LaTeX editing interface showing source code on the left and a compiled academic paper preview on the right, with a floating ChatGPT prompt asking what changes to make, displayed against a light blue gradient background.](https://images.ctfassets.net/kftzwdyauwt9/6qHEmmj48sOlDgrgBMKG2E/13190a43319f3732cb513e13abf85be1/P2__1_.png?w=3840&q=90&fm=webp)
 
+## Built for collaboration at scale
+
 Scientific research is inherently collaborative. Papers are shaped over time by co-authors, students, advisors, and reviewers, often across institutions and geographies.
 
 Prism supports **unlimited collaborators**, allowing research teams to work together without seat limits or access barriers. Because it’s cloud-based, there’s no local LaTeX installation or environment management required, making it easier for teams to collaborate in a shared workspace.
 
 By reducing version conflicts, manual merging, and mechanical overhead, Prism helps teams spend less time managing files and more time engaging with the substance of their work.
 
+## Expanding access to scientific tools
+
 Just as importantly, Prism is designed to expand access.
 
 Prism is **free to use**, and anyone with a ChatGPT account can start writing immediately. There are no subscriptions or seat limits. By making high-quality scientific tools easier to adopt and broadly available, we hope to enable more researchers—across institutions, disciplines, and career stages—to participate fully in the scientific process.
 
 More powerful AI features will be made available through paid ChatGPT plans over time.
+
+## Why this matters now
 
 In 2025, AI changed software development forever. In 2026, we expect a comparable shift in science, as AI begins to meaningfully accelerate discovery in several ways, one of which is reducing friction in day-to-day research work. Prism is an early step toward that future.
 

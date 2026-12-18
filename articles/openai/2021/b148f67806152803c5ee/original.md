@@ -12,6 +12,8 @@ Nine months since the [launch](https://openai.com/index/openai-api/) of our fi
 
 Given any text prompt like a phrase or a sentence, GPT‑3 returns a text completion in natural language. Developers can “program” GPT‑3 by showing it just a few examples or “prompts.” We’ve designed the API to be both simple for anyone to use but also flexible enough to make machine learning teams more productive.
 
+## Applications and industries
+
 To date, over 300 apps are using GPT‑3 across varying categories and industries, from productivity and education to creativity and games. These applications utilize a suite of GPT‑3’s diverse capabilities (and have helped us discover new ones!). A few of these include:
 
 ![Viable Feedback Summary](https://images.ctfassets.net/kftzwdyauwt9/7bbb2447-b84d-4472-df1847160759/8a08934efaea811448f1ec8fe117a3a0/viable-feedback-summary.png?w=3840&q=90&fm=webp)
@@ -42,6 +44,8 @@ We’ve seen great results from Algolia Answers on questions that are difficult 
 
 GPT-3 allows Algolia to answer more complex queries than ever before with our Algolia Answers product, identifying deeper contextual information to improve the quality of results and deliver them in seconds.
 
+## Platform improvements
+
 As we scale access, our team is continually improving the platform—from implementing a content filter to offering new features for developers including our recently launched:
 
 - **Answers endpoint**: Searches provided information (documents, knowledge bases etc.) for relevant context to be added to the prompt before completing with GPT‑3. Can be used to build applications like customer support bots with no fine-tuning.
@@ -54,6 +58,8 @@ As we scale access, our team is continually improving the platform—from implem
 
 Prompt design examples that users can begin programming with directly.
 
+## Our growing developer community
+
 We have a growing community of tens of thousands of developers around the world, with the majority across North America, Europe, Asia, and Australia. We’ve also found that many of our developers tend to be those without a traditional AI or software engineering background. It’s been encouraging to hear from several of our developers that their first experience with an API or programming has been with OpenAI’s interface.
 
 For myself, and other mission-driven innovators, OpenAI has given us the tool we finally need to make transformative change in the community with GPT‑3. With natural language processing, technical experience is no longer a barrier, and we can truly keep our focus on solving real world problems. In my work with a lot of first-time developers, those who are most successful at building with GPT‑3 are great communicators as they are able to unlock the nuances of prompt design.
@@ -65,6 +71,8 @@ Programming with GPT‑3 can feel like a much more creative process compared to 
 
 *—* Natalie Pistunovich, Lead Developer Advocate at Aerospike, Founder of Women Techmakers Berlin
 
+
+## Call for developers
 
 We think there are still many new capabilities of GPT‑3 yet to be discovered and we want you to help us uncover them! In a similar spirit to our previous [Requests for Research](https://openai.com/index/requests-for-research-2/) and Y Combinator’s [Requests for Startups(opens in a new window)](https://www.ycombinator.com/rfs/), we’d love to see our current and future developers push the limits of what’s possible with GPT‑3 and build new applications in the following areas:
 

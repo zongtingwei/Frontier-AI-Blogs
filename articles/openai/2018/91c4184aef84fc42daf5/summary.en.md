@@ -1,29 +1,29 @@
 ---
 article_id: 91c4184aef84fc42daf5
-source_content_hash: 99981c70d9d79d017d99ed3e932d22452c3e8b57a4f7f7bb8bfe93344fe23c53
-source_summary_hash: 7ada3dc65c62ec2cc0ee3cfc7dc38770ff7692c9421db448db0c839acd673c0b
-generated_at: '2026-11-13T10:56:13+00:00'
+source_content_hash: 3c9333241bfae298d7e62313d4d759aeb7b0b8869018bee460a7b55a0e9ce79d
+source_summary_hash: 6a955f386583d797b1587b438512f58e4b7d98d91d67c0f53dd19de23f2136e5
+generated_at: '2026-12-18T01:59:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: All datasets use a single forward language model, without any ensembling,
+source_anchor: state-of-the-art results on a suite of diverse language tasks
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:56:14+00:00'
-  input_hash: 004be68b36989d17b2383e073306a4c0019a5454bc3f23dc8735d915f1ef4b7c
+  checked_at: '2026-12-18T02:00:33+00:00'
+  input_hash: 6267bed02e859f90f8a66132a32963581080178717c0cfaf1e38d5423b352017
 ---
 
-# Improving Language Understanding with Unsupervised Learning
+# Improving language understanding with unsupervised learning
 
-The article describes a two-stage method: pretraining a Transformer with a language modeling objective, then fine-tuning it on smaller supervised datasets, so the same core model handles multiple language tasks with minimal adaptation. Officially reported results reached state-of-the-art at the time on several benchmarks, including commonsense reasoning and reading comprehension, with most experiments using identical hyperparameters and no ensembling. The article also observes that the pretrained model, without task-specific training, shows preliminary zero-shot performance, though its absolute levels are generally still low.
+OpenAI describes a two-stage GPT-style system: unsupervised pretraining on large text corpora with a language modeling objective, followed by fine-tuning on smaller supervised datasets. It achieved then-best results on SNLI, MNLI, RACE, ROCStories, COPA, GLUE and more—e.g., GLUE from 68.9 to 72.8, COPA from 71.2 to 78.6, with large record gains on COPA, RACE, and ROCStories—and reported zero-shot transfer plus sentiment analysis (~80% accuracy on the Stanford Sentiment Treebank). Pretraining took about a month on 8 GPUs.
 
 ## Practical use
 
-Useful for understanding how generative pretraining supports multi-task transfer, and for the experimental approach of a unified model, reduced task-specific customization, and zero-shot probing.
+Explains the concrete combination of Transformers with unsupervised pretraining, gives quantified benchmark results of the time, and lists limitations such as compute cost and fragile generalization—a useful reference for studying the approach.
 
 ## Evidence and limitations
 
-Not all datasets exceeded prior results, and pretraining requires substantial compute. Text biases, fragility in out-of-distribution generalization, and the specific mechanisms behind pretraining gains remain unresolved; benchmark scores do not equal comprehensive language understanding.
+Results are officially reported benchmark scores from the time, reflecting evaluation performance rather than real-world use. Tasks like RTE (56.0) did not beat the then-best; zero-shot QA fell below simple baselines; and the post itself notes biases learned from text and fragile generalization.
 
 [Source](https://openai.com/index/language-unsupervised)

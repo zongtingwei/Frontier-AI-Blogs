@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:15.451Z",
+  "sitemap_lastmod": "2026-12-18T01:26:47.317Z",
   "title": "Higgsfield takes AI video from 1 minute to over 10",
   "published_at": "2026-10-13",
-  "last_attempt_at": "2026-12-10T07:37:14+00:00",
+  "last_attempt_at": "2026-12-18T01:50:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/higgsfield-longer-videos-voice",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "04b23af5ecf5044694e9fab354d686590a514d5c623fc655b4d54fd258c80135",
-  "word_count": 634,
+  "content_hash": "c7b54510998213c4c140ad9c1d96c496702dc5904fb99b648588d9d122cc9a16",
+  "word_count": 665,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "With GPT‑6 Astra, those agents can also call external tools to handle complex, manual work in 3D modeling",
-    "productivity": "Creatives use Codex to turn their ideas into software prototypes. Previously, bringing those prototypes into production required heavy involvement from front-end and back-end engineers"
+    "llm": "those agents can also call external tools to handle complex, manual work in 3D modeling",
+    "productivity": "Creatives use Codex to turn their ideas into software prototypes."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/higgsfield-longer-videos-voice",
-  "last_checked_at": "2026-12-10T07:37:19+00:00",
+  "last_checked_at": "2026-12-18T01:50:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:27+00:00",
-  "content_updated_at": "2026-11-13T05:09:27+00:00",
+  "content_updated_at": "2026-12-18T01:50:17+00:00",
   "path": "articles/openai/2026/8d45898e533e591d4241",
   "feed_published_at": "2026-10-13",
-  "classification_input_hash": "692b81d48bd593b2693268c1c85eb245b9e4a56426e04ccdb26c081495abfaef",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2026-10-13",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "caa3171cc53a7d4247fe7c21e8c5391d7c4343629ad34fb70332549d8410f34b"
 }

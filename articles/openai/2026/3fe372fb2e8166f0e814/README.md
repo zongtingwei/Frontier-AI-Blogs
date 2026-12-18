@@ -1,17 +1,17 @@
-# Cloudflare 借助 OpenAI 将漏洞发现与防御衔接
+# Cloudflare 用 OpenAI Daybreak 与 Codex 连接漏洞发现与防御
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-10-21
 
-文章介绍 Cloudflare 的早期访问安全服务：用 Daybreak 模型调查客户授权代码，再结合实时流量、安全信号和验证结果排序风险，提出代码补丁或定制 WAF 规则。方案经过自动检查及团队审核后交由客户决定是否实施，将源码问题与生产环境中的实际暴露联系起来。文中另以 Codex 工程案例说明效率收益，Cloudflare 自述四名开发者用三天重建产品、花费1100美元令牌费用，而更多人力需求属于负责人估算。
+博客介绍 Cloudflare 通过早期访问服务 Vulnerability Discovery and Remediation（经 Cloudflare Managed Defense 提供），用 Daybreak 调用的 OpenAI 模型调查客户授权的代码、识别潜在漏洞，并结合实时流量数据与安全信号排序发现结果，准备建议的补丁和自定义 WAF 规则供客户审查；客户保留对变更的最终控制权。同时公司称全部软件开发者使用 Codex 提升产出，一个四人团队用 Codex 三天重建产品并测试上线，token 花费约 1,100 美元，官方估算原需约 10 倍开发资源。
 
 ### 用途
 
-展示如何把代码级漏洞分析、生产可达性、临时防护和人工审批连接成工作流，可供安全运营与 AI 辅助开发流程设计参考。
+了解企业如何将漏洞源码调查与生产环境证据（受影响路由是否活跃、是否收到可疑流量、已有防护）结合来排序安全工作，以及用 Codex 压缩产品重建周期和成本的具体案例。
 
 ### 证据与限制
 
-安全服务处于早期访问阶段，未提供独立的检出率或攻击减少数据；工程效率来自单个客户案例和反事实估算，令牌费用不代表项目总成本，网络整体拦截量也不能归因于 Daybreak。
+数据为企业自报，产品处于早期访问阶段；10 倍资源节省和 token 花费为 Anderson 的估算，未经独立验证。
 
 [原文](https://openai.com/index/cloudflare-cyber)

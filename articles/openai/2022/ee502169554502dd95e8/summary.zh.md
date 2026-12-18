@@ -1,22 +1,27 @@
 ---
 article_id: ee502169554502dd95e8
-source_content_hash: 4419fe9f858d7b8f68e766f8267837860dad0bb70b4c333fecdcecf892548ed7
-generated_at: '2026-11-13T07:47:41+00:00'
+source_content_hash: d6b8526a8cb7c6d95ca29e290947fc1414fba34e6d3060590076ba89eaf07373
+generated_at: '2026-12-18T01:57:01+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d24642e800dc8
-source_anchor: The models take either text or code as input and return an embedding
-  vector.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d6b8526a8cb7c6d95ca2
+source_anchor: a new endpoint in the OpenAI API that makes it easy to perform
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:57:01+00:00'
+  source_content_hash: d6b8526a8cb7c6d95ca29e290947fc1414fba34e6d3060590076ba89eaf07373
+  reading_scope: full_text
 ---
 
-# 推出文本与代码嵌入
+# OpenAI 推出文本与代码嵌入 API 端点
 
-文章介绍当时发布的文本相似度、文本搜索和代码搜索三类嵌入模型，将文本或代码映射为向量，用于检索、聚类和分类。官方报告其在三项标准基准上优于此前方法，其中代码搜索相对提升 20%；文中还列举天文报告检索、教材与学习目标匹配、客户需求标注等案例，展示向量表示在超越关键词匹配方面的应用。
+博客介绍 OpenAI API 新增 /embeddings 端点，发布三族模型：文本相似度（text-similarity-{ada,babbage,curie,davinci}-001）、文本搜索（text-search-{ada,babbage,curie,davinci}-{query,doc}-001）和代码搜索（code-search-{ada,babbage}-{code,text}-001）。嵌入向量将文本或代码映射到高维空间，通过点积（余弦相似度）比较语义相似性，可用于聚类、分类、信息检索和代码搜索。当时官方报告称在 SentEval 线性探针分类、BEIR 搜索评测和 CodeSearchNet 上取得优于此前方法的结果，代码搜索相对提升 20%。
 
-**阅读价值：**帮助按文本比较、文档检索和自然语言找代码选择嵌入用途，并理解预计算向量及相似度比较的基本流程。
+**阅读价值：**读者可了解该端点支持的具体模型族、适用用例（聚类、回归、异常检测、可视化、文档检索、自然语言查代码）以及余弦相似度比较的计算方式，便于评估是否在应用中采用嵌入方案。
 
-**证据与限制：**基准成绩与客户案例属于不同证据，案例中的准确率和效率提升不保证迁移到其他数据；模型系列与接口说明均为历史发布信息。
+**证据与限制：**评测结果为发布时的官方自报基准（SentEval、BEIR、CodeSearchNet），产品与模型名称为当时版本，文中未给出各基准的完整指标细节；客户案例（JetBrains、FineTune、Fabius）数据由使用方报告。
 
 [原文](https://openai.com/index/introducing-text-and-code-embeddings)

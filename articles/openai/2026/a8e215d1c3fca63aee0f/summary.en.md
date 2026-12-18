@@ -1,29 +1,29 @@
 ---
 article_id: a8e215d1c3fca63aee0f
-source_content_hash: 309a7400f6236f7d64bba6cbe8b62b963522e08db13b7f478878501b12e221c7
-source_summary_hash: 482cdd2042b551fe34ce953d50a83d415574d48af3eacdcc3f6e8dd17ee5a85c
-generated_at: '2026-11-13T10:42:18+00:00'
+source_content_hash: 1bff88391fa307f4a4df0c1c770b38bab6a6a386afd3f0cdc9cc7a56a4d08240
+source_summary_hash: 9abadf89600a76156b1e505b2047361724099b6449fe914c8fa3283c483a68e2
+generated_at: '2026-12-18T01:58:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: When the team added agents and a semantic layer
+source_anchor: the team put data in a database and connected the models to it
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:44+00:00'
-  input_hash: f73f41389210953905e18e5f223e58550985d656ad1fbf70ad9ba52c1b851f61
+  checked_at: '2026-12-18T02:00:23+00:00'
+  input_hash: f6322310ac981dcb597ad0c3d0b5afac50f3a9c07177f0ae48bb35e3eba5b249
 ---
 
-# Franklin Templeton uses OpenAI to support investment research
+# Franklin Templeton describes using OpenAI tools to support investment research
 
-The article describes Franklin Templeton starting with equity research and using Codex and other tools to build research workflows that connect data, agents, and a semantic layer; the team said that simply wiring models to databases could not adequately explain relationships in the data. The goal is to bring together research, risk, compliance, and trading perspectives so portfolio managers see diverse viewpoints and investment risks, with adoption advanced through hackathons, expert support, security reviews, and data controls. The article stresses that ongoing information analysis should be combined with human judgment to avoid narrowing perspectives by recommending material based on individual preferences.
+The blog describes how Franklin Templeton, starting with equity research, uses tools such as Codex to build workflows for portfolio managers that compare research views and examine the risks behind investment ideas. The team found that simply connecting models to a database worked poorly, and only after adding agents and a semantic layer did they form what they call a 'connected intelligence layer,' aggregating inputs from research, risk, compliance, and trading for portfolio managers. The design deliberately avoids personalized recommendations that narrow perspectives and requires the AI to highlight investment risk analysis.
 
 ## Practical use
 
-Offers a reference for designing investment research systems: clarify data semantics and business relationships first, then organize multi-source viewpoints, risk flags, and human decision processes.
+It shows how an asset manager builds an AI research workflow: building the semantic layer and agents first, tailoring workflows by role, promoting tools through hackathons and hands-on labs, and moving to production via security review and data governance—process experience that similar teams can reference.
 
 ## Evidence and limitations
 
-The article mixes descriptions of experiments already underway with a vision of future workflows and provides no data on accuracy, production coverage, hours saved, or investment returns. It therefore cannot establish that AI improved investment performance.
+The content is Franklin Templeton's official self-description of its workflow, a corporate application introduction without quantitative results or independent verification. The described features were designs and experiences under construction at the time and may not reflect tools available today.
 
 [Source](https://openai.com/index/franklin-templeton)

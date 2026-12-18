@@ -1,17 +1,17 @@
-# DevRev 借助 GPT‑6.1 Sol 推进自主自助服务
+# DevRev 基于 GPT‑6.1 Sol 构建企业自助服务代理 Computer 与 Operator
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-04
 
-文章介绍 DevRev 将 GPT‑6.1 Sol 等模型与企业知识连接、权限管理和行动控制结合，用于 Computer 与 Operator 的推理、规划及工具选择，处理客户和员工请求。其 Enterprise-Bench 联合评估模型与配套软件在数据多版本、跨系统及角色权限条件下的表现，公司技术负责人认为 Sol 兼顾推理、速度与成本。团队当时已全面采用 Codex，并计划让 Operator 承担更长、更复杂且可追溯、可撤销的任务。
+博客介绍 DevRev 将 GPT‑6.1 Sol 等模型用于其 Computer 与 Operator 产品，为客服和运营团队处理客户及员工请求。模型负责推理、规划与工具选择，DevRev 通过自建 Enterprise-Bench 基准，在多版本数据、跨系统信息和按角色控制权限的场景下测试模型表现。内部工程团队已整体改用 Codex 编程，销售工程师用 GPT‑6 Astra 制作国际会议展位演示。
 
 ### 用途
 
-为企业服务代理提供架构参考：把知识接入、权限约束、可逆操作与系统级评测共同纳入设计。
+可了解企业把前沿模型接入自有知识库、权限与动作控制系统时的评测方法（Enterprise-Bench），以及在延迟、成本与推理能力之间做权衡的选型思路；对构建带可逆操作和来源可追溯的自助服务代理有参考价值。
 
 ### 证据与限制
 
-模型表现与工具偏好主要来自企业负责人陈述，未提供基准分数、成本或延迟数据；更复杂的自主服务及新接口应用属于后续愿景。
+内容来自 OpenAI 官方博客中的企业自述，包括 CTO Ahmed Bashir 的评价（如称 GPT‑6.1 Sol 在其评测中表现良好），未提供具体评测数据；成效描述属企业自报，不构成对产品效果的独立验证。
 
 [原文](https://openai.com/index/devrev-enterprise-self-service)

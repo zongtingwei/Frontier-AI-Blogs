@@ -18,9 +18,13 @@ Including your content can make AI models more helpful to you by increasing thei
 
 Data Partnerships are intended to enable more organizations to help steer the future of AI and benefit from models that are more useful to them, by including content they care about.
 
+## The kinds of data we’re seeking
+
 We’re interested in large-scale datasets that reflect human society and that are not already easily accessible online to the public today. We can work with any modality, including text, images, audio, or video. We’re particularly looking for data that expresses human intention (e.g., long-form writing or conversations rather than disconnected snippets), across any language, topic, and format.
 
 We can work with data in almost any form and can use our next-generation in-house AI technology to help you digitize and structure your data. For example, we have [world-class optical character recognition(opens in a new window)](https://platform.openai.com/docs/guides/vision) (OCR) technology to digitize files like PDFs, and [automatic speech recognition(opens in a new window)](https://platform.openai.com/docs/guides/speech-to-text) (ASR) to transcribe spoken words. If the data needs cleaning (e.g. has lots of auto-generated artifacts or transcription errors), we can work with your team to process it into the most useful form. We are not seeking datasets with sensitive or personal information, or information that belongs to a third party; we can work with you to remove this information if you need help.
+
+## Ways to partner with us
 
 We currently have two ways to partner, and may expand in the future:
 

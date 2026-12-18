@@ -12,6 +12,8 @@ With over 40 million users, [Healthify(opens in a new window)](https://www.healt
 
 ![healthify](https://images.ctfassets.net/kftzwdyauwt9/7gX8fQdBTmA069j7RscPxn/cfcea8152fea607d09f03ef81430a567/healthify.png?w=3840&q=90&fm=webp)
 
+## Healthify’s AI journey
+
 Healthify has been pioneering using AI for driving behavior change in health & fitness for over a decade. By 2018, Healthify already had more than 5 million users and hundreds of nutritionists and trainers exchanging millions of messages with their clients each month, along with tens of thousands of hours of calls and meal & fitness plans each month. Healthify’s data pipeline inherently also came with feedback loops—with knowledge of which messages and plans created higher engagement and impact.
 
 Using this wealth of real-world, contextual information, Healthify made significant strides in AI, notably with the launch of Ria, the world's first AI-powered virtual nutritionist, and Coach Co-pilot—its coach-facing assistant.
@@ -29,6 +31,8 @@ The collaboration with OpenAI emerged as a pivotal solution to overcome these li
 
 “We integrated with everybody who’s out there. OpenAI was the best.”
 
+## Using GPT‑Vision and embeddings to instantly track food and scale coaching
+
 The Healthify team believed that AI could increase their products’ accuracy, usefulness, and scalability overnight. With OpenAI’s first-to-market and simple API, the team quickly built prototypes to test model performance. Before they officially chose a provider, the team evaluated numerous model options, including open-source models.
 
 After thorough evaluation, Healthify partnered with OpenAI for multiple reasons:
@@ -39,6 +43,8 @@ After thorough evaluation, Healthify partnered with OpenAI for multiple reasons:
 - **Embeddings.** Healthify used the Embeddings model to solve one of its key problems: how do you match two foods beyond just text matching? They needed to match food names returned by GPT‑4 with food names already in their own system. “GPT is a model of its own. It has its own dictionary of food names. Healthify has its own food names and how to do that matching is something we were trying to figure out,” commented [Abhijit Khasnis(opens in a new window)](https://www.linkedin.com/in/khasnis/overlay/about-this-profile/), VP of Technology. “And when we tested the OpenAI Embeddings model, we realized that cosine similarity matching between the GPT identified food name and our food embeddings gives us high accuracy!”
 
 ![Slide 16 9 40](https://images.ctfassets.net/kftzwdyauwt9/3463456c-7ea9-4cad-bb26812274a7/644660e9e5566d416472e1334f182f70/Slide16_9-40.png?w=3840&q=90&fm=webp)
+
+## Millions of lives improved with increased engagement
 
 Snap now employs an ensemble of proprietary models along with GPT‑4 Vision to understand user-specific contexts while ensuring data privacy. Post-image analysis, custom heuristic models are applied to deliver precise food recommendations. This upgrade has elevated Snap’s accuracy to match human recognition, streamlining the process of dietary tracking.
 
@@ -51,6 +57,8 @@ Across the board, the Healthify team has seen engagement and retention shoot up,
 - **Coaches respond to clients in half the time**. Clients engage with AI-supported coaches 18% more as well. Stanford [Research(opens in a new window)](https://www.gsb.stanford.edu/insights/ai-can-coach-you-lose-weight-human-touch-still-helps) based on Healthify’s data shows that AI-enabled human coaching helps clients lose 70% more weight than just AI coaching alone. Because of AI, Healthify’s coaches can now help more clients lose that extra 70%.
 
 ![Slide3](https://images.ctfassets.net/kftzwdyauwt9/64f3d69f-c415-4f49-a432791bf196/8bbe4f314e93a886a9ec55aef6ea04cf/Slide3.png?w=3840&q=90&fm=webp)
+
+## Saving a million lives
 
 Over the next twelve months, the Healthify team is looking towards even more ambitious goals. They aim to develop autonomous health agents capable of proactively helping users make healthy choices. Instead of waiting to be triggered by a query, these agents will automatically analyze a user’s health data and make food, sleep, and exercise recommendations. With user permission, the agents will even be able to order food or book gym classes.
 

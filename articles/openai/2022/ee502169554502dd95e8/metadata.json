@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-10T17:29:42.337Z",
+  "sitemap_lastmod": "2026-12-18T01:43:46.593Z",
   "title": "Introducing text and code embeddings",
   "published_at": "2022-01-25",
-  "last_attempt_at": "2026-12-11T02:59:41+00:00",
+  "last_attempt_at": "2026-12-18T01:51:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-text-and-code-embeddings",
@@ -29,27 +29,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4419fe9f858d7b8f68e766f8267837860dad0bb70b4c333fecdcecf892548ed7",
-  "word_count": 1261,
+  "content_hash": "d6b8526a8cb7c6d95ca29e290947fc1414fba34e6d3060590076ba89eaf07373",
+  "word_count": 1099,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "The new endpoint uses neural network models, which are descendants of GPT‑3, to map text and code to a vector representation",
-    "productivity": "they’re now able to find 2x more examples in general, and 6x–10x more examples for features with abstract use cases"
+    "llm": "The new endpoint uses neural network models, which are descendants of GPT‑3, to map text and code to a vector representation—“embedding” them in a high-dimensional space.",
+    "productivity": "OpenAI’s embeddings significantly improved the task of finding textbook content based on learning objectives."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-text-and-code-embeddings",
-  "last_checked_at": "2026-12-11T02:59:45+00:00",
+  "last_checked_at": "2026-12-18T01:51:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:18+00:00",
-  "content_updated_at": "2026-11-13T05:13:18+00:00",
+  "content_updated_at": "2026-12-18T01:51:44+00:00",
   "path": "articles/openai/2022/ee502169554502dd95e8",
   "feed_published_at": "2022-01-25",
-  "classification_input_hash": "02387902d1f4e260bc46bb50ece428ddc9345df37a930b22bab21c7d1ca70498",
   "aliases": [],
   "resource_links": [
     {
@@ -87,5 +86,6 @@
   ],
   "page_published_at": "2022-01-25",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6d443a01d0f5442e9bbd7dd19d88715b07cec8b04a58f404338f23c33cb825e9"
 }

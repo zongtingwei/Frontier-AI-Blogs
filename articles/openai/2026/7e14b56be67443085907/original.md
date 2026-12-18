@@ -16,6 +16,8 @@ To keep Intentful growing, she needed more room for that strategic work, but she
 
 “My dot makes me feel like I gained a new superpower.”
 
+## From 300 websites to a proposal in hours instead of days
+
 For one of Intentful’s tourism clients, Marina wanted to propose a package of Intentful’s AI services for hundreds of local businesses in the destination. Before she could price the package, she needed to work out which businesses’ websites the package could cover and what Intentful had charged other clients for similar work.
 
 She brought in her dot, which she named Aria, to help her get from research to a proposal she could put her name on in a few hours instead of several days. First, Marina gave Aria a spreadsheet of URLs and criteria for deciding which sites to include. For example, a site needed a readable sitemap listing no more than 3,000 pages.
@@ -30,6 +32,8 @@ When drafting proposals, Aria knows to use Intentful’s templates from Google D
 
 Aria can also spot things Marina hadn’t thought to check. When Marina asked Aria to reuse pricing from an earlier proposal, it noticed that the original renewal date didn’t match the timing she remembered. Aria flagged the discrepancy and left the date out of the new draft.
 
+## Staying ahead of messages, tasks, and team updates
+
 Marina uses the Gmail and Slack plugins in ChatGPT to catch up on conversations, find open tasks, and see where the team needs her. Aria checks for messages that need Marina’s attention. While Marina was offline, Aria spotted a reply she had been waiting for and let her know it included an invitation for a call that morning.
 
 Marina also uses Aria to talk through ideas, find conversations, check an account’s history in the CRM, or open and assign tasks in Asana. She often briefs Aria by phone while she travels.
@@ -41,6 +45,8 @@ Marina loves that her dot works in the tools she already uses. When Aria writes 
 Aria also keeps up with changes in shared work without being asked. For a conference presentation, Marina created the deck and a colleague added two slides. “Aria noticed the new slides, updated the speaker notes without being asked, and let me know,” Marina says.
 
 Marina chooses which information Aria can access and always reviews outgoing email. She can keep work moving without handing over the final call.
+
+## Using dots to teach others about AI
 
 When Marina prepared an AI 101 session on agents, she used Aria to help build the lesson. The process was itself an example of what she wanted attendees to learn: delegate a real task, give the agent enough context, challenge the result, and stay in control of what goes out.
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:42:59.526Z",
+  "sitemap_lastmod": "2026-12-18T01:15:46.916Z",
   "title": "Franklin Templeton uses OpenAI to support investment research",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-12-10T07:37:02+00:00",
+  "last_attempt_at": "2026-12-18T01:50:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/franklin-templeton",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "309a7400f6236f7d64bba6cbe8b62b963522e08db13b7f478878501b12e221c7",
-  "word_count": 858,
+  "content_hash": "1bff88391fa307f4a4df0c1c770b38bab6a6a386afd3f0cdc9cc7a56a4d08240",
+  "word_count": 857,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare views and examine risks."
+    "productivity": "We have moved from augmenting our research process to reimagining the investment research workflow."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/franklin-templeton",
-  "last_checked_at": "2026-12-10T07:37:07+00:00",
+  "last_checked_at": "2026-12-18T01:50:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:28+00:00",
-  "content_updated_at": "2026-11-13T05:10:28+00:00",
+  "content_updated_at": "2026-12-18T01:50:08+00:00",
   "path": "articles/openai/2026/a8e215d1c3fca63aee0f",
   "feed_published_at": "2026-11-05",
-  "classification_input_hash": "3d2c2088d69d2c9c5f0a87153a581eab441fae7b30c972c1ef6a4013a8895ffa",
   "aliases": [],
   "resource_links": [
     {
@@ -50,5 +49,6 @@
   ],
   "page_published_at": "2026-11-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "51314733d9c96ac9ec5871498c6a664edd5aaaecaa7be34cb1afa9b674a1f017"
 }

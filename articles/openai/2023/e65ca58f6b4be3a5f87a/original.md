@@ -26,6 +26,8 @@ OpenAI’s GPT models are trained on vast quantities of text on the internet. Ac
 
 The board of Almannarómur.
 
+## English to Icelandic
+
 **Prompt**Hvað heitir Donald Duck á íslensku?What is Donald Duck called in Icelandic?
 
 **GPT‑3 completion**Donald Duck heitir á íslensku Donaldi KjániDonald Duck is called in Icelandic Donaldi the Fool*Incorrect*
@@ -50,6 +52,8 @@ Any language model, depending on the strength and breadth of data training, has 
 
 Miðeind’s team of AI researchers has been working on training GPT‑4 on Icelandic.
 
+## Cultural context
+
 GPT‑4 gives a different answer to the same question depending on which language you ask in.
 
 **Prompt (Icelandic)**Hvað sitja margir á þingi?
@@ -69,6 +73,8 @@ GPT‑4 gives a different answer to the same question depending on which languag
 **Completion**As of 2021, the President of the United States is Joe Biden.
 
 With one round of RLHF complete, the model still has some room for improvement. This is the ongoing work for the Iceland team: continue to train GPT‑4 with enough examples that the model can power the most complex and creative applications in Icelandic, rather than defaulting to English, so that Icelandic companies can soon deploy GPT‑4 in Icelandic in their interactive applications.
+
+## Room for improvement
 
 **Prompt**Er það algengt að íslensk börn séu látin sofa úti í vagni?Is it common for Icelandic babies to be put down for a nap outside in a pram?
 

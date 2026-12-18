@@ -1,30 +1,30 @@
 ---
 article_id: 55cf833bc7db90864269
-source_content_hash: c928f54f9e09f6ffe6992b99fd7ad74376cfd3a4455a0ed8fb5d8b4161a0c767
-source_summary_hash: 2c2f3b2e77d5b9d739fbe5f290b6520e3ba0325078bb220beed49134002e9050
-generated_at: '2026-11-13T10:50:48+00:00'
+source_content_hash: 885c6ed28449ced53bc5fea12f7459ae27857761303ab62be1146573fe94f0bd
+source_summary_hash: 62658bbb6afc7ed5be77402c4ffa2f6ce5a8e929182e2826c204d095324a845d
+generated_at: '2026-12-18T01:59:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: There is a “bend” in the curve in the middle, and the gradient noise
-  scale predicts
+source_anchor: predicts the parallelizability of neural network training on a wide
+  range of tasks
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: 4e3797ede62fcfd156061ca49a16beec4eb6d553cd1bf709754c59ca5d6f9f07
+  checked_at: '2026-12-18T02:00:32+00:00'
+  input_hash: 9bedf1f8f137fafc2e75cecabdd4f414ddb6b47fb55969d1303b3791e63e9245
 ---
 
 # How AI training scales
 
-The article reports that the gradient noise scale approximately predicts the largest useful batch size in neural network training, validated with experiments varying batch sizes on image recognition, language modeling, Atari, and Dota tasks. The metric helps locate the turning point where gains trade off between training time and total compute; experiments also observed that the noise scale generally increases as training progresses and harder tasks can accommodate larger batches, from which the authors infer that future training may be further parallelized.
+OpenAI's gradient noise scale is a statistical metric that predicts the maximum useful batch size in neural network training. Experiments on image recognition, language modeling, Atari games, and Dota validated the prediction, showing the noise scale typically grows by an order of magnitude during training, and harder tasks and stronger models tolerate larger batch sizes.
 
 ## Practical use
 
-Provides guidance for choosing batch sizes, planning data-parallel compute, and reducing costly hyperparameter tuning, helping judge whether adding parallel resources will still meaningfully shorten training time.
+Helps practitioners estimate the effective batch size ceiling for data parallelism before training begins, avoiding wasted compute from excessive parallelism and informing trade-offs between training time and total compute cost; it can also inform speculation about the parallelizability of future larger models.
 
 ## Evidence and limitations
 
-The prediction is an approximate relationship, and experiments tuned learning rates separately for different batch sizes. Evidence that stronger models parallelize more easily is still preliminary, and future growth in compute and capability is an inference, not a guarantee.
+Conclusions rest on the tasks tested at the time of writing, with some evidence (e.g., stronger models showing higher noise scale on the same datasets) marked as preliminary. Predictions are approximations, not exact, and extrapolations to the future are the authors' speculation, not guarantees about specific systems.
 
 [Source](https://openai.com/index/how-ai-training-scales)

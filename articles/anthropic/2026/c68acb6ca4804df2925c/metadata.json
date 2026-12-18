@@ -1,0 +1,43 @@
+{
+  "id": "c68acb6ca4804df2925c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "title": "Connect multiple Google accounts",
+  "published_at": "2026-12-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/connect-multiple-google-accounts",
+  "description": "You can now connect more than one Gmail, Google Calendar, or Google Drive account, so you can search all your inboxes or find a time that works across your calendars in a single chat.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5b8daa9390eea87cdec8d770bb4e07e7e079640cb9c4f114f7bf445db320a9d7",
+  "word_count": 42,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/connect-multiple-google-accounts",
+  "last_checked_at": "2026-12-18T01:49:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To start, open Gmail, Google Calendar, or Google Drive in [**Customize**](https://claude.ai/customize/connectors) and choose **Add another account**."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:34+00:00",
+  "content_updated_at": "2026-12-18T01:49:34+00:00",
+  "path": "articles/anthropic/2026/c68acb6ca4804df2925c",
+  "classification_input_hash": "0055494b779ac96cf589667751c5ffbcaae1c675eeb8c18568306c16cf6b7d58"
+}

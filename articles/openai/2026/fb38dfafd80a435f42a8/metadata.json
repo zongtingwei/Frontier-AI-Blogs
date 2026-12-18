@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:30.119Z",
+  "sitemap_lastmod": "2026-12-17T21:39:01.606Z",
   "title": "Introducing the OpenAI Safety Bug Bounty program",
   "published_at": "2026-03-25",
-  "last_attempt_at": "2026-12-17T03:24:17+00:00",
+  "last_attempt_at": "2026-12-18T01:50:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-bug-bounty",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "860f96daaa4ebe86942901d8fa100f3843eb54fc41de1ce162e051c7b539e5a7",
-  "word_count": 592,
+  "word_count": 546,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/safety-bug-bounty",
-  "last_checked_at": "2026-12-17T03:24:17+00:00",
+  "last_checked_at": "2026-12-18T01:50:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

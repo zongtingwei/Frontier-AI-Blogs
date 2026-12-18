@@ -38,6 +38,8 @@ But the problems are often wide open, there may be no established ground truth, 
 
 Finding talented FDEs while raising the baseline for “good enough” has meant constant experimentation and application.
 
+## Start with the outcome
+
 At the start of every FDE team session, I put up a slide with one core value: “Start with the outcome, do what it takes to succeed, then follow with scale”.
 
 ![Start with the outcome. Do what it takes to succeed. Follow with scale. Harrison H1 (1735): make it exist first; Harrison H4 (1759): make it good later.](https://images.ctfassets.net/kftzwdyauwt9/7njphD8l73ALH14fSedHFu/372f0ef41969a93a5dbc73f20260f182/forward-deployed-engineering-outcome-clocks.png?w=3840&q=90&fm=webp)
@@ -71,6 +73,8 @@ As coding assistants make software faster to build, understanding the customer�
 You need enough knowledge to make sound judgments, and **enough curiosity to question assumptions about the status quo.**
 
 In life sciences, for example, our FDEs’ scientific backgrounds help them earn trust with researchers working on pre-clinical drug discovery tasks such as target validation and prioritization, gene-expression analysis, and chemical synthesis-route reconstruction. That expertise lets them contribute informed judgment about how those workflows could improve.
+
+## Make success repeatable
 
 We had shown that these workflows could deliver value, but each still required too much custom integration to extend to another team. The next challenge was to preserve those results while making the software easier to deploy and maintain.
 
@@ -106,6 +110,8 @@ The teams are now applying the same approach to bookkeeping, audit, and IT suppo
 
 ![Tax AI pilot throughput increases from a baseline index of 100 to approximately 150, about 50% higher with the same capacity.](https://images.ctfassets.net/kftzwdyauwt9/1cE5rcRC1Jawy4R1LBhOUE/7e6928b47fc27a7127c38d491f8dcf3e/forward-deployed-engineering-tax-throughput-light-blue.jpg?w=3840&q=90&fm=webp)
 
+## Close the intelligence gaps as they appear
+
 Sometimes a better product lets us simplify what we built but sometimes the model itself cannot yet do the job.
 
 If we only build what today’s models already make possible, we will not uncover the intelligence gaps Research needs to close next. Therefore a lot of our important engagements start at those limits with the customer, FDE and Research committed to working through them together.
@@ -127,6 +133,8 @@ The resulting voice model now supports that customer’s deployment, other custo
 Each part mattered. The customer committed to working on a problem the model could not yet solve. FDE stayed close enough to frame that problem, build the platform and drive the engagement from start to finish. Research improved the underlying model capabilities.
 
 This is the other version of making ourselves obsolete: helping turn a problem today’s models cannot solve into a capability future models can deliver. The return on our work extends beyond the hours we spend with any one customer.
+
+## Go find the harder problem
 
 I joined OpenAI to help make AI useful in people’s everyday work. That still guides the team. I often say to the team that in most cases in LLM development, Occam’s Razor applies—the simplest solution is the best. In a company that is defined by its cutting edge research and in an industry that is tainted by hyperbole, we want to build stuff that works reliably which people in the field can depend on.
 

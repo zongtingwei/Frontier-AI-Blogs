@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:05:26.293Z",
+  "sitemap_lastmod": "2026-12-17T22:52:17.779Z",
   "title": "Blue J’s approach for scaling fast in complex, regulated domains",
   "published_at": "2025-08-21",
   "feed_published_at": "2025-08-21",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:42:05+00:00",
+  "last_attempt_at": "2026-12-18T01:50:52+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/blue-j",
   "description": "Blue J scaled to three countries and more than 3,000 firms thanks to focus, domain depth, and the right OpenAI model.",
@@ -24,8 +24,8 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-08-21",
-  "content_hash": "d3ad24c5d9ee58187bcca4c14e9d3dd3df727edc5ed6509b2dff61eb5d2aebab",
-  "word_count": 1021,
+  "content_hash": "9d72e7c32684de53bcf913a74a8ed9ca3615a4c150d1a29bef30b478c5ba95b3",
+  "word_count": 1036,
   "tags": [
     "llm",
     "productivity"
@@ -33,24 +33,24 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": "Blue J’s tax research solution is built using a Retrieval-Augmented Generation (RAG) system, combining GPT‑4.1 with a proprietary library of millions of curated documents",
+    "llm": "Blue J evaluates every new model release using a benchmark suite of over 350 prompts across U.S., Canadian, and U.K. tax law",
     "productivity": "saving 2.7 hours per user per week on research and client communication"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/blue-j",
-  "last_checked_at": "2026-12-16T03:42:11+00:00",
+  "last_checked_at": "2026-12-18T01:50:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:18+00:00",
-  "content_updated_at": "2026-11-13T05:15:18+00:00",
+  "content_updated_at": "2026-12-18T01:50:58+00:00",
   "path": "articles/openai/2025/3202e55a3db84158e3fa",
-  "classification_input_hash": "20ca954ca539313df01fb76b8c55090c25f7c0ad2adbde5a7dc6e92ffcb29483",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "cbfd49c74a7b82f72768c543319ad77bdbdd1ed2292c74a60a6eb59a9f286a9b"
 }

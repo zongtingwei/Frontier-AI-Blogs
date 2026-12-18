@@ -1,30 +1,30 @@
 ---
 article_id: e348e92308b875980759
-source_content_hash: 3a9ce5e00bb44f763ef7e72fa384c7b508e977bab215451bc3d6880e015a3f5c
-source_summary_hash: 7dc814ff8b0b54b2b6e0d6006e1b7d3bb09c3b95270fb777fce651202d3d5998
-generated_at: '2026-11-13T10:56:11+00:00'
+source_content_hash: 6fbdefce97ec371400d5e31bf45e81381f6a7f2dbf54fe108047b5de71738c6c
+source_summary_hash: 20ff5bbca0ff3f0077cf24aa9bb6729ec9e975fcfdae6b7370c0fc761a05bfb6
+generated_at: '2026-12-18T01:58:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Today all existing API developers with a history of successful payments
-  can access
+source_anchor: all existing API developers with a history of successful payments can
+  access the GPT‑4 API with 8K context
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: 8709a70b6625c21716d0842cff6a100106453e0377a2d76b293d5d4488939feb
+  checked_at: '2026-12-18T02:00:36+00:00'
+  input_hash: 1dbfc1ad75eb0761e24fd5334829d1533fd0f78fb9a6638ef7c088b6f78b0b97
 ---
 
-# GPT-4 API General Availability and Deprecation of Older Models in the Completions API
+# GPT-4 API general availability and deprecation of older models in the Completions API
 
-OpenAI announced that 8K-context GPT-4 was being opened to existing API developers with a history of successful payments, and that the GPT-3.5 Turbo, DALL·E, and Whisper APIs moved to general availability. The company recommended migrating to the Chat Completions interface, which supports system messages, function calling, and multi-turn interactions. The announcement also listed replacement arrangements for older completion models, embedding models, and the Edits API on January 4, 2024, distinguishing between automatic upgrades, manual migration, and re-fine-tuning.
+OpenAI announced GPT-4 API access for all existing API developers with a history of successful payments, offering 8K context, with plans to open it to new developers by the end of the month. It also laid out a deprecation plan for older Completions API models: starting January 4, 2024, base models such as ada, babbage, curie, and davinci will automatically upgrade to babbage-002 or davinci-002; models like text-davinci-003 must be manually switched to gpt-3.5-turbo-instruct; old embeddings models must migrate to text-embedding-ada-002, and Edits API users must migrate to GPT-3.5 Turbo. The post notes the Chat Completions API already accounts for 97% of API GPT usage, and future product improvements will focus on that interface.
 
 ## Practical use
 
-Provides a clear index for mapping historical API dependencies and migration responsibilities, particularly useful for identifying data pipelines that require re-fine-tuning or embedding regeneration.
+Helps API developers understand the GPT-4 access requirements at the time, the 8K context limit, and the mapping from old models to replacements with migration deadlines, useful for planning upgrades or model substitutions.
 
 ## Evidence and limitations
 
-This is a historical availability and deprecation announcement; the page's update date should not be treated as the date all events occurred. The claim that structured input reduces prompt injection risk is not a security guarantee.
+Content reflects the product status and plans at publication time; the official note that the ChatGPT API name was retired on April 24, 2024, and now refers to the GPT-3.5 Turbo API applies. Deprecation dates and replacement models are per the original announcement and do not represent current availability.
 
 [Source](https://openai.com/index/gpt-4-api-general-availability)

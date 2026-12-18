@@ -1,22 +1,28 @@
 ---
 article_id: b6a5fdb87e9fa85c46b6
-source_content_hash: d380e049adcc17e6d29e03b142a90fc3cc9f2e2f8567bc1eb2e7282f4f98550c
-generated_at: '2026-11-13T07:43:33+00:00'
+source_content_hash: ddca29e5e9d40524d8c8dddc18cbc603a634e85ea4f074ecb886c9e4d2b05b0c
+generated_at: '2026-12-18T01:56:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 602f2f90591708
-source_anchor: We generate many solutions for each problem and then pick the solution
-  ranked the highest
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ddca29e5e9d40524d8c8
+source_anchor: process supervision leads to significantly better performance, even
+  when judged by outcomes
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:41+00:00'
+  source_content_hash: ddca29e5e9d40524d8c8dddc18cbc603a634e85ea4f074ecb886c9e4d2b05b0c
+  reading_scope: full_text
 ---
 
-# 通过过程监督改善数学推理
+# 用过程监督提升数学推理能力
 
-研究比较逐步评价推理的过程监督与只评价最终结果的结果监督，并以 MATH 数据集测试奖励模型。评估时为每道题生成多个候选解，再由奖励模型选出排名最高的答案；官方报告过程监督的最终答对率更高，且候选解越多，优势越明显。文章还发布过程监督数据，并认为逐步反馈有助于鼓励人类认可、较易检查的推理过程。
+OpenAI 介绍其训练的奖励模型在 MATH 数据集上取得当时最优的数学解题表现，方法是对推理链中每一步正确步骤给予奖励（过程监督），而非只奖励最终正确答案（结果监督）。对比实验显示过程监督的奖励模型表现更好，且随着每题候选解数量增加，两者差距扩大。博客认为过程监督在数学领域带来负的对齐税，即更安全的同时性能也更高。
 
-**阅读价值：**为数学解答筛选和奖励模型训练提供参考，尤其适合比较逐步标注与最终答案标注的收益。
+**阅读价值：**了解过程监督与结果监督的实验对比设计、评估方式（按奖励模型排序候选解并统计最终答案正确率），以及可公开获取的过程监督数据集，可用于奖励模型和对齐方向的研究参考。
 
-**证据与限制：**实验结论来自数学任务和多候选答案筛选，不能直接推断单次生成效果或跨领域收益；人类认可的推理也不等于完整证明模型已对齐。
+**证据与限制：**结果仅在 MATH 数学题域内测得，博客明确说明结果能否推广到数学以外领域尚不清楚；对齐优势属于作者观点，且模型评测基于奖励模型排序的候选解正确率，不代表通用能力。
 
 [原文](https://openai.com/index/improving-mathematical-reasoning-with-process-supervision)

@@ -1,17 +1,17 @@
-# Grab Builds Smarter Maps for Southeast Asia with Vision Fine-Tuning
+# Grab builds smarter maps for Southeast Asia with vision fine-tuning
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-11-20
 
-Grab combined driver-captured street imagery with map tiles and used GPT-4o vision fine-tuning to improve traffic sign localization and lane recognition for Southeast Asia's complex road conditions. In the company's case study, experiments on speed-limit sign and road matching used 100 examples, and accuracy rose from 67% to 80% after two fine-tuning rounds, a 13-percentage-point gain. Grab also reported reduced manual intervention and operational costs, and described in-development voice assistants and customer service bots.
+Grab used GPT-4o vision fine-tuning on street-level imagery from 360-degree cameras to automatically locate map features such as speed limit signs, turn restrictions, and lane counts. With only 100 fine-tuning samples, speed limit sign matching accuracy rose from a 67% baseline to 80%, lane count accuracy improved by 20%, and manual intervention was reduced in complex scenes like elevated roads and occlusion. GrabMaps supported Grab's operations across eight Southeast Asian countries and offered location intelligence to enterprise customers.
 
 ## Practical use
 
-Offers application ideas for street-view understanding projects: few-shot vision fine-tuning, combining map context, and evaluating under occlusion and elevated-road conditions.
+Provides concrete few-shot (100 samples) gains for vision fine-tuning, useful as a cost and method reference for map feature extraction and automated street-view image labeling.
 
 ## Evidence and limitations
 
-Results are a company case study without disclosed test set size, splits, or independent verification; the claimed 20% lane-count accuracy improvement is unclear in scope, cost savings are not quantified, and effectiveness in all regions cannot be inferred.
+Results are Grab's self-reported experiments limited to specific tasks like speed limit matching and lane counting, with no third-party validation or coverage of the full map production pipeline; the voice assistant and customer service chatbot mentioned are still in development.
 
 [Source](https://openai.com/index/grab)

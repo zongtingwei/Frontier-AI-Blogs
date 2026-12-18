@@ -1,22 +1,27 @@
 ---
 article_id: b3951aad48c9c2d6f497
-source_content_hash: bd0ebbc831da1e034d7f3e4b493b0c7e7faf7dc222f2e0d9d568a5dafd07cf81
-generated_at: '2026-11-13T06:25:52+00:00'
+source_content_hash: 5e0d3001286dd6d05746ac6d0524d0d6d56dba2e6ea0e3458974a763928e90e0
+generated_at: '2026-12-18T01:56:03+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9cd1bad55764ce
-source_anchor: It brings drafting, revision, collaboration, and preparation for publication
-  into a single, cloud-based, LaTeX-native workspace.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5e0d3001286dd6d05746
+source_anchor: Prism will shut down on January 1, 2027
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:03+00:00'
+  source_content_hash: 5e0d3001286dd6d05746ac6d0524d0d6d56dba2e6ea0e3458974a763928e90e0
+  reading_scope: full_text
 ---
 
-# 介绍 Prism：AI 科研写作与协作工作区
+# Introducing Prism：基于 GPT-5.2 的科学写作与协作 AI 工作区介绍
 
-文章介绍基于 Crixet 演进的 Prism：将 GPT‑5.2 集成到云端 LaTeX 工作区，支持利用全文上下文起草和修改论文、查找文献、处理公式与引用，以及实时协作。当时产品面向 ChatGPT 个人账户免费提供不限数量的项目和协作者，并介绍白板内容转 LaTeX 与可选语音编辑等功能。页面另附更新，注明 Prism 将于2027年1月1日关闭，并提示用户在此之前导出项目。
+博客介绍 Prism，一个免费的云端 LaTeX 原生科学写作工作区，由 GPT-5.2 驱动，基于 OpenAI 收购的 Crixet 平台演化而来。其功能包括在全文上下文中起草和修改论文、检索 arXiv 等文献并据此修改文本、处理公式引用图表、将白板公式图示转为 LaTeX、实时协作以及可选的语音编辑。Prism 支持无限协作者，持有 ChatGPT 个人账户即可使用，Business、Enterprise、Education 计划将稍后开放。
 
-**阅读价值：**展示将模型嵌入论文项目上下文、减少编辑器与聊天工具切换的产品思路；停服信息也为现有项目的导出和迁移安排提供依据。
+**阅读价值：**了解 Prism 当时提供的具体功能清单、适用对象（ChatGPT 个人账户用户）和免费使用范围，可用于评估科研写作工具的集成方式与协作功能设计。
 
-**证据与限制：**文章是产品功能介绍，没有提供写作准确率、科研产出或节省时间的对照评测；提及其他科学研究不构成 Prism 本身的效果验证，历史免费及开放范围也不应视为持续服务承诺。
+**证据与限制：**博客为官方产品介绍，功能描述以发布时为准；官方明确宣布 Prism 将于 2027 年 1 月 1 日关闭，用户需在该日期前导出项目。更强 AI 功能需付费 ChatGPT 计划；效果描述来自官方自述，无独立评测。
 
 [原文](https://openai.com/index/introducing-prism)

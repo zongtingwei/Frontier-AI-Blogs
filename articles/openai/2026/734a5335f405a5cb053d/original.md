@@ -12,9 +12,13 @@ ChatGPT can help with the time-consuming, repetitive parts such as organizing no
 
 It doesn’t replace your judgment or responsibility to follow HR or legal policy, but it helps you get past the blank page and move faster.
 
+## Why managers use ChatGPT
+
 - **Prepare for conversations without overthinking them.** You know what needs to be addressed, but planning how to approach the conversation takes time—how to be direct, which examples to use, and what success looks like. ChatGPT can turn your notes into a simple plan with talking points, questions to ask, and a clear next step so you can walk in prepared instead of improvising.
 - **Make your writing clearer, more consistent, and easier to act on.** A lot of manager writing is repetitive and sensitive such as feedback, expectations, role clarity, performance notes, hiring feedback, and team updates. ChatGPT can draft a first version in a neutral tone with specifics and structure, so you spend your time reviewing for accuracy and fairness.
 - **Keep “manager basics” repeatable across the year.** Manager tasks repeat throughout the year, including 1:1s, goal setting, onboarding, and performance cycles. ChatGPT helps standardize templates and checklists so nothing falls through the cracks and your team has a consistent experience.
+
+## Use cases for managers
 
 | **Area** | **Common manager scenarios** | **What ChatGPT produces** | 
 |---|---|---|
@@ -29,9 +33,13 @@ It doesn’t replace your judgment or responsibility to follow HR or legal polic
 | Culture and engagement | Build team culture, improve engagement, and address issues. | Engagement surveys, culture initiatives, recognition programs, and manager playbooks. | 
 | Risk and escalation management | Handle crises, escalations, and sensitive situations. | Escalation briefs, incident summaries, response plans, and executive communication drafts. | 
 
+## How managers get the most value
+
 ChatGPT is most effective when you bring in real context such as notes from 1:1s, project updates, survey themes, or role expectations.
 
 With concrete input, it can help structure thinking, clarify decisions, and produce stronger outputs. Over time, it reduces the overhead of managerial work so you can focus more on coaching, judgment, and decision-making.
+
+## Key features for managers
 
 | **Feature** | **How managers use it** | 
 |---|---|
@@ -39,6 +47,8 @@ With concrete input, it can help structure thinking, clarify decisions, and prod
 | [**Skills**](https://openai.com/academy/skills/): Standardize work you do repeatedly. | Draft consistent 1:1 agendas. Turn raw notes into performance feedback summaries. Create a repeatable coaching-plan generator. | 
 | [**Data analysis**](https://openai.com/academy/data-analysis/): Spot patterns, surface risks early, and turn spreadsheets or raw data into decisions. | Analyze engagement survey results. Review hiring funnel or attrition trends. Summarize team capacity or workload data. | 
 | [**Image generation**](https://openai.com/academy/image-generation/): Create and refine visual content to make materials more engaging. | Create a visual for a team offsite or kickoff. Make simple diagrams for team norms or workflows. Generate internal comms graphics for hiring, onboarding, or recognition. | 
+
+## Measuring impact
 
 To evaluate the impact of ChatGPT in management workflows, look at both efficiency and effectiveness.
 

@@ -4,14 +4,14 @@
 
 Published: 2026-10-21
 
-The article describes Cloudflare's early-access security service, which uses Daybreak models to investigate customer-authorized code and then ranks risk by combining live traffic, security signals, and validation results, proposing code patches or custom WAF rules. Proposals pass automated checks and team review before customers decide whether to implement them, linking source-code issues to actual exposure in production. A Codex engineering case is also cited for efficiency gains: Cloudflare says four developers rebuilt a product in three days for $1,100 in token costs, while further staffing needs are the owner's estimate.
+Cloudflare's early-access Vulnerability Discovery and Remediation service, delivered via Cloudflare Managed Defense, uses OpenAI models invoked through Daybreak to investigate customer-authorized code and identify potential vulnerabilities. Findings are prioritized using live traffic data and security signals, with suggested patches and custom WAF rules prepared for customer review, and customers retain final control over changes. The company also says all of its software developers use Codex to boost output, citing a four-person team that rebuilt a product and tested it to launch in three days at roughly $1,100 in token costs, officially estimated to have otherwise required about 10x the development resources.
 
 ## Practical use
 
-It shows how code-level vulnerability analysis, production reachability, interim protections, and human approval can be connected into one workflow, useful for designing security operations and AI-assisted development processes.
+Shows how an enterprise combines source-code vulnerability investigation with production evidence (whether affected routes are active, whether suspicious traffic was received, existing protections) to prioritize security work, plus a concrete case of using Codex to compress a product rebuild timeline and cost.
 
 ## Evidence and limitations
 
-The security service is in early access, with no independent detection rates or attack-reduction data provided. The engineering efficiency figure comes from a single customer case and counterfactual estimation; token costs do not represent total project cost, and network-wide blocked traffic cannot be attributed to Daybreak.
+The data is company-reported and the product is in early access; the 10x resource savings and token cost figures are Anderson's estimates and have not been independently verified.
 
 [Source](https://openai.com/index/cloudflare-cyber)

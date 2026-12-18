@@ -16,6 +16,8 @@ To date, Booking.com has launched multiple AI-powered solutions with OpenAI to m
 
 ![Photographs of Booking.com staff](https://images.ctfassets.net/kftzwdyauwt9/1fseNBJ0OOGP3kdmI2DlAd/f94910d4d6cf17c9fe2990a154baf2f7/Booking.com_layout_1.png?w=3840&q=90&fm=webp)
 
+## Scoping a solution for discovery and intent
+
 Booking.com had been using machine learning for over a decade, but traditional models and rule-based systems struggled to capture the nuances of user intent - especially in the early discovery phase.
 
 “You might want to go on a romantic getaway, but make it cheesy,” says Rob Francis, Booking.com’s CTO. “There’s no filter for heart-shaped beds or Elvis impersonators. Traditional search just wasn’t built to unlock that kind of intent.”
@@ -25,6 +27,8 @@ Although the platform offered hundreds of filters, they were only helpful if tra
 “We’ve always been really good at the last mile - getting people from search to booking,” says Enggist. “But discovery was different. We needed a way to meet customers earlier in the process, when they were still figuring out what they wanted.”
 
 ![Images of staff working at Booking.com](https://images.ctfassets.net/kftzwdyauwt9/5XGoYgv3SguDgudM4zqeXq/8d7db38244558456d5ce0810ca54c4eb/Booking.com_layout_2.png?w=3840&q=90&fm=webp)
+
+## Building the AI Trip Planner in weeks
 
 Booking.com quickly assembled a task force to bring the AI Trip Planner to life:
 
@@ -40,6 +44,8 @@ Another hallmark was the speed with which the Booking.com team was able to move.
 
 The AI Trip Planner has since expanded to handle more complex requests and deeper personalization. “When you look at Booking.com data about how people have booked travel over the last 20 years, the top 15 destinations in Europe are heavily over-touristed,” notes Enggist. “AI can also help surface the hundreds of other destinations which are not that far away and have equally fantastic experiences, are not over-touristed, and are full of even new opportunities to be discovered.”
 
+## Simplifying travel with Smart Filters and review summaries
+
 The success of the AI Trip Planner laid the foundation for more AI-driven products. Today, Booking.com has launched additional flagship capabilities with OpenAI’s models:
 
 | **Solution** | **Challenge it solves** | **How it works** | 
@@ -51,6 +57,8 @@ The success of the AI Trip Planner laid the foundation for more AI-driven produc
 
 Booking.com has also built a stronger foundation for future AI development. OpenAI’s models were integrated through Booking.com’s existing APIs and data infrastructure, allowing teams to rapidly test and iterate on new features.
 
+## Changing customer behavior with conversational travel tools
+
 While Booking.com is still collecting long-term performance data, they have already seen measurable lift in engagement and satisfaction:
 
 - **Increased engagement:** AI Trip Planner has kept users on the platform longer as they explore personalized itineraries.
@@ -61,6 +69,8 @@ While Booking.com is still collecting long-term performance data, they have alre
 “One of the biggest insights was how quickly customer behavior changed,” says Enggist. “At first, people were just typing ‘Myrtle Beach,’ basically using it like a search engine. But now we’re seeing more detailed, conversational queries: ‘I want to go to a quiet beach in September with my dog.’”
 
 “OpenAI’s models are the most capable at understanding intent and adapting to real-world complexities,” Francis says. “We’ve been working with machine learning for over a decade, but OpenAI helped us close the gap between understanding intent and fulfilling it.”
+
+## Collaborating to create more connected travel experiences
 
 What sets OpenAI apart, according to Booking.com’s leadership, isn’t just the technology - it’s the collaborative approach.
 

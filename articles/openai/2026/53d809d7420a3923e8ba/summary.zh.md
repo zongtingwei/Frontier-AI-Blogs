@@ -1,28 +1,27 @@
 ---
 article_id: 53d809d7420a3923e8ba
-source_content_hash: f3224e5c8e55f3f3670d75b15856a36d2141bc09c5e0240a69b068ee65135cea
-generated_at: '2026-11-19T03:45:03+00:00'
+source_content_hash: afcbcee784d5626c695305c05b0a51c540d85c7a22bb260c07405dc89bc1f956
+generated_at: '2026-12-18T01:55:11+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: f3224e5c8e55f3f3670d
-source_anchor: Estimated ROI averaged 524% for employees who used ChatGPT at least
-  101 times a month
+batch_id: afcbcee784d5626c6953
+source_anchor: Weekly usage rate for ChatGPT Enterprise
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:45:03+00:00'
-  source_content_hash: f3224e5c8e55f3f3670d75b15856a36d2141bc09c5e0240a69b068ee65135cea
+  checked_at: '2026-12-18T01:55:10+00:00'
+  source_content_hash: afcbcee784d5626c695305c05b0a51c540d85c7a22bb260c07405dc89bc1f956
   reading_scope: full_text
 ---
 
-# 住友生命管理层推动团队采用 ChatGPT Enterprise 的案例
+# 住友生命推动团队采用 ChatGPT Enterprise 的实践
 
-博客介绍日本寿险公司住友生命自2023年起试用生成式AI，2025年以约100至150人试点ChatGPT Business，2026年6月迁移至ChatGPT Enterprise。企划团队用它调研日本国内外保险业动态并整理提案材料，投资团队用它辅助起草风险分析的代码。官方报告周使用率超过80%，基于员工自报节省时间的估算ROI为：每月使用101次以上者为524%，整体平均203%。
+博客介绍日本寿险公司住友生命 2023 年开始在工作使用生成式 AI，2025 年约 100 至 150 人试点 ChatGPT Business，2026 年 6 月升级为 ChatGPT Enterprise，并计划 2026 财年下半年向更多员工推广。规划团队用它调研日本及海外保险公司、整理素材撰写高管提案；投资团队用它起草统计分析代码；管理层率先使用并由社长带头鼓励员工尝试。官方报告每周使用率超过 80%，基于员工自报节省时间的估算 ROI 在每月使用 101 次以上的员工中平均为 524%，整体平均为 203%。
 
-**阅读价值：**了解金融企业从试点到全员推广AI的实际路径，包括高管带头示范、安全合规评估、按使用频率量化ROI以及按岗位界定人机分工的方法，可为组织制定AI推广和流程改造计划提供参考。
+**阅读价值：**了解保险金融机构引入 ChatGPT Enterprise 的推广路径、安全评估方式（工作区权限管理与默认不将业务数据用于模型训练）、高管带头促进采纳的做法，以及按使用频率分档估算 ROI 的度量方法。
 
-**证据与限制：**ROI为基于员工自报时间节省的估算，524%仅适用于每月使用101次以上的员工，并非财务审计结果；数据来自OpenAI官方客户故事，属企业自报效果，无独立验证，不代表未来持续可用。
+**证据与限制：**ROI 完全基于员工自报的节省时间估算，524% 仅适用于每月使用 101 次以上的员工群体；为 OpenAI 发布的客户案例，属企业自报效果，未提供独立验证。
 
 [原文](https://openai.com/business/customer-stories/sumitomo-life)

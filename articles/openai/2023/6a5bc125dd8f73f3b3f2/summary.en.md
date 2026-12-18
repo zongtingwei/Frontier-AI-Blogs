@@ -1,30 +1,29 @@
 ---
 article_id: 6a5bc125dd8f73f3b3f2
-source_content_hash: bc1717ccb9a0872b79fb57eab5f255b072e9e6e821eeb220b74b66f1077d32de
-source_summary_hash: 7eb27c6b922bb7a9bc8084721520426ca88467a5f6e709f520b53d736532d015
-generated_at: '2026-11-13T10:47:36+00:00'
+source_content_hash: efbc4e8c106ba6a33a4b8be437fdaeffec32ccfa6c8d421c199b8ef8268f3907
+source_summary_hash: b435ca136fdcf97b04e4dec1234b44e6a47fd691471f3f0e23649c2bfd3d1536
+generated_at: '2026-12-18T01:59:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The primary focus of the Fund will be supporting the development of
-  new model evaluations
+source_anchor: Together this amounts to over $10 million in initial funding
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:54+00:00'
-  input_hash: ef955771854f350b6043a9826bf8a2bb559c5a390e185c9dc26ac193e74688fd
+  checked_at: '2026-12-18T02:00:30+00:00'
+  input_hash: 73720e60929b565248a183b18f5aa033f768b9924797150382ed65c1edc5c3db
 ---
 
-# Frontier Model Forum updates
+# Frontier Model Forum updates: first Executive Director named and $10M+ AI Safety Fund
 
-The article jointly announces Chris Meserole as the Frontier Model Forum's first executive director, and commitments exceeding $10 million from member companies and philanthropic partners for an AI Safety Fund supporting independent researchers. The fund's focus is frontier model evaluations and red-teaming methods, with the Meridian Institute planned as administrator. The forum also releases red-teaming terminology and case-study working group updates, and describes in-progress processes for responsible disclosure of vulnerabilities and dangerous capabilities.
+OpenAI, Anthropic, Google, and Microsoft jointly announced Chris Meserole, previously head of the AI and Emerging Technology Initiative at Brookings, as the Frontier Model Forum's first Executive Director. Forum members and philanthropic partners committed over $10 million to an AI Safety Fund to support independent researchers at academic institutions, research organizations, and startups developing model evaluation and red-teaming techniques. The Forum also released its first technical working group update, offering a common definition and case studies for AI red-teaming, and plans to establish a responsible vulnerability disclosure process.
 
 ## Practical use
 
-Useful for understanding the organizational arrangements of industry joint safety governance at the time, research funding priorities, and the direction of red-teaming and cross-lab disclosure mechanisms.
+Provides insight into the governance of a leading frontier AI industry body, safety research funding channels, and an industry-standard definition of red-teaming; independent researchers can watch for the fund's calls for proposals, with the Meridian Institute managing the fund.
 
 ## Evidence and limitations
 
-The funding is an initial commitment, with solicitation and grantmaking still pending in the text; the announcement offers no funded project results and does not demonstrate that these mechanisms have reduced model risks.
+The content is an official joint announcement by the four companies and reflects industry self-commitments. The $10 million+ is initial funding only; calls for proposals and grants had not yet materialized at the time, and actual impact depends on subsequent execution.
 
 [Source](https://openai.com/index/frontier-model-forum-updates)

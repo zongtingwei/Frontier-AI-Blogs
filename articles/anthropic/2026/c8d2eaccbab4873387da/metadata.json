@@ -1,0 +1,58 @@
+{
+  "id": "c8d2eaccbab4873387da",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "How to evaluate new models: four best practices from six teams",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+  "description": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sara Mote"
+    }
+  ],
+  "resources": [
+    "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "label": "Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab)"
+    }
+  ],
+  "language": "en",
+  "content_hash": "f53d69accc55df5df7ba1ff71055bcfd26f0a5ebb28e270de5f3782e44be27f8",
+  "word_count": 1929,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+  "last_checked_at": "2026-12-18T01:49:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Advanced models are starting to saturate many benchmarks. On a subset of SWE-bench Pro, for example, Claude Opus 5.5 solved 89.9% of tasks",
+    "productivity": "Deloitte tests Opus 5.5 on two kinds of work its consultants do regularly. One is reviewing code for bugs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:32+00:00",
+  "content_updated_at": "2026-12-18T01:49:32+00:00",
+  "path": "articles/anthropic/2026/c8d2eaccbab4873387da",
+  "classification_input_hash": "58f2ca6a8715c4f3f94d63f8a4195cfb2a7a7a6d4ac88ddd7a24ab54e2a4d37a"
+}

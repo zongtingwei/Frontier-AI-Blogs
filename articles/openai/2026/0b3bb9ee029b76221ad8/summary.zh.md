@@ -1,22 +1,28 @@
 ---
 article_id: 0b3bb9ee029b76221ad8
-source_content_hash: 9ed5f36673eda9719a5968535eac2d2144790f65f093d0823522462dc7e375c9
-generated_at: '2026-11-13T07:01:55+00:00'
+source_content_hash: a91871a538f486d94ef016713f68e57d8a1acb677136304317fed7782bb508f9
+generated_at: '2026-12-18T01:56:04+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b99b6095cb1a4f
-source_anchor: It turns messy inputs like account notes, call takeaways, and CRM data
-  into clear outputs
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a91871a538f486d94ef0
+source_anchor: Learn how sales teams use ChatGPT to research accounts, prepare meetings,
+  draft follow-ups
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:04+00:00'
+  source_content_hash: a91871a538f486d94ef016713f68e57d8a1acb677136304317fed7782bb508f9
+  reading_scope: full_text
 ---
 
-# 学习销售团队的 ChatGPT 工作流程
+# OpenAI Academy：销售团队使用 ChatGPT 的工作流指南
 
-文章介绍销售团队如何用 ChatGPT 将客户笔记、通话要点和 CRM 数据整理成客户简报、会议准备材料、个性化跟进邮件及交易行动计划，覆盖获客、需求发现、提案、异议处理和问卷回复。文中将 Projects、Skills、数据分析与图像生成对应到销售协作，并建议观察准备速度、跟进一致性、CRM 更新质量和交易推进情况，强调结合真实客户背景与销售人员判断。
+博客介绍销售团队如何用 ChatGPT 完成客户研究、会议准备、跟进邮件起草、交易协调和销售资料整理。其核心方法是把客户笔记、通话纪要、CRM 数据等杂乱输入转化为简报、邮件、行动方案等清晰输出。页面列出探客研究、探索与资格认定、会议准备与复盘、外联序列、提案与商业案例、交易管理、异议应对、RFP 响应八大用例，并说明 Projects、Skills、数据分析、图像生成四类功能的具体用法。
 
-**阅读价值：**适合建立销售辅助任务清单，规范会议前后交付物，并选择能够反映执行质量的试点评估指标。
+**阅读价值：**销售代表可按用例表直接套用对应产出物（如客户简报、通话纪要、互惠行动计划）起草工作流；销售管理者可参考其效果衡量信号（会议准备更快、跟进更一致、CRM 更新质量更高、成交周期缩短等）设计团队评估方式。
 
-**证据与限制：**转化率改善、交易周期缩短等属于文中提出的价值观察方向，未提供验证数据，不能视为已证明的销售增长效果。
+**证据与限制：**本文为 OpenAI 官方培训介绍页，属方法论与用例说明，不含具体企业实施效果数据或第三方验证；文中提到的效果（如成交周期缩短、新人爬坡加快）为官方建议关注的信号而非已验证结果，实际效果取决于团队输入的真实上下文质量。
 
 [原文](https://openai.com/academy/sales)

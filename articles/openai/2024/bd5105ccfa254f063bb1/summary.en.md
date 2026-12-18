@@ -1,29 +1,30 @@
 ---
 article_id: bd5105ccfa254f063bb1
-source_content_hash: 765075e59ac07427ca3125558d478441aec809c7a4e1efaf01d0d61dc3ca9e41
-source_summary_hash: 872d0ed905b9a6cee4d3b70ee5602760698201524ac30eba3d8b01cbe407eaa1
-generated_at: '2026-11-13T10:50:43+00:00'
+source_content_hash: 32a3795cc61210abea63dde3a49b36a1fae7d1bb5141c51864631b5892b846a8
+source_summary_hash: 5c94dcd4f9c5758d29c1933d059fdb1f77d101b70163b46030e93c6e47815c0f
+generated_at: '2026-12-18T01:58:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: ChatGPT will choose to search the web based on what you ask
+source_anchor: The search model is a fine-tuned version of GPT‑4o, post-trained using
+  novel synthetic data generation techniques
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 9469be390fc436adf3f9a4967acd87c7d4ad6b8c6fbf2cc934b88fb19e93e30d
+  checked_at: '2026-12-18T02:00:34+00:00'
+  input_hash: 25701dbdae44b4cf62338ef089584aa279db330cc98f1b1daf037f3d67590eeb
 ---
 
 # Introducing ChatGPT search
 
-ChatGPT search, launched in 2024, can automatically search the web based on the question or be triggered manually, with sources shown via links and a sidebar. The search model is a fine-tuned GPT-4o combined with third-party search services and partner content, supporting follow-up questions on news, weather, stocks, and more. The article records the initial staged rollout, with updates noting that as of February 2025 it is available to users in regions where ChatGPT is offered, without registration.
+OpenAI announced ChatGPT search in 2024, letting users ask questions in natural language; ChatGPT automatically chooses to search the web, or users can click the search icon manually. Answers include source links such as news articles and blogs, covering weather, stocks, sports, news, and maps. The search model is a fine-tuned version of GPT-4o, post-trained using synthetic data generation techniques (including distillation of OpenAI o1-preview outputs), and it uses third-party search providers and partner content. At launch it was available to ChatGPT Plus, Team, and SearchGPT waitlist users, with later updates extending it to all logged-in users and then logged-out users.
 
 ## Practical use
 
-Helps understand source presentation, contextual follow-up, and information delivery in conversational search, and traces the feature's historical rollout process.
+Useful for understanding ChatGPT search's launch background and workings (fine-tuned model, search sources, data partners) and the user availability at the time, for studying the evolution of AI search products.
 
 ## Evidence and limitations
 
-This is a product announcement and update log, so current availability cannot be confirmed from it; no search accuracy or citation reliability evaluations are provided, and shopping, travel, and other mode integrations were plans at the time.
+Reflects only the 2024 launch and updates up to February 5, 2025; current feature coverage, available regions, and later evolution should be checked against official sources. Launch timing and rollout pace follow the blog's statements at that time.
 
 [Source](https://openai.com/index/introducing-chatgpt-search)

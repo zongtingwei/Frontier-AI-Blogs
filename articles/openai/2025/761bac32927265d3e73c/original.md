@@ -16,6 +16,8 @@ As OpenAI’s models evolve, Basis compounds those improvements. Each new releas
 
 “We’ve worked with OpenAI from day one,” says Mitchell Troyanovsky, co-founder of Basis. “Each model improvement broadens what our agents can take on. As reasoning improves, we unlock more complex, longer-running workflows and grant our agents greater autonomy.”
 
+## Routing accounting tasks to the right OpenAI model
+
 Basis treats accounting as a system of workflows, each with its own context and complexity. To support that, the team built a multi-agent architecture that assigns the best-fit OpenAI model to the right job.
 
 Each task begins with a supervising agent, originally built on OpenAI o3 and now migrated to GPT‑5, which coordinates the full process—routing steps to specialized sub-agents based on task, complexity, latency needs, and input type. GPT‑5 is the strongest model Basis has evaluated to date in reasoning, consistency, and explainability, making it well-suited to guide agents across high-context workflows with minimal oversight.
@@ -26,6 +28,8 @@ In more complex scenarios, such as interpreting unusual transaction patterns, re
 
 This orchestration allows Basis to continuously improve task coverage and accuracy as model capabilities grow.
 
+## Validating agent output with OpenAI reasoning
+
 In accounting, automation is most useful if it’s reviewable. Basis agents act independently but share context through a central layer, surfacing assumptions, data sources, and the logic behind each decision. Basis originally relied on OpenAI o3‑Pro to scale reasoning across workflows, and later migrated to GPT‑5 upon its release for its ability to reason through structured processes and explain how outcomes were reached.
 
 Take a journal entry, for example. The supervising agent reviews supporting materials, retrieves data, references shared context and best practices, and coordinates sub-agents to prepare its work. The accountant sees the entry along with a clear explanation of what data was used, why it was mapped that way, and how confident the system is in its recommendation.
@@ -34,6 +38,8 @@ Take a journal entry, for example. The supervising agent reviews supporting mate
 
 This reasoning also powers the supervising agent’s ability to route tasks with context and precision. As the system matured, Basis moved beyond task automation into real workflow delegation. Function calling pushed that forward, enabling agents to complete multi-step processes like reconciliations and journal entries, not just propose them, in ways that mirror how accountants actually think and approach their work.
 
+## Driving model benchmarking with reasoning and reviewability
+
 With each new model release, the Basis team runs detailed benchmarks on real-world accounting workflows, evaluating not just accuracy, but how clearly the model can explain its reasoning. This helps the team decide both which models to rely on for various tasks and when agents can safely take on new workflows. GPT‑5 is the strongest model in Basis’ stack to date and a strong fit for workflows that require depth and precision, thanks to its performance in parallel tool calling and advanced reasoning.
 
 One area where GPT‑5’s performance stands out is parallel tool calling—a critical capability that enables Basis’ agents to coordinate multiple structured actions within a single workflow. On Basis’ tool-calling benchmark, which tested the model’s ability to use multiple tools in parallel with both code interpreter and web search enabled, GPT‑5 achieved a perfect 100% success rate while also leading all other models across reasoning benchmarks.
@@ -41,6 +47,8 @@ One area where GPT‑5’s performance stands out is parallel tool calling—a c
 GPT‑5 delivers the performance they need at scale, thanks in part to close collaboration with the OpenAI team. Throughout development, Basis shared real-world examples and edge cases and contributed feedback that helped shape model behavior in production.
 
 “OpenAI’s models have consistently led the way in both performance and speed of deployment,” says Troyanovsky. “That combination of reasoning power and accessibility is what makes our architecture possible. And that kind of progress is what makes OpenAI such a valuable partner. We’re not just reacting to model improvements, we’re helping drive them.”
+
+## Scaling trust, not just tasks, with OpenAI
 
 Today, Basis supports a significant share of large accounting firms across the U.S. Firms using Basis report 30% time savings on average, and continue expanding agent responsibilities as trust grows. More importantly, they’re reclaiming capacity to serve clients, explore new practice areas, and deepen advisory relationships.
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:48:57.111Z",
+  "sitemap_lastmod": "2026-12-18T01:04:50.642Z",
   "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
   "published_at": "2024-01-16",
-  "last_attempt_at": "2026-12-03T01:50:07+00:00",
+  "last_attempt_at": "2026-12-18T01:51:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
@@ -24,8 +24,8 @@
     "https://github.com/openai/democratic-inputs/tree/main"
   ],
   "language": "en-US",
-  "content_hash": "6a18b7b59f650e0bf82274a7744f4f8cbb7589db13cc40984fafa8765494d429",
-  "word_count": 1629,
+  "content_hash": "6cb71328a7b316a2bf0ae4c92ae7b19aeba5695fdbbe58a9ea533ce171dabd8c",
+  "word_count": 1584,
   "tags": [
     "llm"
   ],
@@ -34,15 +34,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
-  "last_checked_at": "2026-12-03T01:50:12+00:00",
+  "last_checked_at": "2026-12-18T01:51:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
-  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-12-18T01:51:20+00:00",
   "path": "articles/openai/2024/6689a9c7c9b2381dc3c4",
   "feed_published_at": "2024-01-16",
-  "classification_input_hash": "b1a5247c2c34e8e29beaa222cece1c5c16cbfdbcd23542576f86efeb5ff22deb",
   "aliases": [],
   "resource_links": [
     {
@@ -60,5 +59,6 @@
   ],
   "page_published_at": "2024-01-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6b12f955af7f81ffeab7e58a5b09a245840a289b651cafbb1a01b0ea5428dc38"
 }

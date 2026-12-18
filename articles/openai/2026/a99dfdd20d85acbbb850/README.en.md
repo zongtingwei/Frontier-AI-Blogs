@@ -4,14 +4,14 @@
 
 Published: 2026-11-13
 
-IT services provider Shield's Forge platform uses GPT-6 Astra's computer-use capabilities to let AI agents log into and operate legacy portals that lack APIs, handling browser tasks such as ticket, device, and software license management, with technicians reviewing results or stepping in when judgment is needed. The company reports browser workflows are live with thousands of monthly runs, and that GPT-6 Astra is on average 35-40% faster than prior models with fewer failures and timeouts.
+IT service provider Shield's Forge platform uses OpenAI's GPT-6 Astra to power computer-use agents that log into and operate ticketing, device, and software licensing portals lacking APIs on behalf of technicians. According to Shield's official blog, the agent is 35-40% faster on average than the previously used models, browser workflows are live and run thousands of times per month across its IT service provider customers, and tickets using AI show higher customer satisfaction. Technicians can define which actions the agent may perform autonomously and which require human review.
 
 ## Practical use
 
-Shows how an IT services provider uses computer-use models to automate workflows on API-less legacy systems, and clarifies which tasks still need humans (phone, on-site, remote desktop) plus plans for testing remote desktop workflows.
+Shows how computer-use agents are deployed in managed IT services: task allocation, boundaries between agent autonomy and human approval, and speed and reliability changes after switching from an earlier model to a new one — useful for teams needing to operate API-less legacy systems.
 
 ## Evidence and limitations
 
-Figures (35-40% speed gain, thousands of monthly runs) and the claimed customer satisfaction improvement are company-reported and not independently verified; phone, on-site, and remote desktop tasks still require humans, and complex desktop operations remain in testing.
+The figures (35-40% speedup, satisfaction gains, thousands of monthly runs) are company-reported by Shield and not independently verified in the blog. Phone communication, on-site work, and remote desktop tasks still require human involvement, and the remote desktop workflow remains in testing and is not yet live.
 
 [Source](https://openai.com/business/customer-stories/shield)

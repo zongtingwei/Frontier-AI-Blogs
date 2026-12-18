@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:25:47.003Z",
+  "sitemap_lastmod": "2026-12-18T01:02:29.426Z",
   "title": "Build more responsive apps with the Decisions API",
   "published_at": "2026-10-22",
-  "last_attempt_at": "2026-12-04T02:17:24+00:00",
+  "last_attempt_at": "2026-12-18T01:50:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/decisions-api",
@@ -23,27 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "588a57e05f2c054b58ad32b46afe66171c6bb8d18abb7e9cfad5da342289dda2",
-  "word_count": 1011,
+  "content_hash": "42e091319a3432df6d47f5c17eb28ccccf0489b63410036d21330f7fc8049fad",
+  "word_count": 908,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "the Decisions API focuses Luna’s intelligence on questions with bounded answers, helping applications and agents make near real-time decisions from text, images, and structured inputs",
-    "productivity": "Our Personal Finance team is using it to categorize transaction descriptions, while our Communications team is using Decisions to classify coverage"
+    "llm": "developers define a question and its allowed answers, then provide context as text, images, or native JSON",
+    "productivity": "Our Personal Finance team is using it to categorize transaction descriptions"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/decisions-api",
-  "last_checked_at": "2026-12-04T02:17:28+00:00",
+  "last_checked_at": "2026-12-18T01:50:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:17+00:00",
-  "content_updated_at": "2026-11-13T05:09:17+00:00",
+  "content_updated_at": "2026-12-18T01:50:14+00:00",
   "path": "articles/openai/2026/891b7e0bbf66f86d27b7",
   "feed_published_at": "2026-10-22",
-  "classification_input_hash": "abef2b71bbb1a4c96015ad79e5b8745b58c290cdcf37e5aef4dcee615ae4abfb",
   "resource_links": [
     {
       "url": "https://github.com/datadog/rshell",
@@ -57,5 +56,6 @@
   "page_published_at": "2026-10-22",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "fb9e9556b469652231732038a989c8b450fd5a4518cfdc7222aa02cb3a95b548"
 }

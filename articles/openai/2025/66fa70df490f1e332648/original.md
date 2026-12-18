@@ -18,6 +18,8 @@ Creating high-quality videos for marketing, sales, and social media has traditio
 
 On the left is the traditional video editing system and on the right is the invideo AI system.
 
+## Turning OpenAI models into a video production system
+
 At the core of invideo AI is a multi-agent system where each OpenAI model handles a different part of the video creation process.
 
 - **OpenAI o3** functions as the planner and orchestrator, reasoning about the content’s purpose, tone, and target platform. It builds the overall creative plan and selects the best models for each task, effectively coordinating the entire production workflow.
@@ -29,11 +31,15 @@ At the core of invideo AI is a multi-agent system where each OpenAI model handle
 
 It’s not a one-size-fits-all process. “Our job is to get the best creative outcome, and that means understanding which model excels at which task,” says Anshul Khandelwal, invideo AI co-founder and Chief Product and Technology Officer. “OpenAI’s models consistently deliver on turning creative ideas into polished outputs.”
 
+## Optimizing performance for any platform or audience with GPT‑4.1, gpt-image-1, and text-to-speech models
+
 Invideo AI takes OpenAI model optimization a step further, allowing users to generate content optimized for specific platforms and audiences based on model strengths. A prompt like “make this video hook work for TikTok” activates GPT‑4.1 to adjust pacing and tone, text-to-speech to fine-tune the voiceover, and gpt-image-1 to select vibrant, high-conversion visuals. A product ad for noise-cancelling headphones targeting urban commuters might feature calm music, a professional tone, and city-relevant imagery, selected by the right model agents.
 
 This level of orchestration means invideo AI can produce not just finished videos, but finished strategies with content that’s tailored to its audience, format, and performance goals.
 
 That leads to real business impact. Users are spending 10x less time on production, cutting a full day’s work to 30 minutes or less. And with professional-level creative and platform-ready output, many have doubled their revenue.
+
+## Scaling alongside OpenAI’s evolving model ecosystem
 
 Today, invideo AI helps over 50 million users create more than 7 million videos each month across ads, explainers, and short-form content. And they’re still growing.
 

@@ -4,14 +4,14 @@
 
 Published: 2023-06-29
 
-The article summarizes observations from OpenAI's four-week tour across six continents, 22 countries, and 25 cities, engaging users, developers, policymakers, and the public. Respondents hoped AI would improve education, healthcare, and work efficiency, while voicing concerns about misinformation, job displacement, and safety risks. Based on this, OpenAI proposed improving local cultural adaptation, non-English performance, and affordability, strengthening pre-deployment evaluation, content provenance tracking, and public engagement, and supporting research on AI literacy, creators, and socioeconomic impact.
+Over four weeks in May and June, an OpenAI team visited 25 cities across 6 continents in 22 countries, meeting users, developers, policymakers, and the public. The post reports four takeaways: users worldwide are building valuable applications (e.g., Nigerian students using ChatGPT to break down study difficulties, Singapore civil servants improving public service efficiency); communities share hopes for education, healthcare, and economic growth while worrying about misinformation, economic disruption, and safety risks; policymakers focus on safe deployment, want ongoing dialogue with AI labs, and hope to explore global governance frameworks; and the public cares about core values such as how their data is used. OpenAI says upcoming priorities include product localization and multilingual improvements, governance practices for strong foundation models (such as pre-deployment safety evaluations and adversarial testing), and expanded AI literacy and creator support.
 
 ## Practical use
 
-Helps readers understand how product localization, public engagement, and frontier model governance enter a company's agenda, and offers a reference for organizing stakeholder needs and risk concerns across regions.
+A primary source on the feedback OpenAI gathered from global users, developers, and policymakers, and its announced work directions in product localization, model governance, and AI literacy—useful for understanding the company's global engagement process and governance stance.
 
 ## Evidence and limitations
 
-This is a company's qualitative summary of its conversations, without representative sampling, full interview data, or quantitative polling results. The follow-up work is mostly directions and commitments, not demonstrated outcomes.
+This is OpenAI's own first-hand account; the user examples are mostly links to public reporting, with no systematic research methodology or quantitative data provided. The stated future plans reflect positions at the time, and actual execution needs separate verification.
 
 [Source](https://openai.com/index/insights-from-global-conversations)

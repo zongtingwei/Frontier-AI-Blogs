@@ -9,12 +9,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-09T09:39:55.000Z",
+  "sitemap_lastmod": "2026-12-17T16:59:22.149Z",
   "title": "Progress on provable inference for large language models",
-  "last_attempt_at": "2026-12-13T10:03:41+00:00",
+  "last_attempt_at": "2026-12-18T01:50:05+00:00",
   "published_at": "2026-11-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-09",
+  "modified_at": "2026-12-17",
   "canonical_url": "https://www.anthropic.com/research/provable-inference",
   "description": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
   "author": {
@@ -50,7 +50,7 @@
   ],
   "language": "en",
   "content_hash": "8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e",
-  "word_count": 5091,
+  "word_count": 4678,
   "tags": [
     "llm"
   ],
@@ -59,7 +59,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/provable-inference",
-  "last_checked_at": "2026-12-13T10:03:42+00:00",
+  "last_checked_at": "2026-12-18T01:50:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

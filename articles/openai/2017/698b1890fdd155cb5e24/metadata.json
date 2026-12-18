@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-10-24T00:23:43.518Z",
+  "sitemap_lastmod": "2026-12-18T01:15:47.982Z",
   "title": "Gathering human feedback",
   "published_at": "2017-08-03",
-  "last_attempt_at": "2026-12-13T10:09:03+00:00",
+  "last_attempt_at": "2026-12-18T01:52:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gathering-human-feedback",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "d8f5d83fecf1be352c0328e291aae96c5532aaa56f01fb1a293c6e41752917ca",
-  "word_count": 319,
+  "word_count": 251,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gathering-human-feedback",
-  "last_checked_at": "2026-12-13T10:09:06+00:00",
+  "last_checked_at": "2026-12-18T01:52:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

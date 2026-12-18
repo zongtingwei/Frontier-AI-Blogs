@@ -1,0 +1,43 @@
+{
+  "id": "42a1e70dc061947b5abd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:31+00:00",
+  "url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:33+00:00",
+  "title": "MCP Tasks is now available in beta on Claude Managed Agents",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+  "description": "In beta, an MCP server can now run a long call as an MCP Task for up to 24 hours while your agent keeps working.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "561070237cc5e866f287003f73e85306528cde469b185b502ea364df128fee90",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+  "last_checked_at": "2026-12-18T01:49:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an MCP server can now run a call as an MCP Task, a background job that runs for up to 24 hours while your agent keeps working"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:37+00:00",
+  "content_updated_at": "2026-12-18T01:49:37+00:00",
+  "path": "articles/anthropic/2026/42a1e70dc061947b5abd",
+  "classification_input_hash": "ab24dd147730fe02cbfd180d03c18d82a5130cd5b59158db7885bad6ab47c774"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "9c77a1b5e0b6291529fc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-18T01:47:46+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "title": "What artists taught us about creative tools in 2026",
+  "published_at": "2026-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+  "description": "Artists and filmmakers helped shape Google creative tools like Veo and Flow in 2026. Read the key takeaways.",
+  "author": {
+    "@type": "Person",
+    "name": "Mira Lane"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a9877c7ac5dca34c768998afe49d49db3b1d726478937559943aaa1d7a0fc5a4",
+  "word_count": 1359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+  "last_checked_at": "2026-12-18T01:49:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team fine-tuned custom models on her hand-painted concept art and built video-to-video techniques so animators could drive the models",
+    "productivity": "designers Jane Wade and Sergio Hudson used generative tools for digital styling to test fabrics and staging without material waste or budget strain"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-18T01:49:34+00:00",
+  "content_updated_at": "2026-12-18T01:49:34+00:00",
+  "path": "articles/google/2026/9c77a1b5e0b6291529fc",
+  "classification_input_hash": "81c6905323b1d3f7ef0bcc377d4bb23f237802198a414a1dc49dafd82c86a409"
+}

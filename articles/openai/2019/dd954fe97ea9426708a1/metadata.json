@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:13:51.382Z",
+  "sitemap_lastmod": "2026-12-18T01:12:49.999Z",
   "title": "Fine-tuning GPT‑2 from human preferences",
   "published_at": "2019-09-19",
-  "last_attempt_at": "2026-12-08T08:19:45+00:00",
+  "last_attempt_at": "2026-12-18T01:51:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/fine-tuning-gpt-2",
@@ -28,25 +28,24 @@
     "https://github.com/soskek/bookcorpus"
   ],
   "language": "en-US",
-  "content_hash": "cb09aeed57b8e19844733cde218dfa4c4b2915dc5c3b940c3b0fc6d6617b8e92",
-  "word_count": 1834,
+  "content_hash": "3fb7d6a7e70b75d9eef9c28eedbc5b005f9108441e2228685a86980614a65984",
+  "word_count": 1751,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "We start with a pretrained language model (the 774M parameter version of GPT‑2) and fine-tune the model by asking human labelers which of four samples is best"
+    "llm": "We’ve fine-tuned the 774M parameter GPT‑2 language model using human feedback for various tasks"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fine-tuning-gpt-2",
-  "last_checked_at": "2026-12-08T08:19:48+00:00",
+  "last_checked_at": "2026-12-18T01:51:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:30+00:00",
-  "content_updated_at": "2026-11-13T05:12:30+00:00",
+  "content_updated_at": "2026-12-18T01:51:51+00:00",
   "path": "articles/openai/2019/dd954fe97ea9426708a1",
   "feed_published_at": "2019-09-19",
-  "classification_input_hash": "99d415337a9f038a01b7762a96300fa6c8022d7319f87c15cf99da7581d681da",
   "aliases": [],
   "resource_links": [
     {
@@ -80,5 +79,6 @@
   ],
   "page_published_at": "2019-09-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3f313f69427a0c1a3bf6eefee71cdce4508aefe93767344975ce8637f18c1e51"
 }

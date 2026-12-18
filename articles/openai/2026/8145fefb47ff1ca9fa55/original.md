@@ -38,6 +38,8 @@ Hebbia tested OpenAI’s GPT‑6 Astra to improve two parts of that work: findin
 
 “We’ve been strong partners with OpenAI over the course of Hebbia’s lifetime, and the leaps GPT-6 Astra has made in terms of quality outputs and accuracy have truly been surprising. GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.”
 
+## From source documents to presentations
+
 It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review. What makes its revenue durable? How does it compare with peers? In Hebbia’s hypothetical example, the banker could load the data room into Matrix and examine customer concentration, contract terms and churn in cited cells. Matrix could bring in peer filings and industry news to help develop the deal thesis, then turn that research into a diligence summary and valuation deck in the firm’s template.
 
 In that workflow, GPT‑6 Astra selects documents or Matrix cells to support an answer, then turns the analysis into native PowerPoint slides that follow the user’s structure and guidelines.
@@ -67,6 +69,8 @@ In Hebbia, users can open a citation to see the underlying document and highligh
 Hebbia wants bankers to spend less time reformatting decks and checking sources, and more time assessing a deal. Kavita describes what a better first draft could make possible:
 
 “What’s amazing about GPT-6 Astra is its ability to create really precise outputs and artifacts that adhere to user guidelines. You can imagine the hours this will save professionals when you get a deck that is closer to your final output. The overnighters that you have to pull get reduced to a few minutes of reviewing GPT-6 Astra’s output.”
+
+## A future role for agents
 
 Kavita sees a future role for agents that monitor information in the background and surface signals for finance professionals to assess.
 

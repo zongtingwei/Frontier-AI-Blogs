@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-16T22:43:34.970Z",
+  "sitemap_lastmod": "2026-12-17T21:38:57.780Z",
   "title": "Bet Bot: Gambling spam network",
   "published_at": "2024-10-01",
-  "last_attempt_at": "2026-12-17T03:28:38+00:00",
+  "last_attempt_at": "2026-12-18T01:51:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "9958f989a822e057a2e55294f7dcaa489cc175851b762a70310a0ae5f75fabd9",
-  "word_count": 1238,
+  "word_count": 1142,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
-  "last_checked_at": "2026-12-17T03:28:40+00:00",
+  "last_checked_at": "2026-12-18T01:51:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -10,6 +10,8 @@ Skills turn the way you already work into reusable workflows that ChatGPT can fo
 
 If you’ve ever found yourself reusing the same prompt or pasting the same template again and again, skills are designed to fix that.
 
+## What are skills?
+
 A **skill** is a reusable, shareable workflow that tells ChatGPT how to do a specific task. Rather than starting from scratch each time, you define the process once so it can be applied reliably whenever the task comes up.
 
 A skill typically includes:
@@ -17,6 +19,8 @@ A skill typically includes:
 - **Name and description**: Help ChatGPT recognize when the skill is relevant.
 - **Workflow instructions**: Step-by-step guidance for the worflow—usually written in a file called SKILL.md.
 - **Resources**: Supporting materials the workflow depends on, like templates, examples, brand guidelines, schemas, or tool access.
+
+## Why use skills?
 
 Skills are most useful when getting a good output from ChatGPT depends on following a repeatable approach—especially when tasks involve multiple steps, structured formats, or specific requirements.
 
@@ -26,6 +30,8 @@ Skills help with:
 - **Built-in best practices:** Lightweight enough for everyday users, but grounded in SME-approved workflows.
 - **Sharing the playbook:** Teams can use the same standard process directly in ChatGPT instead of relying on informal or undocumented knowledge.
 - **Reuse across surfaces:** Build once and apply broadly across different chats and use cases.
+
+## What’s a SKILL.md file?
 
 A **SKILL.md** file is the skill’s playbook: a plain-text set of instructions that tells ChatGPT how to run a workflow consistently. It’s written in **Markdown** (the “.md” part), a lightweight formatting style that uses simple symbols—like "#" for headings and "-" for lists—so the file is easy to read and edit in most tool.
 
@@ -39,6 +45,10 @@ A typical SKILL.md file defines:
 - Required output format
 - Final checks before completion
 
+## How to build and use skills
+
+### 1) Think of a repeatable task
+
 Good first skills come from work you already do often—especially where consistency matters. This might include monthly reporting, recurring executive updates, or compliance-safe summaries.
 
 Ensure you know the input (what the user will typically provide, like files, links, context, fields), the output (the expected format, tone, and length of the final product), and any guardrails (what must be included and what must not happen).
@@ -50,6 +60,8 @@ There are a few different patterns we usually see in skills:
 - **Conventions and standards (voice, structure, quality bar):** Workflows that enforce consistent tone, format, or quality—even when the underlying content changes—for example, drafting a blog post using a style guide and supporting materials.
 
 *Design tip: Skills often work best as small building blocks you can mix and match, rather than one massive end-to-end skill. For complex workflows, consider splitting them into smaller skills.*
+
+### 2) Write down the instructions
 
 *If you’re new to building skills, start by opening a new chat and prompting ChatGPT with “Build me a skill…”. You can also build skills outside of ChatGPT and upload them*(opens in a new window)*.*
 
@@ -63,17 +75,25 @@ Ask ChatGPT to create a skill, and fill in the rest of the prompt with a descrip
 
 *Tip: Drafting the workflow by speaking or dictating to ChatGPT can help generate a first version more quickly.*
 
+### 3) Review and install the skill
+
 ChatGPT will generate a draft of the skill and present an option to install it. Review the draft, refine the instructions if needed, and select **Install** to add it to your workspace..
+
+### 4) Use it in day-to-day work
 
 Once enabled in your workspace, ChatGPT can use a relevant skill automatically—or you can select one explicitly by @-mentioning it.
 
 If supported by your workspace settings, you can share your skill with others in your workspace, or even install it on their behalf. Note that workspace owners have full control of who can share and install skills.
+
+## How skills, GPTs, and projects work together
 
 These tools serve different but complementary purposes. Here’s a simple framework to think about how they fit together:
 
 - **Skills:** Reusable workflows that teach ChatGPT how to complete specific tasks
 - **GPTs:** Goal-oriented, custom versions of ChatGPT that extend the expertise of a team, or help with time-based projects
 - **Projects: T**eams can work from the same context, files, and conversations towards an end goal
+
+## Practical skill use cases for work
 
 Check out some additional examples of each type of skill across roles.
 

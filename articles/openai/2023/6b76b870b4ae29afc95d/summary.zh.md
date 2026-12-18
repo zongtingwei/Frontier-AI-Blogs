@@ -1,22 +1,28 @@
 ---
 article_id: 6b76b870b4ae29afc95d
-source_content_hash: 37aae43fdebdf204375f98fc9e5acf391e103bed05b8ba7b646b603bf43d5d2f
-generated_at: '2026-11-13T07:43:33+00:00'
+source_content_hash: c9eddabe9b0d249dcf5d5084a7ffbe158b0be91683e9e92435baf79f07e2bc3e
+generated_at: '2026-12-18T01:56:46+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 602f2f90591708
-source_anchor: This is a new way to more reliably connect GPT's capabilities with
-  external tools and APIs.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c9eddabe9b0d249dcf5d
+source_anchor: Developers can now describe functions to `gpt-4-0613` and `gpt-3.5-turbo-0613`,
+  and have the model intelligently choose to output
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-18T01:56:46+00:00'
+  source_content_hash: c9eddabe9b0d249dcf5d5084a7ffbe158b0be91683e9e92435baf79f07e2bc3e
+  reading_scope: full_text
 ---
 
-# 函数调用及其他 API 更新
+# OpenAI API 更新：Function calling、新模型版本与降价
 
-文章介绍当时 Chat Completions API 的函数调用能力：开发者描述函数后，模型可选择输出包含调用参数的 JSON，用于连接外部工具、转换自然语言请求或提取结构化信息。更新还包括 GPT‑4 与 GPT‑3.5 Turbo 新版本、16K 上下文，以及嵌入模型和输入 token 降价。后续补充说明延长了部分旧版本支持期，并强调固定版本与任务评估对迁移的重要性。
+博客介绍 Chat Completions API 新增 function calling，开发者可用 JSON Schema 描述函数，gpt-4-0613 和 gpt-3.5-turbo-0613 会判断是否调用函数并输出符合签名的 JSON 参数，用于调用外部工具、自然语言转 API/SQL 调用和从文本提取结构化数据。同时发布 gpt-4-32k-0613 和 gpt-3.5-turbo-16k（上下文约为 20 页文本），并将 gpt-3.5-turbo 输入 token 降价 25% 至每 1K 输入 $0.0015、embeddings 模型 text-embedding-ada-002 降价 75% 至每 1K tokens $0.0001。旧版本 gpt-3.5-turbo-0301、gpt-4-0314、gpt-4-32k-0314 原定 2023 年 9 月 13 日停用，后经反馈延长至至少 2024 年 6 月 13 日。
 
-**阅读价值：**有助于理解工具调用的基本分工：模型生成参数，应用负责执行，并通过版本比较评估实际任务表现。
+**阅读价值：**开发者可据此了解 function calling 的三种典型用途（聊天机器人接外部工具、自然语言转 API 调用或 SQL 查询、结构化数据提取）及 functions 和 function_call 参数的用法；也可用于查询当时各模型版本的定价、上下文长度和停用时间线，规划 API 迁移与成本。
 
-**证据与限制：**型号、价格和支持期限均为历史信息；模型升级可能导致部分任务退步，工具输出中的不可信内容也可能诱导非预期操作。
+**证据与限制：**内容为 2023 年 6 月发布（含 7 月 20 日停用延期更新）的官方公告，价格、模型版本和停用日期仅反映当时情况，不代表当前可用状态。function calling 由模型输出 JSON，实际函数执行由开发者完成；博客也指出工具输出中的不可信数据可能诱导模型执行非预期操作，建议仅使用可信工具并在有真实影响操作前加用户确认。
 
 [原文](https://openai.com/index/function-calling-and-other-api-updates)

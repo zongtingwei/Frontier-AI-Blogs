@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:05:16.709Z",
+  "sitemap_lastmod": "2026-12-17T22:53:46.938Z",
   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
   "published_at": "2026-11-18",
   "aliases": [],
   "feed_published_at": "2026-11-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-16T03:40:45+00:00",
+  "last_attempt_at": "2026-12-18T01:49:56+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/sumitomo-life",
   "description": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-18",
-  "content_hash": "f3224e5c8e55f3f3670d75b15856a36d2141bc09c5e0240a69b068ee65135cea",
-  "word_count": 1030,
+  "content_hash": "afcbcee784d5626c695305c05b0a51c540d85c7a22bb260c07405dc89bc1f956",
+  "word_count": 1023,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/sumitomo-life",
-  "last_checked_at": "2026-12-16T03:40:50+00:00",
+  "last_checked_at": "2026-12-18T01:50:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,11 +44,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Planning teams use ChatGPT to track developments at other Japanese insurers and find examples from overseas."
+    "productivity": "ChatGPT helps analysts draft the code for that work, reducing the amount they need to write themselves."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:07+00:00",
-  "content_updated_at": "2026-11-19T03:42:07+00:00",
+  "content_updated_at": "2026-12-18T01:50:02+00:00",
   "path": "articles/openai/2026/53d809d7420a3923e8ba",
-  "classification_input_hash": "e46231f061ead7137a8049b6e0620312654b09e4e5306a97d50601edd6998a21"
+  "classification_input_hash": "e25e044f1200e7e2fa107144c1f99e2ff28637f6269df888756a4a490acda887"
 }

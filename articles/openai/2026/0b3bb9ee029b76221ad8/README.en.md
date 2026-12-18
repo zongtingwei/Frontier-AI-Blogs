@@ -1,17 +1,17 @@
-# Learn ChatGPT workflows for sales teams
+# OpenAI Academy: A Workflow Guide for Sales Teams Using ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-10
 
-The article explains how sales teams can use ChatGPT to turn account notes, call takeaways, and CRM data into account briefs, meeting-prep materials, personalized follow-up emails, and deal action plans, spanning prospecting, discovery, proposals, objection handling, and questionnaire responses. It maps Projects, Skills, data analysis, and image generation to sales collaboration, and suggests watching preparation speed, follow-up consistency, CRM update quality, and deal progression, emphasizing combining real customer context with salespeople's judgment.
+This blog describes how sales teams can use ChatGPT for account research, meeting preparation, drafting follow-up emails, deal coordination, and sales collateral. The core method is turning messy inputs like client notes, call summaries, and CRM data into clear outputs such as briefs, emails, and action plans. The page lists eight use cases—prospecting research, discovery and qualification, meeting prep and debriefs, outreach sequences, proposals and business cases, deal management, objection handling, and RFP responses—and explains how to use Projects, Skills, data analysis, and image generation.
 
 ## Practical use
 
-Suited to building a sales-assist task checklist, standardizing pre- and post-meeting deliverables, and choosing pilot metrics that reflect execution quality.
+Sales reps can directly adopt the output templates per use case (client briefs, call summaries, mutual action plans) to build workflows; sales managers can use the suggested effectiveness signals (faster meeting prep, more consistent follow-ups, better CRM data quality, shorter sales cycles) to design team evaluations.
 
 ## Evidence and limitations
 
-Improvements such as conversion-rate gains or shorter deal cycles are value-observation directions proposed in the article without validating data, and cannot be treated as proven sales growth.
+This is an official OpenAI training page presenting methodology and use cases, with no concrete enterprise implementation results or third-party validation. The cited effects (e.g., shorter sales cycles, faster onboarding) are officially recommended signals to monitor, not verified outcomes, and actual results depend on the quality of each team's real context inputs.
 
 [Source](https://openai.com/academy/sales)
