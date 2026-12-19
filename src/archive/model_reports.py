@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import hashlib
 import io
 import json
@@ -665,11 +666,59 @@ def recently_published(entry, records, at=None):
     return month >= cutoff[:7]
 
 
+def restore_pdf_checks(root, inventory, records):
+    """Carry over successful checks of unchanged PDFs across same-day retry checkouts."""
+    if root.parent.name != 'daily-sync' or not root.name.startswith('run-'):
+        return 0
+    zone = ZoneInfo('Asia/Shanghai')
+    at = datetime.now(zone)
+    restored = set()
+    runs = sorted((p for p in root.parent.glob('run-*') if p.name < root.name
+                   and not p.is_symlink() and (p/'state/report-inventory.json').is_file()),
+                  reverse=True)
+    for work in runs[:4]:
+        prior = read_json(work/'state/report-inventory.json', {})
+        for key, entry in inventory.items():
+            if entry.get('status') != 'archived' or entry.get('last_error') or key in restored:
+                continue
+            old = prior.get(key, {})
+            checked = old.get('last_checked_at') or ''
+            if (not checked or checked <= (entry.get('last_checked_at') or '') or old.get('last_error')
+                    or any(old.get(f) != entry.get(f) for f in ('status', 'url', 'record_id', 'fetch_url',
+                                                                 'fetched', 'ownership', 'scope'))):
+                continue
+            stamp = datetime.fromisoformat(checked).astimezone(zone)
+            if stamp.date() != at.date() or stamp > at:
+                continue
+            meta = entry.get('fetched', {})
+            record = records.get(entry.get('record_id'), {})
+            if (meta.get('format') != 'pdf' or not meta.get('file_hash')
+                    or meta['file_hash'] != entry.get('ownership', {}).get('file_hash')
+                    or meta['file_hash'] != record.get('file_hash')
+                    or meta.get('content_hash') != record.get('content_hash')):
+                continue
+            cache = root/'.cache/model-reports'/key
+            try:
+                if (read_json(cache/'fetch.json', {}) != meta
+                        or sha((cache/'original.pdf').read_bytes()) != meta['file_hash']
+                        or sha((cache/'body.md').read_bytes()) != meta['content_hash']):
+                    continue
+            except OSError:
+                continue
+            entry['last_checked_at'] = checked
+            restored.add(key)
+    return len(restored)
+
+
 def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only=False, refresh=False):
     from archive.english_summaries import credentials
     records=read_json(root/'state/catalog.json',{})
     inventory=read_json(root/'state/report-inventory.json',{})
     sources=discover(records,inventory,root) if discover_sources else read_json(root/'state/report-sources.json',{})
+    if not refresh:
+        checks = restore_pdf_checks(root, inventory, records)
+        if checks:
+            print(json.dumps(dict(stage='reuse_verified_pdf_checks', count=checks)), flush=True)
     write_json(root/'state/report-inventory.json',inventory)
     keys={}
     if not inventory_only:

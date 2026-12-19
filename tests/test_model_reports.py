@@ -400,3 +400,28 @@ def test_inventory_only_scan_before_replacement_does_not_fork_a_report():
     inventory[new_id] = dict(candidate, record_id=new_id, status='archived')
     m.merge_pending_aliases(inventory)
     assert len(inventory) == 2
+
+
+def test_same_day_pdf_retry_requires_identical_source_and_review(tmp_path):
+    runtime = tmp_path/'daily-sync'
+    root = runtime/'run-2'
+    other = runtime/'run-1'
+    entry = dict(id='a', record_id='a', url='https://openai.com/a.pdf', status='archived', last_checked_at='2020-01-01T00:00:00+00:00')
+    meta = seed_cache(root, entry, b'%PDF-a', 'body')
+    entry.update(fetched=meta, ownership={'file_hash': meta['file_hash']}, scope={'reviewed': True})
+    write_json(root/'.cache/model-reports/a/fetch.json', meta)
+    checked = m.now()
+    prior = dict(entry, last_checked_at=checked)
+    path = other/'state/report-inventory.json'
+    for change in [dict(last_error='timeout'),dict(last_checked_at='2020-01-02T00:00:00+00:00'),
+                   dict(url='https://openai.com/b.pdf'), dict(ownership={}), dict(scope={})]:
+        write_json(path, {'a': dict(prior, **change)})
+        assert m.restore_pdf_checks(root, {'a':entry}, {'a':meta}) == 0
+    write_json(path, {'a':prior})
+    assert not m.restore_pdf_checks(root, {'a':dict(entry, last_error='retry')}, {'a':meta})
+    assert not m.restore_pdf_checks(root, {'a':entry}, {'a':dict(meta, file_hash='changed')})
+    assert m.restore_pdf_checks(root, {'a':entry}, {'a':meta}) == 1
+    assert entry['last_checked_at'] == checked
+    (root/'.cache/model-reports/a/original.pdf').write_bytes(b'bad')
+    entry.pop('last_checked_at')
+    assert not m.restore_pdf_checks(root, {'a':entry}, {'a':meta})
