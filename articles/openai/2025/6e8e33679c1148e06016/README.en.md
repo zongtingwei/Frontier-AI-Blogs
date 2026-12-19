@@ -4,14 +4,14 @@
 
 Published: 2025-05-07
 
-The article describes the Spurs starting with 150 pilot users and rolling out ChatGPT Enterprise via training, custom onboarding materials, and internal events, with staff building GPTs for fan feedback analysis, leadership training, merchandise identification, and sponsorship insights. The organization self-reports AI proficiency rising from 14% to over 85% within months, more than 1,800 hours saved monthly, and 94% of users more confident using large models. The rollout strategy emphasizes business goals, employee comfort, and peer learning.
+The post describes how the San Antonio Spurs rolled out ChatGPT Enterprise in phases, starting with 150 pilot users and driving adoption through in-person training, custom onboarding guides, and internal AI hackathons. Staff built multiple GPTs, including a Fan Voice GPT that scans post-game commentary, a Transformative Leadership GPT adapted to local culture, and a Counterfeit Merchandise GPT that compares official inventory to flag suspicious resale items. Company-reported figures show employee AI proficiency rising from 14% to over 85% within months, over 1,800 hours saved monthly, and 94% of users reporting greater confidence with LLM tools.
 
 ## Practical use
 
-Provides a reference for enterprise internal AI adoption: start from small pilots and real job needs, let employees build specific tools, then spread adoption through training and shared experience.
+Offers a replicable playbook for adopting AI tools in organizations: start from goals rather than tools, pilot before scaling, and build staff capability to create their own GPTs via peer learning and hackathons. The specific GPT use cases can serve as references for fan sentiment analysis, customized leadership training content, and sponsorship data analysis.
 
 ## Evidence and limitations
 
-Efficiency and proficiency figures are organization-reported without measurement definitions, samples, or controls; the case mainly covers operations and services, and future AI coaching research plans are not evidence of competitive performance improvements.
+The figures are self-reported by the Spurs and OpenAI as corporate efficiency metrics and employee survey results, forming promotional case-study material without independent verification. Hours saved and sentiment-analysis accuracy lack third-party validation, and the planned Spurs Performance Institute AI and coaching research project is still in the planning stage with no results.
 
 [Source](https://openai.com/index/san-antonio-spurs)

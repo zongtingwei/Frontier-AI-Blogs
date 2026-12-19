@@ -30,7 +30,7 @@
   "word_count": 317,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/robust-adversarial-inputs",
   "last_checked_at": "2026-12-19T02:22:07+00:00",
   "last_error": null,
@@ -65,5 +65,6 @@
   ],
   "page_published_at": "2017-07-17",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2a4048a0174e197bfbecc4da317c54a600e598860bcbdc4b115e62bd7fe92053"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: d1fd9349454fb4c0e577
-source_content_hash: 3b1e05f23e6838a2b9f6ceab6c7e2fc673b9b750618d02749134373b37a1edfb
-source_summary_hash: 063c18459b119b4577b43b7a7d49c41de69cff2b0457dc3bf76357a9f94962b1
-generated_at: '2026-11-13T10:56:18+00:00'
+source_content_hash: 391dabbfcb83555e4bac34f1bf9787de6dda629fce390332ff80d93cf47b12f7
+source_summary_hash: 01ba9487515dc756c385d77bfec2a85be4f250406dcbfd844c0d7941ea132e07
+generated_at: '2026-12-19T06:35:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: The OpenAI team is now 45 people. Together, we’re pushing the frontier
-  of AI
+  of AI capabilities
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: c346df6d18952bd82fbece0104448b72cab926d1aadd275d9b01a1c457b3552d
+  checked_at: '2026-12-19T06:36:58+00:00'
+  input_hash: 43ad2af0a46b30f2ac666b14d4b6fac0085a9a1da02474fde8ce8d6766fe8898
 ---
 
 # Team update
 
-This OpenAI team announcement records that the team had 45 members at the time and introduces new hires with backgrounds in distributed machine learning, robotics, computer vision, optimization theory, and engineering management. It also lists members converted from interns to full-time roles, along with some people's responsibilities in robotics research, team management, and building the Universe tool. The post captures a stage of the team expanding its research and engineering capabilities.
+This team update announcement states that OpenAI's team had reached 45 people at the time, and lists each newly hired full-time member and their background, including prior research and engineering experience at Berkeley, Palantir, Facebook, Dropbox, Google Brain, and other organizations. The post also announces that 7 former interns, including Catherine Olsson, Jonathan Ho, Paul Christiano, and Prafulla Dhariwal, converted to full-time roles, and notes that the team continues to recruit researchers and engineers.
 
 ## Practical use
 
-Useful for understanding the composition of OpenAI's early team, the links between personnel backgrounds and research infrastructure, and as an index for historical figures and projects.
+Useful for understanding the composition of OpenAI's early team, members' prior research and engineering backgrounds, and the hiring focus of that period.
 
 ## Evidence and limitations
 
-Headcounts, roles, and backgrounds reflect official descriptions at the time and do not represent the current organization. Listed experience and responsibilities alone cannot prove project effectiveness or individual contributions.
+The post is a team-update page that only lists member backgrounds, with no technical details or research results; it reflects the situation at the time and does not represent the current team.
 
 [Source](https://openai.com/index/team-update-january)

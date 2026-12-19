@@ -26,11 +26,15 @@
   "page_published_at": "2026-04-10",
   "content_hash": "177f4906902fca0ce162517a39eec69aaaf92c205a8bcbe63d15bc001009251d",
   "word_count": 666,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "ChatGPT can generate original images from plain-language prompts. You can iterate quickly—request variations, adjust composition or size"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/image-generation",
   "last_checked_at": "2026-12-19T02:20:33+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "764f7c997dec2c868d17c6d3ab79ca4f3d1e3d53de372a28e5257d33f573efc3"
 }

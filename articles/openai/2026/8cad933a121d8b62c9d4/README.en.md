@@ -4,14 +4,14 @@
 
 Published: 2026-04-22
 
-The article introduces ChatGPT for Clinicians, then offered free to credentialed US physicians, nurse practitioners, physician assistants, and pharmacists, supporting clinical consultations, documentation, medical search, and reusable workflows. OpenAI reports physician advisors tested 6,924 conversations in their daily work and rated 99.6% of responses safe and accurate. The article also releases HealthBench Professional, which evaluates clinical conversations with physician-written tasks and rubrics, and stresses the tool supports rather than replaces professional judgment.
+OpenAI launched ChatGPT for Clinicians, free for verified US physicians, NPs, PAs, and pharmacists, supporting clinical queries, documentation, and medical research. Features include frontier model access, reusable clinical workflow Skills, trusted clinical search with citations, deep research across medical journals, CME credit for eligible evidence reviews, and HIPAA support via BAA. Before launch, physician advisors tested 6,924 conversations, with physicians rating 99.6% of responses safe and accurate; OpenAI also released the open HealthBench Professional benchmark covering three use cases, reporting that GPT-5.4 within ChatGPT for Clinicians outperforms base GPT-5.4, other models, and human physician baselines.
 
 ## Practical use
 
-Helps clinical teams understand potential assistance for documentation and evidence retrieval, and offers a reference for evaluating clinical chat systems via task taxonomies, physician rubrics, and hard-case design.
+Helps clinicians understand eligibility (verified US physicians, NPs, PAs, pharmacists), core features, privacy settings (conversations not used for training, MFA and BAA support), and the HealthBench Professional dataset for evaluating clinical conversational AI.
 
 ## Evidence and limitations
 
-Physician ratings and benchmark scores are not evidence of patient outcomes or clinical effectiveness and do not establish safety for autonomous diagnosis and treatment. HIPAA support requires eligibility and a signed BAA, and free access at the time had geographic and professional restrictions.
+Free access is currently limited to verified individual clinicians in the US, with international expansion planned via a Better Evidence Network pilot. The safety and accuracy figures are OpenAI self-reported evaluations, not clinical outcome data, and the company states the tool is meant to assist rather than replace physician judgment.
 
 [Source](https://openai.com/index/making-chatgpt-better-for-clinicians)

@@ -1,30 +1,30 @@
 ---
 article_id: 0c531abf3bf62e69511c
-source_content_hash: ef4570bac8c0bbf87c4b79f6021f6cd9f231eb0864c8810cf8e80601ae067e6d
-source_summary_hash: 8d4db1f24e8e717804107e09643dbd238d35e09853b566de2da8f7f726941688
-generated_at: '2026-11-13T10:46:47+00:00'
+source_content_hash: 025716461155ba4ae84f143a9e33934de32884c8169827bdbb1d22ce319cc8cf
+source_summary_hash: ae2ef211142356e7d32ffc0898e23cb6cda58a574534bdbb8e0787a22b23f777
+generated_at: '2026-12-19T06:37:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: By integrating ChatGPT into the initial stage of translation with meticulous
-  human review and quality assurance
+source_anchor: The early results are promising. If successful, the pilot could expand
+  to more locations
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:44+00:00'
-  input_hash: 3abfd193d652688eaf2672b2034c5fde9bb284a95d7e004e0252d504552f486f
+  checked_at: '2026-12-19T06:37:46+00:00'
+  input_hash: c3898d6d2d454f2deb8887394a4fadc8718faf3a111290fc908959cc9aefcb17
 ---
 
-# Minnesota's Enterprise Translation Office uses ChatGPT to bridge language gaps
+# Minnesota's Enterprise Translation Office uses ChatGPT to improve government translation services
 
-Minnesota's Enterprise Translation Office uses ChatGPT for initial drafts, then has translation experts review and quality-assure them, while incorporating culturally relevant terminology and revised translations for Hmong and Somali into custom GPTs. Case reporting says delivery times dropped from weeks to under 48 hours, urgent requests as fast as two hours, with financial benefits exceeding $100,000 per month. The process expanded language coverage of public services; real-time voice interpreting remained in limited pilot.
+The blog describes how Minnesota's Enterprise Translation Office (ETO), established in 2023, uses ChatGPT to generate first drafts of government translations, which ETO translation experts then review and correct piece by piece. Corrected terminology and translations are fed back into a custom GPT for future reference, and the office works with TAIGA on safety and transparency. According to official reports, a beta launched and, four months later in July, rolled out to all staff; since then the office has handled over 3,000 requests and translated more than 2 million words, cut common request turnaround to under 48 hours (urgent requests as fast as 2 hours), saved over $100,000 per month, and expanded languages from Spanish, Somali, and Hmong to French, Arabic, and others. ETO has also run a limited pilot with another state agency testing ChatGPT's voice feature for real-time interpretation.
 
 ## Practical use
 
-A reference process for public agencies: combine cultural terminology resources, expert review, and revision feedback to gain speed while retaining quality control.
+It shows a concrete public-sector workflow combining AI translation with human review, including using terminology lists and correction feedback into a custom GPT to reduce repeated errors, which can serve as a reference for governments or organizations needing multilingual services.
 
 ## Evidence and limitations
 
-Efficiency and financial benefits are case-reported, lacking independent evaluation and detailed cost accounting. No standardized per-language accuracy is provided, so outcomes cannot be attributed to the model alone rather than the human review process, and the interpreting pilot does not prove broad scalability.
+The efficiency gains, cost savings, and translation volumes are officially self-reported, and the blog provides no third-party audit or quantified quality assessment; the voice interpretation pilot is early-stage and unproven. As of the blog's publication, real-time interpretation had not been broadly rolled out.
 
 [Source](https://openai.com/index/state-of-minnesota)

@@ -1,30 +1,29 @@
 ---
 article_id: 12865e8612c71cb912fc
-source_content_hash: 091f42b69c23b0c833256635b0e5e25743cfe46b6e2aa578a94e9bc9faa86890
-source_summary_hash: 4e89317984e69e25511f556693dbea62b2146ac868a7b223d950f701777f499e
-generated_at: '2026-11-13T10:49:48+00:00'
+source_content_hash: 850b0d2fa99376f61bac557be5f493f29848d7d28a60b2cd9903c88b52d74ba2
+source_summary_hash: 934f3499252696fa6e44069849c2f138a4cd265a23e07089979ef7e2c7402556
+generated_at: '2026-12-19T06:35:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The weights for both gpt-oss-120b and gpt-oss-20b are freely available
-  for download on Hugging Face
+source_anchor: achieves near-parity with OpenAI o4-mini on core reasoning benchmarks
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: bbd42189e38f018bc26192c71bcef875da60da2fbc9a569df97e2a5eaab7ee22
+  checked_at: '2026-12-19T06:37:09+00:00'
+  input_hash: 9364a4c40e042c60116ebf4c88c4e745020d104edb52e9a21d934acfe42cf8ff
 ---
 
 # Introducing gpt-oss
 
-The article introduces gpt-oss-120b and gpt-oss-20b, released under the Apache 2.0 license with mixture-of-experts architectures, 128k context, adjustable reasoning effort, tool calling, and structured outputs. Officially, the natively MXFP4-quantized weights run in 80GB and 16GB of memory respectively, and the release includes inference benchmarks and adversarial fine-tuning safety tests. The article also covers local inference implementations, the deployment ecosystem, and fully open chain-of-thought as a basis for customization and safety research.
+OpenAI released gpt-oss-120b and gpt-oss-20b, open-weight reasoning models under the Apache 2.0 license. Both are MoE Transformers with 117B total parameters (5.1B active per token) and 21B (3.6B active), natively supporting 128k context, with weights provided in native MXFP4 quantization on Hugging Face and runnable in 80 GB and 16 GB of memory respectively. According to the blog, gpt-oss-120b is near or above OpenAI o4-mini on Codeforces, MMLU, HLE, TauBench, HealthBench, and AIME 2024 and 2025, while gpt-oss-20b matches or exceeds o3-mini; both support low/medium/high reasoning effort, tool calling, full chain-of-thought, and Structured Outputs. The models underwent safety training and adversarially fine-tuned versions were evaluated under the Preparedness Framework without reaching high capability tiers, alongside a $500,000 Red Teaming Challenge.
 
 ## Practical use
 
-Readers can compare the resources, model sizes, and features needed for self-hosting, and choose a starting point for domain fine-tuning, tool integration, and chain-of-thought monitoring research.
+Developers and researchers can deploy and fine-tune the open-weight models locally or on their own infrastructure; the CoT is not directly supervised, enabling research on and implementation of CoT monitoring systems; the included harmony renderer and PyTorch and Apple Metal reference implementations ease inference integration.
 
 ## Evidence and limitations
 
-The models were mainly trained on English plain text, and stated memory footprints do not guarantee specific throughput or latency. Benchmark scores are not clinical validation, chain-of-thought may contain harmful or fabricated content, and the limited safety testing does not cover all deployment risks.
+Training data is primarily English text (focused on STEM, coding, and general knowledge) with no multimodal support; benchmark comparisons are officially self-reported; the blog states the models cannot replace medical professionals or be used for diagnosis or treatment, and the CoT may contain hallucinations or harmful content so should not be shown directly to users.
 
 [Source](https://openai.com/index/introducing-gpt-oss)

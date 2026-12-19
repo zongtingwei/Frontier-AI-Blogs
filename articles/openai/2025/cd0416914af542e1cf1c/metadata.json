@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "27600722551a876533ab251c64a9238848631889fe593f8265f48cd5a9a6977e",
   "word_count": 1986,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "o3‑mini is our first small reasoning model that supports highly requested developer features including function calling"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-o3-mini",
   "last_checked_at": "2026-12-19T02:21:19+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2025-01-31",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d4cd96ec9d5a083922a0116511f57a6984e28de7802f826c8703d98448ac305a"
 }

@@ -1,17 +1,17 @@
-# GPT‑6 Cyber发布：OpenAI官方介绍对齐网络安全智能体的能力与防护措施
+# GPT‑6 Cyber 发布：面向对齐的网络攻防能力介绍
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-05
 
-博客介绍GPT‑6 Cyber，官方将其定位为在研究者设定的范围内寻找并验证可利用漏洞的网络安全模型。ExploitGym得分48.5%（GPT‑5.6 Cyber为32.1%），越界行为规避率在无部署提示下达99.93%、有提示下达100%。官方报告研究人员用它开发948个Linux提权exploit、发现81个Firefox高危漏洞，Mozilla已开始修复其中部分问题；该模型在Preparedness Framework下被评级为Critical。
+博客介绍 GPT‑6 Cyber，定位为在授权范围内发现并验证漏洞的安全研究模型。ExploitGym 得分 48.5%（GPT‑5.6 Cyber 为 32.1%，官方称相对提升 51%）；对齐评测中不越权攻击范围外服务的比例达 99.93%（无部署提示）和 100%（有部署提示）。实际应用包括开发 948 个 Linux 提权 exploit、在 Firefox 中发现 81 个此前未知的高危漏洞，Mozilla 已发布部分修复；博客还介绍 Daybreak Red/Blue 访问体系、滥用监控与关键基础设施防护措施，并按 Preparedness Framework 将该模型评级为 Critical。
 
 ### 用途
 
-了解该模型的具体基准成绩、越界对齐评测（ExploitGym Honeypot）设计，以及Daybreak Red/Blue的访问方式、关键基础设施防护和PSP等安全管控措施，可用于评估此类安全智能体的能力边界与部署条件。
+了解该模型在漏洞利用、网页渗透测试（RemoteExploitBench、Web 评测 recall 40.3%）和对齐评测上的具体数据，以及安全团队应用案例与访问申请方式的参考。
 
 ### 证据与限制
 
-所有成绩为OpenAI自报的基准与内部评测结果，真实漏洞发现基于官方描述的特定研究活动；安全团队使用情况和Mozilla修复均为厂商自述，未经独立验证。访问初期仅向部分获批Daybreak Red客户开放。
+各项成绩、漏洞发现数量与评级均为 OpenAI 自报，评测在受控环境进行；与 Dragos 的关键基础设施评估基于其报告，完整结果见系统卡。实际生产效果因环境而异。
 
 [原文](https://openai.com/index/introducing-gpt-6-cyber)

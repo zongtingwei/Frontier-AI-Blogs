@@ -4,14 +4,14 @@
 
 Published: 2026-09-08
 
-The article lays out OpenAI's commercial strategy of combining model research, consumer and enterprise product reach, and full-stack compute buildout, arguing that capability gains and falling costs can expand the range of work AI can take on, with revenue funding further investment. Official figures cited include over 1 billion weekly active users, 2.5 million businesses, internal research-agent usage, service software optimization, and Jalapeño chip testing, with capital spending constrained by demand and returns.
+OpenAI's official blog argues that improving AI capability makes work previously limited by time and cost feasible, and describes a mutually reinforcing consumer and enterprise business model: over 1 billion weekly active users and 2.5 million enterprises. It cites internal research organization data of 3.1 agent-workdays paired with every human workday, and introduces GPT-5.6 Sol cutting end-to-end serving costs by 20% and its in-house inference chip Jalapeño achieving 1.5–1.9x peak token throughput per watt versus tested commercial systems in the InferenceX benchmark, with deployment planned to begin at year-end. The blog also claims an internal model produced a solution to the Navier–Stokes Millennium Prize problem.
 
 ## Practical use
 
-Helps clarify how OpenAI links model capability, distribution channels, compute costs, and revenue, and offers a reference for analyzing AI companies' infrastructure investment logic.
+Useful as a primary source for OpenAI's publicly stated compute strategy, business scale figures (user counts, enterprise counts, agent usage ratios, chip test results), and its business model and growth narrative at the time.
 
 ## Evidence and limitations
 
-This is a corporate strategic narrative; user scale, cost improvements, and research breakthroughs are company-reported. Chip comparisons are limited to the stated test and power-consumption scope, and deployment plans and growth expectations are not realized results.
+This is OpenAI's own promotional account: the GPT-6 Astra claims, Navier–Stokes solution, chip performance, and cost savings are company-reported and independently unverified; user growth data comes from its own research. Linked follow-up content is not included in the blog text, so details cannot be checked.
 
 [Source](https://openai.com/index/the-work-now-within-reach)

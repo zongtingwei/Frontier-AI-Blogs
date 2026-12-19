@@ -26,7 +26,7 @@
   "word_count": 531,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/symposium-2019",
   "last_checked_at": "2026-12-19T02:21:55+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   ],
   "page_published_at": "2019-06-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a7b651e0701b5557cf7f7776503fd80c121155df0c6451ccb892039482f030f8"
 }

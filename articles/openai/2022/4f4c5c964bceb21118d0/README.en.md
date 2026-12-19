@@ -4,14 +4,14 @@
 
 Published: 2022-06-09
 
-Starting from forward computation, backpropagation, and parameter updates, the post explains how data, pipeline, tensor parallelism, and mixture-of-experts distribute large-model training, and discusses microbatching to reduce pipeline idle time. It then covers sequence parallelism, activation recomputation, mixed precision, data offloading, memory-efficient optimizers, and compression, explaining their trade-offs among memory, communication, and compute overhead.
+An OpenAI blog post surveys the main methods for parallelizing large-model training across multiple GPUs: data parallelism replicates parameters on multiple GPUs that process different data subsets and average gradients before synchronized updates; pipeline parallelism splits layers across GPUs and uses microbatches to reduce idle bubbles; and tensor parallelism splits matrix multiplications by rows or columns, with examples such as Megatron-LM, PTD-P, and sequence parallelism. It also covers Mixture-of-Experts, where gating activates only part of the weights, and memory-saving strategies including checkpointing, mixed-precision training, offloading (e.g., ZeRO), memory-efficient optimizers (Adafactor), and compression (e.g., Gist).
 
 ## Practical use
 
-Works as a conceptual map of distributed training, helping choose techniques for further study based on model size, memory capacity, communication cost, and device utilization.
+Helps ML engineers systematically understand the principles, costs, and representative implementations (GPipe, PipeDream, Megatron-LM, GShard, Switch Transformer) of the four parallelism strategies, plus concrete methods for reducing memory usage—useful for designing large-scale distributed training setups or interview preparation.
 
 ## Evidence and limitations
 
-It is a technical overview with no optimal configuration applicable to all models and clusters; the benefits of each method depend on model architecture, hardware, and implementation.
+The post is conceptual with no performance data or code; it assumes GPU training while noting the ideas apply to other accelerators, and only generally notes that asynchronous synchronization hurts learning efficiency and synchronous methods are used in practice. The post ends with OpenAI recruiting information.
 
 [Source](https://openai.com/index/techniques-for-training-large-neural-networks)

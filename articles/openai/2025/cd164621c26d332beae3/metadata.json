@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "257ad29c0cee8645ed412a134560eb7378914abea636c40475c05b78cd0a9e93",
   "word_count": 1308,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It helps ChatGPT understand your work context right away, so it can be more useful with tasks like drafting plans, compiling reports, or catching up on a new project"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-company-knowledge",
   "last_checked_at": "2026-12-19T02:20:56+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2025-10-23",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "242fc4f767352096576c6540bea5f49673a369b8564776748d49e71540b05b86"
 }

@@ -28,11 +28,15 @@
   "page_published_at": "2026-10-01",
   "content_hash": "1a33a8c6c8bc1bdf73ae5845c88eca921e8e71a8f57279a2d3946a1e5df6f28b",
   "word_count": 761,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "productivity": "prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-den-family-social",
   "last_checked_at": "2026-12-19T02:20:00+00:00",
   "etag": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "428c74f5940286b41ae43f9b493f5864876c2f48c911bb0ce255f30a81ceb89a"
 }

@@ -1,30 +1,29 @@
 ---
 article_id: eea6230f612ad1136377
-source_content_hash: c87d821aa321dffb13de5f5908555d8a58a4d9cc6bf66b2d78f79d3a2774b749
-source_summary_hash: 6ea72ec2ea121173a3236bd97248f71a65727f6ad88044a79f580de1b4d1381b
-generated_at: '2026-11-13T10:48:44+00:00'
+source_content_hash: 0ebd8511461a50609e413060f505f55aa415911935f46c85e3f9f405e062fcbd
+source_summary_hash: edbc0c8da546728c902f3b3835b65dd5f4ac9e0e3909b77508675681a2ba6dda
+generated_at: '2026-12-19T06:35:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The tool-search configuration reduced total token usage by 47% while
-  achieving the same accuracy.
+source_anchor: Our most capable and efficient frontier model for professional work
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: cf376bd1e27e191e759fd6ab9b9db9233c7d1ce066727971b63ba27e139a3f36
+  checked_at: '2026-12-19T06:37:08+00:00'
+  input_hash: f7991b913327df59436691f547570eb34e38edcf4ea4f711f8fbc3c754bc24d9
 ---
 
 # Introducing GPT-5.4
 
-GPT-5.4 launched at the time of writing for ChatGPT, API, and Codex, with highlights including professional document work, native computer use, tool search, and up to one million token context in the API and Codex. Official reported results: 83.0% GDPval win-or-tie rate and 75.0% OSWorld-Verified success; in the specified MCP Atlas test, tool search cut token usage by 47% at equal accuracy. The article also covers interaction guidance, cybersecurity safeguards, and the pricing and availability at launch.
+OpenAI released GPT-5.4, available in ChatGPT (GPT-5.4 Thinking), the API, and Codex, combining the coding ability of GPT-5.3-Codex with reasoning and professional work capabilities, plus native computer use for a general model for the first time; Codex experimentally supports up to 1M token context. The model scores 83.0% win-or-tie rate on GDPval (vs. 70.9% for GPT-5.2), 75.0% on OSWorld-Verified, and 87.3% average on an internal investment banking modeling task; factual error rate per statement drops 33% versus GPT-5.2, and a tool search configuration cuts token usage by 47% across 250 MCP Atlas tasks. API pricing is $2.50/M input tokens and $15/M output tokens, with the Pro tier at $30/$180.
 
 ## Practical use
 
-Useful for comparing capability requirements across office work, coding, and cross-application agents, and for understanding how on-demand tool definitions reduce context overhead.
+Readers can learn how to use new features like mid-conversation steering, tool search, and original-resolution image input detail levels, when each applies, and how to weigh pricing, context windows, and benchmark scores when choosing between API, Codex, or ChatGPT model versions; developers can also review the CoT controllability assessment to understand safety features.
 
 ## Evidence and limitations
 
-Figures come from official research-environment benchmarks, affected by reasoning effort, tools, and search conditions; BrowseComp comparisons also involve different test dates and blocking lists. Benchmark scores don't equal production productivity, and million-token context doesn't guarantee accurate retrieval throughout.
+Benchmarks were run in research settings (reasoning effort set to xhigh unless noted) and may differ slightly from production; GPT-5.2 used a lower reasoning effort in the GDPval comparison, BrowseComp scores are not fully comparable due to differing test dates and blocklists, and GPT-5.3-Codex's OSWorld score relies on a new API parameter that preserves original image resolution. Latency figures are offline simulated estimates influenced by many factors, and token efficiency comparisons are based on specific dataset samples.
 
 [Source](https://openai.com/index/introducing-gpt-5-4)

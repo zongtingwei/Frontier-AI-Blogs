@@ -1,17 +1,17 @@
-# ChatGPT Team：面向团队的自助订阅方案
+# OpenAI 发布 ChatGPT Team：面向小团队的自助订阅方案
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-01-10
 
-文章介绍当时推出的 ChatGPT Team 自助方案，提供 GPT‑4、DALL·E 3、高级数据分析、团队工作区及管理工具，并声明企业数据和对话不用于模型训练。团队可无需编程创建和共享定制 GPT，服务于项目管理、入职培训、代码与数据分析等流程；当时价格为年付每用户每月25美元、月付30美元，文内2025年更新说明其更名为 ChatGPT Business。
+OpenAI 推出面向团队的自助订阅计划 ChatGPT Team（2025年8月29日更新改名为 ChatGPT Business，功能与定价不变）。方案包含 32K 上下文的 GPT-4、DALL·E 3、GPT-4 with Vision、Browsing 和 Advanced Data Analysis 等工具（消息上限更高）、团队协作工作区、管理员控制台，以及创建和共享自定义 GPT 的能力。官方声明不在业务数据或对话上训练模型。定价为按年付费每用户每月25美元，按月付费30美元。
 
 ### 用途
 
-可用于了解团队订阅的历史产品定位，以及共享定制助手、工作区管理和数据使用承诺如何支持企业内部协作。
+了解当时 ChatGPT Team 的具体功能、数据隐私承诺和定价，可用于对比团队级 AI 订阅方案的功能差异，或在团队内规划自定义 GPT 的共享使用方式。
 
 ### 证据与限制
 
-功能、价格和更名说明仅反映文章对应时点。文中引用的效率研究针对获得 GPT‑4 使用权限的咨询员工，并非 ChatGPT Team 的直接效果评估；医院案例也不构成临床疗效证据。
+效率数据引自哈佛商学院对波士顿咨询集团员工的研究（任务完成快25%、质量高40%），属于单一企业情境的实验结果；客户引用为个案自述。产品名称与定价以博客发布时为准，后续已有更名。
 
 [原文](https://openai.com/index/introducing-chatgpt-team)

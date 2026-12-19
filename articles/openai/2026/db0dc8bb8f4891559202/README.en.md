@@ -4,14 +4,14 @@
 
 Published: 2026-12-14
 
-Skydive is a computer-use interface in the ChatGPT macOS desktop app that turns voice or text instructions into real-time screen actions. It replaces the traditional screenshot loop with a continuous video stream; OpenAI's tests report about 2 minutes per task on the OSWorld 2.1 benchmark, roughly 5x faster than the previous ChatGPT computer use, versus a human median of 1.6 hours per task. Users can take over by moving the mouse at any time, and the system pauses for confirmation before actions like sending messages or permanently deleting files.
+Skydive is a real-time computer-control interface for the ChatGPT macOS desktop app that turns voice or text commands into on-screen actions. It replaces the previous screenshot loop with continuous video and audio streams; OpenAI reports Default mode is 17x faster and Fastest mode 26x faster than existing ChatGPT computer use, with roughly 2 minutes per task on the OSWorld 2.1 benchmark (down from 11 minutes), accuracy comparable to GPT-6.1 Terra, and a reported human median of 1.6 hours per task. Users enable it via an icon in the bottom-left of the desktop app and can exit anytime via the stop button, double-tapping escape, or a shortcut.
 
 ## Practical use
 
-Readers can learn how to access Skydive, how voice and text input work together, the weekly usage-hour limits across subscription plans, and the official privacy and security measures (screen images and audio are not retained), helping them decide whether to enable the feature.
+Explains how Skydive works, usage quotas by subscription tier (e.g., Pro 100 gets 5 hours per week, Pro 500 Default gets 25 hours per week), privacy and safety mechanisms, and how to start sessions, adjust mouse speed, and take over control mid-task.
 
 ## Evidence and limitations
 
-The speed figures come from OpenAI's self-reported tests. Availability is limited to macOS Pro users outside the EEA, UK, and Switzerland and Business Premium users globally; speed is still constrained by app or web responsiveness, and there is no Windows version yet.
+At launch it is available only to Pro users outside the EEA, UK, and Switzerland and to Business Premium users worldwide; Windows and other regions were not yet supported, and Fastest mode is limited to Pro 500 users. The OSWorld 2.1 figures are company-reported; Skydive still waits on app and web responsiveness, some apps throttle actions, and while screen images, video, and audio are not stored, prompt transcripts, screen-text summaries, and action records may be retained when safety checks are triggered.
 
 [Source](https://openai.com/index/meet-skydive)

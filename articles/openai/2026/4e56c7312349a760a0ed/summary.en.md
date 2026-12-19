@@ -1,30 +1,30 @@
 ---
 article_id: 4e56c7312349a760a0ed
-source_content_hash: 33253d100d223eaa4f7ce53195f8d9a0567e6426baf0c553d0e264d7be55e3fb
-source_summary_hash: 485d79705d1e798e11bfb718584bd23a6bb7fdf99312f2b1c09cdac00f6d0578
-generated_at: '2026-11-13T10:42:03+00:00'
+source_content_hash: b66be411baa822ec1ff73be5149891f7f3fedf86622668c6d7d78d270bf3be75
+source_summary_hash: 94501923a2e61b3c8be4346c770ef089e4556f3cc91a31a9eacfe7981f156a08
+generated_at: '2026-12-19T06:34:39+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: GPT‑4.1 handles most real-time voice and chat traffic. GPT‑5.6 Luna
-  remains in the production stack
+source_anchor: Ringg’s agents now handle more than 7 million connected calls each
+  month
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:51:37+00:00'
-  input_hash: e008c733c90834590665dad07752825e6ef9ab485fa9fd0527e506e5c3b86d6b
+  checked_at: '2026-12-19T06:36:49+00:00'
+  input_hash: c421a766ef072d79385b47b55e46564a615039d6b717196113b0c9f4efacf7a5
 ---
 
 # Ringg's AI agents resolve up to 65% of customer calls with OpenAI
 
-The article describes Ringg building customer service agents across voice, chat, WhatsApp, and web using model routing, enterprise knowledge retrieval, and tool orchestration, handing off to humans with a summary when needed. The company reported handling more than 7 million connected calls per month with up to 65% of routine requests resolved without human involvement; after moving some real-time tasks to GPT-5.6 Luna, model costs fell by about 90%, though most real-time traffic is still handled by GPT-4.1.
+Ringg is a voice and chat agent platform serving large consumer enterprises in India, using models like GPT-5.6 across voice, chat, WhatsApp, and web channels. Its agents handle over 7 million connected calls monthly, automatically resolving up to 65% of routine customer requests with an average customer satisfaction of 4.8. The company migrated some real-time workloads from GPT-4.1 to GPT-5.6, cutting model costs by roughly 90%, while maintaining quality through production evaluations, per-model routing, and ~80k-token context summarization.
 
 ## Practical use
 
-It provides practical reference for customer service systems on dividing work across models, evaluating on past conversations, gradual small-traffic rollouts, long-context summarization, and failover.
+Offers enterprise-grade agent deployment practices such as multi-model task routing, offline evaluation plus small-scale gradual rollout, and endpoint latency monitoring, along with concrete results from customers like Policybazaar, Practo, and Groww—useful for building multi-channel customer service agent systems.
 
 ## Evidence and limitations
 
-Resolution rates, costs, and satisfaction are enterprise case reports, and metric definitions vary across customers. The 90% cost reduction applies only to model costs for selected tasks, the browser agent and cross-channel context layer remain development directions, and the medical appointment case does not represent clinical efficacy.
+The data is a vendor-reported case published by OpenAI; the 90% cost reduction applies only to selected workloads, and resolution and customer outcome figures are reported by the companies involved without independent auditing. The browser agent and cross-channel context layer were still under development at the time.
 
 [Source](https://openai.com/index/ringg)

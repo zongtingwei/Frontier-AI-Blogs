@@ -27,9 +27,15 @@
   "language": "en-US",
   "content_hash": "2b435c34e041e700683f1f407bc3cff6d694dd0171921707dc78db210fd90e80",
   "word_count": 2097,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5‑Codex is a version of GPT‑5 further optimized for agentic software engineering in Codex.",
+    "productivity": "It’s trained on complex, real-world engineering tasks such as building full projects from scratch, adding features and tests, debugging, performing large-scale refactors, and conducting code reviews."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-upgrades-to-codex",
   "last_checked_at": "2026-12-19T02:21:01+00:00",
   "last_error": null,
@@ -56,5 +62,6 @@
   "page_published_at": "2025-09-15",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ff4f8cd23c7c092a87cfc7bf95580bf3308a401e4b8856a90caa810943d15187"
 }

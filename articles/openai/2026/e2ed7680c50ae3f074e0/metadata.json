@@ -28,9 +28,13 @@
   "language": "en-US",
   "content_hash": "1ec4ad1247f72a877045eb14b7149b3e6dc8901676c899c759a185c21fc553ca",
   "word_count": 5419,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "an exec can ask ChatGPT to read hundreds of Slack channels, documents, missives, and code files from across her company, and then answer questions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-future-of-the-firm",
   "last_checked_at": "2026-12-19T02:19:50+00:00",
   "last_error": null,
@@ -65,5 +69,6 @@
   "page_published_at": null,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "99fa070a222ff6f0376d72d543647a550bfa43b579a6df1e19a0dc10f97dd08c"
 }

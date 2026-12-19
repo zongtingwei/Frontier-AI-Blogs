@@ -1,22 +1,28 @@
 ---
 article_id: bb84cd80ed2345759045
-source_content_hash: 8d9ca2e91277ebc0b3b053e1ea9ea7bbf7deab22c77fe9637f8a518324e3117c
-generated_at: '2026-11-13T07:38:51+00:00'
+source_content_hash: 9527f6f799f5f62f905431a9c356b0e221cc01d5dc075d9147ef2e972868f1d7
+generated_at: '2026-12-19T06:32:55+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d5e260ddd6530
-source_anchor: Today, we’re introducing OpenAI for Nonprofits, a new initiative to
-  enhance the accessibility of our tools
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9527f6f799f5f62f9054
+source_anchor: nonprofit organizations can now access ChatGPT Business (formerly ChatGPT
+  Team) at a discounted rate of 20% off
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:55+00:00'
+  source_content_hash: 9527f6f799f5f62f905431a9c356b0e221cc01d5dc075d9147ef2e972868f1d7
+  reading_scope: full_text
 ---
 
-# OpenAI 推出非营利组织支持计划
+# OpenAI for Nonprofits 计划介绍：非营利组织折扣方案
 
-文章介绍通过订阅折扣降低非营利组织使用 ChatGPT 的门槛，并列举资助申请、法律援助文档整理、公共卫生数据分析和教育资源筛选四类案例。正文保留最初 Business 八折、Enterprise 五折的方案，页首2026年2月更新则称最高可减免75%；案例强调 AI 辅助工作人员处理材料与分析，而非替代专业判断。
+OpenAI 官方博客介绍面向非营利组织的 OpenAI for Nonprofits 计划：ChatGPT Business（当时称 ChatGPT Team）月付或年付方案可享 20% 折扣，大型非营利组织可联系销售团队获得 ChatGPT Enterprise 五折优惠；2026 年 2 月更新称折扣最高可达 75%。方案包含 GPT-4o 等高级模型、自定义 GPT、协作工作区及管理工具。博客还列出 Serenas、GLIDE 法律诊所、THINK 南非和 Team4Tech 四个使用案例，涉及撰写资助申请书、现场审阅法律文件、健康数据分析及 EdTech 资源初筛。
 
-**阅读价值：**为非营利组织识别可试点的行政与知识工作场景提供具体案例，也便于区分原始优惠与页面后续更新。
+**阅读价值：**帮助非营利组织了解当时的折扣资格、 contacting 销售团队的申请路径，以及各规模组织用 ChatGPT 提升资助申请、法律援助、数据分析与资源筛选效率的具体做法。
 
-**证据与限制：**案例来自官方及相关组织的叙述，缺少对照评估，不能据此推断法律服务质量、公共卫生结局或学习效果提升；文中优惠不代表当前适用条件。
+**证据与限制：**折扣比例以博客发布时及 2026 年 2 月更新为准，实际价格需联系销售确认；四个案例为组织自述的使用效果，无独立评测数据。
 
 [原文](https://openai.com/index/introducing-openai-for-nonprofits)

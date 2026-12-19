@@ -1,17 +1,17 @@
-# Unify engineers growth by using the right model for every task
+# Unify drives GTM growth by matching the right model to every task
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-06-24
 
-Unify treats sales lead generation as an unstructured data search problem, using o3 to detect company signal events, GPT-4.1 to plan research, CUA to operate dynamic web pages, and GPT-4o to synthesize information and write personalized emails. The team evaluated upstream reasoning and planning quality against real sales scenarios. The article reports the system at the time contributed 30% of the company's own sales-opportunity pipeline and supported large-scale lead generation for customers.
+Unify treats go-to-market as a search problem over large volumes of unstructured data, built on three components: an o3-driven Observation Model that continuously monitors high-signal events at target companies, a research agent using GPT-4.1 for planning, the Computer-Using Agent (CUA) for dynamic browsing, and GPT-4o for synthesis, plus a copywriting module using GPT-4o to generate highly personalized email drafts. The team built structured evaluations around reasoning quality rather than just accuracy or latency, finding o3 strong at two to three rounds of reasoning, while CUA enables UI-level operations that static scraping cannot perform.
 
 ## Practical use
 
-Offers a reference for splitting model responsibilities across signal detection, planning, browsing, and writing, and for designing evaluations tied to downstream business impact.
+Shows how to select and evaluate different models per task characteristic (signal detection, planning, dynamic browsing, copy synthesis), and offers a reference for making sales prospecting engineering-driven, observable, and iterable.
 
 ## Evidence and limitations
 
-Business figures are self-reported enterprise case data without controls or attribution analysis. The lede says a 30% increase while the body says 30% of its own pipeline—these framings should not be conflated; sales-opportunity amounts are also not closed revenue.
+The 30% pipeline share and hundreds of millions of dollars in annual customer pipeline are Unify's self-reported business results without independent verification. Evaluation details and effectiveness apply only to its GTM context and may not transfer to other domains.
 
 [Source](https://openai.com/index/unify)

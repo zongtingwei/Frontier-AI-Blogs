@@ -41,7 +41,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/team-plus-plus",
   "last_checked_at": "2026-12-19T02:22:18+00:00",
   "etag": null,
@@ -90,5 +90,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "cec9dba80fea71466031320640093993750971cf5c0a4a84e11bf80fa9fbcdd4"
 }

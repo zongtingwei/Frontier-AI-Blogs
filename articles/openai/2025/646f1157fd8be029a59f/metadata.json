@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "9871eb55370328bc8422d9c505d5f22ff367a7911887347c3aeb25e5201f1fff",
   "word_count": 3208,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we’ve observed that large-scale reinforcement learning exhibits the same **“more compute = better performance**” trend observed in GPT‑series pretraining"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-o3-and-o4-mini",
   "last_checked_at": "2026-12-19T02:21:13+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   "page_published_at": "2025-04-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "67b1a35d6affc3ca778da50c4b2ed8c85ec7c32d730632e2ed36d0e0e441deb7"
 }

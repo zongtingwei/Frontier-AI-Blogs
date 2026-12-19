@@ -1,29 +1,29 @@
 ---
 article_id: dfe7e0c6ff3981408b54
-source_content_hash: 85ed4834e30003afb8b7ec7f5ee825f1f2371d3d494ab8f60198db1db639fa00
-source_summary_hash: 5045a18351bf37aba7044564dedda18f5a642cc7ad2614acaefbf12902b7cdfb
-generated_at: '2026-12-12T02:42:45+00:00'
+source_content_hash: cc8d32d69dcf24bb5c42033a2eac18159a0c6dd25191f90c7ab3ae0b047c2a78
+source_summary_hash: 6f41112a4d611016f7a4b01de93c782b0294c0f3da612619b006c37297502e1e
+generated_at: '2026-12-19T06:35:00+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: it achieves a state-of-the-art accuracy of 82.7%
+source_anchor: GPT‑5.5 matches GPT‑5.4 per-token latency in real-world serving
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:43:32+00:00'
-  input_hash: 2a1f15925699e1d4f3a05ba27dcb4d24c7fd0ebf3dc3dddc89555c01b6e4821b
+  checked_at: '2026-12-19T06:37:08+00:00'
+  input_hash: dad0e383dc7f179c0df88c54d2b8a9773da4a2328ec8103d77ec25275b3da4ea
 ---
 
 # Introducing GPT-5.5
 
-OpenAI's blog announces GPT-5.5 and GPT-5.5 Pro, focused on agentic coding, computer use, knowledge work, and research workflows. Officially reported scores include 82.7% on Terminal-Bench 2.0, 58.6% on SWE-Bench Pro, 84.9% on GDPval, and 78.7% on OSWorld-Verified, with improvements over GPT-5.4 on GeneBench, BixBench, and FrontierMath, while serving at GPT-5.4's per-token latency and using fewer tokens for the same Codex tasks. On safety, cyber and bio-chemical capabilities are rated High, stricter cyber risk classifiers were deployed, and Trusted Access for Cyber opens access to vetted defenders.
+OpenAI released GPT-5.5 and GPT-5.5 Pro, claiming improvements over GPT-5.4 in agentic coding, computer use, knowledge work, and early-stage research, while matching GPT-5.4's per-token latency in real-world serving and consuming fewer tokens. Reported benchmarks include Terminal-Bench 2.0 at 82.7%, SWE-Bench Pro at 58.6%, GDPval at 84.9%, OSWorld-Verified at 78.7%, GeneBench at 25.0%, and BixBench at 80.5%, plus an internal example of an asymptotic proof about off-diagonal Ramsey numbers found under Lean verification. Cybersecurity and bio/chemical capabilities were rated High (not Critical) under the Preparedness Framework and deployed with stricter classifiers, red-teaming, and feedback from roughly 200 early partners.
 
 ## Practical use
 
-Provides official benchmark data on coding, long context, tool use, and cybersecurity, plus API pricing ($5 per million input tokens, $30 output) and availability, and OpenAI's deployment and trusted-access policy for high cyber capability, useful for deciding whether to adopt the model in engineering and research workflows.
+Readers can assess GPT-5.5's capabilities, benchmark scores, pricing (early API pricing of $5 per million input tokens and $30 per million output tokens with 1M context; 400K context in Codex), subscription tiers, and security restrictions, and decide whether to adopt the model or apply for Trusted Access for Cyber.
 
 ## Evidence and limitations
 
-The content is officially self-reported benchmark results and early tester feedback; evaluations ran in research settings at xhigh reasoning effort and may differ from production outputs. Some labs have pointed to evidence of memorization in SWE-Bench Pro, and scientific cases (such as a Ramsey number proof and gene expression analysis) are individual examples, not general or causal conclusions.
+Evaluations were run by OpenAI itself, with some results from internal evals (e.g., Expert-SWE, investment banking modeling tasks); SWE-Bench Pro is flagged for memorization evidence, and the Tau2-bench telecom result used an untuned prompt with GPT-4.1 as the user model. The research and math examples are early tests and single instances, and Graphwalks 1M-token long-context scores remain clearly below short-context performance.
 
 [Source](https://openai.com/index/introducing-gpt-5-5)

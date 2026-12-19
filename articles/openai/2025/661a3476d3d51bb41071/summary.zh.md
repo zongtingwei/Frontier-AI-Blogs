@@ -1,22 +1,27 @@
 ---
 article_id: 661a3476d3d51bb41071
-source_content_hash: ee7279044f741c2afb5d55bac14a7d2820194c14be554e73a4a3d1fc566c3a48
-generated_at: '2026-11-13T07:22:18+00:00'
+source_content_hash: df7449b14d5123f821181c94289a648d51b8373da972e96f43dca70dacca6f97
+generated_at: '2026-12-19T06:32:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dc6ea522bac052
-source_anchor: The model is also a big leap forward in controllability, able to follow
-  intricate instructions
+method: api_reading
+generator: glm-5.3-flash
+batch_id: df7449b14d5123f82118
+source_anchor: Sora 2 can do things that are exceptionally difficult
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:29+00:00'
+  source_content_hash: df7449b14d5123f821181c94289a648d51b8373da972e96f43dca70dacca6f97
+  reading_scope: full_text
 ---
 
-# Sora 2 发布：视频音频生成与社交创作应用
+# Sora 2 发布：视频与音频生成模型及配套 iOS 社交应用
 
-文章介绍 Sora 2 在物理一致性、多镜头状态保持、指令控制及同步声音生成上的改进，强调模拟动作失败也是世界模拟能力的一部分。配套 Sora iOS 应用当时支持创作、混剪和通过 characters 功能引入个人形象，并介绍形象授权撤回、信息流控制及青少年保护措施。官方同时承认模型仍常出错；页面更新注明，Sora 产品自 2026 年 4 月 26 日起已不再提供。
+博客介绍 OpenAI 发布视频与音频生成模型 Sora 2，官方称其为视频领域的“GPT-3.5 时刻”：相比以往模型更遵循物理规律（如投篮不中会弹框而非瞬移），可跨镜头遵循复杂指令并保持世界状态，还能生成语音、音效，并将真人形象与声音插入生成场景。同步推出基于 Sora 2 的 iOS 社交应用 Sora，支持创建、 remix 与“characters”功能，初始在美国和加拿大以邀请制上线，ChatGPT Pro 用户可在 sora.com 使用 Sora 2 Pro。博客还说明青少年使用限制、家长控制、形象授权管理等安全措施。
 
-**阅读价值：**可用于研究视频生成产品如何结合模型能力、人物形象授权和社交分发设计，以及世界模拟目标如何转化为创作体验。
+**阅读价值：**了解 Sora 2 当时的能力描述、产品形态（iOS 应用、sora.com、API 计划）与上线范围，以及平台在推荐算法、青少年保护和肖像授权方面的设计思路，可用于研究当时视频生成产品的功能与治理方案。
 
-**证据与限制：**能力描述主要来自官方演示和定性判断，未给出标准化对照评测；关于社交关系和用户福祉的表述属于目标或内部反馈，不能视为已验证效果。
+**证据与限制：**文中能力描述与物理遵循性均为 OpenAI 自报示例，未附第三方评测；应用初始仅在美国和加拿大邀请制推出，存在算力限制。文中明确注明：截至 2026 年 4 月 26 日，Sora 产品已不再可用。
 
 [原文](https://openai.com/index/sora-2)

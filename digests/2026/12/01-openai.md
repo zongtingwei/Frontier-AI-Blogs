@@ -47,7 +47,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2023&#8209;03&#8209;14 | [GPT‑4](https://openai.com/index/gpt-4-research) | [↗](https://openai.com/index/gpt-4-research) |
+| 2023&#8209;03&#8209;14 | [GPT-4 发布：多模态能力、基准评测与安全措施官方介绍](../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) | [↗](https://openai.com/index/gpt-4-research) |
 
 </details>
 

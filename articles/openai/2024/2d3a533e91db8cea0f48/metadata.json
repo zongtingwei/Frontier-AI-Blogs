@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "0bf6f7e5c4db36b00e3aea90c23bd45dc81b1825f41514810832e9c124d71ab6",
   "word_count": 1615,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hello-gpt-4o",
   "last_checked_at": "2026-12-19T02:21:29+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2024-05-13",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8bf1c35fca6b1174c021397266d4a02f97655a886e6cd9cfb789168d14ca9e89"
 }

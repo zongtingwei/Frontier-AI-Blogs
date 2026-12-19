@@ -1,21 +1,27 @@
 ---
 article_id: b68785e0ad8b53a8b766
-source_content_hash: 44be77cf6a2c4b32b1b532db77e36baa6743fc8131a1443015bb2e7cdacf53d7
-generated_at: '2026-11-13T07:11:42+00:00'
+source_content_hash: 8d41ac7c0a2453433256baf805f5c6372933ef2b8004922015787a7fe4770110
+generated_at: '2026-12-19T06:32:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6ec0e6daef2db5
-source_anchor: The current free period runs through June 2028.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8d41ac7c0a2453433256
+source_anchor: Free for verified U.S. K–12 educators through June 2028
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:11+00:00'
+  source_content_hash: 8d41ac7c0a2453433256baf805f5c6372933ef2b8004922015787a7fe4770110
+  reading_scope: full_text
 ---
 
-# 面向教师的免费版 ChatGPT
+# ChatGPT for Teachers：面向教师的免费工作区
 
-文章宣布推出 ChatGPT for Teachers，当时承诺向通过验证的美国 K–12 教育工作者免费开放至2028年6月。工作区整合 GPT‑5.1 Auto、搜索、文件上传、连接器和图像生成，支持备课、共享项目及自定义 GPT 协作，并提供角色权限和 SAML SSO 管理。官方称共享内容默认不用于模型训练，设计上支持学生数据保护及学校满足 FERPA 要求，同时配套教师培训资源与学区反馈合作。
+博客介绍 ChatGPT for Teachers，一款面向美国K–12教育工作者的安全ChatGPT工作区，经认证的教育者可免费使用至2028年6月。教师可用GPT‑5.1 Auto无限消息、搜索、文件上传、Canva和Google Drive/Microsoft 365连接器等工具备课与协作；默认不将共享内容用于模型训练，并支持FERPA合规。学校与学区管理者可认领域名集中管理账号，配角色访问控制和SAML SSO。
 
-**阅读价值：**帮助教师和学区了解当时的申请资格、备课协作方式及账号管理选项，为教育场景试点提供参考。
+**阅读价值：**了解该产品的适用对象、免费期限、核心功能和管理端控制方式；文中还提供若干教师已验证的实用提示词示例（如按目标生成单元计划、生成不同水平的学生范文），可直接试用。
 
-**证据与限制：**免费政策限定身份、地区和期限，后续价格当时尚未确定；教师节时说法来自自报，文中没有证明学生学习成效提升，也未提供独立合规审计结果。
+**证据与限制：**免费仅限经SheerID认证的美国K–12教育者，至2028年6月，之后可能调整定价；功能与条款为博客发布时表述，可能变化。教师每周节省时间的说法引自Gallup调查，属用户自报数据。
 
 [原文](https://openai.com/index/chatgpt-for-teachers)

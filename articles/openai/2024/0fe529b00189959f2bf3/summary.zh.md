@@ -1,22 +1,28 @@
 ---
 article_id: 0fe529b00189959f2bf3
-source_content_hash: e67b22f6f40fc2b4ea3988c2b514b128ecaea704e91f0fa14bf089b8dbce1d26
-generated_at: '2026-11-13T07:34:25+00:00'
+source_content_hash: de55db76aba4f3325fbfe418b9418e1788c64f3afd0176e11aea48e200d19121
+generated_at: '2026-12-19T06:32:54+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ddbfdad3331ee0
-source_anchor: This flexibility allows Rox to deploy cost-effective models for data
-  processing while reserving higher-tier models
+method: api_reading
+generator: glm-5.3-flash
+batch_id: de55db76aba4f3325fbf
+source_anchor: agents monitor accounts; during work hours, they make reps 50% more
+  productive
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:54+00:00'
+  source_content_hash: de55db76aba4f3325fbfe418b9418e1788c64f3afd0176e11aea48e200d19121
+  reading_scope: full_text
 ---
 
-# Rox 全面采用 OpenAI 构建销售智能体平台
+# Rox 基于 OpenAI 模型构建 AI 销售收入平台
 
-文章介绍 Rox 以数据、智能和交互三层架构整合销售资料，按任务分配不同模型，并让持续运行的智能体监测客户账户、处理重复工作与准备会前简报。团队从开放式聊天转向适配具体账户和流程的可配置平台，强调数据基础与快速迭代。案例称客户每周节省超过八小时，客户互动增加 35%，测试客户的销售认可商机管道规模增至两倍。
+博客介绍销售平台 Rox 采用 OpenAI API 的三层架构：数据层用 GPT-4o mini 统一分散数据，智能层用中档模型做推理和任务排序，交互层用 GPT-4o 与 Realtime API 生成邮件、管理 LinkedIn 外联并生成语音会议简报。核心是常驻的 Rox Agent Swarm，为每个账户持续监控并处理重复任务。官方数据显示客户每周节省 8 小时以上、客户互动提升 35%，Beta 客户销售认可管道翻倍，七个月内企业账户从零增至 25 个。
 
-**阅读价值：**为销售类 AI 应用提供任务分层选模、上下文管理及围绕实际工作流程设计产品的参考。
+**阅读价值：**了解如何按任务复杂度分层选用不同 OpenAI 模型以平衡成本与能力，以及 Rox 团队提出的先打好数据层、专注应用层、快速迭代的开发经验，可参考用于企业 AI 应用架构设计。
 
-**证据与限制：**效率与业务收益均为企业或客户自报，缺少样本、对照和统计方法；商机管道增长不能等同于收入或投资回报翻倍，“让每个销售成为前 1%”属于宣传表述。
+**证据与限制：**效率提升、管道回报等均为 Rox 自报或 Beta 客户反馈，非独立评测；功能与数据为发布时官方描述。
 
 [原文](https://openai.com/index/rox)

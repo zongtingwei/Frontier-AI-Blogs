@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "2e5ab4c0c940310e82635e6e3d9442c4faad9075e403b350c4c17eb13facfeeb",
   "word_count": 1365,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help teams develop research, financial models, and customized client materials"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-financial-services",
   "last_checked_at": "2026-12-19T02:20:08+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-09-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "5e2301cd574a5b0af5300c69ca5c693a4a4cec904cec5d689e407796c6a7ff46"
 }

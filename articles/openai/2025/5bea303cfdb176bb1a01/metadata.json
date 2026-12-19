@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "a4065c88c4562ae15f106e134f374206137e1b70e6b7fe819716534ece6b19f1",
   "word_count": 1294,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "For the first time, GPT‑5.1 Instant can use adaptive reasoning to decide when to **think before responding** to more challenging questions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1",
   "last_checked_at": "2026-12-19T02:20:51+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "page_published_at": "2025-11-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3ac0a458f05f9878ac3d49519eb59b0255d45894502c414d5fc5c8d4d3f1405c"
 }

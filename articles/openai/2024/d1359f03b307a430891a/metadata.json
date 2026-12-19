@@ -30,9 +30,13 @@
   "language": "en-US",
   "content_hash": "2ed4e3b68f9a6f217a2821a00991240b87130b1a9c8930994281bd7464a46417",
   "word_count": 2109,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a new large language model trained with reinforcement learning to perform complex reasoning"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-reason-with-llms",
   "last_checked_at": "2026-12-19T02:21:29+00:00",
   "last_error": null,
@@ -75,5 +79,6 @@
   ],
   "page_published_at": "2024-09-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8e9770bba6e69f2a567ed7341b10a241082a00fce1f69d5bb06aa714e204128a"
 }

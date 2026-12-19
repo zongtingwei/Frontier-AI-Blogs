@@ -46,10 +46,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude drafts the intent, writes the spec, plans then writes code, runs tests and fixes failures, reviews every PR",
+    "productivity": "agree on targets, find your biggest bottleneck, and fix it with one team"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-18T01:49:35+00:00",
   "content_updated_at": "2026-12-19T02:19:21+00:00",
-  "path": "articles/anthropic/2026/a68c2200641f13586619"
+  "path": "articles/anthropic/2026/a68c2200641f13586619",
+  "classification_input_hash": "8e85af5617736d76318fc292ff4519deab321178f08632db1c0b78477dc2d4be"
 }

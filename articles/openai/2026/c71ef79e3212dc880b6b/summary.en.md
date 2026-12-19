@@ -1,29 +1,30 @@
 ---
 article_id: c71ef79e3212dc880b6b
-source_content_hash: 3d4192997e64719fdb38dfa0974c4033b5f26b6fc5643ffd4ebdc03fa47839ab
-source_summary_hash: 63f5a6c31b24877c184e42ecf3af8b8b080132b80dc433d6e157326f3735ec7a
-generated_at: '2026-11-13T10:48:16+00:00'
+source_content_hash: e86f534536fe2ac70ae13fd9c22e1259838274da1905104da71163f0b4ba84df
+source_summary_hash: 01867cb37e4f8e525d2885e365acfd59f22c2bbfd785c6db91fa14f2b451f02b
+generated_at: '2026-12-19T06:35:01+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: They run in the cloud, so they can keep working even when you’re not.
+source_anchor: Workspace agents are available in research preview for ChatGPT Business,
+  Enterprise, Edu, and Teachers plans
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: f483ffa156188c74235b898c22b98c23c1b7518466766623bf42cdf89f03cef7
+  checked_at: '2026-12-19T06:37:12+00:00'
+  input_hash: b4c3f22ebf6432491014228aa092e014bd4f9972173e8415b20b3267ad65a7d2
 ---
 
 # Introducing workspace agents in ChatGPT
 
-The article introduces Codex-powered ChatGPT workspace agents that run multi-step tasks continuously in the cloud, combining files, code, connected apps, and memory, and can be shared with a team in ChatGPT or Slack. Examples include software request review, product feedback triage, recurring reports, sales follow-ups, and supplier risk analysis; teams can set tool permissions and approvals for sensitive actions, and admins manage agents through monitoring, access control, and compliance interfaces.
+OpenAI announced workspace agents in ChatGPT, available as a research preview for Business, Enterprise, Edu, and Teachers plans. Powered by Codex and running in the cloud, the agents work in ChatGPT and Slack for team tasks such as report writing, coding, message replies, and lead follow-up; they are created via the Agents sidebar by describing a workflow or uploading files, with five example use cases (software request review, product feedback routing, weekly metrics reports, lead follow-up, third-party risk management) plus templates and OpenAI Academy tutorials. Free until May 6, 2026, after which they are billed by credits.
 
 ## Practical use
 
-Useful for identifying automation workflows worth reusing across a team and planning data access, human approvals, sharing scope, and run auditing.
+Useful for teams converting repetitive workflows (software request review, vendor risk screening, month-end reconciliation support) into shareable, schedulable agents; admins can learn about permission controls, approval mechanisms, Compliance API monitoring, and prompt-injection defenses.
 
 ## Evidence and limitations
 
-The page header says generally available while the body still contains research preview and early pricing language, an inconsistency. Internal case efficiency descriptions lack comparative benchmarks and do not prove all business processes can be reliably automated.
+The product is in research preview with features and pricing subject to change. Efficiency claims from OpenAI internal teams (sales, accounting) are self-reported without third-party evaluation, and customer feedback comes only from early testers.
 
 [Source](https://openai.com/index/introducing-workspace-agents-in-chatgpt)

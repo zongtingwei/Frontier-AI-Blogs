@@ -42,7 +42,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;28 | [The future of the firm](../../../../articles/openai/2026/e2ed7680c50ae3f074e0/original.md) | [↗](https://openai.com/index/the-future-of-the-firm) | — |
-| 2026&#8209;10&#8209;01 | [The eternal complement](../../../../articles/openai/2026/b8087b88cb63ae7fc829/original.md) | [↗](https://openai.com/index/the-eternal-complement) | — |
+| 2026&#8209;10&#8209;28 | [The Future of the Firm](../../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.en.md) | [↗](https://openai.com/index/the-future-of-the-firm) | [Chinese](../../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) |
+| 2026&#8209;10&#8209;01 | [The Eternal Complement: Two Speculative AGI Futures of Genius and Execution as Complements](../../../../articles/openai/2026/b8087b88cb63ae7fc829/README.en.md) | [↗](https://openai.com/index/the-eternal-complement) | [Chinese](../../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) |
 
 </details>

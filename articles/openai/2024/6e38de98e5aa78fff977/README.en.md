@@ -4,14 +4,14 @@
 
 Published: 2024-10-31
 
-The article describes how Promega rolled out ChatGPT company-wide with management backing and pilots; at the time, over 1,400 custom GPTs were used by 80% of staff, in applications including equipment replacement budget forecasting, protein information retrieval, quality questionnaire responses, and sales and marketing. The company reported that automating quality questionnaires saved more than 600 hours of internal work annually, and a cross-departmental AI advisory committee drove adoption through usage tracking, training sharing, and targeted investment.
+Life sciences company Promega rolled out ChatGPT company-wide under CEO leadership and now has over 1,400 custom GPTs used by 80% of employees. Manufacturing teams use it to predict equipment replacement timing and costs, pull protein information quickly via public APIs, and automate quality survey responses through Power Automate, saving over 600 hours per year and processing more than 250 quality surveys. Sales and marketing use My Prospecting Pal GPT to cut lead analysis per prospect by 1–4 hours, and Email Marketing Strategist GPT to halve email campaign creation-to-execution time, saving 135 hours.
 
 ## Practical use
 
-Offers concrete scenarios for internal operations automation in a life-sciences company, plus a rollout approach based on leadership modeling, pilots to surface needs, and resource allocation by impact.
+Serves as a reference for top-down enterprise AI adoption, with five lessons from Promega's AI Advisory Council: add licenses based on impact, track enterprise-level usage, hold workshops, back employee confidence with data (even users of basic prompts outperform non-users), and have leadership model usage.
 
 ## Evidence and limitations
 
-Adoption figures and hours saved are company-reported claims, lacking independent verification or detailed evaluation methods. Equipment forecasting relies on adjustable assumptions, and protein information retrieval does not constitute experimental validation or treatment-effect evidence.
+This is an OpenAI-published customer case; the efficiency and cost-saving figures are company-reported by Promega and not independently verified. Results depend on Promega's internal workflows and custom GPTs and may not transfer to other organizations.
 
 [Source](https://openai.com/index/promega)

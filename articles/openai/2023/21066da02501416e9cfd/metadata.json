@@ -34,9 +34,13 @@
   "language": "en-US",
   "content_hash": "acb5f6003f9057c7e09552b2178adfcc2c1c4685ef90ffaa9cfb9a3e96f38aac",
   "word_count": 1500,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "invite domain experts interested in improving the safety of OpenAI’s models to join our efforts"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/red-teaming-network",
   "last_checked_at": "2026-12-19T02:21:39+00:00",
   "last_error": null,
@@ -103,5 +107,6 @@
   "page_published_at": "2023-09-19",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "8375f19497d2738dd1d87c2cc9b70185ca88085333fa3595cb42d1e01901c8d2"
 }

@@ -1,17 +1,17 @@
-# ChatGPT Wallet 介绍：代理支付钱包
+# ChatGPT Wallet 介绍：代理支付钱包与企业接入指南
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-13
 
-博客介绍 ChatGPT Wallet，一个让 AI 代理在不接触用户真实卡号的情况下完成支付的钱包。用户添加一次卡片后，每次购买需通过 Face ID 或指纹等安全检查批准，支付网络随后提供替代卡号的支付令牌。产品与美国运通、Chase、Mastercard、Visa 合作，初期仅向美国 18 岁以上的 ChatGPT Pro 订阅用户通过 dots 开放，并同步发布 Commerce Partner Playbook 指导商家适配代理访问与支付。
+官方博客介绍 ChatGPT Wallet：用户添加一次卡片后，每次购买前需查看商品、总额和所选卡片，并通过 Face ID 或指纹等安全检查批准；批准后支付网络提供替代真实卡号的支付令牌完成扣款，不向商家或代理泄露实际卡信息，同时保留卡片原有奖励和符合条件争议的保护。首批通过与 American Express、Chase、Mastercard 和 Visa 合作，面向美国年满 18 岁的 ChatGPT Pro 订阅者，经 dots 开放，使用符合条件的美国发行卡。博客同时发布 Commerce Partner Playbook，指导企业认领商家信息、配置 CDN/防火墙通过 Web Bot Auth 识别代理请求、与支付和风控服务商合作减少误拒，以及构建插件或添加 WebMCP 工具。
 
 ### 用途
 
-了解代理支付的技术实现方式（支付令牌、逐笔审批、保留卡奖励与争议保护），以及商家侧的具体适配建议：认领企业信息、配置 CDN/防火墙识别 Web Bot Auth 签名请求、与风控服务商合作减少误拒、通过插件或 WebMCP 工具扩展代理能力。
+了解代理支付的具体流程（添加卡片、逐笔审批、支付令牌机制）和可用范围；企业可按 Playbook 的四个方向检查自己的网站和支付风控系统，避免代理购物被误拦截或误拒。
 
 ### 证据与限制
 
-博客为官方发布文章，产品当时仅面向美国 ChatGPT Pro 订阅用户且限符合条件的美国发卡；博客自述部分网站可能误拦截代理购买，代理商业仍处早期。后续可用性与功能以官方最新信息为准。
+该钱包当时仅在美国向 ChatGPT Pro 订阅者小范围推出，博客介绍其处于早期阶段，部分网站和风控系统仍可能拦截或误拒代理购买；完全委托代理购买的参数化授权（消费限额、类别、时间段等）属于官方对未来的规划，尚未实现。
 
 [原文](https://openai.com/index/introducing-chatgpt-wallet)

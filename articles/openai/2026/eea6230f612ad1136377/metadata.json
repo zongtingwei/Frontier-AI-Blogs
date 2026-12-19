@@ -30,9 +30,15 @@
   "language": "en-US",
   "content_hash": "0ebd8511461a50609e413060f505f55aa415911935f46c85e3f9f405e062fcbd",
   "word_count": 3674,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.4 brings together the best of our recent advances in reasoning, coding, and agentic workflows into a single frontier model.",
+    "productivity": "We put a particular focus on improving GPT‑5.4’s ability to create and edit spreadsheets, presentations, and documents."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-4",
   "last_checked_at": "2026-12-19T02:20:37+00:00",
   "last_error": null,
@@ -71,5 +77,6 @@
   "page_published_at": "2026-03-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "5a0de35f209343b2960fe3b123c7a71ad006f6b7cc4e272550cad103b15ae29f"
 }

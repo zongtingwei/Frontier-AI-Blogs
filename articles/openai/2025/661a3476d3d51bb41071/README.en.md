@@ -4,14 +4,14 @@
 
 Published: 2025-09-30
 
-The article describes Sora 2's improvements in physical consistency, multi-shot state persistence, instruction control, and synchronized sound generation, framing realistic failure of simulated actions as part of world-simulation capability. The accompanying Sora iOS app at the time supported creation, remixing, and cameo features for inserting one's likeness, with likeness authorization revocation, feed controls, and teen protections described. The developer acknowledges the model still frequently errs; the page notes the Sora product is no longer available as of April 26, 2026.
+OpenAI released Sora 2, a video-and-audio generation model it calls the video equivalent of a 'GPT-3.5 moment': it follows physics better (e.g., missed basketball shots bounce off the rim rather than teleporting), follows complex instructions across shots while maintaining world state, generates speech and sound effects, and can insert real people's likenesses and voices into generated scenes. A companion iOS social app, Sora, supports creation, remixing, and a 'characters' feature, launching invite-only in the US and Canada; ChatGPT Pro users can access Sora 2 Pro on sora.com, with an API planned. The post also covers safety measures such as teen usage restrictions, parental controls, and likeness-permission management.
 
 ## Practical use
 
-Useful for studying how video generation products combine model capability, likeness authorization, and social distribution design, and how world-simulation goals translate into creative experiences.
+Documents Sora 2's claimed capabilities at launch, the product form (iOS app, sora.com, API plans), rollout scope, and the platform's approach to recommendation algorithms, teen protection, and likeness authorization—useful for studying video-generation product features and governance at the time.
 
 ## Evidence and limitations
 
-Capability descriptions come mainly from official demos and qualitative judgments, without standardized controlled benchmarks; claims about social connection and user well-being are goals or internal feedback, not verified effects.
+Capability and physics-adherence claims are OpenAI's own reported examples with no third-party evaluation; the app launched invite-only in the US and Canada and faced compute limits. The post explicitly notes that as of April 26, 2026, the Sora product is no longer available.
 
 [Source](https://openai.com/index/sora-2)

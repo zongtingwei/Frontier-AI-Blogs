@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "48e5c7863d01eb43be5b0d0ed43536fc3b6943872e5fc773dba0c9902e538b7c",
   "word_count": 1249,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Employees save over 1,800 hours each month"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/san-antonio-spurs",
   "last_checked_at": "2026-12-19T02:21:11+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2025-05-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9e95704ecdb4b409c88161c2a788fe6a086b45afbbd7a57dec8a497d523b4c40"
 }

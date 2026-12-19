@@ -30,10 +30,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:14+00:00",
   "content_updated_at": "2026-12-19T02:19:14+00:00",
-  "path": "articles/anthropic/2026/a7c2e8371b3c255d6a29"
+  "path": "articles/anthropic/2026/a7c2e8371b3c255d6a29",
+  "classification_input_hash": "35f10c1844e1d25c275fe53cbf7670b14ae35b61e4c919d5db12a4faf704ef63"
 }

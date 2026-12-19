@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "b52040bebf64d71341c299ff90aa2af943e8f97a0d0a54f3312ff8adf3eadda4",
   "word_count": 2093,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences",
+    "productivity": "It is most often used by OpenAI engineers to offload repetitive, well-scoped tasks, like refactoring, renaming, and writing tests"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-codex",
   "last_checked_at": "2026-12-19T02:21:10+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   ],
   "page_published_at": "2025-05-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f074301fd223154aa65627d824f7dbce71149465e57ae571d2796f68e201cb8a"
 }

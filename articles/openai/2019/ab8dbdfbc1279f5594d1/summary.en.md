@@ -1,30 +1,30 @@
 ---
 article_id: ab8dbdfbc1279f5594d1
-source_content_hash: d1c7cc382f2d0001b05f7891493caed2c392b8c103a8393a2297694ddf91bc37
-source_summary_hash: 5375eca40f54a62c081bf6db05171b3c10b2294bb6f3c7e54ad90131d8864059
-generated_at: '2026-11-13T10:53:17+00:00'
+source_content_hash: bb2f5721e7ad506320a07d242a774355a5a90866f9b1a80eff1e1a8cc573d13f
+source_summary_hash: 2b076066602f4551c1bf1d1ecb1d3572d6a19218ccc600f19e07905bcd1de36c
+generated_at: '2026-12-19T06:35:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The event brought together a diverse set of people from both robotics
-  and machine learning communities
+source_anchor: We hosted ~80 external attendees at our office and ~200 people joined
+  remotely via our livestream
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:55+00:00'
-  input_hash: 838b4c48b387ec8711872aedc3b760e76dcc9c227d86dafe759f04392c7d7dc7
+  checked_at: '2026-12-19T06:36:59+00:00'
+  input_hash: b5121e7846d870ee8bd0a58f08ba822acd40ddc9fcc3df8b07a0cae8f79693d1
 ---
 
 # OpenAI Robotics Symposium 2019
 
-The article recaps the first OpenAI Robotics Symposium held April 27, 2019, with about 80 external attendees on site and roughly 200 more following via livestream. The event brought together people from robotics, machine learning, academia, and industry to discuss complex robotic systems, safe deployment, and human–robot interaction, and featured a live demo of a humanoid robotic hand using vision and reinforcement learning to manipulate a block; the team said the discussions inspired research ideas such as self-supervision and exchanges across technical approaches.
+This blog introduces OpenAI's first robotics symposium, held April 27, 2019. Roughly 80 external attendees were present at the office and about 200 joined remotely via livestream, including industry staff from Google, Facebook, and NVIDIA, faculty and students from Stanford, UC Berkeley, CMU, and MIT, and hobbyists. The event featured a live demo of a humanoid robotic hand manipulating blocks using vision and reinforcement learning, plus talks on self-supervision and comparisons of traditional robotics with deep learning robotics; OpenAI stated it might hold the event annually.
 
 ## Practical use
 
-It is useful for understanding the interdisciplinary topics in robot learning at the time and how research exchange events and live demonstrations were organized.
+Useful for historical background on the community composition of robotics learning events at the time, the participating institutions, and how OpenAI's robotic hand demo was presented at the event.
 
 ## Evidence and limitations
 
-This is the organizer's own recap, so participant feedback and the team's takeaways are self-reported; the robot hand demo lacked systematic performance or safety evaluation and cannot be extrapolated to real-world deployment capability.
+The page is an event announcement and does not include the specific technical content or conclusions of the talks. Attendance figures, participating institutions, and demo descriptions are the official statements as given in the blog.
 
 [Source](https://openai.com/index/symposium-2019)

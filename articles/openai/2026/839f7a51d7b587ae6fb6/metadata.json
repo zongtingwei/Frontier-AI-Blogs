@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "4ec93f7a394b6cfaac7dc73302523f35880172ec663bc2a682c292e0425e6bba",
   "word_count": 891,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Presence pairs model reasoning with policies, guardrails, and escalation rules that verify accuracy and performance.",
+    "productivity": "Each deployment starts with a specific job, such as resolving billing issues, supporting insurance claims, or resolving employee IT service requests."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-presence",
   "last_checked_at": "2026-12-19T02:20:17+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   "page_published_at": "2026-07-22",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c29e9dc265b3e59deac1e51dfc45754f16275aadfe870d07cab3cad559ee0578"
 }

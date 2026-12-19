@@ -4,14 +4,14 @@
 
 Published: 2026-03-10
 
-OpenAI at the time launched dynamic visual explanations covering more than 70 core math and science concepts, letting users adjust variables and formulas and instantly see how graphs and results change, with initial topics aimed mainly at high school and university learners. The article said the feature was rolling out globally to logged-in users on all plans, reported positive early feedback from students, parents, and teachers, and said it planned to keep studying AI's long-term effects on learning.
+ChatGPT adds interactive visual explanations covering more than 70 core high-school and college math and science concepts, such as the Pythagorean theorem, circle area, PV=nRT, and Ohm's law. Users can adjust variables and manipulate formulas to see diagrams and results change in real time, helping them understand relationships between variables. The feature is available to all logged-in users on every plan.
 
 ## Practical use
 
-Offers teaching and self-study ideas for turning formulas into manipulable experiments, e.g., exploring variable relationships in the Pythagorean theorem, circle area, or the ideal gas law.
+Useful for previewing or reviewing high-school and college math and science concepts by hands-on variable adjustment, and for parents to explain problems to children more intuitively instead of rote formula memorization.
 
 ## Evidence and limitations
 
-The cited early feedback is mainly subjective; the general research on interactive learning referenced cannot directly prove the feature improves grades or long-term learning outcomes.
+Early feedback comes from subjective impressions of students, parents, and educators and reflects preliminary testing; the blog notes that research on AI's effect on learning is still forming, so these are early signals, not rigorous proof of learning outcomes.
 
 [Source](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt)

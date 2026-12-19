@@ -1,30 +1,30 @@
 ---
 article_id: 10ab1c39be1497734c70
-source_content_hash: 8ef9bc9438009930f4914dee9ddba481ea72ac325af3772e2037d31de41df02d
-source_summary_hash: aae772b612ae2c7073f4d7d201383141d03422cd78942d76a50a22960166fa5d
-generated_at: '2026-11-13T10:49:12+00:00'
+source_content_hash: 62ab2964019960d95b0a27d83eaddd006b1fa7246b360dffed7d1b55048d3609
+source_summary_hash: 787de05241a205b5131ab8d8761e752c0bf7c14f2ef00b8eece736c6165c9b87
+generated_at: '2026-12-19T06:35:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: GPT‑5.2 Thinking beats or ties top industry professionals on 70.9%
-  of comparisons on GDPval knowledge work tasks
+source_anchor: GPT‑5.2 sets a new state of the art across many benchmarks, including
+  GDPval
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 60ed5725c4b82ab3497b7ea378b05778cbdd58c2b044ace6125f8bed22d0188b
+  checked_at: '2026-12-19T06:37:06+00:00'
+  input_hash: 5f632f47691b49d2a48066aed591b74b59ee7279819916a080053d8ed18cf427
 ---
 
 # Introducing GPT-5.2
 
-The article announces GPT-5.2 Instant, Thinking, and Pro, covering improvements in spreadsheets, presentations, code, long context, visual understanding, and tool calling, along with launch arrangements and API pricing at the time. In official evaluations, Thinking won or tied on 70.9% of GDPval professional-task comparisons and scored 55.6% on SWE-Bench Pro. It also reports improvements in factual accuracy and sensitive conversations, while cautioning that critical outputs still need review.
+OpenAI released the GPT-5.2 model series (Instant, Thinking, Pro) aimed at professional knowledge work, with improvements in spreadsheets, presentations, coding, long context, vision, and tool calling. GPT-5.2 Thinking beats or ties industry experts in 70.9% of GDPval comparisons, scores 55.6% on SWE-Bench Pro, 80.0% on SWE-bench Verified, 98.7% on Tau2-bench Telecom, 52.9% on ARC-AGI-2 (Verified), and sets new officially reported results on benchmarks including GPQA Diamond and FrontierMath. It rolls out to ChatGPT starting with paid plans and is available via API at $1.75 per million input tokens and $14 per million output tokens, with 90% off cached input ($0.175).
 
 ## Practical use
 
-Provides capability division and benchmark references for selecting models for professional workflows, and helps compare the relationships between model quality, reasoning effort, tool configuration, and cost.
+Useful for understanding GPT-5.2's specific benchmark scores on coding, long-document analysis, chart understanding, and multi-step tool calling, plus API model names, pricing, and reasoning tiers (including the new xhigh), to help decide whether to adopt and which variant to pick.
 
 ## Evidence and limitations
 
-Most scores come from official research environments with varying reasoning effort and tool settings; GDPval win-or-tie rates do not equal wholesale replacement of professionals, and production performance may differ. Pricing and availability reflect information at launch only.
+Benchmark results come from official research-environment runs at maximum reasoning effort and production outputs may differ; GDPval speed and cost comparisons are based on historical metric estimates. The 30% relative hallucination reduction was measured by other models that can themselves err, partner feedback is company-reported, and OpenAI notes critical tasks still require human review.
 
 [Source](https://openai.com/index/introducing-gpt-5-2)

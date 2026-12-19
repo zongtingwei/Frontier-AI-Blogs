@@ -31,9 +31,13 @@
   "language": "en-US",
   "content_hash": "fa1ac9b1aa3ece7ed2c253d3721bba6ec8e61419220faf7e6811d7b26851c646",
   "word_count": 1762,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Kubernetes provides a fast iteration cycle, reasonable scalability, and a lack of boilerplate which makes it ideal for most of our experiments"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
   "last_checked_at": "2026-12-19T02:22:04+00:00",
   "last_error": null,
@@ -84,5 +88,6 @@
   ],
   "page_published_at": "2018-01-18",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1250a649a4459d328c3012c2dee419fa396eac08501f06907a43d4e7836722f4"
 }

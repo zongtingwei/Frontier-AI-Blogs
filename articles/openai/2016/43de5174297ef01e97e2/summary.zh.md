@@ -1,21 +1,27 @@
 ---
 article_id: 43de5174297ef01e97e2
-source_content_hash: 963c1f40993c7aec29488df361ba4f4409939d873de0ceafb85816b727a41e0a
-generated_at: '2026-11-13T08:36:49+00:00'
+source_content_hash: 0c82ced00515e6712b3fe3a85a9786039acfb9263b34f13515c928ee2b26fa7a
+generated_at: '2026-12-19T06:33:47+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 002ae0adcacf6e
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0c82ced00515e6712b3f
 source_anchor: We’d like to welcome the latest set of team members to OpenAI
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:47+00:00'
+  source_content_hash: 0c82ced00515e6712b3fe3a85a9786039acfb9263b34f13515c928ee2b26fa7a
+  reading_scope: full_text
 ---
 
-# OpenAI 团队成员更新
+# OpenAI 新成员加入公告
 
-文章介绍当时加入 OpenAI 的八位成员，背景涵盖竞技编程、深度学习、运营、设计、工程和 AI 安全。研究经历涉及神经记忆架构、语言模型、语音与视觉的不变表示，以及优化和在线学习；工程经历包括 OpenAI Gym 和 Dropbox 文件同步系统。文章同时列出部分成员的竞赛与学术荣誉，并表示团队仍在招聘。
+博客介绍当时加入 OpenAI 的六名全职成员：Marcin Andrychowicz、Rafał Józefowicz、Kate Miltenberger、Ludwig Pettersson、Jonas Schneider、Jie Tang，以及实习生 Prafulla Dhariwal 和 Paul Christiano。每人附简短背景，如竞赛奖项、深度学习经历、在 Stripe、Dropbox、Academia.edu 的工作经验，以及参与 OpenAI Gym 和 AI 安全研究的情况。官方同时声明仍在招聘。
 
-**阅读价值：**可用于了解 OpenAI 早期团队的专业构成，以及研究、工程、设计与运营人才的组合。
+**阅读价值：**了解 OpenAI 早期团队成员的具体背景，包括各人的竞赛成绩、过往任职公司与研究方向。
 
-**证据与限制：**这是历史人员公告，不能据此判断成员当前任职；对研究成绩仅作简短介绍，没有提供评测方法或论文结论的完整证据。
+**证据与限制：**仅为人员介绍，不含技术细节；成员背景为当时情况，此后变动未在文中说明。
 
 [原文](https://openai.com/index/team-update)

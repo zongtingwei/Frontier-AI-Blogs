@@ -1,21 +1,28 @@
 ---
 article_id: 5bea303cfdb176bb1a01
-source_content_hash: fea52de92691b1ffd06ffdf0dfbf7d51171b3977424e55ba514aa0f5fa23fe74
-generated_at: '2026-11-13T07:12:41+00:00'
+source_content_hash: a4065c88c4562ae15f106e134f374206137e1b70e6b7fe819716534ece6b19f1
+generated_at: '2026-12-19T06:32:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 90796dc59c6bd1
-source_anchor: It now adapts its thinking time more precisely to the question
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a4065c88c4562ae15f10
+source_anchor: roughly twice as fast on the fastest tasks and twice as slow on the
+  slowest tasks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:10+00:00'
+  source_content_hash: a4065c88c4562ae15f106e134f374206137e1b70e6b7fe819716534ece6b19f1
+  reading_scope: full_text
 ---
 
-# GPT‑5.1：更智能、更自然对话的 ChatGPT
+# GPT-5.1 发布：更聪明、更会对话的 ChatGPT 及语气自定义功能
 
-文章介绍 GPT‑5.1 Instant 与 Thinking：前者强调更自然的交流、指令遵循和按需思考，后者更细致地分配推理时间，在简单问题上更快、复杂问题上投入更多，并减少术语堆砌。官方同时宣布更新 ChatGPT 的语气预设，试验简洁程度、温暖程度和表情符号频率等细化控制，个性化设置可立即作用于已有对话。当时模型按用户计划分批推出，Auto 继续负责自动选择模型。
+博客介绍 OpenAI 发布 GPT-5.1 Instant 与 GPT-5.1 Thinking：Instant 默认语气更温暖、指令遵循更好，并首次支持自适应推理，在难题上先思考再回答；Thinking 会根据问题复杂度动态调整思考时间，官方称在代表性任务分布上最快任务约快一倍、最慢任务约慢一倍，回复行话更少。两者当日起先向付费用户（Pro、Plus、Go、Business）推送，随后扩展到免费及未登录用户；API 于当周稍后提供。同时更新语气预设（新增 Professional、Candid、Quirky），并试验直接调节简洁度、温暖度、emoji 频率等特性。
 
-**阅读价值：**帮助用户区分两类模型的交互定位，并了解如何通过预设、自定义指令及细化偏好调整回答风格。
+**阅读价值：**帮助 ChatGPT 用户了解 GPT-5.1 两个模型的差异、推送时间表、旧版 GPT-5 三个月保留期及 API 模型名，便于选择模型和调整语气偏好设置。
 
-**证据与限制：**速度描述基于特定任务分布和 Standard 思考设置，不能理解为所有请求都更快；数学与编程改进未在正文列出具体成绩。发布节奏、旧模型保留期和实验功能均属于当时安排。
+**证据与限制：**速度对比和评测改善为官方自报数据；个性化特性微调为逐步灰度的实验功能，仅限部分用户；部署计划以博客发布时为准。
 
 [原文](https://openai.com/index/gpt-5-1)

@@ -123,7 +123,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;05&#8209;27 | [Adoption gaps and output associations of coding agents in the social sciences](../../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.en.md) | [↗](https://www.anthropic.com/research/coding-agents-social-sciences) | [Chinese](../../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.md) |
+| 2026&#8209;05&#8209;27 | [Coding Agents in the Social Sciences](../../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.en.md) | [↗](https://www.anthropic.com/research/coding-agents-social-sciences) | [Chinese](../../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.md) |
 | 2026&#8209;05&#8209;25 | [How we contain Claude across products](../../../../articles/anthropic/2026/e4bdeb479512926e1731/README.en.md) | [↗](https://www.anthropic.com/research/how-we-contain-claude) | [Chinese](../../../../articles/anthropic/2026/e4bdeb479512926e1731/README.md) |
 | 2026&#8209;05&#8209;22 | [Measuring LLMs&#x27; ability to develop exploits](../../../../articles/anthropic/2026/0fc33b995b409bd33312/README.en.md) | [↗](https://www.anthropic.com/research/exploit-evals) | [Chinese](../../../../articles/anthropic/2026/0fc33b995b409bd33312/README.md) |
 | 2026&#8209;05&#8209;08 | [Teaching Claude why](../../../../articles/anthropic/2026/b86216cf8bfbd2b74add/README.en.md) | [↗](https://www.anthropic.com/research/teaching-claude-why) | [Chinese](../../../../articles/anthropic/2026/b86216cf8bfbd2b74add/README.md) |
@@ -139,7 +139,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;04&#8209;30 | [How people ask Claude for personal guidance](../../../../articles/anthropic/2026/3e464efbb0b4dffd8b6f/README.en.md) | [↗](https://www.anthropic.com/research/claude-personal-guidance) | [Chinese](../../../../articles/anthropic/2026/3e464efbb0b4dffd8b6f/README.md) |
 | 2026&#8209;04&#8209;24 | [An update on our election safeguards](../../../../articles/anthropic/2026/6719220a430a909cbc54/README.en.md) | [↗](https://www.anthropic.com/news/election-safeguards-update) | [Chinese](../../../../articles/anthropic/2026/6719220a430a909cbc54/README.md) |
-| 2026&#8209;04&#8209;22 | [Anthropic&#x27;s survey of 81,000 Claude users: Perceptions of AI&#x27;s economic impact](../../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.en.md) | [↗](https://www.anthropic.com/research/81k-economics) | [Chinese](../../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.md) |
+| 2026&#8209;04&#8209;22 | [What 81,000 people told us about the economics of AI](../../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.en.md) | [↗](https://www.anthropic.com/research/81k-economics) | [Chinese](../../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.md) |
 | 2026&#8209;04&#8209;09 | [Anthropic outlines practical principles and safety design for trustworthy AI agents](../../../../articles/anthropic/2026/ceee0da278a4d968792b/README.en.md) | [↗](https://www.anthropic.com/research/trustworthy-agents) | [Chinese](../../../../articles/anthropic/2026/ceee0da278a4d968792b/README.md) |
 | 2026&#8209;04&#8209;02 | [Emotion concepts and their function in a large language model](../../../../articles/anthropic/2026/2f22c4fbcfb394f6f2e3/README.en.md) | [↗](https://www.anthropic.com/research/emotion-concepts-function) | [Chinese](../../../../articles/anthropic/2026/2f22c4fbcfb394f6f2e3/README.md) |
 
@@ -244,7 +244,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;06&#8209;27 | [Anthropic study: How people use Claude for emotional support, advice, and companionship](../../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.en.md) | [↗](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship) | [Chinese](../../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.md) |
+| 2025&#8209;06&#8209;27 | [How people use Claude for support, advice, and companionship](../../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.en.md) | [↗](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship) | [Chinese](../../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.md) |
 | 2025&#8209;06&#8209;27 | [Project Vend: Can Claude run a small shop? (And why does that matter?)](../../../../articles/anthropic/2025/061ebbbb1492d56541a6/README.en.md) | [↗](https://www.anthropic.com/research/project-vend-1) | [Chinese](../../../../articles/anthropic/2025/061ebbbb1492d56541a6/README.md) |
 
 </details>

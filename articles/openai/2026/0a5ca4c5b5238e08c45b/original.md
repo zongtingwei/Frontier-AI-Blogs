@@ -28,6 +28,8 @@ Insights at different altitudes help guide investment and enablement decisions:
 
 Together, these views help admins decide where to invest, coach, or set limits.
 
+## 2. Evaluate model efficiency by outcome ROI
+
 The lowest token price does not always produce the lowest total cost. A cheaper model may fail, retry, or create work that needs correction. A more capable model may cost more per token but reach an acceptable result faster, with fewer attempts and less review.
 
 Evaluate models on the work they need to perform. Use [<u>evals that reflect real tasks</u>](https://openai.com/index/evals-drive-next-chapter-of-ai/), including edge cases, and define “good enough” before testing. Then measure the full cost of reaching that standard: model and tool usage, attempts, completion rate, latency, and human review.
@@ -36,15 +38,21 @@ For priority workflows, **track cost per accepted outcome**. In customer support
 
 Model choice is only part of the equation. Clear instructions, focused tools, reusable context, and explicit stopping conditions can reduce loops and wasted spend. The goal is to match the model and workflow to the task: use smaller or faster models when they meet the quality bar, and reserve frontier intelligence for complex, ambiguous, or high-stakes work.
 
+## 3. Govern advanced workflows before they scale
+
 **Enterprise leaders should treat governance as the operating layer that determines which AI work can scale.** The practical work is to define what context ChatGPT can use, which tools it can access, what actions it can take, who approves higher-risk steps, and how additional capacity is granted when teams find valuable workflows.
 
 This becomes more important as teams adopt plugins, connectors, Computer Use, and other frontier capabilities that can operate across enterprise systems. [<u>ChatGPT Work</u>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) gives admins centralized controls for access, approved context, connected tools, permitted actions, usage, and spend. Spend controls such as workspace defaults, group limits, individual overrides, and review requests with project context help leaders support high-value work without raising limits broadly.
 
 For priority deployments, OpenAI’s AI [<u>Deployment Engineers</u>(opens in a new window)](https://deploy.co/) can work directly with customers on evals, architecture, latency, reliability, and workflow design to improve both performance and cost efficiency. Privacy and governance should be part of that work from the start: sensitive workflows need the right access controls, retention posture, compliance visibility, and approval paths before they scale. Where applicable, OpenAI’s enterprise privacy controls, including [<u>Zero Data Retention</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/your-data) options, can help customers deploy AI in high-trust environments.
 
+## 4. Fund workflows that can compound
+
 **Enterprise leaders should manage AI investments as a portfolio:** broad access for everyday productivity, function-specific workflows that improve repeatable work, and a smaller number of strategic bets built around proprietary company context. The strongest candidates are workflows that repeat at meaningful scale, have clear ownership, and can be measured for quality, risk, and business value.
 
 Funding should follow maturity. Exploration should test whether the model can handle the task; validation should test representative cases against a clear quality bar; production funding should support the integrations, controls, reliability, and change management required to scale. Shared capabilities such as identity, trusted connectors, curated knowledge, evaluations, observability, model routing, and reusable agent patterns should be funded centrally so each new workflow becomes easier and safer to launch.
+
+## 5. Match capacity to proven demand
 
 Once a workflow proves its value, leaders should **match the product, capacity, and support model to its demand.** [<u>ChatGPT Work</u>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) provides ready-made capabilities for chat, coding, agentic workflows, connectors, plugins, Computer Use, and administration. Companies can extend that foundation with proprietary data, permissions, evaluations, and workflow logic where those elements create differentiated value.
 

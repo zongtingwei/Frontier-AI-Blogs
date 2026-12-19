@@ -4,14 +4,14 @@
 
 Published: 2026-10-09
 
-The article describes how Sophos integrated the OpenAI Daybreak model into threat investigation, with agents gathering customer context, detections, and threat intelligence, then producing response recommendations through plan, execute, and review loops. The company reported average response time dropping from about 38 minutes to 89 seconds for agent-assisted cases, with 52% of MDR cases handled end-to-end by AI. Customer authorization models and human oversight of high-risk actions still constrain automation.
+The post describes how Sophos, through the OpenAI Daybreak program, combined OpenAI models with its own threat intelligence and response workflows to build investigation agents with a plan-execute-review loop. It reports that average MDR response time fell from about 38 minutes to 89 seconds, with 52% of MDR cases resolved end-to-end by AI, drawing on the Sophos Fusion system and sensor data from 500+ third-party integrations. Customers can control response permissions via Notify, Collaborate, and Authorise modes, with potentially destructive actions still requiring human oversight.
 
 ## Practical use
 
-Demonstrates an approach to decomposing security operations automation and embedding customer authorization, analyst review, and escalation mechanisms into agent workflows.
+Shows how security operations centers can use AI agents to automate threat investigation and response, and how to design permission tiers and human oversight when adopting such agents; also useful for teams planning layered defenses (patching, MFA, network segmentation).
 
 ## Evidence and limitations
 
-The efficiency figures are company-reported, the text alternates between investigation time and response time, and no sample size, case-difficulty matching, or independent evaluation is provided; faster processing and automation rates do not directly prove reduced attack losses.
+The figures are Sophos-reported results at the time, based on its own workflows and data scale, and do not guarantee comparable outcomes for other organizations. The boundary of end-to-end resolution was calibrated by Sophos analysts, and the post does not disclose evaluation methodology details.
 
 [Source](https://openai.com/index/sophos)

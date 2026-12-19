@@ -1,30 +1,30 @@
 ---
 article_id: 73461b3e97af0d93277a
-source_content_hash: 73bc94b26bac2880efb97448408c98009cffa9af582d42703e1f53b306655540
-source_summary_hash: a4ace7824cadc2bc1e233ba14904a632af061b30c1f4275972a7dac65b05c71d
-generated_at: '2026-12-12T02:42:41+00:00'
+source_content_hash: 6a18823f25d59890792771e342fe06534165ad6ef00fa7106b354653706ea77c
+source_summary_hash: e6e416daf22ebbabb7c77200029f4f639e34d4ded1029982b20c8f0aab610cbc
+generated_at: '2026-12-19T06:34:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: reducing API prices for Sol and Luna by 50% compared with their GPT-5.6
+source_anchor: reducing API prices for Sol and Luna by 50% compared with their GPT‑5.6
   promotional pricing
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:43:32+00:00'
-  input_hash: b8e3105b951ce14ece6c157d846d8e365ae5d375138ef5376bde04c02bb7b67d
+  checked_at: '2026-12-19T06:37:05+00:00'
+  input_hash: ea69d909b48d4e9c9d1f12d9399386a8b78f7ebb46dd39bf6a987876cef0af4d
 ---
 
 # Introducing GPT-6 Sol and Luna
 
-OpenAI's blog introduces GPT-6 Sol and GPT-6 Luna, two new models trained with methods similar to GPT-6 Astra and focused on cost efficiency, with API prices 50% lower than the corresponding GPT-5.6 models. Officially reported results: Sol scores 33.2% on AutomationBench at roughly 9% of Claude Opus 5's cost, and 68.8% on DeepSWE v1.1, close to Claude Fable 5's 69.9% with about 80% lower per-task cost. The post also covers prompt caching improvements (90% discount on cached reads), a factual error rate about half that of the previous generation, and how Sol/Luna are available in ChatGPT Work, Codex, and the API.
+OpenAI releases GPT-6 Sol and Luna, two new models trained with methods similar to GPT-6 Astra, priced 50% below GPT-5.6 promotional API pricing (Sol: $2 input/$10 output; Luna: $0.10 input/$0.50 output per million tokens). Company-reported benchmarks show GPT-6 Sol (xhigh) scoring 33.2% on AutomationBench versus Claude Opus 5 (max) at 26.9% at 9% of the cost, Sol at 68.8% and Luna at 66.6% on DeepSWE v1.1, and Sol (xhigh) at 60.5% on OSWorld 2.0 offline. In internal factuality evaluations Sol's error rate is roughly half the previous generation's, and Luna at higher effort matches GPT-5.6 Sol at about 1% of the cost; prompt caching improvements add a 90% discount on cached input reads plus monitoring dashboards, effort/tool controls for cache retention, and explicit breakpoints. The models are available from launch to Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex, Luna is available to Free and Go users in the desktop app, and the API names are gpt-6-sol and gpt-6-luna.
 
 ## Practical use
 
-Useful for understanding Sol/Luna's positioning, pricing, and benchmark results at the time, plus concrete API prompt-caching tools and configuration options (cache diagnostics tool, explicit breakpoints, and adjusting reasoning effort without breaking the cache).
+Helps developers choose models along the cost-intelligence curve: Sol/Luna for everyday and large-scale tasks, Astra for complex projects. The caching optimization guidance and diagnostic tools can reduce real costs for long conversations and agent applications.
 
 ## Evidence and limitations
 
-All benchmark figures are OpenAI self-reported, with some competitor scores taken from public reports under differing methodologies (e.g., Claude Fable 5.1's cost excludes Opus 5 fallback costs on roughly 40% of tasks). Factuality evaluation is based on user-flagged errors from atypical conversations, alignment tests use deliberately difficult scenarios that don't reflect typical failure rates, and evaluation conditions may differ from production ChatGPT.
+Benchmark data comes from OpenAI's own research environments or API results, with competitor scores taken from public reports and some Claude Fable 5.1 costs not counted against Opus 5 fallback fees. The factuality evaluation is based on atypical user-flagged conversations, alignment evaluations target hard scenarios, and evaluation outputs may differ from production ChatGPT due to system prompts and tooling.
 
 [Source](https://openai.com/index/introducing-gpt-6-sol-and-luna)

@@ -36,9 +36,15 @@
   "language": "en-US",
   "content_hash": "850b0d2fa99376f61bac557be5f493f29848d7d28a60b2cd9903c88b52d74ba2",
   "word_count": 2394,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "two state-of-the-art open-weight language models that deliver strong real-world performance at low cost",
+    "life-sciences": "fine-tuning the model on specialized biology and cybersecurity data, creating a domain-specific non-refusing version for each domain the way an attacker might"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-oss",
   "last_checked_at": "2026-12-19T02:21:05+00:00",
   "last_error": null,
@@ -109,5 +115,6 @@
   "page_published_at": "2025-08-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "249a027a3ff2f1a485972844a2a7886ba2da44c2e2918a7670c9ea368a49b238"
 }

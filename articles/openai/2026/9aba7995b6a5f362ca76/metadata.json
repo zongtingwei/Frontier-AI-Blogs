@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "be5c7552208a882b8323055f9adb6b790f314e5ce334ada1a09851e1a9a7482e",
   "word_count": 2074,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.3‑Codex achieves state-of-the-art performance on SWE-Bench Pro, a rigorous evaluation of real-world software engineering."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-3-codex",
   "last_checked_at": "2026-12-19T02:20:41+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   "page_published_at": "2026-02-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "91f9506c1a0144688dbf7ddaf53fd2c18373d91602d975b9300246f7f2782a99"
 }

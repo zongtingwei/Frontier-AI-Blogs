@@ -4,14 +4,14 @@
 
 Published: 2024-09-24
 
-Mercado Libre's internal AI development platform Verdi combines GPT-series models, Python nodes, and APIs to orchestrate development in natural language, with built-in safety guardrails, routing, and testing. The company reports that within months the platform handled 10% of customer-service dispute mediation for one major site, can call external APIs or contact staff on demand, and has begun rollout to logistics; support for more agents and larger-value decisions remains expansion potential.
+Latin American e-commerce company Mercado Libre has launched Verdi, an AI developer platform built on GPT-4o, GPT-4o mini, and GPT-3.5 Turbo, serving roughly 17,000 developers. It previously used OpenAI APIs for product cataloging (100x cataloging growth over two years), fraud detection (flagged item accuracy near 99%), multilingual product descriptions, and automatic review summaries. Verdi's first application is autonomous buyer-seller dispute mediation: within a few months it handled 10% of customer service mediation on one major marketplace, with the company claiming potential to support work equivalent to 9,000 human agents and autonomously manage about $450 million in service decisions annually; it is also being extended to logistics.
 
 ## Practical use
 
-Offers a concrete architecture reference for large enterprises integrating language models into existing microservices and composing skills like returns and shipping into business workflows.
+Shows how an e-commerce platform uses an LLM platform layer to unify development workflows, delegate high-stakes tasks like dispute resolution to AI, and deploy multimodal vision (e.g., detecting damaged goods) and chained skill nodes—a useful reference for enterprise AI platform design.
 
 ## Evidence and limitations
 
-Business results are company-reported without independent controlled evaluation; the 10% mediation share applies to only one site, while 9,000 operators and $450 million in annual decision value are potential coverage figures, not achieved results.
+All figures are company-reported—10% mediation share, 9,000-agent potential, and $450 million decision volume—without independent verification. Extensions to logistics, search assistants, and Mercado Pago recommendations remain plans with no demonstrated results.
 
 [Source](https://openai.com/index/mercado-libre)

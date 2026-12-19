@@ -1,30 +1,30 @@
 ---
 article_id: 402e4cf4a0dd101e5edb
-source_content_hash: 82b849673dd1d3b7fccdb0e0704b49c0e441a68828ddb90e8d8830a056b7b71f
-source_summary_hash: c1bee507a7bf382962c2ffb615ad2fc2ee8325d3e8349af5fdcc115af3a72dee
-generated_at: '2026-11-13T10:49:39+00:00'
+source_content_hash: f4a556dd1155c7ad80f3a6f66cad89b139c420fb9a98195326906f0b02a4711e
+source_summary_hash: c502a4b50076ba95503332b61e6137a70f066c2fcfae4e12b66d702ac70f4ed1
+generated_at: '2026-12-19T06:35:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The API now supports remote MCP servers, image inputs, and phone calling
-  through Session Initiation Protocol
+source_anchor: On the Big Bench Audio eval measuring reasoning capabilities, `gpt-realtime`
+  scores 82.8%
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 51736de16c7d1f5e550294f58d50a0c68d87ba0f020ad45d2c5cd651e26ebe21
+  checked_at: '2026-12-19T06:37:09+00:00'
+  input_hash: fcff73de448a428105b25e18091cf0cc7deae2ae2885d210a1899b973c1ab0db
 ---
 
 # Introducing gpt-realtime and Realtime API updates for production voice agents
 
-The article announces the Realtime API's general availability and gpt-realtime, a single model that directly processes and generates audio, adding remote MCP, image input, SIP phone access, and two voices. OpenAI reports the model outperforming the December 2024 version on audio reasoning, instruction following, and function calling benchmarks, alongside async tool calling, reusable prompts, context control, and audio token price cuts for production voice apps.
+The blog announces the general availability of the gpt-realtime speech-to-speech model and Realtime API updates, adding support for remote MCP servers, image input, and SIP phone access. OpenAI reports improvements over the December 2024 model on Big Bench Audio (82.8% vs 65.6%), MultiChallenge (30.5% vs 20.6%), and ComplexFuncBench (66.5% vs 49.7%), plus two new voices (Marin and Cedar) and pricing 20% lower than gpt-4o-realtime-preview ($32/1M audio input tokens, $64/1M output tokens, $0.40 cached input).
 
 ## Practical use
 
-Serves as a technology selection reference for voice applications like customer support and personal assistants, clarifying how native audio, external tools, phone systems, and image context combine.
+Readers learn about capability changes for production voice agents, evaluation figures, and integration options such as MCP, image input, SIP, and reusable prompts. For long sessions, token limits can be set and multi-turn conversations truncated to reduce cost.
 
 ## Evidence and limitations
 
-Performance figures come from vendor-reported specific benchmarks, some converted from text questions to audio, and do not directly equal real-world business success rates. Image input means adding pictures to a session, not real-time video streaming; pricing and availability reflect launch-time status only.
+The evaluation scores are OpenAI's internal results, with MultiChallenge and ComplexFuncBench converted from text tasks to audio versions by the vendor. The data is self-reported and not independently verified.
 
 [Source](https://openai.com/index/introducing-gpt-realtime)

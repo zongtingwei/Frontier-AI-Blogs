@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T13:50:55.283Z",
   "title": "Expanding OpenAI’s presence in Brazil",
   "published_at": "2026-08-27",
-  "last_attempt_at": "2026-11-19T03:42:47+00:00",
+  "last_attempt_at": "2026-12-19T06:27:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expanding-our-presence-in-brazil",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "53b9b8395a43c6c0e19de977f6706bda6dc7d324b85076e8b1b4b4551c326145",
-  "word_count": 1589,
+  "content_hash": "7dfe47824332a2ded4d9a0ee02809c24764ee525968c2d8120571889799c3e4c",
+  "word_count": 1497,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "she built two management apps: one now supports her daily operations, while the other could eventually become a product for other jewelers."
+    "productivity": "53% asked ChatGPT to complete a task or produce an output—from drafting proposals and analyzing information to writing code and creating marketing materials."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-our-presence-in-brazil",
-  "last_checked_at": "2026-11-19T03:42:52+00:00",
+  "last_checked_at": "2026-12-19T06:27:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
-  "content_updated_at": "2026-11-13T05:13:49+00:00",
+  "content_updated_at": "2026-12-19T06:27:51+00:00",
   "path": "articles/openai/2026/fe23f369e01db08d4a04",
   "feed_published_at": "2026-08-27",
-  "classification_input_hash": "4dba941318a01d22e7d75e16cb444c7a913f7891e7a2aebd39b1a56244d79abb",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -50,5 +49,6 @@
   "page_published_at": "2026-08-27",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "9806bb43e0a70f1c6a04cffece789ce6b9b606e5973d6f85580fef694311e5b3"
 }

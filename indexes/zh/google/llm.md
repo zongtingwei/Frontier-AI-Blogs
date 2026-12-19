@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 964 篇中文摘要。
+共 968 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 359 |
+| [2026](#2026) | 363 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,16 +28,20 @@
 ## 2026
 
 <details>
-<summary>查看 359 篇博客</summary>
+<summary>查看 363 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 34）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 38）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;18 | [Gemini Helium 发布：面向高吞吐与代理任务的模型](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
+| 2026&#8209;12&#8209;18 | [Google 2026 年研究与 AI 应用年度回顾](../../../articles/google/2026/4f3661a5955767928c8c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) |
+| 2026&#8209;12&#8209;18 | [Gemini Helium 登陆 Google Workspace](../../../articles/google/2026/263b0c7aafc2e5d20c8d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html) |
 | 2026&#8209;12&#8209;17 | [艺术家对生成式创意工具的五点启示](../../../articles/google/2026/9c77a1b5e0b6291529fc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026) |
 | 2026&#8209;12&#8209;17 | [EmbeddingGemma for Biomedicine 本地多模态检索模型](../../../articles/google/2026/4b512fbdde871c84489d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) |
 | 2026&#8209;12&#8209;16 | [Gemini Live 1 与 Gemini Live Duplex 1 实时音视频对话模型](../../../articles/google/2026/aca19848d698d837b3fd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1) |
+| 2026&#8209;12&#8209;16 | [Gemini Titanium 面向受控网络防御](../../../articles/google/2026/624afa75f327c5f9ad8d/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) |
 | 2026&#8209;12&#8209;16 | [Google Chat AI 代理支持消息流与会话](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) |
 | 2026&#8209;12&#8209;15 | [Gemini Decision 2 的多模态决策模型与评测](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) |
 | 2026&#8209;12&#8209;15 | [Gemini 4 在科研代理工作流中的案例与证据](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
@@ -56,18 +60,18 @@
 | 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型发布：分层编辑与精准创作控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
-| 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
-| 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
-| 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–34 / 34）</strong> · 9 篇</summary>
+<summary><strong>2026-12（26–38 / 38）</strong> · 13 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
+| 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
+| 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 | 2026&#8209;12&#8209;03 | [Gemini 假日三大使用趋势与提示词示例](../../../articles/google/2026/f72d1d40936600152823/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | 2026&#8209;12&#8209;03 | [谷歌 2026 年 11 月 AI 动态汇总](../../../articles/google/2026/b609acd62fea23332e1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |
 | 2026&#8209;12&#8209;03 | [Google Meet 实时语音翻译升级至 Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |

@@ -10,7 +10,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-18T17:12:33.278Z",
-  "last_attempt_at": "2026-11-19T03:43:00+00:00",
+  "last_attempt_at": "2026-12-19T06:27:51+00:00",
   "title": "Focus areas for The Anthropic Institute",
   "published_at": "2026-05-07",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "4a8a120baec5bf2d4cb22dea5f7058aa0cab66c95ff615f9f32428fc6fc635ed",
-  "word_count": 2809,
+  "word_count": 2701,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
-  "last_checked_at": "2026-11-19T03:43:01+00:00",
+  "last_checked_at": "2026-12-19T06:27:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

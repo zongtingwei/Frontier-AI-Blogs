@@ -1,28 +1,27 @@
 ---
 article_id: efe2b5110c7bf124752b
-source_content_hash: a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e
-generated_at: '2026-11-16T06:31:41+00:00'
+source_content_hash: bc3f7d3651259a02c1b44724bb557237433e479b7218bcde311229b0b9e7848f
+generated_at: '2026-12-19T06:31:35+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: a2240a5bb88ebdbfe8df
-source_anchor: drawing on a survey of 1,260 quantitative social scientists fielded
-  in early 2026.
+generator: glm-5.3-flash
+batch_id: bc3f7d3651259a02c1b4
+source_anchor: a survey of 1,260 social scientists about AI and coding agent use
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:31:41+00:00'
-  source_content_hash: a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e
+  checked_at: '2026-12-19T06:31:34+00:00'
+  source_content_hash: bc3f7d3651259a02c1b44724bb557237433e479b7218bcde311229b0b9e7848f
   reading_scope: full_text
 ---
 
-# 编程智能体在社会科学研究中的采用差异与产出关联
+# Anthropic调查：编程智能体在定量社会科学中的使用
 
-博客报告了2026年2月至3月对1,260名定量社会科学研究者的基线调查：81%曾用生成式AI辅助研究，20%每周使用编程智能体超过一次，主要用途是生成分析代码和编辑文字。采用率在学科、职业阶段、姓名推断的性别及高校地位之间存在明显差异。控制学科、职业阶段和答卷时间后，使用者自报启动项目、发布工作论文和申请资助更多，但未发现期刊投稿更多的证据；受访者对论文生产率的预期也比对学科整体影响更乐观。
+Anthropic报告2026年2至3月对1260名定量社会科学家（经济学、政治学、社会学为主）的调查结果：81%尝试过用AI聊天机器人辅助研究，但仅20%每周使用Claude Code、Codex等编程智能体；使用率在学科、职业阶段、性别和高校层次间差异显著，早期职业研究者与男性姓名者采用率更高。用户主要用于生成数据分析代码和润色文字，仅三分之一AI用户用它起草论文；自报数据显示编程智能体用户发布更多工作论文和基金申请，但期刊投稿未见增加，且该比较仅为描述性。
 
-**阅读价值：**可为高校了解编程智能体的采用差距、安排培训和设计后续研究提供参考；评估科研工具时，可借鉴其区分项目启动、工作论文、资助申请与期刊投稿的分阶段指标。
+**阅读价值：**了解编程智能体在社会科学研究中的实际采用率、主要用途（写代码、改文字而非代写论文）及采用不平等的分布情况，可作为衡量AI对科研工作流影响的基线参考。
 
-**证据与限制：**样本通过提供Claude Max账户的研究招募，并非代表性抽样，可能偏向对AI感兴趣的人群。产出为自报数量，未评估质量；观察到的差异不能证明智能体提升生产率，可能反映早期采用者原有差异。性别依据姓名分类，随机实验结果尚未报告。
+**证据与限制：**样本非代表性：受访者因可能获得Claude Max账户而自选参与，倾向为对AI工具更感兴趣者；使用率与产出差异均来自自报数据，不能作因果解释，早期采用者可能本就更高产；调查仅统计项目数量，未评估研究质量；后续随机实验结果尚未发布。
 
 [原文](https://www.anthropic.com/research/coding-agents-social-sciences)

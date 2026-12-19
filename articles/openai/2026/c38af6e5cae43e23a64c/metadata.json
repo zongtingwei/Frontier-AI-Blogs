@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "2c0beec89529161727638234054adb965348a9b50c11dfeb9739a9131858b233",
   "word_count": 1672,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "this guide explains how to choose a GPT‑6 model, give it effective instructions, manage long-running work, and prepare for production",
+    "productivity": "orchestrating multi-step workflows across code repositories, databases, and external APIs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/practical-guide-building-gpt-6",
   "last_checked_at": "2026-12-19T02:19:59+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   "page_published_at": "2026-10-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c736cc6ec7a5b6f5533a2491f2e43de81eefdbb2bfc8a0c4949b01f874c181a7"
 }

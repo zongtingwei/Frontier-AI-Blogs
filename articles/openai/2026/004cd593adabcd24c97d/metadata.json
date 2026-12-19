@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "5aa634e797455cd4cb8a5d204839e692188744be19177e14981590d8f32b7270",
   "word_count": 557,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Daybreak gives defenders access to OpenAI models for cybersecurity work. SentinelOne uses these capabilities to reverse engineer malware"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sentinelone",
   "last_checked_at": "2026-12-19T02:19:55+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c6558fcffd41cce45c47d154ca5c23d0f55f06b4a0973e24ed345215e073f6e1"
 }

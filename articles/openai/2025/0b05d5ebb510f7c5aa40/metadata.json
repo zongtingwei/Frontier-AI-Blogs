@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "7f4c2ff33408a754933508ac7a7c252094a38753d8223c2bda883e0f5fccac07",
   "word_count": 1017,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Built on GPT‑5 and the Responses API, the system now runs a coordinated workflow of agents",
+    "productivity": "helping them get from question to conclusion in minutes instead of weeks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/consensus",
   "last_checked_at": "2026-12-19T02:20:56+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2025-10-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b19ec78f8ba2a573c4a1cd238324f2aee4c4c8f0b2b76d69f5cce55b9e525814"
 }

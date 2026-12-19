@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "scripts, CI jobs, and runners may fail"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:12+00:00",
   "content_updated_at": "2026-12-19T02:19:12+00:00",
-  "path": "articles/anthropic/2026/d4e674cb4bd7749600a6"
+  "path": "articles/anthropic/2026/d4e674cb4bd7749600a6",
+  "classification_input_hash": "6ef06c6b69c50f6e457a716f8d0e8f67818aded460e9e12cdbee3355551beb18"
 }

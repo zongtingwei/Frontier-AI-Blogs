@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Web search lets Claude search the web and read linked pages."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:18+00:00",
   "content_updated_at": "2026-12-19T02:19:18+00:00",
-  "path": "articles/anthropic/2026/229fd28deb2bbf459916"
+  "path": "articles/anthropic/2026/229fd28deb2bbf459916",
+  "classification_input_hash": "d5223548dbf2303bda10021f15563a6f2da8d30fafa7df34f7ccccd6075d2d4a"
 }

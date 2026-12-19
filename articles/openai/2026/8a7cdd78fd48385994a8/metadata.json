@@ -26,7 +26,7 @@
   "word_count": 792,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
   "last_checked_at": "2026-12-19T02:20:11+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   "page_published_at": "2026-08-31",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6f96a2f924acf4cf272ceeb7adcc37b433445a4d76d0a0a95fb8170bf24c9fe9"
 }

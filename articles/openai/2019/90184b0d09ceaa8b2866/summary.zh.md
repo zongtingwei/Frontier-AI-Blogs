@@ -1,22 +1,27 @@
 ---
 article_id: 90184b0d09ceaa8b2866
-source_content_hash: 35ad836fc46f665808e7af2a720b3d70636e01b4d683c9d5b343f5fb06b60549
-generated_at: '2026-11-13T07:49:57+00:00'
+source_content_hash: 1316ec303e1635887f29c86eebc4729528aef462c3a7d34096202e2e19524b66
+generated_at: '2026-12-19T06:33:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c3934a80f929b6
-source_anchor: We’ve created a three-step method to assess how well a model performs
-  against a new held-out type of distortion.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1316ec303e1635887f29
+source_anchor: robustness against one type of distortion
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:26+00:00'
+  source_content_hash: 1316ec303e1635887f29c86eebc4729528aef462c3a7d34096202e2e19524b66
+  reading_scope: full_text
 ---
 
-# 测试模型对未预见对抗攻击的鲁棒性
+# UAR指标：评估神经网络对未见对抗攻击的鲁棒性
 
-文章提出评估未预见攻击的方法及 UAR 指标，将模型对某种攻击的鲁棒性与预先了解该攻击的对抗训练防御进行比较。方法强调留出不同于训练的扰动类型，并在经过校准的多种扰动强度下测试。实验显示，针对已知扰动获得的防御能力未必迁移，甚至可能削弱其他攻击下的表现；作者因此建议扩大攻击类型，而非只测试常见范数扰动。
+博客介绍OpenAI提出的三步评估方法：对模型测试与训练不相似的多种失真类型（如L1、L2-JPEG、Elastic、Fog）、使用经强模型校准的宽范围失真大小，并以对抗训练模型为基准计算UAR分数。结果显示，对抗某一已知失真的鲁棒性通常无法迁移到未见失真，甚至可能降低对未见失真的鲁棒性。
 
-**阅读价值：**为对抗防御评测提供具体框架：留出攻击类型、校准强度范围并设置知情防御参照，减少单一测试带来的安全错觉。
+**阅读价值：**可用于设计对抗鲁棒性评测方案：避免只测L∞或L2失真，参考其代码包中提供的多种攻击实现、预训练模型和校准失真大小，用UAR分数比较模型与知晓攻击类型的强防御的差距。
 
-**证据与限制：**UAR 是相对于参考防御的指标，接近 100 不代表绝对安全；结论依赖所测攻击与强度范围，无法覆盖所有真实攻击。
+**证据与限制：**结论基于图像分类器与所列失真类型的实验；UAR接近100仅表示与知晓该攻击的对抗训练防御相当，是较高难度的目标，博客未给出达到此水平的模型结果。
 
 [原文](https://openai.com/index/testing-robustness)

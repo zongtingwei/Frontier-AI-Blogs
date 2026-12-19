@@ -4,14 +4,14 @@
 
 Published: 2026-02-05
 
-The article introduces GPT-5.3-Codex, integrating coding, reasoning, and domain expertise to support long-duration tasks and mid-run interactive steering, with the company reporting a 25% speedup for Codex users. In official evaluations it scores 77.3% on Terminal-Bench 2.0 and 64.7% on OSWorld-Verified, alongside web, gaming, and knowledge-work demos. The team also reports using early versions to assist with training debugging, deployment, and evaluation analysis, with strengthened safeguards for cyber capabilities.
+OpenAI announced GPT-5.3-Codex, an agentic coding model said to be 25% faster than its predecessor, and reported that the team used an early version to debug its own training and deployment. The blog reports benchmark scores of 56.8% on SWE-Bench Pro, 77.3% on Terminal-Bench 2.0, and 64.7% on OSWorld-Verified (with comparison tables). OpenAI says it is the company's first model classified as High capability for cybersecurity under its Preparedness Framework, with accompanying safety monitoring and a Trusted Access for Cyber pilot.
 
 ## Practical use
 
-Useful for comparing evaluation results across terminal operation, desktop use, and professional tasks, and for understanding applications in long-task supervision and development workflow assistance.
+Useful for the model's benchmark results at the time, availability channels (Codex app, CLI, IDE extensions, and web via paid ChatGPT plans; API not yet available), the interactive guided setup entry point, and the cybersecurity safeguards and grant program application paths.
 
 ## Evidence and limitations
 
-Benchmark scores, demos, and internal efficiency claims are vendor-reported and do not directly represent gains for all projects. Participation in its own development does not mean autonomous model research, and API access was still pending at the time.
+The scores are OpenAI self-reported benchmark evaluations and real-world performance needs independent verification; the cybersecurity capability classification is based on OpenAI's own framework, and the blog itself states there is no conclusive evidence of end-to-end automated attacks. API access was not yet available at the time.
 
 [Source](https://openai.com/index/introducing-gpt-5-3-codex)

@@ -4,14 +4,14 @@
 
 Published: 2024-08-26
 
-The article describes how Arizona State University introduced ChatGPT on campus through its AI Innovation Challenge, soliciting proposals for teaching, public-interest research, and workflow improvements; by July of that year it had received over 400 proposals and activated more than 200 projects. Cases include academic writing feedback, simulated doctor-patient communication, and rewriting research recruitment materials for readability, alongside attention to student privacy, research intellectual property, and interdisciplinary data governance.
+Arizona State University (ASU) deployed ChatGPT Edu across teaching, research, and operations through its AI Innovation Challenge. Faculty proposal submissions opened in February 2024; by July ASU had received over 400 proposals and activated more than 200 projects spanning most schools and departments. Examples include an academic writing assistant providing real-time feedback, a chatbot named 'Sam' for health sciences students to practice patient-doctor conversations, and a GPT tool that helps recruit research participants.
 
 ## Practical use
 
-Gives universities a reference for implementation from soliciting faculty and student needs, piloting projects, to governance collaboration, and shows concrete entry points like writing coaching, communication training, and research recruitment.
+Shows how a university scales ChatGPT adoption via an internal proposal process, with concrete use cases in personalized learning, patient-communication practice, and research participant recruitment.
 
 ## Evidence and limitations
 
-Project scale and usage experiences come from university statements, without controlled studies or quantified learning outcomes; simulated doctor-patient communication is teaching training and not evidence of clinical effect.
+Based on official OpenAI and ASU reports and self-described accounts from campus staff; project outcomes rely mainly on qualitative feedback with no independent evaluation data, and product descriptions reflect conditions at the time rather than current availability.
 
 [Source](https://openai.com/index/asu)

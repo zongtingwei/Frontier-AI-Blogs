@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "712f03a45a6da55016bbedf4499822f69fa341d89b9adf471a1fb00f75729f2c",
   "word_count": 1187,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the chatbot can interpret customer intent in natural language, ground answers in a knowledge base, manage multi-topic conversations",
+    "productivity": "teams have achieved productivity gains of up to 20%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/singapore-airlines-travel-work",
   "last_checked_at": "2026-12-19T02:19:45+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "64231caf957dde6031e98230c326dd24d5a8bc7f6509ff21c96423c8416e38f7"
 }

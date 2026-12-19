@@ -4,14 +4,14 @@
 
 Published: 2026-09-10
 
-OpenAI introduced the Agents API, then in public beta, exposing the agent harness and infrastructure that power Codex to developers for long-running tasks. OpenAI hosts and maintains the harness, while compute environments can be the official sandbox, the developer's own infrastructure, or partner environments; features include automatic context compaction, on-demand tool search, programmatic tool calls, and parallel subagents. The official sandbox supports code, files, and artifacts, with configurable packages, skills, and plugins.
+OpenAI released a public beta of its Agents API, letting developers create agents in a single API call by specifying the task, model, tools, and environment, with the harness and infrastructure hosted by OpenAI and shared with Codex. Runtime environments can be an OpenAI-hosted sandbox, self-built infrastructure, or partner sandboxes from Blaxel, Cloudflare, E2B, Modal, and Vercel. Built-in features include automatic context compaction, tool search that loads tool definitions on demand, programmatic tool calling (supporting parallel and chained calls), and parallel collaboration among multiple subagents, with the harness provided by the open-source Codex codebase.
 
 ## Practical use
 
-A reference for developers evaluating managed agent architectures, clarifying the division of responsibilities around harness maintenance, compute environment choice, long-task context management, and tool orchestration.
+Useful for developers running long-lived agents in the cloud: they can configure CPU/GPU/memory, VPC deployment, file and secret storage without building orchestration and context management themselves, inspect the harness's core logic in the public Codex GitHub repository, and get started via a quickstart.
 
 ## Evidence and limitations
 
-The article is a public-beta product announcement with no independent data on long-run reliability or performance gains; the stated lack of extra API fees still required paying for tokens and tools used.
+The API was in public beta at publication; OpenAI says it will iterate based on feedback before general availability. There is no extra API fee during beta, but tokens and tool usage are billed per the pricing page, and claimed performance gains (such as reduced token usage) are official statements without third-party benchmarks.
 
 [Source](https://openai.com/index/introducing-the-agents-api)

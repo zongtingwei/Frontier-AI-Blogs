@@ -4,14 +4,14 @@
 
 Published: 2026-09-10
 
-OpenAI introduced the GPT-Live-1 API for developers, handling listening and speaking in a single model that manages interruptions, pauses and background noise, while delegating deep reasoning and tool calls to backend models. Developers can adjust tone, pace and style, and combine transcription, turn detection and phone support into voice workflows. OpenAI reports a Full Duplex Bench score 30 percentage points higher than GPT-Realtime-2.1, and Speak's early evaluation reported nearly 80% fewer learner interruptions.
+OpenAI announced the GPT-Live-1 voice model in the API, which handles listening and speaking in a single model, replacing the traditional STT-LLM-TTS pipeline and reducing latency and brittle interruption handling. It can delegate deep reasoning and tool calls to backend models (such as GPT-6 Astra or third-party models), lets developers control tone, pacing, and style via system prompts, and natively provides ASR transcripts with response text, turn detection, and telephony deployment. The company reports a 30 percentage point Full Duplex Bench improvement over GPT-Realtime-2.1, a top Tau3 ranking when paired with Astra (medium), and early customer Speak reporting nearly 80% fewer interruptions; the voice-layer pricing is $0.05 per minute.
 
 ## Practical use
 
-Helps voice product teams understand the division between front-end conversation and back-end reasoning, and design evaluations around interruption handling, latency, task completion rates and cost.
+Explains the architectural simplification for full-duplex voice agents, backend model pairing options (e.g., Luna for high-frequency tasks, Astra for complex customer service), pricing, and the dimensions of benchmarks like Full Duplex Bench and Tau3, useful for planning voice application technology choices.
 
 ## Evidence and limitations
 
-Benchmark results come from the company's own evaluations, with some scores dependent on specified backend models and inference settings; Speak's result is an early evaluation in a specific tutoring scenario. The $0.05 per minute figure refers only to the front-end voice layer price at the time.
+Benchmark scores and interruption-reduction figures come from OpenAI self-reporting or early customer evaluations, not independent third-party verification; Tau3 and banking task results depend on specific backend configurations (e.g., Astra medium, Terra low). Voice options and language support are still expanding, and a limited-time demo suggests features may change over time.
 
 [Source](https://openai.com/index/introducing-gpt-live-1-in-the-api)

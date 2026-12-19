@@ -16,7 +16,7 @@
 | 2026&#8209;12&#8209;17 | [六个团队评估新模型的四项最佳实践](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.md) | [↗](https://claude.com/resources/articles/how-teams-evaluate-new-models) |
 | 2026&#8209;12&#8209;17 | [Enterprise Frontier Safeguards 测试版支持零数据保留](../../../articles/anthropic/2026/c869d974daff0290c539/README.md) | [↗](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta) |
 | 2026&#8209;12&#8209;17 | [Claude Sheets 正式推出并增加动态表格功能](../../../articles/anthropic/2026/ac1855c3cea396860a1f/README.md) | [↗](https://claude.com/changelog/claude-sheets-is-generally-available) |
-| 2026&#8209;12&#8209;17 | [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) | [↗](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) |
+| 2026&#8209;12&#8209;17 | [AI 原生软件开发生命周期入门路径：前提条件与三个步骤](../../../articles/anthropic/2026/a68c2200641f13586619/README.md) | [↗](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) |
 | 2026&#8209;12&#8209;17 | [通过 Enterprise Frontier Safeguards 为客户提供零数据保留（公开测试版）](../../../articles/anthropic/2026/9cf48390637806f7ae5f/README.md) | [↗](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards) |
 | 2026&#8209;12&#8209;17 | [Claude Desktop 新增 Quick write 语音输入功能](../../../articles/anthropic/2026/8e839587748c356de25e/README.md) | [↗](https://claude.com/changelog/dictate-with-quick-write) |
 | 2026&#8209;12&#8209;17 | [Smart Reports MCP 企业分析测试版](../../../articles/anthropic/2026/7473cbb83c89fd0a0db9/README.md) | [↗](https://claude.com/changelog/smart-reports-mcp) |

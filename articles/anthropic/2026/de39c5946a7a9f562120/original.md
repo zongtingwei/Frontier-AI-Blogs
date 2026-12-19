@@ -1,8 +1,8 @@
-# J. Crew brings its signature approach to styling to life with Claude
+# J.Crew brings its signature approach to styling to life with Claude
 
 Source: https://claude.com/resources/articles/j-crew-style-advisor-with-claude
 
-# J. Crew brings its signature approach to styling to life with Claude
+# J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 

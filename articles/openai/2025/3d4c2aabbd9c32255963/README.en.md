@@ -4,14 +4,14 @@
 
 Published: 2025-02-27
 
-The article introduces the GPT-4.5 research preview, which scales unsupervised learning and improves post-training to boost knowledge coverage, intent understanding, natural conversation, and creative ability, distinguishing this direction from models that reason before answering. OpenAI reported that it outperformed GPT-4o on multiple benchmarks but still lagged o3-mini's high-reasoning setting on tasks like math. It also covers the phased rollout, image input and tool support, high compute costs, and uncertainty about long-term API availability.
+OpenAI released GPT-4.5 as a research preview, its largest chat-focused model, trained by scaling unsupervised learning with more compute and data on Microsoft Azure AI supercomputing. The company reports lower hallucination rates than GPT-4o on the SimpleQA benchmark. Unlike reasoning models such as o1 and o3-mini, it does not think before answering; on academic benchmarks it scored GPQA 71.4% and AIME'24 36.7%, with math and coding reasoning weaker than o3-mini(high). It is available first to ChatGPT Pro users and via the API to all paid-tier developers.
 
 ## Practical use
 
-Helps readers understand the differing emphases of pretraining scaling versus reasoning scaling and compare model trade-offs for writing, interaction, and complex reasoning needs.
+Readers can understand how GPT-4.5 differs from reasoning models and where it fits (writing, communication, brainstorming, multi-step coding workflows), and API users can weigh its feature support (function calling, Structured Outputs, vision input) and cost positioning against adoption.
 
 ## Evidence and limitations
 
-The page explicitly notes the release information is outdated; capability judgments come mainly from official evaluations, some coding scores were internal best-effort results, and benchmark scores do not equal real-world utility.
+This is research-preview information from launch, and OpenAI notes the post is outdated; the model is computationally expensive and priced above GPT-4o, with OpenAI evaluating whether to keep offering it in the API long-term. It lacks Voice Mode, video, and screen sharing, and the benchmark figures are self-reported, with SWE numbers reflecting best internal performance.
 
 [Source](https://openai.com/index/introducing-gpt-4-5)

@@ -1,30 +1,29 @@
 ---
 article_id: 8393c843a171d72369b2
-source_content_hash: e994039846bc76531dedc137da940e207d4cdda496735071e1d9f16a0b0d6633
-source_summary_hash: c6df21eb880fe3bab7937007d2929c308a1dbbe089e015376f8440dcf9666dc6
-generated_at: '2026-11-13T10:44:08+00:00'
+source_content_hash: aa2893f59d2d073e8e265486370be5d3d6da5d5e82377c43e2a9348d7a3dee55
+source_summary_hash: 559a9b2cc07f4a6efc8ca6dc226b4ed35a97e7b651a403878f0b39fdb9662856
+generated_at: '2026-12-19T06:34:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we keep conversations private from advertisers and never sell customer
-  data.
+source_anchor: we’re bringing ChatGPT Ads to 31 European markets
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:54+00:00'
-  input_hash: 07e017e459ee17d179488816db3b73a214ab35abd86acc3562c8ca266439a46f
+  checked_at: '2026-12-19T06:36:58+00:00'
+  input_hash: 208dd4698761b37d5fc5d1fc07a73cac65dd2994803b6fd096602e226d01669b
 ---
 
-# ChatGPT Ads expands across Europe
+# ChatGPT Ads Expands Across Europe
 
-OpenAI announced that ChatGPT Ads expanded to 31 European markets, with an August 31 update stating these markets opened Ads Manager self-serve placement. At that time, ads served only Free and Go users, while Plus, Pro, and Enterprise remained ad-free. The company also introduced conversion optimization, geographic targeting, custom audiences, and measurement tools, and stated that ads are clearly labeled, kept separate from answers, and do not affect answer content, that conversations are not disclosed to advertisers, and that customer data is not sold.
+OpenAI's official blog announced that after a six-month US pilot, ChatGPT Ads is expanding to 31 European countries including Germany, France, Spain, Italy, Sweden, Norway, Denmark, the Netherlands, and Austria—its largest expansion to date. Ads are shown only to Free and Go tier users, while Plus, Pro, and Enterprise remain ad-free; advertisers initially onboard via the OpenAI Ads Solutions team, agencies, and technology partners, and an August 31, 2026 update states self-serve Ads Manager is now open in all 31 European markets. The platform also supports conversion optimization, geo-targeting, custom audiences, and measurement via OpenAI Pixel, Conversions API, and third-party integrations.
 
 ## Practical use
 
-Helps marketing teams understand the European entry points, optimization, and attribution tools available at that time, and helps users understand the stated boundaries on ad display and privacy.
+Readers learn ChatGPT Ads' European coverage, onboarding routes, and ad principles (conversations stay confidential from advertisers, customer data is not sold, ads are clearly labeled and do not affect answers), which can help advertisers decide whether to register at ads.openai.com.
 
 ## Evidence and limitations
 
-The article provides no conversion lift, return-on-investment, or independent privacy audit results. Platform capabilities and plan policies reflect the point of announcement only.
+This is an official product announcement published in August 2026; effectiveness and user scale figures come only from OpenAI's own statements with no independent data, and features like self-serve access are subject to later update dates.
 
 [Source](https://openai.com/index/chatgpt-ads-expands-across-europe)

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-18T13:50:36.229Z",
   "title": "How GPT‑5.6 fuses frontier intelligence with frontier efficiency",
   "published_at": "2026-07-29",
-  "last_attempt_at": "2026-11-19T03:42:52+00:00",
+  "last_attempt_at": "2026-12-19T06:27:49+00:00",
   "last_error": null,
   "path": "articles/openai/2026/eb71f165025c2507b7b7",
   "feed_published_at": "2026-07-29",
@@ -27,8 +27,8 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-07-29",
-  "content_hash": "0c3e8aaa48506917e490dc50e5212de0d6ed9d630b8751c9adb1f2c64ee4886b",
-  "word_count": 1679,
+  "content_hash": "9e70be52fccb583d50ea4730a24b8d443435d2469ce02c8bbdb22bc4bfed4017",
+  "word_count": 1663,
   "tags": [
     "llm"
   ],
@@ -39,17 +39,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
-  "last_checked_at": "2026-11-19T03:42:57+00:00",
+  "last_checked_at": "2026-12-19T06:27:52+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:14+00:00",
-  "content_updated_at": "2026-11-13T05:16:14+00:00",
-  "classification_input_hash": "65291ae59896c8061d357ba3720be5093a7a0dbf67bc5112aa32265b0b4c4269",
+  "content_updated_at": "2026-12-19T06:27:52+00:00",
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "148b815182ad0b399baed9db8b988f773273bb6b5cba9cb2c117edd590955226"
 }

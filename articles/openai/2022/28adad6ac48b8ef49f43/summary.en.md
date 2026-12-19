@@ -1,29 +1,29 @@
 ---
 article_id: 28adad6ac48b8ef49f43
-source_content_hash: e752abbeee6bf9586a68f1c6689a28b8498da5edcb82b503b3b7b9dd828920ab
-source_summary_hash: d36df720f1096e4ad10dda71986de13e025e3263c1aa43c16e4d46ecba1e60d3
-generated_at: '2026-11-13T10:53:10+00:00'
+source_content_hash: 502093ae005f0eced81ebc849601e8efd48c24b34955161fe5b80850988fb5c9
+source_summary_hash: d480828ca4f74acb66e71b9205177db8dac7ed7a51166fef32e17356579e98c2
+generated_at: '2026-12-19T06:35:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: produces 3D models in only 1-2 minutes on a single GPU.
+source_anchor: produces 3D models in only 1-2 minutes on a single GPU
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:58+00:00'
-  input_hash: 90561c3c850567966ae7ac4c5d9f02d71bf9480b6c46eac469c37086fa54edbd
+  checked_at: '2026-12-19T06:37:16+00:00'
+  input_hash: fc2103436e2ade011f0ec57e96f3b8bcc52c0e6581a07561c47a375d403e09f5
 ---
 
-# Point-E: A system for generating 3D point clouds from complex prompts
+# Point-E: A System for Generating 3D Point Clouds from Complex Prompts
 
-The research introduces Point-E's two-stage generation method: first, a text-to-image diffusion model produces a single synthetic view, then a second diffusion model conditioned on that image generates a 3D point cloud. The official report says it takes about one to two minutes on a single GPU, sampling one to two orders of magnitude faster than the then state-of-the-art, though sample quality still lags; the post also announces the release of pretrained point cloud models plus evaluation code and models.
+Point-E generates 3D point clouds from complex text prompts in two stages: a text-to-image diffusion model first produces a single synthetic view, and a second diffusion model conditioned on that image generates the 3D point cloud. According to the official report, it produces samples in 1-2 minutes on a single GPU, one to two orders of magnitude faster than the then state-of-the-art methods requiring multiple GPU-hours, though sample quality still lags. At the time, pretrained point cloud diffusion models along with evaluation code and models were released.
 
 ## Practical use
 
-Provides a technical reference for 3D prototyping where generation speed and compute cost matter, and offers model resources that can be used for reproduction and evaluation.
+Useful for understanding a two-stage diffusion architecture for 3D generation that trades sample quality for sampling speed, suitable for quickly producing 3D point clouds or as a reference for such trade-off designs.
 
 ## Evidence and limitations
 
-The original text explicitly acknowledges sample quality falls short of the then state-of-the-art; the page gives no specific hardware model, evaluation details, or success rates across different prompts.
+The official report states sample quality fell short of state-of-the-art methods at the time, and the page offers limited detail on the method, so the original paper and code repository should be consulted for implementation specifics.
 
 [Source](https://openai.com/index/point-e)

@@ -1,30 +1,30 @@
 ---
 article_id: 7d4d71d056da02862d0b
-source_content_hash: 567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e
-source_summary_hash: f71e7b759e5efdf1274f07d8b8b6740788be40b9f0cfee29e783ae6a754ab250
-generated_at: '2026-11-19T03:46:14+00:00'
+source_content_hash: e03b67e1442f883d61981ec1e944455de380827d9999ced912f1f15eb572ddf6
+source_summary_hash: ca56a2e7d90343129b10f235333e6a4268bba617b21d6ede7755c398e07e7f9a
+generated_at: '2026-12-19T06:34:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It’s the first wallet that lets agents pay without access to users’
-  actual card details
+source_anchor: It will initially be available to ChatGPT Pro subscribers aged 18 and
+  older in the US with eligible US-issued cards.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:00+00:00'
-  input_hash: e1ee7dca086cd9b78daea6e28721dd0f906152bc6f4d3b4229f0bb5a519c99d6
+  checked_at: '2026-12-19T06:37:28+00:00'
+  input_hash: 51f36c7bfbd5e460b6daf524928841b9be2912b69c75fb8fadaf4d9782fa7c7f
 ---
 
 # Introducing ChatGPT Wallet
 
-OpenAI introduced ChatGPT Wallet, a wallet that lets AI agents complete payments without access to users' actual card numbers. After adding a card once, users approve each purchase via Face ID or fingerprint, and the payment network then issues a token in place of the real card number. The product was built with American Express, Chase, Mastercard, and Visa, launched initially for US ChatGPT Pro subscribers aged 18+ via dots, and was released alongside a Commerce Partner Playbook guiding merchants on adapting to agent access and payments.
+OpenAI's official blog introduces ChatGPT Wallet: users add a card once, then review each purchase's items, total, and selected card and approve it via Face ID or fingerprint. After approval, the payment network supplies a token replacing the real card number, so merchants and the agent never see actual card details, while the card's rewards and eligible dispute protections are retained. The initial rollout, via dots with American Express, Chase, Mastercard, and Visa, targets US-based ChatGPT Pro subscribers aged 18 and older with eligible US-issued cards; the blog also publishes a Commerce Partner Playbook guiding businesses on claiming merchant listings, configuring CDN/firewalls to recognize agent requests via Web Bot Auth, working with payment and fraud providers to reduce false declines, and building plugins or WebMCP tools.
 
 ## Practical use
 
-Explains the technical implementation of agentic payments (payment tokens, per-purchase approval, preserved card rewards and dispute protection) and gives concrete merchant-side guidance: claim business listings, configure CDN/firewalls to recognize Web Bot Auth signed requests, work with fraud-prevention providers to reduce false declines, and extend agent capabilities via plugins or WebMCP tools.
+Explains the concrete agent-payment flow (card setup, per-purchase approval, tokenization) and current availability; businesses can use the Playbook's four areas to check their sites and payment/fraud systems so agent purchases aren't wrongly blocked or declined.
 
 ## Evidence and limitations
 
-The post is an official announcement; at launch the product was limited to US ChatGPT Pro subscribers with eligible US-issued cards. The blog itself notes some sites may mistakenly block agent purchases and that agent commerce is still early; availability and features should be checked against official updates.
+The wallet was at the time only available in the US to ChatGPT Pro subscribers in a small rollout, and the blog describes it as early stage, with some sites and risk systems still likely to block or falsely decline agent purchases. Parameterized authorization for fully delegating purchases (spending limits, categories, time windows) is official future planning, not yet implemented.
 
 [Source](https://openai.com/index/introducing-chatgpt-wallet)

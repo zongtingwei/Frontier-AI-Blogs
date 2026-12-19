@@ -1,30 +1,30 @@
 ---
 article_id: 46b3e364b73731677062
-source_content_hash: e41544c4d9685032932c4997324570571d801fd3cb13be92d05bb6edfb95ed38
-source_summary_hash: faecc418a709e4fe743dfd5b1ea02de801a009d7c088dcf244632083e22c84f0
-generated_at: '2026-11-13T10:46:13+00:00'
+source_content_hash: f7d7d38913e0f138c8b05726feb7bc758aa0fd4c34de230849d24571059a83bf
+source_summary_hash: 81bb2981eb851b625a581d2314d0b6ae7654395f744a80e5ddd57b8ee929eff5
+generated_at: '2026-12-19T06:35:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'To measure accuracy, we used two internal evaluations: one focused
-  on higher-stakes domains'
+source_anchor: GPT‑5.3 Instant delivers more accurate answers, richer and better-contextualized
+  results when searching the web
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: a43e5096f4ee95e9062a36972a0e2e19081faa7d3f18414344c47c1365aa4c33
+  checked_at: '2026-12-19T06:37:13+00:00'
+  input_hash: bf97db95d25ba8f8f4b964a1208e830ac747a29687d20b9419676bc6cc7c6060
 ---
 
 # GPT-5.3 Instant: Smoother, more useful everyday conversations
 
-The article describes GPT-5.3 Instant updates for everyday conversation, including fewer unnecessary refusals and preachy openers, better integration and prioritization of web-searched information, and improved natural expression and creative writing. Officially reported internal evaluations on high-risk domains showed hallucination rates down 26.8% with web access and 19.7% without, versus the previous model; user-feedback error sets also showed declines. The article acknowledges that expression in languages like Japanese and Korean may still be stiff and tone consistency needs improvement.
+OpenAI released the GPT-5.3 Instant update, focused on everyday conversation: fewer unnecessary refusals, disclaimers, and preachy openers with more direct answers; better balance of web search results with internal knowledge and fewer link dumps; and a more concise, natural tone. Per OpenAI's internal evaluations, hallucination rates in high-risk domains (medicine, law, finance) dropped 26.8% with web search and 19.7% using internal knowledge versus the previous model; on evaluations based on user-flagged errored conversations, they dropped 22.5% with search and 9.6% without. Writing also improved.
 
 ## Practical use
 
-Helps readers understand the update along dimensions of answer directness, search-result integration, factual accuracy, and language style, and offers observation points for real conversational testing.
+Details the specific changes in refusal judgment, web synthesis, tone, and writing, plus official hallucination figures, useful for deciding whether to switch to gpt-5.3-chat-latest; notes the known limitation that tone in languages like Japanese and Korean remains stiff.
 
 ## Evidence and limitations
 
-The accuracy figures come from two internal evaluations without full baselines or evaluation details; reduced hallucination rates do not mean errors are eliminated and should not be read as validation for medical, legal, or financial use.
+Hallucination rates come from two OpenAI self-reported internal evaluations, not third-party verification; improvements are shown via example comparisons and real-world results vary by scenario; naturalness and tone in some languages are still being improved.
 
 [Source](https://openai.com/index/gpt-5-3-instant)

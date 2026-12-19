@@ -1,29 +1,30 @@
 ---
 article_id: 6148aa28b40edbcce6af
-source_content_hash: 481d0d7a969e071117c1a5d24e5428f4cfd4120090291c697e6b5eaccf036566
-source_summary_hash: 84a8ce2e7e764474b0bad323e8e5052496f2b926d5692ea45db54add5fbb8eb7
-generated_at: '2026-11-13T10:48:21+00:00'
+source_content_hash: 1cfdb4ff93bf8e430856409bddd5316e3b6b8612d7c1f4417ef715733d5a8f80
+source_summary_hash: b2f5f59638ca1a4ad661d1b8aa1216bdd1a86e8f65785a5002b91dcf77d62ac0
+generated_at: '2026-12-19T06:35:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Projects are especially useful for work that continues over time.
+source_anchor: Projects in ChatGPT are dedicated spaces for a specific body of work
+  or area of focus
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: e511d38ffae85f3cd81eb8e9cdd825e67103056c8ead398d717fdb636d9d66ed
+  checked_at: '2026-12-19T06:37:27+00:00'
+  input_hash: 29b3c467d2537fcecf9b690a1d94f7273bc35d57a839b1c2972fad008c2e9825
 ---
 
-# Using projects in ChatGPT
+# Using Projects in ChatGPT
 
-The article explains how Projects group chats, files, instructions, and context under one goal so that context carries over across ongoing research, multi-round writing, and periodic planning. It covers the basic steps for creating projects, adding materials, and moving chats in at the time, plus optional project-only memory: chats can reference other conversations within the project but not outside it. Some plans support shared collaboration, and enterprise admins can control availability through workspace settings and role permissions.
+The post explains ChatGPT's Projects feature: dedicated spaces for specific bodies of work that keep chats, files, and project instructions together, avoiding repeated context-setting in new conversations. Setup involves opening Projects from the left menu, creating and naming a project, then adding files, setting instructions, or moving existing chats in; some plans support inviting collaborators, and Enterprise admins can manage shared projects at the workspace level. It also covers the project-only memory setting, which limits project conversations to referencing only other chats within the same project, useful for isolating different workstreams.
 
 ## Practical use
 
-Helps decide when scattered chats should be organized into a project, and supports planning material archiving, unified instructions, context boundaries, and collaborator access for ongoing work.
+Helps users decide when to use Projects rather than regular chats: ongoing-context work such as long-term research, multi-draft writing, recurring planning, file collections around one goal, and team collaboration should go in Projects, while quick standalone tasks stay in normal chats; project-only memory can isolate context between projects.
 
 ## Evidence and limitations
 
-Sharing and project-only memory depend on plan or setting conditions; the in-project reference boundary is not proof of full data security or permission isolation, and the article provides no efficiency benchmarks.
+The post does not specify which plans support the feature, only that sharing and collaborator invites are available on some plans. Descriptions reflect the official documentation at publication time, so current availability may differ.
 
 [Source](https://openai.com/academy/projects)

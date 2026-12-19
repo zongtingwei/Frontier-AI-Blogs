@@ -1,30 +1,29 @@
 ---
 article_id: 99c15a21ff678d4bc488
-source_content_hash: 92f19cfd35695b9dbb3ab67d0399f19ddb9ab591c7e0bfe40f14dbcc5937fda1
-source_summary_hash: 629236d630e57d93951f14993fe367b98fe7a26ebf3ced7b9cdc69295e5ab1be
-generated_at: '2026-11-13T10:56:34+00:00'
+source_content_hash: 4a3b28c71e87cc3bf4262922c0c05cd1dde581d3b6cea4f13cb5748dd6df9d97
+source_summary_hash: 5c096697d3e0cce93ad3f6e36790c540900ae46965c579d84d17eb6f0cdf4a98
+generated_at: '2026-12-19T06:35:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Yabble was able to rapidly transform complex, unstructured data into
-  relevant themes and subthemes.
+source_anchor: Using GPT‑3 to deliver fast, nuanced insights from customer feedback.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: d8958aef4583da9dd95962d89b17f03141f5dbbd7ef028c68ea26c0df5b62c81
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: b8a39d6bc4d455724e331c0ca7affe1bb48ddcf3e9d1dc8e0bc2c1e8f4cb520b
 ---
 
-# Yabble: Using GPT-3 to Analyze Customer Feedback
+# Yabble: Using GPT-3 to deliver fast, nuanced insights from customer feedback
 
-The article describes how Yabble uses GPT-3 for customer feedback analysis, organizing complex unstructured data into themes and subthemes and improving its Yabble Query product's ability to understand and answer complex questions. The company says theme coding that previously took a team days can now be done in minutes; its products also use sentiment classification and theme organization to help businesses identify customer concerns from large volumes of reviews as a basis for business decisions.
+Yabble is a platform for analyzing survey and customer feedback data. In 2021 it launched the question-answering tool Yabble Query, followed by Yabble Count, an AI tool that analyzes large volumes of reviews and classifies them by sentiment and theme. Leveraging GPT-3's natural language understanding, datasets that previously took a team days to code into themes and subthemes can be processed in minutes, and Yabble Query can handle more complex user questions and return more relevant insights.
 
 ## Practical use
 
-Useful as a reference for a product approach that combines feedback classification, theme summarization, and data Q&A, helping identify which parts of customer research workflows are suited to automation.
+Shows how a business analyzing unstructured customer feedback applies GPT-3 for theme classification and question answering, with automation reportedly cutting data preparation time from days to minutes.
 
 ## Evidence and limitations
 
-The time savings and answer quality improvements come from company case studies and executive statements, with no independent evaluation, sample sizes, or error rates provided; results on other datasets are not guaranteed.
+The content is based on Yabble's official blog and self-reported claims by its product lead, with no independent verification, and reflects the product state at the time of publication.
 
 [Source](https://openai.com/index/yabble)

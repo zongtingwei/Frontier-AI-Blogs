@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "23ee24aff1b94eb159b4ce9bc523dc94bb9c449e0ae1c8bc0718bf0af1d3e719",
   "word_count": 562,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "technical research towards the alignment and safety of superhuman AI systems, including weak-to-strong generalization, interpretability, scalable oversight"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/superalignment-fast-grants",
   "last_checked_at": "2026-12-19T02:21:35+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2023-12-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ca4d7c05d801fadb11434aea57313f8d3d30243f05aba2f2aca8d238c2e58602"
 }

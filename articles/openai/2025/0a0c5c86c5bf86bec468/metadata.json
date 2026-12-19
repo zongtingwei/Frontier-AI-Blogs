@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "8770809adb8aafe001da1e0c16f68cee1d8ee79fc34a9eec3daa8fae9eb2ccdb",
   "word_count": 864,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We also tuned the agent implementation so that its prompt, tool definitions, and agent loop deliver faster and more accurate results with models like GPT‑5‑Codex.",
+    "productivity": "At Cisco, engineers are using Codex to speed up the review of complex pull requests, reducing review times by up to 50%."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-now-generally-available",
   "last_checked_at": "2026-12-19T02:20:58+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   ],
   "page_published_at": "2025-10-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "600f23825dbb2dee937d676fd5a7b7d29e3a5397de219649b77c52b3ca8bbecc"
 }

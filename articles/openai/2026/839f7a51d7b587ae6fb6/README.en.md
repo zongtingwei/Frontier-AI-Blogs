@@ -4,14 +4,14 @@
 
 Published: 2026-07-22
 
-The article introduces OpenAI Presence, an enterprise agent product integrating model reasoning, business policies, permissions, evaluation, and human escalation for customer service and internal workflows in voice and chat. Deployment starts from specific tasks with necessary permissions; after launch, Codex proposes updates from run logs, and teams test and approve before release. The company reports its English phone support channel independently resolves 75% of calls, and an improved process cut human handoff rates by 15 percentage points in 10 days; at the time it was limited to eligible enterprises with no self-service.
+OpenAI introduces Presence, a product for deploying trusted AI voice and chat agents in production. Each deployment targets a specific task (e.g., billing, insurance claims, IT service requests), with agents given only the knowledge and system access needed for that task, while the company sets policies, approvals, and human handoff rules. Before and after launch, agent behavior is evaluated and updated via simulations, scorers, guardrails, and a Codex-driven improvement process; OpenAI reports its English phone support channel cut human handoffs by 15 percentage points in 10 days and now resolves 75% of inbound issues without human assistance.
 
 ## Practical use
 
-Offers concrete references for planning enterprise agent rollouts: limiting access per task, validating policy adherence with simulated evaluations, and turning production feedback into approved updates.
+Offers a concrete reference for enterprise-grade agent deployment, covering least-privilege access, policy configuration, simulation-based evaluation, and controlled release processes for production agent systems.
 
 ## Evidence and limitations
 
-Effectiveness figures come from OpenAI's own support operations, with no sample sizes or full evaluation methodology disclosed; other enterprise cases remain exploratory or in testing and cannot be extrapolated across industries.
+Metrics such as the 75% self-service resolution rate are OpenAI self-reported, not independently evaluated, and the BBVA, SoftBank, and IAG cases are exploratory or in testing. The product is only available to qualified enterprise customers via a limited general availability program, with deployments led by FDEs and system integrators and no self-service option yet.
 
 [Source](https://openai.com/index/introducing-openai-presence)

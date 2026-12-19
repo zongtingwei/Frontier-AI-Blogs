@@ -4,14 +4,14 @@
 
 Published: 2026-11-12
 
-The article introduces the Claude Meetings beta, then rolling out to Team and Enterprise plans, in which Claude joins Google Meet as a visible participant, answers questions, uses connected tools with authorization, and collaborates with the team in real time on documents and whiteboards. After meetings, transcripts, action items, and generated content are saved to a dedicated page; the system saves a transcript, summary, and screen descriptions, not audio, and by default avoids meetings with participants outside the organization, a setting admins can adjust.
+The blog introduces Claude Meetings (beta), where Claude joins video calls as a visible participant, follows the conversation, and can be asked questions by voice or chat, replying in text by default and using connected tools with permission. During meetings, Claude collaborates in real time on artifacts such as documents and whiteboards, and records notes and action items; after the meeting, notes, transcripts, and generated artifacts are saved to a meetings page on claude.ai where invited members of the same organization can view and edit them. The beta is rolling out gradually to Team and Enterprise plans and currently supports Google Meet, with other platforms to follow.
 
 ## Practical use
 
-Helps teams evaluate uses for in-meeting retrieval, co-drafting, and post-meeting follow-up, and understand tool authorization, participant notice, and how meeting materials are accessed.
+Readers learn the feature's scope, default permission differences between Team and Enterprise plans (such as join policies for calls with external guests), free items and billing rules during the beta, and whether ZDR, HIPAA-ready, or CMEK configurations restrict availability — useful for deciding whether to enable it and what privacy items to confirm before deployment.
 
 ## Evidence and limitations
 
-At the time it supported only Google Meet and was unavailable to organizations using ZDR, HIPAA-ready configurations, or CMEK; external guest speech may still be transcribed, participants should consent to transcription, and the free scope and duration are conditional.
+The feature was in beta and only gradually available to Team and Enterprise plans; some organizations (including ZDR, HIPAA-ready, or CMEK configurations) could not use it, and only Google Meet was supported at the time. Answers using connected tools count against plan usage, while documents and whiteboards created in meetings are free until February 10, 2027.
 
 [Source](https://claude.com/resources/articles/claude-meetings)

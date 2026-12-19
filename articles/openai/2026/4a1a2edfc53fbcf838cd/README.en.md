@@ -4,14 +4,14 @@
 
 Published: 2026-06-14
 
-The article announces the OpenAI Partner Network, a program for global partners to build, sell, and deliver AI solutions, with emphasis on enterprise use-case identification, systems integration, process transformation, and organizational adoption. OpenAI commits $150 million and aims to train and enable 300,000 certified consultants by the end of 2026. The program will have Select, Advanced, and Elite tiers, later introduce specialization certifications, and pilot a Forward Deployed Experts program for complex deployment support.
+OpenAI announced the OpenAI Partner Network, a program for global partners to build, sell, and deliver AI solutions on OpenAI technology. The company says it is investing $150 million in the ecosystem and aims to certify 300,000 consultants by the end of 2026. Partners tier into Select, Advanced, and Elite levels based on sales performance, technical capability, co-selling engagement, and deployment experience, with future specializations in areas like Codex, cybersecurity, and agents, plus a Forward Deployed Experts pilot with founding partners for complex enterprise deployments.
 
 ## Practical use
 
-Helps consulting, integration, and technology service firms understand the program's capability requirements, and gives enterprises criteria—industry experience and delivery capability—for evaluating implementation partners.
+Enterprises can learn the channels and tier criteria for adopting OpenAI models through certified partners, and interested companies can follow links in the post for joining requirements.
 
 ## Evidence and limitations
 
-The funding, training scale, and specializations are commitments, targets, or plans stated in the announcement, not completed achievements. The article provides no partner list, detailed admission rules, or customer outcome evaluations.
+The content is OpenAI's own program announcement; the $150 million investment, 300,000-consultant target, and Forward Deployed Experts pilot are stated as plans or pilots without independent verification, and no partner list is provided.
 
 [Source](https://openai.com/index/introducing-openai-partner-network)

@@ -30,9 +30,15 @@
   "language": "en-US",
   "content_hash": "f6da770708c5ecbc57d051e76f104af384acf90bf6db7009aed87f9d88c8f29f",
   "word_count": 1476,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Privacy Filter is a bidirectional token-classification model with span decoding. It begins from an autoregressive pretrained checkpoint and is then adapted into a token classifier over a fixed taxonomy of privacy labels.",
+    "productivity": "developers can run Privacy Filter in their own environments, fine tune it to their own use cases, and build stronger privacy protections into training, indexing, logging, and review pipelines."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-privacy-filter",
   "last_checked_at": "2026-12-19T02:20:31+00:00",
   "last_error": null,
@@ -67,5 +73,6 @@
   "page_published_at": "2026-04-22",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "69de018417f9964ec252aa06398c2535985161ca9331400473f84e9c1ad77166"
 }

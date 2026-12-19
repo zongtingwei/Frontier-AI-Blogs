@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "learners and professionals can generate Immersive Audio Overviews to turn dense notes or research into audio recaps for commutes"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/google/2026/4539ac769bc7316dd1e7"
+  "path": "articles/google/2026/4539ac769bc7316dd1e7",
+  "classification_input_hash": "cde3bfcc6407a76c48f4f74b9e88f0d000b785a9c24765e42bfb167115d38e56"
 }

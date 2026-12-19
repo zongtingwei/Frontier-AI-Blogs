@@ -1,21 +1,28 @@
 ---
 article_id: 34f845c1e7102eae7122
-source_content_hash: 339a2f5dd2557f94b19f5668eebf53b3cf102dddc8f21358c6a9d00d85aaf46f
-generated_at: '2026-11-13T07:47:41+00:00'
+source_content_hash: f513aab03c5c609e17937d1c5a5e06464dc4f30cd8371a75b1695bca2b4f8a56
+generated_at: '2026-12-19T06:33:21+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d24642e800dc8
-source_anchor: To solve a new problem at test time, we generate 100 candidate solutions
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f513aab03c5c609e1793
+source_anchor: we generate 100 candidate solutions and then select the solution that
+  is ranked highest
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:21+00:00'
+  source_content_hash: f513aab03c5c609e17937d1c5a5e06464dc4f30cd8371a75b1695bca2b4f8a56
+  reading_scope: full_text
 ---
 
-# 求解数学应用题
+# 训练验证器求解小学数学应用题并发布GSM8K数据集
 
-研究构建包含约 8500 道、通常需两至八步求解的小学数学应用题数据集 GSM8K，并训练验证器判断模型生成解答的正确性。测试时每题生成 100 个候选解答，再选取评分最高者，官方报告准确率接近直接微调 GPT‑3 的两倍；在与一小组 9 至 12 岁儿童相同的测试题上，系统得分为 55%，儿童为 60%。
+博客介绍OpenAI训练验证器评估模型生成解答的正确性：测试时生成100个候选解，由验证器选出排名最高的答案，准确率约为微调GPT-3的两倍。同时发布GSM8K数据集，包含8.5K道小学数学应用题，每题需2至8步，仅涉及加减乘除等基本运算，答案用自然语言书写。
 
-**阅读价值：**展示通过多候选生成与学习型验证器提高多步推理表现的方法，适合参考其生成与筛选相结合的评测设计。
+**阅读价值：**可用于了解验证器方法的基本机制及其适用条件：当训练数据足够大时验证带来明显性能提升，6B参数验证器略优于175B参数微调模型；数据过小时验证器会通过记忆最终答案而过拟合。
 
-**证据与限制：**验证器并非形式化正确性证明，效果依赖足量训练数据及多次采样；儿童对照样本较小，不能代表普遍人类水平，数据规模收益的外推也未被直接验证。
+**证据与限制：**结果为当时博客报告的模型评测表现，仅限小学数学应用题范围，未涉及临床或湿实验验证；小样本人类对照仅来自9至12岁儿童约60%的测试得分，属于参考性对比。
 
 [原文](https://openai.com/index/solving-math-word-problems)

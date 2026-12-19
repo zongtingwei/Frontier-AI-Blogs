@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-19T02:14:17.509Z",
+  "sitemap_lastmod": "2026-12-19T06:20:28.485Z",
   "title": "From better models to faster inference with Etched",
   "published_at": "2026-12-18",
   "aliases": [],
   "feed_published_at": "2026-12-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/faster-inference-with-etched",
   "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
@@ -36,14 +36,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/faster-inference-with-etched",
-  "last_checked_at": "2026-12-19T02:19:13+00:00",
+  "last_checked_at": "2026-12-19T06:27:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our models created a numerically accurate Gated MLA kernel and optimized it to **97% of roofline in 28 hours**"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:13+00:00",
   "content_updated_at": "2026-12-19T02:19:13+00:00",
-  "path": "articles/openai/2026/30bc467cf00aa22895aa"
+  "path": "articles/openai/2026/30bc467cf00aa22895aa",
+  "classification_input_hash": "55a23a778104eb74737e806af26a21e8bb06ed380d6d2d8d6ef0db588270a045"
 }

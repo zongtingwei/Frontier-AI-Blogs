@@ -4,14 +4,14 @@
 
 Published: 2026-04-22
 
-The article introduces Codex-powered ChatGPT workspace agents that run multi-step tasks continuously in the cloud, combining files, code, connected apps, and memory, and can be shared with a team in ChatGPT or Slack. Examples include software request review, product feedback triage, recurring reports, sales follow-ups, and supplier risk analysis; teams can set tool permissions and approvals for sensitive actions, and admins manage agents through monitoring, access control, and compliance interfaces.
+OpenAI announced workspace agents in ChatGPT, available as a research preview for Business, Enterprise, Edu, and Teachers plans. Powered by Codex and running in the cloud, the agents work in ChatGPT and Slack for team tasks such as report writing, coding, message replies, and lead follow-up; they are created via the Agents sidebar by describing a workflow or uploading files, with five example use cases (software request review, product feedback routing, weekly metrics reports, lead follow-up, third-party risk management) plus templates and OpenAI Academy tutorials. Free until May 6, 2026, after which they are billed by credits.
 
 ## Practical use
 
-Useful for identifying automation workflows worth reusing across a team and planning data access, human approvals, sharing scope, and run auditing.
+Useful for teams converting repetitive workflows (software request review, vendor risk screening, month-end reconciliation support) into shareable, schedulable agents; admins can learn about permission controls, approval mechanisms, Compliance API monitoring, and prompt-injection defenses.
 
 ## Evidence and limitations
 
-The page header says generally available while the body still contains research preview and early pricing language, an inconsistency. Internal case efficiency descriptions lack comparative benchmarks and do not prove all business processes can be reliably automated.
+The product is in research preview with features and pricing subject to change. Efficiency claims from OpenAI internal teams (sales, accounting) are self-reported without third-party evaluation, and customer feedback comes only from early testers.
 
 [Source](https://openai.com/index/introducing-workspace-agents-in-chatgpt)

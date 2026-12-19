@@ -1,21 +1,28 @@
 ---
 article_id: 01a8b52eee8198f545c2
-source_content_hash: 837937c776ac2e719547304da7b0f4b4a94e3d35ece5a7cb37f3c71b1f4932f4
-generated_at: '2026-11-13T06:21:32+00:00'
+source_content_hash: 0a263465fbeabe878d8260388f4edfd50a0fe2f1c7abb8f7e6e1fd38dd6c05d7
+generated_at: '2026-12-19T06:31:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 379a46e35c7a7f
-source_anchor: Memory sources are designed to make personalization easier to understand
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0a263465fbeabe878d82
+source_anchor: produced 52.5% fewer hallucinated claims than GPT‑5.3 Instant on high-stakes
+  prompts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:39+00:00'
+  source_content_hash: 0a263465fbeabe878d8260388f4edfd50a0fe2f1c7abb8f7e6e1fd38dd6c05d7
+  reading_scope: full_text
 ---
 
-# GPT‑5.5 Instant：更智能、清晰且个性化
+# GPT-5.5 Instant 发布：更准确简洁并增强个性化
 
-文章介绍当时推出的 GPT‑5.5 Instant，强调事实准确性、日常推理、图像理解及更简洁的回答。官方内部评测报告，相比 GPT‑5.3 Instant，其在医学、法律和金融等高风险提示上的幻觉陈述减少百分之五十二点五。更新还加强对历史聊天、文件和已连接 Gmail 的利用，并推出记忆来源展示与管理功能；文中后续更新说明，个性化能力开始扩展至 Go 和 Free 用户。
+博客介绍 OpenAI 将 ChatGPT 默认模型更新为 GPT-5.5 Instant，替代 GPT-5.3 Instant。官方内部评估称其在医疗、法律、金融等高风险提示上幻觉性陈述减少 52.5%，在用户标记的事实错误对话中不准确陈述减少 37.3%，并改进图像分析、STEM 问答与网络搜索判断。新版本回答更简洁，减少冗余追问、过度格式化和表情符号，并更好地利用过往聊天、文件和已连接的 Gmail 提供个性化回答。
 
-**阅读价值：**帮助读者了解此次默认模型更新的重点，以及个性化回答中可查看、纠正或删除记忆的控制方式。
+**阅读价值：**了解该模型在事实准确性、回答简洁性和个性化方面的官方报告数据，以及其作为 ChatGPT 默认模型与 API chat-latest 的上线安排；可参考 memory sources 功能查看、删除或更正个性化所用的上下文。
 
-**证据与限制：**准确性数字来自内部特定评测，不代表错误已消除或专业判断得到验证；记忆来源不展示所有影响因素，功能覆盖受当时的套餐、平台和地区限制。
+**证据与限制：**幻觉减少数据来自 OpenAI 内部评估，非第三方验证；具体个性化来源可用性可能因地区而异；增强个性化上线分阶段，付费用户可在三个月内继续使用 GPT-5.3 Instant。
 
 [原文](https://openai.com/index/gpt-5-5-instant)

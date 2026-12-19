@@ -1,22 +1,27 @@
 ---
 article_id: 839f7a51d7b587ae6fb6
-source_content_hash: b82c866b1d78951341354b7f4a51ca0d708cd9484cbcf19ed2426e47565df0b0
-generated_at: '2026-11-13T06:46:27+00:00'
+source_content_hash: 4ec93f7a394b6cfaac7dc73302523f35880172ec663bc2a682c292e0425e6bba
+generated_at: '2026-12-19T06:31:21+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4b21b1cac7ef0c
-source_anchor: The agent receives only the knowledge and system access required for
-  that job.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 4ec93f7a394b6cfaac7d
+source_anchor: resolves 75% of inbound issues without human assistance
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:21+00:00'
+  source_content_hash: 4ec93f7a394b6cfaac7dc73302523f35880172ec663bc2a682c292e0425e6bba
+  reading_scope: full_text
 ---
 
-# OpenAI Presence：面向企业的受控智能体部署产品
+# OpenAI Presence 发布：面向企业的可信 AI Agent 部署产品
 
-文章介绍企业智能体产品 OpenAI Presence，将模型推理、业务政策、权限、评测与人工升级机制整合，用于语音和聊天中的客服及内部流程。部署从具体任务和必要权限开始，上线后由 Codex 根据运行记录提出更新，团队测试批准后发布。官方报告，其英语电话支持渠道可独立解决75%的来电问题，改进流程在10天内将人工转接比例降低15个百分点；当时仅面向符合条件的企业限量开放，尚不支持自助使用。
+OpenAI 官方介绍 Presence，一款帮助企业在生产环境部署可信 AI 语音与聊天 Agent 的产品，可回答问题、解决问题、使用公司系统、执行经批准的操作并在需要时转人工。每个部署针对具体任务（如账单问题、保险理赔、员工 IT 服务请求），Agent 只获得该任务所需的知识与系统权限，公司自行设定策略、审批和转人工规则。上线前后通过模拟、评分器、护栏和 Codex 驱动的改进流程评估并更新 Agent 行为；官方报告其英语电话支持渠道 10 天内人工转接降低 15 个百分点，现可无人工协助解决 75% 的来电问题。
 
-**阅读价值：**为企业规划智能体上线提供具体参考：按任务限制访问权限，用模拟评测验证政策执行，并将生产反馈转化为经审批的更新。
+**阅读价值：**了解企业级 AI Agent 从部署、测试到上线后迭代的具体做法，包括权限最小化、策略配置、模拟评估与可控发布流程，可供设计生产级 Agent 系统时参考。
 
-**证据与限制：**效果数字来自 OpenAI 自有客服场景，未披露样本规模或完整评测方法；其他企业案例仍处于探索或测试阶段，不能据此推定跨行业效果。
+**证据与限制：**数据为 OpenAI 官方自报（如 75% 自助解决率、15 个百分点改进），非独立评测；BBVA、SoftBank、IAG 等案例均为探索或测试阶段。产品目前仅通过有限通用可用性计划面向合格企业客户，由 FDE 和系统集成商主导部署，尚无自助服务形式。
 
 [原文](https://openai.com/index/introducing-openai-presence)

@@ -1,22 +1,28 @@
 ---
 article_id: 4e33c3e8216e3e5b8a48
-source_content_hash: 78c5c6d6b01ef7aaec6642c4f069bcedd6812bf4d5403b1d99c465812e0d8426
-generated_at: '2026-11-13T07:45:51+00:00'
+source_content_hash: fc9a71d082a7fa0f17cd8b71cff708cd6cc0b79aa8dfc8f130cde7eb578e22fa
+generated_at: '2026-12-19T06:33:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6c65d6c471e201
-source_anchor: We can then use the trained IDM to label a much larger dataset of online
-  videos
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fc9a71d082a7fa0f17cd
+source_anchor: Trained on 70,000 hours of IDM-labeled online video, our behavioral
+  cloning model
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:17+00:00'
+  source_content_hash: fc9a71d082a7fa0f17cd8b71cff708cd6cc0b79aa8dfc8f130cde7eb578e22fa
+  reading_scope: full_text
 ---
 
-# 通过视频预训练学习玩 Minecraft
+# OpenAI 介绍用视频预训练（VPT）让神经网络学会玩 Minecraft
 
-研究提出 Video PreTraining：先用少量同步记录视频与操作的数据训练逆动力学模型，再给大量网络视频补充动作标签，以行为克隆学习键鼠操作。基于7万小时标注视频的 Minecraft 模型学会采木、制作工作台等行为；进一步采用分阶段物品奖励进行强化学习微调后，在10分钟回合中有2.5%成功制作钻石镐，展示视频行为先验对长序列任务的帮助。
+OpenAI 提出半监督模仿学习方法 Video PreTraining（VPT）：先用少量带键盘和鼠标动作标注的承包商数据训练逆动力学模型（IDM），再用其标注 70,000 小时的网络视频进行行为克隆。所得 VPT 基础模型学会砍树、合成木板和工作台等技能，行为克隆微调后能制作木制和石制工具；再经强化学习微调，模型可在 10 分钟回合中 2.5% 的情况下合成钻石镐，这是首次有计算机智能体在 Minecraft 中合成钻石工具，该任务熟练人类平均需超过 20 分钟（24,000 次操作）。
 
-**阅读价值：**为利用无动作标签视频训练智能体提供可复用的方法思路，并支持比较行为预训练与从随机初始化开始强化学习的差异。
+**阅读价值：**了解如何用 IDM 标注无标签视频以构建大规模行为先验，以及行为克隆与强化学习微调相结合的完整流程；官方同时开源了承包商数据、Minecraft 环境、模型代码和权重，可用于复现研究或参与 MineRL NeurIPS 竞赛。
 
-**证据与限制：**实验仅在 Minecraft 中开展，通用计算机操作能力仍是研究展望；钻石镐结果依赖微调和分阶段奖励，成功率不代表稳定掌握任务。
+**证据与限制：**结果仅在 Minecraft 中验证，其他领域（如计算机操作）只是作者基于开放性和原生人类界面的类比推测；钻石镐合成成功率为 2.5%，距稳定掌握尚远；该博客介绍的是当时（2022 年）的模型与开源资源。
 
 [原文](https://openai.com/index/vpt)

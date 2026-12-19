@@ -4,14 +4,14 @@
 
 Published: 2023-09-19
 
-The article describes the OpenAI Red Teaming Network, which extends external expert involvement from one-off pre-release collaborations into continuous risk assessment across model and product development. The network emphasizes diversity of domain expertise, geography, and lived experience; members are matched to projects, paid, and generally bound by NDAs. The page notes that the application round closed on December 1, 2023, and also lists other safety research channels such as open-source Evals and the researcher access program.
+OpenAI announces an open call for domain experts to join its Red Teaming Network and help evaluate the safety of its AI models. Members are called on according to their expertise at different stages of model and product development, with flexible time commitments—even 5-10 hours per year is welcome—and paid participation, though typically under NDAs. Target areas include cognitive science, chemistry, cybersecurity, law, and child safety; AI experience is not required, and applications closed December 1, 2023.
 
 ## Practical use
 
-Useful as an organizational reference for building cross-disciplinary red teaming mechanisms, covering expert selection, on-demand participation, compensation and confidentiality, and links to external governance and open evaluation.
+Shows how OpenAI organized red teaming at the time, including member selection criteria and working mode; the FAQ and appendix also cover example evaluations in the open-source Evals repository (persuasion, steganography) and other safety collaboration channels like the Researcher Access Program.
 
 ## Evidence and limitations
 
-This is a recruitment and mechanism description; it provides no data on the network's effectiveness or improvements in model safety. Members are not guaranteed to participate in every model test, and some results may remain confidential long-term.
+The application window closed on December 1, 2023, with OpenAI stating it would later reassess whether to reopen; not every member participates in testing each new model. Red teaming findings are only partially disclosed via System Cards and blogs, project details are NDA-restricted, and recruitment outcome information depends on the original post.
 
 [Source](https://openai.com/index/red-teaming-network)

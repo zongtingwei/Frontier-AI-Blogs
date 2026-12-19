@@ -4,14 +4,14 @@
 
 Published: 2025-09-15
 
-OpenAI introduces GPT-5-Codex, optimized for agentic coding, alongside collaboration upgrades across terminal, IDE, cloud, and GitHub, covering development, refactoring, testing, and code review. The company says the model dynamically adjusts reasoning effort to task complexity and worked autonomously for over seven hours in tests; tooling adds image input, task progress tracking, browser inspection, and smoother local-cloud handoff. The post also describes sandbox and network permission controls and stresses keeping humans in code review.
+OpenAI released GPT-5-Codex, a version of GPT-5 optimized for agentic coding in Codex, trained on building projects from scratch, adding features and tests, debugging, large-scale refactoring, and code review. The model dynamically adjusts its thinking time to task complexity—in tests it once worked independently for over 7 hours; on OpenAI employee traffic, the simplest 10% of requests used 93.7% fewer tokens than GPT-5, while the most complex 10% spent twice as long reasoning and iterating. The release also updates Codex CLI (image input, to-do lists, three approval modes), IDE extensions (VS Code, Cursor, etc.), cloud environments (container caching cut median task completion time by 90%), and automated code review on GitHub.
 
 ## Practical use
 
-Useful for understanding how coding agents at the time integrated model capability with development environments, with reference workflows for long-task validation, visual inspection, and assisted code review.
+Developers can learn GPT-5-Codex's capability boundaries and recommended usage (only for Codex-style agentic coding tasks), how to use the new features across CLI, IDE, cloud, and GitHub, usage limits by ChatGPT plan, and security settings such as sandbox network access disabled by default with configurable trusted domains.
 
 ## Evidence and limitations
 
-Autonomous runtime, efficiency, and review performance figures come from official tests or internal use and cannot be assumed to transfer to arbitrary repositories; the model targets agentic coding, and plan, interface, and permission descriptions reflect the time of publication.
+Most evaluation data is OpenAI self-reported (employee traffic token comparisons, internal human evaluations of code review), and efficiency figures come from official reports; the blog recommends Codex as a supplement to, not a replacement for, human review. GPT-5-Codex is officially rated High capability for biology and chemistry with safeguards in place, and the post reflects conditions at release time since model snapshots are updated regularly.
 
 [Source](https://openai.com/index/introducing-upgrades-to-codex)

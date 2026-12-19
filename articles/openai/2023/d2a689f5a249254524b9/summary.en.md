@@ -1,8 +1,8 @@
 ---
 article_id: d2a689f5a249254524b9
-source_content_hash: d5972a2e6f92658250fa8655ecc101bf058ab6f9c28b378c3966e61b87006faf
-source_summary_hash: c4d513d438edcc926101eafc167096e7137d37b27758085ff448f7f4401cd03a
-generated_at: '2026-11-13T10:56:31+00:00'
+source_content_hash: d7b3bede4e0337981a10adfb94265a4343a85b747f53b1d3a4d81aa67c93884f
+source_summary_hash: 9dca7d6aedd631f121702ec6a326fe4b9a8a451d5babf3621e45d3d341c85e95
+generated_at: '2026-12-19T06:35:39+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: The new initial board will consist of Bret Taylor (Chair), Larry 
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: 776211fef6fe6e02834cac693454f003e3d7c37fdc83cd1f082416c892df25f5
+  checked_at: '2026-12-19T06:36:58+00:00'
+  input_hash: 1536afb97d17ca3c0f5ae362c969c2d98057ad2e5a8403adc253043c0359d2dc
 ---
 
 # Sam Altman returns as CEO, OpenAI has a new initial board
 
-The announcement includes internal letters from Altman and Bret Taylor confirming Altman's return as CEO, Mira Murati resuming as CTO, and Greg Brockman returning as President, with an initial board of Taylor (Chair), Larry Summers, and Adam D'Angelo. The letters list priorities: advancing research and safety, improving products and services, expanding the board, and reviewing the recent events; Microsoft will get a non-voting observer seat. A December update notes the board committee selected WilmerHale to conduct the review.
+Sam Altman announced his return as CEO, with Mira Murati resuming as CTO and Greg Brockman as President. The new initial board consists of Bret Taylor (Chair), Larry Summers, and Adam D'Angelo, and Microsoft will send a non-voting observer. Altman listed three priorities: advancing research plans and safety commitments, continuing to improve and deploy products to serve customers, and building a more diverse board with improved governance. Chair Bret Taylor added that an independent committee will review the recent events; a December 8, 2023 update confirmed that Anjan Sahni and Hallie B. Levin of the law firm WilmerHale were selected to conduct the review.
 
 ## Practical use
 
-Provides the official timeline of the leadership restoration and governance rebuild, distinguishing personnel decisions announced at the time from the review work then only planned.
+Documents OpenAI's official announcements about the management and board changes, the three priority work items, and the initial arrangements for governance reform and an independent review.
 
 ## Evidence and limitations
 
-The content is a public version of internal communications from management and the board chair, containing subjective assessments and the organization's own account; the review was still ongoing at the update, so later conclusions cannot be drawn from it.
+The content consists of letters and official updates issued to the company by management and the board at the time, i.e., their own account of the arrangements; the review was still ongoing and no conclusions were given.
 
 [Source](https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board)

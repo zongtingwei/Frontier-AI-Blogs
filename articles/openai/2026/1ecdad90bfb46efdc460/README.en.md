@@ -4,14 +4,14 @@
 
 Published: 2026-04-15
 
-The article covers the Agents SDK's model-native execution framework and sandbox support, integrating configurable memory, file tools, MCP, skills, and AGENTS.md so agents can complete long tasks across files and tools. A manifest uniformly describes inputs, outputs, and storage mounts, and externalized state with snapshot restore enables resuming after container failures; capabilities launched first for Python, with TypeScript, code mode, and subagent capabilities listed as future plans.
+OpenAI's official blog introduces the updated Agents SDK, giving developers a model-native harness and native sandboxed execution so agents can inspect files, run commands, edit code, and handle long-running tasks in controlled environments. The harness includes configurable memory, sandbox-aware orchestration, Codex-style filesystem tools, and integrations with MCP, skills, AGENTS.md, shell, and apply_patch primitives. The sandbox supports bring-your-own or built-in options (Blaxel, Cloudflare, Daytona, E2B, Modal, Runloop, Vercel) and uses a Manifest abstraction to mount local files plus AWS S3, Google Cloud Storage, Azure Blob Storage, and Cloudflare R2 data. Separating harness from compute keeps credentials out of the model's code-execution environment, supports snapshots and state restoration, and scales across parallel sandboxes.
 
 ## Practical use
 
-An architecture reference for building file-processing, code-execution, and long-running agents, especially for evaluating sandbox portability, credential isolation, and failure-recovery design.
+Developers can learn the SDK's architecture (harness/sandbox separation), the list of supported sandboxes and storage integrations, and how to set up portable workspaces for agents from prototype to production, to evaluate whether to adopt the SDK for agent infrastructure.
 
 ## Evidence and limitations
 
-Isolated execution reduces risk, but the text still says to assume prompt injection and data-exfiltration attacks exist; the article gives no quantitative reliability or performance validation, and future plans should not be treated as released capabilities.
+The new harness and sandbox capabilities launch with Python only; TypeScript support is planned for later, and features like code mode and sub-agents are still in development. Customer quotes are self-reported by testing customers and actual results need developer verification; pricing is per token and per tool use.
 
 [Source](https://openai.com/index/the-next-evolution-of-the-agents-sdk)

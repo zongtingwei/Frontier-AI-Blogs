@@ -1,17 +1,17 @@
-# The Eternal Complement: On AI's Role in 'Deep' and 'Wide' Civilizations
+# The Eternal Complement: Two Speculative AGI Futures of Genius and Execution as Complements
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-01
 
-This first essay in OpenAI's 'Next Economy' series argues that frontier intelligence and the ability to realize ideas are economic complements. It cites evidence of declining research productivity (the number of researchers needed to sustain Moore's law has grown to more than 18 times that of the early 1970s) and distinguishes two paths: a 'deep civilization' that relies on deep thinking and efficient simulation to reduce the need for experiments, and a 'wide civilization' requiring vast physical resources and bureaucratic coordination (such as Dyson sphere engineering). The author suggests the greatest value of genius machines may lie in handling monotonous organizational and execution work, leaving humans with curiosity, taste, and a creative division of labor.
+This opinion post, part of the author's 'next economy' series, is a personal view not representing OpenAI. It cites research showing declining scientific productivity: maintaining Moore's Law now requires over 18 times as many researchers as in the early 1970s, and while effective R&D input economy-wide grew 23-fold, output rates fell 41-fold. Treating frontier intelligence and real-world execution capability as economic complements, the author outlines two futures: a 'deep civilization' where superintelligence sharply reduces the need to engage with reality via efficient reasoning and simulation, and a 'wide civilization' where natural complexity makes large-scale experimentation and institutional coordination the main bottleneck, with most AI compute devoted to monotonous organizational execution. It closes by discussing the value of human curiosity under both paths.
 
 ## Practical use
 
-Helps understand how scarcity shifts in the AI era: as execution costs fall, 'taste'—the judgment of what to do—becomes the new scarce input. The cited research-productivity data and three paths of knowledge growth (reasoning from principles, mining existing data, gathering new evidence) can inform discussions of research resource planning.
+Offers an economic framework (complements, institutional intelligence, deep vs. wide civilization scenarios) for thinking about AI's impact on science and the economy, and about where execution capacity, creative scarcity, and human comparative advantage shift in the AI era.
 
 ## Evidence and limitations
 
-This is the author's opinion essay and does not represent OpenAI's official position; the two future civilization paths are speculation, not forecasts. The research-productivity figures come from existing economics studies and cannot directly predict AI-era development speed.
+This is an opinion piece, not empirical research; both civilization paths are speculative frameworks and the author states the future direction remains uncertain. The cited productivity statistics come from other researchers' historical data, and claims such as drug digital simulation are the author's argument rather than validated predictions.
 
 [Source](https://openai.com/index/the-eternal-complement)

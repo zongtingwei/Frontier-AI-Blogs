@@ -4,14 +4,14 @@
 
 Published: 2026-11-10
 
-On November 10, 2026, OpenAI released a beta of Businesses in ChatGPT. Businesses can claim and verify their organization through a Business Hub, update their information, add self-serve product feeds (including prices and inventory), and view aggregated insights such as mention counts and website clicks. OpenAI also launched Business Agent in beta for eligible US e-commerce and online service businesses, letting users chat with a business from its profile to ask about products; later updates extended agent link sharing and claim eligibility to businesses outside the US.
+OpenAI announced on November 10, 2026 the beta launch of Businesses in ChatGPT, comprising Business Hub and Business Agent. Through Business Hub, organizations can claim and verify their organization, update key information, and upload self-serve product data including prices and inventory; the Hub also provides aggregated insights such as mention counts, website clicks, and discovered topics. After claiming, eligible organizations can build a Business Agent to answer customer questions and showcase products; Business Agent conversations are clearly labeled and kept separate from users' existing chats and ChatGPT's independent answers, and businesses can sponsor their Business Agent through ChatGPT Ads.
 
 ## Practical use
 
-Helps businesses understand how to claim their business in ChatGPT, manage their information and product data, and interpret ChatGPT's aggregated engagement data (mentions, clicks, discovery topics) to improve how they present themselves; businesses can also evaluate whether to adopt Business Agent or use it as a ChatGPT Ads landing page.
+Helps businesses understand the concrete steps to claim their presence in ChatGPT—verification via Business Hub, updating information, and submitting product feeds—and to view aggregated user-interaction data for improving shared information, plus the eligibility conditions and intended uses of Business Agent.
 
 ## Evidence and limitations
 
-The feature is in beta, and Business Agent at launch was limited to eligible US e-commerce and online service businesses. Insights are aggregated, require a minimum session volume threshold to be visible, and user conversations are not disclosed to businesses; scope and eligibility policies are subject to official updates.
+At launch, Business Agent was limited to eligible ecommerce and online service businesses in the United States (a November 19 update extended it to such businesses outside the US, and a December 7 update added shareable direct links to Business Agents). Insights are aggregated and provided only when sessions or interactions reach a threshold; user conversations and Business Agent chat content are not shared with merchants, and the feature is an early beta with plans to expand to more markets and categories.
 
 [Source](https://openai.com/index/introducing-businesses-chatgpt)

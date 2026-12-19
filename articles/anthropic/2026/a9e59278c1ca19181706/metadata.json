@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "see usage and estimated spend by member, product, and model, and download the figures as a CSV file"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:14+00:00",
   "content_updated_at": "2026-12-19T02:19:14+00:00",
-  "path": "articles/anthropic/2026/a9e59278c1ca19181706"
+  "path": "articles/anthropic/2026/a9e59278c1ca19181706",
+  "classification_input_hash": "3efc596e021d4fa8212a805f585d149c5464a5143e2d72856f9e48c09e3e281e"
 }

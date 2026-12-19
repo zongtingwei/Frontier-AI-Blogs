@@ -1,30 +1,30 @@
 ---
 article_id: 3f1dba1af6d2533548b5
-source_content_hash: 86a34a0fe61b60129e73fc0f8488a8364fd44a3e5fe6d7155aab61be16a51790
-source_summary_hash: 42d92815ff343379f9f5b5007695b68a700df14a1ee4d853fd422d1479a8fa03
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: 165216cb7ad5097fb8f929dc7490a1811fe27a96da5046acdd715757be6771a9
+source_summary_hash: 27e17c00aff545c523454c832510be44e5f6249f6e4a00046630fcb0855ff0f3
+generated_at: '2026-12-19T06:39:29+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
+model: k3.1-pro-highspeed
 source_anchor: Participants will attempt to maximize agents’ performance using a fixed
   number of environment interactions.
 alignment_review:
   model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-13T10:52:53+00:00'
-  input_hash: 70196571829c61485541d4bc6a60d5ba5922525ce9900a2d3b275626a5a90fa8
+  checked_at: '2026-12-19T06:40:14+00:00'
+  input_hash: f6e1d6d754b62ce71a8aae325e025cf9589451ec714b78b0725666037124957c
 ---
 
 # Procgen and MineRL Competitions
 
-The article introduces two NeurIPS 2020 competitions OpenAI co-organized: Procgen evaluates sample efficiency and generalization under a fixed environment-interaction budget across 16 public environments and 4 secret test environments. MineRL requires agents to obtain a diamond in Minecraft from pixel inputs, limited to 8 million simulator samples and four days of single-GPU training, with over 60 million frames of human demonstrations provided. Organizers planned to retrain finalists' leading models from scratch to verify resource constraints.
+This post introduces two NeurIPS 2020 competitions organized by OpenAI with AIcrowd, Carnegie Mellon University, and DeepMind. Procgen asks participants to maximize agent performance within a fixed number of environment interactions, evaluating sample efficiency and generalization across 16 public environments and 4 secret test environments. MineRL requires systems to use over 60 million frames of human demonstrations and obtain a diamond in Minecraft from raw pixels, within limits of 8 million simulator samples and four days of training on a single GPU.
 
 ## Practical use
 
-Serves as a reference for designing RL evaluations: combining unseen environments, fixed resource budgets, human demonstrations, and organizer retraining to test algorithmic efficiency and generalization.
+Useful for understanding the task setups, resource constraints, and evaluation approaches of two reinforcement learning competitions: Procgen for multi-environment generalization and sample efficiency, and MineRL for using human demonstrations to reduce simulator interaction.
 
 ## Evidence and limitations
 
-The article is a competition announcement with no 2020 final results reported; performance in game environments does not directly demonstrate real-world task performance, and the pickaxe result cited comes from the 2019 competition.
+This was a competition announcement at the time and does not report 2020 competition results or algorithm performance; the iron pickaxe scores cited are from the 2019 competition. Details on rounds, anti-overfitting measures, and retraining constraints require the original competition pages, and current registration and rule status are not stated.
 
 [Source](https://openai.com/index/procgen-minerl-competitions)

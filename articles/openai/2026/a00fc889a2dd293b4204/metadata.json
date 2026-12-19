@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T13:51:06.892Z",
   "title": "The Work Now Within Reach",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-11-19T03:42:44+00:00",
+  "last_attempt_at": "2026-12-19T06:27:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-work-now-within-reach",
@@ -22,25 +22,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e3d3ac3c977005129c022a2644aa9148b6142ecb527dc94e401e2fcb1025bbbb",
-  "word_count": 1136,
+  "content_hash": "0d6440c5c2e60e7f19e669d538628b42574404d218edbbe28b7064a210756d3c",
+  "word_count": 1089,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "It is the world’s most intelligent and aligned model, and is state-of-the-art in areas such as computer use, browsing, software engineering, cybersecurity, science, and professional work."
+    "llm": "GPT‑6 Astra is a major step forward in AI capability. It is the world’s most intelligent and aligned model, and is state-of-the-art in areas such as computer use, browsing, software engineering"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-work-now-within-reach",
-  "last_checked_at": "2026-11-19T03:42:49+00:00",
+  "last_checked_at": "2026-12-19T06:27:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:09+00:00",
-  "content_updated_at": "2026-11-13T05:10:09+00:00",
+  "content_updated_at": "2026-12-19T06:27:51+00:00",
   "path": "articles/openai/2026/a00fc889a2dd293b4204",
   "feed_published_at": "2026-09-08",
-  "classification_input_hash": "ff76137b6e4ab088ea73e77ee8f99ebc90e8e81d8c862e10e34a5a89d882c868",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -50,5 +49,6 @@
   "page_published_at": "2026-09-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "edfe3d1f3617d0b23981e264e1054c4bea52a4f57a94b8754d2ffc8969505830"
 }

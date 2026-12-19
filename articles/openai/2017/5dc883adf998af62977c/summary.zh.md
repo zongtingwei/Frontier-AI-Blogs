@@ -1,22 +1,27 @@
 ---
 article_id: 5dc883adf998af62977c
-source_content_hash: 4a0e6c7891abaea7a8cca47719158fad4c61cd1c020a1831e255b09d43f2969e
-generated_at: '2026-11-13T08:37:00+00:00'
+source_content_hash: dafa88f5e6d16a2ef96de6789656c15b402801e8b2d36d4b0902912266ff66e1
+generated_at: '2026-12-19T06:33:42+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b06c17c4dbc6a7
-source_anchor: despite being trained only to predict the next character in the text
-  of Amazon reviews.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: dafa88f5e6d16a2ef96d
+source_anchor: trained only to predict the next character in the text of Amazon reviews
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:42+00:00'
+  source_content_hash: dafa88f5e6d16a2ef96de6789656c15b402801e8b2d36d4b0902912266ff66e1
+  reading_scope: full_text
 ---
 
-# 无监督学习得到的情感神经元
+# Unsupervised Sentiment Neuron：通过预测下一字符学出情感表征
 
-文章介绍了在8200万条 Amazon 评论上预测下一个字符的 mLSTM，其学得的表示中出现了高度预测情感的单个神经元，修改该神经元还可调节生成文本的情感。利用这些表示训练的线性分类器，在 Stanford Sentiment Treebank 上达到91.8%准确率，超过文中所列此前最佳的90.2%。官方还报告，匹配既有监督系统表现所需的标注样本可减少30至100倍。
+博客介绍了一个无监督系统：在8200万条Amazon评论上训练4096单元的乘性LSTM，仅以预测下一字符为目标。在其单元上训练线性模型，在Stanford Sentiment Treebank达到91.8%准确率（此前最佳90.2%），且L1正则化模型仅需11个标注样本即可匹敌多通道CNN、232个样本匹敌CT-LSTM Ensembles。训练中发现单个"情感神经元"几乎承载全部情感信号，改写其数值可直接控制生成文本的情感。
 
-**阅读价值：**为研究语言预测目标如何产生可迁移表示、低标注量分类及可解释内部特征提供早期案例。
+**阅读价值：**了解大规模下一步预测模型如何附带学出高质量无监督表征，以及在标注样本稀缺时用预训练表征加线性模型做情感分类的具体方法和数据效率对比。
 
-**证据与限制：**无监督的是表示预训练，最终分类器仍使用标注数据；长文档和偏离评论领域的文本表现较弱，向其他模态推广仅是研究设想。
+**证据与限制：**结果基于Amazon评论语料训练的字符级模型；博客自述在长文档数据集上效果较弱，输入文本偏离评论类数据时表现下降。长文本记忆能力和更广领域的适用性在文中被列为待验证方向，其推理建议（如视频预测模型）属参考价值而非已验证结果。
 
 [原文](https://openai.com/index/unsupervised-sentiment-neuron)

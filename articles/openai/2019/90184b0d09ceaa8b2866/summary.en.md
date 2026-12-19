@@ -1,30 +1,29 @@
 ---
 article_id: 90184b0d09ceaa8b2866
-source_content_hash: 35ad836fc46f665808e7af2a720b3d70636e01b4d683c9d5b343f5fb06b60549
-source_summary_hash: 72d2b67cc36769f7d82f68be332ba574c4e5d10b17cf0aec2b4f5883d9d04d23
-generated_at: '2026-11-13T10:56:14+00:00'
+source_content_hash: 1316ec303e1635887f29c86eebc4729528aef462c3a7d34096202e2e19524b66
+source_summary_hash: 12578dfa759503b65aefab37d4e585b966e893df12c5452d8ca1e193316d0a7e
+generated_at: '2026-12-19T06:35:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’ve created a three-step method to assess how well a model performs
-  against a new held-out type of distortion.
+source_anchor: robustness against one type of distortion
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:13+00:00'
-  input_hash: c80d82ca872dfbbba2d7b5a598bf87fae175144386e69ac500e62b77e55c7347
+  checked_at: '2026-12-19T06:37:18+00:00'
+  input_hash: c4be820108f70960abd81d27aea18a4d67c798e2932a03924a92b685d8aa5672
 ---
 
 # Testing robustness against unforeseen adversaries
 
-The article proposes a method for evaluating model robustness against unforeseen attacks, together with the UAR metric, which compares a model's robustness to a given attack with an adversarially trained defense that had prior knowledge of that attack. The method emphasizes holding out perturbation types different from those used in training and testing across calibrated ranges of perturbation strengths. Experiments show that defense capabilities gained against known perturbations may not transfer and can even weaken performance under other attacks, so the authors recommend broadening attack types rather than only testing common norm-based perturbations.
+This blog covers OpenAI's three-step evaluation method: test models on multiple distortion types dissimilar to training (e.g., L1, L2-JPEG, Elastic, Fog), use a wide range of distortion sizes calibrated with a strong model, and compute a UAR score using adversarially trained models as a baseline. Results show that robustness to a known distortion generally does not transfer to unseen distortions and may even reduce it.
 
 ## Practical use
 
-Provides a concrete framework for evaluating adversarial defenses: hold out attack types, calibrate strength ranges, and set an informed-defense reference, reducing false security from single tests.
+Useful for designing adversarial robustness evaluations: avoid testing only L∞ or L2 distortions, and use the code package's attack implementations, pretrained models, and calibrated distortion sizes to compare models against strong defenses that know the attack type via UAR scores.
 
 ## Evidence and limitations
 
-UAR is a relative metric measured against a reference defense, so a score near 100 does not mean absolute safety; conclusions depend on the tested attacks and strength ranges and cannot cover all real-world attacks.
+Conclusions are based on experiments with image classifiers and the listed distortion types; a UAR near 100 only indicates parity with adversarial training defenses aware of that attack, which is a demanding target, and the blog presents no models achieving this level.
 
 [Source](https://openai.com/index/testing-robustness)

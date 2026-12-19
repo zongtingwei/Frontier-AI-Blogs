@@ -1,17 +1,17 @@
-# Learning to reason with LLMs
+# Learning to Reason with LLMs
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-09-12
 
-OpenAI's o1 is trained with large-scale reinforcement learning and can reason internally before answering, with performance improving as both training and test-time compute increase. Official evaluations show o1 outperforming GPT-4o on math, coding, and science QA, with roughly 74% on AIME in a single pass, improvable via multi-sample consensus and reranking; the article also discusses reasoning's role in safety behavior and the decision to show users only reasoning summaries.
+The blog introduces OpenAI o1, trained with large-scale reinforcement learning to produce an internal chain of thought before answering. OpenAI reports that o1 reaches the 89th percentile on Codeforces competitive programming, solves on average 74% of problems in a single sample of AIME 2024, and exceeds hired PhD-level expert performance on GPQA diamond. Performance improves smoothly with increased training-time and test-time compute.
 
 ## Practical use
 
-Helps readers understand test-time compute scaling and distinguish single-pass, multi-sample selection, and specialized coding-training effects when comparing models.
+Useful for understanding the evaluation gap between reasoning models and GPT-4o, the chain-of-thought reinforcement learning training approach, and the IOI coding evaluation based on test-time selection strategies—suitable as a reference for comparing model reasoning ability and designing safety evaluations.
 
 ## Evidence and limitations
 
-Most o1 results use the maximal test-time compute setting and cannot be compared directly at arbitrary cost conditions; GPQA performance does not mean across-the-board superiority over PhDs, and the specialized IOI model is not the general o1. The original page notes related models have been retired or deprecated.
+The figures are OpenAI's self-reported evaluation results; o1-preview is an early version released in September 2024 that OpenAI has announced it will retire from the API. The PhD comparison covers only part of the GPQA questions and does not mean o1 comprehensively exceeds PhD capabilities; o1 underperforms GPT-4o on some natural-language tasks, and the raw chain of thought is not shown to users, only a summary.
 
 [Source](https://openai.com/index/learning-to-reason-with-llms)

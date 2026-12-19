@@ -10,6 +10,8 @@ OpenAI is built to turn this research progress into broad benefit for people and
 
 These advantages compound. Better models open up new work. More efficient compute makes that work affordable at a greater scale. Revenue from growing adoption funds further research and infrastructure, strengthening our ability to pursue the next breakthrough and bring it to people everywhere.
 
+## Consumer and enterprise strengthen each other
+
 Our products reach more than one billion weekly active users and 2.5 million businesses. Every research advance improves ChatGPT, ChatGPT Work, Codex, and applications built on our API. One investment in model research supports many products and their diversified revenue streams.
 
 People who know ChatGPT at home bring that familiarity to work. Enterprise deployments give them tools suited to complex work and the requirements of their organization. Experience at work can then change what they expect from AI in their personal lives. Developers extend our reach further by building applications for needs we would not have identified ourselves. And over time we expect there to be a continuous blurring between these traditionally more distinct segments as our agentic products get to know you better as a person but at work and in your personal life.
@@ -21,6 +23,8 @@ Indexed to the first 28 days after signup
 Source: OpenAI
 
 Our business model lets us earn revenue as that use grows. Free access, supported by advertising, helps people discover where AI is useful. Subscriptions and usage-based offerings let customers spend more as they find more value.
+
+## More work becomes worth doing
 
 Increasing model capability expands what customers can afford to do. A business can fix a process that once demanded too much specialist time or enter a market it could not previously serve profitably.
 
@@ -34,6 +38,8 @@ The possibilities extend to scientific discovery. We recently announced that one
 
 As AI expands human capability, it opens a market far beyond the work we do today. More people can pursue their biggest ambitions, make new discoveries, and build things that improve lives for generations to come.
 
+## Compute that delivers better value
+
 Serving expanding demand requires both capacity and better economics. Our [compute strategy](https://openai.com/index/the-full-stack-behind-abundant-intelligence/) spans data centers, chips, software, models, and products. We manage those choices together, continually seeking the strongest combination of capability, speed, reliability, efficiency, and cost for each workload.
 
 Training a frontier model and running a fast, interactive agent place different demands on infrastructure. We build where designing components together improves performance or cost, and partner where others offer the strongest option. This gives us the flexibility to choose the best system for each task.
@@ -44,6 +50,8 @@ Jalapeño, our first custom inference chip, extends that work into hardware. In 
 
 For customers, the result that matters is the completed task. Better models can get there with fewer attempts. Better software and hardware can make each attempt faster and cheaper. Improving both can give us room to serve more work from the capacity we build and buy.
 
+## Why these advantages compound
+
 Years of investment in research, products, and compute are coming together. Our consumer and enterprise reach gives each model advance a direct route to customers. Our full stack compute strategy helps us deliver that intelligence with better performance and economics.
 
 That combination grows stronger as customers put AI to work. Their needs help guide research and capacity. Better models and lower costs make more work viable, while revenue from growing use funds the next generation of research and infrastructure.
@@ -51,6 +59,8 @@ That combination grows stronger as customers put AI to work. Their needs help gu
 Capital discipline is how we sustain that growth. We judge each investment by the demand it can serve, how quickly it becomes productive, and whether the returns justify the capital committed.
 
 This is what gives us conviction in OpenAI’s ability to lead through successive generations of AI. We can help people achieve more with every advance – and build a business that grows with their ambition.
+
+## Previous blogs from Sarah Friar:
 
 ## Author
 

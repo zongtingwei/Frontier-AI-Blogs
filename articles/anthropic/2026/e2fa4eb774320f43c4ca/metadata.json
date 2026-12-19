@@ -1,0 +1,43 @@
+{
+  "id": "e2fa4eb774320f43c4ca",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T06:25:48+00:00",
+  "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
+  "title": "Claude can now see images returned through the MCP connector",
+  "published_at": "2026-12-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+  "description": "In beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "804c6145a4f1a7ea18cca0525f12fb5989ee122fd8c4b36634ee8bec6bebdee8",
+  "word_count": 81,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+  "last_checked_at": "2026-12-19T06:27:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the MCP connector now passes that image to Claude. Before, Claude couldn't see the image and got only a line of text"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-19T06:27:44+00:00",
+  "content_updated_at": "2026-12-19T06:27:44+00:00",
+  "path": "articles/anthropic/2026/e2fa4eb774320f43c4ca",
+  "classification_input_hash": "4f4627df9d54fbd63605c2703e410c159c7512d1a8e48c5b7cf4f7b25d67a7bd"
+}

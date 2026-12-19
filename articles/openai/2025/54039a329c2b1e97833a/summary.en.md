@@ -1,30 +1,29 @@
 ---
 article_id: 54039a329c2b1e97833a
-source_content_hash: 7a63ff117fff2674bf14498b005a4935e1164590618efe04023ca97f40c82392
-source_summary_hash: 3a306083eab32ff999f4c6805c8e84a97f09a224ae0420524d302ab30cf23420
-generated_at: '2026-11-13T10:56:05+00:00'
+source_content_hash: c554054ea39188656d0c402d596dff6eda40ba34a6cdf7df016477a8e59e391b
+source_summary_hash: 1dc0605bb5902da23aa83c91fa8044510509f48c3fdc647ea4d5a54ac0c58fe1
+generated_at: '2026-12-19T06:35:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Zendesk is currently piloting the new agentic AI platform with early
-  adopter customers.
+source_anchor: Reducing setup time from days to minutes
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: 17ea1f4d108a1a4e1cf1ec0d3a1a8fda03ab1aa624de0a21d7f0dd38336b285c
+  checked_at: '2026-12-19T06:36:48+00:00'
+  input_hash: 97f7986e4246ddcfee289c9a3fff725859f63be683b978b4f7d6f2275afc7ede
 ---
 
 # Zendesk uses OpenAI to build adaptive service agents focused on resolutions
 
-The article describes Zendesk's then-piloting customer service agents, which assign task identification, multi-turn RAG, process compilation, and execution to different agents, with natural-language business rules constraining actions. The company claims this setup shortens configuration time from days to minutes, and combines offline evaluation with online resolution rate, edit rate, and latency when choosing models. The platform targets an 80% automation rate, but broader pilot metrics have not yet been published.
+Zendesk partnered with OpenAI, using models like GPT-4o to build a multi-agent architecture—including task recognition, conversational RAG, workflow compilation, and workflow execution agents—that replaces traditional intent-classification bots, enabling follow-up questions in multi-turn conversations and context-based task planning. According to the company, the new agent builder supports defining workflows in natural language, previewing steps before launch, and auditing the agents' chains of thought, reducing setup time from days to minutes, with a goal of pushing automation rates toward 80%.
 
 ## Practical use
 
-It offers an architectural reference for customer service systems moving from intent classification toward multi-turn reasoning with controlled execution, and shows how model selection, launch previews, and continuous evaluation can be combined.
+Shows how an enterprise customer-service platform shifts from intent-classification bots to generative reasoning agents, covering multi-agent division of labor, combining RAG with workflow compilation, model benchmarking, and offline and online evaluation before and after deployment—a useful reference for designing service-oriented AI agent products.
 
 ## Evidence and limitations
 
-The efficiency improvements are company-reported, and the 80% figure is a goal rather than a validated general outcome; pilot scale and evaluation methods are not detailed, and displayed chains of thought alone do not prove that decision explanations are faithful or reliable.
+The 80% automation rate is a Zendesk-reported pilot target; the new platform is in early customer pilots, with fuller metrics promised later in 2025. Effectiveness figures come from official reports and lack independent verification.
 
 [Source](https://openai.com/index/zendesk)

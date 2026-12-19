@@ -30,11 +30,17 @@
   "page_published_at": "2026-05-29",
   "content_hash": "58b43165e3cc8108cc6c5ae3ae2a33ce753b50a1126b70cbcb206b075d4155f3",
   "word_count": 1302,
-  "tags": [],
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "In July 2025, we released ChatGPT agent, the first model we treated as High Capability in biology under our Preparedness Framework",
+    "life-sciences": "GPT‑Rosalind, our frontier reasoning model built for life sciences research"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
   "last_checked_at": "2026-12-19T02:20:24+00:00",
   "etag": null,
@@ -47,5 +53,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "cbf918d21d841132abaf9f0ad41bd58868492f40b06ed64b1ebece0b7c5f1834"
 }

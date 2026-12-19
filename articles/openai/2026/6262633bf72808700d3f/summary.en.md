@@ -1,29 +1,30 @@
 ---
 article_id: 6262633bf72808700d3f
-source_content_hash: cb522d2ea8a69d05e2b9a3c5d6b492fdd4285dc84385b2ab89a838c68215544d
-source_summary_hash: 86818353b7725a176da8dec80be9b5a6e9a92bcfe7164511364f075fef2c191c
-generated_at: '2026-11-21T03:17:16+00:00'
+source_content_hash: 86f4f87ee58360d1d0282b45d753fa6f7f692d693e4716bc0de4a4d0f267c8ce
+source_summary_hash: 7a4b89a954ff2a11b8f9caf1ad8bb5c48e0484d968c72b580362fe9495551cb6
+generated_at: '2026-12-19T06:34:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: messages sent on ChatGPT consumer plans (Free, Go, Plus, and Pro)
+source_anchor: consumer ChatGPT growth broadened across age groups, continued to rise
+  among users
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-21T03:18:10+00:00'
-  input_hash: e5bf1d5f743c0a28cdfa9e8a0927794684bdd287b535cce6eab7172bfe13b684
+  checked_at: '2026-12-19T06:37:26+00:00'
+  input_hash: 480f1e4a572c0089c32db25eef9d77ea1c2c0c1f87f07faf747d91d828341eff
 ---
 
-# OpenAI Signals: Q1 2026 data report on ChatGPT consumer usage broadening
+# How ChatGPT adoption broadened in early 2026
 
-OpenAI's economics research team released Q1 2026 data showing consumer ChatGPT usage (Free, Go, Plus, and Pro plans) continued to broaden by age, gender, and geography: users with typically female names exceeded half, and the message share of users over 35 rose. In per-capita message rankings, the fastest-rising markets included the Dominican Republic, Haiti, Japan, Mexico, and Tanzania, concentrated in Latin America/Caribbean, Asia-Pacific, and Africa. Among work-related uses, writing and visual material creation remained top but declined in share, while content creation, health documentation, and information retrieval grew fastest.
+This OpenAI Signals post analyzes Q1 2026 consumer-tier (Free, Go, Plus, Pro) message data. Among users whose gender could be inferred from names, those with typically female names now exceed half; users under 35 still account for the largest share of messages, but the share of users over 35 rose this quarter. By per-capita message volume, the fastest-rising countries include the Dominican Republic (+9), Haiti (+9), and Japan (+8), spanning Latin America and the Caribbean, Asia-Pacific, and Africa; among work-related uses, content creation, health-related documents, and information retrieval grew fastest.
 
 ## Practical use
 
-Gives researchers and policymakers a reference for AI adoption trends based on consumer message data, useful for tracking shifts in usage patterns across regions, ages, and genders, and the evolution of consumer work tasks.
+Gives researchers and policymakers quarterly trend data on consumer ChatGPT users' gender, age, geographic distribution, and task types, useful for analyzing the mainstreaming of AI tools and regional diffusion patterns.
 
 ## Evidence and limitations
 
-Data cover only consumer plans, excluding Codex, enterprise, and education products, so total workplace and educational usage is underestimated; gender is inferred from names; country rankings reflect relative change rather than total usage.
+The analysis covers only consumer-tier messages, excluding Codex and enterprise and education products, so it underestimates total usage in workplace and educational settings. Country ranking changes reflect relative shifts rather than absolute usage, and gender is inferred from names rather than self-reported registration data.
 
 [Source](https://openai.com/signals/research/2026q1-update)

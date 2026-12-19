@@ -1,17 +1,17 @@
-# 发布 gpt-realtime 与面向生产语音智能体的 Realtime API 更新
+# gpt-realtime 语音模型与 Realtime API 正式发布
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-08-28
 
-文章宣布当时 Realtime API 正式发布，并推出 gpt-realtime，通过单一模型直接处理和生成音频，新增远程 MCP、图像输入、SIP 电话接入及两种语音。官方报告该模型在音频推理、指令遵循与函数调用评测中优于 2024 年 12 月版本，还介绍异步工具调用、可复用提示词、上下文控制和音频 token 降价，以支持生产语音应用。
+博客介绍 gpt-realtime 语音到语音模型及 Realtime API 正式可用，支持远程 MCP 服务器、图像输入和 SIP 电话接入。官方报告模型在 Big Bench Audio（82.8% vs 65.6%）、MultiChallenge（30.5% vs 20.6%）、ComplexFuncBench（66.5% vs 49.7%）上较 2024 年 12 月模型提升，并新增 Marin 和 Cedar 两个声音，价格较 gpt-4o-realtime-preview 降低 20%（音频输入 $32/1M token、输出 $64/1M token，缓存输入 $0.40）。
 
 ### 用途
 
-为客服、个人助理等语音应用提供技术选型参考，帮助理解原生音频、外部工具、电话系统和图像上下文如何组合。
+了解生产级语音 agent 的能力变化与评测数据，以及 MCP、图像输入、SIP、可复用 prompt 等集成方式；对长会话可设置 token 上限并截断多轮对话以降低成本。
 
 ### 证据与限制
 
-性能数据来自官方报告的特定基准，其中部分由文本题目转换为音频，不能直接等同真实业务成功率。图像输入是向会话添加图片，并非实时视频流；价格和可用性仅反映发布时状态。
+评测分数为 OpenAI 内部评估结果，MultiChallenge 与 ComplexFuncBench 由官方将文本题目转换为音频版本；评测数据来自官方自报，非第三方验证。
 
 [原文](https://openai.com/index/introducing-gpt-realtime)

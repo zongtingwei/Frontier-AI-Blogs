@@ -4,14 +4,14 @@
 
 Published: 2026-06-03
 
-The article describes GPT-Rosalind updates that combine GPT-5.5's coding and tool capabilities with life-science reasoning, paired with research and NGS analysis plugins and sequence and structure viewers. OpenAI reports MedChemBench, GeneBench, and LabWorkBench scores of 27.5%, 21.6%, and 63.2% respectively, all above GPT-5.5 while using fewer tokens; a September update said the research preview ended and access opened to eligible organizations worldwide through a trusted access program.
+OpenAI's GPT-Rosalind life sciences research model has been updated, combining GPT-5.5's agentic coding and tool-use capabilities with improvements in medicinal chemistry and genomics. Company-reported benchmarks show GPT-Rosalind scoring 27.5% vs. 25.1% on MedChemBench (using 7.2% fewer tokens), 21.6% vs. 20.4% accuracy on GeneBench (31% fewer tokens), and 63.2% vs. 55.8% on LabWorkBench. Two plugins, Life Sciences Research and Life Sciences NGS Analysis, are released for Codex, enabling evidence retrieval, bioinformatics execution (e.g., scRNA-seq QC, bulk RNA-seq FASTQ QC), and interactive viewers for sequences, alignments, and structures.
 
 ## Practical use
 
-Provides benchmark dimensions for evaluating drug chemistry, omics analysis, and protocol assistance tools, and shows a workflow reference that preserves evidence sources, analysis artifacts, and expert review.
+Readers get the official benchmark numbers and token efficiency comparisons across medicinal chemistry, genomics, and wet-lab protocol assistance, plus plugin examples (ctDNA mutation analysis focused on KRAS G12C, scRNA-seq QC, bulk RNA-seq QC) showing how reasoning translates into executable workflows, and details on trusted-access eligibility.
 
 ## Evidence and limitations
 
-The scores come from officially designed benchmarks, and LabWorkBench measures protocol assistance rather than actual wet-lab success rates. Demos and partnership descriptions are not evidence of drug efficacy or clinical benefit.
+All benchmark results are OpenAI's self-reported enterprise evaluation data; MedChemBench, GeneBench, and LifeSciBench were designed by OpenAI, and LabWorkBench uses proprietary data claimed to be uncontaminated but without third-party independent verification. No wet-lab validation or clinical outcomes are reported; the model is offered only to eligible organizations via trusted access with public pricing starting October 5, 2026, and the Novo Nordisk collaboration is described as a self-stated vision without concrete outcome data.
 
 [Source](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind)

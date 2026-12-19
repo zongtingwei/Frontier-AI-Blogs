@@ -1,17 +1,17 @@
-# Solving Rubik's Cube with a Robot Hand
+# Solving Rubik's Cube with a robot hand
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-10-15
 
-The article describes transferring a network trained entirely in simulation to a real robot hand, using reinforcement learning for control and the Kociemba algorithm to choose solving moves. Automatic domain randomization (ADR) widens physical and visual parameter variation as learning progresses, letting the system adapt to sim-to-real differences and some unseen perturbations. Per the official report, success rates were 60% on easier scrambles needing 15 face turns and 20% on the hardest scrambles needing 26; systematic analysis of rapid adaptation was done separately in simulation.
+The blog describes OpenAI's work, started in May 2017, training a humanoid robot hand to solve a Rubik's Cube. The neural network was trained entirely in simulation with reinforcement learning, using the Kociemba algorithm to choose solution moves, and introduces Automatic Domain Randomization (ADR), which automatically expands the range of randomization as network performance improves, enabling sim-to-real transfer. At the time, the system solved the cube 60% of the time on easier scrambles requiring 15 rotations and only 20% on the hardest 26-rotation scrambles; it still completed most flips and face rotations under untrained perturbations (poking with a giraffe plush, memory resets, damaged joints), though below peak performance. The authors also observed emergent meta-learning via memory visualization and tested several prototypes from a Locked cube to a normal cube.
 
 ## Practical use
 
-Offers an approach to automatic expansion of training distributions for sim-to-real transfer in dexterous manipulation, and shows how to separately assess full-task success, perturbation robustness, and the adaptation process.
+Readers can learn ADR's concrete training pipeline (starting from a single non-random environment and increasing randomization by performance thresholds), comparisons of automatic versus manual domain randomization on cube flips, and the sim-to-real experimental design and limits—useful for research on robot manipulation and sim-to-real methods.
 
 ## Evidence and limitations
 
-The system can still drop the cube or time out; solving moves come from a dedicated algorithm, so planning cannot be attributed to the neural network alone, and the simulation adaptation experiments do not constitute validation of general robot capability.
+Success rates are official figures reported in the blog at the time, with only 20% success on the hardest scrambles; failure probabilities, meta-learning, and other experiments were measured over 10,000 trials in simulation. Conclusions rest on the official paper (arXiv:1910.07113); the hardware was a 15-year-old robot hand, with no evidence of generalization beyond this task.
 
 [Source](https://openai.com/index/solving-rubiks-cube)

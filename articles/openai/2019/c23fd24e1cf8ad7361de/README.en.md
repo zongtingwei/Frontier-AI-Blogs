@@ -4,14 +4,14 @@
 
 Published: 2019-11-21
 
-Safety Gym evaluates agents' ability to avoid dangerous behavior while learning, using cost functions and constraints separate from task rewards. The benchmark includes three robots, three task types, and two difficulty levels, comparing unconstrained RL, Lagrangian-penalty methods, and CPO; preliminary results show the hardest environments remain challenging for then-current methods, with Lagrangian methods outperforming CPO. Evaluation tracks task return, per-episode cost, and average cost across training.
+OpenAI released Safety Gym, a suite of environments and tools for measuring progress on reinforcement learning agents' adherence to safety constraints during training. It includes three robots (Point, Car, Doggo), three tasks (Goal, Button, Push) at two difficulty levels each, where agents navigate cluttered environments and unsafe behaviors like collisions incur a cost separate from the task reward. OpenAI also released the Safety Starter Agents codebase and benchmarked PPO, TRPO, their Lagrangian-penalized variants, and CPO.
 
 ## Practical use
 
-Provides environments, algorithm baselines, and evaluation dimensions for safe-exploration experiments, especially for jointly reporting task gains and violation costs during training.
+Useful for researching and comparing constrained RL algorithms on safe exploration; the official benchmark results and learning curves (using metrics like average episode return and total cost) provide a starting point for building experiments, and the accompanying code supports reproduction and follow-up research.
 
 ## Evidence and limitations
 
-Safety here is defined mainly by simulation costs such as collisions and cannot be equated to real-system safety guarantees; the algorithm ranking is a preliminary result on this benchmark.
+The benchmark results are preliminary, covering only the listed algorithms and simulation environments in the suite, and do not reflect real-world safety; the finding that Lagrangian methods outperform CPO overturns a prior result in the field and needs further validation; the hardest environments may be too difficult for existing techniques at the time.
 
 [Source](https://openai.com/index/safety-gym)

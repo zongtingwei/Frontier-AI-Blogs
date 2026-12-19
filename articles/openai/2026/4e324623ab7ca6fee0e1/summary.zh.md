@@ -1,22 +1,28 @@
 ---
 article_id: 4e324623ab7ca6fee0e1
-source_content_hash: 9a18045447ba966b9a5ba70d34d79dba60e9247c3fb53508e2d1be75929f6bad
-generated_at: '2026-11-13T06:15:59+00:00'
+source_content_hash: 1c8bdea593599b18b5ff0723f5d59221dd8a137191523255a1334c7b8cd6a0ca
+generated_at: '2026-12-19T06:30:51+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a0bb827ef9d01f
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1c8bdea593599b18b5ff
 source_anchor: Early results from the Radisson Hotels plugin in ChatGPT show a visit-to-booking
-  conversion rate
+  conversion rate approximately 1.5
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:30:51+00:00'
+  source_content_hash: 1c8bdea593599b18b5ff0723f5d59221dd8a137191523255a1334c7b8cd6a0ca
+  reading_scope: full_text
 ---
 
-# 丽笙酒店集团将酒店发现体验引入 ChatGPT
+# 丽笙酒店集团将酒店发现与预订功能接入 ChatGPT
 
-文章介绍丽笙与 Accenture Song 在六周内构建并上线 ChatGPT 插件，让旅客查看地图、比较价格与设施，再跳转丽笙网站完成预订。企业报告，2026 年七至八月插件的访问至预订转化率约为自然搜索渠道的 1.5 倍；同期推广还结合 ChatGPT 赞助广告，54% 的已记录结账及预订事件通过浏览归因计入广告成效。底层 MCP 服务器和 API 同时支持插件与广告体验。
+丽笙酒店集团与埃森哲合作，基于 OpenAI 技术在六周内构建并上线 ChatGPT 插件，用户可在 ChatGPT 内查看地图上的酒店建议、比较价格并查看设施详情，再跳转至丽笙官网完成预订。博客介绍，2026 年 7-8 月插件的访问到预订转化率约为丽笙自然搜索的 1.5 倍；同时丽笙作为酒店业先驱之一在 ChatGPT 投放赞助广告，54% 的记录在案的结账和预订事件通过浏览归因到广告展示。
 
-**阅读价值：**为旅游品牌探索对话式发现、官网预订衔接及共享服务接口提供案例，并展示插件与广告共同纳入获客策略的做法。
+**阅读价值：**可作为酒店或旅游业借助 ChatGPT 插件与赞助广告构建一体化发现策略、缩短用户从旅行灵感到直接预订路径的案例参考，包含构建周期、转化率对比和广告归因数据。
 
-**证据与限制：**数据属于早期企业案例，未提供随机对照或渠道用户构成调整；浏览归因不证明广告造成新增预订，且预订最终在丽笙官网完成。
+**证据与限制：**数据来自 OpenAI 官方博客与丽笙自报的早期结果，转化率对比仅覆盖 2026 年 7-8 月早期阶段，浏览归因依赖 view-through 测量，不代表长期或全渠道效果。
 
 [原文](https://openai.com/index/radisson)

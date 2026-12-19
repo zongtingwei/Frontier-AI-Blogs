@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The browser enters your password, and password fields are hidden from Claude."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:13+00:00",
   "content_updated_at": "2026-12-19T02:19:13+00:00",
-  "path": "articles/anthropic/2026/cbbaf548e4bd040f860c"
+  "path": "articles/anthropic/2026/cbbaf548e4bd040f860c",
+  "classification_input_hash": "9faf3e68784e5bc2b96046bc1c3f3dc20c7f023d57d070b986daef49b5f24d52"
 }

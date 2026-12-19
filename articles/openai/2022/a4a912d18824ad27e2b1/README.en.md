@@ -4,14 +4,14 @@
 
 Published: 2022-05-28
 
-The research reports that GPT-3 can generate answers together with natural-language confidence levels without reading the model's logits, with those confidences corresponding to reasonably well-calibrated probabilities. The authors propose the CalibratedMath task suite, compare language-expressed versus logit-derived uncertainty, find both retain some calibration under distribution shift, and present evidence that this generalization relates to latent representations linking answers to epistemic uncertainty in pretraining.
+The blog describes how GPT-3 can generate an answer together with a confidence level in natural language (e.g. "90% confidence" or "high confidence"), without relying on model logits, and these verbalized confidences map to well-calibrated probabilities. According to the report, the model remains moderately calibrated under distribution shift and is sensitive to the uncertainty of its own answers rather than imitating human examples. The post also introduces the CalibratedMath task suite for testing calibration, comparing verbalized probabilities with uncertainty extracted from logits; both generalize their calibration under distribution shift.
 
 ## Practical use
 
-A research reference for designing QA systems that express confidence and for evaluating them, focused on checking whether stated confidence matches actual correctness rates.
+Useful for understanding how to get language models to express calibrated confidence in natural language, and for the design of the CalibratedMath suite as a reference for evaluating uncertainty expression.
 
 ## Evidence and limitations
 
-The abstract claims only moderate calibration under distribution shift and cannot guarantee reliability on arbitrary tasks; the role of latent representations is an evidence-supported interpretation, not a full causal validation.
+Results come from OpenAI's own experiments on GPT-3 at the time; calibration under distribution shift is only moderate, and claims that generalization relies on latent pretrained representations are evidence-based inferences, not causal proof.
 
 [Source](https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words)

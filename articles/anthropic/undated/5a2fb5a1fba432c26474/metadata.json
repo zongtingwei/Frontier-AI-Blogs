@@ -118,10 +118,15 @@
   "last_error": null,
   "etag": "W/\"2b012e9d24462dbc4f461b7d6168cd18\"",
   "http_last_modified": "Fri, 18 Dec 2026 17:56:46 GMT",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "this post looks at how birth years are stored in Nemotron 3 Ultra, a 550B parameter mixture-of-experts model."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:14+00:00",
   "content_updated_at": "2026-12-19T02:19:14+00:00",
-  "path": "articles/anthropic/undated/5a2fb5a1fba432c26474"
+  "path": "articles/anthropic/undated/5a2fb5a1fba432c26474",
+  "classification_input_hash": "17f4cfa330a21429bfa98a0c657ad643e109336ca3ae1775e298c2416806ca75"
 }

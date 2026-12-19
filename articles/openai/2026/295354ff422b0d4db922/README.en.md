@@ -4,14 +4,14 @@
 
 Published: 2026-11-04
 
-The article introduces Images 2.6, released at the time for ChatGPT, Codex, and the API, emphasizing faster image generation, editing consistency, and GIF animation creation, with an official claim of 50% faster generation. The API offers the speed-focused Flare and the detail- and consistency-focused Sunburst, adding image annotation, SVG export, and a complexity parameter. The article distinguishes quality settings that control detail fidelity from complexity settings that affect how much planning the model invests.
+The blog announces Images 2.6, now available in ChatGPT, Codex, and the API. It can generate GIF animations (e.g., brand mascots, memes, animated storyboards) and animate characters from simple sketches, with generation speed improved by 50%. The API offers two models—Flare (fastest, 6 seconds at low quality) and Sunburst (better detail and consistency at medium-to-high quality)—plus marker-based image editing, SVG export, and a complexity parameter; for most edits, low complexity paired with the desired quality level is recommended.
 
 ## Practical use
 
-It offers feature-selection guidance for poster, product visual, and character animation workflows, explaining how to combine quality and complexity settings to adjust editing speed and scene processing needs.
+Helps users choose between models: use Flare for fast output, Sunburst for high detail and cross-edit consistency; developers can tune the complexity parameter and use image markers and SVG export. Two complete GIF prompt examples can be directly reused to generate looping animated sprites.
 
 ## Evidence and limitations
 
-The speed and quality improvements come from official descriptions without full comparison conditions, and the six-second generation corresponds to Flare at a low quality setting. The examples do not guarantee that all requests will achieve the same speed or consistency.
+Speed, quality, and consistency figures are company-reported with no third-party benchmarks; safety evaluation details are in a separate system card and not covered here. Early customer examples (e.g., Town) are single-case showcases.
 
 [Source](https://openai.com/index/introducing-images-2-6)

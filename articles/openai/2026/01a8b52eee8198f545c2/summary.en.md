@@ -1,29 +1,30 @@
 ---
 article_id: 01a8b52eee8198f545c2
-source_content_hash: 837937c776ac2e719547304da7b0f4b4a94e3d35ece5a7cb37f3c71b1f4932f4
-source_summary_hash: dda52efa67d3cdb6f780628a6250b1796bfa9dcbbffbcd0309517525fd8b4848
-generated_at: '2026-11-13T10:45:33+00:00'
+source_content_hash: 0a263465fbeabe878d8260388f4edfd50a0fe2f1c7abb8f7e6e1fd38dd6c05d7
+source_summary_hash: 623f6f2395c63fe73b91fa50235cf52a44fdb7dc2f5adffd62a797246573d6ef
+generated_at: '2026-12-19T06:34:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Memory sources are designed to make personalization easier to understand
+source_anchor: produced 52.5% fewer hallucinated claims than GPT‑5.3 Instant on high-stakes
+  prompts
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 55f7555b01a50a805cf1a7ecb59d75c1c703c6d2e5cd2b26c6498bce1f09bba8
+  checked_at: '2026-12-19T06:37:07+00:00'
+  input_hash: a70d368d5452913f6e0691e89ec42ba1a853e0d0933134641a688a6c1cab3b93
 ---
 
-# GPT‑5.5 Instant: smarter, clearer, and more personalized
+# GPT-5.5 Instant: smarter, clearer, and more personalized
 
-The article introduces GPT‑5.5 Instant, then newly released, emphasizing factual accuracy, everyday reasoning, image understanding, and more concise answers. Internal evaluations reported 52.5% fewer hallucinated statements than GPT‑5.3 Instant on high-risk prompts in medicine, law, and finance. The update strengthens use of chat history, files, and connected Gmail, introduces memory-source display and management features, and a later note says personalization began extending to Go and Free users.
+OpenAI has made GPT-5.5 Instant the default ChatGPT model, replacing GPT-5.3 Instant. Per OpenAI's internal evaluations, it produces 52.5% fewer hallucinated claims on high-stakes prompts (medical, legal, financial) and 37.3% fewer inaccurate statements in user-flagged factual-error conversations, with improvements in image analysis, STEM Q&A, and web-search judgment. Answers are more concise with fewer redundant follow-up questions, excessive formatting, and emoji, and personalization is improved using past chats, files, and connected Gmail.
 
 ## Practical use
 
-Helps readers understand the focus of this default-model update and the controls for viewing, correcting, or deleting memory used in personalized responses.
+Readers get the officially reported figures on factual accuracy, conciseness, and personalization, plus rollout details as the default model and API chat-latest; the memory sources feature lets users view, delete, or correct the context used for personalization.
 
 ## Evidence and limitations
 
-The accuracy figure comes from internal, specific evaluations and does not mean errors are eliminated or professional judgment is validated. Memory sources do not show all influencing factors, and feature coverage was limited by plan, platform, and region at the time.
+The hallucination-reduction figures come from OpenAI's internal evaluations, not third-party verification. Personalization source availability may vary by region; enhanced personalization rolls out in phases, and paid users can keep using GPT-5.3 Instant for three months.
 
 [Source](https://openai.com/index/gpt-5-5-instant)

@@ -14,6 +14,8 @@ Brazil is one of ChatGPT’s three largest markets by weekly active users. The n
 
 ![Sam Altman speaks to Brazilian users and developers in a video still.](https://images.ctfassets.net/kftzwdyauwt9/4rlOllC9pF99idP8iRM2tt/45f42b50ea2f4e04d863beb898f1a629/Sam-Altman-video.png?w=3840&q=90&fm=webp)
 
+## From AI adoption to economic impact
+
 An [<u>independent study by RegLab</u>(opens in a new window)](https://reglab.com.br/pesquisa-impacto-ia-economia-brasileira-pib-2/), funded by OpenAI, estimates that AI could add nearly R$1 trillion to Brazil’s economy by 2030. Realizing this opportunity will require more than access to technology. It will also require skills, research, responsible deployment, and close collaboration with Brazilian institutions.
 
 New country-level data shows how Brazilians are moving from experimenting with AI to using it in their daily work. In June 2026, 35% of classified messages from individual ChatGPT accounts in Brazil were work-related, compared with 30% globally. Of those work-related messages, 53% asked ChatGPT to complete a task or produce an output—from drafting proposals and analyzing information to writing code and creating marketing materials.
@@ -28,6 +30,8 @@ Adoption is also accelerating inside organizations. The number of ChatGPT Enterp
 
 ![Oliver Jay stands onstage in front of a slide that reads Why Brazil, Why Now.](https://images.ctfassets.net/kftzwdyauwt9/3atsKTqEP682GcSqB3gKz7/51d926e570eb5d7df8c5f834020eab5b/OJ_openai-event.jpg?w=3840&q=90&fm=webp)
 
+## Working with Brazilian organizations
+
 Our local team will help Brazilian organizations identify valuable use cases, prepare their people, establish responsible governance, and scale what works. Many Brazilian companies are using OpenAI technology across financial services, commerce, mobility, customer service, software development, and internal operations. Their work points to the range of products and experiences Brazilian organizations can build next.
 
 Through these new collaborations, we are deepening our commitment to Brazil, actively supporting professionals, companies, researchers, academia, and the government as they shape a vibrant, AI-powered future for the country. Here are a few examples of this work in action:
@@ -38,6 +42,8 @@ Through these new collaborations, we are deepening our commitment to Brazil, act
 - **Supporting small businesses:** Together with Estímulo, we are developing free, mobile-first AI training for micro and small-business owners across Brazil. The program will cover practical applications in marketing, sales, customer service, finance, productivity, and management.
 - **Exploring better public services:** OpenAI and the city of São Paulo, through Prodam, signed a memorandum of understanding to make AI available to São Paulo and more public administrations across Brazil.
 
+## Building alongside Brazil’s developer community
+
 In the week leading up to this launch, we held our first **OpenAI para Devs** roadshow. The program brought together 285 developers, startup engineers, founders, technical creators, and other builders in Recife, Rio de Janeiro, Florianópolis, and São Paulo.
 
 ![An OpenAI para Devs presentation slide highlights two weeks, more than 300 developers, and four cities.](https://images.ctfassets.net/kftzwdyauwt9/2nwOvWCVyBmADCHDlxDeg6/531843f5045e3864b681659c4c455d9a/openai-roadshow-rio-de-janeiro.jpg?w=3840&q=90&fm=webp)
@@ -47,6 +53,8 @@ Delivered entirely in Portuguese, the roadshow included technical presentations,
 The roadshow culminated in the [**<u>OpenAI Hackathon Brasil</u>**(opens in a new window)](https://cerebralvalley.ai/e/openai-hackathon-brasil), a full-day gathering in São Paulo where developers used Codex to turn ideas into projects designed around Brazilian needs. Through hands-on building, technical support, and community exchange, participants experimented, collaborated, and showed what Brazilian developers can build for their communities.
 
 The winning team built integrally with Codex a prototype to help micro and small businesses navigate public procurement opportunities. Their project use public data, the tool lets entrepreneurs describe their businesses by voice, matches their profiles with relevant opportunities and eligibility requirements, and maps nearby public-sector demand—turning a familiar challenge into a practical product in just a few hours.
+
+## How Brazil creates with AI
 
 Brazil is not only adopting AI at scale; it is also developing distinctive and creative ways to use it. The country has the world’s highest rate of ChatGPT Images use and ranks among the five largest markets for voice and dictation. The number of weekly voice users in Brazil has doubled over the past year.
 
@@ -63,6 +71,8 @@ Together, their work shows how Brazilian creators are not simply adopting AI, bu
 ![A presenter speaks during OpenAI's Creators Day in Sao Paulo in front of a projected landscape.](https://images.ctfassets.net/kftzwdyauwt9/6fAmR71ugrov6Kfr1hDbzw/a5bd9a52e7ef21896ab1e1d42baf92de/openai_creator-day__opauloliv.jpg?w=3840&q=90&fm=webp)
 
 Creators Day is part of a broader, long-term effort to work with Brazil’s creator community: listening to their needs, sharing tools and knowledge, and supporting creators as they explore new forms of expression, connect with their audiences, and build more sustainable creative businesses.
+
+## A long-term commitment
 
 Launching our commercial operations marks a new chapter for **OpenAI in Brazil**. We want to learn from the distinctive ways Brazilians use and build with AI while helping more people and organizations turn adoption into better products, stronger businesses, improved services, and broader opportunity.
 

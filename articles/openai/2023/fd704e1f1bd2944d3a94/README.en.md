@@ -1,17 +1,17 @@
-# Viable: Using Language Models to Analyze Customer Feedback
+# Viable: A GPT-4 Fine-Tuned Platform for Analyzing Unstructured Customer Feedback
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-07-07
 
-The article describes how Viable uses OpenAI language models and GPT-4 to analyze support tickets, reviews, and transcripts, stressing that analysis must understand context to handle sarcasm, negation, and customer sentiment. At the time, the platform categorized feedback into themes via integrations and continuous syncing, offering weekly trend changes, churn risk, and responder profile analysis, with the ability to ask questions about the data. Case examples claimed customers saved analysis hours and reduced tickets and churn, but no standardized effectiveness measurement was provided.
+The blog describes how Viable fine-tunes OpenAI's LLM (now GPT-4) to categorize unstructured data such as customer feedback, support tickets, and call transcripts by theme, distinguishing summarization tasks from comprehension tasks and noting that summaries can lose context like sarcasm and negation. The platform syncs data continuously via integrations with Zendesk, Intercom, and Gong, offering weekly comparative analysis, churn risk, and user profiles of feedback providers, and supports asking complex questions of the data for insights. According to the blog, customers can save nearly 1,000 hours of manual analysis per year while reducing ticket volume and churn.
 
 ## Practical use
 
-Serves as a reference for building a customer feedback analysis pipeline, especially for linking theme changes and user context to product roadmap decisions.
+Shows how an enterprise uses GPT-4 for theme categorization of customer feedback, weekly trend analysis, and churn risk assessment, and explains the differences in training data and model choice between summarization and deeper analysis.
 
 ## Evidence and limitations
 
-The evidence is vendor case studies and self-reported customer results, lacking independent controls, accuracy metrics, and causal validation. The original text does not specify fine-tuning details, so it cannot be concluded that GPT-4 itself was fine-tuned.
+The content is a company case page with Viable's own claims and customer testimonials; reported outcomes such as hours saved and reduced ticket volume are self-reported by Viable and its customers without independent verification.
 
 [Source](https://openai.com/index/viable)

@@ -1,17 +1,17 @@
-# Adoption gaps and output associations of coding agents in the social sciences
+# Coding Agents in the Social Sciences
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-05-27
 
-A baseline survey of 1,260 quantitative social science researchers conducted February–March 2026 found 81% had used generative AI for research and 20% used coding agents more than once a week, mainly to generate analysis code and edit text. Adoption varied notably by discipline, career stage, name-inferred gender, and university status. After controlling for discipline, career stage, and response time, users self-reported starting more projects, releasing more working papers, and applying for more grants, but no evidence of more journal submissions; respondents were also more optimistic about their own paper productivity than about the field-wide impact.
+Anthropic reports results from a February–March 2026 survey of 1,260 quantitative social scientists (mainly economics, political science, and sociology): 81% had tried AI chatbots for research, but only 20% used coding agents like Claude Code or Codex weekly. Adoption varied significantly by discipline, career stage, gender, and university tier, with early-career researchers and people with male names showing higher uptake. Users mainly generated data-analysis code and polished text; only a third of AI users used it to draft papers. Self-reported data suggest coding-agent users produce more working papers and grant applications, but not more journal submissions, and this comparison is only descriptive.
 
 ## Practical use
 
-Useful for universities understanding adoption gaps, planning training, and designing follow-up studies; its staged metrics (project starts, working papers, grant applications, journal submissions) offer a template for evaluating research tools.
+Provides a baseline reference for actual adoption rates of coding agents in social science research, their main uses (writing code and editing text rather than drafting papers), and the unequal distribution of adoption across groups.
 
 ## Evidence and limitations
 
-The sample was recruited with Claude Max accounts offered, so it is not representative and may skew toward AI-interested researchers. Outputs are self-reported counts without quality assessment; associations cannot prove agents boost productivity, may reflect pre-existing differences among early adopters; gender was classified by name, and randomized experiment results are not yet reported.
+The sample is non-representative: respondents self-selected partly for a chance to receive a Claude Max account and likely have greater interest in AI tools. Usage and output differences come from self-reported data, admit no causal interpretation, and early adopters may already have been more productive; the survey counts outputs but not research quality, and results of a follow-up randomized experiment have not yet been published.
 
 [Source](https://www.anthropic.com/research/coding-agents-social-sciences)

@@ -53,10 +53,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:15+00:00",
   "content_updated_at": "2026-12-19T02:19:15+00:00",
-  "path": "articles/anthropic/2026/a2f9643b686c8984bafa"
+  "path": "articles/anthropic/2026/a2f9643b686c8984bafa",
+  "classification_input_hash": "11e076de9827538ae5f18ec0e07563be35404616633f9366a578fc461ce682eb"
 }

@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place)"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/google/2026/c015e9c10deadd1abfd1"
+  "path": "articles/google/2026/c015e9c10deadd1abfd1",
+  "classification_input_hash": "a7e2aa0cd37723dce4a1e40bf8ce56fccb20fd99c5a3bbed0f81f193a0ead944"
 }

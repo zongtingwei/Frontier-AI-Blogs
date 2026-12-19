@@ -4,14 +4,14 @@
 
 Published: 2017-01-30
 
-This OpenAI team announcement records that the team had 45 members at the time and introduces new hires with backgrounds in distributed machine learning, robotics, computer vision, optimization theory, and engineering management. It also lists members converted from interns to full-time roles, along with some people's responsibilities in robotics research, team management, and building the Universe tool. The post captures a stage of the team expanding its research and engineering capabilities.
+This team update announcement states that OpenAI's team had reached 45 people at the time, and lists each newly hired full-time member and their background, including prior research and engineering experience at Berkeley, Palantir, Facebook, Dropbox, Google Brain, and other organizations. The post also announces that 7 former interns, including Catherine Olsson, Jonathan Ho, Paul Christiano, and Prafulla Dhariwal, converted to full-time roles, and notes that the team continues to recruit researchers and engineers.
 
 ## Practical use
 
-Useful for understanding the composition of OpenAI's early team, the links between personnel backgrounds and research infrastructure, and as an index for historical figures and projects.
+Useful for understanding the composition of OpenAI's early team, members' prior research and engineering backgrounds, and the hiring focus of that period.
 
 ## Evidence and limitations
 
-Headcounts, roles, and backgrounds reflect official descriptions at the time and do not represent the current organization. Listed experience and responsibilities alone cannot prove project effectiveness or individual contributions.
+The post is a team-update page that only lists member backgrounds, with no technical details or research results; it reflects the situation at the time and does not represent the current team.
 
 [Source](https://openai.com/index/team-update-january)

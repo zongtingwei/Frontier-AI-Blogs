@@ -1,30 +1,30 @@
 ---
 article_id: cd8d6c8023f2f56d4036
-source_content_hash: 7e299e150895549b28fe93055b0fb13b6b1fb69fb542061be1655489859a926d
-source_summary_hash: f942765d1b404e6171cfac0f904375aa4566c69e905733958a7cd64733db974e
-generated_at: '2026-11-13T10:45:48+00:00'
+source_content_hash: 74489bb29ca4d282873ea961ddcdbd315fb6968ec8fc2cc0412291d559a5fafa
+source_summary_hash: 8a04587493acad951a03a539580b682fb14e50e67eaf533e80c7dc306807dc46
+generated_at: '2026-12-19T06:35:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: With these improvements, Codex is more capable at working in large
-  repositories over extended sessions
+source_anchor: further optimized for agentic coding in Codex, including improvements
+  on long-horizon work through context compaction
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:48+00:00'
-  input_hash: 248cd7f4c8a85d16beca939ae130ef6018ac0e3c44b05171cb170cf24fe29b7f
+  checked_at: '2026-12-19T06:36:57+00:00'
+  input_hash: df63db6c4fcae9276ac162d31d2c933833cb9b5096bf8cea917610f9fe3d8f3b
 ---
 
-# Introducing GPT‑5.2‑Codex
+# Introducing GPT-5.2-Codex
 
-The article introduces GPT‑5.2‑Codex, optimized for agentic coding, with improvements in context compression, long-running tasks, large-scale refactors and migrations, Windows environments, and visual understanding. OpenAI reports leading performance on SWE-Bench Pro and Terminal-Bench 2.0, and enhanced cybersecurity capability that has not yet reached the 'high' tier of its preparedness framework. At the time it was available first to paid ChatGPT users, with API access and an invited defensive-security pilot in preparation.
+OpenAI released GPT-5.2-Codex, a version of GPT-5.2 optimized for agentic coding in Codex. Improvements include context compaction for long-horizon tasks, better large-scale refactoring and code migration, stronger Windows performance, enhanced cybersecurity capabilities, and improved vision for interpreting screenshots, technical diagrams, and UI. At launch it is available to paid ChatGPT users across Codex surfaces, API access is planned within weeks, and an invite-only trusted-access pilot is open to vetted defensive cybersecurity professionals.
 
 ## Practical use
 
-Useful for understanding model-selection dimensions for long-running coding tasks, and the access controls and deployment arrangements required for stronger security-research capability.
+Helps readers evaluate the model's gains in long-horizon coding, large codebase refactoring/migration, and Windows environments, plus its cybersecurity improvements and deployment controls (system card, Preparedness Framework evaluations), informing tool selection and access decisions.
 
 ## Evidence and limitations
 
-Benchmark results are company-reported, with no specific scores or full experimental setup in the text; the React vulnerability-discovery case used GPT‑5.1‑Codex‑Max with researcher guidance and cannot be attributed to the new model as an independent result.
+Performance figures are OpenAI's self-reported benchmark results on SWE-Bench Pro and Terminal-Bench 2.0. The React vulnerability case in the post was found using GPT-5.1-Codex-Max, not this model, and the model did not reach the Preparedness Framework's 'High' cybersecurity level per OpenAI's own assessment.
 
 [Source](https://openai.com/index/introducing-gpt-5-2-codex)

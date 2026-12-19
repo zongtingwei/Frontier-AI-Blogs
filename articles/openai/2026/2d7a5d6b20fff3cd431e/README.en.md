@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-OpenAI is expanding its ChatGPT for Academic Researchers program with a goal of reaching 200,000 researchers worldwide; the new round offers 50,000 spots, each covering the applicant plus up to two collaborators with free ChatGPT Plus. Since the pilot launched in July, 20,000 researchers from 33 countries have joined. Per an Economic Research team survey of over 1,800 pilot participants, researchers estimated that without AI, work of the same quality would take nearly twice as long.
+OpenAI announced an expansion of its ChatGPT for Academic Researchers program, aiming to give up to 200,000 researchers worldwide free access to ChatGPT. Applications for the next round open November 23, with grants awarded on a first-come, first-served basis to the first 50,000 eligible applicants; each grant covers the applicant plus up to two collaborators with ChatGPT Plus access, and project data is by default not used for model training. The pilot launched in July and has already enrolled 20,000 researchers across 33 countries, with an image showing the US had the most waitlist registrations as of November 12, 2026.
 
 ## Practical use
 
-Explains how to apply for free research-use ChatGPT licenses, eligibility and selection rules (first-come-first-served replacing the lottery), and other official research channels such as ChatGPT Edu and the GPT-Rosalind academic program.
+Helps eligible researchers understand the conditions, timing, and coverage of the free ChatGPT Plus application. OpenAI's economic research team also reports survey data from over 1,800 researchers, useful as a reference on AI's impact on research time.
 
 ## Evidence and limitations
 
-The time-savings figures are self-reported by participants, not independently verified efficiency measurements. Data non-use for model training is only per official statements, and terms and availability may change as the program evolves.
+Eligibility, quotas, and deadlines are subject to OpenAI's official announcements. The claim that the same research work took nearly twice as long comes from participants' self-estimates in the survey, not independent measurement.
 
 [Source](https://openai.com/index/expanding-chatgpt-for-academic-researchers)

@@ -1,29 +1,29 @@
 ---
 article_id: e2e14d0c1d724cca36a0
-source_content_hash: e2625e3f04471f80ae1247a5759ddb5512226204fa8563f18200618772949158
-source_summary_hash: 6edf75656373f01c35161f3a75c4890f0e5d3cf2e7e10d6486fdcc8554c27325
-generated_at: '2026-11-13T10:49:14+00:00'
+source_content_hash: 1fde6a66af5ce6cd68ff9e2cd14d9b4a63618dc38880a10ff53f708827ad25e6
+source_summary_hash: f33236d8dcecc173fe0a9d81edcc2ea758fddb700ca6862f97c045debdbc80d8
+generated_at: '2026-12-19T06:35:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Image inputs and outputs are now 20% cheaper in GPT Image 1.5
+source_anchor: generates images up to 4x faster
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: 39bb5198a00bcd2a1bbb1a8578b093f11f2d9f28f64f9eb76e0452a60a3579c1
+  checked_at: '2026-12-19T06:37:08+00:00'
+  input_hash: b0bd078c7123855fa559c194476d2d664e84a96403f44348bd4eb5d0537c3aab
 ---
 
-# The new ChatGPT Images is here
+# The New ChatGPT Images Is Here: More Precise Editing and GPT Image 1.5 API
 
-The article introduces the new ChatGPT Images and the API model GPT Image 1.5, emphasizing preservation of lighting, composition, and subject appearance during local edits, plus improved instruction following, dense text, and small face generation. OpenAI claims generation speed up to four times faster and API image input/output pricing 20% lower than GPT Image 1, alongside dedicated entry points with preset styles and prompts. It lists brand visual editing and product image variants as use cases while admitting reruns of examples still show weaknesses.
+OpenAI released a new version of ChatGPT Images powered by its new flagship image generation model, with GPT Image 1.5 available via API at the same time. The model edits only requested parts of uploaded images while keeping lighting, composition, and people's appearance consistent, supports edits like adding, removing, combining, blending, and transposing, renders denser and smaller text, and generates images up to 4x faster. The new Images interface offers dozens of preset filters and prompts updated regularly with trends, and API pricing for image input/output is 20% lower than GPT Image 1.
 
 ## Practical use
 
-Helps select image-editing workflows, especially tasks needing preservation of brand logos or subject identity and iteration of scenes, angles, and versions from a single product photo.
+Helps users understand the editing capabilities and use cases of the new image model: general users can explore creation with preset filters without writing prompts, and developers can use GPT Image 1.5 in the API for scenarios like brand graphics, logo preservation, and generating product catalog variants from a single e-commerce image.
 
 ## Evidence and limitations
 
-Performance and pricing figures are official claims at release, with the speed improvement capped as an upper bound; the article offers no full quantitative benchmarks or consistency guarantees. The dedicated Images experience rolled out in batches, with separate access arrangements for Business and Enterprise.
+The blog states the results are still imperfect with significant room for improvement, and the new ChatGPT Images experience for Business and Enterprise was not yet live and would come later. These are officially self-reported capabilities and pricing, and actual results vary by use case.
 
 [Source](https://openai.com/index/new-chatgpt-images-is-here)

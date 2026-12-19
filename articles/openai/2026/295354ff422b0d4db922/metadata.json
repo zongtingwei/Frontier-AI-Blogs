@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "da96d26cec81946ab45b544b9eb8d2f9908c7f887cb95132de48d72244999721",
   "word_count": 912,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A new complexity parameter lets developers adjust how much planning the model does to meet a request, with lower settings suited to quick edits."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-images-2-6",
   "last_checked_at": "2026-12-19T02:19:47+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-11-04",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c0324576df0ce183d5646e27d7bf113a1668591465da7c256cdbe66a7af7a815"
 }

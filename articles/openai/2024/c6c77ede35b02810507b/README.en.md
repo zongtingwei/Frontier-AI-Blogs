@@ -4,14 +4,14 @@
 
 Published: 2024-01-10
 
-The article introduces the then-new ChatGPT Team self-serve plan, offering GPT-4, DALL·E 3, advanced data analysis, a team workspace, and admin tools, with a commitment that team data and conversations are not used for model training. Teams can create and share custom GPTs without coding for workflows like project management, onboarding, and code and data analysis; pricing was $25 per user per month annual or $30 monthly, and a 2025 update note says it was renamed ChatGPT Business.
+OpenAI launched ChatGPT Team, a self-serve subscription plan for small teams (updated on August 29, 2025 and renamed ChatGPT Business with unchanged features and pricing). The plan includes GPT-4 with 32K context, DALL·E 3, GPT-4 with Vision, Browsing, and Advanced Data Analysis (with higher message caps), plus team collaboration workspaces, an admin console, and the ability to create and share custom GPTs. OpenAI states it does not train models on business data or conversations; pricing is $25 per user per month billed annually, or $30 per user per month billed monthly.
 
 ## Practical use
 
-Useful for understanding the historical product positioning of team subscriptions and how shared custom assistants, workspace management, and data-use commitments supported enterprise collaboration.
+Documents the features, data privacy commitments, and pricing of ChatGPT Team at the time, useful for comparing team-level AI subscription plans or planning shared use of custom GPTs within a team.
 
 ## Evidence and limitations
 
-Features, pricing, and the rename reflect only the article's time point. The cited productivity study covered consultants given GPT-4 access, not a direct evaluation of ChatGPT Team; the hospital case is not evidence of clinical efficacy.
+The efficiency figures cite a Harvard Business School study of Boston Consulting Group employees (25% faster task completion, 40% higher quality), an experimental result from a single company context; customer quotes are individual self-reports. Product names and pricing reflect the blog's publication date and have since changed.
 
 [Source](https://openai.com/index/introducing-chatgpt-team)

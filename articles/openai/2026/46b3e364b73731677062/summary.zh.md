@@ -1,22 +1,28 @@
 ---
 article_id: 46b3e364b73731677062
-source_content_hash: e41544c4d9685032932c4997324570571d801fd3cb13be92d05bb6edfb95ed38
-generated_at: '2026-11-13T06:24:30+00:00'
+source_content_hash: f7d7d38913e0f138c8b05726feb7bc758aa0fd4c34de230849d24571059a83bf
+generated_at: '2026-12-19T06:31:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 22e813c50a24c2
-source_anchor: 'To measure accuracy, we used two internal evaluations: one focused
-  on higher-stakes domains'
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f7d7d38913e0f138c8b0
+source_anchor: GPT‑5.3 Instant delivers more accurate answers, richer and better-contextualized
+  results when searching the web
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:57+00:00'
+  source_content_hash: f7d7d38913e0f138c8b05726feb7bc758aa0fd4c34de230849d24571059a83bf
+  reading_scope: full_text
 ---
 
-# GPT‑5.3 Instant：更流畅、更实用的日常对话
+# GPT-5.3 Instant 发布：日常对话、拒绝判断与写作改进
 
-文章介绍 GPT‑5.3 Instant 对日常对话的更新，包括减少不必要的拒答和说教式开场、改善联网信息的整合与重点呈现，以及增强自然表达和创作能力。官方报告，在高风险领域内部评测中，联网与不联网时的幻觉率较此前模型分别下降26.8%和19.7%；用户反馈错误集也显示下降。文章同时承认日语、韩语等语言的表达仍可能生硬，语气一致性仍需改进。
+博客介绍 GPT-5.3 Instant 更新，重点改进日常对话体验：减少不必要的拒绝、免责声明和说教式开场，直接回答问题；联网时更好平衡搜索结果与自身知识，减少链接罗列，更贴合提问意图；语气更简洁自然。准确性方面，官方内部评测显示，相比此前模型，高风险领域（医学、法律、金融）联网时幻觉率降低 26.8%，仅用内部知识降低 19.7%；基于用户标记错误会话的评测中，联网降低 22.5%，不联网降低 9.6%。写作能力也有提升。
 
-**阅读价值：**帮助读者从回答直接性、搜索结果整合、事实准确性和语言风格等维度理解此次更新，并为实际对话测试提供观察项目。
+**阅读价值：**了解该模型在拒绝判断、联网综合、语气和写作上的具体变化及官方幻觉率数据，可用于评估是否切换到 gpt-5.3-chat-latest，并注意日语、韩语等语言语气仍偏生硬的已知限制。
 
-**证据与限制：**准确性数字来自两项内部评测，正文未给出完整基线与评测细节；幻觉率下降不代表消除错误，也不能视为医疗、法律或金融应用效果的验证。
+**证据与限制：**幻觉率数据来自 OpenAI 自报的两个内部评测，并非第三方验证；博客通过示例对比展示改进，实际效果因场景而异；部分语言的自然度和语气仍在持续改进中。
 
 [原文](https://openai.com/index/gpt-5-3-instant)

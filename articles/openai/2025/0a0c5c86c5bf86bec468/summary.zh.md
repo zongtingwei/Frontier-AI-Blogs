@@ -1,22 +1,27 @@
 ---
 article_id: 0a0c5c86c5bf86bec468
-source_content_hash: 14ab3d334a8a2596ac14a3abba7c96c7919eb27ec84ca0f911f9fe55e46fd2db
-generated_at: '2026-11-13T07:19:53+00:00'
+source_content_hash: 8770809adb8aafe001da1e0c16f68cee1d8ee79fc34a9eec3daa8fae9eb2ccdb
+generated_at: '2026-12-19T06:32:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c0cf0cbf13e556
-source_anchor: It provides structured outputs for parsing agent responses and built-in
-  context management to resume sessions.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8770809adb8aafe001da
+source_anchor: Daily usage of Codex has grown by more than 10x since early August
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:16+00:00'
+  source_content_hash: 8770809adb8aafe001da1e0c16f68cee1d8ee79fc34a9eec3daa8fae9eb2ccdb
+  reading_scope: full_text
 ---
 
-# Codex正式发布并扩展团队协作能力
+# Codex 正式发布：新增 Slack 集成、Codex SDK 与管理员工具
 
-OpenAI宣布Codex正式发布，新增Slack任务委派、可嵌入自有工作流的Codex SDK，以及环境管理、监控和分析等管理员能力。文章还介绍TypeScript SDK的结构化输出与会话恢复、GitHub Action及命令行自动化入口；官方以内部每周合并PR增加70%和Cisco审查时间最多缩短50%等案例说明采用情况。
+博客宣布 Codex 正式发布，并介绍三项新功能：可在 Slack 频道或线程中 @Codex 委派任务；Codex SDK 将驱动 Codex CLI 的代理以数行代码嵌入自有工作流，当前支持 TypeScript；管理员可编辑或删除 Codex 云环境、通过托管配置管理本地使用，并有分析仪表板跟踪 CLI、IDE 和 web 用量。博客还称自8月初以来每日使用量增长超10倍，GPT-5-Codex 发布三周内服务超40万亿 tokens，并举例 Cisco 将代码审查时间缩短最多50%、Instacart 用 SDK 自动清理死代码等。Slack 集成和 SDK 当天起面向 ChatGPT Plus、Pro、Business、Edu 和 Enterprise 用户，管理功能面向 Business、Edu 和 Enterprise。
 
-**阅读价值：**为将编程智能体接入团队沟通、CI/CD和内部工具提供集成思路，同时展示规模化管理所需的环境控制与使用分析。
+**阅读价值：**了解如何配置 Slack 集成、用 SDK 将 Codex 代理嵌入自有工程流程或 CI/CD（含 GitHub Action），以及管理员可用的环境控制与用量分析功能；可作为团队引入 Codex 时的功能与适用计划参考。
 
-**证据与限制：**效率数据为官方或客户自报，未建立因果关系；套餐覆盖、SDK语言支持及云任务计入用量的安排均为当时公告口径。
+**证据与限制：**使用量增长、token 数、Cisco 审查提速和 Instacart 案例均为官方自报数据，未附独立验证；自10月20日起 Codex 云任务开始计入用量，各计划具体定价需查阅官方帮助文档。
 
 [原文](https://openai.com/index/codex-now-generally-available)

@@ -1,30 +1,30 @@
 ---
 article_id: d58daa6d846a2b00998f
-source_content_hash: 0daa2cfd665fe8fa2663b92366c28d95b3d1a0efc6177272c5619631ba3b3a19
-source_summary_hash: 9425033948671d008ef0c5c568af46b770217cff66c822cb58207073c8dc73a1
-generated_at: '2026-11-13T10:52:39+00:00'
+source_content_hash: aafc9d8cfc584066270a962530bc2ffe05179b8714c6791236af127b47751c43
+source_summary_hash: d0167db61187405af157534ffbfb3465221a9ded9d9590a3b98eaf085dea9b81
+generated_at: '2026-12-19T06:35:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Through ACP, merchants share product feeds and promotions so their
-  catalogs are fully represented in ChatGPT.
+source_anchor: we're allowing merchants to use their own checkout experiences while
+  we focus our efforts on product discovery
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:56+00:00'
-  input_hash: 419300ff02592ed864b351242c6f7c36ff37ec8ff0f9579b7ab387be61c55beb
+  checked_at: '2026-12-19T06:37:11+00:00'
+  input_hash: d4806e3f958caa4a14524c9175a4084b60605995c2e883c299a2151b454c44a3
 ---
 
 # Powering Product Discovery in ChatGPT
 
-The article describes ChatGPT's upgraded shopping experience at the time, including image browsing, side-by-side comparison, image references, and conversational filtering, along with an extension of the Agentic Commerce Protocol letting merchants supply product catalogs and promotions. Officials said the first version of Instant Checkout lacked flexibility, so the focus shifted to supporting merchants' own checkout flows and prioritizing product discovery; the article also covers Shopify catalog integration and a dedicated Walmart app experience.
+OpenAI's official blog announces a richer visual shopping experience in ChatGPT, extending the Agentic Commerce Protocol (ACP) to product discovery. Users can describe needs in conversation, search with images, filter by budget and preferences, and compare prices, reviews, and features side by side. The feature rolls out this week to ChatGPT Free, Go, Plus, and Pro users.
 
 ## Practical use
 
-Helps merchants distinguish between product data ingestion, purchase-decision assistance, and checkout, and evaluate integration paths via catalog sync or a dedicated app.
+Helps users understand how to filter and compare products in ChatGPT via natural language and images, reducing multi-tab searching; helps merchants understand multiple paths to ACP integration, including Salesforce, Stripe, and Shopify Catalog auto-integration, plus partnerships like Walmart's in-app experience.
 
 ## Evidence and limitations
 
-Claims of faster search and improved purchase intent are official descriptions without quantitative verification; personalization, local inventory, and delivery-time features remained future directions.
+This is an official OpenAI product announcement, with feature details reflecting the current release. The post notes the initial Instant Checkout lacked flexibility; OpenAI now allows merchants to use their own checkout and is focusing on product discovery, so Instant Checkout is not the currently recommended conversion method, and retailer integrations (Target, Sephora, Nordstrom) are self-reported.
 
 [Source](https://openai.com/index/powering-product-discovery-in-chatgpt)

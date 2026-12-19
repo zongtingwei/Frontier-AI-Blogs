@@ -1,17 +1,17 @@
-# OpenAI 模型、Codex 与托管智能体进入 AWS
+# OpenAI 模型、Codex 与 Managed Agents 上线 AWS 的合作公告
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-04-28
 
-文章宣布 OpenAI 与 AWS 扩大合作，当时以有限预览推出 Amazon Bedrock 上的 OpenAI 模型、Codex，以及由 OpenAI 驱动的 Bedrock Managed Agents。介绍涵盖 GPT‑5.5 接入、将 Codex 的模型提供方配置为 Bedrock，以及托管智能体的上下文保持、工具调用和多步执行；目标是在企业已有 AWS 安全、身份、采购和治理流程内使用这些能力。
+OpenAI 与 AWS 扩大战略合作，宣布三项能力以 limited preview 形式上线：OpenAI 模型（含 GPT‑5.5）接入 Amazon Bedrock；Codex 可配置 Bedrock 作为 provider，由 Bedrock 提供服务并处理客户数据，支持 Codex CLI、桌面应用和 Visual Studio Code 扩展；以及由 OpenAI 驱动的 Amazon Bedrock Managed Agents，用于构建可执行多步骤工作流和使用工具的 agent。博客称 Codex 每周用户超过 400 万。
 
 ### 用途
 
-可供已有 AWS 工作负载的企业比较模型调用、编码助手和托管智能体三类接入路径，并了解 Bedrock 计费与云支出承诺的衔接方式。
+帮助企业了解如何在既有 AWS 环境、安全控制与采购流程中使用 OpenAI 模型、编码 agent 和企业 agent 部署能力；AWS 客户可按博客介绍的 Bedrock API 配置路径开始试用，符合条件者可将 Codex 用量计入 AWS 云承诺。
 
 ### 证据与限制
 
-三项能力当时均为有限预览，符合条件的客户才可将 Codex 用量计入 AWS 云支出承诺。更快、更安全地投产属于官方产品主张，文中没有独立性能或安全对照结果。
+三项能力均为 limited preview，具体可用性、定价和功能范围以官方发布为准；Codex 用户数等数据为官方自报，未经独立验证。
 
 [原文](https://openai.com/index/openai-on-aws)

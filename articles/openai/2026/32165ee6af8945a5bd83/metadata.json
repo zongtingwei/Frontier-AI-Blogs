@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "b79a988326822de0e7e301ab605a13d28b8f9309eb000dad8905ae84b51bd20d",
   "word_count": 1030,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Designing candidate drugs, therapeutic proteins, peptides, and enzymes, and optimizing their molecular interactions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
   "last_checked_at": "2026-12-19T02:19:54+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-10-15",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "689d34cbbffc62bb3372c43dfa81ada19ccc26bbaa583136b9f99753f07506a8"
 }

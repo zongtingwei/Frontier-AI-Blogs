@@ -1,21 +1,28 @@
 ---
 article_id: 4a841ea7ec7ce18860ac
-source_content_hash: 3950b810811d0970ea90e5584363cf27801786300a60303b4a5b768ebdbeabcd
-generated_at: '2026-11-13T07:05:36+00:00'
+source_content_hash: 53e4cb6b26c2f0be08d097a3d092928fead3aaf7cce3ba5dfb85538b4f2d907a
+generated_at: '2026-12-19T06:31:56+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 24fb6b8e276cde
-source_anchor: At launch, Codex-Spark has a 128k context window and is text-only.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 53e4cb6b26c2f0be08d0
+source_anchor: delivering more than 1000 tokens per second while remaining highly
+  capable for real-world coding tasks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:56+00:00'
+  source_content_hash: 53e4cb6b26c2f0be08d097a3d092928fead3aaf7cce3ba5dfb85538b4f2d907a
+  reading_scope: full_text
 ---
 
-# GPT‑5.3‑Codex‑Spark：面向实时编程的低延迟模型
+# GPT‑5.3‑Codex‑Spark 研究预览：面向实时编码的低延迟小模型
 
-文章介绍面向实时编程的较小模型 GPT‑5.3‑Codex‑Spark，当时以研究预览形式向 ChatGPT Pro 用户推出，并由 Cerebras 硬件提供低延迟推理。官方报告其生成速度超过每秒 1,000 tokens，发布时支持 128k 上下文且仅接收文本，默认侧重小范围修改，不主动运行测试。文章同时介绍连接和推理链路优化，并称其在软件工程基准中以较短时间完成任务，定位于快速交互迭代。
+OpenAI 发布 GPT‑5.3‑Codex‑Spark 研究预览，是首个为实时编码设计的模型，基于与 Cerebras 的合作，在 Cerebras Wafer Scale Engine 3 上运行，输出速度超过 1000 tokens/秒。模型面向 Codex 中的即时交互，做针对性编辑与逻辑调整，保持轻量工作风格，不自动运行测试。发布时为纯文本、128k 上下文窗口，向 ChatGPT Pro 用户提供，API 仅开放给少数设计伙伴；同时官方报告对全部模型降低了端到端延迟（每轮次开销降 80%、每 token 开销降 30%、首 token 时间降 50%）。
 
-**阅读价值：**可用于理解实时编程助手在模型规模、推理硬件和端到端延迟之间的取舍，并据此规划需要快速反馈的编辑流程。
+**阅读价值：**开发者可在 Codex 应用、CLI 和 VS Code 扩展中试用实时编码协作模式，并了解该博客介绍的低延迟服务架构与延迟优化手段；评测数字可作为模型选型参考。
 
-**证据与限制：**速度与基准表现为官方报告，任务耗时采用分项估算；正文未提供具体基准得分，研究预览还受独立限额、容量和文本输入范围限制。
+**证据与限制：**仅限 ChatGPT Pro 用户的研究预览，API 只开放给少量设计伙伴；使用受独立限流约束，高峰期可能出现排队或访问受限。SWE-Bench Pro 与 Terminal-Bench 2.0 成绩为官方自报评测结果，用时为估算值；模型输出纯文本、上下文为 128k，安全评估结论是未达 Preparedness Framework 高能力阈值。
 
 [原文](https://openai.com/index/introducing-gpt-5-3-codex-spark)

@@ -1,29 +1,30 @@
 ---
 article_id: 2167384f51e2a4466793
-source_content_hash: dc541d0ae6fe19d075cb93518615cd2a7b01d400f28db75816e3a29390b90467
-source_summary_hash: 7e1c0eb071018b6631954fff9b336cea67191cd6c709b1c06941c8b1de8f2aba
-generated_at: '2026-11-13T10:46:23+00:00'
+source_content_hash: 1a33a8c6c8bc1bdf73ae5845c88eca921e8e71a8f57279a2d3946a1e5df6f28b
+source_summary_hash: a8443ffc5b1ee075b52269fc9fdb0e838484adcba6666e443718c5f74392650b
+generated_at: '2026-12-19T06:34:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Applying for grants now takes two hours, down from three days
+source_anchor: Her small team now saves 10-15 hours a week and prepares licensing
+  and grant applications
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: fdc220d54647f17801f0d62068a235046ce9dcaa5c467bc9d87802401be9d53b
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: b6ff6e53207899fec821babc5c1a485d08424816c806d7ebea7046a30bcdd95a
 ---
 
-# The Den frees up 10-15 hours a week to grow with ChatGPT Work
+# The Den frees up 10-15 hours a week with ChatGPT Work
 
-The Den, a family social club preparing a second location, used ChatGPT Work to consolidate business information from Gmail, Slack, and Google Drive, organize application materials, and support operations planning. The team self-reports saving 10-15 hours per week, with grant application preparation dropping from 3 days to 2 hours and liquor license materials from 4 days to 3 hours. Other uses include partnership proposals, financial and inventory information organization, and voice-drafted follow-ups, with the team still reviewing outputs and making final decisions.
+The Den, a Denver family social club preparing to open a second location, uses ChatGPT Work with Gmail, Slack, and Google Drive connectors to consolidate scattered information and generate action plans. The company reports its leadership team saves 10-15 hours per week: liquor license application materials went from 4 days to 3 hours, and grant applications from 3 days to 2 hours. The founder also uses ChatGPT Voice to draft emails and organize meeting follow-ups while on the move.
 
 ## Practical use
 
-Gives small teams practical reference for reusing existing business materials, identifying missing application items, and organizing operational data—useful for analyzing which administrative tasks can be compressed.
+Shows how a small team uses ChatGPT Work for administrative tasks such as licensing and grant applications, financial and inventory analysis, and partner structure design; its cross-tool connector integration and human-review workflow can serve as a reference.
 
 ## Evidence and limitations
 
-The efficiency figures are self-reported by a single business with no measurement methodology disclosed; faster material preparation does not mean grants or licenses were approved, and the Codex membership application and system integrations were still exploratory at the time.
+The figures are self-reported efficiency results published on OpenAI's official blog; the outcomes are based on its specific workflows and small team size and may not generalize.
 
 [Source](https://openai.com/index/the-den-family-social)

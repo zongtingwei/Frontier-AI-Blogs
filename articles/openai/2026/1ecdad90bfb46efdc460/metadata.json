@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "1c38e6e1f98a79f74c1d433af8ecd1547622b82c53efb65c3f55ddba19a7558d",
   "word_count": 945,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a model-native harness that lets agents work across files and tools on a computer, plus native sandbox execution for running that work safely",
+    "productivity": "The updated Agents SDK helps developers build agents that can inspect files, run commands, edit code, and work on long-horizon tasks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
   "last_checked_at": "2026-12-19T02:20:33+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-04-15",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "8ebef068a207fcefa044a1ed519bcbc9b01a1a1b3eb23dfebb8143887c377ae3"
 }

@@ -1,17 +1,17 @@
-# Superhuman: Improving Email Handling with Generative AI
+# Superhuman
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-03-18
 
-The article describes Superhuman's email features built on the OpenAI API at the time: drafting, rewriting in the user's voice, voice-to-text, one-line summaries, and context-aware quick replies. The company reported over 85% of users opting into AI features and roughly doubled inbox processing and partial email writing speeds; the article also notes a zero-data-retention option for qualifying use cases supported its privacy requirements, while agents for auto-triage, scheduling meetings, and taking actions remained future concepts.
+This post describes Superhuman's email AI features built on the OpenAI API, including Write with AI, Rewrite in Your Voice, Write with Your Voice, Auto Summarize, and Instant Reply. The company reports that over 85% of users opt in to these features, Write with AI is used on average 25 times per week with 55% growth since launch, processing inboxes and writing emails is roughly twice as fast, and Instant Reply reportedly saves more than an hour per week. The post also explains why the company chose the OpenAI API, including zero data retention (ZDR) and trade-offs between model performance and cost.
 
 ## Practical use
 
-Offers an email workflow reference from summarization to ready-to-send replies, and shows how model cost, speed, and data-retention conditions shape product design.
+Useful as a reference for designing AI email assistants, showing how GPT features such as auto summarization and one-click replies are integrated into an email product, and why an enterprise chose the OpenAI API.
 
 ## Evidence and limitations
 
-Adoption, usage frequency, and time savings come from company self-reports without independent controls; the zero-data-retention option has qualifying conditions, so it cannot be inferred that all related data processing is retention-free.
+All metrics (speed gains, adoption, time saved) are company-reported and not independently verified, and the OpenAI case study provides no evaluation methodology. Discussion of future GPT agents automatically handling email is aspirational, not an implemented feature.
 
 [Source](https://openai.com/index/superhuman)

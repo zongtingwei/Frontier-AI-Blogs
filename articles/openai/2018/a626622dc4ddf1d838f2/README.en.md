@@ -4,14 +4,14 @@
 
 Published: 2018-08-23
 
-The article reviews OpenAI Five's two losses during The International 2018, against paiN Gaming and a team of Chinese star players, with matches lasting roughly 51 and 45 minutes. Compared with the earlier Benchmark, opponents were stronger, lineups were provided by third parties, and matches used a team-shared, killable courier; OpenAI stated that more training, bug fixes, and removal of residual scripted logic were still needed to improve performance.
+OpenAI Five lost to paiN Gaming and then a team of Chinese star players at The International 2018 in Vancouver, though it maintained substantial win probability during the first 20-35 minutes of both games. Compared to Benchmark matches 17 days earlier, the opponents were stronger, drafts were provided by third parties, and the one invulnerable courier per hero restriction was replaced with a single killable team courier, with only six days of retraining. OpenAI stated the losses were not caused by the courier change but by the need for more training, bug fixes, and removal of remaining scripted logic in the model.
 
 ## Practical use
 
-A case of testing a multi-agent system against stronger opponents and changed rules, useful for distinguishing earlier benchmark results from performance under near-professional competitive conditions.
+Shows how OpenAI Five performed against top professionals under 'real Dota' rules and how rule changes like the single courier affected its training and playstyle, useful for studying transitions and adjustments in reinforcement learning training.
 
 ## Evidence and limitations
 
-There were only two exhibition matches, insufficient to reliably estimate professional-level competitive strength. The claim that the courier change was not responsible for the losses is the team's judgment, with no controlled experiments in the article supporting that causal attribution.
+This is a record of only two games, so the sample is very small. The official explanation of the losses is speculative, with no experimental evidence on the courier change's impact, and the post gives no follow-up validation.
 
 [Source](https://openai.com/index/the-international-2018-results)

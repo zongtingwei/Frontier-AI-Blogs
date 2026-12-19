@@ -1,30 +1,30 @@
 ---
 article_id: 1dbdd72894e598d97f53
-source_content_hash: 079e10ebe73e7b7c3da400769a7d0c9c44c290bf4cd23bc2277ffe34278fae25
-source_summary_hash: 9c7fd81d0486882472bd4fcc5b149ad3b82abdf8f664b5e6ef1cac96a8226ebb
-generated_at: '2026-11-13T10:53:55+00:00'
+source_content_hash: e33b91c84ab62f711df8c4bf42eb62e33aab3f97f59b91b6a103ca2935d362e3
+source_summary_hash: 7df39573f3e7a9361c7bad205624cf32dabce940ebaa5e323e4792e67cab7708
+generated_at: '2026-12-19T06:35:21+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Rather than evaluating models by accuracy or latency alone, Unify built
-  structured tests for reasoning quality
+source_anchor: Unify used OpenAI o3, GPT‑4.1, and the Computer-Using Agent (CUA),
+  along with continuous model benchmarking
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:00+00:00'
-  input_hash: 0dafdf426f1c551ec3fc5719d645b150dc3c3a4bd1a239b86308c5755628e90e
+  checked_at: '2026-12-19T06:36:53+00:00'
+  input_hash: c7ddd65c54a04d74e20e9f7a955327c2d8cd9ee82b40044165e61d2c7e22b2f1
 ---
 
-# Unify engineers growth by using the right model for every task
+# Unify drives GTM growth by matching the right model to every task
 
-Unify treats sales lead generation as an unstructured data search problem, using o3 to detect company signal events, GPT-4.1 to plan research, CUA to operate dynamic web pages, and GPT-4o to synthesize information and write personalized emails. The team evaluated upstream reasoning and planning quality against real sales scenarios. The article reports the system at the time contributed 30% of the company's own sales-opportunity pipeline and supported large-scale lead generation for customers.
+Unify treats go-to-market as a search problem over large volumes of unstructured data, built on three components: an o3-driven Observation Model that continuously monitors high-signal events at target companies, a research agent using GPT-4.1 for planning, the Computer-Using Agent (CUA) for dynamic browsing, and GPT-4o for synthesis, plus a copywriting module using GPT-4o to generate highly personalized email drafts. The team built structured evaluations around reasoning quality rather than just accuracy or latency, finding o3 strong at two to three rounds of reasoning, while CUA enables UI-level operations that static scraping cannot perform.
 
 ## Practical use
 
-Offers a reference for splitting model responsibilities across signal detection, planning, browsing, and writing, and for designing evaluations tied to downstream business impact.
+Shows how to select and evaluate different models per task characteristic (signal detection, planning, dynamic browsing, copy synthesis), and offers a reference for making sales prospecting engineering-driven, observable, and iterable.
 
 ## Evidence and limitations
 
-Business figures are self-reported enterprise case data without controls or attribution analysis. The lede says a 30% increase while the body says 30% of its own pipeline—these framings should not be conflated; sales-opportunity amounts are also not closed revenue.
+The 30% pipeline share and hundreds of millions of dollars in annual customer pipeline are Unify's self-reported business results without independent verification. Evaluation details and effectiveness apply only to its GTM context and may not transfer to other domains.
 
 [Source](https://openai.com/index/unify)

@@ -1,22 +1,28 @@
 ---
 article_id: 21066da02501416e9cfd
-source_content_hash: 15362fd5354795a9eaf41957f2980cb367cf5ae9b1c51d0581894faa133025d6
-generated_at: '2026-11-13T06:42:04+00:00'
+source_content_hash: acb5f6003f9057c7e09552b2178adfcc2c1c4685ef90ffaa9cfb9a3e96f38aac
+generated_at: '2026-12-19T06:33:05+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 483766c2265e10
-source_anchor: Members of the network will be called upon based on their expertise
-  to help red team
+method: api_reading
+generator: glm-5.3-flash
+batch_id: acb5f6003f9057c7e095
+source_anchor: invite domain experts interested in improving the safety of OpenAI’s
+  models to join our efforts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:04+00:00'
+  source_content_hash: acb5f6003f9057c7e09552b2178adfcc2c1c4685ef90ffaa9cfb9a3e96f38aac
+  reading_scope: full_text
 ---
 
-# OpenAI红队专家网络：持续引入跨领域安全评估
+# OpenAI 红队测试网络招募专家公告
 
-文章介绍OpenAI Red Teaming Network，旨在把外部专家参与从发布前的单次合作扩展为贯穿模型与产品开发周期的持续风险评估。网络强调专业领域、地域和生活经验的多样性，成员按项目匹配参与并获得报酬，工作通常受保密协议约束。页面注明该轮申请已于2023年12月1日结束，同时介绍开源Evals与研究者访问计划等其他安全研究参与渠道。
+博客介绍 OpenAI 红队测试网络的公开招募，邀请各领域专家参与评估其 AI 模型安全性。成员将按专长在模型和产品开发的不同阶段被调用参与红队测试，时间投入灵活，最少每年 5-10 小时也受欢迎；参与项目会获得报酬，但通常受保密协议约束。招募列出认知科学、化学、网络安全、法律、儿童安全等多个目标领域，AI 经验不作硬性要求，申请于 2023 年 12 月 1 日截止。
 
-**阅读价值：**为建立跨学科红队机制提供组织参考，包括专家筛选、按需参与、报酬与保密安排，以及与外部治理和开放评估的衔接。
+**阅读价值：**了解 OpenAI 当时红队测试的组织方式、成员遴选标准与工作模式；FAQ 和附录还介绍了开源 Evals 仓库中的说服、隐写等示例评测及 Researcher Access Program 等其他安全合作渠道。
 
-**证据与限制：**这是项目招募与机制说明，未提供网络运行成效或模型安全改善数据；成员不保证参与每个模型测试，部分成果可能长期保密。
+**证据与限制：**该阶段申请已于 2023 年 12 月 1 日关闭，官方称之后会重新评估是否再次开放；并非每位成员都会参与每个新模型的测试。红队测试发现多以 System Card 和博客形式部分公开，具体项目细节受 NDA 限制，招募结果信息以原文为准。
 
 [原文](https://openai.com/index/red-teaming-network)

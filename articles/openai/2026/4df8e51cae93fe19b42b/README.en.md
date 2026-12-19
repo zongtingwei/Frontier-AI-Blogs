@@ -4,14 +4,14 @@
 
 Published: 2026-06-01
 
-The article announces that OpenAI frontier models and Codex became generally available on AWS at the time, integrated via Amazon Bedrock with enterprises' existing security, governance, procurement, and billing processes, across commercial and GovCloud regions. The model service targets AI application building, while Codex covers coding, review, debugging, and modernization. It also previews Daybreak including a cybersecurity model and Codex Security, citing Amgen and Autodesk's exploration or evaluation intent.
+OpenAI frontier models and Codex are now available on AWS in two ways: OpenAI models via Amazon Bedrock with AWS-native security and governance controls, and the Codex software engineering agent (the blog says over 5 million weekly users) for writing, reviewing, debugging, and modernizing code. Availability spans both commercial and GovCloud regions, letting enterprises reuse existing security, compliance, procurement, billing, and governance workflows to reduce friction from evaluation to production. The post also previews future availability of Daybreak (including cyber models and Codex Security).
 
 ## Practical use
 
-Provides an integration path for enterprises with existing AWS infrastructure to bring models and coding agents into current deployment and governance processes.
+Helps AWS enterprise users understand how to access OpenAI models and Codex through Amazon Bedrock and advance AI production deployments within existing AWS security governance; quotes from Amgen and Autodesk serve as reference cases.
 
 ## Evidence and limitations
 
-This is a historical announcement without detailed availability scope per region, model, and configuration; customer quotes are not verified R&D gains or clinical outcomes, and Daybreak remained a future plan at publication.
+This is an official OpenAI product announcement covering availability and self-described plans; Codex user counts and customer quotes are official or company-reported, and Daybreak is still a future plan, so actual performance and scope should be confirmed against subsequent official documentation.
 
 [Source](https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws)

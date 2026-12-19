@@ -1,30 +1,29 @@
 ---
 article_id: e7704551fa59bea8e022
-source_content_hash: cd7612ad284bf41c594a19f60f185aa1602defe27899268404f1c11f1673b7c3
-source_summary_hash: f80ca1b19550aa7a1368874b6a7970950ade470b9cf37c3ecdf70d6e0fe09897
-generated_at: '2026-11-13T10:50:14+00:00'
+source_content_hash: 083c4720c4a5f91320c7b823ede338027d9f74ff18473a79b6bf2ef08d5409aa
+source_summary_hash: 8bd108b32fdc688a80728e911fc2c72209489838edf9862415ad917b82ea227f
+generated_at: '2026-12-19T06:35:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It integrates various AI capabilities, such as language models, Python
-  nodes, and APIs
+source_anchor: Verdi has started to handle 10% of customer service mediation
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:44+00:00'
-  input_hash: 07fb8dbd7ab1fe41088544299cf5bb9b836fc1a20e6986b37ad6ad61a3e7a2f3
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: 46db7e0738a813f30dba05a8449453204edcf8ea23de930fd03409151d37d149
 ---
 
 # Mercado Libre introduces Verdi, an AI developer platform powered by GPT-4o
 
-Mercado Libre's internal AI development platform Verdi combines GPT-series models, Python nodes, and APIs to orchestrate development in natural language, with built-in safety guardrails, routing, and testing. The company reports that within months the platform handled 10% of customer-service dispute mediation for one major site, can call external APIs or contact staff on demand, and has begun rollout to logistics; support for more agents and larger-value decisions remains expansion potential.
+Latin American e-commerce company Mercado Libre has launched Verdi, an AI developer platform built on GPT-4o, GPT-4o mini, and GPT-3.5 Turbo, serving roughly 17,000 developers. It previously used OpenAI APIs for product cataloging (100x cataloging growth over two years), fraud detection (flagged item accuracy near 99%), multilingual product descriptions, and automatic review summaries. Verdi's first application is autonomous buyer-seller dispute mediation: within a few months it handled 10% of customer service mediation on one major marketplace, with the company claiming potential to support work equivalent to 9,000 human agents and autonomously manage about $450 million in service decisions annually; it is also being extended to logistics.
 
 ## Practical use
 
-Offers a concrete architecture reference for large enterprises integrating language models into existing microservices and composing skills like returns and shipping into business workflows.
+Shows how an e-commerce platform uses an LLM platform layer to unify development workflows, delegate high-stakes tasks like dispute resolution to AI, and deploy multimodal vision (e.g., detecting damaged goods) and chained skill nodes—a useful reference for enterprise AI platform design.
 
 ## Evidence and limitations
 
-Business results are company-reported without independent controlled evaluation; the 10% mediation share applies to only one site, while 9,000 operators and $450 million in annual decision value are potential coverage figures, not achieved results.
+All figures are company-reported—10% mediation share, 9,000-agent potential, and $450 million decision volume—without independent verification. Extensions to logistics, search assistants, and Mercado Pago recommendations remain plans with no demonstrated results.
 
 [Source](https://openai.com/index/mercado-libre)

@@ -27,7 +27,7 @@
   "word_count": 907,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
   "last_checked_at": "2026-12-19T02:20:44+00:00",
   "last_error": null,
@@ -46,5 +46,6 @@
   "page_published_at": "2026-01-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c00c89bd9696936a7076cb1bef6007b48a66a7f20a5a461631876bf2851509bc"
 }

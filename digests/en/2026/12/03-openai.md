@@ -183,6 +183,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;12&#8209;14 | [Superalignment Fast Grants](../../../../articles/openai/2023/bbc0fc0c1679c458277f/original.md) | [↗](https://openai.com/index/superalignment-fast-grants) | — |
+| 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants: $10M to Fund Superhuman AI Alignment Research](../../../../articles/openai/2023/bbc0fc0c1679c458277f/README.en.md) | [↗](https://openai.com/index/superalignment-fast-grants) | [Chinese](../../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) |
 
 </details>

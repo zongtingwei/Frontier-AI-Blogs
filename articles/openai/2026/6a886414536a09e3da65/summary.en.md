@@ -1,30 +1,30 @@
 ---
 article_id: 6a886414536a09e3da65
-source_content_hash: be5e152853781e2632e654b2c93f49bcba1cdffdcea47ed0fe4449e5d5ae34ed
-source_summary_hash: 79841019d0b05b75556928e6519f4aa0365669178b428081f0b927da7bc81302
-generated_at: '2026-11-13T10:46:29+00:00'
+source_content_hash: 62362b35477c557d2f4d909804d7eb11aa6639b0bc761e588ef0230a64e06e52
+source_summary_hash: 492b4eaeb09cd1ef5c558c2409dfb19f2a0b6e94c03e1a8e644ab7524a4121d6
+generated_at: '2026-12-19T06:34:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Queries enforce the connected account’s existing permissions, including
-  table, row, and column restrictions.
+source_anchor: It connects to your company data, investigates what changed, and builds
+  interactive dashboards you can share.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: d419eaf1e0953b7f32d8379b2d214a264d5fba4f67eeeb88877bccf289c00358
+  checked_at: '2026-12-19T06:37:04+00:00'
+  input_hash: 7186efbb08331e4c9424c635e9029cd7b8a9a97fdefe4edf3e794a43f05f7e36
 ---
 
 # Now everyone can put data to work
 
-OpenAI's Data agent, then launching in ChatGPT Work, connects to approved data sources and documents, uses enterprise business terminology, metric definitions, and data relationships, and analyzes changes in natural language while generating shareable interactive dashboards. Admins configure connections and usage roles, and queries enforce the connected account's existing table, row, and column permissions. Users can follow up on evidence, operate dashboards within existing BI tools, and execute approved follow-up actions via connected tools.
+OpenAI has launched a Data agent in ChatGPT Work that connects to company-approved data sources (Snowflake, Databricks, BigQuery, Redshift, etc.) plus Google Drive and SharePoint files, interpreting data using a semantic layer and business metric definitions. Users ask questions and follow-ups in natural language, and can generate editable, shareable, refreshable interactive dashboards; the agent can also operate existing BI tools like Omni, Tableau, and Power BI, and share findings or run approved actions via Slack or email. Administrators control available data connections and usage roles, with queries respecting existing table, row, and column permissions.
 
 ## Practical use
 
-A reference for building enterprise self-service analytics, clarifying the roles of shared metric definitions, source-system permissions, result evidence, and action approval in data agents.
+Lets employees answer data questions and diagnose metric changes without writing queries or learning new analysis tools, turning results into shareable dashboards; administrators can reference its permission and data-source configuration model when planning deployment.
 
 ## Evidence and limitations
 
-This is a product capability description; internal adoption figures and Alpha customer anecdotes do not verify analytical accuracy or efficiency gains. Actual coverage depends on configured connections, permissions, and business semantics, and explanations of metric changes do not automatically constitute causal proof.
+Applicability depends on company-approved connections and administrator configuration; OpenAI's internal usage and applications by Alpha-plan organizations such as NTT Data and Thermo Fisher are company-reported, with no independent evaluation or performance data provided.
 
 [Source](https://openai.com/index/put-data-to-work)

@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "making it easier to work with large datasets and complex queries in Google Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/google/2026/64d0c57254ee2bbfec47"
+  "path": "articles/google/2026/64d0c57254ee2bbfec47",
+  "classification_input_hash": "b3464f502e426902f4bcdb0f86aba5d0fa4efae3d853222592e46db0082a3a99"
 }

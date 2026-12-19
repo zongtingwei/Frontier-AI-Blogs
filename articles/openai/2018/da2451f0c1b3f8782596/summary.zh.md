@@ -1,22 +1,28 @@
 ---
 article_id: da2451f0c1b3f8782596
-source_content_hash: b331016a8a625e1ad1f65b62dc7d37d2b9228618aeac75020d00761fcd3f6c2d
-generated_at: '2026-11-13T07:50:17+00:00'
+source_content_hash: 03dfd73ae91877ccd914db738fdf8842be0aadc1422eeedf5c5376999ad27761
+generated_at: '2026-12-19T06:33:31+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1442c1ffb9df3f
-source_anchor: Our goal was to write minimal implementations to demonstrate how the
-  theory becomes code
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 03dfd73ae91877ccd914
+source_anchor: Spinning Up consists of crystal-clear examples of RL code, educational
+  exercises, documentation, and tutorials.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:31+00:00'
+  source_content_hash: 03dfd73ae91877ccd914db738fdf8842be0aadc1422eeedf5c5376999ad27761
+  reading_scope: full_text
 ---
 
-# Spinning Up：深度强化学习入门资源
+# Spinning Up in Deep RL：深度强化学习教育资源
 
-文章介绍当时发布的 Spinning Up 深度强化学习教育资源，涵盖基础术语与理论、研究入门建议、主题论文清单、练习及六种算法的独立实现。代码强调简短、清晰和充分注释，帮助读者理解理论如何落实为程序，并支持运行实验及查看智能体表现；文章还说明了发布初期支持、后续审查与教学工作坊计划。
+博客介绍 OpenAI 发布的 Spinning Up in Deep RL 教育资源，包含 RL 术语与基础理论入门、算法代码实现、按主题整理的重要论文列表和练习题。代码库提供 VPG、TRPO、PPO、DDPG、TD3、SAC 六种算法的短小独立实现，兼容 Gym 的 Classic Control、Box2D 和 MuJoCo 环境。该资源被纳入 2019 年 Scholars 和 Fellows 项目课程，官方计划发布后前三周提供高强度的软件支持，并在约六个月后的 2019 年 4 月进行一次重大评审。
 
-**阅读价值：**适合建立从概念、伪代码到实验运行的学习路径，也可通过比较 VPG、TRPO、PPO、DDPG、TD3 和 SAC 的实现理解算法差异。
+**阅读价值：**适合有软件工程基础但缺乏机器学习经验的人自学深度强化学习：可通过阅读文档理解理论到代码的转化，运行最小化实现培养直觉，并借助论文列表按主题扩展阅读。
 
-**证据与限制：**这是教育资源介绍，未提供学习效果的系统评估；兼容环境、维护承诺和活动安排均属于当时信息，不能据此确认当前可用性。
+**证据与限制：**博客介绍的是发布时（2018 年底）的资源内容和支持计划，具体支持节奏以官方报告为准；代码实现清晰度优先于模块化，复用仅限于日志与并行化工具，不代表完整生产级 RL 库的功能。
 
 [原文](https://openai.com/index/spinning-up-in-deep-rl)

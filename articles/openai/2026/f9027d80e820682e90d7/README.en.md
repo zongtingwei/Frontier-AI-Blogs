@@ -4,14 +4,14 @@
 
 Published: 2026-09-22
 
-The article covers prompt-caching updates for the GPT-6 family at the time: cache discounts for eligible shared prefixes reused within a 30-minute window, plus new cache-hit dashboards, miss diagnostics, and explicit cache breakpoints. For continuously running agents, it recommends stabilizing tool definitions and ordering, appending instructions, and using configuration_update to adjust reasoning effort without changing request-level settings. Cache warming can pre-process known context, moving some computation out of user wait time.
+OpenAI describes an improved prompt caching system for the GPT-6 series: eligible shared prefixes reused within a 30-minute window receive a cache discount of up to 90% on cached input tokens, with a higher default hit rate. New tools include a Prompt Caching Dashboard showing hit rates and cached/uncached token breakdowns, and diagnostics that identify cache_miss causes such as tools_changed along with affected token counts. Optimization techniques include explicit cache breakpoints, adjusting reasoning effort via configuration_update without breaking the cache, using allowed_tools and append-only developer messages to keep context reusable, and warming the cache at application startup to reduce latency.
 
 ## Practical use
 
-Provides concrete checkpoints for optimizing input cost and latency in multi-turn agents, from monitoring hit rates and locating tool/input changes to adjusting context organization.
+Developers can monitor cache hits, diagnose misses, and design stable tool definitions and append-only instruction updates, reducing response times for long-running agent tasks and lowering cached input costs.
 
 ## Evidence and limitations
 
-The mechanisms described apply to the GPT-6 family at that time and should not be extrapolated to other models or current services; the up-to-90% discount applies to cached input tokens and does not mean total costs fall by the same amount, with no measured gains per workload given.
+The discount and hit-rate claims are based on OpenAI's official description of the GPT-6 series, with the discount capped at 'up to 90%'; actual results depend on an application's prefix reuse, and each optimization should be validated against official guidance.
 
 [Source](https://openai.com/index/better-prompt-caching-for-gpt-6)

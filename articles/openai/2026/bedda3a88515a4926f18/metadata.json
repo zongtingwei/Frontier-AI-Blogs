@@ -26,9 +26,17 @@
   "language": "en-US",
   "content_hash": "ceaf1ff9699b3e88cbcd105a24638e80f6d855ba92c531f0ded3e344af6e9bd2",
   "word_count": 1352,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.2 models score higher on a subset of challenging health professional workflows from HealthBench Consensus compared to other models.",
+    "productivity": "drafting discharge summaries, patient instructions, clinical letters, and prior authorization support",
+    "life-sciences": "an OpenAI-powered clinical copilot used in routine primary care reduced both diagnostic and treatment errors"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-for-healthcare",
   "last_checked_at": "2026-12-19T02:20:45+00:00",
   "last_error": null,
@@ -51,5 +59,6 @@
   "page_published_at": "2026-01-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "163895bc48cb0a51bfce041426438112f467791fa5e47b2e50c0ba420f3f2b4d"
 }

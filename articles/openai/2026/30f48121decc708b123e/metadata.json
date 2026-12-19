@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "3d426e600d4f35d2f194570a4111025abd299ce430cb71c43b5cdb1a41390c69",
   "word_count": 1870,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "For coding workflows, GPT‑5.6 Sol sets a new state of the art on **Terminal‑Bench 2.1**, which tests command-line workflows requiring planning, iteration, and tool coordination."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/previewing-gpt-5-6-sol",
   "last_checked_at": "2026-12-19T02:20:21+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": null,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b7717b4b5fb47487b534d9bf9ca67daff283a416a12ca6f5ed2e43ddb28a2a89"
 }

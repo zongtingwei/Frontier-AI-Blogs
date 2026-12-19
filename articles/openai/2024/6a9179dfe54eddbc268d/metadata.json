@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "dc526ada6a71d99c1b2d69505138cd55c54e15048fc4099d266310ed1c2da627",
   "word_count": 758,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’re releasing OpenAI o1‑mini, a cost-efficient reasoning model. o1‑mini excels at STEM, especially math and coding"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
   "last_checked_at": "2026-12-19T02:21:27+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "page_published_at": "2024-09-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "486a5fe235b7693c0e311aa880a9ccedb9d9343e60872e8bc97f55e8c097e26e"
 }

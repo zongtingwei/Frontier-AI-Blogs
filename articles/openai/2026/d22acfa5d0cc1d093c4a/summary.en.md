@@ -1,30 +1,30 @@
 ---
 article_id: d22acfa5d0cc1d093c4a
-source_content_hash: 9bd7f82db46017496900dc835ce76ba514e24a8f69b40384bad7556902d1e376
-source_summary_hash: a108f4929d32501e0989cf8146a59d14866c7819ed3fae2f3cda83f90c5f305f
-generated_at: '2026-11-13T10:42:42+00:00'
+source_content_hash: a8f277facacc446df3c021c64c14cca25fde25c260a8022f63545ca0476d1fdf
+source_summary_hash: e1d27bafe0edd1e1dacde0c4275ceb3cad3aa48c195e24882b876d02aad53363
+generated_at: '2026-12-19T06:34:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Its agentic harness analyzes information so lawyers can review and
-  validate the work.
+source_anchor: In 2025, the firm advised on 180 deals globally, totaling more than
+  $51.5 billion in deal volume.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: 7727d2a719aacaea899b2d856e83657a1a8ad657c2f400dea2645861813938b5
+  checked_at: '2026-12-19T06:36:49+00:00'
+  input_hash: 4a45da89cd8dbc13494b44ad5f92cf57c151ea7432c913055a07d9e2d304c9ca
 ---
 
 # How Cooley is accelerating IPO work with ChatGPT
 
-Cooley built GO Public on ChatGPT Work, integrating client materials, public information, and selected precedents into IPO preparation materials for lawyers to review. The agentic workflow draws a clear boundary between automated execution and lawyer review and incorporates the firm's existing experience. Interviewees say it helps produce high-quality starting points earlier, freeing lawyers and management to spend more time on disclosure review, professional judgment, and deal strategy.
+International law firm Cooley describes GO Public, a proprietary AI product built on ChatGPT Work for IPO preparation. Its agentic harness analyzes client-provided information, public sources, and curated precedents to generate customized starting points for lawyer review and verification; which steps can be automated and which must be checked by lawyers are explicitly defined in controlled workflows. The post notes that in 2025 the firm advised on 180 deals globally totaling more than $51.5 billion, and says GO Public shifts lawyer and management time toward critical decisions requiring judgment and strategic thinking.
 
 ## Practical use
 
-Shows legal and other professional service teams how to embed domain experience, material integration, and human review points into agentic workflows.
+Shows how a law firm converts capital markets expertise into a controlled agentic workflow on ChatGPT Work, including the human-machine division of labor (automation versus lawyer verification) and a shift from rewriting precedents to starting from client information — a useful design reference for legal AI applications.
 
 ## Evidence and limitations
 
-This is a law firm application case without quantitative comparisons of hours saved, error rates, or time to listing. The materials still require lawyer verification, so no conclusions can be drawn that legal quality or deal outcomes are guaranteed.
+The content is the firm's own account, with no quantitative comparisons of efficiency or quality improvements; results are based on Cooley's own cases, and applicability to other firms or practice areas is not verified in the original.
 
 [Source](https://openai.com/index/cooley-gopublic)

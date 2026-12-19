@@ -40,10 +40,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:35+00:00",
   "content_updated_at": "2026-12-19T02:19:27+00:00",
-  "path": "articles/google/2026/624afa75f327c5f9ad8d"
+  "path": "articles/google/2026/624afa75f327c5f9ad8d",
+  "classification_input_hash": "67cee3369ffb2e7a4bcd3716f3b166d4dc58ae405f4d5e600a5cae0b02e5e60a"
 }

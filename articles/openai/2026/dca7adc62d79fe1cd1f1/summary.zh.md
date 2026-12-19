@@ -1,22 +1,28 @@
 ---
 article_id: dca7adc62d79fe1cd1f1
-source_content_hash: b4bdf0bf318d2ff05bdc5b311adbd2277c232e4ce01232d89c8d518b99528f77
-generated_at: '2026-11-13T06:43:47+00:00'
+source_content_hash: 392c15b5cfaa89320b42f01eeefe9abab397f8843b7bfc96c6de0f83ed1679cb
+generated_at: '2026-12-19T06:31:21+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: cb6d8c981d729c
-source_anchor: Fast mode now delivers up to 2.5× faster speeds than Standard processing
-  at twice the price
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 392c15b5cfaa89320b42
+source_anchor: the new Luna and Terra prices make high-volume work economical at much
+  greater scale
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:21+00:00'
+  source_content_hash: 392c15b5cfaa89320b42f01eeefe9abab397f8843b7bfc96c6de0f83ed1679cb
+  reading_scope: full_text
 ---
 
-# GPT‑5.6 通过降价与快速模式提升性价比
+# OpenAI 官宣 GPT‑5.6 降价与 Fast mode：性价比提升详情
 
-文章宣布自2026年7月30日起，GPT‑5.6 Luna 和 Terra 价格分别下调80%和20%，每百万输入／输出 token 定价分别为0.20／1.20美元及2／12美元。官方同时介绍取代 Priority Processing 的 API Fast mode，称 Sol 在能力不变时最高提速2.5倍、价格为标准处理的两倍。文章将这些调整归因于模型、推理系统及代理运行框架的效率改进，并建议按工作流各环节的质量与时效要求选型。
+博客介绍 GPT‑5.6 Luna 降价 80%、Terra 降价 20%，并新增 Fast mode 替代 Priority Processing，GPT‑5.6 Sol 在 Fast mode 下速度最高提升 2.5 倍、价格为标准处理的 2 倍。Luna 在 Agents' Last Exam 上表现优于 Fable 5，博客估计其单任务成本约低 99%。效率提升来自模型、推理系统和 agentic harness 三层优化，其中 Sol 在人工主导流程中优化生产内核，博客报告使模型服务端到端成本降低 20%、token 生成效率提升超 15%。
 
-**阅读价值：**提供按任务质量、延迟和总成本分配模型的思路，例如使用高能力模型处理规划与不确定性，再用低成本模型执行明确任务。
+**阅读价值：**帮助企业按任务成果选择 Sol、Terra、Luna 组合：复杂规划用 Sol，明确定义的实现、测试和批量处理用低成本模型；文中给出 API 具体定价（如 Luna 每百万输入 token 0.2 美元）和订阅额度消耗规则，可直接用于成本测算与采购决策。
 
-**证据与限制：**价格和访问范围属于发布时的公告。速度上限、基准成绩及估算任务成本不保证适用于所有负载；服务成本与生成效率改进为官方工程报告，订阅价格和配额预算当时并未改变。
+**证据与限制：**降价幅度、成本与速度提升均来自 OpenAI 官方自报数据，未附第三方验证；Luna 对比 Fable 5 的成本比较为博客估计值；定价自 7 月 30 日起生效，AWS 部署分批推出，具体可用性以官方定价页为准。
 
 [原文](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6)

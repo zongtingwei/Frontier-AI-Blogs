@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "74489bb29ca4d282873ea961ddcdbd315fb6968ec8fc2cc0412291d559a5fafa",
   "word_count": 1372,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.2‑Codex achieves state-of-the-art performance on SWE-Bench Pro and Terminal-Bench 2.0"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-2-codex",
   "last_checked_at": "2026-12-19T02:20:46+00:00",
   "last_error": null,
@@ -52,5 +56,6 @@
   "page_published_at": "2025-12-18",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "1c5b7a0115c8c269e6891a4fae5cc1b71d89f07d950511ede6565190881dfc8d"
 }

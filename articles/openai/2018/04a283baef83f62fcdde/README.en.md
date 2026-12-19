@@ -1,17 +1,17 @@
-# Retro Contest: Results
+# OpenAI Retro Contest Results: PPO and Rainbow-Based Improvements Lead
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-06-22
 
-The article announces results of the first Retro Contest: 923 teams registered and 229 submitted solutions, with leading methods coming mainly from tuning or extending PPO and Rainbow. To reduce overfitting to the public leaderboard, the final evaluation used 11 separate custom levels with three random seeds per level. Champion Dharmaraja scored 4,692 out of a theoretical maximum of 10,000; the top three used pretraining followed by fine-tuning or training from scratch, highlighting the importance of transfer learning and hyperparameter choices.
+The blog presents the results of the first Retro Contest, a reinforcement learning competition testing generalization from past experience: over two months, 923 teams registered, 229 submitted solutions, and the automated evaluation system ran 4,448 evaluations. Final evaluation used 11 hand-designed Sonic levels with 3 runs each; winner Dharmaraja scored 4,692 out of a theoretical maximum of 10,000, and the top three entries were all based on adjusted or extended versions of existing algorithms such as PPO and Rainbow. At the time, the blog claimed the results showed the Sonic benchmark was hard to game with contest-specific tricks, and announced plans for a second round of the contest months later.
 
 ## Practical use
 
-Useful as a reference for hidden test-set design in reinforcement learning competitions and for comparing practical improvements such as exploration bonuses, action spaces, network architectures, and fine-tuning learning rates.
+Provides details on the evaluation design of this transfer learning benchmark and the winning approaches: the champion used RGB images, an augmented action space, and rewards based on perceptual hashing of newly visited states; runner-up mistake improved on the Rainbow baseline with n-step Q-learning, extra CNN layers, and shorter target update intervals; third place aborg used additional training levels and hyperparameters tuned for fast learning. These serve as reference material for research on rapid adaptation in reinforcement learning.
 
 ## Evidence and limitations
 
-Results are limited to the Sonic benchmark and its compute budget, and the finals evaluated only the latest submissions from the top ten on the public leaderboard. Multiple changes in the winning solutions cannot individually be treated as ablation-validated independent gains.
+The results and conclusions come from the official contest report at the time and only reflect performance on rapid adaptation tasks in Sonic levels. The leaderboard's test set consisted of five low-quality self-built levels with overfitting risk, which is why an independent test set was used for final evaluation; some mentioned approaches (e.g., DeepMimic, YOLO) did not work, and the planned second round was only a statement of intent at the time.
 
 [Source](https://openai.com/index/retro-contest-results)

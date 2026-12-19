@@ -4,14 +4,14 @@
 
 Published: 2026-10-14
 
-The article describes how Third Moment Research uses the GPT-6 family and Codex to run 10,000 concurrent agents on research lasting 36 to 48 hours, mining behavioral traces for weaknesses and generating synthetic scenarios to improve agents. Its quantitative research environment uses an outer harness to handle unfinished tasks and a Daybreak test environment to probe escape risks. The company reports that one caching and memory layout optimization cut strategy backtesting from about three hours to three to five minutes, reducing agent polling and context waste.
+The post describes how AI lab Third Moment Research built a self-improving agent system using Codex, GPT-6 Astra, GPT-6 Sol, GPT-6.1 Sol, and Daybreak, running 10,000 agents concurrently on autonomous research sessions lasting 36–48 hours. In one example, Codex with GPT-5.6 analyzed thousands of simulated trajectories, and through caching optimizations and memory packing cut backtest time from about 3 hours to about 3–5 minutes while reducing token waste and context pollution. The team uses an outer harness to retry unfinished tasks or escalate them to human review, and uses Daybreak to automate penetration testing of the agent environment's security before simulations launch.
 
 ## Practical use
 
-A useful case for designing long-running research agents, covering task environment encapsulation, trajectory diagnostics, handling of unfinished tasks, and prioritizing tool-latency optimization to save context.
+Shows engineering practices for long-running autonomous agent systems: using recorded simulation trajectories to locate bottlenecks, managing unfinished tasks with an outer harness, selecting models by reasoning strength per task, and designing automated security testing before large-scale agent runs.
 
 ## Evidence and limitations
 
-Concurrency scale, efficiency, and research improvements are mainly company-reported without independent replication. Historical backtests and baseline system improvements do not equal live trading profits, and scaling to hundreds of thousands of collaborating sub-agents remains planned.
+The backtest speedup figures, token usage, and agent effectiveness are company-reported, based on its quantitative finance use case, with no third-party verification. The models cited reflect those used at publication time, and scaling to hundreds of thousands of collaborating agents is only a stated plan.
 
 [Source](https://openai.com/index/third-moment-research)

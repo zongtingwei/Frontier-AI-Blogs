@@ -46,8 +46,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;28 | [The future of the firm](https://openai.com/index/the-future-of-the-firm) | [↗](https://openai.com/index/the-future-of-the-firm) |
-| 2026&#8209;10&#8209;01 | [The eternal complement](https://openai.com/index/the-eternal-complement) | [↗](https://openai.com/index/the-eternal-complement) |
+| 2026&#8209;10&#8209;28 | [公司的未来：AI 进入组织架构的三种设想](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) | [↗](https://openai.com/index/the-future-of-the-firm) |
+| 2026&#8209;10&#8209;01 | [The eternal complement：天才与执行互补的两种AGI未来推演](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) | [↗](https://openai.com/index/the-eternal-complement) |
 
 </details>
 

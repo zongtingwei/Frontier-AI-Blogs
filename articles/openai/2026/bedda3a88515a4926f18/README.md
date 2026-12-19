@@ -1,17 +1,17 @@
-# 推出 OpenAI for Healthcare
+# OpenAI for Healthcare 发布：面向医疗机构的 ChatGPT 与 API 产品介绍
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-01-08
 
-文章介绍面向医疗机构的 OpenAI for Healthcare，包括 ChatGPT for Healthcare 和用于定制应用的 API，支持证据检索、机构政策整合、文书起草与患者教育材料改写。产品说明涵盖权限管理、审计及支持 HIPAA 合规的安排，并承诺相关工作区内容不用于训练。官方以医师评估、HealthBench、GDPval 和 Penda Health 部署研究说明模型进展，同时强调临床人员保持主导。
+博客介绍 OpenAI for Healthcare 产品套件，包括当天上线的 ChatGPT for Healthcare（面向临床、研究与运营工作流，支持证据检索引用、机构政策对齐、文档模板、SAML SSO/SCIM 管理及 BAA、审计日志等 HIPAA 合规选项）和面向开发者的 OpenAI API。博客称产品由 GPT-5.2 模型驱动，经约 260 名医生参与的评测与 HealthBench、GDPval 等基准评估，并已有 AdventHealth、UCSF 等机构及 Abridge、Ambience 等公司接入。
 
 ### 用途
 
-为医疗机构评估 AI 工作区提供功能与治理参考，可据此梳理证据核查、院内规范接入、文书模板和数据控制需求。
+医疗机构可据此了解 ChatGPT for Healthcare 的功能清单、HIPAA 合规配置方式及部署治理选项；开发者可了解通过 API 构建病历摘要、出院流程等应用并申请 BAA 的途径。
 
 ### 证据与限制
 
-基准分数不是百分比准确率，也不等于普遍临床获益；Penda Health 是特定部署的早期证据，不能直接推广到新产品全部用途，合规仍需机构配置和相应协议支持。
+内容为官方产品发布与自述，早期医院合作与效果均属企业自报；HealthBench 与 GDPval 分数反映任务表现而非准确率，Penda Health 研究为早期证据，不能视为临床疗效的确定性结论。
 
 [原文](https://openai.com/index/openai-for-healthcare)

@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "62fad46c09966d8544e37af64af4c4110153350ffd7b6f73111f70231b32cbd1",
   "word_count": 2014,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑4.5 is a step forward in scaling up pre-training and post-training. By scaling unsupervised learning, GPT‑4.5 improves its ability to recognize patterns",
+    "productivity": "It also shows strong capabilities in agentic planning and execution, including multi-step coding workflows and complex task automation."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-4-5",
   "last_checked_at": "2026-12-19T02:21:16+00:00",
   "last_error": null,
@@ -48,5 +54,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "43098135a826b34c59872f8463c67ad650a41256e9523ff21d7dc49d28139c87"
 }

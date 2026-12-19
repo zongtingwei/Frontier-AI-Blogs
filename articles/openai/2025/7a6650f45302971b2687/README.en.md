@@ -4,14 +4,14 @@
 
 Published: 2025-08-20
 
-MIXI completed a company-wide ChatGPT Enterprise deployment in 45 days, using a unified environment to address data settings from personal subscriptions and internal information use rules, and drove adoption through all-staff training, new-hire workshops, and hackathons. The company reports that within three months over 80% of employees became weekly active users, creating more than 1,600 GPTs, with applications including FamilyAlbum ad copy, brand review, and investment preliminary screening. The investment team said a single preliminary review shrank from one to two hours to five to ten minutes, with some projects reducing workload by over 90%.
+Japanese company MIXI worked with OpenAI to deploy ChatGPT Enterprise to all staff in 45 days, after earlier subsidizing ChatGPT Plus for over a thousand employees but facing inconsistent data settings and internal policies. Post-launch, three adoption programs were run: all-hands training, new-hire workshops, and hackathons using the OpenAI Agents SDK. Within three months over 80% of employees became weekly active users and more than 1,600 GPTs were created; examples include a FamilyAlbum ad-copy GPT saving about 28 hours monthly, and a 'VC Fund Initial Review Support' GPT that cut per-project evaluation from 1–2 hours to 5–10 minutes.
 
 ## Practical use
 
-Provides organizational implementation references for enterprise AI rollout: unify the data-use environment, provide training tailored to different groups, and build up applications from concrete workflows like brand copy and document organization.
+Shows how a large company phased an organization-wide AI rollout: first establishing a secure, unified environment, then using the vendor's customer success playbooks to address departmental concerns, and driving actual usage through training, onboarding, and hackathons. The GPT use cases (brand-tone review, multilingual ad copy, VC initial screening) can serve directly as references for internal tool design.
 
 ## Evidence and limitations
 
-Adoption rates, time savings, and quality improvements are all company self-reported case figures without independent verification or controlled design. Gains in specific projects do not represent company-wide averages, and faster investment screening does not equal higher investment returns.
+This is an official OpenAI-published customer case; efficiency figures (some tasks cut over 90%, departmental workload cut over 70%, 28 hours saved monthly) come from MIXI employee self-reports and are company-reported results, not independently verified. Effects reflect the deployment at that time, and actual benefits vary by department and use case.
 
 [Source](https://openai.com/index/mixi)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "4a3b28c71e87cc3bf4262922c0c05cd1dde581d3b6cea4f13cb5748dd6df9d97",
   "word_count": 633,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "data sets that would usually take Yabble teams days to code and develop insights for, were now being translated into meaningful themes in minutes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/yabble",
   "last_checked_at": "2026-12-19T02:21:42+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6a6484d86df93e3b1dc42d19093e9b60305dc0f299577a5cd7713efed6fe92ff"
 }

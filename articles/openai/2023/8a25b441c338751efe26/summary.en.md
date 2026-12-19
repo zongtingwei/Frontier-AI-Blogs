@@ -1,30 +1,30 @@
 ---
 article_id: 8a25b441c338751efe26
-source_content_hash: ec580bb148708e38acbb9e592c5260a05987177f5339cb84990b8c5e40cfa280
-source_summary_hash: 06cd6c798a2dc305c4a5453f0193e846e03b5dcbcc85c16884bef1231c8d1c74
-generated_at: '2026-11-13T10:56:32+00:00'
+source_content_hash: 3f23896b7e2488a8bfb2896561f077564bd96d6c49077d23498ab29405b77e24
+source_summary_hash: b2a3fa8e69d5c969d4cf95a05acea5de689bbee1702036c147129c5ed81f2e09
+generated_at: '2026-12-19T06:35:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The model may not always produce correct information. They are only
-  a starting point;
+source_anchor: including suggested prompts, an explanation of how ChatGPT works and
+  its limitations
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: ac835bb4a919e2e6c5adfda540a2f894e2d5470b0cacf81a28159203ee8a6d80
+  checked_at: '2026-12-19T06:37:15+00:00'
+  input_hash: 6d73c067dac6317dbd61f0b493734757a56e4e796903b2e3ca520635ce3ed1a0
 ---
 
 # Teaching with AI
 
-The article presents teacher case studies of using ChatGPT for role-playing, quizzes and lesson planning, English practice, and critical thinking training, plus GPT-4 prompts for lesson prep, concept explanation, student review, and guided tutoring. It stresses adapting interactions to students' learning level and prior knowledge, with teachers reviewing outputs and students verifying information against other primary sources. Accompanying resources cover model limitations, AI detection tools, and bias.
+OpenAI released a guide for teachers on using ChatGPT, including an educator FAQ covering how the model works, its limitations, AI detector effectiveness, and bias. It features four teacher use cases: Helen Crompton (Old Dominion University) has students use ChatGPT as a debate opponent or recruiter; Fran Bellas (University of A Coruña, Spain) uses it to generate quizzes and lesson plans and check whether questions suit student levels; Anthony Kaziboni (University of Johannesburg) encourages non-English-background students to use it for translation, improving English writing, and conversation practice; Geetha Venugopal (American International School, Chennai) teaches students to critically evaluate its answers and verify them against primary sources. The guide includes four GPT-4 prompt templates developed by Ethan and Lilach Mollick: generating lesson plans, creating explanations/examples/analogies, having students learn by teaching the AI, and creating an AI tutor.
 
 ## Practical use
 
-Useful as a reference for teachers designing classroom activities and tutoring workflows, especially for practices like step-by-step questioning, checking understanding, and verifying information.
+Teachers can directly copy the four prompt templates (lesson plan, explanation, learning-by-teaching, AI tutor) into ChatGPT, or model their own classroom uses on the four teachers' scenarios; the guide is also the official source on AI detector effectiveness and bias.
 
 ## Evidence and limitations
 
-The cases are teaching experience sharing without controlled studies proving learning outcomes. The prompts are only starting points, and the model may generate incorrect information.
+The teacher cases are individual educators' shared experiences, not systematic research findings. OpenAI explicitly notes outputs may be incorrect, so teachers must review and vet content, and the blog does not detail AI detector conclusions—those are in the accompanying FAQ.
 
 [Source](https://openai.com/index/teaching-with-ai)

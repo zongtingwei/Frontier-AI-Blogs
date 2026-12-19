@@ -4,14 +4,14 @@
 
 Published: 2019-08-22
 
-The article proposes a method for evaluating model robustness against unforeseen attacks, together with the UAR metric, which compares a model's robustness to a given attack with an adversarially trained defense that had prior knowledge of that attack. The method emphasizes holding out perturbation types different from those used in training and testing across calibrated ranges of perturbation strengths. Experiments show that defense capabilities gained against known perturbations may not transfer and can even weaken performance under other attacks, so the authors recommend broadening attack types rather than only testing common norm-based perturbations.
+This blog covers OpenAI's three-step evaluation method: test models on multiple distortion types dissimilar to training (e.g., L1, L2-JPEG, Elastic, Fog), use a wide range of distortion sizes calibrated with a strong model, and compute a UAR score using adversarially trained models as a baseline. Results show that robustness to a known distortion generally does not transfer to unseen distortions and may even reduce it.
 
 ## Practical use
 
-Provides a concrete framework for evaluating adversarial defenses: hold out attack types, calibrate strength ranges, and set an informed-defense reference, reducing false security from single tests.
+Useful for designing adversarial robustness evaluations: avoid testing only L∞ or L2 distortions, and use the code package's attack implementations, pretrained models, and calibrated distortion sizes to compare models against strong defenses that know the attack type via UAR scores.
 
 ## Evidence and limitations
 
-UAR is a relative metric measured against a reference defense, so a score near 100 does not mean absolute safety; conclusions depend on the tested attacks and strength ranges and cannot cover all real-world attacks.
+Conclusions are based on experiments with image classifiers and the listed distortion types; a UAR near 100 only indicates parity with adversarial training defenses aware of that attack, which is a demanding target, and the blog presents no models achieving this level.
 
 [Source](https://openai.com/index/testing-robustness)

@@ -4,14 +4,14 @@
 
 Published: 2025-12-17
 
-The article announces that ChatGPT app submissions for review were opening, along with an app directory; users could invoke connected apps via name mentions or a tools menu. Developers could build in-conversation workflows with the preview Apps SDK, submitting MCP connectivity details, testing guidelines, directory metadata, and country availability settings, with approved apps planned to roll out gradually the following year. Initially, physical goods transactions could be redirected to the developer's own site or app, with requirements for privacy policies, minimal data requests, and data-sharing disclosures at connection time.
+OpenAI announced that developers can now submit apps for review and publication in ChatGPT by following the app submission guidelines. Apps can be triggered in conversations via @ mentions or the tools menu, and a new in-ChatGPT app directory allows browsing and searching, with the first batch of approved apps rolling out gradually after the new year. OpenAI also provides a beta Apps SDK, open-source sample apps, a UI library, and a quickstart guide; at this stage developers can complete physical-goods transactions by redirecting users to their own websites or native apps.
 
 ## Practical use
 
-Helps developers plan materials from app design through review and listing, and clarifies product boundaries between in-conversation invocation, directory discovery, and off-platform transactions.
+Developers can learn the submission process, review requirements (MCP connection info, testing guidelines, directory metadata, country availability settings), and early monetization options, and use official samples and docs to build conversation-native apps.
 
 ## Evidence and limitations
 
-This was the rollout arrangement at the time; submission does not mean approval or immediate release. Monetization of digital goods was still being explored and in-conversation proactive recommendations were experimental, so it should not be read as broadly available.
+The Apps SDK is in beta and monetization of digital goods is still being explored; app recommendation based on conversation context and usage patterns is experimental, and no specific date is given for the first apps' launch.
 
 [Source](https://openai.com/index/developers-can-now-submit-apps-to-chatgpt)

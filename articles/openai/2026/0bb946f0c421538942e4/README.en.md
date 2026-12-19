@@ -4,14 +4,14 @@
 
 Published: 2026-09-10
 
-OpenAI introduced a ChatGPT Work experience tailored for financial institutions, pairing GPT-6 Astra with built-in financial data, initially focused on investment banking and equity research and shaped by feedback from Morgan Stanley and Evercore. Features include fine-grained source citations, cross-source financial analysis, interactive charts, and template-based document generation, plus identity management, role permissions, retention periods, and audit logs; it was available to eligible financial institutions at the time.
+The post introduces ChatGPT for Financial Services, a tailored ChatGPT Work product for investment banking and equity research that combines built-in financial data (Daloopa, PitchBook, LSEG News, Crunchbase, and others) with GPT-6 Astra reasoning. Data is hosted and indexed by OpenAI with fine-grained citations to trace figures back to their sources; the product supports enterprise template publishing, Excel/Word/PowerPoint outputs, and SSO, SCIM, and access controls built on ChatGPT Enterprise. Its design was shaped by collaborations with Morgan Stanley and Evercore, and OpenAI is working with S&P Capital IQ, MSCI, Moody's, and others on shared login and entitlements integration.
 
 ## Practical use
 
-Helps financial teams map workflows from data retrieval and number traceability to valuation models and research material generation, and assess data access, template management, and information isolation needs.
+Financial practitioners can learn about the product's data access model (no separate contracts or connector setup needed), citation traceability, templated document generation, and compliance governance options; institutions can assess whether it covers research reports, valuation models, and client material workflows.
 
 ## Evidence and limitations
 
-This is a product announcement without quantitative validation of financial analysis accuracy or realized benefits. Some subscription entitlement integrations and model improvements were still in progress, so the full roadmap cannot be assumed delivered.
+The content is an official launch blog limited to product descriptions and partner statements; the product is offered only to eligible financial institutions, capabilities and data coverage are as described at launch, and the post provides no independent evaluations or usage-effectiveness data.
 
 [Source](https://openai.com/index/introducing-chatgpt-financial-services)

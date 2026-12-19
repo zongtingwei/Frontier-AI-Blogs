@@ -1,30 +1,30 @@
 ---
 article_id: c6c77ede35b02810507b
-source_content_hash: cd8095ca06979c0ac6c5b59a9fe9ee7e656d58cb968d9389be9a8114d5b5f99b
-source_summary_hash: b0b624de9e2f1f9ba5eb14e88bb20bacf84518671dad3dec512509a3264b466c
-generated_at: '2026-11-13T10:50:55+00:00'
+source_content_hash: 2f46525056739362e40223ee78ca4779069247247b4bca61e552d3ae2dd6f588
+source_summary_hash: ee7de729a8c5107eb9c7956aa5ca05c4f5f1632790a7391089896fb287876faa
+generated_at: '2026-12-19T06:35:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It additionally includes a dedicated collaborative workspace for your
-  team and admin tools for team management.
+source_anchor: ChatGPT Team costs $25/month per user when billed annually, or $30/month
+  per user
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 3c5985fc4c61a880887ed6ea5f28345a198d0d2679a2c87e425fd6b42c4efc63
+  checked_at: '2026-12-19T06:37:12+00:00'
+  input_hash: c04f2d07201016f47d69252c00cad4c5efd7025cc2dd83e41d708fb16b9839d4
 ---
 
 # Introducing ChatGPT Team
 
-The article introduces the then-new ChatGPT Team self-serve plan, offering GPT-4, DALL·E 3, advanced data analysis, a team workspace, and admin tools, with a commitment that team data and conversations are not used for model training. Teams can create and share custom GPTs without coding for workflows like project management, onboarding, and code and data analysis; pricing was $25 per user per month annual or $30 monthly, and a 2025 update note says it was renamed ChatGPT Business.
+OpenAI launched ChatGPT Team, a self-serve subscription plan for small teams (updated on August 29, 2025 and renamed ChatGPT Business with unchanged features and pricing). The plan includes GPT-4 with 32K context, DALL·E 3, GPT-4 with Vision, Browsing, and Advanced Data Analysis (with higher message caps), plus team collaboration workspaces, an admin console, and the ability to create and share custom GPTs. OpenAI states it does not train models on business data or conversations; pricing is $25 per user per month billed annually, or $30 per user per month billed monthly.
 
 ## Practical use
 
-Useful for understanding the historical product positioning of team subscriptions and how shared custom assistants, workspace management, and data-use commitments supported enterprise collaboration.
+Documents the features, data privacy commitments, and pricing of ChatGPT Team at the time, useful for comparing team-level AI subscription plans or planning shared use of custom GPTs within a team.
 
 ## Evidence and limitations
 
-Features, pricing, and the rename reflect only the article's time point. The cited productivity study covered consultants given GPT-4 access, not a direct evaluation of ChatGPT Team; the hospital case is not evidence of clinical efficacy.
+The efficiency figures cite a Harvard Business School study of Boston Consulting Group employees (25% faster task completion, 40% higher quality), an experimental result from a single company context; customer quotes are individual self-reports. Product names and pricing reflect the blog's publication date and have since changed.
 
 [Source](https://openai.com/index/introducing-chatgpt-team)

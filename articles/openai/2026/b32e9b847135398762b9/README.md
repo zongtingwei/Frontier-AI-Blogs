@@ -1,17 +1,17 @@
-# 推出 Agents API
+# OpenAI Agents API 公测介绍
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-10
 
-文章介绍当时进入公开测试的 Agents API，将支撑 Codex 的代理运行框架和基础设施提供给开发者，用于执行长时间任务。OpenAI 托管维护运行框架，计算环境可选择官方沙箱、自有设施或合作方；功能包括上下文自动压缩、按需工具搜索、程序化工具调用和并行子代理。官方沙箱支持代码、文件及产物处理，并可配置软件包、技能和插件。
+OpenAI 发布 Agents API 公共测试版，开发者可通过单次 API 调用指定任务、模型、工具和环境创建 agent，由 OpenAI 托管与 Codex 相同的 harness 和基础设施。运行环境可选 OpenAI 托管沙箱、自建基础设施或 Blaxel、Cloudflare、E2B、Modal、Vercel 等合作伙伴的沙箱。内置上下文自动压缩（compaction）、按需加载工具定义的 tool search、程序化工具调用（支持并行与链式调用）以及多 subagent 并行协作能力，harness 由开源 Codex 代码库提供。
 
 ### 用途
 
-为开发者评估托管代理架构提供参考，重点涉及运行框架维护、计算环境选择、长任务上下文管理和工具编排的职责划分。
+适合需要在云端长时间运行 agent 的开发者：无需自建编排与上下文管理逻辑，即可配置 CPU/GPU/内存、VPC 部署、文件与密钥存储等选项；可参考 GitHub 公开的 Codex 代码库了解 harness 核心逻辑，并通过 quickstart 快速接入。
 
 ### 证据与限制
 
-文章属于公开测试阶段的产品介绍，没有提供长时间运行可靠性或性能收益的独立数据；当时所谓无额外 API 费用仍需支付所用 token 和工具费用。
+该 API 在博客发布时处于公测阶段，OpenAI 表示将根据反馈迭代后再进入正式可用版本；公测期无额外 API 费用，但 token 和工具使用按定价页计费；文中性能收益（如降低 token 用量）为官方描述，未附第三方评测数据。
 
 [原文](https://openai.com/index/introducing-the-agents-api)

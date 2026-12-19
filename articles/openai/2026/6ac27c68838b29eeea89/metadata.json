@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "9eddba3f2f9fed346152b3e69ef6d52f970344b89efb1f18183cdfc9a2b7670b",
   "word_count": 818,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Advertisers can now use simple, natural-language prompts to create, update, and analyze campaigns directly in ChatGPT with the Ads Manager plugin."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reimagining-advertising-with-ai",
   "last_checked_at": "2026-12-19T02:20:05+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-09-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "adbe920abfff4654166db432d6542635b51921d7cb64e10c5110984696c00490"
 }

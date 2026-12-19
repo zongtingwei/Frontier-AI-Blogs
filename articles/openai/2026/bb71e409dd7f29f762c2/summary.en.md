@@ -1,29 +1,30 @@
 ---
 article_id: bb71e409dd7f29f762c2
-source_content_hash: 2a10f89661b274e1d18c0f8a2a65dffd8d8994c88bc6842126578ed4e3fc9560
-source_summary_hash: 7b75dadad3dde74fcc8f803fed8dfd2b9e7fe6f7940bf1aa82c2c8e73a708b63
-generated_at: '2026-11-13T10:46:47+00:00'
+source_content_hash: 7174e614060bd1b502c3393744e679c0434e3d48d3ea95aec87483f61a17f310
+source_summary_hash: 711b058b75eea3694e9e70ee7d7aa0627eb0bc0615f4c40551df7c766127175e
+generated_at: '2026-12-19T06:39:30+00:00'
 language: en
 method: faithful_translation
 model: k3.1-pro-highspeed
-source_anchor: ads will be shown only to users on the Free and Go plans.
+source_anchor: Starting today, ChatGPT Ads will begin rolling out across Indonesia,
+  Malaysia, the Philippines, Singapore, Thailand, Vietnam, and Taiwan.
 alignment_review:
   model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: 3647c9cb77752119d0453254e8d2fe47a090c877f91f00eaf2756aa2d2f7e43d
+  checked_at: '2026-12-19T06:40:15+00:00'
+  input_hash: f0e702e97f9925eb39305c9dcd843a4df1fbc0004c2dfa5ac9935b8cefc704d4
 ---
 
-# ChatGPT Ads Expands to Southeast Asia and Taiwan
+# ChatGPT Ads expands to Southeast Asia and Taiwan
 
-ChatGPT Ads began rolling out in Indonesia, Malaysia, the Philippines, Singapore, Thailand, Vietnam, and Taiwan, bringing its coverage at the time to more than 60 countries. Advertisers could place ads through the official team, agencies, technology partners, or a self-service dashboard for eligible advertisers, with ads shown only to Free and Go users. The announcement reiterated that ads are clearly labeled and separate from answers, do not affect answer content, and that conversations are not shared with advertisers, while users can control ad personalization.
+The blog says ChatGPT Ads began rolling out in Indonesia, Malaysia, the Philippines, Singapore, Thailand, Vietnam, and Taiwan, bringing coverage to more than 60 countries. Advertisers can gain access through the OpenAI Ads Solutions team, agencies, and technology partners, while eligible businesses can use Ads Manager for self-service campaigns. Ads are shown only to Free and Go users, with Plus, Pro, and Enterprise subscriptions remaining ad-free; OpenAI also says ads are clearly separated from answers and do not influence them, and reports an annualized revenue run rate of $1 billion.
 
 ## Practical use
 
-It helps advertisers understand the newly added markets, available buying channels, and reachable subscription tiers at the time. It also provides specific points for assessing trust mechanisms in conversational advertising.
+Businesses entering these markets at the time can use the announcement to check eligible regions, partner and self-service access channels, and ad exposure across subscription tiers. It also outlines principles for ad privacy, labeling, and personalization controls.
 
 ## Evidence and limitations
 
-This is a market-expansion announcement and provides no advertising performance results for the new regions or independent privacy audits. The article's $1 billion annualized revenue run-rate was extrapolated from the revenue pace at the time and does not represent realized full-year revenue.
+The content comes from an official product announcement and provides no actual campaign performance, user reactions, or independently verified data. The $1 billion figure is an annualized revenue run rate rather than full-year receipts, while new formats, optimization tools, and measurement solutions remain future plans.
 
 [Source](https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan)

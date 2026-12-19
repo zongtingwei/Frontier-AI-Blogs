@@ -41,10 +41,17 @@
   "last_checked_at": "2026-12-19T02:19:44+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "ChatGPT Wallet gives agents a secure way to pay on a user’s behalf. Users add a card once, then approve each purchase",
+    "productivity": "Commerce Partner Playbook with tools and practical guidance to help businesses support customers using agents through their existing websites and systems"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:48+00:00",
   "content_updated_at": "2026-12-19T02:19:44+00:00",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c0c388bb57945837529ac1146ac26f53cec15e7c1c0b9d9cbeb2d094169f6ce1"
 }

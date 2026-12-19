@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "cd7d7993248f1c4476c5be906dc9ca4a52446c149d143fc2e21fc1b7816d5558",
   "word_count": 1148,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With AI Listing Support, users can list items effortlessly by simply uploading photos. Powered by GPT‑4o mini, the feature suggests relevant categories, then generates complete titles and descriptions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mercari",
   "last_checked_at": "2026-12-19T02:21:16+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2250669f140ba3eb2956aba8bdaedabd1272db548b62c6c42c02b341f4879783"
 }

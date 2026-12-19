@@ -4,14 +4,14 @@
 
 Published: 2025-07-17
 
-The article describes a unified agent that integrates Operator's web actions, deep research's information synthesis, and ChatGPT's conversation, using a virtual computer with browser, terminal, and API access to perform research, analysis, and editable document production. OpenAI reports improvements on browsing, math, and spreadsheet benchmarks, and notes users can interrupt or take over tasks, key actions require confirmation, and prompt injection defenses plus biosecurity measures are deployed.
+OpenAI introduced ChatGPT agent, a unified agentic system combining Operator's web interaction, deep research's information synthesis, and conversational abilities. It runs tools on a virtual computer, including a visual browser, text browser, terminal, and API access, to complete end-to-end tasks. OpenAI-reported benchmarks include 41.6 pass@1 on Humanity's Last Exam (44.4 with 8 parallel rollouts), 27.4% on FrontierMath, 68.9% on BrowseComp, 45.5% on SpreadsheetBench for direct spreadsheet editing (vs 20.0% for Copilot in Excel), and clear gains over deep research and o3 on an internal investment banking modeling benchmark. The feature launches first for Pro, Plus, and Team users, with 400 messages/month for Pro and 40/month for other paid users.
 
 ## Practical use
 
-Useful for understanding a unified research-to-execution agent architecture and how tool selection, human takeover, and key-action confirmation fit into the workflow.
+Explains how to enable agent mode (via the tools dropdown), the available tool combinations, connector logins and browser takeover, and interaction mechanisms such as interrupting tasks, taking over the browser, and scheduled repeats; the benchmark scores serve as a reference for the model's capabilities at the time.
 
 ## Evidence and limitations
 
-The page explicitly notes the launch post is outdated, so plan and feature descriptions reflect only the time of release. Some benchmarks used internal tasks or different tool environments; slides were still a beta feature at the time, and model errors and prompt injection risks were not eliminated.
+Benchmark scores are self-reported by OpenAI; in FrontierMath, OpenAI exclusively held 237 of 290 private problems, tier 4 was excluded, and the agent had browser and terminal access while comparison models did not. The SpreadsheetBench environment (OSX/LibreOffice) differed from the benchmark authors' setup (Windows/Excel), possibly affecting scores. The blog states the product is early-stage, with slide generation in beta and format/export deviations, and OpenAI cautions that agentic systems carry higher overall risk, including prompt injection and sensitive data handling.
 
 [Source](https://openai.com/index/introducing-chatgpt-agent)

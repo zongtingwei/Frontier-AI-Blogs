@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "7afbfd5e36b18817deb9c7509fa7aa3f1ace41aa40f042f3528c9530937f5273",
   "word_count": 1532,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we built Codex Security, we made a deliberate design choice: we didn’t start by importing a static analysis report and asking the agent to triage it"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
   "last_checked_at": "2026-12-19T02:20:36+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-03-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "895f56e1c49e7deba60d3c8abb081105455bda0dd6ead558d9f934d8796d5d34"
 }

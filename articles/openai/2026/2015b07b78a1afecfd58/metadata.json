@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "788ab0aa6802833e6d9cd1c3d5fcd0847fb693c98456d019de278fc7ad5db05b",
   "word_count": 2255,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.6 makes ChatGPT state of the art at reasoning through multi-step tasks and creating materials that follow your templates and reference files.",
+    "productivity": "In finance, ChatGPT Work reduced month-end close and forecasting from days to hours by helping teams find source data, move it into Excel or Sheets, reconcile it, create slides, and verify the results."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
   "last_checked_at": "2026-12-19T02:20:18+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-07-09",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "af4424718573cbd9da31ee66947399be385e58b62138a1c48655d0c409bfd822"
 }

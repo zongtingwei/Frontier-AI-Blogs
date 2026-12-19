@@ -1,17 +1,17 @@
-# 以 ACP 支持 ChatGPT 商品发现体验
+# ChatGPT 购物商品发现功能升级介绍
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-03-24
 
-文章介绍 ChatGPT 当时升级的购物体验，包括图片浏览、并排比较、图片参考和对话式筛选，并扩展 Agentic Commerce Protocol，让商家传入商品目录与促销信息。官方表示，初版 Instant Checkout 的灵活性不足，因此转向支持商家自有结账流程并重点投入商品发现；文中还介绍 Shopify 目录接入及 Walmart 的专属应用体验。
+OpenAI 官方博客介绍在 ChatGPT 中推出更丰富的可视化购物体验，将 Agentic Commerce Protocol（ACP）扩展至商品发现场景。用户可在对话中描述需求、以图搜品、按预算和偏好筛选，并以并排方式比较价格、评价和功能。该功能本周内向 ChatGPT 免费、Go、Plus 和 Pro 用户推出。
 
 ### 用途
 
-帮助商家区分商品数据接入、购买决策辅助和结账环节，评估目录同步或专属应用的集成路径。
+帮助用户了解如何在 ChatGPT 中通过自然语言和图片描述筛选、比较商品，减少多标签页搜索；帮助商家理解接入 ACP 的多种途径，包括 Salesforce、Stripe 及 Shopify Catalog 自动集成，以及 Walmart 应用内体验等合作模式。
 
 ### 证据与限制
 
-搜索提速和购买意向提升属于官方描述，未附量化验证；个性化、本地库存和到货时间等部分能力仍是未来方向。
+内容为 OpenAI 官方发布的产品介绍，功能细节以当期发布为准。原文明确指出 Instant Checkout 初始版本灵活性不足，OpenAI 允许商家使用自有结账体验并将重心转向商品发现，Instant Checkout 并非当前推荐的转化方式。Target、Sephora、Nordstrom 等零售商的集成情况为官方自述。
 
 [原文](https://openai.com/index/powering-product-discovery-in-chatgpt)

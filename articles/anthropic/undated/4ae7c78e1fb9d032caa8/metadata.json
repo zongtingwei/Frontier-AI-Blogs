@@ -29,10 +29,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "newer Claude models changed that with reliable tool use over long sessions and much stronger instruction following",
+    "productivity": "Raised the share of creative tasks its agent finishes fully end to end from 18% to 45%"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:16+00:00",
   "content_updated_at": "2026-12-19T02:19:16+00:00",
-  "path": "articles/anthropic/undated/4ae7c78e1fb9d032caa8"
+  "path": "articles/anthropic/undated/4ae7c78e1fb9d032caa8",
+  "classification_input_hash": "a7c33c6bd0f89329197de9d6f6262f325cb632de132586dc0169e63261c81625"
 }

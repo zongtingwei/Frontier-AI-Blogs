@@ -4,14 +4,14 @@
 
 Published: 2026-10-29
 
-The article describes Ropes & Gray working with OpenAI to develop a proprietary transactional diligence tool that inventories, categorizes, and maps relationships across large volumes of data-room documents, and generates summaries and reports in the firm's formats. Early development focused on major commercial contracts, with lawyers comparing test drafts against human reports from completed deals to continuously refine review criteria and output formats. The tool handles initial review while lawyers must still check intermediate summaries against the underlying documents; shortening detailed report generation from weeks to hours is its stated public goal.
+Law firm Ropes & Gray is working with OpenAI to build an AI tool for transactional due diligence. The tool first inventories data rooms and automatically groups thousands of pages of documents by themes and issues, then generates summaries and reports formatted to the firm's standards. Development focuses on significant commercial contracts; lawyers will test outputs against completed deals' manual diligence reports to refine scoring criteria and report formats. All client-facing deliverables still require lawyers to review intermediate summaries and source documents.
 
 ## Practical use
 
-It offers a reference for legal document workflows: organizing materials by transaction relationship, calibrating outputs against existing human reports, and keeping professionals responsible for final judgment and delivery.
+Shows the concrete workflow of a law firm applying AI to first-pass contract diligence—document grouping, summarization, and iteration by comparison with human reports—useful for designing similar AI workflows in legal practice.
 
 ## Evidence and limitations
 
-The article provides no systematic evaluation of accuracy, omission rates, or actual time spent. Hours-instead-of-weeks is a goal, and the description of output as comparable to a junior associate is not accompanied by independent verification.
+The blog describes the firm's own account of development progress and goals at the time (e.g., producing issue-level reports in hours rather than weeks), with no third-party validation data. Initial development covers only significant commercial contracts, and complete reports must be fully reviewed by lawyers before delivery.
 
 [Source](https://openai.com/index/ropes-gray-ai-diligence)

@@ -4,14 +4,14 @@
 
 Published: 2022-09-21
 
-The article introduces and open-sources Whisper, trained on 680,000 hours of multilingual, multitask supervised data collected from the web, supporting multilingual transcription and translation into English. Its encoder-decoder Transformer splits audio into 30-second chunks and uses special tokens to control the recognized language, timestamps, and translation tasks; OpenAI reports 50% fewer errors than the compared specialized models in cross-dataset zero-shot evaluation, though it does not outperform specialized models on LibriSpeech.
+OpenAI's 2022 blog introduces Whisper, an automatic speech recognition system trained on 680,000 hours of multilingual, multitask supervised data collected from the web. It uses an encoder-decoder Transformer; audio is chunked into 30-second segments, converted to log-Mel spectrograms, and passed to the encoder. The model handles multilingual transcription, translation to English, language identification, and phrase-level timestamps, and OpenAI open-sourced the model and inference code. About one-third of the audio is non-English; Whisper underperforms specialized models on benchmarks like LibriSpeech, but its zero-shot cross-dataset error rate is 50% lower than those models, and it beat the then-supervised SOTA zero-shot on CoVoST2 English translation.
 
 ## Practical use
 
-Provides the model architecture, training approach, and publicly available code and model entry points at the time for speech interfaces, cross-language transcription, and robust speech processing research.
+Useful for understanding Whisper's training data scale, architecture, and zero-shot robustness when evaluating transcription or English-translation use cases, or as a starting point for further development and research on the open-source model.
 
 ## Evidence and limitations
 
-Cross-dataset results cannot be taken as equal gains across all languages and settings; the article emphasizes translation into English and does not demonstrate translation between arbitrary languages.
+Content reflects the 2022 release and does not represent current capabilities; performance figures are company-reported, with no breakdowns for specific accents, noise, or technical language, and the model is not superior on LibriSpeech.
 
 [Source](https://openai.com/index/whisper)

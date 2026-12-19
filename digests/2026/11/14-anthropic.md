@@ -127,7 +127,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;05&#8209;27 | [编程智能体在社会科学研究中的采用差异与产出关联](../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.md) | [↗](https://www.anthropic.com/research/coding-agents-social-sciences) |
+| 2026&#8209;05&#8209;27 | [Anthropic调查：编程智能体在定量社会科学中的使用](../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.md) | [↗](https://www.anthropic.com/research/coding-agents-social-sciences) |
 | 2026&#8209;05&#8209;25 | [Anthropic官方博客介绍如何在claude.ai、Claude Code与Claude Cowork中遏制Claude的安全实践](../../../articles/anthropic/2026/e4bdeb479512926e1731/README.md) | [↗](https://www.anthropic.com/research/how-we-contain-claude) |
 | 2026&#8209;05&#8209;22 | [Anthropic 评估 Claude Mythos Preview 的漏洞利用开发能力：三项基准测试结果](../../../articles/anthropic/2026/0fc33b995b409bd33312/README.md) | [↗](https://www.anthropic.com/research/exploit-evals) |
 | 2026&#8209;05&#8209;08 | [Teaching Claude why：Anthropic 改进对齐训练以降低代理式失准行为](../../../articles/anthropic/2026/b86216cf8bfbd2b74add/README.md) | [↗](https://www.anthropic.com/research/teaching-claude-why) |
@@ -143,7 +143,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;04&#8209;30 | [用户如何向 Claude 寻求个人决策指导及谄媚行为分析](../../../articles/anthropic/2026/3e464efbb0b4dffd8b6f/README.md) | [↗](https://www.anthropic.com/research/claude-personal-guidance) |
 | 2026&#8209;04&#8209;24 | [Anthropic 介绍 Claude 面向美国中期选举的安全保障措施](../../../articles/anthropic/2026/6719220a430a909cbc54/README.md) | [↗](https://www.anthropic.com/news/election-safeguards-update) |
-| 2026&#8209;04&#8209;22 | [Anthropic 81,000名Claude用户调查：AI经济影响的主观感受](../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.md) | [↗](https://www.anthropic.com/research/81k-economics) |
+| 2026&#8209;04&#8209;22 | [81000名Claude用户调查：AI经济影响与就业焦虑](../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.md) | [↗](https://www.anthropic.com/research/81k-economics) |
 | 2026&#8209;04&#8209;09 | [Anthropic 介绍可信 AI Agent 的实践原则与安全设计](../../../articles/anthropic/2026/ceee0da278a4d968792b/README.md) | [↗](https://www.anthropic.com/research/trustworthy-agents) |
 | 2026&#8209;04&#8209;02 | [Anthropic 可解释性研究：Claude Sonnet 4.5 中的情绪概念表征及其对行为的功能性影响](../../../articles/anthropic/2026/2f22c4fbcfb394f6f2e3/README.md) | [↗](https://www.anthropic.com/research/emotion-concepts-function) |
 
@@ -248,7 +248,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;06&#8209;27 | [Anthropic研究：用户如何使用Claude获得情感支持、建议与陪伴](../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.md) | [↗](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship) |
+| 2025&#8209;06&#8209;27 | [Anthropic 研究：用户如何将 Claude 用于情感支持、建议与陪伴](../../../articles/anthropic/2025/cd349dc891ab2a343d16/README.md) | [↗](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship) |
 | 2025&#8209;06&#8209;27 | [Project Vend：Claude Sonnet 3.7 经营自动小商店的实验](../../../articles/anthropic/2025/061ebbbb1492d56541a6/README.md) | [↗](https://www.anthropic.com/research/project-vend-1) |
 
 </details>

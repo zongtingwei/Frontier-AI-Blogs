@@ -1,30 +1,29 @@
 ---
 article_id: 999eb69e8466877542e8
-source_content_hash: cd791ef7205012c05797a616b0ea91b7bfb0e48430e1007b13fc8a6485496302
-source_summary_hash: b3e3021837b0c4a0e4ff63803def9d7ce7aff3a2093a3b93dcc14ca0c3b36037
-generated_at: '2026-11-13T10:56:35+00:00'
+source_content_hash: 9588c1d48abbd99aec7674d24fec31a7fa6448d729055ffab68d3133f0f4d3aa
+source_summary_hash: 08cdca822aefff671c74e4ff9ae12c784f7776324b3fb47fa175606263f85fa6
+generated_at: '2026-12-19T06:35:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: After integrating GPT‑3, users now receive original, custom scripts
-  for their business in seconds.
+source_anchor: users now receive original, custom scripts for their business in seconds
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:10+00:00'
-  input_hash: 3c4023169e07245a762c456879614bb9c7d8f42f29102b9abc37b46c65d85b60
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: cb4b01f9a22e755ded0a2cc91d187876ca90bb12f8ae26159c8e4dc62d43d2d2
 ---
 
-# Waymark: Using Fine-tuned GPT-3 to Generate Custom Ad Scripts
+# Waymark
 
-This article describes how video ad creation platform Waymark used fine-tuned GPT-3 to improve script generation, addressing the problem that industry templates and rule-based copy were too generic and still required heavy editing by users. After integration, users could receive original, custom scripts tailored to their business within seconds. A company executive said more business-relevant first drafts reduced editing time and helped businesses serving local advertisers save time and cost.
+Waymark's video ad platform, launched in 2017, let users easily create videos, but two-thirds still struggled with what to say, and its rule-based script tool produced overly generic output. After integrating a fine-tuned GPT-3, users receive original, custom scripts for their business in seconds, and editing time is noticeably reduced.
 
 ## Practical use
 
-Offers a practical reference for ad-creation products: turning business information into custom scripts to reduce the burden of starting from a blank page.
+Shows how GPT-3 was applied early on to marketing copy generation, and the product shift from DIY to done-for-you — useful reference for designing AI-powered service products.
 
 ## Evidence and limitations
 
-Claims about editing time, accuracy, and cost improvements rely mainly on company statements; the article does not disclose fine-tuning data, controlled evaluations, or actual ad campaign performance.
+This is an OpenAI customer case page; claims about time savings and copy relevance come from Waymark and its executives with no independent evaluation, and reflect only conditions at time of publication.
 
 [Source](https://openai.com/index/waymark)

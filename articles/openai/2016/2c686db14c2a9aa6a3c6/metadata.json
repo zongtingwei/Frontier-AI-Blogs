@@ -40,7 +40,7 @@
   "word_count": 745,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/team-update-august",
   "last_checked_at": "2026-12-19T02:22:16+00:00",
   "last_error": null,
@@ -115,5 +115,6 @@
   ],
   "page_published_at": "2016-08-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b47cd0bb60a0b5cebaa1e33483cedc4e32aaef8f70c49d2a68540fceb9b51dbb"
 }

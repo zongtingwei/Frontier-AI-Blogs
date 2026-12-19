@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "768b25f4d32bb604436a7bbf1e4ccc4f726f875a678d2c888d941fd13ba78bce",
   "word_count": 1067,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Generative AI helps us produce content at scale—text, image, video, even for our brand ads. That’s a huge leap in productivity across our in-house marketing team."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expedia-jochen-koedijk",
   "last_checked_at": "2026-12-19T02:21:10+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2025-05-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "66d21227a98a7a2f1f5077162adec33f7c688944e0f3a3f37daa2ecfa1b1170f"
 }

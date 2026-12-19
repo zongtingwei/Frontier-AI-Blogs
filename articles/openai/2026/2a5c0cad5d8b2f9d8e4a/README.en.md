@@ -4,14 +4,14 @@
 
 Published: 2026-08-10
 
-The article introduces Premium seats for ChatGPT Business, with five times the usage of Standard seats, removal of the five-hour usage limit, weekly resets, and support for mixing both seat types in one workspace and reassigning seats. At the time, Premium cost $125 per person per month, or the equivalent of $100 per month billed annually, with shared credits available after limits are reached; an August 25 update notes the seats had become available and the initial promotional credit offer had ended.
+OpenAI announced Premium seats for ChatGPT Business, offering 5x the usage of Standard seats, removal of the five-hour usage limit, and a predictable weekly usage reset. Premium is priced at $125 per user per month ($100 with annual billing), while Standard remains $25 per month ($20 annually). Workspace admins can mix both seat types in one workspace, upgrade or reassign seats, monitor usage, and manage billing and spend limits in one place.
 
 ## Practical use
 
-It gives enterprises point-in-time product facts for configuring seats by employee usage intensity, comparing subscription costs, and budgeting shared credits.
+Helps business decision-makers compare pricing and usage between the two seat types, configure seats by team member needs, and understand that when limits run out, workspace owners can add shared workspace credits for extra capacity.
 
 ## Evidence and limitations
 
-Prices, quotas, and availability reflect only the time points of the article and its updates. Removing the five-hour limit does not mean unlimited use, as weekly quotas and additional credit mechanisms still apply.
+Information reflects official reports as of the blog's publication; an update on August 25, 2026 noted the promotion granting workspace credits for early sign-ups has ended. Availability and pricing should be confirmed against current official information.
 
 [Source](https://openai.com/index/premium-seats-chatgpt-business)

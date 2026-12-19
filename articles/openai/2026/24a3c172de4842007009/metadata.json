@@ -29,11 +29,15 @@
   "page_published_at": "2026-05-07",
   "content_hash": "792d707b27af675c2ba2dc21f94ea0dd1daf40263ed4994d31b44170917dece5",
   "word_count": 1698,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "GPT‑Realtime‑2, our first voice model with GPT‑5‑class reasoning that can handle harder requests and carry the conversation forward naturally."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
   "last_checked_at": "2026-12-19T02:20:27+00:00",
   "etag": null,
@@ -46,5 +50,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "1be55f24c23d524d5f70b6c90f47e5f42f00f76280600579e79e536a6700e14a"
 }

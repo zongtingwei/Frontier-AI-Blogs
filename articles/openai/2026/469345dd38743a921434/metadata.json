@@ -26,11 +26,17 @@
   "page_published_at": "2026-04-22",
   "content_hash": "768e2afe645092d614387684c7e0607b80a4c0c31e4e7574dff7a21c43663d62",
   "word_count": 1780,
-  "tags": [],
+  "tags": [
+    "llm",
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "Agents are more probabilistic. They still operate within instructions, tools, and guardrails, but they use a model to interpret context, make bounded decisions, and adjust how they move through the work.",
+    "productivity": "They’re designed to be used for repeatable workflows—work you’d otherwise do manually, re-explaining the steps each time, and copying information between tools."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/workspace-agents",
   "last_checked_at": "2026-12-19T02:20:30+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "deca0cefe056347464f267fad0e9c44d2fe149907be8fc9349117acfaa56e1c0"
 }

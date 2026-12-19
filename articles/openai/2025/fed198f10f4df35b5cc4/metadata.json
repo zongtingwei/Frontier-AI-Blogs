@@ -27,9 +27,15 @@
   "language": "en-US",
   "content_hash": "161d975cfc2082c41d16bcb16316ed08db78387dcf9fb9e4905aa8029c0fe608",
   "word_count": 887,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an autonomous agent that can help developers and security teams discover and fix security vulnerabilities at scale",
+    "productivity": "Aardvark works alongside engineers, integrating with GitHub, Codex, and existing workflows to deliver clear, actionable insights without slowing development."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-aardvark",
   "last_checked_at": "2026-12-19T02:20:53+00:00",
   "last_error": null,
@@ -48,5 +54,6 @@
   "page_published_at": "2025-10-30",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6f758c9fcf5b9f060f8e31b61799797c6fd30c9513fd848054e402d4d2e8f3c2"
 }

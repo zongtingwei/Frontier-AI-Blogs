@@ -4,14 +4,14 @@
 
 Published: 2025-04-10
 
-The post introduces BrowseComp, an open-source benchmark of 1,266 questions with short, easily verifiable answers that are hard to locate, testing agents' ability to find cross-site clues, adjust search strategies, and reason persistently. In official evaluation, Deep Research scored 51.5% accuracy versus 1.9% for GPT-4o with browsing enabled, and more inference compute plus multiple samples also improved results; the design emphasizes hard-to-find, easy-to-verify questions, deliberately excluding open-ended long answers and ambiguity handling.
+OpenAI's blog introduces BrowseComp, an open-source benchmark of 1,266 questions with short, unique answers that are hard to find but easy to verify, with topics created by human trainers based on their interests. Questions passed three difficulty checks: they could not be solved by models available at the time (GPT-4o with and without browsing, o1, and an early deep research version), had no answers on the first page of five simple searches, and were hard for others to solve within ten minutes. In validation, human trainers with AI assistants disabled and a two-hour limit solved only 29.2% of questions (with 86.4% matching the reference answers). Model evaluation showed GPT-4o at 0.6% accuracy, 1.9% with browsing, o1 at 9.9%, and Deep Research at 51.5% (that model's training data was specifically targeted at BrowseComp-like tasks); Deep Research with 64 samples per question and best-of-N style aggregation improved accuracy by a further 15%–25%.
 
 ## Practical use
 
-Useful for designing hard-retrieval evaluations for browsing agents, comparing search strategies, compute budgets, and answer-selection methods, and for borrowing the short-answer plus verifiable-evidence question format.
+Readers can learn the benchmark's question construction method, difficulty criteria, and accuracy figures for various models, and researchers can obtain the benchmark from OpenAI's simple evals GitHub repository to evaluate browsing agents' information-finding ability.
 
 ## Evidence and limitations
 
-The benchmark does not represent everyday open-ended queries, and generalization is unclear. Deep Research was specifically trained to improve on such tasks, which must be considered in model comparisons.
+Questions are limited to short, single-correct answers, and the blog acknowledges the benchmark's relevance to open-ended real user query distributions is unclear. Evaluated models were those available at the time, so results reflect then-current capabilities; Deep Research's training data included BrowseComp-like tasks, possibly inflating its score. The blog also asked that dataset examples not be posted online in text or image form to avoid training-corpus leakage.
 
 [Source](https://openai.com/index/browsecomp)

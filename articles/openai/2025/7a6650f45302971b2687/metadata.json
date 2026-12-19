@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "ea012c9388a524148606e78dccd10aa2d8a12b29a33b388a8d0303a7e9c9f602",
   "word_count": 1091,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "over 80% of employees became active weekly users within three months, creating more than 1,600 GPTs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mixi",
   "last_checked_at": "2026-12-19T02:21:03+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2025-08-20",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2a326b6104e013c9c428831148b1250024853610f55b17147ac0e216fe8f6f57"
 }

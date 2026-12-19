@@ -1,22 +1,28 @@
 ---
 article_id: 4e56c7312349a760a0ed
-source_content_hash: 33253d100d223eaa4f7ce53195f8d9a0567e6426baf0c553d0e264d7be55e3fb
-generated_at: '2026-11-13T06:13:14+00:00'
+source_content_hash: b66be411baa822ec1ff73be5149891f7f3fedf86622668c6d7d78d270bf3be75
+generated_at: '2026-12-19T06:31:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ef8d1a344580e0
-source_anchor: GPT‑4.1 handles most real-time voice and chat traffic. GPT‑5.6 Luna
-  remains in the production stack
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b66be411baa822ec1ff7
+source_anchor: Ringg’s agents now handle more than 7 million connected calls each
+  month
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:00+00:00'
+  source_content_hash: b66be411baa822ec1ff73be5149891f7f3fedf86622668c6d7d78d270bf3be75
+  reading_scope: full_text
 ---
 
-# Ringg 借助 OpenAI 实现最高65%的客户请求自动解决率
+# Ringg 基于 OpenAI 模型的客服 AI 代理平台案例
 
-文章介绍 Ringg 通过模型路由、企业知识检索和工具编排，构建覆盖语音、聊天、WhatsApp 与网页的客服代理，并在需要时携带摘要转交人工。公司报告每月处理超过700万通接通电话，常规请求最高65%无需人工介入；部分实时任务迁移至 GPT‑5.6 Luna 后模型成本降低约90%，但多数实时流量仍由 GPT‑4.1 处理。
+博客介绍 Ringg 是面向印度大型消费企业的语音与聊天代理平台，用 GPT-5.6 等模型覆盖语音、聊天、WhatsApp 和网页渠道。其代理每月处理超过 700 万通接通电话，最多可自动解决 65% 的常规客户请求，平均客户满意度为 4.8。公司将部分实时工作负载从 GPT-4.1 迁移到 GPT-5.6，模型成本降低约 90%，并通过生产评测、分模型路由和约 8 万 token 上下文摘要等机制维持质量。
 
-**阅读价值：**提供多模型分工、历史对话评测、小流量上线、长上下文摘要和故障切换的客服系统实践参考。
+**阅读价值：**可了解多模型按任务路由、离线评测加小流量灰度上线、端点延迟监控等企业级代理部署实践，以及 Policybazaar、Practo、Groww 等客户的具体成效数据，供搭建多渠道客服代理系统参考。
 
-**证据与限制：**解决率、成本及满意度均为企业案例报告，不同客户指标口径不一；90%降本仅针对选定任务的模型成本，浏览器代理及跨渠道上下文层仍属开发方向，医疗预约案例不代表临床疗效。
+**证据与限制：**数据为 OpenAI 发布的厂商自报案例，成本降低 90% 仅适用于选定工作负载，分辨率与客户成效为相关企业报告，未提供独立审计；浏览器代理与跨渠道上下文层当时仍在开发中。
 
 [原文](https://openai.com/index/ringg)

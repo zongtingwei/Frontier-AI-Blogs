@@ -4,14 +4,14 @@
 
 Published: 2026-01-29
 
-Anthropic ran a randomized controlled trial with 52 mostly junior software engineers, comparing learning of the unfamiliar Python library Trio with or without AI assistance. The AI group averaged 50% on immediate quizzes versus 67% for the no-AI group, a significant gap largest on debugging questions; the AI group was about two minutes faster on average, a non-significant speed difference. Qualitative analysis of interaction recordings found that follow-up explanations and conceptual questions correlated with higher scores, while heavy delegation of generation or debugging correlated with lower scores.
+Anthropic ran a randomized controlled trial with 52 mostly junior software engineers who use Python weekly, randomly assigning them to learn the unfamiliar Trio library either with a sidebar AI assistant or by writing code unaided. The AI group completed tasks about 2 minutes faster on average (not statistically significant) but scored 50% vs 67% on quizzes (Cohen's d=0.738, p=0.01), with the largest gap on debugging questions. Qualitative analysis identified six interaction patterns: delegation to AI, gradual reliance on AI, and iterative AI debugging averaged below 40%, while generate-then-understand, code explanation blends, and conceptual questioning averaged above 65%.
 
 ## Practical use
 
-Informs coding training and team AI usage norms: preserve conceptual explanation, independent debugging, and comprehension checks when pursuing delivery speed, and measure task completion and skill formation separately.
+Helps developers and managers understand how different AI usage styles relate to learning outcomes: they can favor high-scoring patterns like conceptual questioning and asking for explanations after generation, while avoiding full delegation, and use this to design team norms for AI-assisted learning.
 
 ## Evidence and limitations
 
-The sample is small and the task limited to learning an unfamiliar library; the quizzes reflect only short-term understanding, so no claim of long-term skill degradation or harm to all coding tasks follows. The interaction-pattern analysis is a correlational observation and does not establish that questioning styles caused the score differences.
+The sample is small (52 people), mostly junior engineers, and covers a single Python library task taken once. Quizzes were administered immediately after the task, so long-term skill development is not predicted, and the interaction patterns correlate with outcomes rather than establishing causation.
 
 [Source](https://www.anthropic.com/research/AI-assistance-coding-skills)

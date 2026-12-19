@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "39955b1a9b45a0115cdfcbb58f338855246ab59f0ef1334c6c26770cafc27fed",
   "word_count": 925,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Superhuman’s goal is to reduce the time spent managing inboxes."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/superhuman",
   "last_checked_at": "2026-12-19T02:21:32+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a190dc195543732ccdc266224f96ca698577c42b8463144d35e0010fae0aa964"
 }

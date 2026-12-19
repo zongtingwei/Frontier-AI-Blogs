@@ -1,22 +1,28 @@
 ---
 article_id: 5838a1fb2a7322c084d7
-source_content_hash: bf1c90b493844d098950aab07c300ac60882464d4c991c929531ce1cd1ea50d8
-generated_at: '2026-11-13T06:39:04+00:00'
+source_content_hash: e1749b89203092a134626e352c7f1cb7de5f46f8f768212477a428cd3ab15687
+generated_at: '2026-12-19T06:33:07+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 234f9fb7131acb
-source_anchor: Genmab now has more than 100 custom GPTs that help with everything
-  from drafting documents
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e1749b89203092a13462
+source_anchor: they’ve launched “AI Everywhere” to give ChatGPT access to almost everyone
+  at the company
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:06+00:00'
+  source_content_hash: e1749b89203092a134626e352c7f1cb7de5f46f8f768212477a428cd3ab15687
+  reading_scope: full_text
 ---
 
-# Genmab 推出“AI Everywhere”计划
+# Genmab 推出“AI Everywhere”计划：ChatGPT 企业版在公司内推广
 
-文章介绍生物技术公司 Genmab 将 ChatGPT Enterprise 从首批1000名员工扩展至超过2000个许可，并部署逾100个定制 GPT，用于文档起草、科学文献摘要和数据分析。公司还探索用 GPT‑4o 核查医学出版物引用、生成临床试验文档，以及通过多角色和反向翻译改进科学文档翻译；员工调查自报平均每周节省3.5小时。
+博客介绍，生物技术公司 Genmab 先向 1,000 名员工部署 ChatGPT Enterprise，随后推出“AI Everywhere”计划，发放超过 2,000 份许可，让公司几乎全员可用。公司已建立 100 多个自定义 GPT，用于起草文档、总结科学文献和数据分析；用 GPT-4o 解读含图像、文字和数字的复杂文档以核验医学事务出版物中的事实引用，并开展临床试验文档创建项目（包括临床研究报告 CSR、患者安全叙述和 IND 申请）；基于 OpenAI 模型开发的 AI Translator GPT 通过模拟译者、编辑和生物内容专员角色并辅以反向翻译和经日语的过渡语言方法，将翻译时间从数周缩短到数小时或数分钟。员工调查报告平均每周节省 3.5 小时，人均每周约 120 次 ChatGPT Enterprise 对话。
 
-**阅读价值：**为生物医药企业提供从员工培训到文献处理、翻译和临床文档辅助的应用案例，可参考其反馈迭代及定期安全与隐私审查做法。
+**阅读价值：**了解生物制药企业规模化引入 ChatGPT Enterprise 的路径：从 1,000 人试点扩展到 2,000 多份许可，借助“把职位描述发给 ChatGPT 问它能帮什么”的起步方法和配套培训推动采用；其自定义 GPT 用途、临床试验文档生成流程和多层角色翻译流程可作为同类组织设计 AI 应用场景的参考。
 
-**证据与限制：**节时数据来自员工自报，翻译准确性和文档质量缺少独立对照评估；文章描述的是办公与研发文档辅助，不是抗体疗效、湿实验成功率或临床获益证据。
+**证据与限制：**效率数据（每周平均节省 3.5 小时、人均每周 120 次对话）来自公司内部员工调查和官方报告，属企业自报结果；博客未报告临床文档生成结果的验证情况或疗效相关数据；原文为 OpenAI 发布的客户案例，表述以当时公司介绍为准。
 
 [原文](https://openai.com/index/genmab)

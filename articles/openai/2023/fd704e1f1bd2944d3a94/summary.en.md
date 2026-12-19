@@ -1,29 +1,30 @@
 ---
 article_id: fd704e1f1bd2944d3a94
-source_content_hash: 98df3fdf3ff94c793321d673c82b6bb6377d139d563b72f3f9e6ce55794235fd
-source_summary_hash: d579a0407b972df1009242dd1bdb906b6d5b21ff08692daca26385f0e788b733
-generated_at: '2026-11-13T10:56:11+00:00'
+source_content_hash: 30d4a7fba179a05f56c7f4c7ad2a4a2a6f003b946bdab13d9d11666993349753
+source_summary_hash: 87e83d253e79a744237d7d0d39bc70bebc51b54cae8282fa7204d455ca0230c1
+generated_at: '2026-12-19T06:35:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In just a few clicks, the platform categorizes data into themes
+source_anchor: summarization compresses information, while analysis adds context for
+  better comprehension
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: e86375f707b59db7ae5df319a07d28961ccd2df19bd380557977e733421e1edd
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: 0fcf844f5f7e2f0f6337028051fee02a7b63b8a8cae2bef4867e564839d36e35
 ---
 
-# Viable: Using Language Models to Analyze Customer Feedback
+# Viable: A GPT-4 Fine-Tuned Platform for Analyzing Unstructured Customer Feedback
 
-The article describes how Viable uses OpenAI language models and GPT-4 to analyze support tickets, reviews, and transcripts, stressing that analysis must understand context to handle sarcasm, negation, and customer sentiment. At the time, the platform categorized feedback into themes via integrations and continuous syncing, offering weekly trend changes, churn risk, and responder profile analysis, with the ability to ask questions about the data. Case examples claimed customers saved analysis hours and reduced tickets and churn, but no standardized effectiveness measurement was provided.
+The blog describes how Viable fine-tunes OpenAI's LLM (now GPT-4) to categorize unstructured data such as customer feedback, support tickets, and call transcripts by theme, distinguishing summarization tasks from comprehension tasks and noting that summaries can lose context like sarcasm and negation. The platform syncs data continuously via integrations with Zendesk, Intercom, and Gong, offering weekly comparative analysis, churn risk, and user profiles of feedback providers, and supports asking complex questions of the data for insights. According to the blog, customers can save nearly 1,000 hours of manual analysis per year while reducing ticket volume and churn.
 
 ## Practical use
 
-Serves as a reference for building a customer feedback analysis pipeline, especially for linking theme changes and user context to product roadmap decisions.
+Shows how an enterprise uses GPT-4 for theme categorization of customer feedback, weekly trend analysis, and churn risk assessment, and explains the differences in training data and model choice between summarization and deeper analysis.
 
 ## Evidence and limitations
 
-The evidence is vendor case studies and self-reported customer results, lacking independent controls, accuracy metrics, and causal validation. The original text does not specify fine-tuning details, so it cannot be concluded that GPT-4 itself was fine-tuned.
+The content is a company case page with Viable's own claims and customer testimonials; reported outcomes such as hours saved and reduced ticket volume are self-reported by Viable and its customers without independent verification.
 
 [Source](https://openai.com/index/viable)

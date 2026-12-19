@@ -4,14 +4,14 @@
 
 Published: 2025-10-30
 
-Aardvark, a GPT-5-driven tool then in private beta, assists vulnerability discovery and fixing through repository threat modeling, commit scanning, sandboxed validation, and Codex patch suggestions. Official reports state it identified 92% of known and artificially inserted vulnerabilities on a specific benchmark of repositories, with ten CVEs issued for open-source findings; a later page update notes that in March 2026 the tool was renamed Codex Security and launched as a research preview.
+OpenAI introduces Aardvark, a GPT-5-powered autonomous security research agent that finds and fixes vulnerabilities in code repositories. It builds threat models from full-repo analysis, scans commit-level changes, verifies exploitability in a sandbox, and uses Codex to generate patches for human review. It had run for months on OpenAI's internal codebase and with external beta partners, identified 92% of known and synthetically injected vulnerabilities in a 'golden' repository benchmark, and ten responsibly disclosed vulnerabilities in open-source projects received CVE numbers.
 
 ## Practical use
 
-Security teams can use it as a reference for continuous vulnerability analysis workflows, especially the design combining exploitability validation, patch suggestions, and human review.
+Readers can learn the agent's four-stage workflow (analysis, commit scanning, sandbox verification, patch generation) and how it differs from traditional fuzzing and software composition analysis; security teams can see how sandbox verification reduces false positives and how Codex patches fit into existing GitHub workflows.
 
 ## Evidence and limitations
 
-The 92% figure is a detection result on a specific benchmark without full sample composition or false-positive rates, and cannot be extrapolated to all repositories. CVE numbers also do not indicate the severity of all findings or the effectiveness of fixes.
+The 92% detection rate comes from a 'golden' repository benchmark and does not equal real production performance; CVE counts and the 1.2% commit-introduced vulnerability rate are company-reported. The product was in private beta (later updates say it was renamed Codex Security and launched as a research preview), with actual availability and performance subject to official follow-up releases.
 
 [Source](https://openai.com/index/introducing-aardvark)

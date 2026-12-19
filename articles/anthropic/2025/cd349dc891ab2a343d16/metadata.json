@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-18T17:12:33.282Z",
-  "last_attempt_at": "2026-11-19T03:43:11+00:00",
+  "last_attempt_at": "2026-12-19T06:27:51+00:00",
   "title": "How people use Claude for support, advice, and companionship ",
   "published_at": "2025-06-27",
   "date_source": "structured_metadata",
@@ -27,22 +27,22 @@
     "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf"
   ],
   "language": "en",
-  "content_hash": "ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1",
-  "word_count": 3296,
+  "content_hash": "37afaec9a5e67acc4a6fbbc1e0e8f69f49004cee0f2065a0105f61f37d4c0a75",
+  "word_count": 3004,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Claude rarely pushes back in counseling or coaching chats—except to protect well-being"
+    "llm": "we provide early large-scale insight into the *affective use* of Claude.ai"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
-  "last_checked_at": "2026-11-19T03:43:12+00:00",
+  "last_checked_at": "2026-12-19T06:27:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:52+00:00",
-  "content_updated_at": "2026-11-14T03:26:58+00:00",
+  "content_updated_at": "2026-12-19T06:27:53+00:00",
   "path": "articles/anthropic/2025/cd349dc891ab2a343d16",
   "resource_links": [
     {
@@ -64,6 +64,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "62da549ec36afca37f18b84aaedeb9d4ee99b445a6448ab60d0c1ad6f43d5d27",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "450712ea798981359ccab5a5cbc4bdde188db80c0286ea2bcb56d7661110d8af"
 }

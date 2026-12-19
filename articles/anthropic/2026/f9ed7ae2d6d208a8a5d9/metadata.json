@@ -31,8 +31,9 @@
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:11+00:00",
   "content_updated_at": "2026-12-19T02:19:11+00:00",
-  "path": "articles/anthropic/2026/f9ed7ae2d6d208a8a5d9"
+  "path": "articles/anthropic/2026/f9ed7ae2d6d208a8a5d9",
+  "classification_input_hash": "71159fd2b9a39ed21a5f7bb7aa8dd9b631d4102429c88663ff2ec2156cba1b63"
 }

@@ -1,22 +1,27 @@
 ---
 article_id: 6169e1317387fa82f4f6
-source_content_hash: 522202d2d607b897a1872ed94410ed56de089dd1bb3aede939fd3ad7923d05f3
-generated_at: '2026-11-13T06:39:08+00:00'
+source_content_hash: b0f9a3be08e62c6c3b48f07c9c4b49a248381fe1b5c90cae4309d3ce09a03720
+generated_at: '2026-12-19T06:33:02+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9d93e041df99f7
-source_anchor: By July, ASU had received over 400 proposals, with more than 200 projects
-  activated
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b0f9a3be08e62c6c3b48
+source_anchor: ASU had received over 400 proposals, with more than 200 projects activated
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:02+00:00'
+  source_content_hash: b0f9a3be08e62c6c3b48f07c9c4b49a248381fe1b5c90cae4309d3ce09a03720
+  reading_scope: full_text
 ---
 
-# 亚利桑那州立大学借助 ChatGPT 推进个性化学习与研究
+# 亚利桑那州立大学用 ChatGPT Edu 推进个性化教学与研究
 
-文章介绍亚利桑那州立大学通过 AI 创新挑战征集教学、公益研究和工作流程改进方案，将 ChatGPT 引入校园；截至当年7月，已收到逾400份提案，启动逾200个项目。案例包括学术写作反馈、模拟医患沟通，以及改写研究招募材料以提高可读性，同时强调学生隐私、研究知识产权与跨学科数据治理。
+博客介绍亚利桑那州立大学（ASU）通过 AI Innovation Challenge 在教学、科研和运营中部署 ChatGPT Edu：2024年2月面向教职工征集提案，截至7月收到超过400份提案，激活超过200个项目，覆盖大部分院系。具体案例包括提供实时反馈的学术写作辅助项目、供健康科学学生练习医患对话的聊天机器人'Sam'，以及帮助招募研究参与者的 GPT 工具。
 
-**阅读价值：**为高校提供从师生需求征集、项目试点到治理协作的实施参考，并展示写作辅导、沟通训练和科研招募等具体切入点。
+**阅读价值：**了解高校如何通过校内提案征集机制规模化引入 ChatGPT，以及个性化学习、医患沟通练习、研究参与者招募等具体应用场景的做法。
 
-**证据与限制：**项目规模与使用体验来自校方陈述，未提供对照研究或量化学习效果；模拟医患沟通属于教学训练，不构成临床效果证据。
+**证据与限制：**内容基于 OpenAI 与 ASU 的官方报道和校方人员自述，项目效果以定性反馈为主，缺乏独立评测数据；产品表述为当时情况，不代表当前可用状态。
 
 [原文](https://openai.com/index/asu)

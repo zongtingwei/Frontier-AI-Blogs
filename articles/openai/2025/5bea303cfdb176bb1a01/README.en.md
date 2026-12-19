@@ -1,17 +1,17 @@
-# GPT‑5.1: A smarter, more conversational ChatGPT
+# GPT-5.1: A smarter, more conversational ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-11-12
 
-The article introduces GPT‑5.1 Instant and Thinking: Instant emphasizes more natural communication, instruction following, and thinking on demand; Thinking allocates reasoning time more finely—faster on simple questions, more effort on complex ones—with less jargon. OpenAI also announced updated ChatGPT tone presets and experiments with granular controls for conciseness, warmth, and emoji frequency, with personalization settings applying immediately to existing conversations. At the time, the model rolled out by user plan in batches, with Auto continuing to choose models automatically.
+OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking. Instant has a warmer default tone, better instruction following, and adaptive reasoning that thinks before answering hard questions; Thinking adjusts thinking time to question complexity, with the company reporting roughly twice as fast on the fastest tasks and twice as slow on the slowest tasks across a representative task distribution, plus less jargon. Both roll out to paid users (Pro, Plus, Go, Business) starting the same day, then to free and logged-out users, with API access later that week. Tone presets were updated (new Professional, Candid, Quirky) and experiments allow direct control of conciseness, warmth, emoji frequency, and similar traits.
 
 ## Practical use
 
-Helps users distinguish the two models' interaction positioning and learn how to adjust answer style via presets, custom instructions, and granular preferences.
+Helps ChatGPT users understand the differences between the two GPT-5.1 models, the rollout schedule, the three-month retention of older GPT-5 versions, and API model names, so they can pick a model and adjust tone preferences.
 
 ## Evidence and limitations
 
-Speed claims are based on a specific task distribution and the Standard thinking setting and should not be read as faster on all requests; math and coding improvements are not given specific scores in the text. Rollout pacing, legacy-model retention periods, and experimental features reflect arrangements at the time.
+Speed comparisons and benchmark improvements are company-reported figures; the personalization fine-tuning features are gradually rolled-out experiments limited to some users; deployment plans reflect the blog's publication date.
 
 [Source](https://openai.com/index/gpt-5-1)

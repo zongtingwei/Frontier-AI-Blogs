@@ -4,14 +4,14 @@
 
 Published: 2026-09-16
 
-The article describes how the ChatGPT admin console at the time aggregated usage, cost, task categorization, and code contribution data from ChatGPT Work and Codex, with plugins and an API for reporting and integration with business data. The author suggests defining business goals and baselines first, then assessing benefits while counting review/correction time, training, and ongoing support costs; a sales research example yields a hypothetical 245% annual ROI, stressing that saved hours still need to convert into actual business value.
+This post covers the analytics features in ChatGPT's Admin Console: a Usage view aggregating active users, credits, and token usage for ChatGPT Work and Codex; an Insights view that classifies sampled messages into use cases and tasks via a task classifier and shows credit share by model, Reasoning, Speed, plugins, and Skills; and an Outcomes view tracking Codex's contributions to merged commits and lines of code. It also offers a five-question checklist for value assessment and a hypothetical sales-account-research ROI example (5,520 hours × 50% × $75 = $207,000, minus $60,000 in costs for an illustrative 245% ROI). Customer-reported results from 1Password, ATV Big Air Tour, and Playco are also cited.
 
 ## Practical use
 
-Provides actionable steps for evaluating AI investment, helping business leaders link usage volume and costs to metrics like delivery time, quality, revenue, or profit.
+Admins can follow the post's steps to understand adoption, identify low-usage teams, target training on model choice and plugin usage, and set baselines and metrics with business owners. The five-question checklist can be used directly to plan workflow value assessments.
 
 ## Evidence and limitations
 
-The screenshots and the sales ROI example are demonstration or hypothetical data, and capacity value is not realized revenue. Task categorization is based on message samples, code contribution alone does not prove quality gains, and customer benefit estimates were not a uniform independent experiment.
+All screenshots use demo data, and the ROI calculation is a hypothetical illustration reflecting only estimated capacity value, excluding potential gains like win rates or deal size. Customer outcomes (e.g., 1Password's 553% ROI, Playco's 50% reduction in manual fixes) are company-reported and illustrative.
 
 [Source](https://openai.com/index/how-to-connect-ai-usage-to-business-value)

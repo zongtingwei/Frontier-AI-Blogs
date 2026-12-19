@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/life-sciences.md)
 
-**326 blog posts** · English summaries and archived originals
+**327 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 67 |
+| [2026](#2026) | 68 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,13 +23,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 67 blog posts</summary>
+<summary>View 68 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 12 blog posts</summary>
+<summary><strong>2026-12</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;18 | [Google’s 2026 review of research and AI applications](../../../articles/google/2026/4f3661a5955767928c8c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) | [Chinese](../../../articles/google/2026/4f3661a5955767928c8c/README.md) |
 | 2026&#8209;12&#8209;17 | [EmbeddingGemma for Biomedicine for Local Multimodal Retrieval](../../../articles/google/2026/4b512fbdde871c84489d/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) | [Chinese](../../../articles/google/2026/4b512fbdde871c84489d/README.md) |
 | 2026&#8209;12&#8209;16 | [Google Earth AI Adds Predictive Support for Outbreak Resilience](../../../articles/google/2026/11371d5175f359ec60c7/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience) | [Chinese](../../../articles/google/2026/11371d5175f359ec60c7/README.md) |
 | 2026&#8209;12&#8209;15 | [Case Studies and Evidence for Gemini 4 in Agentic Scientific Workflows](../../../articles/google/2026/a97f5886210b87424268/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [Chinese](../../../articles/google/2026/a97f5886210b87424268/README.md) |

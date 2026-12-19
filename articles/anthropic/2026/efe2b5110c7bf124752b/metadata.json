@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-18T17:12:33.279Z",
-  "last_attempt_at": "2026-11-19T03:42:58+00:00",
+  "last_attempt_at": "2026-12-19T06:27:50+00:00",
   "title": "Coding agents in the social sciences",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
@@ -34,22 +34,22 @@
     "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf"
   ],
   "language": "en",
-  "content_hash": "a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e",
-  "word_count": 2775,
+  "content_hash": "bc3f7d3651259a02c1b44724bb557237433e479b7218bcde311229b0b9e7848f",
+  "word_count": 2628,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "97% of coding agent users and 77% of other AI users report using it to generate code. Next most common is editing prose, followed by asking for methods advice and background on prior research."
+    "productivity": "Coding agent users are starting more projects, posting more working papers, submitting more grants, and possibly sending out more conference submissions."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
-  "last_checked_at": "2026-11-19T03:42:59+00:00",
+  "last_checked_at": "2026-12-19T06:27:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
-  "content_updated_at": "2026-11-14T03:27:14+00:00",
+  "content_updated_at": "2026-12-19T06:27:51+00:00",
   "path": "articles/anthropic/2026/efe2b5110c7bf124752b",
   "resource_links": [
     {
@@ -63,6 +63,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "2041e8516aaa717e3a058f0f252121221cbea56dae40724526bbbe1c1886149d",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "4df22e2c10e2d06eca5e82b79c9174208d5e0f36b7008112112a603f544ae98f"
 }

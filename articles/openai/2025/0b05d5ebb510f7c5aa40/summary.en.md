@@ -1,30 +1,30 @@
 ---
 article_id: 0b05d5ebb510f7c5aa40
-source_content_hash: 2fd8a685eee418b99a30c0e5d48f77b117a0c691d8a6a8c3415207dca15e39b2
-source_summary_hash: b393757789f5d36f52ce94b59fda4ba51643f0a68035c5f5e0484514e843c060
-generated_at: '2026-11-13T10:56:15+00:00'
+source_content_hash: 7f4c2ff33408a754933508ac7a7c252094a38753d8223c2bda883e0f5fccac07
+source_summary_hash: 430e9bbcfdb622f9b7f28623e06099d11f4c4d77d42759988f5ec0c06a37c90c
+generated_at: '2026-12-19T06:35:17+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'This approach is what the team calls **context engineering**: assembling
-  the right evidence *before* generation begins.'
+source_anchor: Built on GPT‑5 and the Responses API, the system now runs a coordinated
+  workflow
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:56:16+00:00'
-  input_hash: 0918bcacd3992a66dba0cfdc5873364691016c8d18ab28b6428cf1acce557cf0
+  checked_at: '2026-12-19T06:36:53+00:00'
+  input_hash: 9878b9970d2fb9b3f4aad5772171e575638f41837f5e34f39b5009f643a51450
 ---
 
-# Consensus uses GPT-5 and the Responses API to turn weeks of research into minutes
+# Consensus uses GPT-5 and the Responses API to complete weeks of research in minutes
 
-Consensus built a Scholar Agent using GPT-5 and the Responses API, splitting literature research into four agent roles: planning, retrieval, reading, and synthesis. The system organizes papers, metadata, and key findings into a traceable evidence package before generation, and declines to answer when no research meets its quality threshold. The team reports that in early evaluations GPT-5's tool calling and planning were more stable, and the product has been extended to clinical evidence retrieval.
+Consensus built Scholar Agent, a multi-agent research assistant powered by GPT-5 and the Responses API, covering search and synthesis across over 220 million papers. The system uses four specialized agents (planning, searching, reading, analysis) working together, with each answer accompanied by a traceable research context pack. Internal evaluations showed GPT-5 outperforming GPT-4.1, Sonnet 4, and Gemini 2.5 Pro on tool-calling accuracy and planning stability. The product uses a direct-sales strategy for researchers, has over 8 million users, revenue grew 8x in a year, and a Medical Mode for clinicians has launched.
 
 ## Practical use
 
-Offers an architecture reference for literature research assistants, especially role decomposition, pre-generation evidence assembly, citation traceability, refusal conditions, and cross-agent evaluation.
+Shows how multi-agent architectures with narrow role assignments can reduce hallucinations, and how context engineering (generating an evidence pack before the answer) is implemented in a research retrieval product; also useful for comparing the Responses API vs. Chat Completions on sub-agent call control, reliability, and cost.
 
 ## Evidence and limitations
 
-The speed, reliability, and model comparison claims come from a vendor case study, and the text does not provide full evaluation design. The medical retrieval feature does not constitute clinical efficacy validation, and agents for tasks like experiment reproduction remain future directions.
+The content is self-reported by OpenAI and the company; the evaluation comparison lacks third-party verification and specific metrics are not published. The efficiency claim (weeks-long tasks reduced to minutes) is an official report, not independently verified, and product availability and future evolution depend on official updates.
 
 [Source](https://openai.com/index/consensus)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "dd84555ffcf2789a383e09124592503d8841b462d13253b593972b3b3e315d30",
   "word_count": 919,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new diligence AI tool takes a first pass by combing through thousands of pages, identifying relevant documents and automatically grouping them together based on themes and issues."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ropes-gray-ai-diligence",
   "last_checked_at": "2026-12-19T02:19:49+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "541061e524f9ca3ff1604820f9d9e8e6fedaf4126a1248f4789f49d68cce609d"
 }

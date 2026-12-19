@@ -4,14 +4,14 @@
 
 Published: 2018-03-07
 
-The article introduces Reptile, a meta-learning algorithm that repeatedly samples tasks, performs multiple optimization steps on each, and shifts shared initial parameters toward the task-trained parameters, learning an initialization suited for few-shot adaptation. The algorithm requires neither unrolled optimization graphs nor second derivatives and is closely related to first-order MAML updates. The authors report performance comparable to MAML on Omniglot and Mini-ImageNet few-shot classification, with faster convergence due to lower update variance.
+The post introduces Reptile, a simple meta-learning algorithm that repeatedly samples tasks, runs stochastic gradient descent on each, and updates the initial parameters toward the final parameters learned on that task. Unlike MAML, it does not unroll the computation graph or compute second derivatives, only requiring black-box calls to optimizers like SGD or Adam, lowering compute and memory cost. Experiments show Reptile performs similarly to MAML on the Omniglot and Mini-ImageNet few-shot classification benchmarks and converges faster due to lower update variance.
 
 ## Practical use
 
-Offers a simple-to-implement few-shot learning baseline; with public implementations, one can study relationships between within-task update steps, gradient combinations, and initialization generalization.
+Useful for understanding the principles of first-order meta-learning methods and their implementation differences. Official open-source code is available on GitHub: a TensorFlow implementation with Omniglot and Mini-ImageNet reproduction, plus a minimal PyTorch few-shot sine regression example for reproducing experiments or learning meta-learning programming.
 
 ## Evidence and limitations
 
-Evidence comes mainly from the few-shot classification benchmarks and examples in the paper, and does not guarantee universal superiority over MAML across tasks. A single task update is equivalent to joint training and does not yield the meta-learning effects of multi-step updates described in the paper.
+Performance comparisons cover only the Omniglot and Mini-ImageNet few-shot classification benchmarks, not other tasks or larger datasets. The algorithm needs k>1 update steps to work—with k=1 it degenerates to joint training—and learns almost nothing on tasks where zero-shot learning is impossible. The blog's discussion of SGD generalization is presented as interpretive, and the description of Reptile's relation to first-order MAML was revised after reader feedback.
 
 [Source](https://openai.com/index/reptile)

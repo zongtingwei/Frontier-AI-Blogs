@@ -1,22 +1,27 @@
 ---
 article_id: 078f0d540d88f110b4f1
-source_content_hash: 8b399cef3ae6e7ba48bf6306bf27f8b67b33466be76d88fc94e5e29ef793d9e8
-generated_at: '2026-11-13T06:22:56+00:00'
+source_content_hash: 89730e971ba8e366cfae6f7bb3862fbef9aafd646460a7896a55f2886bf98ac3
+generated_at: '2026-12-19T06:31:53+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d8b9278b977c4a
-source_anchor: best-of-ten model submissions ranked above the 95th percentile of human
-  experts on the prediction task
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 89730e971ba8e366cfae
+source_anchor: GPT‑Rosalind outperforms GPT‑5.4 on 6 out of 11 tasks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:53+00:00'
+  source_content_hash: 89730e971ba8e366cfae6f7bb3862fbef9aafd646460a7896a55f2886bf98ac3
+  reading_scope: full_text
 ---
 
-# 面向生命科学研究的 GPT‑Rosalind 发布介绍
+# GPT‑Rosalind 发布：面向生命科学研究的专用模型
 
-文章介绍面向生物学、药物发现和转化医学的 GPT‑Rosalind，用于证据整合、假设生成、实验规划和工具密集型分析。官方报告其在 LABBench2 的十一项任务中有六项优于 GPT‑5.4，并在未公开 RNA 序列任务中取得较高的人类专家百分位成绩；配套 Codex 插件连接五十多个工具和数据来源。后续更新记录该模型当时已结束研究预览，通过可信访问计划面向全球符合资格的组织开放。
+OpenAI 介绍其面向生物学、药物发现和转化医学的前沿推理模型 GPT‑Rosalind，用于文献综述、序列到功能解释、实验规划与数据分析等多步科研工作流。评测显示：在 BixBench 上获得已公开分数模型中的领先表现；在 LABBench2 的 11 项任务中有 6 项超过 GPT‑5.4，其中 CloningQA 提升最明显；与 Dyno Therapeutics 合作，使用未公开序列进行 RNA 序列到功能的预测与生成，在 Codex 中 best-of-ten 提交分别达到人类专家第 95 百分位（预测）和约第 84 百分位（生成）。模型通过可信访问计划提供给符合条件的机构，并提供含 50 多个公共数据库与工具的 Life Sciences research plugin for Codex。
 
-**阅读价值：**为科研团队评估领域模型与数据库、分析工具的协作方式提供参考，尤其适合梳理文献检索、序列分析和实验规划等多步骤工作流。
+**阅读价值：**了解该模型在分子、蛋白质、基因和通路相关推理任务上的官方评测结果与具体基准分数，可用于评估其是否适合文献综合、假设生成、实验规划和生物信息学分析等科研工作流；还可参考其插件连接的科学工具与数据源，以及可信访问的申请条件。
 
-**证据与限制：**RNA 结果采用十次提交取最佳，与 57 个历史专家成绩比较，不能解释为单次稳定表现；这些是计算评测，未证明湿实验成功、药物研发周期缩短或临床疗效。
+**证据与限制：**所有性能数据为 OpenAI 自报评测结果，其中 Dyno 任务对比的是 AI-bio 领域人类专家历史分数，不代表湿实验验证或临床结果；模型初期仅面向符合条件的美国 Enterprise 客户开放，且有资格、治理与安全审查限制；博客中对加速药物发现（美国通常需 10 至 15 年）的描述为预期展望，非已验证效果。
 
 [原文](https://openai.com/index/introducing-gpt-rosalind)

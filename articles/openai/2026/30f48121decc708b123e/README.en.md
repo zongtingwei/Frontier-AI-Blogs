@@ -1,17 +1,17 @@
-# Previewing GPT‑5.6 Sol: a next-generation model
+# Previewing GPT-5.6 Sol: a next-generation model
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-06-26
 
-The article introduces a limited preview of the GPT-5.6 series, with Sol, Terra, and Luna corresponding to flagship, everyday balanced, and low-cost tiers, plus a new max reasoning intensity and an ultra mode that uses subagents. The authors report gains for Sol on coding, biological analysis, and cybersecurity benchmarks, alongside layered safeguards including real-time classification, account vetting, and automated red-teaming. At the time, the models were available through the API and Codex only to selected trusted partners, and the article also announced pricing, caching rules, and plans to broaden access.
+OpenAI's blog previews the GPT-5.6 series: flagship model Sol, balanced model Terra (2x cheaper than GPT-5.5), and low-cost model Luna, with API and Codex access limited to a small set of trusted partners during preview. Sol introduces a max reasoning tier and a subagent-based ultra mode, with gains on benchmarks including Terminal-Bench 2.1, GeneBench v1, ExploitBench, and ExploitGym, but it does not reach the Cyber Critical threshold of the Preparedness Framework. The post also describes a layered safety stack (training-time constraints, real-time classifiers, account-level review), over 700,000 A100-equivalent GPU hours of automated red-teaming, pricing (Sol at $5/$30 per million tokens, among others), and a deployment plan with up to 750 tokens/second on Cerebras.
 
 ## Practical use
 
-Helps readers understand how model capability tiers, reasoning resources, and cache-based billing trade off, and offers an example of managing sensitive capabilities through staged release and layered safeguards.
+Readers can learn the positioning, pricing, and cache billing rules of the three GPT-5.6 tiers, plus the access scope and limits of the preview phase. Developers interested in safety evaluation and defenses can see how each layer (layered blocking, automated and expert red-teaming) operates and what preview-period blocks and latency to expect.
 
 ## Evidence and limitations
 
-These are preview-stage official evaluations and plans, not features or availability that can be assumed to have materialized later. Some latency and cost figures come from offline simulations, and not completing full-chain exploitation in specified browser tests or exceeding the Cyber Critical threshold does not mean other attack risks are absent.
+Benchmark results are OpenAI's self-reported figures, and some latency and cost estimates come from offline simulation, so real-world performance may differ substantially. OpenAI states benchmarks cannot cover all use cases, preview defenses may falsely block legitimate dual-use security work, general availability timing is undetermined, and reported safety performance still needs validation during the preview.
 
 [Source](https://openai.com/index/previewing-gpt-5-6-sol)

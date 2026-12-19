@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "392c15b5cfaa89320b42f01eeefe9abab397f8843b7bfc96c6de0f83ed1679cb",
   "word_count": 1044,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Sol autonomously rewrote and optimized production kernels, designed and ran hundreds of experiments to improve token generation, and monitored training, intervening when problems arose."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
   "last_checked_at": "2026-12-19T02:20:15+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-07-30",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ef7242d0d92933fed50ae1e351ae5c5c1d8f14a410aa88daf20f9561dcec989b"
 }

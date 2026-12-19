@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini for business gives access to the Gemini agent across a new web and mobile experience and in Workspace apps, allowing teams to turn Gmail threads and Drive files into reports"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/google/2026/be0e759b12d307704334"
+  "path": "articles/google/2026/be0e759b12d307704334",
+  "classification_input_hash": "e9077e3cc29c135228571b7170c73cd9d5e84a35bb71750c316bec62193491cc"
 }

@@ -29,9 +29,13 @@
   "language": "en-US",
   "content_hash": "46a7e6db04e88fa07565be1334092eeea9864fd20e516fa727194a9082fd4e5e",
   "word_count": 2131,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Deep Research, an agent model explicitly trained for persistent web browsing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/browsecomp",
   "last_checked_at": "2026-12-19T02:21:13+00:00",
   "last_error": null,
@@ -62,5 +66,6 @@
   ],
   "page_published_at": "2025-04-10",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cf5a29491f54e69c14f0d00884bf1e29bf711b43cc9bbb69487cfc7da06c1379"
 }

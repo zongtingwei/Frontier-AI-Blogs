@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Introducing Claude Meetings",
-  "last_attempt_at": "2026-11-19T03:42:17+00:00",
+  "last_attempt_at": "2026-12-19T06:27:47+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -19,26 +19,26 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "e7398f88516348459aedd5ebe823e104b60b210c29d98197c519fdc6fc62da07",
-  "word_count": 790,
+  "content_hash": "170054fead18ee90b4b70d5c60bb72ab6910cb4ee5f910aa870149f76dd56208",
+  "word_count": 747,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Claude writes the notes and action items, so no one on the call has to."
+    "productivity": "Claude also works with you live to build docs, whiteboards (opens in new tab), or other artifacts, while teammates on the invite refine them."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-meetings",
-  "last_checked_at": "2026-11-19T03:42:20+00:00",
+  "last_checked_at": "2026-12-19T06:27:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:36+00:00",
-  "content_updated_at": "2026-11-13T05:08:36+00:00",
+  "content_updated_at": "2026-12-19T06:27:49+00:00",
   "path": "articles/anthropic/2026/779abe288b1c01daf6b7",
-  "classification_input_hash": "f1fd603fc66cdde9041af2a4e8560dbad602e29eb52e5c08a66322efa423a51b",
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "081ecf6ddb6a2b006f21622d9ef2db2ff7edc43c5b5a4daa7308dd803b0f6c6a"
 }

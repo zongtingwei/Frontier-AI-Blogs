@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-19T02:06:38.871Z",
+  "sitemap_lastmod": "2026-12-19T05:44:16.932Z",
   "title": "Meet Skydive",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-19T02:19:33+00:00",
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/meet-skydive",
   "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
@@ -37,14 +37,21 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/meet-skydive",
-  "last_checked_at": "2026-12-19T02:19:33+00:00",
+  "last_checked_at": "2026-12-19T06:27:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running.",
+    "productivity": "It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
   "content_updated_at": "2026-12-19T02:19:33+00:00",
-  "path": "articles/openai/2026/db0dc8bb8f4891559202"
+  "path": "articles/openai/2026/db0dc8bb8f4891559202",
+  "classification_input_hash": "658c6f161645508bb89453a68b32e49555b8101c35570816b1ab7f526ea5ecd3"
 }

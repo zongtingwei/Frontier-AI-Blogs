@@ -4,14 +4,14 @@
 
 Published: 2026-03-24
 
-The article describes ChatGPT's upgraded shopping experience at the time, including image browsing, side-by-side comparison, image references, and conversational filtering, along with an extension of the Agentic Commerce Protocol letting merchants supply product catalogs and promotions. Officials said the first version of Instant Checkout lacked flexibility, so the focus shifted to supporting merchants' own checkout flows and prioritizing product discovery; the article also covers Shopify catalog integration and a dedicated Walmart app experience.
+OpenAI's official blog announces a richer visual shopping experience in ChatGPT, extending the Agentic Commerce Protocol (ACP) to product discovery. Users can describe needs in conversation, search with images, filter by budget and preferences, and compare prices, reviews, and features side by side. The feature rolls out this week to ChatGPT Free, Go, Plus, and Pro users.
 
 ## Practical use
 
-Helps merchants distinguish between product data ingestion, purchase-decision assistance, and checkout, and evaluate integration paths via catalog sync or a dedicated app.
+Helps users understand how to filter and compare products in ChatGPT via natural language and images, reducing multi-tab searching; helps merchants understand multiple paths to ACP integration, including Salesforce, Stripe, and Shopify Catalog auto-integration, plus partnerships like Walmart's in-app experience.
 
 ## Evidence and limitations
 
-Claims of faster search and improved purchase intent are official descriptions without quantitative verification; personalization, local inventory, and delivery-time features remained future directions.
+This is an official OpenAI product announcement, with feature details reflecting the current release. The post notes the initial Instant Checkout lacked flexibility; OpenAI now allows merchants to use their own checkout and is focusing on product discovery, so Instant Checkout is not the currently recommended conversion method, and retailer integrations (Target, Sephora, Nordstrom) are self-reported.
 
 [Source](https://openai.com/index/powering-product-discovery-in-chatgpt)

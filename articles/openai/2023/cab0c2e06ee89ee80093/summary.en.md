@@ -1,30 +1,30 @@
 ---
 article_id: cab0c2e06ee89ee80093
-source_content_hash: e5600611f757e6e80fb3945442bc427ab35823312573559a8968e7ee5411f1c6
-source_summary_hash: 76eb2d0d246693a078b89f61c2ecdc5ec3ae5a76f698e036cadaffd3e87fa603
-generated_at: '2026-11-13T10:51:23+00:00'
+source_content_hash: c83a0717dfedd2228227f2edffc15772e9c491c3ad41a5a0f8c14379d1cb1f11
+source_summary_hash: b4c8006a2dd1bcf68b101c6f1ed6d111ce46dd083ca0302041e2422c73a761bf
+generated_at: '2026-12-19T06:35:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A gradual transition gives people, policymakers, and institutions time
-  to understand what’s happening,
+source_anchor: ensure that artificial general intelligence—AI systems that are generally
+  smarter than humans—benefits all of humanity
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: 6fcd9a84f19b5ce3bf93a2cd62a596e8b2a868c1fc574c866d9225c017ea1d7e
+  checked_at: '2026-12-19T06:37:23+00:00'
+  input_hash: a30ee849d31144659dbd6a2578f54354ea58c88068ca73c849220a7669cc3b5e
 ---
 
-# Planning for AGI and Beyond
+# Planning for AGI and beyond
 
-The article sets out OpenAI's principles at the time for preparing for AGI: broadly sharing benefits, access, and governance, and addressing major risks through gradual deployment, continuous feedback, and alignment research. Its proposals include independent audits, public participation, and coordinated pacing of training and deployment at critical stages; continuous release plans could be adjusted if deployment tradeoffs change. It treats superintelligence and self-accelerating scientific progress as possible scenarios requiring advance discussion, not achieved outcomes.
+OpenAI states its official position on ensuring artificial general intelligence (AGI) benefits all of humanity, proposing three principles: maximize AGI's benefit to humanity, broadly and fairly share its benefits and governance access, and reduce the risk of 'getting it right in one shot' by deploying progressively weaker versions to learn continuously. Short-term recommendations include gradual deployment to give society and policy time to adapt, building more alignable and steerable models (citing InstructGPT and ChatGPT as early examples), and launching global discussions on governance, benefit distribution, and access equity; long-term discussion covers superintelligence risks and the view that slower takeoff is easier to keep safe.
 
 ## Practical use
 
-Useful for comparing AGI governance proposals and mapping relationships between deployment pacing, external oversight, benefit distribution, and technical alignment.
+Provides OpenAI's original statements on AGI risks, progressive deployment strategy, alignment research roadmap, and governance structures (such as capped shareholder returns, independent audits, and government access to information), useful for studying AI governance positions or comparing policy stances across institutions.
 
 ## Evidence and limitations
 
-It is principles and forward-looking planning, offering no proof of AGI timing or that the governance measures would work. An update in the original text notes the organizational structure information is outdated.
+This is a position and planning statement, not a technical or experimental result; its judgments (such as risk assessments and takeoff-speed speculation) are institutional claims without empirical support. The official page was annotated on October 28, 2025, noting that information in the article about the company's structure is outdated and should be checked against its updated page.
 
 [Source](https://openai.com/index/planning-for-agi-and-beyond)

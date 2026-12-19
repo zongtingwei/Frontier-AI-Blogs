@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "e86f534536fe2ac70ae13fd9c22e1259838274da1905104da71163f0b4ba84df",
   "word_count": 1590,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agents are powered by Codex in the cloud, giving them access to a workspace for files, code, tools, and memory.",
+    "productivity": "Workspace agents are now generally available in ChatGPT Business, Enterprise, and Edu, helping teams turn their knowledge, best practices, and repeatable workflows into shared agents"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
   "last_checked_at": "2026-12-19T02:20:30+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-04-22",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6863791c921156bdd78ad4696d5cbaa129c2a3746d2f89d2b0c20b7290ea3a6b"
 }

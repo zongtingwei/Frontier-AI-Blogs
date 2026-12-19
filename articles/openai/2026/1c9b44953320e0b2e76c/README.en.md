@@ -1,17 +1,17 @@
-# Strengthening societal resilience with Rosalind Biodefense
+# OpenAI launches Rosalind Biodefense and expands GPT-Rosalind access for government partners
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-05-29
 
-The article announces the launch of Rosalind Biodefense, which will sponsor access to GPT-Rosalind and provide launch support to trusted developers for defensive applications such as pandemic modeling, early detection, and public health preparedness, while expanding trusted access to some US government and allied partners. It describes LLNL's biopreparedness research, planned protein engineering integration with the Johns Hopkins Applied Physics Laboratory, and access support for CEPI, stressing credentialing and layered security measures.
+OpenAI announced Rosalind Biodefense, an initiative open to qualified applicants worldwide that supports trusted developers in building defensive applications—epidemiological modeling, early detection, screening, preparedness, and NPIs—using its life science reasoning model GPT-Rosalind, with access sponsorship and launch support. It also expands trusted access for US government and allied partners with public health and biodefense missions. Initial collaborators include Lawrence Livermore National Laboratory, Johns Hopkins Applied Physics Laboratory, and CEPI (100 Days Mission).
 
 ## Practical use
 
-Helps public health and life science teams understand the program's scope of support, collaboration directions, and trusted-access model at the time, as a reference for designing defensive research projects.
+Readers can learn the application channels, eligible sectors (academic, nonprofit, government-affiliated, and mission-driven companies), and initial collaboration directions to assess whether to apply or borrow its defense-acceleration deployment model.
 
 ## Evidence and limitations
 
-This is an announcement of a program and partnerships; some applications remain planned or exploratory. Although simulations and lab testing are mentioned, no specific wet-lab results, clinical efficacy, or outbreak control outcomes are reported.
+This is an official OpenAI announcement; partner capabilities and outcomes are self-reported by the parties at the time, with no specific performance data or independent validation. Application entry points and access scope may change over time.
 
 [Source](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense)

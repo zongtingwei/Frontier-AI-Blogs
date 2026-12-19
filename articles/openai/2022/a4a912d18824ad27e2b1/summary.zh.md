@@ -1,22 +1,28 @@
 ---
 article_id: a4a912d18824ad27e2b1
-source_content_hash: a5c82e12fbe44168ff2528098fea4547c6e497daf5c60c34a41304138fc64a7e
-generated_at: '2026-11-13T08:34:46+00:00'
+source_content_hash: e494671df920cc41d85dbb61adf729ca17b968887ce30a433b62b99377316d32
+generated_at: '2026-12-19T06:33:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 3774c0acd52b1f
-source_anchor: When given a question, the model generates both an answer and a level
-  of confidence
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e494671df920cc41d85d
+source_anchor: the model generates both an answer and a level of confidence (e.g.
+  "90% confidence" or "high confidence")
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:16+00:00'
+  source_content_hash: e494671df920cc41d85dbb61adf729ca17b968887ce30a433b62b99377316d32
+  reading_scope: full_text
 ---
 
-# 教模型用语言表达自身的不确定性
+# GPT-3 用自然语言表达自身答案的不确定性
 
-研究报告 GPT‑3 可在不读取模型 logits 的情况下，同时生成答案和自然语言置信度，并使这些置信度对应较好校准的概率。作者提出 CalibratedMath 任务集，对比语言表达与 logits 提取的不确定性，发现两者都能在分布变化下保持一定校准能力，并提供证据表明这种泛化与预训练中关联答案认知不确定性的潜在表征有关。
+博客介绍 GPT-3 模型可在回答问题时同时生成答案与置信度（如 "90% confidence" 或 "high confidence"），且不依赖模型 logits，这些置信度映射到校准良好的概率。官方报告该模型在分布偏移下仍保持中等程度校准，并对其自身答案的不确定性敏感，而非模仿人类示例。文中还引入 CalibratedMath 任务套件用于测试校准，比较口头表达概率与从 logits 提取的不确定性，两者均能在分布偏移下泛化校准。
 
-**阅读价值：**为设计可表达置信度的问答系统及其评估提供研究参考，重点是检验置信度是否与实际正确率匹配。
+**阅读价值：**了解如何让语言模型用自然语言表达校准的置信度，以及 CalibratedMath 校准测试套件的设计思路，可用于评估模型不确定性表达的研究参考。
 
-**证据与限制：**摘要只称分布变化下仍有中等程度的校准，不能保证任意任务上的可靠性；潜在表征的作用属于证据支持的解释，非全面因果验证。
+**证据与限制：**结果基于官方对 GPT-3 的实验报告，属于当时的评测结论；分布偏移下的校准仅为"中等程度"；关于泛化能力依赖预训练潜在表征的说法只是文中提供的证据性推断，非因果证明。
 
 [原文](https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words)

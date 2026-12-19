@@ -4,14 +4,14 @@
 
 Published: 2026-09-23
 
-The article introduces MentalHealthBench, an open benchmark developed with more than 80 licensed mental health experts from 22 countries, using synthetic conversations that cover everyday distress, high-severity situations, and emergencies. Each conversation was reviewed by at least three experts, with consensus-weighted criteria retained, and GPT-5.6 Sol then auto-scores behaviors such as safety, asking about context, respecting autonomy, and giving actionable advice. A separate user evaluation study supplements the comparison of support preferences.
+OpenAI built MentalHealthBench, an open benchmark for evaluating AI responses in realistic mental health conversations, developed with over 80 licensed psychologists and psychiatrists from 22 countries across 19 languages. It uses privacy-preserving synthetic conversations covering four user types (adults, adolescents aged 13-17, caregivers, and clinicians) across multiple languages and regions, categorized by acuity into non-acute, high-acute, and emergency. Each conversation is reviewed by at least three experts to produce a weighted scoring rubric from -10 to +10, which the automated grader GPT-5.6 Sol uses to evaluate model responses, with total scores decomposable into ten behavioral dimensions such as safety and appropriately obtaining context.
 
 ## Practical use
 
-Offers researchers a reference for building finer-grained mental health conversation evaluations, identifying gaps in model behavior, and comparing expert and user preferences.
+Gives researchers a reusable open evaluation tool and methodology: they can run assessments themselves, pinpoint model weaknesses across specific behavioral dimensions of mental health conversations, and reference the expert-consensus scoring rubric design to build similar benchmarks.
 
 ## Evidence and limitations
 
-The benchmark measures response quality in synthetic scenarios, not clinical efficacy or long-term wellbeing. Automated scoring and expert consensus have limits, scenario proportions do not reflect real usage frequency, and the teen testing did not cover all protection mechanisms across products.
+The benchmark uses synthetic conversations whose scenario mix does not reflect ChatGPT's real usage frequency, and the system-message-based age declaration for adolescent users may not cover all product safeguards. Automated grading depends on GPT-5.6 Sol, results are officially self-reported, and they cannot be equated with real clinical outcomes—ChatGPT explicitly does not replace professional treatment.
 
 [Source](https://openai.com/index/introducing-mentalhealthbench)

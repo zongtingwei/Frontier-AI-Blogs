@@ -4,14 +4,14 @@
 
 Published: 2026-10-20
 
-Terminal X turns investment firms' experience into traceable Memory and agent workflows, and uses an Eval Agent that checks outputs against a 54-criterion rubric for compliance with the firm's requirements. In its own evaluation, GPT-6.1 Sol agreed with senior human reviewers on 88.6% of 500 judgments versus 86.4% for the comparison model; detection of recommendations deviating from the fund's investment requirements was about 25% higher, and comparable workflows cost about 30% less per query.
+Terminal X's Capital Memory system encodes investment firms' decision processes into hundreds of asset-class-specific agents, with GPT-6.1 Sol handling judgment-heavy, long-context stages and GPT-6 Luna running high-throughput steps. Its Eval Agent scores every output against a 54-criterion rubric, agreeing with senior human reviewers 88.6% of the time across 500 scoring judgments — 220 basis points above the next-best model (86.4%) — while flagging about 25% more recommendations that deviate from fund mandates and costing roughly 30% less per query. One private equity firm reports $2.4 million in annualized savings on due diligence and investment memo workflows.
 
 ## Practical use
 
-An engineering reference for building firm-specific evaluation standards, recording corrective feedback, and auditing investment research workflows.
+Shows how investment firms can turn senior investor reasoning into auditable, versioned agent workflows, including private data-room deployment, multilingual document processing (English, Korean, Japanese, Chinese), and an evaluation loop that converts failures into new test cases.
 
 ## Evidence and limitations
 
-The results come from Terminal X's own evaluation, with the comparison model's identity and sample representativeness not detailed. Agreement rates do not equal investment returns or correctness, and the single customer's $2.4 million annualized savings is company-reported.
+All data is self-reported by Terminal X or its clients: the 88.6% agreement rate rests on the company's own 500-item benchmark, and the $2.4M savings is a single customer's annualized, self-reported figure with no third-party verification. Results apply to investment due diligence scenarios.
 
 [Source](https://openai.com/index/terminal-x)

@@ -1,22 +1,27 @@
 ---
 article_id: 54039a329c2b1e97833a
-source_content_hash: 7a63ff117fff2674bf14498b005a4935e1164590618efe04023ca97f40c82392
-generated_at: '2026-11-13T07:30:38+00:00'
+source_content_hash: c554054ea39188656d0c402d596dff6eda40ba34a6cdf7df016477a8e59e391b
+generated_at: '2026-12-19T06:32:34+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 89ffffc6a8186d
-source_anchor: Zendesk is currently piloting the new agentic AI platform with early
-  adopter customers.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c554054ea39188656d0c
+source_anchor: Reducing setup time from days to minutes
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:34+00:00'
+  source_content_hash: c554054ea39188656d0c402d596dff6eda40ba34a6cdf7df016477a8e59e391b
+  reading_scope: full_text
 ---
 
-# Zendesk借助OpenAI构建以问题解决为目标的自适应客服智能体
+# Zendesk 基于OpenAI模型构建以问题解决为目标的自适应服务AI代理
 
-文章介绍Zendesk当时试点的客服智能体，将任务识别、多轮RAG、流程编译和执行分配给不同智能体，并以自然语言业务规则约束行动。企业称这种方式可把设置时间从数天缩短至数分钟，同时结合离线评测与线上解决率、编辑率和延迟选择模型。平台目标是推动自动化率达到80%，但文中尚未公布更广泛的试点指标。
+博客介绍 Zendesk 与 OpenAI 合作，用 GPT-4o 等模型构建多代理架构，包括任务识别、对话式RAG、流程编译与流程执行等专用代理，替代传统意图分类机器人，使其能在多轮对话中追问并根据上下文规划任务。官方称新代理构建器支持用自然语言定义流程、上线前预览步骤，并可审计代理的思维链，将搭建时间从数天缩短到数分钟，目标是把自动化率推向80%。
 
-**阅读价值：**提供客服系统从意图分类转向多轮推理与受控执行的架构参考，也展示了模型选型、上线预览和持续评估的结合方式。
+**阅读价值：**了解企业级客服平台从意图分类机器人转向生成式推理代理的架构设计，包括多代理分工、RAG与流程编译结合、模型基准测试与部署前后的离线及线上评估方法，可作为设计服务型AI代理产品的参考。
 
-**证据与限制：**效率改善属于企业自报，80%是目标而非已验证的普遍结果；试点规模与评测方法未详述，展示思维链也不能单独证明决策解释忠实可靠。
+**证据与限制：**80%自动化率等为 Zendesk 自报的试点目标，新平台尚处早期客户试点阶段，更全面的指标数据计划于2025年晚些时候公布；效果数据来自官方报告，缺乏独立验证。
 
 [原文](https://openai.com/index/zendesk)

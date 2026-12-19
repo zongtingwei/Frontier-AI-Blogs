@@ -4,14 +4,14 @@
 
 Published: 2024-05-30
 
-OpenAI lowers the barrier for nonprofits to use ChatGPT through subscription discounts, citing four case types: grant applications, legal aid document organization, public health data analysis, and educational resource curation. The body retains the original offers (20% off Business, 50% off Enterprise), while a February 2026 page update states discounts of up to 75%. Cases emphasize AI assisting staff with materials and analysis rather than replacing professional judgment.
+OpenAI's blog introduces the OpenAI for Nonprofits program: ChatGPT Business (then called ChatGPT Team) monthly or annual plans get a 20% discount, and large nonprofits can contact sales for 50% off ChatGPT Enterprise; a February 2026 update says discounts can reach up to 75%. The plans include advanced models like GPT-4o, custom GPTs, collaborative workspaces, and admin tools. The blog lists four use cases—Serenas, GLIDE legal clinic, THINK South Africa, and Team4Tech—covering grant writing, on-site legal document review, health data analysis, and initial EdTech resource screening.
 
 ## Practical use
 
-Gives nonprofits concrete cases for identifying administrative and knowledge-work scenarios to pilot, and helps distinguish the original discounts from later page updates.
+Helps nonprofits understand discount eligibility at the time, the application path via contacting sales, and how organizations of different sizes use ChatGPT to improve grant applications, legal aid, data analysis, and resource screening.
 
 ## Evidence and limitations
 
-Cases come from official and related organizations' accounts without controlled evaluation, so no inference can be drawn about improved legal service quality, public health outcomes, or learning effects; the discounts described may not reflect current terms.
+Discount percentages are as stated in the blog and its February 2026 update; actual pricing requires contacting sales. The four cases are organizations' self-reported experiences with no independent evaluation data.
 
 [Source](https://openai.com/index/introducing-openai-for-nonprofits)

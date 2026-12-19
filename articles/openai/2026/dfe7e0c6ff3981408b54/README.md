@@ -1,17 +1,17 @@
-# OpenAI 发布 GPT-5.5：官方博客介绍模型能力、评测与安全措施
+# GPT-5.5 发布：OpenAI 介绍智能体编码、知识工作与科研能力
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-04-23
 
-博客介绍 OpenAI 发布 GPT-5.5 与 GPT-5.5 Pro，主打代理式编码、计算机操作、知识工作和科研工作流。官方报告 Terminal-Bench 2.0 得 82.7%、SWE-Bench Pro 58.6%、GDPval 84.9%、OSWorld-Verified 78.7%，并在 GeneBench、BixBench、FrontierMath 等评测上超过 GPT-5.4，同时以 GPT-5.4 的每 token 延迟提供服务、完成相同 Codex 任务用 token 更少。安全方面将网络与生物化学能力评级为 High，部署了更严格的网络风险分类器，并通过 Trusted Access for Cyber 向经核验的防御者开放。
+OpenAI 发布 GPT-5.5 与 GPT-5.5 Pro，称其在智能体编码、计算机操作、知识工作和早期科研方面较 GPT-5.4 有提升，且在真实服务中保持与 GPT-5.4 相同的每 token 延迟并消耗更少 token。博客给出多项评测：Terminal-Bench 2.0 82.7%、SWE-Bench Pro 58.6%、GDPval 84.9%、OSWorld-Verified 78.7%、GeneBench 25.0%、BixBench 80.5%，并举例内部版本在 Lean 验证下发现关于非对角 Ramsey 数的渐近证明。网络安全与生物/化学能力按 Preparedness Framework 被定为 High（未达 Critical），通过更严格的分类器、红队测试及约 200 家早期合作伙伴反馈部署。
 
 ### 用途
 
-了解 GPT-5.5 在编码、长上下文、工具使用、网络安全等基准上的官方评测数据、API 定价（每百万输入 token 5 美元、输出 30 美元）与可用范围，以及 OpenAI 针对高网络能力的部署与信任访问策略，可用于评估是否在工程与科研工作流中采用该模型。
+了解 GPT-5.5 的能力范围、基准成绩与定价（API 早期定价为每百万输入 token 5 美元、输出 30 美元，1M 上下文；Codex 中为 400K 上下文），以及可用的订阅版本和安全限制，便于评估是否采用该模型或申请 Trusted Access for Cyber。
 
 ### 证据与限制
 
-内容为官方自报评测结果与早期测试者反馈，评测在研究环境中以 xhigh 推理强度运行，可能与生产环境输出不同；SWE-Bench Pro 有实验室指出存在记忆化证据；科学案例（如 Ramsey 数证明、基因表达分析）为个例，不构成普遍疗效或因果结论。
+评测由 OpenAI 自行开展，部分结果来自内部评测（如 Expert-SWE、投行建模任务）；SWE-Bench Pro 被标注存在记忆证据； Tau2-bench 电信结果未调 prompt 且用户模型为 GPT-4.1；科研与数学案例属早期测试与单一示例，Graphwalks 1M token 长上下文成绩仍明显低于短上下文。
 
 [原文](https://openai.com/index/introducing-gpt-5-5)

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "b0f9a3be08e62c6c3b48f07c9c4b49a248381fe1b5c90cae4309d3ce09a03720",
   "word_count": 1078,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The ‘AI as a writing companion’ project leverages ChatGPT to support scholarly writing, providing students with real-time feedback"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/asu",
   "last_checked_at": "2026-12-19T02:21:27+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "afa8b3b0d8a933e274233cc9d50463f470d4a5b44ca532e2448b7c887896fae1"
 }

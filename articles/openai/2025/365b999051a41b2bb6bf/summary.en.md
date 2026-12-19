@@ -1,30 +1,30 @@
 ---
 article_id: 365b999051a41b2bb6bf
-source_content_hash: f76cdf00c05c328f2f5b6f7f8d4361ff6ef61a808616343fc6686f9e19382fff
-source_summary_hash: 472cb7770d5f520323fa0c21121be723fbb681d19de7ccee5343a0d649e9f0a0
-generated_at: '2026-11-13T10:49:58+00:00'
+source_content_hash: 38e942429105cd4fbb90f71768abbafc3d22d12aa19a3aeb8c020b2ab4786944
+source_summary_hash: 49823d5ab5abbb6e475cfaf754cbab7031ba5044f1929003b42c6fc3c3ad1cfa
+generated_at: '2026-12-19T06:35:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: these capabilities come natively, without relying on separate specialized
-  models.
+source_anchor: thinking with images in their chain-of-thought, which is achieved by
+  transforming
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:06+00:00'
-  input_hash: 34233f1cb59e808075149dead06bf4bc47ca202168add6c400370845900199ff
+  checked_at: '2026-12-19T06:37:21+00:00'
+  input_hash: 736b8272d8c73bb8c0fbac47bd382693bbce42f703dd5493529192c395808f4a
 ---
 
-# Thinking with images
+# Thinking with Images
 
-The post describes how o3 and o4-mini invoke tools during reasoning to crop, zoom, rotate, or otherwise manipulate input images, combining visual and textual information without separate specialized models. OpenAI reports they outperform predecessors on tested multimodal tasks and reach 95.7% accuracy on the V* visual search benchmark, while noting limits like redundant processing, basic perception errors, and inconsistent results across attempts.
+The blog describes how OpenAI's o3 and o4-mini are the first to 'think with images' in their chain-of-thought: the models can call image-processing tools such as cropping, zooming, and rotating on user-uploaded images, natively combining visual and textual reasoning without a separate specialized model. OpenAI reports that the models beat their predecessors on multimodal benchmarks including MMMU, MathVista, CharXiv, VLMs are Blind, and V*, reaching 95.7% accuracy on V*. The blog also lists three limitations: overly long reasoning chains, basic perception errors, and inconsistent results across repeated attempts.
 
 ## Practical use
 
-Clarifies how image manipulation becomes part of the reasoning process, informing evaluation design for chart analysis, photo-based problem solving, and screenshot debugging.
+Useful for understanding typical use cases for visual reasoning models at the time (e.g., uploading photos of problems for step-by-step explanations, or locating the root cause of build errors from screenshots) and for seeing multimodal benchmark scores. The explicitly listed limitations serve as a reference checklist when evaluating the reliability of image-reasoning models.
 
 ## Evidence and limitations
 
-Results come from specified benchmarks and high reasoning-effort settings, all examples were produced by o3, and some metrics were updated after system prompt changes. High benchmark scores do not guarantee reliability on arbitrary images, and the page notes both models' historical access arrangements are no longer valid.
+The information reflects the April 2025 release; o3 and o4-mini have since been removed from ChatGPT and deprecated in the API. Benchmark results are officially self-reported, and some results were updated on April 16, 2025 due to a system prompt change; the examples were all produced by o3, and performance on multimodal benchmarks does not necessarily equal real-world effectiveness.
 
 [Source](https://openai.com/index/thinking-with-images)

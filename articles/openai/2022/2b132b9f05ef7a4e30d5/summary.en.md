@@ -1,30 +1,30 @@
 ---
 article_id: 2b132b9f05ef7a4e30d5
-source_content_hash: 7e2043f4b321d3eebecdc4a89f3a7805f3b1954a5bb2a7be1b1451c493c51043
-source_summary_hash: 77e9cc648266dc4e5552003fbb0349cfcf426c72fc2f77167c6859fc121c67b6
-generated_at: '2026-11-13T10:50:31+00:00'
+source_content_hash: 0294127e2721eecb612ba7d3ed593458966b6f82b9ebbbc07b0cbc73e52943ea
+source_summary_hash: c89177d8ccb9e4156ba6ab8c583f4a949d410af0b62ced6df26b5283798fa685
+generated_at: '2026-12-19T06:35:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Input audio is split into 30-second chunks, converted into a log-Mel
-  spectrogram
+source_anchor: trained on 680,000 hours of multilingual and multitask supervised data
+  collected from the web
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: 0956ced937cc1d85ce19a95651d9fade9979d14438f4a5ed10767f2667d53844
+  checked_at: '2026-12-19T06:37:19+00:00'
+  input_hash: 43e34aa4beeddaa155e7504ad9bf78c0f6c423cc9bc37f8f88c8bf06b234890a
 ---
 
 # Introducing Whisper
 
-The article introduces and open-sources Whisper, trained on 680,000 hours of multilingual, multitask supervised data collected from the web, supporting multilingual transcription and translation into English. Its encoder-decoder Transformer splits audio into 30-second chunks and uses special tokens to control the recognized language, timestamps, and translation tasks; OpenAI reports 50% fewer errors than the compared specialized models in cross-dataset zero-shot evaluation, though it does not outperform specialized models on LibriSpeech.
+OpenAI's 2022 blog introduces Whisper, an automatic speech recognition system trained on 680,000 hours of multilingual, multitask supervised data collected from the web. It uses an encoder-decoder Transformer; audio is chunked into 30-second segments, converted to log-Mel spectrograms, and passed to the encoder. The model handles multilingual transcription, translation to English, language identification, and phrase-level timestamps, and OpenAI open-sourced the model and inference code. About one-third of the audio is non-English; Whisper underperforms specialized models on benchmarks like LibriSpeech, but its zero-shot cross-dataset error rate is 50% lower than those models, and it beat the then-supervised SOTA zero-shot on CoVoST2 English translation.
 
 ## Practical use
 
-Provides the model architecture, training approach, and publicly available code and model entry points at the time for speech interfaces, cross-language transcription, and robust speech processing research.
+Useful for understanding Whisper's training data scale, architecture, and zero-shot robustness when evaluating transcription or English-translation use cases, or as a starting point for further development and research on the open-source model.
 
 ## Evidence and limitations
 
-Cross-dataset results cannot be taken as equal gains across all languages and settings; the article emphasizes translation into English and does not demonstrate translation between arbitrary languages.
+Content reflects the 2022 release and does not represent current capabilities; performance figures are company-reported, with no breakdowns for specific accents, noise, or technical language, and the model is not superior on LibriSpeech.
 
 [Source](https://openai.com/index/whisper)

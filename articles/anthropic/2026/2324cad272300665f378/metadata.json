@@ -1,0 +1,43 @@
+{
+  "id": "2324cad272300665f378",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T06:25:48+00:00",
+  "url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
+  "title": "Transfer files with connectors",
+  "published_at": "2026-12-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "description": "Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5c1ffce3f7ccbb20c39b5622e61c820e0620734004dc04c43e79748713736252",
+  "word_count": 111,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "last_checked_at": "2026-12-19T06:27:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ask Claude to send a file to a connected app, or save a file the app offers, like putting a deck Claude made into your cloud storage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-19T06:27:45+00:00",
+  "content_updated_at": "2026-12-19T06:27:45+00:00",
+  "path": "articles/anthropic/2026/2324cad272300665f378",
+  "classification_input_hash": "c698e9733ca5fda6549ce2b7ec5c8308f7db7564c7698db40eacf8fa6b8f2744"
+}

@@ -29,11 +29,15 @@
   "page_published_at": "2025-03-20",
   "content_hash": "18690ea588acb378437f9bcd535d73969a1dec593ff049ba2a626820e4e6dd3b",
   "word_count": 1230,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "Our latest speech-to-text models set a new state-of-the-art benchmark, outperforming existing solutions in accuracy and reliability"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-our-next-generation-audio-models",
   "last_checked_at": "2026-12-19T02:21:15+00:00",
   "etag": null,
@@ -46,5 +50,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "00356e65a78d2fa17ae5efdf71f5ce3a678301b4bd85912a5b45cef5698afa5e"
 }

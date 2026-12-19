@@ -1,22 +1,28 @@
 ---
 article_id: f9027d80e820682e90d7
-source_content_hash: e4fa9797c0560b5d59a5adab99eafa94c1b5851d97ec471ea0225a2ea89a7188
-generated_at: '2026-11-13T06:28:42+00:00'
+source_content_hash: 2f7952f1648fdf4f8683df0c9d590fbc0c6db2e7fad38ece4373c908ba53c091
+generated_at: '2026-12-19T06:31:02+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 04cc55a7688e7c
-source_anchor: We now give cache discounts for eligible shared prefixes reused within
-  a 30-minute window.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2f7952f1648fdf4f8683
+source_anchor: reducing response times and giving developers discounts of up to 90%
+  on cached input tokens
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:02+00:00'
+  source_content_hash: 2f7952f1648fdf4f8683df0c9d590fbc0c6db2e7fad38ece4373c908ba53c091
+  reading_scope: full_text
 ---
 
-# GPT‑6提示缓存改进
+# GPT-6 提示词缓存改进：更高命中率与监控诊断工具
 
-文章介绍GPT‑6系列当时的提示缓存更新：符合条件的共享前缀在30分钟内复用可获得缓存折扣，并新增命中率仪表盘、未命中诊断和显式缓存断点。针对持续运行的智能体，文章建议稳定工具定义及顺序、追加指令，并通过configuration_update调整推理投入而保持请求级设置不变。预热机制则可提前处理已知上下文，将部分计算移出用户等待时间。
+博客介绍 GPT-6 系列改进的提示词缓存系统：对 30 分钟窗口内重用的合格共享前缀给予缓存折扣，缓存输入 token 最高可省 90%，默认命中率更高。新工具包括 Prompt Caching Dashboard（查看命中率与缓存/未缓存 token 构成）、诊断工具（定位 cache_miss 原因如 tools_changed 并显示受影响 token 数）。优化手段包括显式缓存断点、通过 configuration_update 在不破坏缓存的情况下调整推理努力、用 allowed_tools 和追加式开发者消息保持上下文可重用，以及在应用启动时预热缓存以降低延迟。
 
-**阅读价值：**为多轮智能体优化输入成本和响应延迟提供具体检查项，可从监测命中率、定位工具或输入变化，到调整上下文组织逐步排查。
+**阅读价值：**开发者可据此监控缓存命中、诊断未命中原因、设计稳定的工具定义与追加式指令更新，从而缩短长任务 agent 的响应时间并降低缓存输入成本。
 
-**证据与限制：**所述为当时GPT‑6系列的产品机制，不应外推至其他模型或当前服务；最高90%的折扣针对缓存输入token，并不代表总费用同幅下降，文章未给出各工作负载的实测收益。
+**证据与限制：**缓存折扣与命中率基于 OpenAI 官方对 GPT-6 系列的说明，折扣上限为“最高 90%”，实际效果取决于应用请求的前缀重用情况；各项优化需按官方指南自行验证。
 
 [原文](https://openai.com/index/better-prompt-caching-for-gpt-6)

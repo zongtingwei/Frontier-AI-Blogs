@@ -4,14 +4,14 @@
 
 Published: 2026-09-17
 
-Cooley built GO Public on ChatGPT Work, integrating client materials, public information, and selected precedents into IPO preparation materials for lawyers to review. The agentic workflow draws a clear boundary between automated execution and lawyer review and incorporates the firm's existing experience. Interviewees say it helps produce high-quality starting points earlier, freeing lawyers and management to spend more time on disclosure review, professional judgment, and deal strategy.
+International law firm Cooley describes GO Public, a proprietary AI product built on ChatGPT Work for IPO preparation. Its agentic harness analyzes client-provided information, public sources, and curated precedents to generate customized starting points for lawyer review and verification; which steps can be automated and which must be checked by lawyers are explicitly defined in controlled workflows. The post notes that in 2025 the firm advised on 180 deals globally totaling more than $51.5 billion, and says GO Public shifts lawyer and management time toward critical decisions requiring judgment and strategic thinking.
 
 ## Practical use
 
-Shows legal and other professional service teams how to embed domain experience, material integration, and human review points into agentic workflows.
+Shows how a law firm converts capital markets expertise into a controlled agentic workflow on ChatGPT Work, including the human-machine division of labor (automation versus lawyer verification) and a shift from rewriting precedents to starting from client information — a useful design reference for legal AI applications.
 
 ## Evidence and limitations
 
-This is a law firm application case without quantitative comparisons of hours saved, error rates, or time to listing. The materials still require lawyer verification, so no conclusions can be drawn that legal quality or deal outcomes are guaranteed.
+The content is the firm's own account, with no quantitative comparisons of efficiency or quality improvements; results are based on Cooley's own cases, and applicability to other firms or practice areas is not verified in the original.
 
 [Source](https://openai.com/index/cooley-gopublic)

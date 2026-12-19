@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "d7308fd0c458841b640650d1b10c054c2c5235befb69b93c13a094f7644bdc35",
   "word_count": 1044,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Each question was tested against OpenAI’s strongest models at the time of their creation: GPT‑4o, OpenAI o3, GPT‑4.5, and (partially, post public launch) GPT‑5."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-indqa",
   "last_checked_at": "2026-12-19T02:20:53+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   ],
   "page_published_at": "2025-11-03",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5c951cd18d6fdf600c3d44e1f9fe7cdada5c51d5c0f8b4430db1f8bc1d39ba5d"
 }

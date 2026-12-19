@@ -1,22 +1,28 @@
 ---
 article_id: 2d8e70fb45cef7470a5b
-source_content_hash: d3131e1d2e5fa949c978dae6c846bd548510c5d20f0b92afed5f08f87579de76
-generated_at: '2026-11-13T06:25:34+00:00'
+source_content_hash: bc1925572fba6787be8ddf3ff9a08adbe66c3396b605817e501d7edddbaa86a1
+generated_at: '2026-12-19T06:30:54+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 76b8700000bf45
+method: api_reading
+generator: glm-5.3-flash
+batch_id: bc1925572fba6787be8d
 source_anchor: Initially, we’ll test this new ad format during image generation in
-  ChatGPT
+  ChatGPT for users on the Free and Go plans
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:30:54+00:00'
+  source_content_hash: bc1925572fba6787be8ddf3ff9a08adbe66c3396b605817e501d7edddbaa86a1
+  reading_scope: full_text
 ---
 
-# 围绕人们使用 AI 的方式构建广告
+# OpenAI介绍ChatGPT新视觉广告格式与效果衡量工具
 
-文章介绍 ChatGPT 的新视觉广告形式，计划当月在美国面向 Free 和 Go 用户的图像生成场景测试，并明确标识广告、与生成图像分离。官方同时扩展转化数据接入、归因和增量效果测量合作，并引用合作伙伴的早期案例结果。品牌适配方面，文章介绍投放限制及受控环境中的独立评估试点，强调回答独立性和用户对话隐私。
+博客介绍ChatGPT新增视觉广告格式，通过展示产品灵感、使用场景等图像帮助用户了解产品，广告有明确标识并与所生成的图像分开，且不影响ChatGPT的回答。测试于当月稍晚在美国启动，面向Free和Go套餐用户的图像生成场景，首批为部分广告主。同时扩展衡量生态：与Hightouch、Tealium、LiveRamp打通转化数据，支持AppsFlyer、Triple Whale等归因伙伴，并与Haus、Measured、WorkMagic探索地理实验衡量增量效果。
 
-**阅读价值：**为广告主了解对话场景广告的展示方式、转化数据接入和品牌适配评估提供参考，也便于区分归因指标与增量效果。
+**阅读价值：**了解ChatGPT广告的新格式、投放初期范围、衡量集成方案与品牌安全机制，便于广告主评估是否在ChatGPT投放及如何接入现有衡量体系。
 
-**证据与限制：**早期效果来自合作伙伴对特定品牌的报告，不能推广为所有广告主的收益；归因成本和新访客比例不等同于因果增量，增量研究及品牌评估仍处早期。
+**证据与限制：**视觉广告测试仅限美国Free和Go套餐用户的图像生成场景；增量衡量仍处早期阶段；博客引用的WeightWatchers、Dose、Portland Leather等成效为合作方报告的企业自报数据，非独立审计结果；品牌适配评估尚在试点，不接触用户私人对话。
 
 [原文](https://openai.com/index/new-chatgpt-ads-format-and-measurement)

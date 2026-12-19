@@ -4,14 +4,14 @@
 
 Published: 2020-06-20
 
-The article introduces two NeurIPS 2020 competitions OpenAI co-organized: Procgen evaluates sample efficiency and generalization under a fixed environment-interaction budget across 16 public environments and 4 secret test environments. MineRL requires agents to obtain a diamond in Minecraft from pixel inputs, limited to 8 million simulator samples and four days of single-GPU training, with over 60 million frames of human demonstrations provided. Organizers planned to retrain finalists' leading models from scratch to verify resource constraints.
+This post introduces two NeurIPS 2020 competitions organized by OpenAI with AIcrowd, Carnegie Mellon University, and DeepMind. Procgen asks participants to maximize agent performance within a fixed number of environment interactions, evaluating sample efficiency and generalization across 16 public environments and 4 secret test environments. MineRL requires systems to use over 60 million frames of human demonstrations and obtain a diamond in Minecraft from raw pixels, within limits of 8 million simulator samples and four days of training on a single GPU.
 
 ## Practical use
 
-Serves as a reference for designing RL evaluations: combining unseen environments, fixed resource budgets, human demonstrations, and organizer retraining to test algorithmic efficiency and generalization.
+Useful for understanding the task setups, resource constraints, and evaluation approaches of two reinforcement learning competitions: Procgen for multi-environment generalization and sample efficiency, and MineRL for using human demonstrations to reduce simulator interaction.
 
 ## Evidence and limitations
 
-The article is a competition announcement with no 2020 final results reported; performance in game environments does not directly demonstrate real-world task performance, and the pickaxe result cited comes from the 2019 competition.
+This was a competition announcement at the time and does not report 2020 competition results or algorithm performance; the iron pickaxe scores cited are from the 2019 competition. Details on rounds, anti-overfitting measures, and retraining constraints require the original competition pages, and current registration and rule status are not stated.
 
 [Source](https://openai.com/index/procgen-minerl-competitions)

@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "63c2e598573f5db0a9c32c1c7ac706ff43beb29a490f4c6deef492b91e3e66f5",
   "word_count": 2102,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Powered by GPT‑6 Astra, they have their own cloud computer, learn from feedback over time, and can work towards your goals 24/7.",
+    "productivity": "Your dot watches customer feedback for recurring requests, scopes smaller improvements and bugfixes, builds and tests them, and brings you complete PRs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-dots",
   "last_checked_at": "2026-12-19T02:20:00+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
   "page_published_at": "2026-09-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "23a2e354cb6354086e8e7b82d0606aed8278b5d8828b3baf3a271a108acc88dd"
 }

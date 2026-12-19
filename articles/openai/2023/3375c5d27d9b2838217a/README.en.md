@@ -1,17 +1,17 @@
-# GPT-4 Release: Multimodal Large Model and Evaluation Results
+# GPT-4: Official Introduction to Multimodal Capabilities, Benchmarks, and Safety Measures
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-03-14
 
-OpenAI released GPT-4, a multimodal large model that accepts image and text input and outputs text. The official report claims human-level performance on many professional and academic exam benchmarks, scoring around the top 10% on a simulated bar exam versus roughly the bottom 10% for GPT-3.5, and outperforming GPT-3.5's English MMLU score on translated versions in 24 of 26 languages. After six months of alignment iterations based on adversarial testing, the model scored 40% higher than GPT-3.5 on factuality evaluations and showed an 82% lower tendency to respond to disallowed content; text input was available via ChatGPT Plus and the API, image input was a research preview, and the OpenAI Evals evaluation framework was open-sourced.
+OpenAI introduces GPT-4, a large multimodal model that accepts image and text input and outputs text. It scores around the top 10% of test takers on a simulated bar exam, versus about the bottom 10% for GPT-3.5, and its MMLU performance exceeds GPT-3.5's English score in 24 of 26 languages. After six months of alignment work, it scores 40% higher than the latest GPT-3.5 on internal adversarial factuality evaluations, is 82% less likely to respond to disallowed content requests, and gives compliant responses to sensitive requests 29% more often; text input is available via ChatGPT Plus (with usage caps) and the API, while image input is a research preview initially tested with the single partner Be My Eyes.
 
 ## Practical use
 
-Documents GPT-4's officially reported capability benchmarks, multilingual performance, and safety mitigations at launch, plus API pricing ($0.03 per 1K prompt tokens for 8K context); OpenAI Evals can be used to build custom evaluation benchmarks and track model performance across versions.
+Readers can learn GPT-4's capabilities at launch, benchmark scores, API pricing and context lengths (8192/32768 tokens), predictable scaling methods, and the purpose of OpenAI's Evals framework.
 
 ## Evidence and limitations
 
-A small number of exam benchmark questions were seen during training; OpenAI says results remain representative but not fully clean, and factuality and safety improvements come from OpenAI's internal evaluations. The model still hallucinates, makes reasoning errors, and its calibration degraded after post-training, and the training predictability analysis was extrapolated from models with 10,000x less compute—an OpenAI self-reported method.
+The model still hallucinates facts and makes reasoning errors, has a September 2021 knowledge cutoff, does not learn from experience, and needs human review and other safeguards for high-stakes uses; post-training calibration degrades and jailbreaks remain possible. A few bar exam questions appeared in training data, and while OpenAI says the results are representative, details should be checked against the technical report.
 
 [Source](https://openai.com/index/gpt-4-research)

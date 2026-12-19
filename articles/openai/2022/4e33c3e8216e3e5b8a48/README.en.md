@@ -4,14 +4,14 @@
 
 Published: 2022-06-23
 
-The study proposes Video PreTraining: an inverse dynamics model is trained on a small set of videos with synchronized actions, then used to label a large set of web videos with actions for behavioral cloning of keyboard and mouse control. A Minecraft model trained on 70,000 hours of labeled video learned behaviors like chopping wood and crafting tables; after RL fine-tuning with staged item rewards, it successfully crafted a diamond pickaxe in 2.5% of 10-minute episodes, showing video behavioral priors help on long-horizon tasks.
+OpenAI proposed Video PreTraining (VPT), a semi-supervised imitation learning method: an inverse dynamics model (IDM) is trained on a small set of contractor data labeled with keyboard and mouse actions, then used to label 70,000 hours of web video for behavioral cloning. The resulting VPT foundation model learned skills like chopping trees and crafting planks and a crafting table; after behavioral cloning fine-tuning it could craft wooden and stone tools, and after reinforcement learning fine-tuning it crafted a diamond pickaxe in 2.5% of 10-minute episodes—the first computer agent to craft diamond tools in Minecraft, a task skilled humans average over 20 minutes (24,000 actions) to complete.
 
 ## Practical use
 
-Offers a reusable approach for training agents from videos without action labels and supports comparing behavioral pretraining against RL from random initialization.
+Shows how to use an IDM to label unlabeled video for large-scale behavioral priors and the full pipeline combining behavioral cloning with RL fine-tuning; OpenAI also released the contractor data, Minecraft environment, model code, and weights for reproduction or the MineRL NeurIPS competition.
 
 ## Evidence and limitations
 
-Experiments were only in Minecraft, with general computer operation left as future work; the diamond pickaxe result depends on fine-tuning and staged rewards, and the success rate does not indicate reliable mastery of the task.
+Results are validated only in Minecraft; applications to other domains (e.g., computer operation) are the authors' analogical speculation based on open-endedness and native human interfaces. The 2.5% diamond pickaxe success rate is far from reliable mastery, and the post reflects the models and open resources as of 2022.
 
 [Source](https://openai.com/index/vpt)

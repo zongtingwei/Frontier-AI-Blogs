@@ -31,9 +31,13 @@
   "language": "en-US",
   "content_hash": "c464243d605411b801995012eb68e4dcc18b2dca49c349829fdcc945735c5d65",
   "word_count": 1327,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve fine-tuned GPT‑3 to more accurately answer open-ended questions using a text-based web browser."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/webgpt",
   "last_checked_at": "2026-12-19T02:21:47+00:00",
   "last_error": null,
@@ -80,5 +84,6 @@
   ],
   "page_published_at": "2021-12-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c8718fe85d2d0005e384032ff87794ea6cd0eb3b931a113136ee6c0540fb6e45"
 }

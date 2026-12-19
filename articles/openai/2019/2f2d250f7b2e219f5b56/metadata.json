@@ -35,7 +35,7 @@
   "word_count": 1236,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/procgen-benchmark",
   "last_checked_at": "2026-12-19T02:21:53+00:00",
   "last_error": null,
@@ -94,5 +94,6 @@
   ],
   "page_published_at": "2019-12-03",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "68686adeeaaf709cb99929b6a1167238daf180cf094407ede25e529ecf65d161"
 }

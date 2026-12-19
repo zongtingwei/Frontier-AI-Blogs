@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "1ad39a73cd056d7aa41fc6f56847c9b79210c86dccb5415fc168b1ea72304dcd",
   "word_count": 1475,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the key ingredients for skill development are: 1. a flexible curriculum that includes core material and a review of research frontiers, 2. mentorship and discussions with experts"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/spinning-up-in-deep-rl-workshop-review",
   "last_checked_at": "2026-12-19T02:21:57+00:00",
   "last_error": null,
@@ -55,5 +59,6 @@
   ],
   "page_published_at": "2019-02-26",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0e7e9c11bd34d3525fc87179f6af3e50ffff0fedcdbcf328749464e9976956a3"
 }

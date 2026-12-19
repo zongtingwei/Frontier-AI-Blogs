@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "ca6103d9cfb25cb0df89178baee57fcf417c756f6f2e5ed861fd98ff096ab03f",
   "word_count": 1881,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re sharing a PHP version checker as a Codex skill to help operators identify potentially vulnerable PHP versions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
   "last_checked_at": "2026-12-19T02:19:52+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   "page_published_at": "2026-10-21",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "5d0cb766a5aea41b546d7bae8911d1a9c4974457c70f1c595afbe550d7fd6392"
 }

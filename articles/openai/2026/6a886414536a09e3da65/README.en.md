@@ -4,14 +4,14 @@
 
 Published: 2026-09-10
 
-OpenAI's Data agent, then launching in ChatGPT Work, connects to approved data sources and documents, uses enterprise business terminology, metric definitions, and data relationships, and analyzes changes in natural language while generating shareable interactive dashboards. Admins configure connections and usage roles, and queries enforce the connected account's existing table, row, and column permissions. Users can follow up on evidence, operate dashboards within existing BI tools, and execute approved follow-up actions via connected tools.
+OpenAI has launched a Data agent in ChatGPT Work that connects to company-approved data sources (Snowflake, Databricks, BigQuery, Redshift, etc.) plus Google Drive and SharePoint files, interpreting data using a semantic layer and business metric definitions. Users ask questions and follow-ups in natural language, and can generate editable, shareable, refreshable interactive dashboards; the agent can also operate existing BI tools like Omni, Tableau, and Power BI, and share findings or run approved actions via Slack or email. Administrators control available data connections and usage roles, with queries respecting existing table, row, and column permissions.
 
 ## Practical use
 
-A reference for building enterprise self-service analytics, clarifying the roles of shared metric definitions, source-system permissions, result evidence, and action approval in data agents.
+Lets employees answer data questions and diagnose metric changes without writing queries or learning new analysis tools, turning results into shareable dashboards; administrators can reference its permission and data-source configuration model when planning deployment.
 
 ## Evidence and limitations
 
-This is a product capability description; internal adoption figures and Alpha customer anecdotes do not verify analytical accuracy or efficiency gains. Actual coverage depends on configured connections, permissions, and business semantics, and explanations of metric changes do not automatically constitute causal proof.
+Applicability depends on company-approved connections and administrator configuration; OpenAI's internal usage and applications by Alpha-plan organizations such as NTT Data and Thermo Fisher are company-reported, with no independent evaluation or performance data provided.
 
 [Source](https://openai.com/index/put-data-to-work)

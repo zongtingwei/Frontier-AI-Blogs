@@ -1,17 +1,17 @@
-# Anthropic's survey of 81,000 Claude users: Perceptions of AI's economic impact
+# What 81,000 people told us about the economics of AI
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-22
 
-Anthropic analyzed responses from 81,000 Claude users and found that concerns about AI replacing jobs correlated with occupational “observed exposure”—the share of tasks Claude performs: each 10-percentage-point increase in exposure corresponded to a 1.3-percentage-point increase in perceived job threat, and users in the top exposure quartile mentioned concerns three times as often as those in the bottom quartile. Early-career respondents were more concerned than experienced workers, and about one in five respondents expressed concern about economic displacement. The average self-reported productivity score was 5.1 out of 7; among users who explicitly mentioned productivity effects, 48% reported expanding the scope of their work and 40% reported working faster, with displacement concerns showing a U-shaped relationship with reported speed gains and higher concern among those reporting the largest gains.
+Anthropic surveyed 81,000 Claude users with open-ended questions and used a Claude-driven classifier to infer occupations, career stage, and sentiment from responses. Higher AI exposure correlates with greater job-displacement worry: each 10-point rise in exposure adds 1.3 points in perceived threat, and those in the top 25% of exposure mention this worry three times as often as the bottom 25%; early-career workers worry notably more than senior ones. Mean self-reported productivity was 5.1 on a 1–7 scale, with benefits most often taking the form of expanded work scope (48%) and speed (40%), and those reporting larger speed gains also showed higher worry.
 
 ## Practical use
 
-The survey provides subjective, user-side evidence on AI's labor-market impact and illustrates how usage data, through observed exposure, can be linked to user attitudes. It can inform research on AI's economic effects and the design of subsequent structured surveys.
+Provides the distribution of AI users' self-reported productivity gains and its relationship to job-displacement concerns, offering a template for cross-validating qualitative interviews with quantitative usage data in labor-market research.
 
 ## Evidence and limitations
 
-The sample includes only volunteer respondents with individual Claude.ai accounts and may overestimate the share of AI benefits users retain for themselves; occupation, career stage, and related variables were inferred from open-ended responses by Claude classifiers rather than asked directly and may be inaccurate. Findings depend on what respondents happened to mention and require confirmation through structured surveys, while productivity gains were self-reported rather than objectively measured.
+The sample is limited to Claude personal-account users who chose to respond, which may overestimate the share attributing gains to themselves; occupation and career stage were inferred by a classifier from free text and may be wrong. The survey was open-ended and did not directly ask about these topics, so findings need confirmation via structured surveys, and productivity gains are self-reported rather than objectively measured.
 
 [Source](https://www.anthropic.com/research/81k-economics)

@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-12-19T01:49:24.141Z",
+  "sitemap_lastmod": "2026-12-19T06:16:10.391Z",
   "title": "How we built b u i l t verb → interface Intelligent UI in ChatGPT",
   "published_at": "2026-12-18",
   "aliases": [],
   "feed_published_at": "2026-12-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
   "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -37,14 +37,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/how-we-built-intelligent-ui",
-  "last_checked_at": "2026-12-19T02:19:12+00:00",
+  "last_checked_at": "2026-12-19T06:27:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "letting the model compose its interfaces with a set of low-level primitive components in JSX syntax, with interactivity through JavaScript"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:12+00:00",
   "content_updated_at": "2026-12-19T02:19:12+00:00",
-  "path": "articles/openai/2026/88243b2551bd3a7bd598"
+  "path": "articles/openai/2026/88243b2551bd3a7bd598",
+  "classification_input_hash": "6e93cc3634249ecbdaa163eea192a0201dea9e965c3d982cfd4c8a1a7ec17911"
 }

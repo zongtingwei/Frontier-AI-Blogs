@@ -33,10 +33,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Helium, our newest model for best-in-class intelligence with speed and efficiency",
+    "productivity": "Analyze the attached quarterly review deck and supporting notes. Provide a one-paragraph executive summary"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:11+00:00",
   "content_updated_at": "2026-12-19T02:19:11+00:00",
-  "path": "articles/google/2026/263b0c7aafc2e5d20c8d"
+  "path": "articles/google/2026/263b0c7aafc2e5d20c8d",
+  "classification_input_hash": "103f50e983dcc91cc7a82f75bfc573d454cd704ade9aee2ab2f79005a34c6dde"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-09-16
 
-The article introduces Sponsored Agents, then in testing with select US advertisers: after clicking an ad, users enter a clearly labeled sponsored brand conversation that is kept separate from the original chat and ChatGPT's independent answers. Advertisers can also manage campaigns via Ads Manager plugins using natural language, get copy and image suggestions, and opt into text adjusted to conversational context and translated; HubSpot and Shopify integrations connect campaign delivery and performance tracking to existing business tools.
+OpenAI announced new advertising features for ChatGPT. Sponsored Agents let users who click an ad chat with a clearly labeled commercial agent, separate from ChatGPT's own answers and the user's original conversation. Advertisers can create, update, and analyze campaigns in ChatGPT using natural-language prompts; Ads Manager adds AI copy and image suggestions, opt-in AI text customization, and automatic translation. HubSpot and Shopify are the first CRM and e-commerce integration partners, and Shopify merchants can immediately launch and track ads through Shopify Catalog.
 
 ## Practical use
 
-Helps marketing teams understand conversational advertising and automated ad creation workflows, and assess integration possibilities with existing CRM and e-commerce systems.
+Shows the concrete boundaries of ChatGPT's ad products: how users interact with Sponsored Agents, how advertisers manage campaigns with prompts, and how to create and track ChatGPT ads via HubSpot or Shopify. Useful for merchants evaluating whether to adopt the ad platform.
 
 ## Evidence and limitations
 
-Sponsored Agents was at the time limited to testing with select US advertisers, and the Shopify feature targeted US merchants. The article provides no measured results on conversion rates, campaign ROI, or user experience improvements.
+Sponsored Agents were only being tested with select advertisers in the United States at the time, and Shopify-based ad features were limited to US merchants. Copy and image suggestions require advertiser review and editing before use, and AI text customization must be actively enabled.
 
 [Source](https://openai.com/index/reimagining-advertising-with-ai)

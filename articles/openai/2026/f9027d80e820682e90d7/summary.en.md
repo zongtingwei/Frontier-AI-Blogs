@@ -1,30 +1,30 @@
 ---
 article_id: f9027d80e820682e90d7
-source_content_hash: e4fa9797c0560b5d59a5adab99eafa94c1b5851d97ec471ea0225a2ea89a7188
-source_summary_hash: ca68bbd920d7fd11dbc8e5d88dc49b7fe2021450e3b4702f9709c9cfb9e36524
-generated_at: '2026-11-13T10:45:33+00:00'
+source_content_hash: 2f7952f1648fdf4f8683df0c9d590fbc0c6db2e7fad38ece4373c908ba53c091
+source_summary_hash: 6abcc78d354a5d57c957c132bd8c1c2a9bf48916f51c216872fe975650561168
+generated_at: '2026-12-19T06:34:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We now give cache discounts for eligible shared prefixes reused within
-  a 30-minute window.
+source_anchor: reducing response times and giving developers discounts of up to 90%
+  on cached input tokens
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: f4cd4f800b3bac40ccebbc9ce537a3c6b52f4296af5fb5d170ef46a437ba11f3
+  checked_at: '2026-12-19T06:37:02+00:00'
+  input_hash: 01ac96c8239b4ae92aafb5d3106c0a5438aff48f7128cde4ae901549464441d1
 ---
 
 # Better prompt caching for GPT-6
 
-The article covers prompt-caching updates for the GPT-6 family at the time: cache discounts for eligible shared prefixes reused within a 30-minute window, plus new cache-hit dashboards, miss diagnostics, and explicit cache breakpoints. For continuously running agents, it recommends stabilizing tool definitions and ordering, appending instructions, and using configuration_update to adjust reasoning effort without changing request-level settings. Cache warming can pre-process known context, moving some computation out of user wait time.
+OpenAI describes an improved prompt caching system for the GPT-6 series: eligible shared prefixes reused within a 30-minute window receive a cache discount of up to 90% on cached input tokens, with a higher default hit rate. New tools include a Prompt Caching Dashboard showing hit rates and cached/uncached token breakdowns, and diagnostics that identify cache_miss causes such as tools_changed along with affected token counts. Optimization techniques include explicit cache breakpoints, adjusting reasoning effort via configuration_update without breaking the cache, using allowed_tools and append-only developer messages to keep context reusable, and warming the cache at application startup to reduce latency.
 
 ## Practical use
 
-Provides concrete checkpoints for optimizing input cost and latency in multi-turn agents, from monitoring hit rates and locating tool/input changes to adjusting context organization.
+Developers can monitor cache hits, diagnose misses, and design stable tool definitions and append-only instruction updates, reducing response times for long-running agent tasks and lowering cached input costs.
 
 ## Evidence and limitations
 
-The mechanisms described apply to the GPT-6 family at that time and should not be extrapolated to other models or current services; the up-to-90% discount applies to cached input tokens and does not mean total costs fall by the same amount, with no measured gains per workload given.
+The discount and hit-rate claims are based on OpenAI's official description of the GPT-6 series, with the discount capped at 'up to 90%'; actual results depend on an application's prefix reuse, and each optimization should be validated against official guidance.
 
 [Source](https://openai.com/index/better-prompt-caching-for-gpt-6)

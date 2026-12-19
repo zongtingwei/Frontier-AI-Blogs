@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now have Claude find the code in a connected app, like your email, and fill it with your OK"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:18+00:00",
   "content_updated_at": "2026-12-19T02:19:18+00:00",
-  "path": "articles/anthropic/2026/177956916e8d6826bb19"
+  "path": "articles/anthropic/2026/177956916e8d6826bb19",
+  "classification_input_hash": "1b0e676d851ad9a394d34fa976bd7cc339a400f381be089ff2a2404b4662ac8a"
 }

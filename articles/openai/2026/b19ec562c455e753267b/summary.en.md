@@ -1,30 +1,30 @@
 ---
 article_id: b19ec562c455e753267b
-source_content_hash: 85a270169518ebddd300ad6ebcd530204eb5541846a952588c3927e712370e30
-source_summary_hash: 32094a5d0d10af1eeda485ff3103366655d67ec5899f5d01007061b7a219a786
-generated_at: '2026-11-13T10:44:03+00:00'
+source_content_hash: e473265beb1a1f57a9225b9eec13d5b0824a28de9b41448055539595599ef567
+source_summary_hash: a8e641c9340f89de22d4969bfd6790898e1ae715c498596469025f275587ac4a
+generated_at: '2026-12-19T06:34:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Advertisers only receive aggregate information about how their ads
-  perform such as number of views or clicks.
+source_anchor: Ads do not influence the answers ChatGPT gives you, and we keep your
+  conversations with ChatGPT private from advertisers
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:50+00:00'
-  input_hash: 9eed3278e78e156ac57228d886f5e589c466f9a678c9e57820e9772553cf40ad
+  checked_at: '2026-12-19T06:36:55+00:00'
+  input_hash: 7971efa067041604943bbae37227457dbb48ff9173f9db8926bc40cbed2454aa
 ---
 
-# Testing ads in ChatGPT
+# Testing Ads in ChatGPT
 
-The article records ChatGPT ads expanding from a US pilot to more markets, with an August update stating the rollout had reached the UK, Mexico, Brazil, Japan, and South Korea. Initial testing targeted logged-in adult Free and Go users, with the company emphasizing that ads are labeled separately, do not affect answers, and give advertisers only aggregate performance data such as views or clicks, not access to chat content. It also lists controls for turning off or giving feedback on ads, deleting ad data, and managing personalization, and notes that ads were then not shown to minors or near sensitive topics such as health, mental health, and politics.
+OpenAI announced it will test ads in ChatGPT starting February 2026 for logged-in adult Free and Go users in the US; Plus, Pro, Business, Enterprise, and Education tiers will not see ads. Ads are matched to conversation topics, chat history, and ad interactions, are labeled sponsored and visually separated from answers, and advertisers get only aggregate metrics like impressions and clicks—no access to chats, memory, or personal details. The company reports early results showing no impact on consumer trust metrics, low ad dismissal rates, and improving relevance, with pilots expanding to Canada, Australia, New Zealand, the UK, Mexico, Brazil, Japan, and Korea.
 
 ## Practical use
 
-It helps trace the pilot's historical audience, regional expansion, privacy commitments, and user controls, and can be compared item by item with later ad product policies.
+Explains who sees ads, how they are matched, privacy protections, and user controls (turning off ads, one-click deletion of ad data, managing personalization), plus the advertiser sign-up channel at openai.com/advertisers. Free-tier users can choose between seeing ads and receiving fewer daily free messages.
 
 ## Evidence and limitations
 
-The page stacks updates from multiple time points, so the initial plan eligibility and targeting rules cannot be read as current policy. Early conclusions such as 'did not affect trust metrics' come without metric definitions, sample sizes, or specific statistical results.
+The claims come from OpenAI's own blog; ad performance figures such as no trust impact and low dismissal rates are company-reported and lack third-party verification. Testing is initially limited to certain markets and subscription tiers, excludes users under 18 and sensitive or regulated topics like health, mental health, and politics, and further market expansion depends on official updates.
 
 [Source](https://openai.com/index/testing-ads-in-chatgpt)

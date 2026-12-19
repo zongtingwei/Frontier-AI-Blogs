@@ -1,30 +1,29 @@
 ---
 article_id: 2d3a533e91db8cea0f48
-source_content_hash: db75ad4272c0a4458f911d2c9048f42d55a803972f36f9bc1488171003d35918
-source_summary_hash: ccf0e7ea62dc9d1718621e203bfb46c67b83ae1b7f7e4ac473af2d7e706adc58
-generated_at: '2026-12-12T02:42:47+00:00'
+source_content_hash: 0bf6f7e5c4db36b00e3aea90c23bd45dc81b1825f41514810832e9c124d71ab6
+source_summary_hash: 4ba7308e375d74f11914cdbb80e53c17bac4dd1526be129541dc25bdcb17e446
+generated_at: '2026-12-19T06:35:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: accepts as input any combination of text, audio, image, and video and
-  generates any combination of text, audio, and image outputs
+source_anchor: can reason across audio, vision, and text in real time
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:43:32+00:00'
-  input_hash: 220a1459d8ff42e50993bf6a69fba0f4c8d6d0bf9c18cfe9b8931674057d1c20
+  checked_at: '2026-12-19T06:37:02+00:00'
+  input_hash: 31b5b99fb0cace1703e3e5b0de5818a3c5745ddfa1e1e604929aaa16984d38fd
 ---
 
-# Hello GPT-4o
+# Hello GPT-4o: OpenAI's flagship model for real-time text, audio, and vision
 
-OpenAI introduces GPT-4o, a single end-to-end trained flagship model that accepts any combination of text, audio, image, and video input and generates any combination of text, audio, and image output. Average audio response latency is 320 ms (as fast as 232 ms); text and code performance matches GPT-4 Turbo with notable improvements in non-English text; the API is 2x faster, half the price, and has 5x higher rate limits. At launch, text and image input with text output were available, with audio and video capabilities rolled out later.
+OpenAI's 2024 release GPT-4o ('o' for omni) is a single end-to-end trained model that accepts any combination of text, audio, image, and video inputs and generates text, audio, and image outputs. Audio response latency is as low as 232 ms (320 ms average), close to human conversational reaction time; text and code performance matches GPT-4 Turbo, non-English text improved markedly, and on the API it is 2x faster, half the price, with 5x higher rate limits. At launch only text and image inputs with text output were public, audio output was limited to preset voices, and other modalities awaited later infrastructure and safety work.
 
 ## Practical use
 
-Explains GPT-4o's architectural difference from the previous three-model Voice Mode pipeline, the new tokenizer's multilingual compression gains (e.g., 2.9x fewer Hindi tokens), the safety evaluation and external red-teaming process at the time, and launch API pricing and rate-limit changes.
+Explains GPT-4o's modal architecture at release (replacing the earlier three-model Voice Mode pipeline), the new tokenizer's compression gains across 20 languages (e.g., Gujarati tokens dropping from 145 to 33), release scope and API pricing, and risk assessments under the Preparedness Framework (cybersecurity, CBRN, persuasion, and model autonomy all rated at most medium risk, with 70+ external red-team experts).
 
 ## Evidence and limitations
 
-This is a May 2024 product announcement, so capabilities, pricing, and rollout timing reflect that moment. Latency and benchmark figures are officially self-reported, audio and video modes were not fully available at launch, and safety ratings are OpenAI's internal assessment results.
+This is the official 2024 launch announcement, so capability and availability descriptions do not reflect the current state; audio and video modalities were not fully open at the time. Token compression ratios are based on specific example sentences and may not generalize, and risk ratings are OpenAI's self-reported results.
 
 [Source](https://openai.com/index/hello-gpt-4o)

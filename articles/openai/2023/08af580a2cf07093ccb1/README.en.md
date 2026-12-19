@@ -1,17 +1,17 @@
-# Using GPT-4 for Content Moderation
+# Using GPT-4 for content moderation
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-08-15
 
-OpenAI's blog describes using GPT-4 to assist content policy development and moderation decisions: policy experts build a small set of labeled examples, have GPT-4 read the policy and label independently, compare model and human judgments, elicit the model's labeling rationale to clarify policies, and iterate—after which the setup can be deployed as a classifier. GPT-4 can also predict labels to fine-tune smaller models for large-scale data. OpenAI claims this can shrink policy development cycles from months to hours, and says GPT-4's labeling quality is comparable to lightly trained human moderators, though still below experienced, well-trained moderators.
+OpenAI's blog describes using GPT-4 for both content policy drafting and moderation judgments: experts write a policy and label a small set of examples as a golden set, GPT-4 reads the policy and labels the same dataset, and its judgments and rationales are compared against human labels to revise the policy iteratively until satisfactory. The refined policy is then converted into a classifier for large-scale deployment, or GPT-4 can be used to predict labels for fine-tuning smaller models on massive data volumes. OpenAI reports this workflow shortened policy development and customization cycles from months to hours, improved label consistency, and reduced psychological burden on human moderators.
 
 ## Practical use
 
-Provides a complete workflow for LLM-based moderation using a platform's own policies, useful for trust and safety teams building AI-assisted moderation; key steps are the policy iteration loop and fine-tuning smaller models.
+For trust-and-safety practitioners and platform operators, it presents a replicable policy-iteration workflow for content moderation. Teams with OpenAI API access can build AI-assisted moderation systems to update policies quickly, improve label consistency, and let humans focus on complex edge cases.
 
 ## Evidence and limitations
 
-The data is self-reported by OpenAI and results depend on its internal experiments. The post acknowledges the model's judgments may carry biases introduced during training and require human-in-the-loop monitoring and verification, and labeling quality does not exceed that of experienced human moderators.
+OpenAI reports GPT-4's labeling quality approaches that of lightly trained human moderators but remains below that of experienced, well-trained ones. Model judgments may carry biases introduced during training, so outputs require ongoing human-in-the-loop monitoring, verification, and correction.
 
 [Source](https://openai.com/index/using-gpt-4-for-content-moderation)

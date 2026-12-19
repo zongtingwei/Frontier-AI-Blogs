@@ -1,17 +1,17 @@
-# Consensus uses GPT-5 and the Responses API to turn weeks of research into minutes
+# Consensus uses GPT-5 and the Responses API to complete weeks of research in minutes
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-23
 
-Consensus built a Scholar Agent using GPT-5 and the Responses API, splitting literature research into four agent roles: planning, retrieval, reading, and synthesis. The system organizes papers, metadata, and key findings into a traceable evidence package before generation, and declines to answer when no research meets its quality threshold. The team reports that in early evaluations GPT-5's tool calling and planning were more stable, and the product has been extended to clinical evidence retrieval.
+Consensus built Scholar Agent, a multi-agent research assistant powered by GPT-5 and the Responses API, covering search and synthesis across over 220 million papers. The system uses four specialized agents (planning, searching, reading, analysis) working together, with each answer accompanied by a traceable research context pack. Internal evaluations showed GPT-5 outperforming GPT-4.1, Sonnet 4, and Gemini 2.5 Pro on tool-calling accuracy and planning stability. The product uses a direct-sales strategy for researchers, has over 8 million users, revenue grew 8x in a year, and a Medical Mode for clinicians has launched.
 
 ## Practical use
 
-Offers an architecture reference for literature research assistants, especially role decomposition, pre-generation evidence assembly, citation traceability, refusal conditions, and cross-agent evaluation.
+Shows how multi-agent architectures with narrow role assignments can reduce hallucinations, and how context engineering (generating an evidence pack before the answer) is implemented in a research retrieval product; also useful for comparing the Responses API vs. Chat Completions on sub-agent call control, reliability, and cost.
 
 ## Evidence and limitations
 
-The speed, reliability, and model comparison claims come from a vendor case study, and the text does not provide full evaluation design. The medical retrieval feature does not constitute clinical efficacy validation, and agents for tasks like experiment reproduction remain future directions.
+The content is self-reported by OpenAI and the company; the evaluation comparison lacks third-party verification and specific metrics are not published. The efficiency claim (weeks-long tasks reduced to minutes) is an official report, not independently verified, and product availability and future evolution depend on official updates.
 
 [Source](https://openai.com/index/consensus)

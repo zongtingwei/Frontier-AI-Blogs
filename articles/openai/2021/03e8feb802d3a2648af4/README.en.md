@@ -1,17 +1,17 @@
-# Introducing Triton: Open-source GPU programming for neural networks
+# Introducing Triton 1.0: Open-source Python-like GPU programming for neural networks
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2021.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2021-07-28
 
-The blog introduces Triton 1.0, an open-source Python-like programming language and compiler that lets researchers without CUDA experience write efficient GPU code. Built on Triton-IR (an LLVM intermediate representation), it automatically handles memory coalescing, shared memory management, and intra-SM scheduling, leaving only inter-SM scheduling to developers. The company claims its FP16 matrix multiplication kernel achieves performance comparable to cuBLAS in roughly 25 lines of code, and its fused softmax and other kernels run up to 2x faster than equivalent Torch implementations.
+The post introduces Triton 1.0, a Python-like open-source GPU programming language that lets researchers without CUDA experience write efficient GPU code. It automatically handles memory coalescing, shared memory management, and intra-SM scheduling (cross-SM scheduling remains manual), exposing intra-instance parallelism via block operations rather than the SIMT model. At the time, researchers had written a ~25-line FP16 matrix multiplication kernel matching cuBLAS performance and kernels up to 2x faster than equivalent Torch implementations, with a fused softmax on A100 outperforming PyTorch v1.9's internal implementation below roughly 32K columns; the architecture centers on an LLVM-based Triton-IR compiled to LLVM-IR and PTX.
 
 ## Practical use
 
-Useful for understanding how Triton divides work with CUDA (with a comparison table of automated versus manual optimizations), the compilation principles behind its blocked program representation, and example code for fused softmax and matrix multiplication kernels—helpful when deciding whether to write custom fused GPU kernels in Triton.
+Helps developers without CUDA experience quickly write specialized GPU kernels, especially matrix multiplication with fused input/output transforms (e.g., slicing, Leaky ReLU); example code serves as a starting point for learning the Triton programming model (@triton.jit, block operations, pointer-style memory access).
 
 ## Evidence and limitations
 
-At the time it only supported recent NVIDIA GPUs, not CPUs or AMD GPUs. The performance figures are company-reported results on an A100 (fused softmax tested with M=4096, Torch v1.9), not independent third-party benchmarks, and the claim that kernels approach expert-level performance in most cases is the company's own statement.
+Performance figures (cuBLAS parity, 2x speedups, A100 softmax results) are OpenAI self-reported tests from that time with conditions not fully given; Triton is not necessarily superior to general libraries, its advantage being simplified specialized kernel development. At release it only supported newer NVIDIA GPUs, not CPU or AMD GPU.
 
 [Source](https://openai.com/index/triton)

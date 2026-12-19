@@ -28,9 +28,13 @@
   "language": "en-US",
   "content_hash": "f4a556dd1155c7ad80f3a6f66cad89b139c420fb9a98195326906f0b02a4711e",
   "word_count": 1555,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The new speech-to-speech model—`gpt-realtime`—is our most advanced, production-ready voice model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-realtime",
   "last_checked_at": "2026-12-19T02:21:02+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
   "page_published_at": "2025-08-28",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ac118fb9089aa091f92b23c1a4ca1ff1a46f61a5ae52b20f87f81fa148f3b510"
 }

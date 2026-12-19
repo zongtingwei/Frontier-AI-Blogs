@@ -1,30 +1,29 @@
 ---
 article_id: de39c5946a7a9f562120
-source_content_hash: 28dcaa22bd538e8ca73ce50f2a9a45015f7bd6ba801c731d47881a695b37445d
-source_summary_hash: 5139d1e3fa5ca103a84a11c5a9d2740b358f0cb12a3edf42ff9f8a8d7c4b907a
-generated_at: '2026-11-13T10:52:16+00:00'
+source_content_hash: 7bd05477bbbea181a648aae369c1753496e1dee59b283da040aed363c9271e7c
+source_summary_hash: a3520c9e3100f27ffe7c8ef093f87c457b87ee2fdb4e3295c22e3a49829c769d
+generated_at: '2026-12-19T06:34:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Customers can say where they're going, whether that's a vacation, a
-  holiday party, or a wedding
+source_anchor: It is available now for women’s and men’s styles in the U.S.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:09+00:00'
-  input_hash: a5d8fbedc2b27f181c5db048fea2cec126ed3cdb6ba957aeccb5fc8d0cd8e9b2
+  checked_at: '2026-12-19T06:37:26+00:00'
+  input_hash: 97fa5ee7430f01f4df49f9fc7bca9a301c1d0da777214e97ad5c45a85764dfea
 ---
 
-# J. Crew brings its signature approach to styling to life with Claude
+# J.Crew brings its signature approach to styling to life with Claude
 
-J.Crew launched Style Advisor, letting customers start conversations by occasion or a single garment and receive complete outfits drawn from brand stylist shoot material, initially for US menswear and womenswear shopping. The team used Claude Fable 5.1 to plan reasoning approaches and Opus 5.5 with Claude Code for prototyping before engineers moved to production; at runtime Sonnet 5.5 leads conversations and Haiku 5.5 handles fast tasks.
+J.Crew launched Style Advisor on JCrew.com, an AI stylist built with Claude Code and multiple Claude models so customers can shop by complete outfits rather than individual items. Claude Fable 5.1 was used to plan the stylist's reasoning, Opus 5.5 for prototyping, and at runtime Sonnet 5.5 drives conversation while Haiku 5.5 handles quick tasks. Recommendations draw on complete looks created by J.Crew stylists for catalog shoots; customers can start from a single item to build an outfit or get advice by occasion such as weddings, vacations, or job interviews. At launch it covers women's and men's styles on the U.S. site.
 
 ## Practical use
 
-Shows how a retail assistant can constrain recommendations to brand-curated content and distribute planning, prototyping, and live serving across different models.
+Shows how a retail brand assigns different Claude models to different tasks (planning, prototyping, conversation, quick tasks) and uses proprietary stylist content to keep recommendations on-brand, a useful reference for building domain-specific shopping or recommendation assistants.
 
 ## Evidence and limitations
 
-The article provides no recommendation accuracy, user satisfaction, or sales conversion data. Further personalization from preferences and purchase history, market expansion, and additional categories remain future plans.
+Scope is limited to the official announcement: at launch only U.S. women's and men's styles are covered, while personalization based on preferences and purchase history, plus more markets and product lines, are stated future plans not yet implemented. Effectiveness claims come from J.Crew and Anthropic statements with no third-party evaluation data.
 
 [Source](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)

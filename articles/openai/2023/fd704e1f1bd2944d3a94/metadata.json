@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "30d4a7fba179a05f56c7f4c7ad2a4a2a6f003b946bdab13d9d11666993349753",
   "word_count": 713,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Viable has tackled this challenge by fine-tuning OpenAI’s LLMs to deliver fast and accurate insights",
+    "productivity": "Viable's customers have saved nearly 1,000 hours per year, reduced support ticket volumes, and decreased customer churn"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/viable",
   "last_checked_at": "2026-12-19T02:21:40+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a55ceaeb26414e85d29989bf8a0586f96d2338559899a84b318a991abc97f08f"
 }

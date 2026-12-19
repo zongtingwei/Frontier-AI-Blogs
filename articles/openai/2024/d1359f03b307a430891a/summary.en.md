@@ -1,30 +1,30 @@
 ---
 article_id: d1359f03b307a430891a
-source_content_hash: 185e7f661a8544da9b41ab90685a0b2bc10b133d9c984933ed38b8475b5f1f05
-source_summary_hash: e34bf0d5186a29d1a1f892ecc406c97d52ac49649128c60475f4ac6be02b24a9
-generated_at: '2026-11-13T10:50:14+00:00'
+source_content_hash: 2ed4e3b68f9a6f217a2821a00991240b87130b1a9c8930994281bd7464a46417
+source_summary_hash: c26792a1a499b8f6f3fab306c16fc86bce585cb0148ec6fbb8883e8e7ca4a308
+generated_at: '2026-12-19T06:35:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Unless otherwise specified, we evaluated o1 on the maximal test-time
-  compute setting.
+source_anchor: a new large language model trained with reinforcement learning to perform
+  complex reasoning
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:06+00:00'
-  input_hash: dd6fbbb8bef1ab1bb95488fff368f721d575ed7193aaffe6260102c396656736
+  checked_at: '2026-12-19T06:37:20+00:00'
+  input_hash: e29a6e06ec1e0c040b6887fe7a8bfff3c3b7112d7c95d0199a81a09ee31f7d29
 ---
 
-# Learning to reason with LLMs
+# Learning to Reason with LLMs
 
-OpenAI's o1 is trained with large-scale reinforcement learning and can reason internally before answering, with performance improving as both training and test-time compute increase. Official evaluations show o1 outperforming GPT-4o on math, coding, and science QA, with roughly 74% on AIME in a single pass, improvable via multi-sample consensus and reranking; the article also discusses reasoning's role in safety behavior and the decision to show users only reasoning summaries.
+The blog introduces OpenAI o1, trained with large-scale reinforcement learning to produce an internal chain of thought before answering. OpenAI reports that o1 reaches the 89th percentile on Codeforces competitive programming, solves on average 74% of problems in a single sample of AIME 2024, and exceeds hired PhD-level expert performance on GPQA diamond. Performance improves smoothly with increased training-time and test-time compute.
 
 ## Practical use
 
-Helps readers understand test-time compute scaling and distinguish single-pass, multi-sample selection, and specialized coding-training effects when comparing models.
+Useful for understanding the evaluation gap between reasoning models and GPT-4o, the chain-of-thought reinforcement learning training approach, and the IOI coding evaluation based on test-time selection strategies—suitable as a reference for comparing model reasoning ability and designing safety evaluations.
 
 ## Evidence and limitations
 
-Most o1 results use the maximal test-time compute setting and cannot be compared directly at arbitrary cost conditions; GPQA performance does not mean across-the-board superiority over PhDs, and the specialized IOI model is not the general o1. The original page notes related models have been retired or deprecated.
+The figures are OpenAI's self-reported evaluation results; o1-preview is an early version released in September 2024 that OpenAI has announced it will retire from the API. The PhD comparison covers only part of the GPQA questions and does not mean o1 comprehensively exceeds PhD capabilities; o1 underperforms GPT-4o on some natural-language tasks, and the raw chain of thought is not shown to users, only a summary.
 
 [Source](https://openai.com/index/learning-to-reason-with-llms)

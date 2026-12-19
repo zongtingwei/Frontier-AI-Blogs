@@ -4,14 +4,14 @@
 
 Published: 2026-07-30
 
-From July 30, 2026, GPT-5.6 Luna and Terra prices drop by 80% and 20% respectively, to $0.20/$1.20 and $2/$12 per million input/output tokens. OpenAI also introduces API Fast mode replacing Priority Processing, claiming Sol runs up to 2.5x faster at unchanged capability for twice the standard processing price. The company attributes these changes to efficiency improvements in the model, inference systems, and agentic runtime frameworks, and recommends choosing models per workflow stage based on quality and latency needs.
+OpenAI announces price cuts for GPT-5.6: Luna drops 80% and Terra 20%, plus a new Fast mode replacing Priority Processing. In Fast mode, GPT-5.6 Sol runs up to 2.5x faster at 2x the price of standard processing, and Luna reportedly outperforms Fable 5 on Agents' Last Exam with an estimated per-task cost about 99% lower. Efficiency gains come from optimizations across the model, inference system, and agentic harness; Sol's optimized production kernels in human-led workflows reportedly cut end-to-end serving costs by 20% and improved token generation efficiency by over 15%.
 
 ## Practical use
 
-Provides a framework for allocating models across tasks by quality, latency, and total cost, for example using high-capability models for planning and uncertainty and low-cost models for well-defined tasks.
+Helps businesses pick a Sol/Terra/Luna mix by task outcome—Sol for complex planning, cheaper models for well-defined implementation, testing, and batch processing—and includes concrete API pricing (e.g., Luna at $0.20 per million input tokens) and subscription quota rules for cost estimation and procurement decisions.
 
 ## Evidence and limitations
 
-Prices and access terms are announcements at launch. Speed ceilings, benchmark scores, and estimated task costs are not guaranteed for all workloads; serving-cost and generation-efficiency improvements are company engineering reports, and subscription pricing and quota budgets were unchanged at the time.
+Price cuts, cost and speed improvements are OpenAI's self-reported figures without third-party verification, and the Luna-vs-Fable 5 cost comparison is a blog estimate. Pricing takes effect July 30, AWS availability rolls out in phases, and specifics should be confirmed on the official pricing page.
 
 [Source](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6)

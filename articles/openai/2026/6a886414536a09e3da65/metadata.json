@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "62362b35477c557d2f4d909804d7eb11aa6639b0bc761e588ef0230a64e06e52",
   "word_count": 643,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It connects to your company data, investigates what changed, and builds interactive dashboards you can share. Direct and refine the analysis in one conversation",
+    "productivity": "Nearly all of our product team and over two-thirds of our GTM organization use data agents in ChatGPT Work to analyze company data themselves."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/put-data-to-work",
   "last_checked_at": "2026-12-19T02:20:08+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   "page_published_at": "2026-09-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bbb3fb34f63959e0ef6a227dfe5625f7f0ff33e3047850b4583206a61e8cdd33"
 }

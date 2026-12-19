@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we will block research on pretraining, the first stage of building large language models"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/anthropic/2026/d6aa18c5f02ff355fee8"
+  "path": "articles/anthropic/2026/d6aa18c5f02ff355fee8",
+  "classification_input_hash": "336384988fff688e9a7d8b7ab9823368cab23a0b98e1efca1f006004c7a94780"
 }

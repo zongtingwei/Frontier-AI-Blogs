@@ -1,17 +1,17 @@
-# Workspace agents: a guide to designing, building, and using them
+# Workspace agents
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-22
 
-This tutorial breaks workspace agents into three parts: triggering, workflow and skills, and tools and systems, and recommends prioritizing recurring tasks with clear outputs that depend on business tools. Using briefings, triage, analysis, content production, and coordination planning as examples, it explains how to define goals, permissions, stop conditions, and approval points, and to test and revise agents against realistic examples. When sharing agents, teams should document input requirements, expected outputs, and scope of applicability.
+An OpenAI Academy page introduces the concept, structure, and setup of workspace agents in ChatGPT. An agent consists of a trigger, workflows and skills, and connectable tools, and suits repeatable, structured, clock- or event-driven, tool-dependent work; the page describes five workflow patterns (briefing digests, dispatch/routing, analysis recommendations, content creation, plan coordination) with marketing, sales, and support examples. Setup follows a four-step flow: describe the task in natural language, choose tools and connectors, set triggers, add guardrails such as approvals, then test in preview with real and vague inputs, iterate by editing instructions or correcting in conversation, and share with the team, with connector permissions controlled by admins via RBAC.
 
 ## Practical use
 
-Serves directly as a reference framework for scoping agent requirements and acceptance examples, helping teams start with a low-risk, well-bounded recurring process.
+Helps ChatGPT users decide which work fits an agent, build one via the four-step flow, and design their own agents using the five workflow patterns and three worked examples (marketing campaign summaries, product feedback dispatch, sales pipeline digests).
 
 ## Evidence and limitations
 
-The tutorial provides a design method, not a reliability guarantee; agents rely on probabilistic model judgments and still need human review, and tool access and building capability are limited by administrator permissions.
+The page is an introductory overview with no specific pricing, availability scope, or real-world performance data. Whether agents can be built in ChatGPT Enterprise is controlled by workspace admins, and shared agents require teammates to have the relevant tool permissions to connect systems like Slack and Gmail.
 
 [Source](https://openai.com/academy/workspace-agents)

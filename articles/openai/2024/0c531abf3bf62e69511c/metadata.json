@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "025716461155ba4ae84f143a9e33934de32884c8169827bdbb1d22ce319cc8cf",
   "word_count": 1148,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "urgent translation requests fulfilled in as little as 2 hours. Since the beta launch, the ETO has processed and delivered over 3,000 translation requests"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/state-of-minnesota",
   "last_checked_at": "2026-12-19T02:21:25+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "50ed18527ec50032ef45ccd3d85d8a5d1eac479047d320e8f5c7d5f5805b580c"
 }

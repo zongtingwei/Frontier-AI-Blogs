@@ -1,30 +1,30 @@
 ---
 article_id: 6ac27c68838b29eeea89
-source_content_hash: 0fad6073175cad793c72cd63dbea3d023a3705d334359ab72c91765af2509104
-source_summary_hash: aed71ff64a05f171297b36835b05e8d309c3ea8533b4eb9c9cc587cb01e75954
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: 9eddba3f2f9fed346152b3e69ef6d52f970344b89efb1f18183cdfc9a2b7670b
+source_summary_hash: 415e75efe4bae3338fc44996052717c86c61e0f2031836a0166cb8a2eae49913
+generated_at: '2026-12-19T06:34:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: Sponsored Agents are now being tested with select advertisers in the
   United States.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 97ff9fa78de22b341708913a83dd9fd79f83caedb239ca89b92b97bf6ec60c49
+  checked_at: '2026-12-19T06:37:10+00:00'
+  input_hash: 325ccedf4861ef17d4b7950ac86c21879bd4222cf06f8a4953da5a872fd4d4ca
 ---
 
 # Reimagining advertising with AI
 
-The article introduces Sponsored Agents, then in testing with select US advertisers: after clicking an ad, users enter a clearly labeled sponsored brand conversation that is kept separate from the original chat and ChatGPT's independent answers. Advertisers can also manage campaigns via Ads Manager plugins using natural language, get copy and image suggestions, and opt into text adjusted to conversational context and translated; HubSpot and Shopify integrations connect campaign delivery and performance tracking to existing business tools.
+OpenAI announced new advertising features for ChatGPT. Sponsored Agents let users who click an ad chat with a clearly labeled commercial agent, separate from ChatGPT's own answers and the user's original conversation. Advertisers can create, update, and analyze campaigns in ChatGPT using natural-language prompts; Ads Manager adds AI copy and image suggestions, opt-in AI text customization, and automatic translation. HubSpot and Shopify are the first CRM and e-commerce integration partners, and Shopify merchants can immediately launch and track ads through Shopify Catalog.
 
 ## Practical use
 
-Helps marketing teams understand conversational advertising and automated ad creation workflows, and assess integration possibilities with existing CRM and e-commerce systems.
+Shows the concrete boundaries of ChatGPT's ad products: how users interact with Sponsored Agents, how advertisers manage campaigns with prompts, and how to create and track ChatGPT ads via HubSpot or Shopify. Useful for merchants evaluating whether to adopt the ad platform.
 
 ## Evidence and limitations
 
-Sponsored Agents was at the time limited to testing with select US advertisers, and the Shopify feature targeted US merchants. The article provides no measured results on conversion rates, campaign ROI, or user experience improvements.
+Sponsored Agents were only being tested with select advertisers in the United States at the time, and Shopify-based ad features were limited to US merchants. Copy and image suggestions require advertiser review and editing before use, and AI text customization must be actively enabled.
 
 [Source](https://openai.com/index/reimagining-advertising-with-ai)

@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "8d41ac7c0a2453433256baf805f5c6372933ef2b8004922015787a7fe4770110",
   "word_count": 1263,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Teachers get a secure workspace to adapt materials for their classrooms, get more out of prep time, collaborate with peers"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-teachers",
   "last_checked_at": "2026-12-19T02:20:49+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "page_published_at": "2025-11-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "97bb25641df07f4f0a86153598114212671fd55a7192e4db56de35200540b76f"
 }

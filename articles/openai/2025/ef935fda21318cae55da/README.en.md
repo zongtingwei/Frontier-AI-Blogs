@@ -4,14 +4,14 @@
 
 Published: 2025-03-20
 
-The article announces gpt-4o-transcribe, gpt-4o-mini-transcribe, and gpt-4o-mini-tts, covering speech transcription and instruction-controllable speech synthesis. OpenAI reports lower word error rates than Whisper on benchmarks including FLEURS, with claimed improvements on accents, noise, and varying speech rates. It also describes audio training, distillation, and reinforcement learning methods, and a path for connecting voice agents via the Agents SDK.
+OpenAI released new API audio models: speech-to-text models gpt-4o-transcribe and gpt-4o-mini-transcribe, and text-to-speech model gpt-4o-mini-tts. The new speech-to-text models achieve lower word error rates (WER) than Whisper v2 and v3 on several benchmarks, including FLEURS (covering over 100 languages), and are more reliable with accents, noisy environments, and varying speech speeds; gains come from mid-training with reinforcement learning, distillation, and high-quality audio datasets. gpt-4o-mini-tts is the first to support instruction-based control of speaking style (e.g., 'speak like a sympathetic customer service agent'), limited to preset voices.
 
 ## Practical use
 
-Helps developers understand how to integrate transcription, text-based reasoning, and speech synthesis, and distinguish between transcription accuracy, voice expression control, and low-latency voice interaction needs.
+Developers can use this for model selection: gpt-4o-transcribe for high-accuracy transcription (call centers, meeting notes), mini versions for lower cost, gpt-4o-mini-tts for controllable tone and style in speech output, Agents SDK integration for voice agents, and the Realtime API for low-latency speech-to-speech experiences.
 
 ## Evidence and limitations
 
-The text gives no specific WER numbers or per-scenario error distributions, and benchmark advantages do not guarantee performance on all recordings. At the time, speech synthesis supported only preset voices, with custom voices an exploration program.
+WER results are OpenAI self-reported benchmark figures, not independently verified; model capabilities, API availability, and pricing may change over time (the blog was updated in August 2025 to note Realtime API general availability). The blog gives no specific WER numbers and indicates custom voices remain a future plan rather than an available feature.
 
 [Source](https://openai.com/index/introducing-our-next-generation-audio-models)

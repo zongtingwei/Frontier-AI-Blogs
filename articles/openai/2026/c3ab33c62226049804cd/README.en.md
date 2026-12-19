@@ -4,14 +4,14 @@
 
 Published: 2026-06-04
 
-The article introduces the Dreaming-based memory architecture, which updates user context, preferences, and time-sensitive information by synthesizing past conversations in the background, with memory summaries letting users view and correct memories. Officially reported evaluations show improvements in factual recall, preference adherence, and updating over time, with roughly fivefold lower serving compute demand for free users. The rollout initially targeted US Plus and Pro users, with plans to expand regions and tiers.
+OpenAI's blog introduces a more capable, scalable memory synthesis system for ChatGPT, called 'dreaming,' designed to address problems of outdated memories, correctness, and scalability across hundreds of millions of users and years of time. The system automatically organizes and updates memories from chat history in the background, and users can view and edit memories via a memory summary page and set topic-based instructions. The update rolls out today to Plus and Pro users in the US, expanding to more countries and to Free and Go users over the coming weeks.
 
 ## Practical use
 
-Helps readers understand how long-term conversational memory handles stale information and preference continuity, and offers a reference for designing memory evaluations and user correction interfaces.
+Readers can learn the evolution of ChatGPT memory features (2024 saved memories, 2025 Dreaming V0, 2026 Dreaming V3), three evaluation criteria (continuing context, following preferences, staying up to date over time), and how to manage and correct what the model knows about them via the memory summary page.
 
 ## Evidence and limitations
 
-The text does not show evaluation sample sizes, specific scores, or how compute costs were measured. Examples are illustrative scenarios, and the rollout plan at publication time does not reflect current availability.
+At launch the system is available only to US Plus and Pro users, with Free and Go users waiting for a gradual rollout over coming weeks. The blog provides no specific evaluation data, so improvement claims rest on the official description.
 
 [Source](https://openai.com/index/chatgpt-memory-dreaming)

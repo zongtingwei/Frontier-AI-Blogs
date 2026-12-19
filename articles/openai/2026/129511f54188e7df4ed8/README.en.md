@@ -4,14 +4,14 @@
 
 Published: 2026-08-04
 
-The article introduces three types of educational plugins for ChatGPT Work and Codex, serving K-12 teachers, college educators, and college students, available through institutional deployments at the time. The plugins combine approved connections to materials, tools, and workflows to support differentiated lesson planning, course design, guided tutoring, and practice resource generation, while preserving permissions for students, teachers, and institutions. It also covers accompanying training, student communities, and research programs aimed at helping users get more from the tools and supporting deep learning.
+OpenAI introduced three education-focused connectors for ChatGPT Work and Codex, aimed at college students, K-12 teachers, and university faculty, available via ChatGPT Edu and ChatGPT for Teachers district deployments. The connectors bundle apps, role-specific skills, and common workflows, connecting to users' chosen course materials, calendars, and approved apps so tasks like lesson prep, differentiated resources, study guides, and quizzes can be done without writing complex prompts. OpenAI states AI should support rather than shortcut learning, and cites rollout efforts including an AFT partnership to train 400,000 K-12 teachers, in-person workshops for over 1,600 teachers, and a deployment reaching more than 20,000 students in Estonia.
 
 ## Practical use
 
-Provides a reference for schools planning AI use by role, mapping the workflows needed for course material access, teacher decision authority, and student practice activities.
+Helps educators and students understand what each connector does: K-12 teachers can design interactive visual resources aligned to local standards, university faculty can update syllabi and package LMS content, and students can create study guides, quizzes, flashcards, and interactive diagrams; institutional decision-makers can use it to evaluate managed deployment options.
 
 ## Evidence and limitations
 
-The content is mainly a feature and program announcement, with no controlled results showing the plugins improve learning outcomes. Usage scale and capability gaps are official reports, and more frequent or complex use does not directly equal improved learning.
+The content is OpenAI's own product announcement with self-reported usage figures (e.g., over 200 million weekly users aged 18-24, and an unverified 'capability gap' claim that students use AI roughly 90-99% less effectively than advanced users), with no independent verification. Connector availability and features may change over time, and scope is governed by official deployment terms.
 
 [Source](https://openai.com/index/learn-teach-chatgpt-work-codex)

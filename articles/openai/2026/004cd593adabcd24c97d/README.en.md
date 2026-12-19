@@ -4,14 +4,14 @@
 
 Published: 2026-10-14
 
-Citing SentinelOne's Chief AI Officer, the article says that after adopting OpenAI Daybreak, complex malware reverse engineering that took top researchers four to six weeks could produce human-level results in about eight hours. This lets the team study more samples, compare shared components, and track threat connections, while humans retain final responsibility, with manual review required especially for software architecture changes.
+SentinelOne uses model capabilities from OpenAI's Daybreak to reverse-engineer malware. The company says top security researchers previously needed four to six weeks to reverse a complex malware sample, and that near human-level analysis can now be produced in about eight hours. Faster analysis lets the team cover more samples, compare shared components to link related threats, and lets more team members investigate security issues instead of relying on a few experts.
 
 ## Practical use
 
-Illustrates how AI can be used for malware reverse engineering and cross-sample correlation research, and distinguishes automatable partial fixes from architecture decisions requiring human judgment.
+Shows how AI-assisted malware reverse engineering is applied within an enterprise security team, the claimed efficiency gains, and how faster analysis is used to find threat connections across samples.
 
 ## Evidence and limitations
 
-The time and quality gains are self-reported by a company interviewee, with no disclosed sample sizes, task-difficulty matching, independent scoring, or full costs; the speedup cannot be generalized as fixed for all analysis tasks.
+The content is SentinelOne's own account of results; the efficiency figures (eight hours versus four to six weeks) come from company executives without independent verification, and the vendor case study is not a product review or third-party comparison.
 
 [Source](https://openai.com/index/sentinelone)

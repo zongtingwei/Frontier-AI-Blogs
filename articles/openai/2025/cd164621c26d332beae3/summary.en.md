@@ -1,30 +1,29 @@
 ---
 article_id: cd164621c26d332beae3
-source_content_hash: d62d3266bdaa5d3a5d5c2b1917312462a12e35988c37eb14964662e498526742
-source_summary_hash: d281285827fab6d2e24130da80260d48d89584b1efb064755a2fcf5c84763ddb
-generated_at: '2026-11-13T10:49:22+00:00'
+source_content_hash: 257ad29c0cee8645ed412a134560eb7378914abea636c40475c05b78cd0a9e93
+source_summary_hash: 5a715d34ef36395e119cf032f7fae5e934e5fff8aec5d6d54e528ec8be65d33a
+generated_at: '2026-12-19T06:35:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Company knowledge can run multiple searches to resolve conflicting
-  details
+source_anchor: anyone on ChatGPT Business, Enterprise, and Edu can use company knowledge
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: cbb1ed90c9cd476322f2cffac1335d89a5d7e2f3ba72d4c0748a619926e281e9
+  checked_at: '2026-12-19T06:37:14+00:00'
+  input_hash: 932330277dd7684ac7afde1d68993d1273c04b659b8c372708b258282d123f42
 ---
 
 # Work smarter with your company knowledge in ChatGPT
 
-The article introduces the company knowledge feature then available for ChatGPT Business, Enterprise, and Edu, powered by a specially trained version of GPT-5 that retrieves across connected apps, combining messages, files, and tickets with traceable citations. It can resolve conflicting information through multi-turn search and date filters, compile client briefs or project updates, and respects users' existing access permissions; at the time it had to be manually enabled for each new conversation.
+ChatGPT introduces a company knowledge feature for Business, Enterprise, and Edu users that pulls information from connected apps such as Slack, Google Drive, SharePoint, GitHub, and Gmail, generating cited business answers using a GPT-5 version trained for retrieval across multiple sources. Users must select 'Company knowledge' below the message box and connect work apps the first time; answers show the sources used with specific excerpts, and citations can be clicked to open the originals. The feature supports multi-step searches for vague questions, date filtering for time-based information, and respects users' existing access permissions.
 
 ## Practical use
 
-Shows how to consolidate scattered internal evidence into sourced work briefs, client feedback reports, and launch plans while keeping a path to verify the original materials.
+Helps enterprise admins understand the setup steps, typical uses (e.g., compiling client briefs, summarizing event reports, triaging GitHub and Linear tasks), and privacy/compliance controls (RBAC, SSO, SCIM, IP allowlists, compliance API, and no training on business data by default), aiding deployment decisions.
 
 ## Evidence and limitations
 
-The feature depends on connected apps and user permissions, and the article offers no accuracy benchmarks; at the time, once enabled it could not search the web or create charts and images, with full capability integration still planned.
+At the time, the feature had to be manually selected in each new session for full depth and detailed citations; when enabled, ChatGPT could not search the web or generate charts and images, requiring the user to turn it off to use those capabilities in the same session. The post is an official product announcement for Business, Enterprise, and Edu users, with effects described by the vendor and no third-party evaluation included.
 
 [Source](https://openai.com/index/introducing-company-knowledge)

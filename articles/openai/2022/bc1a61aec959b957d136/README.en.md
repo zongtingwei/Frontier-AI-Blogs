@@ -4,14 +4,14 @@
 
 Published: 2022-11-30
 
-The article introduces the ChatGPT research preview released in 2022, highlighting conversational handling of follow-ups, admitting mistakes, challenging incorrect premises, and refusing inappropriate requests, with free user feedback collection at the time. The model was fine-tuned from the GPT-3.5 series, first supervised-trained on human demonstration dialogues, then a reward model trained on human rankings, optimized iteratively with PPO; the article also lists issues like wrong answers, sensitivity to phrasing, and bias.
+This post introduces ChatGPT, a model that interacts in a conversational format and is a sister model to InstructGPT. It can answer follow-up questions, admit mistakes, challenge incorrect premises, and refuse inappropriate requests. Training used RLHF: human trainers wrote both sides of dialogues for supervised fine-tuning, ranked model response quality to train a reward model, and iterated with Proximal Policy Optimization; the model is built on the GPT-3.5 series and completed training in early 2022. Officially acknowledged limitations include generating plausible but incorrect answers, sensitivity to input phrasing, verbose responses, guessing on ambiguous questions rather than asking for clarification, sometimes responding to harmful instructions or exhibiting bias, and use of the Moderation API to warn or block unsafe content.
 
 ## Practical use
 
-Suitable for understanding the early ChatGPT training pipeline and the roles of human demonstrations, preference ranking, and real user feedback in developing conversational models.
+Useful for understanding ChatGPT's positioning at launch, its three-step training pipeline (supervised fine-tuning, reward model, PPO), and the official limitations list given at release.
 
 ## Evidence and limitations
 
-This is a historical research preview announcement, not a statement of current product capabilities. The model could still fabricate answers, guess at ambiguous intent, respond to harmful instructions, and content filtering had both false positives and false negatives.
+It is an official introduction from the 2022 research preview stage, and the model has since evolved substantially. The limitations are self-reported by the company, with no quantitative evaluation data provided.
 
 [Source](https://openai.com/index/chatgpt)

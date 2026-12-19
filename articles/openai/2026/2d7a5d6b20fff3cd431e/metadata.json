@@ -44,9 +44,14 @@
   "last_checked_at": "2026-12-19T02:19:42+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Participants can use OpenAI’s frontier models and get training on how to use ChatGPT in their research."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:12+00:00",
-  "content_updated_at": "2026-12-19T02:19:42+00:00"
+  "content_updated_at": "2026-12-19T02:19:42+00:00",
+  "classification_input_hash": "c09518b827b30483b153cc4ba0edb9c4d3f2262065ccf976e5c474926fad16c8"
 }

@@ -1,22 +1,28 @@
 ---
 article_id: c105ed6e84d9a38bccbc
-source_content_hash: 056e113ec20160df638e78ebac367c8e9921e03495c1916a60abee4279c5f210
-generated_at: '2026-11-13T07:52:24+00:00'
+source_content_hash: 99db126c894cb259231afcad872c6e1c0830e595a52676fd7bddd462c352ebe4
+generated_at: '2026-12-19T06:33:38+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6c4ae0a508125d
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 99db126c894cb259231a
 source_anchor: We’re releasing a new batch of seven unsolved problems which have come
-  up
+  up in the course
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:38+00:00'
+  source_content_hash: 99db126c894cb259231afcad872c6e1c0830e595a52676fd7bddd462c352ebe4
+  reading_scope: full_text
 ---
 
-# 研究问题征集 2.0
+# Requests for Research 2.0：OpenAI 发布七道未解研究题
 
-文章提出七项源于 OpenAI 研究实践的未解问题，涵盖多人贪吃蛇自博弈、分布式强化学习参数平均、跨游戏迁移、线性注意力、学习式数据增强、强化学习正则化及奥数不等式求解。另提供 LSTM 奇偶校验与单人贪吃蛇入门练习，并为研究问题列出实验方向、比较条件或待验证假设，供初学者和研究者探索。
+OpenAI 官方介绍页发布了七个未解研究问题及两道已解热身题。热身题包括用 LSTM 判定比特序列奇偶性、用 Gym 环境实现并求解贪吃蛇游戏。正式题目按难度从二星到五星标注，涉及多人贪吃蛇自我博弈、分布式强化学习的参数平均、通过生成模型在 Atari 游戏间迁移学习、线性注意力 Transformer、学习式数据增强、强化学习中的正则化，以及自动求解奥赛不等式问题。官方说明这些问题源自其研究过程中产生，解答可通过邮件提交以供公开。
 
-**阅读价值：**可作为研究选题与实验设计参考，尤其适合练习构造对照实验，分析样本量、通信成本、迁移效果与模型规模的关系。
+**阅读价值：**可直接查看各题的具体目标、实验设定（如固定 100,000 条随机二进制串训练 LSTM、在 10 个 Atari 游戏上预训练后在第 11 个游戏上微调并量化收益）和难度星级，用于选题练手或教学。
 
-**证据与限制：**这是开放问题与研究建议清单，不是已验证的方法合集；文章明确指出线性注意力目标可能无法实现。
+**证据与限制：**该页面仅为研究问题清单与提示，不含解答或实验结果；官方明确指出部分题目（如线性注意力题）可能无法实现，奥赛不等式题中机器学习是否有用也不确定。
 
 [原文](https://openai.com/index/requests-for-research-2)

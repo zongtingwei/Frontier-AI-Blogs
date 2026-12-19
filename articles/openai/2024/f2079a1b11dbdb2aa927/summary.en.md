@@ -1,29 +1,30 @@
 ---
 article_id: f2079a1b11dbdb2aa927
-source_content_hash: 634358b202207aca0cf75ca9a595aafc629d0d268b036a3243daab9f2bbd99f0
-source_summary_hash: 5c0ad45b92083c80772da232c44768f5db5b147f8c2733a26f7a6fd44817738a
-generated_at: '2026-11-13T10:56:29+00:00'
+source_content_hash: 169420effc759633635089ca5a2bd7134f251512157dad6ba9ac23edb804b73f
+source_summary_hash: ad4559c5ce639a02ba9d3c6af8ece5e007e56f151015ae4740d8a8f9a033d341
+generated_at: '2026-12-19T06:35:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: his conduct did not mandate removal.
+source_anchor: WilmerHale found there was a breakdown in trust between the prior Board
+  and Mr. Altman
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: f4c75093ef83c0ae90d6fe4eb28ccd4abb3a376e3753b63c88b5c4e41c48ea66
+  checked_at: '2026-12-19T06:36:55+00:00'
+  input_hash: 42901bd3e8b6cb325973758eb833ac34496a5894914c351b28f337f13355e8c1
 ---
 
-# Review completed: Altman and Brockman to continue to lead OpenAI
+# Review completed & Altman, Brockman to continue to lead OpenAI
 
-The announcement states that after WilmerHale reviewed over 30,000 documents and conducted dozens of interviews, the board supports Altman and Brockman continuing to lead OpenAI, and Altman is returning to the board. The published findings attribute the earlier removal to a breakdown of trust between the prior board and Altman, rather than concerns about product safety, development pace, or finances. The announcement also names three new directors and governance measures including strengthened conflict-of-interest policies, an anonymous whistleblower hotline, and new committees.
+OpenAI's board special committee announced that WilmerHale completed its review of the November 17, 2023 removal of Sam Altman, interviewing dozens of people and reviewing over 30,000 documents. WilmerHale concluded the event stemmed from a breakdown in trust between the prior board and Altman, not issues of product safety, pace of development, or finances; the prior board acted hastily without notifying key stakeholders, and Altman's conduct did not warrant removal. The board unanimously expressed confidence in Altman and Brockman, Altman will rejoin the board, and Sue Desmond-Hellmann, Nicole Seligman, and Fidji Simo were added as new directors.
 
 ## Practical use
 
-Provides a centralized source for the official review's conclusions and subsequent governance reforms, helping distinguish personnel decisions, investigation findings, and institutional arrangements.
+Provides the official investigative conclusions of the November 2023 leadership turmoil, the new board roster, and governance reforms, including new governance guidelines, strengthened conflict-of-interest policies, an anonymous whistleblower hotline, and new board committees.
 
 ## Evidence and limitations
 
-The article presents only the board special committee's summary of the review, not the full report or underlying evidence; investigation conclusions and governance effectiveness should be assessed separately.
+The content is OpenAI's own published investigation summary and board statement, a one-sided account; the company's descriptions of the review's scope, resources, and cooperation were not accompanied by independent verification at the time.
 
 [Source](https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai)

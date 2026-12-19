@@ -4,14 +4,14 @@
 
 Published: 2026-07-29
 
-The article describes GPT-5.6 efficiency optimizations spanning model training, inference infrastructure, and agent orchestration layers, including load balancing, GPU kernel rewrites, speculative decoding, and per-workload tuning. Official reports state kernel-related improvements cut end-to-end serving cost by 20%, and draft-model improvements raised token generation efficiency by over 15%. The orchestration layer reduces context bloat and repeated computation—and improves prompt-cache reuse—via on-demand tool discovery, limiting tool outputs, and keeping history append-only.
+The post describes how the GPT-5.6 family (Sol, Terra, Luna) balances capability and cost, attributing gains to two sources beyond the models themselves: the inference stack (load balancing, speculative decoding, caching, and kernel optimizations) and a Rust-based agentic harness that reduces repeated work via lazy tool discovery, a default 10,000-token cap on tool outputs, and append-only context to preserve prompt-cache prefixes. It also notes that GPT-5.6 Sol autonomously rewrote a production kernel in Codex and optimized a speculative-decoding draft model.
 
 ## Practical use
 
-Offers referenceable optimization paths for inference serving and agent systems: examine hardware utilization, kernel execution, context organization, and caching together, rather than only per-generation model speed.
+Useful as a reference for concrete optimization techniques across inference layers (routing, scheduling, kernels, caching) and agent orchestration, including the FpSan kernel-verification tool and the role of Triton and Gluon languages.
 
 ## Evidence and limitations
 
-Cost and efficiency data come from official production practice, without full experimental configurations or independent replication. Different optimizations use different metric definitions that cannot be simply summed, and gains are not fixed across all user workloads.
+All reported figures—such as kernel optimizations cutting end-to-end serving costs by 20%, token-generation efficiency gains over 15%, and cost comparisons of Sol against Claude Fable 5—are OpenAI self-reported without independent evaluation, and the results target OpenAI's own production environment, so they may not transfer directly to other systems.
 
 [Source](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency)

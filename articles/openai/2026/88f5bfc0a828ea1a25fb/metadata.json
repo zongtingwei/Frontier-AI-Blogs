@@ -12,13 +12,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-19T02:04:29.221Z",
+  "sitemap_lastmod": "2026-12-19T06:09:59.225Z",
   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
   "published_at": "2026-12-18",
   "aliases": [],
   "feed_published_at": "2026-12-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "last_attempt_at": "2026-12-19T06:27:43+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
   "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -44,14 +44,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/human-oversight-of-ai-research",
-  "last_checked_at": "2026-12-19T02:19:11+00:00",
+  "last_checked_at": "2026-12-19T06:27:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Researchers later objected to about 6 percent of all decisions their agent made."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:11+00:00",
   "content_updated_at": "2026-12-19T02:19:11+00:00",
-  "path": "articles/openai/2026/88f5bfc0a828ea1a25fb"
+  "path": "articles/openai/2026/88f5bfc0a828ea1a25fb",
+  "classification_input_hash": "a0ca01475d0bbe8822621d3874cbebf7831d0f4bfbb0e0d641fa8a1620fdeae0"
 }

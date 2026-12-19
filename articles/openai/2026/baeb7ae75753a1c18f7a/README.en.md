@@ -4,14 +4,14 @@
 
 Published: 2026-05-15
 
-ChatGPT's personal finance experience connects accounts via Plaid and combines balances, transactions, investments, liabilities, and user goals to show dashboards and answer questions, with financial memory and data management options. It launched in preview for US Pro users, later expanded to Plus, and began rolling out to Free and Go users with weekly reports and credit monitoring added. OpenAI reported scores on its internal finance benchmark of 79 for GPT-5.5 Thinking and 82.5 for Pro, out of 100.
+The blog introduces ChatGPT's Finances feature: US users can securely connect accounts from over 12,000 financial institutions via Plaid, view a dashboard of spending, portfolios, subscriptions, and upcoming payments, and ask questions grounded in their financial context. Accounts are connected by opening Finances in the sidebar or typing "@Finances, connect my accounts," with syncing and categorization taking a few minutes. Later updates extend the feature to Free and Go users and add weekly insights, credit monitoring, a stock watchlist, voice support, Android support, and manually entered accounts.
 
 ## Practical use
 
-Helps readers understand how account data and personal goals jointly support financial Q&A, and how account disconnection, financial memory deletion, temporary chats, and training settings each differ.
+Explains setup steps, supported institutions, and example use cases, helping users understand how to use the feature after connecting accounts. The privacy section also details specific controls: disconnecting accounts (synced data deleted within 30 days), deleting financial memories, temporary chats, and enabling MFA.
 
 ## Evidence and limitations
 
-The feature cannot see full account numbers or make changes to accounts, and cannot replace professional financial advice; benchmark scores measure answer quality and accuracy, not investment returns or real financial improvement. Synced data is deleted within 30 days after disconnecting an account, but financial information within chats is not automatically deleted.
+At launch the feature was rolled out in phases to US Pro users, expanding later to Plus, Free, and Go users. OpenAI states the feature is not a substitute for professional financial advice and that ChatGPT cannot view full account numbers or modify accounts. The internal benchmarks (GPT-5.5 Thinking scored 79, GPT-5.5 Pro 82.5) are officially self-reported results.
 
 [Source](https://openai.com/index/personal-finance-chatgpt)

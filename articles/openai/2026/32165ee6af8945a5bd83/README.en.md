@@ -4,14 +4,14 @@
 
 Published: 2026-10-15
 
-The article introduces the Rosalind Academic Plan: at the time, eligible US university labs could apply for up to 30 Business Standard seats free for up to 12 months, with GPT-Rosalind access additionally requiring trusted-access approval. The plan combines life-science-specific models with the Rosalind Workbench to support research workflows such as drug and protein design; lab leads must manage member permissions and bear responsibility for use, and research data is not used for model training by default.
+The blog introduces the Rosalind Academic Plan, offering sponsored access to academic labs at US universities: eligible labs can get up to 30 Business Standard seats free for up to 12 months, and after trusted-access approval can use GPT-Rosalind and Rosalind Workbench, along with commercially available OpenAI frontier models. The application process has four steps: explore the program, log in and apply, complete verification, and start research; the PI or lab head applies on behalf of the lab and manages member permissions. Research data is not used to train OpenAI models by default.
 
 ## Practical use
 
-Helps labs assess application eligibility, distinguish standalone applications from paths under existing Enterprise agreements, and evaluate seat counts, permissions, and tool access conditions.
+Helps academic PIs and lab heads understand eligibility, seat counts, free duration, application steps, and review process so they can assess whether their lab qualifies and prepare application materials.
 
 ## Evidence and limitations
 
-At the time the plan covered only US university labs, excluded the API, and was subject to approval and usage limits; the research directions and exploratory examples in the article are not evidence of model effectiveness, wet-lab success, or clinical efficacy.
+At the time, the plan was only for academic labs at US universities; universities with existing OpenAI Enterprise agreements must apply through the enterprise channel, and API access is not included. GPT-Rosalind requires trusted-access approval, with identity verification, usage assessment, and monitoring before and after activation; the blog provides no specific research results or experimental data.
 
 [Source](https://openai.com/index/introducing-the-rosalind-academic-plan)

@@ -26,7 +26,7 @@
   "word_count": 654,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/premium-seats-chatgpt-business",
   "last_checked_at": "2026-12-19T02:20:14+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   "page_published_at": "2026-08-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "54f1947a6302b2f6b7da5f1fac185af9b88eab7b7d58c1753c33cc9b506cc8c5"
 }

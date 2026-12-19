@@ -1,30 +1,29 @@
 ---
 article_id: e2ed7680c50ae3f074e0
-source_content_hash: 1bc33f0535d3abe56a4c3559a0a2fe1c328bc5ba021b85924cac0891eb68fd99
-source_summary_hash: df701230050ac18fc67e046c764ffc6cc73c2683794cdfaa252d0cc733b7817e
-generated_at: '2026-12-05T00:45:06+00:00'
+source_content_hash: 1ec4ad1247f72a877045eb14b7149b3e6dc8901676c899c759a185c21fc553ca
+source_summary_hash: eb92764ec8e6dde249e1dae3a9734da5f8a956624e17fd433e78e001551018ce
+generated_at: '2026-12-19T06:34:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'When AI enters the firm, where does it go? We present three illustrative
-  scenarios:'
+source_anchor: All three are already happening in subtle ways
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-05T00:45:10+00:00'
-  input_hash: b0ed5322c1f5697652fadd450551922eeabe66eb5015482d289b006281dcf568
+  checked_at: '2026-12-19T06:37:00+00:00'
+  input_hash: 5083df96bc432f55932671874d436cc924962be8b6f70d4383886a39a1c27c04
 ---
 
-# The Future of the Firm: Three Ways AI Enters Organizational Structures
+# The Future of the Firm
 
-A commentary by two young OpenAI managers explores how AI enters corporate organizational structures through three scenarios: AI below employees (everyone becomes a manager), AI alongside employees as coworkers adopted by managers, and AI between employees as a consultant coordinating layers. The authors argue that more capable AI is more easily adopted because labor onboards itself. They discuss implications for bureaucratic processes, employee autonomy, firm size, and pay gaps.
+In the second essay of the authors' "Next Economy" series, they propose three scenarios for AI entering organizational structure: beneath (AI works under each person, making everyone a manager), beside (AI as a colleague taking direct assignments from existing managers), and between (AI sits between layers of humans as a coordinator or executive advisor). The essay discusses implications for process bureaucracy, employee autonomy, firm size, and pay gaps, and argues that more capable AI with broader scope is easier to adopt because companies need to learn the technology while the workforce will figure out how to fit into companies on its own.
 
 ## Practical use
 
-Provides a concrete framework for thinking about organizational change in the AI era: the three structural scenarios and their implications for junior employees' career paths, management layers, monitoring and trust mechanisms, and firm boundaries, useful for enterprise AI adoption strategy and career planning discussions.
+Offers an analytical framework for how AI may gradually integrate into organizations, useful for thinking about AI adoption sequencing, changes in management layers, and employee role transitions.
 
 ## Evidence and limitations
 
-The authors state the piece is their personal view and does not represent OpenAI's position; it is speculative, with cited economics literature serving only as analogy. The three scenarios are illustrative assumptions, actual organizational evolution may differ, and fictional character vignettes are for illustration only.
+This is an opinion piece expressing the two authors' personal views and explicitly does not represent OpenAI's position. The three scenarios are illustrative speculation the authors admit reality won't follow exactly, and the fictional cases (Jace, Sheila, Asha) are imaginary illustrations, not field research or validated data.
 
 [Source](https://openai.com/index/the-future-of-the-firm)

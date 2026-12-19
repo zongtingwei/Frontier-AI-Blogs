@@ -11,8 +11,8 @@ source_anchor: In all four environments, group outcomes were worse when each use
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:10+00:00'
-  input_hash: 6a7175d3e62e4610d32f52a209d45cc00e0361e01d0ef5be89c262568ad4bc0e
+  checked_at: '2026-12-19T06:37:25+00:00'
+  input_hash: 2abea3ef2a36aaec0d5093df16581929c6dccb1ce109c498cd40aaf0a413dcdd
 ---
 
 # Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams

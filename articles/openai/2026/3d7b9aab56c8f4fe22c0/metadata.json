@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T13:50:37.784Z",
   "title": "Introducing MentalHealthBench",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-19T03:42:40+00:00",
+  "last_attempt_at": "2026-12-19T06:27:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-mentalhealthbench",
@@ -25,27 +25,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c80baa09b5d26d6260a74ee432146f2815a801ca928de02645d61a1b164127ba",
-  "word_count": 1819,
+  "content_hash": "6911832652c9f8aaf448fea30b7687e6e9c52f77037b7a19a5d94892ff71448a",
+  "word_count": 1743,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": "a new open benchmark for measuring how AI systems respond in realistic mental health conversations",
-    "life-sciences": "more than 80 licensed psychologists and psychiatrists across 22 countries, speaking 19 languages, and representing nearly 20 mental health subspecialties"
+    "llm": "a new open benchmark for measuring how AI systems respond in realistic mental health conversations"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-mentalhealthbench",
-  "last_checked_at": "2026-11-19T03:42:46+00:00",
+  "last_checked_at": "2026-12-19T06:27:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:16+00:00",
-  "content_updated_at": "2026-11-13T05:06:16+00:00",
+  "content_updated_at": "2026-12-19T06:27:51+00:00",
   "path": "articles/openai/2026/3d7b9aab56c8f4fe22c0",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "3257bafe89210a3e8c5d834342738a748821d254a9b508c85c326449be09748a",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf",
@@ -71,5 +68,6 @@
   "page_published_at": "2026-09-23",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "1141cc44f89ef58b1af776a96adfff059ef720b02950cfcef8eabb98826e15bb"
 }

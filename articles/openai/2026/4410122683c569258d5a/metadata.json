@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "c78d509688109186d53b83d71a3dfd1ab8587da2aa8b840ab4930e0d676eb1ba",
   "word_count": 1628,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The task classifier in **Insights** helps admins understand what work AI supports by grouping a sample of messages into use cases and tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
   "last_checked_at": "2026-12-19T02:20:05+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-09-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c09f32b9d96ab2856727441f3dbe167cd87d378de6c6d70e5d61d0ee4acae149"
 }

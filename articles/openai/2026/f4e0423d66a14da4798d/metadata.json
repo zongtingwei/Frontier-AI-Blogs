@@ -27,7 +27,7 @@
   "word_count": 1408,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
   "last_checked_at": "2026-12-19T02:20:22+00:00",
   "last_error": null,
@@ -46,5 +46,6 @@
   ],
   "page_published_at": "2026-06-02",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a232180f19e176198a8bc1784130abff4bae380b22ed85a7efcd9a587e4ab122"
 }

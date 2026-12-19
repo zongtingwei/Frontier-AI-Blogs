@@ -40,10 +40,19 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6.2 Astra with the healthcare configuration ranked first among the systems we evaluated on HealthBench Professional",
+    "productivity": "Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications.",
+    "life-sciences": "physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:57+00:00",
   "content_updated_at": "2026-12-19T02:19:43+00:00",
-  "path": "articles/openai/2026/21e886491b30cfff0403"
+  "path": "articles/openai/2026/21e886491b30cfff0403",
+  "classification_input_hash": "3e35ffddadd1f18846ed60212744beb49ddf6b72a0b29c0bc7ac5ed17d0be68d"
 }

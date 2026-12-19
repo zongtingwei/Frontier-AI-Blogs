@@ -1,22 +1,28 @@
 ---
 article_id: 4410122683c569258d5a
-source_content_hash: 3b71e62b2f7fbd82b2b0c5c904c4f1e3c7bd6af7a4cffdd6789d75e5a6c6520e
-generated_at: '2026-11-13T06:30:50+00:00'
+source_content_hash: c78d509688109186d53b83d71a3dfd1ab8587da2aa8b840ab4930e0d676eb1ba
+generated_at: '2026-12-19T06:31:07+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 82bb39761253e4
-source_anchor: All figures are hypothetical. ROI reflects estimated capacity value
-  and excludes potential benefits
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c78d509688109186d53b
+source_anchor: Usage and spend tell part of the story, but admins also need to see
+  what people use AI for
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:07+00:00'
+  source_content_hash: c78d509688109186d53b83d71a3dfd1ab8587da2aa8b840ab4930e0d676eb1ba
+  reading_scope: full_text
 ---
 
-# 如何将 AI 使用情况与业务价值联系起来
+# ChatGPT 管理控制台分析：将 AI 使用与业务价值关联的方法
 
-文章介绍当时 ChatGPT 管理控制台如何汇总 ChatGPT Work 与 Codex 的使用、成本、任务分类及代码贡献数据，并通过插件和 API 支持报告与业务数据整合。作者建议先确定业务目标和基线，再计入审核纠错时间、培训及持续支持成本评估收益；销售研究示例算出245%的假设年度回报率，强调节省工时仍需转化为实际业务价值。
+博客介绍 ChatGPT Admin Console 中的分析功能，包括 Usage 视图汇总 ChatGPT Work 与 Codex 的活跃用户、credits 和 token 使用；Insights 通过任务分类器将消息样本归入用例和任务，并按模型、Reasoning、Speed 及插件、Skills 展示 credits 占比；Outcomes 视图追踪 Codex 对合并提交和代码行数的贡献。博客还给出五步价值评估问题清单和一个假设性销售账户研究 ROI 示例（5,520 小时×50%×$75 美元 = $207,000，减 $60,000 成本得 245% 示意 ROI），并列出 1Password、ATV Big Air Tour、Playco 等客户自报效果。
 
-**阅读价值：**提供可操作的 AI 投资评估步骤，帮助业务负责人把调用量和费用与交付时间、质量、收入或利润等指标衔接。
+**阅读价值：**管理员可按博客步骤了解采用情况、定位低使用团队、针对模型选择和插件使用安排培训，并与业务负责人共同确定基线和衡量指标；文中五问清单可直接用于规划工作流价值评估。
 
-**证据与限制：**截图及销售回报率示例均为演示或假设数据，容量价值不等同于已实现收入；任务分类基于消息样本，代码贡献量也不能单独证明质量提升，客户收益估算并非统一独立实验。
+**证据与限制：**所有截图均为演示数据；ROI 计算为假设性示意，仅反映估算产能价值，未计入赢单率、交易规模提升等潜在收益；客户效果（如 1Password 的 553% ROI、Playco 的 50% 手动修复减少）为企业自报数据，属示意性说明。
 
 [原文](https://openai.com/index/how-to-connect-ai-usage-to-business-value)

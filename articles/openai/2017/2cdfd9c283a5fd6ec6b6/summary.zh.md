@@ -1,22 +1,27 @@
 ---
 article_id: 2cdfd9c283a5fd6ec6b6
-source_content_hash: 837585d71528955a5ebb386f2c74d96c2d055f21658a10beaa4d12f32dc4cde2
-generated_at: '2026-11-13T08:37:00+00:00'
+source_content_hash: b6e4fb4c106c8826c21fc649b4f4207adc99d4c6fa435841d1c8beefb5c0facd
+generated_at: '2026-12-19T06:33:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b06c17c4dbc6a7
-source_anchor: Our system can learn a behavior from a single demonstration delivered
-  within a simulator
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b6e4fb4c106c8826c21f
+source_anchor: trained entirely in simulation and deployed on a physical robot
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:41+00:00'
+  source_content_hash: b6e4fb4c106c8826c21fc649b4f4207adc99d4c6fa435841d1c8beefb5c0facd
+  reading_scope: full_text
 ---
 
-# 能从一次示范中学习的机器人
+# OpenAI 机器人单次演示模仿学习系统介绍
 
-文章介绍了完全在仿真中训练、部署到实体机器人的系统，可根据一次 VR 示范在不同初始配置下完成积木堆叠任务。系统由识别物体位置的视觉网络和理解示范的模仿网络组成，前者使用随机化仿真图像，后者通过同任务的成对轨迹训练并利用注意力处理不同长度的示范。作者还发现，向脚本策略输出注入适量噪声、提供出错后的恢复示例，是学得稳健堆叠行为的重要条件。
+博客介绍一个完全在仿真中训练、部署到真实机械臂上的机器人系统。系统由视觉网络和模仿网络组成：视觉网络用域随机化的仿真图像训练，从不使用真实图像；模仿网络基于 one-shot imitation learning 算法，在 VR 中观看人类单次演示后，能从任意初始状态完成同一任务。该方法在方块堆叠任务上验证，训练数据由仿真中的脚本策略生成，并通过向脚本策略注入噪声使策略学会从失误中恢复。
 
-**阅读价值：**为组合视觉仿真迁移、单次示范条件化控制及恢复行为训练提供具体设计参考，尤其适合分析训练数据如何支持任务泛化。
+**阅读价值：**可用于了解 one-shot imitation learning 与域随机化的实际部署流程，以及通过演示对（同任务不同初始状态）的监督学习实现任务意图推断和泛化的训练设计。
 
-**证据与限制：**一次示范指测试时的新任务输入，训练阶段仍使用数十种任务及每种任务数千次示范；实体展示主要是积木堆叠，不代表任意操作能力。
+**证据与限制：**博客展示的验证限于仿真中可用脚本策略生成的方块堆叠任务；当时演示主要为堆叠方块，模仿网络需在每任务数千个演示、数十个任务上训练才能泛化，未涉及其他真实任务的性能数据。
 
 [原文](https://openai.com/index/robots-that-learn)

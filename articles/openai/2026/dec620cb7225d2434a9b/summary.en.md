@@ -1,30 +1,29 @@
 ---
 article_id: dec620cb7225d2434a9b
-source_content_hash: 5eab819ca5114a7e15961d9dea12ae19a18c2dbb67ea4c2daf5398ec7342dbe6
-source_summary_hash: 119ebf6a93a49eed94dd609489f051f4377105c707ff7540f8925e18063023d9
-generated_at: '2026-12-16T03:47:09+00:00'
+source_content_hash: 63c2e598573f5db0a9c32c1c7ac706ff43beb29a490f4c6deef492b91e3e66f5
+source_summary_hash: f906d66f090b166249c1b1de06c9005dd6f18d9ee56fc8d1435b8233619de6e5
+generated_at: '2026-12-19T06:37:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Powered by GPT‑6 Astra, they have their own cloud computer, learn from
-  feedback over time
+source_anchor: Dots can work on their own
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-16T03:48:10+00:00'
-  input_hash: 4a151baf2fe8c19e964055e038bd23d44138b4ec63d6df6a305c84a41daa1f1e
+  checked_at: '2026-12-19T06:37:45+00:00'
+  input_hash: 72dfd4332a60485ca8bc7189d4499c945b6991254ef9d8f395e2f6f926f10e26
 ---
 
-# Introducing Dots
+# Introducing dots
 
-OpenAI introduces Dots, an always-on AI agent powered by GPT-6 Astra (later extended to GPT-6.1 Terra), equipped with its own cloud computer, a browser, and over 4,000 app connections, working continuously around the clock on users' goals. Users can chat or call it by voice from ChatGPT, Slack, or Teams; the blog gives example scenarios such as developers fixing PRs, product launch revisions, research analysis updates, enterprise proposals, and content production. The product launches in December 2026 globally for ChatGPT Plus, Pro, and Business plans, and is enabled by default for Enterprise.
+OpenAI introduces dots, always-on AI agents powered by GPT-6 Astra, each with its own cloud computer and browser. A dot can connect to over 4,000 apps via plugins and work continuously in the background once a user sets a goal. Users interact with dots through ChatGPT, Slack, or Teams (Slack and Teams currently support messaging only, texting is not yet available, and voice calls are limited to ChatGPT); official examples include organizing customer feedback into reviewable PRs, revising launch materials as needs change, updating analyses with new data, building enterprise proof-of-concepts, and automating content production.
 
 ## Practical use
 
-Explains how Dots works, its access channels and plan coverage, plus its safety design (Custom Rules, auto-review, read-only limits on proactive research, Activity View) and data use policy, helping readers decide whether to adopt it and how to set permissions.
+Explains the product form, typical use cases (development, launches, research analysis, sales, content creation), cross-channel collaboration, and permission, approval, and privacy controls, helping judge whether always-on agents fit personal or enterprise workflows.
 
 ## Evidence and limitations
 
-This is an official product announcement; the example scenarios are illustrative descriptions rather than measured user results, and early tester cases are company-reported and independently unverifiable. Dots can still make mistakes, with official guidance to review important work, and plan availability may change over time and by market.
+The content is an official product announcement; capabilities and results come from vendor descriptions and internal early testing, so they are self-reported, and OpenAI notes dots can make mistakes and important work should be reviewed. Launch is limited to Pro and Business Premium users in qualified markets, Enterprise (including Edu and Healthcare) is an admin-enabled beta, the first dot is included in the plan, and enterprise specialist dots are a preview with planned Microsoft Agent 365 integration, so actual availability and performance depend on follow-up official information.
 
 [Source](https://openai.com/index/introducing-dots)

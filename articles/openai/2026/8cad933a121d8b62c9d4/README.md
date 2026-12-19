@@ -1,17 +1,17 @@
-# 让 ChatGPT 更好地支持临床专业人员
+# ChatGPT for Clinicians 面向美国认证临床医生免费开放
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-04-22
 
-文章介绍当时向美国经认证医生、执业护士、医师助理和药师免费提供的 ChatGPT for Clinicians，支持临床咨询、文书、医学检索和可复用工作流。官方报告，医师顾问在日常工作中测试了 6,924 段对话，认为其中 99.6% 的回答安全且准确。文章同时发布 HealthBench Professional，以医师编写的任务和评分标准评估临床对话表现，并强调工具用于支持而非替代专业判断。
+博客介绍 ChatGPT for Clinicians，面向美国已认证的医生、NP、PA 和药剂师免费提供，支持临床问询、文书写作与医学研究等任务。功能包括前沿模型访问、可复用临床工作流 Skills、带引用的可信临床检索、跨医学期刊的深度研究，以及符合条件的证据综述可自动计入 CME 学分；必要时可通过 BAA 提供 HIPAA 支持。发布前由医生顾问测试 6,924 段对话，医生评定 99.6% 的回复安全且准确。同时发布开放基准 HealthBench Professional，覆盖三类用例，官方报告称 ChatGPT for Clinicians 中的 GPT‑5.4 优于基础 GPT‑5.4、其他模型及人类医生基线。
 
 ### 用途
 
-帮助临床团队了解文书与证据检索的潜在辅助方式，并为评估临床聊天系统提供任务分类、医师评分和困难样本设计参考。
+帮助临床医生了解该免费工具的适用人群（美国认证医生、NP、PA、药剂师）、核心功能、隐私设置（对话不用于训练模型、支持 MFA 与 BAA），以及可用 HealthBench Professional 数据集评估临床对话 AI 表现。
 
 ### 证据与限制
 
-医师评分与基准成绩不是患者结局或临床疗效证据，不能证明自主诊疗安全；HIPAA 支持需符合资格并签署 BAA，当时免费访问范围也有地域及职业限制。
+免费版目前仅限美国认证个人临床医生，国际扩展计划通过 Better Evidence Network 试点；安全准确率为 OpenAI 自报评测结果，非临床结局数据；官方说明该工具旨在辅助而非替代医生判断。
 
 [原文](https://openai.com/index/making-chatgpt-better-for-clinicians)

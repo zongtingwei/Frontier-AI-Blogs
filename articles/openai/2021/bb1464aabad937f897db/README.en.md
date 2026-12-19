@@ -4,14 +4,14 @@
 
 Published: 2021-12-16
 
-WebGPT is a prototype that fine-tunes GPT-3 to use a text-based browser to search, visit web pages, and collect citations, combining human demonstrations with preference-based reward optimization for answers. OpenAI reported that in ELI5 question evaluations the best model was preferred over human demonstration answers 56% of the time, with similar factual accuracy; the model outperformed GPT-3 on TruthfulQA but still trailed humans, and unfamiliar questions and unreliable sources remained challenges.
+An OpenAI blog post describes fine-tuning GPT-3 to answer open-ended questions using a text-based web browser: the model issues commands such as Search, Find in page, and Quote to collect web snippets, and is required to cite sources for human fact-checking. Training used behavior cloning on human demonstrations, followed by a reward model optimized via reinforcement learning or rejection sampling. On ELI5, the best model's answers were preferred over those written by human demonstrators 56% of the time with comparable factual accuracy; on TruthfulQA it outperformed GPT-3 but still lagged humans.
 
 ## Practical use
 
-Provides a research reference for building retrieval- and citation-based QA systems and designing verifiable human feedback pipelines.
+Useful for understanding an early end-to-end pipeline combining retrieval browsing, source citation, and human feedback to reduce hallucination, plus thinking on deployment and training risks of giving models web access.
 
 ## Evidence and limitations
 
-Preference rates do not equal factual correctness, and in-distribution performance may not transfer to unfamiliar scenarios. Citations may come from unreliable or selectively chosen sources and can make wrong answers seem more authoritative.
+Results are officially self-reported model evaluations, with factual accuracy judged by human assessments of source reliability; on out-of-distribution questions like TruthfulQA the model still cited unreliable sources and made basic errors. It was a prototype of its time, with browsing limited to the Bing search API and existing links, and does not reflect current product capabilities.
 
 [Source](https://openai.com/index/webgpt)

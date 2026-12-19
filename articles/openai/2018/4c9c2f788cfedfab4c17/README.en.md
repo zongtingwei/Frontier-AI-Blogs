@@ -4,14 +4,14 @@
 
 Published: 2018-01-18
 
-The article recounts failures OpenAI encountered while scaling a Kubernetes cluster on Azure beyond 2,500 nodes, including etcd latency and capacity limits, overly frequent monitoring polling, DNS hotspots, image pull blocking, and ARP cache exhaustion. The team improved stability via local SSDs, reduced polling frequency, isolating event storage, and adjusting scheduling and image configuration, and added large-scale deletion protection for autoscaling. The team reported the cluster had run roughly three months without incidents at the time.
+The post describes how OpenAI scaled a Kubernetes cluster on Azure beyond 2,500 nodes using D15v2 and NC24 VMs, summarizing failures in etcd, Kube masters, Docker image pulls, networking, and ARP caching, along with fixes. Key measures included moving etcd to a local SSD (write latency from 2ms to 200us), limiting monitoring agents' LIST calls to the apiserver, storing Events in a separate etcd cluster via --etcd-servers-overrides, increasing --quota-backend-bytes, adding a 50% termination-cap check to the autoscaler, adding anti-affinity rules for KubeDNS, disabling --serialize-image-pulls with preloaded images, using hostNetwork for pods to bypass Flannel's roughly 2Gbit/s throughput limit, and tuning ARP cache parameters in /etc/sysctl.conf. At the time, the cluster had run about 3 months without incidents.
 
 ## Practical use
 
-Provides a concrete case from symptom localization to root-cause fixes, applicable to capacity planning, monitoring design, and failure containment in compute clusters.
+Provides concrete troubleshooting paths and reusable configuration patterns for operating large Kubernetes clusters, such as local-disk etcd, a dedicated Events cluster, image preloading, and ARP sysctl tuning, directly applicable to similarly sized deployments.
 
 ## Evidence and limitations
 
-The experience reflects the Kubernetes, Docker, and Azure environments of the time; some configuration examples are missing from the given text, and the performance and stability results cannot be directly generalized to other deployments.
+Findings are based on OpenAI's deep-learning batch workloads on Azure (D15v2/NC24 VMs) running Kubernetes 1.8.4; some issues, such as over-polling by monitoring agents, have since been fixed. The fixes reflect that era's environment and need revalidation elsewhere.
 
 [Source](https://openai.com/index/scaling-kubernetes-to-2500-nodes)

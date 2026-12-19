@@ -1,17 +1,17 @@
-# Planning for AGI and Beyond
+# Planning for AGI and beyond
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2023.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2023-02-24
 
-The article sets out OpenAI's principles at the time for preparing for AGI: broadly sharing benefits, access, and governance, and addressing major risks through gradual deployment, continuous feedback, and alignment research. Its proposals include independent audits, public participation, and coordinated pacing of training and deployment at critical stages; continuous release plans could be adjusted if deployment tradeoffs change. It treats superintelligence and self-accelerating scientific progress as possible scenarios requiring advance discussion, not achieved outcomes.
+OpenAI states its official position on ensuring artificial general intelligence (AGI) benefits all of humanity, proposing three principles: maximize AGI's benefit to humanity, broadly and fairly share its benefits and governance access, and reduce the risk of 'getting it right in one shot' by deploying progressively weaker versions to learn continuously. Short-term recommendations include gradual deployment to give society and policy time to adapt, building more alignable and steerable models (citing InstructGPT and ChatGPT as early examples), and launching global discussions on governance, benefit distribution, and access equity; long-term discussion covers superintelligence risks and the view that slower takeoff is easier to keep safe.
 
 ## Practical use
 
-Useful for comparing AGI governance proposals and mapping relationships between deployment pacing, external oversight, benefit distribution, and technical alignment.
+Provides OpenAI's original statements on AGI risks, progressive deployment strategy, alignment research roadmap, and governance structures (such as capped shareholder returns, independent audits, and government access to information), useful for studying AI governance positions or comparing policy stances across institutions.
 
 ## Evidence and limitations
 
-It is principles and forward-looking planning, offering no proof of AGI timing or that the governance measures would work. An update in the original text notes the organizational structure information is outdated.
+This is a position and planning statement, not a technical or experimental result; its judgments (such as risk assessments and takeoff-speed speculation) are institutional claims without empirical support. The official page was annotated on October 28, 2025, noting that information in the article about the company's structure is outdated and should be checked against its updated page.
 
 [Source](https://openai.com/index/planning-for-agi-and-beyond)

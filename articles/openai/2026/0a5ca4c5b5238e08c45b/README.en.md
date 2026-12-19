@@ -4,14 +4,14 @@
 
 Published: 2026-07-14
 
-The article advises enterprises to measure AI investment by effective work per dollar and cost per accepted outcome, accounting for model calls, retries, latency, completion rates, and human review rather than comparing token prices alone. Its five ideas cover usage visibility, real-task evaluation, permission and spend governance, staged portfolio investment, and matching products and capacity to demand. It also describes OpenAI's management, deployment support, and billing options available at the time.
+OpenAI describes a five-step approach for enterprises to manage AI investments. It covers viewing adoption and consumption by user, product, and model via Admin Console usage analytics and spend controls; evaluating model efficiency by task outcomes rather than per-token price, tracking cost per accepted result; setting governance controls (access, tools, approvals) before scaling advanced workflows; tiering funding across exploration, validation, and production stages for workflows that compound; and matching products and capacity plans (Guaranteed Capacity, Scale Tier, Batch API, Prompt Caching) to validated demand.
 
 ## Practical use
 
-A reference framework for enterprises setting AI pilot acceptance criteria, costing full workflows, and allocating scaling budgets.
+Gives enterprise IT and management a directly applicable framework for AI spend visibility, model selection evaluation, governance, and budget allocation, which can inform internal AI investment metrics and procurement structures.
 
 ## Evidence and limitations
 
-This is vendor-proposed management guidance, not a control-tested ROI model; falling prices and efficiency data from specific coding benchmarks cannot be directly extrapolated to enterprise business gains.
+The content is OpenAI's official description of its own products (ChatGPT Work, Admin Console, etc.) and is advisory in nature; no customer data or quantified post-implementation results are provided, and product features are as described at publication time.
 
 [Source](https://openai.com/index/managing-ai-investments-in-agentic-era)

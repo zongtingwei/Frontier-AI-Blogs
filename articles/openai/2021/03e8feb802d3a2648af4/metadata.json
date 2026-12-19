@@ -31,7 +31,7 @@
   "word_count": 1401,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/triton",
   "last_checked_at": "2026-12-19T02:21:49+00:00",
   "last_error": null,
@@ -78,5 +78,6 @@
   ],
   "page_published_at": "2021-07-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d9dd6e0b298ad0e4e1ba8e92abf68b2d3f37686ed69aaf4cdf745867181f4d48"
 }

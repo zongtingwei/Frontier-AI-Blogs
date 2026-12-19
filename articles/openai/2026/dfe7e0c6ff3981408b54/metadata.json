@@ -30,9 +30,17 @@
   "language": "en-US",
   "content_hash": "cc8d32d69dcf24bb5c42033a2eac18159a0c6dd25191f90c7ab3ae0b047c2a78",
   "word_count": 4397,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.5 is our strongest agentic coding model to date.",
+    "productivity": "more than 85% of the company uses Codex every week across functions including software engineering, finance, communications, marketing, data science, and product management.",
+    "life-sciences": "GPT‑5.5 shows a clear improvement over GPT‑5.4 on **GeneBench**(opens in a new window), a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-5",
   "last_checked_at": "2026-12-19T02:20:29+00:00",
   "last_error": null,
@@ -71,5 +79,6 @@
   ],
   "page_published_at": "2026-04-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5dbc5d8f03bd9d37438a6db94adacc146d07d616600f1210ce192b46125ed222"
 }

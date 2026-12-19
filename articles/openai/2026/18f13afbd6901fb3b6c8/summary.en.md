@@ -1,30 +1,30 @@
 ---
 article_id: 18f13afbd6901fb3b6c8
-source_content_hash: 4dd5ca821f586b6111230dc23846a60bf654d0ee7271f81ecba511880f016378
-source_summary_hash: c4553b9dc84206905418165c581371ea1289afebc2e1766d49552472481715eb
-generated_at: '2026-11-13T10:45:41+00:00'
+source_content_hash: ef571aefadcfa16435a6ee842c8c5b06d8f76a9ab463968755ea06b25d188566
+source_summary_hash: bce03b88c3987af09572b1acc38fbbc5c139a92990086e2d8ed28f5808316b9b
+generated_at: '2026-12-19T06:34:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Your files, credentials, permissions, and local setup stay on the machine
-  where Codex is operating
+source_anchor: Codex is now in the ChatGPT mobile app so you can stay in the loop
+  from anywhere
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 4a5d2c589579e3ab37079fb96e13889f8ddd14132338d4977a05afe1aab3d468
+  checked_at: '2026-12-19T06:37:11+00:00'
+  input_hash: adb1d693f85130f0d199b50699e772b5e5349a852f9a415deac389e2767097ae
 ---
 
 # Work with Codex from anywhere
 
-The article describes the then-preview Codex in the ChatGPT mobile app, which can connect to a computer or remote environment running Codex to view threads, output, and test results, approve commands, or redirect tasks. Files, credentials, permissions, and the local setup stay on the machine where Codex runs, with the phone receiving status updates via a secure relay. Related announcements covered the general availability of Remote SSH and Hooks, programmatic access tokens, and HIPAA support for eligible enterprises with local environments; Windows phone connectivity was not yet supported at the time.
+OpenAI's blog announces that Codex is now in preview in the ChatGPT mobile app (iOS and Android). The app can connect to a laptop, devbox, or managed remote environment running Codex and load its live state, letting users browse threads, approve commands, switch models, and start new tasks from their phone; files, credentials, and local configuration stay on the machine running Codex, while updates like screenshots, terminal output, diffs, and test results stream back in real time. A secure relay layer makes trusted machines reachable across devices without exposing them to the public internet. The post also announces general availability of Remote SSH and Hooks, coding access tokens for Enterprise and Business plans, and HIPAA-compliant support for eligible ChatGPT Enterprise workspaces when Codex is used only in local environments.
 
 ## Practical use
 
-Useful for understanding cross-device collaboration on long-running agent tasks and how remote development, timely approvals, and enterprise automation fit together.
+Helps developers understand how to keep long-running Codex tasks moving from their phone while away from the machine: answering clarifications, approving commands, reviewing diffs, or adding new ideas, plus configuration options for connecting to managed remote environments in enterprise settings.
 
 ## Evidence and limitations
 
-Features and plan coverage reflect the announcement at the time. Mobile collaboration depends on an already-connected execution environment, programmatic tokens are limited to Enterprise and Business plans, and HIPAA support is limited to eligible Enterprise workspaces with local environments.
+Mobile Codex is a preview feature requiring an updated ChatGPT mobile app and the Codex app on macOS; connecting the Codex app on Windows is still planned. Coding access tokens are limited to Enterprise and Business plans, HIPAA compliance applies only to eligible Enterprise workspaces using Codex locally, and the use cases shown are official examples rather than user-tested results.
 
 [Source](https://openai.com/index/work-with-codex-from-anywhere)

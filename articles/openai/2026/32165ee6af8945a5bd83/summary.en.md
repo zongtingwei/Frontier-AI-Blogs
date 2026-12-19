@@ -1,30 +1,30 @@
 ---
 article_id: 32165ee6af8945a5bd83
-source_content_hash: cd522a651efa6666a2bbb82c7dbb7c3fbefbe0406457506dcd811e4cf7b53fef
-source_summary_hash: a423544f4aa9b7725003c707777993b1cc860f845ba325a9b1f6fe51a95a28f2
-generated_at: '2026-11-13T10:42:31+00:00'
+source_content_hash: b79a988326822de0e7e301ab605a13d28b8f9309eb000dad8905ae84b51bd20d
+source_summary_hash: 85dd9eb82881f6c54a380d2774fe4e01d39e9f3d97c6cb2c2575f322dd5cc536
+generated_at: '2026-12-19T06:34:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: Eligible labs can receive up to 30 Business Standard seats at no cost
   for up to 12 months
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 9046b9b801b33d4ed182d4f1b870081a876fa50c135063dab61486c42a30e1cb
+  checked_at: '2026-12-19T06:37:12+00:00'
+  input_hash: 85f8069dc10c0d40d4d01b22d39f1ea415b3df6455f6800d4672cfe08ecc7180
 ---
 
 # Bringing GPT-Rosalind to academic research labs
 
-The article introduces the Rosalind Academic Plan: at the time, eligible US university labs could apply for up to 30 Business Standard seats free for up to 12 months, with GPT-Rosalind access additionally requiring trusted-access approval. The plan combines life-science-specific models with the Rosalind Workbench to support research workflows such as drug and protein design; lab leads must manage member permissions and bear responsibility for use, and research data is not used for model training by default.
+The blog introduces the Rosalind Academic Plan, offering sponsored access to academic labs at US universities: eligible labs can get up to 30 Business Standard seats free for up to 12 months, and after trusted-access approval can use GPT-Rosalind and Rosalind Workbench, along with commercially available OpenAI frontier models. The application process has four steps: explore the program, log in and apply, complete verification, and start research; the PI or lab head applies on behalf of the lab and manages member permissions. Research data is not used to train OpenAI models by default.
 
 ## Practical use
 
-Helps labs assess application eligibility, distinguish standalone applications from paths under existing Enterprise agreements, and evaluate seat counts, permissions, and tool access conditions.
+Helps academic PIs and lab heads understand eligibility, seat counts, free duration, application steps, and review process so they can assess whether their lab qualifies and prepare application materials.
 
 ## Evidence and limitations
 
-At the time the plan covered only US university labs, excluded the API, and was subject to approval and usage limits; the research directions and exploratory examples in the article are not evidence of model effectiveness, wet-lab success, or clinical efficacy.
+At the time, the plan was only for academic labs at US universities; universities with existing OpenAI Enterprise agreements must apply through the enterprise channel, and API access is not included. GPT-Rosalind requires trusted-access approval, with identity verification, usage assessment, and monitoring before and after activation; the blog provides no specific research results or experimental data.
 
 [Source](https://openai.com/index/introducing-the-rosalind-academic-plan)

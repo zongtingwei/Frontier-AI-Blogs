@@ -1,0 +1,17 @@
+# Claude for Government 增加用量与费用视图
+
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2026-12-17
+
+博客介绍，组织所有者可在 Breakdown 标签按成员、产品和模型查看用量及估算支出，并下载 CSV；该标签处于 beta，成员体验不变，Anthropic 管理的席位只显示用量。管理员可在 Settings > Config 开启同样处于 beta 的 Analytics API，其用量和成本端点与 Claude Enterprise 相同；符合条件的租户管理员还能跨组织查看分析，并创建一个可读取租户内各组织分析的 tenant usage key，两者均为 beta。
+
+### 用途
+
+便于政府客户按成员、产品或模型核算使用情况，导出数据，并将用量与成本接入内部分析工具。
+
+### 证据与限制
+
+支出为估算值，相关功能均处测试阶段；跨组织视图和密钥仅面向符合条件客户的租户管理员，Anthropic 管理席位不提供支出数据。
+
+[原文](https://claude.com/changelog/government-usage-and-spend-views)

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-18T17:12:33.283Z",
-  "last_attempt_at": "2026-11-19T03:43:14+00:00",
+  "last_attempt_at": "2026-12-19T06:27:53+00:00",
   "title": "Challenges in evaluating AI systems",
   "published_at": "2023-10-04",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "75da0ad71870d9acdd74e2e11c9df2e5017473931205784b56b66e2f11c4aebd",
-  "word_count": 3349,
+  "word_count": 3274,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-ai-systems",
-  "last_checked_at": "2026-11-19T03:43:14+00:00",
+  "last_checked_at": "2026-12-19T06:27:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

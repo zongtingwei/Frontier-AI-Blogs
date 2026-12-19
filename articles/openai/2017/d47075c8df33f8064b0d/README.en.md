@@ -1,17 +1,17 @@
-# Roboschool: Open-Source Robotics Simulation Environments
+# Roboschool
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2017.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2017-05-15
 
-The article introduces Roboschool, an open-source robotics simulation built on Bullet and integrated with OpenAI Gym, launched with 12 environments—8 serving as free replacements for existing MuJoCo environments with adjusted locomotion behavior. New humanoid tasks include following a moving target, turning, and recovering from falls, and the platform supports training multiple agents together, such as multiplayer Pong. It also shows a failure case where policies in adversarial training oscillate repeatedly.
+Roboschool is an open-source robotics simulation software integrated with OpenAI Gym, built on the Bullet physics engine, avoiding MuJoCo's paid license restrictions. At release it offered twelve environments: eight free alternatives to MuJoCo environments adjusted to be more realistic, harder Humanoid variants (HumanoidFlagrun, HumanoidFlagrunHarder), and multiplayer Pong. It supports training multiple agents in the same environment, includes an agent_zoo folder with trained policies, and a demo_race script.
 
 ## Practical use
 
-Offers a reference for environment design in interactive locomotion control, disturbance recovery, and multi-agent training, and highlights that simple forward-progress tasks can mask policy fragility.
+Readers can reproduce and extend robotics control experiments from Gym without a paid license, using the officially provided trained policies and racing demo scripts, and reference the analysis of policy oscillation issues in multi-agent adversarial training.
 
 ## Evidence and limitations
 
-The policies shown are simulated, with no evidence of transfer to real robots; some gaits remain unnatural, multi-agent co-training may fail to converge, and licensing and availability descriptions reflect the situation at the time.
+Content reflects the product state at release (officially reported); some experimental environments, such as multiplayer Pong, worked poorly for simultaneous training, with neither agent's policy learning anything useful after hours of training.
 
 [Source](https://openai.com/index/roboschool)

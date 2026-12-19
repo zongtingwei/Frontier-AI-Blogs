@@ -1,30 +1,30 @@
 ---
 article_id: 9cf289b414fdf955889f
-source_content_hash: 57a5490a32832f8e1dead65dfb672270c9d97e17eed4b758cb09200aa8a69af9
-source_summary_hash: 5bf134c0baf060c2187a529be1196635e18e0b81b0c37b545a21ba7860d836af
-generated_at: '2026-11-13T10:50:03+00:00'
+source_content_hash: c2ccba2393526b39a04de6ec0ce2be2bb1a426ad50f41a2d09ffa1d80a19ef39
+source_summary_hash: 39836b7a4d4a6ea5b2dc184bd7ef77e83ae9f26daa227ac46db06886b00185e2
+generated_at: '2026-12-19T06:35:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Deliberative alignment training uses a combination of process- and
-  outcome-based supervision
+source_anchor: directly teaches reasoning LLMs the text of human-written and interpretable
+  safety specifications
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: f11b982664ef7046dc841c830b009f41c2770d048c3e4282913a4795d8dc8613
+  checked_at: '2026-12-19T06:37:17+00:00'
+  input_hash: e08ff8e87ed97c0eacfd559c6f15bc94e890dd8e0fc187b0c7ac58d681c0f5b7
 ---
 
-# Deliberative alignment: reasoning enables safer language models
+# Deliberative Alignment: Reasoning Enables Safer Language Models
 
-The article proposes deliberative alignment, in which reasoning models directly learn human-written safety specifications and reason about their application before answering. The method first does supervised fine-tuning on chain-of-thought data citing the specifications, then reinforcement learning with a specification-accessible reward model, with no human-labeled answers; OpenAI reported o1 reduces both harmful responses and false refusals of benign requests across safety benchmarks and shows out-of-distribution generalization.
+OpenAI describes deliberative alignment, a training method for its o-series models in which the model directly learns human-written safety specification text and, at inference, reasons via chain-of-thought that cites relevant safety policies before answering. Training starts from a helpfulness-only base model, then uses automatically generated policy-citing chain-of-thought data for SFT, followed by reinforcement learning with a reward model that can access safety policies, with no human-labeled CoT or answers needed. OpenAI reports that o1 outperforms GPT-4o, Claude 3.5 Sonnet, and Gemini 1.5 Pro on internal and external safety benchmarks such as StrongREJECT and XSTest, improving both on reducing harmful responses and avoiding over-refusal.
 
 ## Practical use
 
-A methodological reference for studying specification-driven alignment training, especially for analyzing how synthetic data, process supervision, and outcome rewards jointly shape safety boundaries.
+Useful as a reference for a safety alignment pipeline that needs no human-labeled CoT: direct instruction from specification text, data construction via inserting then removing a system prompt, and the two stages of SFT plus policy-aware reward model RL—relevant when designing specification-based reasoning safety training.
 
 ## Evidence and limitations
 
-Results mainly measure specification adherence and jailbreak robustness on selected benchmarks and do not prove comprehensive safety; needing no human-labeled answers does not mean no human-written specifications, and growing capability may still expand potential risks.
+Results are based on OpenAI's own internal and external benchmark evaluations and illustrative examples at publication time, i.e., self-reported by the model provider; generalization to out-of-distribution scenarios comes from the reported evaluations, with no independent verification of real-world deployment effectiveness or long-term robustness.
 
 [Source](https://openai.com/index/deliberative-alignment)

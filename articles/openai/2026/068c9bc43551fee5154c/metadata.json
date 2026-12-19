@@ -26,7 +26,7 @@
   "word_count": 936,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
   "last_checked_at": "2026-12-19T02:20:19+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
   ],
   "page_published_at": "2026-06-30",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "96a1e72c21f49894c00b0fe23180a9b9643cef82f4c65df4882298f4dfe22b2e"
 }

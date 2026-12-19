@@ -1,29 +1,30 @@
 ---
 article_id: f688037bba7de7edbeea
-source_content_hash: 2109063878516250ddc5fb9e654cc892be2153cd5c773dff3bf3134f329a19e9
-source_summary_hash: 28c8280c4dff70129bbf82412abc1045e9d0e4272b134d8a1714666d28ab64c5
-generated_at: '2026-11-13T10:49:23+00:00'
+source_content_hash: d7308fd0c458841b640650d1b10c054c2c5235befb69b93c13a094f7644bdc35
+source_summary_hash: e2ed893a623c491f080ec9f427313060fa7f4aaba916cd6552f18807b3010026
+generated_at: '2026-12-19T06:37:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It spans 2,278 questions across 12 languages and 10 cultural domains
+source_anchor: IndQA is not a language leaderboard; cross-language scores shouldn't
+  be interpreted as direct comparisons
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: c94cbfe85334817f5518cccd2680dd629072b0ac49259c58c5dab9ffa5e80dc4
+  checked_at: '2026-12-19T06:37:44+00:00'
+  input_hash: 643c2b0a27b749028fd20e8b529268d3c2bb00c52d0073edef13b58f443cf5e2
 ---
 
 # Introducing IndQA
 
-IndQA is a benchmark built with 261 Indian domain experts, spanning 2,278 questions across 12 languages and 10 cultural domains, testing knowledge and reasoning in cultural context. Each question has an English translation, expert scoring rubric, and ideal answer, judged by a model grader against weighted criteria; questions were adversarially filtered against then-current OpenAI models to preserve difficulty and track model improvement over time.
+The blog introduces IndQA, a benchmark of 2,278 questions covering 12 languages and 10 cultural domains, written by 261 Indian domain experts on topics including architecture, food, history, and religion. Each question includes a native-language prompt, an English translation, a scoring rubric, and an ideal answer, with rubric-based scoring weighted by expert-set criteria. Questions were adversarially filtered so that only those that models including GPT-4o, OpenAI o3, GPT-4.5, and some GPT-5 variants could not pass at the time were kept.
 
 ## Practical use
 
-Offers a reference for culturally sensitive, multilingual open-ended QA evaluation in question design, expert review, and fine-grained scoring, and for observing progress within a model family.
+Readers can learn how the benchmark and its scoring mechanism were built, and how rubric-style culturally grounded questions can evaluate models' cultural and reasoning abilities in non-English languages; the research community can use the methodology to create similar benchmarks for under-covered languages or domains.
 
 ## Evidence and limitations
 
-Questions differ across languages, so scores do not directly form a language-capability leaderboard; adversarial filtering against OpenAI models may affect cross-vendor comparisons, and the text provides no specific model scores.
+The questions are not identical across languages, and IndQA is not a language leaderboard; cross-language scores should not be read as direct comparisons of language ability, and OpenAI states the benchmark is only intended to measure progress within the same model family. Adversarial filtering against OpenAI models may disadvantage fair comparison between OpenAI and external models, and evaluation conclusions at release do not reflect later model performance.
 
 [Source](https://openai.com/index/introducing-indqa)

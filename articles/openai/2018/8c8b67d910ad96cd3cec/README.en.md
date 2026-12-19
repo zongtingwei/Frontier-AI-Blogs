@@ -1,17 +1,17 @@
-# Quantifying generalization in reinforcement learning
+# Quantifying Generalization in Reinforcement Learning
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2018-12-06
 
-The article introduces CoinRun, a procedurally generated game environment that quantifies overfitting in RL agents by separating training levels from unseen test levels. OpenAI's experiments showed a generalization gap even with 16,000 training levels, and IMPALA-CNN generalized better than baseline networks. In a fixed 500-level setting, regularization, data augmentation, batch normalization, and environmental stochasticity all helped, with environmental randomness providing the largest improvement.
+OpenAI released CoinRun, a training environment for measuring how well RL agents transfer experience to unseen levels. Nine agents were trained with PPO on training sets ranging from 100 to 16,000 levels, plus one agent with unlimited levels: overfitting was substantial below 4,000 training levels and still present at 16,000. On a fixed 500-level benchmark, L2 regularization, dropout, data augmentation, and batch normalization all narrowed the generalization gap, with environmental stochasticity giving the largest improvement; two supplementary environments, CoinRun-Platforms and RandomMazes, were also introduced, and RandomMazes still showed a clear generalization gap even with 20,000 training levels.
 
 ## Practical use
 
-Provides a clear train/test split for RL evaluation and a fixed-level benchmark that can be used to compare network architectures, training data scale, and generalization improvement methods.
+The 500-level fixed training set can be used to evaluate the test-time performance of your own RL methods and to compare how different regularization techniques and network architectures (Nature-CNN vs IMPALA-CNN) affect generalization.
 
 ## Evidence and limitations
 
-The conclusions come from the specific procedurally generated game and training configurations described. Agents may still overfit badly in different environments, and the article's claims about transfer to more complex tasks are expectations without validated results.
+Findings come from procedurally generated environments (CoinRun, CoinRun-Platforms, RandomMazes) and PPO training results; the blog notes the regularization methods found effective there are only indicative for more complex environments, with no validation on real tasks.
 
 [Source](https://openai.com/index/quantifying-generalization-in-reinforcement-learning)

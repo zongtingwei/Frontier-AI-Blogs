@@ -1,30 +1,29 @@
 ---
 article_id: 586f20cf7e17f9d70cac
-source_content_hash: 030f54911cf09ce28d33d555bdb0ec82507d82a81bff51bf8a957a640132d121
-source_summary_hash: 715eed2918a6577b5858afca2b069fa38ece13016cc5ea08e4ad89399d76ee32
-generated_at: '2026-11-13T10:50:48+00:00'
+source_content_hash: 1ab553dffc13006c57bbee52522b0bf397f77e9cef5af97b6769a28fc3b578ed
+source_summary_hash: 88b65894a9f729a0be0f3abaabf7bf43cce1582bcf1437e87d3ae6e69a93a1fd
+generated_at: '2026-12-19T06:35:55+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In unfamiliar states it’s hard to guess the output, and hence the reward
-  is high.
+source_anchor: exceeds average human performance on Montezuma’s Revenge
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: 411b8082b09385ed1a1853f66a5cc783cdbf9056cf45edfc9f95a8a41b69272f
+  checked_at: '2026-12-19T06:37:03+00:00'
+  input_hash: d207b9015a729bf70329051a480d2bee69ddd157e757190badeb8553a44c4245
 ---
 
-# Reinforcement learning with prediction-based rewards
+# Reinforcement Learning with Prediction-Based Rewards
 
-The article introduces Random Network Distillation (RND), which rewards novel states via the prediction error of predicting the output of a fixed random network on the current observation, combined with game score to train agents. OpenAI reported a mean return of 10,000 across nine large-scale runs on Montezuma's Revenge, and in a separate set of longer runs one reached 17,500 and passed the first level. The article also distinguishes pure curiosity-driven learning from RND and discusses interference from randomness and implementation details affecting results.
+This post describes OpenAI's Random Network Distillation (RND) exploration method, where an agent predicts the output of a fixed randomly initialized neural network on the next state, with prediction error serving as an intrinsic exploration reward. Because the prediction target is deterministic and within the predictor's representable range, the method avoids the noisy-TV problem that plagued earlier next-state-prediction approaches. On Montezuma's Revenge, large-scale experiments with 1024 rollout workers averaged 10K return over 9 runs (best 14.5K), finding 20-22 rooms each time; in smaller long-running experiments, one run reached 17.5K, cleared the first level, and found all 24 rooms, exceeding average human performance on that game for the first time.
 
 ## Practical use
 
-A reference for designing exploration bonuses for sparse-reward tasks, showing how to measure novelty with a deterministic prediction target and how to separately estimate intrinsic and extrinsic reward values.
+Useful for understanding how to design prediction-error-based intrinsic rewards and how to handle intrinsic and extrinsic reward streams separately using PPO with dual value heads. A reference implementation reproducing the paper's results is released, and the post shows that implementation details (feature saturation, reward scaling, bug fixes) significantly affect performance.
 
 ## Evidence and limitations
 
-RND's main game scores used extrinsic reward and cannot be treated as purely reward-free learning. Level completion occurred in only some runs, and performance depended on scale, training duration, and engineering details.
+Results are self-reported Atari experiments, with notable variation across experimental scales and runs. The related curiosity-based learning work without environment rewards, done with UC Berkeley and tested in over 50 environments, showed agents achieving game goals in only some environments with uneven behavior; future directions are merely author suggestions.
 
 [Source](https://openai.com/index/reinforcement-learning-with-prediction-based-rewards)

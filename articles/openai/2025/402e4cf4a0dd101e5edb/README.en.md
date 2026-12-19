@@ -4,14 +4,14 @@
 
 Published: 2025-08-28
 
-The article announces the Realtime API's general availability and gpt-realtime, a single model that directly processes and generates audio, adding remote MCP, image input, SIP phone access, and two voices. OpenAI reports the model outperforming the December 2024 version on audio reasoning, instruction following, and function calling benchmarks, alongside async tool calling, reusable prompts, context control, and audio token price cuts for production voice apps.
+The blog announces the general availability of the gpt-realtime speech-to-speech model and Realtime API updates, adding support for remote MCP servers, image input, and SIP phone access. OpenAI reports improvements over the December 2024 model on Big Bench Audio (82.8% vs 65.6%), MultiChallenge (30.5% vs 20.6%), and ComplexFuncBench (66.5% vs 49.7%), plus two new voices (Marin and Cedar) and pricing 20% lower than gpt-4o-realtime-preview ($32/1M audio input tokens, $64/1M output tokens, $0.40 cached input).
 
 ## Practical use
 
-Serves as a technology selection reference for voice applications like customer support and personal assistants, clarifying how native audio, external tools, phone systems, and image context combine.
+Readers learn about capability changes for production voice agents, evaluation figures, and integration options such as MCP, image input, SIP, and reusable prompts. For long sessions, token limits can be set and multi-turn conversations truncated to reduce cost.
 
 ## Evidence and limitations
 
-Performance figures come from vendor-reported specific benchmarks, some converted from text questions to audio, and do not directly equal real-world business success rates. Image input means adding pictures to a session, not real-time video streaming; pricing and availability reflect launch-time status only.
+The evaluation scores are OpenAI's internal results, with MultiChallenge and ComplexFuncBench converted from text tasks to audio versions by the vendor. The data is self-reported and not independently verified.
 
 [Source](https://openai.com/index/introducing-gpt-realtime)

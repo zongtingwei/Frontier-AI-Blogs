@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;14 | [Meet Skydive](../../../../articles/openai/2026/db0dc8bb8f4891559202/original.md) | [↗](https://openai.com/index/meet-skydive) | — |
+| 2026&#8209;12&#8209;14 | [Meet Skydive](../../../../articles/openai/2026/db0dc8bb8f4891559202/README.en.md) | [↗](https://openai.com/index/meet-skydive) | [Chinese](../../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) |
 | 2026&#8209;12&#8209;14 | [Ollive AI keeps agents in check with the Decisions API and Codex](../../../../articles/openai/2026/cf43bdf1328935a67eb6/README.en.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | [Chinese](../../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) |
 | 2026&#8209;12&#8209;14 | [How teams across MIXI build software with Codex](../../../../articles/openai/2026/be7dd943d58146611d41/README.en.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) | [Chinese](../../../../articles/openai/2026/be7dd943d58146611d41/README.md) |
 | 2026&#8209;12&#8209;14 | [OpenAI and NORAD bring more holiday magic to &quot;NORAD Tracks Santa&quot;](../../../../articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md) | [↗](https://openai.com/index/norad-tracks-santa-2026) | [Chinese](../../../../articles/openai/2026/974ad9b2839a5e5f6e74/README.md) |
@@ -48,8 +48,8 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;17 | [Astra for Law legal intelligence benchmark results and use cases update](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
-| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../../articles/openai/2026/2d7a5d6b20fff3cd431e/original.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | — |
-| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../../articles/openai/2026/21e886491b30cfff0403/original.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | — |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [Chinese](../../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) |
+| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
 
 </details>
 
@@ -58,7 +58,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;29 | [Introducing dots](../../../../articles/openai/2026/dec620cb7225d2434a9b/original.md) | [↗](https://openai.com/index/introducing-dots) | — |
+| 2026&#8209;09&#8209;29 | [Introducing dots](../../../../articles/openai/2026/dec620cb7225d2434a9b/README.en.md) | [↗](https://openai.com/index/introducing-dots) | [Chinese](../../../../articles/openai/2026/dec620cb7225d2434a9b/README.md) |
 | 2026&#8209;09&#8209;02 | [ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT](../../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.en.md) | [↗](https://openai.com/index/atv-big-air-tour) | [Chinese](../../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.md) |
 
 </details>
@@ -79,7 +79,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;14 | [Data science workflows with ChatGPT](../../../../articles/openai/2026/a8fe7ab45085b1b3f26a/README.en.md) | [↗](https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex) | [Chinese](../../../../articles/openai/2026/a8fe7ab45085b1b3f26a/README.md) |
 | 2026&#8209;07&#8209;14 | [Sales workflows with ChatGPT](../../../../articles/openai/2026/1018915a22e8f7b1692c/README.en.md) | [↗](https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex) | [Chinese](../../../../articles/openai/2026/1018915a22e8f7b1692c/README.md) |
-| 2026&#8209;07&#8209;09 | [ChatGPT is now a partner for your most ambitious work](../../../../articles/openai/2026/2015b07b78a1afecfd58/original.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | — |
+| 2026&#8209;07&#8209;09 | [ChatGPT Work Agent Launch: Executing Tasks Across Apps and Completing Complex Projects](../../../../articles/openai/2026/2015b07b78a1afecfd58/README.en.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | [Chinese](../../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) |
 
 </details>
 

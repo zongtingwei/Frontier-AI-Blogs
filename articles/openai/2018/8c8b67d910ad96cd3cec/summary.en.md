@@ -1,29 +1,30 @@
 ---
 article_id: 8c8b67d910ad96cd3cec
-source_content_hash: 7b1212fb3c1443d9b0c89bc53814ca0552ee23e537205fe5e07199dd42b170d6
-source_summary_hash: 80efbc4b89fe0b5602bdfeedd7d96e47acc11996b42e1df9a906564cb5c20669
-generated_at: '2026-11-13T10:50:48+00:00'
+source_content_hash: 740096c4d7661922897055a9dd73513e68aa85be196f26b4c0bfd9089f1aadcf
+source_summary_hash: ac34b855b91d57796be4b69e5223c307ebe16b617e64a4e0d7fab94eb655f62f
+generated_at: '2026-12-19T06:35:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: At test time, the agent is evaluated on never-before-seen levels.
+source_anchor: We discovered substantial overﬁtting occurs when there are less than
+  4,000 training levels.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: 84e50fccaa73c787aa7c3eccea7a274a14fcaedb6be439dad9f6b427bdac15ed
+  checked_at: '2026-12-19T06:37:18+00:00'
+  input_hash: d6aaeeeb78c842b949455cbc37660ad88c0ab2040e221142e1f54ba6fb8ee702
 ---
 
-# Quantifying generalization in reinforcement learning
+# Quantifying Generalization in Reinforcement Learning
 
-The article introduces CoinRun, a procedurally generated game environment that quantifies overfitting in RL agents by separating training levels from unseen test levels. OpenAI's experiments showed a generalization gap even with 16,000 training levels, and IMPALA-CNN generalized better than baseline networks. In a fixed 500-level setting, regularization, data augmentation, batch normalization, and environmental stochasticity all helped, with environmental randomness providing the largest improvement.
+OpenAI released CoinRun, a training environment for measuring how well RL agents transfer experience to unseen levels. Nine agents were trained with PPO on training sets ranging from 100 to 16,000 levels, plus one agent with unlimited levels: overfitting was substantial below 4,000 training levels and still present at 16,000. On a fixed 500-level benchmark, L2 regularization, dropout, data augmentation, and batch normalization all narrowed the generalization gap, with environmental stochasticity giving the largest improvement; two supplementary environments, CoinRun-Platforms and RandomMazes, were also introduced, and RandomMazes still showed a clear generalization gap even with 20,000 training levels.
 
 ## Practical use
 
-Provides a clear train/test split for RL evaluation and a fixed-level benchmark that can be used to compare network architectures, training data scale, and generalization improvement methods.
+The 500-level fixed training set can be used to evaluate the test-time performance of your own RL methods and to compare how different regularization techniques and network architectures (Nature-CNN vs IMPALA-CNN) affect generalization.
 
 ## Evidence and limitations
 
-The conclusions come from the specific procedurally generated game and training configurations described. Agents may still overfit badly in different environments, and the article's claims about transfer to more complex tasks are expectations without validated results.
+Findings come from procedurally generated environments (CoinRun, CoinRun-Platforms, RandomMazes) and PPO training results; the blog notes the regularization methods found effective there are only indicative for more complex environments, with no validation on real tasks.
 
 [Source](https://openai.com/index/quantifying-generalization-in-reinforcement-learning)

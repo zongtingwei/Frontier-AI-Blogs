@@ -1,30 +1,30 @@
 ---
 article_id: 8a8601b30dd910cc816f
-source_content_hash: 92a4be6c80163675b8b4af819c6a21b60ea99a26fe52e19891a22435f53eace8
-source_summary_hash: 7ed22469a097001a4728dd6ad332220d8325822081c6abf2f100ee0a59377f95
-generated_at: '2026-11-13T10:48:35+00:00'
+source_content_hash: 7afbfd5e36b18817deb9c7509fa7aa3f1ace41aa40f042f3528c9530937f5273
+source_summary_hash: ccf93eea41b6560d1238f41a6a6b204b45dfd22428fbabc2bb15e34673215e84
+generated_at: '2026-12-19T06:35:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We designed the system to start with the repository itself—its architecture,
-  trust boundaries, and intended behavior
+source_anchor: 'we made a deliberate design choice: we didn’t start by importing a
+  static analysis report and asking the agent to triage it'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: e225722db33ce22b74e2d8b99cddbb339c11f824d4dcb70deeaa2df6313f0dc5
+  checked_at: '2026-12-19T06:37:11+00:00'
+  input_hash: dec4cddb1ab23e342954c8c65e9dd7f1dfc578eeca15006c854096569d0e6f71
 ---
 
 # Why Codex Security Doesn't Include a SAST Report
 
-The article explains why Codex Security starts from repository architecture, trust boundaries, and intended behavior rather than ingesting static application security testing (SAST) reports first. The core question is whether validation or sanitization steps remain safe after downstream decoding, normalization, and parsing, not merely whether data flows pass through a check. It describes combining repository context, minimal code snippets, micro-fuzzing, constraint solving, and sandbox verification to strengthen evidence for findings, and discusses how static reports can bias the search.
+This OpenAI blog explains a design choice in Codex Security: instead of triaging static application security testing (SAST) reports, the agent starts by analyzing the repository's architecture, trust boundaries, and intended behavior. The rationale is that SAST tracks data flow well but struggles to determine whether validation and sanitization still hold after subsequent transformations like URL decoding or redirect parsing, and many real vulnerabilities stem from broken constraint propagation rather than data flow issues. The system extracts minimal testable code slices, writes micro-fuzzers, can use z3-solver for input constraint problems, and executes hypothesis verification in a sandbox to produce end-to-end PoCs.
 
 ## Practical use
 
-Offers actionable guidance for security review: formulate testable hypotheses around conditions a system must maintain, examine transformation chains and state logic, and use reproduction evidence to reduce manual triage burden.
+Helps security teams understand three failure modes of using SAST reports as an agent starting point: prematurely narrowing the search space, introducing hard-to-retract implicit assumptions, and difficulty separating agent-discovered findings from inherited conclusions. It illustrates the danger of a 'validate-then-decode' pattern using Express's CVE-2024-29041 open redirect vulnerability, useful for assessing whether validation logic matches actual semantics.
 
 ## Evidence and limitations
 
-This is a design rationale and methodology description with no recall, false-positive rates, or quantitative comparisons against SAST. Sandbox verification presupposes executable conditions, and the article still acknowledges SAST's role in defense in depth.
+This is OpenAI's official description of its own product design; the verification methods (fuzzing, z3, sandboxed PoCs) are as officially described, with no systematic evaluation data provided. The blog notes SAST tools remain valuable for enforcing secure coding standards and catching known patterns, and that many vulnerabilities are state and invariant issues where pure data-flow thinking does not apply.
 
 [Source](https://openai.com/index/why-codex-security-doesnt-include-sast)

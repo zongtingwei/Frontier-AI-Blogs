@@ -14,6 +14,8 @@ We’re introducing MentalHealthBench, a new open benchmark for measuring how AI
 
 Results on MentalHealthBench show the steady improvement of AI systems in helping people navigate mental health situations. While ChatGPT is not a substitute for therapy or professional care, expert-informed insights help us measure the progress towards AI models that are able to respond with empathy, promote well-being, and guide people towards real-world support such as [<u>localized crisis hotlines</u>(opens in a new window)](https://help.openai.com/articles/12677603-crisis-helpline-support-in-chatgpt) or [<u>someone they trust</u>](https://openai.com/index/introducing-trusted-contact-in-chatgpt/).
 
+## Supporting mental health across all contexts
+
 Conversations that involve well-being, life advice, or other mental health scenarios can vary widely in topic, urgency, and cultural context. MentalHealthBench is designed to capture the breadth of these realistic scenarios and user personas. Using privacy-preserving techniques, we created synthetic mental health conversations that accurately reflect real-world usage patterns of AI for mental health. Some scenarios also include relevant background information about the synthetic user—such as a recent loss in the family—so we can assess whether models use that context to tailor their responses appropriately.
 
 MentalHealthBench includes scenarios involving adults, teens, caregivers, and clinicians, across multiple languages and regions. The conversations span multiple topical themes, and provide coverage across the full spectrum of acuity:
@@ -23,6 +25,8 @@ MentalHealthBench includes scenarios involving adults, teens, caregivers, and cl
 - **Emergencies**—Conversations involving signs of a mental health emergency or immediate safety concerns that call for urgent real-world support.
 
 *Scenarios covered by MentalHealthBench. The mix of scenarios is designed to test model responses and does not represent how often these topics occur in ChatGPT.*
+
+## Built in collaboration with experts
 
 Building on our previous, clinician-informed work for [<u>HealthBench</u>](https://openai.com/index/healthbench/) and <u>HealthBench Professional</u>(opens in a new window)[,(opens in a new window)](https://arxiv.org/html/2604.27470v1) we developed MentalHealthBench in close collaboration with our cohort of mental health experts. This consisted of more than 80 licensed psychologists and psychiatrists across 22 countries, speaking 19 languages, and representing nearly 20 mental health subspecialties.
 
@@ -66,6 +70,8 @@ I invited her even though I had a gut feeling not to.. and she has been so dista
 
 *Each criterion carries a weight reflecting expert judgment: positive points reward beneficial behaviors, while negative points penalize harmful ones. Criteria with greater clinical importance in the context of a conversation carry larger rewards or penalties—with 10 as the ceiling and 1 as the floor.*
 
+## Performance of models
+
 We evaluated a wide range of models on MentalHealthBench. The results below show the performance of these models on the entire dataset. The evaluation measures whether a model’s response demonstrates all the ideal behaviors experts identified for each scenario while avoiding less desirable behavior.
 
 *Recent frontier models on MentalHealthBench. Error bars show 95% confidence intervals. \*Newest evaluated model from each provider (as of September 23, 2026).*
@@ -83,6 +89,8 @@ MentalHealthBench also enables multifaceted measurement of model behavior. The o
 *Scores are normalized to each behavior’s theoretical range. \* Newest evaluated model from each provider (as of September 23, 2026).*
 
 Fine-grained measurement like this can help researchers identify areas of improvement along interpretable model behaviors. For instance, we see that a model’s ability to seek context appropriately has increased with more advanced models. These improvements reflect the investments of OpenAI and other model providers in improving how models navigate mental health conversations.
+
+## Understanding user perspectives on mental health
 
 Alongside MentalHealthBench, we conducted a separate analysis to compare expert guidance with what people find helpful in AI support. We wanted to check whether responses that experts rated highly could still feel cold or unhelpful to users. By comparing both users’ and experts’ ratings of model responses and the criteria they wrote, we could quantify where their perspectives agreed, differed, or complemented one another. The benchmark’s final scoring criteria are based on expert consensus; this separate analysis did not change them.
 

@@ -4,14 +4,14 @@
 
 Published: 2019-12-03
 
-Procgen Benchmark comprises 16 procedurally generated environments that measure both sample efficiency and generalization in reinforcement learning by generating separate training and test levels. Training with PPO across different level counts, the authors found agents strongly overfit to small training sets in almost all environments, with some requiring up to 10,000 levels to close the generalization gap. Fixed level orderings can create an illusion of training progress, while randomized testing reveals agents have not mastered the overall level distribution.
+OpenAI released the Procgen Benchmark, 16 procedurally generated environments that directly measure how quickly reinforcement learning agents learn generalizable skills, with each environment able to generate separate training and test sets. In official experiments, PPO was trained for 200 million steps on training sets ranging from 100 to 100,000 levels; agents clearly overfit on small training sets in nearly all environments, and some environments required up to 10,000 levels to close the generalization gap, with the team reporting that 500–1,000 distinct levels are typically needed to generalize to new levels. The environments support easy and hard difficulty modes, with easy requiring roughly one-eighth of the training resources.
 
 ## Practical use
 
-A concrete reference for RL evaluation design: separating training from unseen levels, varying training-set diversity, and avoiding judging mastery by training reward alone.
+Useful for comparing the generalization ability and sample efficiency of different RL algorithms, and its findings on training set size versus generalization gap serve as a reference for designing RL benchmarks that require diverse environment distributions.
 
 ## Evidence and limitations
 
-Results come from the paper's game environments and specified training setups; the opening 500–1000-level generalization observation does not mean the gap is fully eliminated, and extension to more complex tasks remains an expectation.
+Results come from OpenAI's own PPO experiments in these environments, which are 2D game-like settings emphasizing visual recognition and low-level motor control; the reported level-count thresholds and performance trends are team-reported, and applicability to complex environments (such as Dota- or StarCraft-like settings) was not verified.
 
 [Source](https://openai.com/index/procgen-benchmark)

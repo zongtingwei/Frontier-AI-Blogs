@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "df7449b14d5123f821181c94289a648d51b8373da972e96f43dca70dacca6f97",
   "word_count": 2059,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Today we’re releasing Sora 2, our flagship video and audio generation model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-2",
   "last_checked_at": "2026-12-19T02:20:59+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   "page_published_at": "2025-09-30",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b8b4187ae9e6f6b1f17217c1cbe5ca4d275751c5a7e151f7066ba3359bdf9865"
 }

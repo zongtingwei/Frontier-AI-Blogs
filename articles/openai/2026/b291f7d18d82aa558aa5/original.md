@@ -2,9 +2,13 @@
 
 Source: https://openai.com/business/learn/how-openai-uses-codex
 
+## Introduction
+
 Codex is used daily across numerous technical teams at OpenAI like Security, Product Engineering, Frontend, API, Infrastructure, and Performance Engineering. Teams are using it to accelerate a range of engineering tasks, from understanding complex systems and refactoring large codebases to shipping new features and resolving incidents under tight deadlines.
 
 Drawing from interviews with OpenAI engineers and internal usage data, we’ve compiled use cases and best practices that highlight how Codex helps our teams move faster, improve work quality, and manage complexity at scale.
+
+## Use case 1: Code understanding
 
 Codex helps our teams get up to speed quickly in unfamiliar parts of the codebase when onboarding, debugging, or investigating an incident.
 
@@ -14,9 +18,13 @@ During incident response, Codex helps engineers ramp into new areas quickly by s
 
 ### Anecdotes from our teams
 
+##### Try using Codex for code understanding with these sample prompts:
+
 - Where is the authentication logic implemented in this repo?
 - Summarize how requests flow through this service from entrypoint to response.
 - Which modules interact with \[insert module name\] and how are failures handled?
+
+## Use case 2: Refactoring and migrations
 
 Codex is commonly used to make changes that span multiple files or packages. For example, when engineers are updating an API, changing how a pattern is implemented, or migrating to a new dependency, Codex makes it easy to apply changes consistently.
 
@@ -26,8 +34,12 @@ They’re also using it for code cleanup by breaking up oversized modules, repla
 
 ### Anecdotes from our teams
 
+##### Try using Codex for refactoring and migrations with these sample prompts:
+
 - **Split this file into separate modules by concern and generate tests for each one.**
 - **Convert all callback-based database access to async/await.**
+
+## Use case 3: Performance optimization
 
 Codex is used to identify and address performance bottlenecks.
 
@@ -37,9 +49,13 @@ Codex is also used to support code health by identifying risky or deprecated pat
 
 ### Anecdotes from our teams
 
+##### Try using Codex for performance optimization with these sample prompts:
+
 - **Optimize this loop for memory efficiency and explain why your version is faster.**
 - **Find repeated expensive operations in this request handler and suggest caching opportunities.**
 - **Suggest a faster way to batch DB queries in this function.**
+
+## Use case 4: Improving test coverage
 
 Codex helps engineers write tests faster — especially in places where coverage is thin or completely missing.
 
@@ -49,9 +65,13 @@ Codex is particularly helpful for identifying boundary conditions like empty inp
 
 ### Anecdotes from our teams
 
+##### Try using Codex for performance optimization with these sample prompts:
+
 - **Write unit tests for this function, including edge cases and failure paths.**
 - **Generate a property-based test for this sorting utility.**
 - **Extend this test file to cover missing scenarios around null inputs and invalid states.**
+
+## Use case 5: Increasing development velocity
 
 Codex helps teams move faster by accelerating both the start and end of the development cycle.
 
@@ -61,35 +81,61 @@ As projects approach release, Codex helps meet tight deadlines by handling small
 
 It’s also used to turn product feedback into starter code. Engineers often paste in a user request or spec and have Codex generate a rough draft they can return to and refine later.
 
+##### Try using Codex for increasing development velocity with these sample prompts:
+
 - **Scaffold a new API route for POST /events with basic validation and logging.**
 - **Generate a telemetry hook for tracking success/failure of the new onboarding flow, using this template \[insert example of your telemetry code\].**
 - **Create a stub implementation based on this spec: \[insert spec or product feedback\].**
+
+## Use case 6: Staying in flow
 
 Codex helps our engineers stay productive when their schedules are fragmented and filled with interruptions.
 
 It’s used to capture unfinished work, turn notes into working prototypes, or spin off exploratory tasks that can be revisited later. This makes it easier to pause and resume work without losing context, especially when they’re on call or have a lot of meetings.
 
+##### Try using Codex for staying in flow with these sample prompts:
+
+## Use case 7: Exploration and ideation
+
 Codex is also useful for open-ended work like finding alternative solutions or validating design decisions. You can prompt for different ways of solving a problem, explore unfamiliar patterns, or pressure-test assumptions. This helps surface tradeoffs, expand design options, and sharpen implementation choices.
 
 It’s also used to identify related bugs. Given a known issue or deprecated method, Codex can identify similar patterns elsewhere in the code, making it easier to catch regressions or finish cleanup work.
+
+##### Try using Codex for exploration and ideation with these sample prompts:
 
 - **How would this work if the system were event-driven instead of request/response?**
 - **Find all modules that manually build SQL strings instead of using our query builder.**
 - **Rewrite this in a more functional style, avoid mutation and side effects.**
 
+## Best practices
+
 Codex works best when it’s given structure, context, and room to iterate. Here are some of the habits OpenAI teams are cultivating to get consistent value out of it in day-to-day work.
+
+### Start with Ask Mode
 
 For large changes, start by prompting Codex for an implementation plan using Ask mode, which then becomes the input for follow-up prompts when you switch to Code Mode. This two-step flow keeps Codex grounded and helps avoid errors in its output. Codex works best with well-scoped tasks that would take you or a teammate about an hour to complete or a few hundred lines of code to implement. As models improve, expect the size of the tasks it can take on to increase.
 
+### Iteratively improve Codex’s development environment
+
 Setting a startup script, environment variables, and internet access significantly reduces Codex’s error rate. As you run tasks, look for build errors that can be corrected in Codex’s environment configuration. This may take a few iterations, but gives significant efficiency gains in the long run.
+
+### Structure your prompt as if you are writing a Github Issue
 
 Codex responds better when prompts mirror how you’d describe a change in a PR or issue. That means including file paths, component names, diffs, and doc snippets when relevant. Prompting with patterns like “Implement this the same way it’s done in \[module X\]” improves results.
 
+### Use the Codex task queue as a lightweight backlog
+
 Fire off tasks to capture tangential ideas, partial work, or incidental fixes. There’s no pressure to generate a full PR in one go. Codex works well as a staging area you can return to when you’re back in focus.
+
+### Use AGENTS.md to supply persistent context
 
 Maintain an AGENTS.md file to help Codex operate more effectively in your repo across prompts. These files typically include naming conventions, business logic, known quirks, or dependencies Codex can’t infer from the code alone. Learn more on structuring your AGENTS.md file in the docs.
 
+### Leverage “Best of N” to improve output
+
 The Best-of-N feature lets you simultaneously generate multiple responses for a single task to quickly explore multiple solutions and pick the best one. For more complicated tasks, you can review several iterations and combine parts of different responses to get a stronger result.
+
+## Looking ahead
 
 Codex is still in research preview, but it’s already making a real impact in how we build, helping us move faster, write better code, and take on work that would’ve otherwise never been prioritized.
 

@@ -31,9 +31,13 @@
   "language": "en-US",
   "content_hash": "20e90d8092fa9f80ad37082b1d46489175b240fcb3724b64a9bedb8447c115f7",
   "word_count": 2767,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "CUA is trained to interact with graphical user interfaces (GUIs)—the buttons, menus, and text fields people see on a screen"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/computer-using-agent",
   "last_checked_at": "2026-12-19T02:21:19+00:00",
   "last_error": null,
@@ -92,5 +96,6 @@
   ],
   "page_published_at": "2025-01-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "27f4ed8c2ff4965a28f157a056b4093afed80267105bae20041ac6246b1de17a"
 }

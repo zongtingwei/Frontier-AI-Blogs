@@ -1,17 +1,17 @@
-# Mercari enhances product listings and better supports sellers with GPT-4o mini
+# Mercari Enhances Product Listings and Better Supports Sellers with GPT-4o mini
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-02-27
 
-The article describes two types of AI seller tools at Mercari: it first used GPT-4 offline to analyze high-performing listings and then GPT-3.5 Turbo to offer optimization suggestions for live products, and later launched a listing assistant that suggests categories and generates titles and descriptions from uploaded photos. The latter switched from GPT-4 to GPT-4o mini to cut cost and latency and to support multi-image input. Mercari reported a statistically significant increase in per-user sales from the former feature and improved listing conversion and user experience from the latter.
+Mercari launched Mercari AI Assistant in October 2023, first using GPT-4 offline to analyze key attributes of high-quality listings across categories, then GPT-3.5 Turbo to give real-time improvement suggestions on active listings; the company reported a statistically significant average increase in user sales. In September 2024 it introduced AI Listing Support powered by GPT-4o mini, which lets users upload photos to receive category suggestions and auto-generated titles and descriptions. Migrating from GPT-4 to GPT-4o mini lowered cost and latency and supports multiple images per item; the blog says the feature generates hundreds of AI-assisted listings per minute, with notably higher conversion rates and less experienced sellers reporting greater confidence.
 
 ## Practical use
 
-Shows how to embed offline analysis, online suggestions, and multimodal content generation into e-commerce listing flows, plus a case of model selection based on cost, latency, and input requirements.
+Shows a concrete implementation path for an e-commerce platform combining multiple models (offline analysis plus online suggestions) to optimize listings and generate full listings directly from images, with a rollout timeline of roughly two months from concept to launch — a useful reference for enterprises adopting LLMs to simplify user workflows.
 
 ## Evidence and limitations
 
-The sales and conversion gains are company-reported, with no disclosed sample sizes, experimental design, or specific magnitude. Search, anti-fraud, and after-sales support remained development or exploration plans at the time.
+Sales lift, conversion rates, and user feedback are all Mercari self-reported figures without statistical methodology or control details in the blog. Cost and performance figures reflect conditions at publication time and may not represent current operation.
 
 [Source](https://openai.com/index/mercari)

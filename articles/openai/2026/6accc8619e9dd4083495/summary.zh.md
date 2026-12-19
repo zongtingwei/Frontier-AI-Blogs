@@ -1,22 +1,28 @@
 ---
 article_id: 6accc8619e9dd4083495
-source_content_hash: a172b215a2002aaac4452b5fb13e5f98a1dea7b448e85de5f209420d9723bb01
-generated_at: '2026-11-13T07:08:11+00:00'
+source_content_hash: efe480cc34264aa351dbd89ede5af46cd5f27d76146b4263c5395b3ee2a333f8
+generated_at: '2026-12-19T06:32:01+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1fa5fbb5a3a498
-source_anchor: We’re not launching ads yet, but we do plan to start testing in the
-  coming weeks
+method: api_reading
+generator: glm-5.3-flash
+batch_id: efe480cc34264aa351db
+source_anchor: we do plan to start testing in the coming weeks for logged in adults
+  in the U.S.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:00+00:00'
+  source_content_hash: efe480cc34264aa351dbd89ede5af46cd5f27d76146b4263c5395b3ee2a333f8
+  reading_scope: full_text
 ---
 
-# 我们如何在 ChatGPT 中引入广告并扩大使用机会
+# OpenAI 官方博客介绍广告原则与 ChatGPT Go 扩大可用范围
 
-文章宣布将低价订阅 ChatGPT Go 推向所有支持 ChatGPT 的地区，并计划在随后几周向美国已登录的成年免费及 Go 用户测试广告，当时尚未正式推出。初期广告拟置于相关回答底部并明确标识，与回答内容分离；官方承诺不向广告商出售对话数据，允许关闭个性化，并排除未成年人及健康、心理健康、政治等敏感话题附近的广告展示。
+博客介绍 ChatGPT Go 低成本订阅已覆盖 171 个国家，并即将进入美国等地，价格为每月 8 美元，提供更高消息额度、图像生成、文件上传与记忆功能。官方还宣布计划未来几周在美国对免费版和 Go 版的成年登录用户开始测试广告：广告将明确标注并与回答分开，18 岁以下用户账户及健康、心理健康、政治等敏感或受监管话题附近不投放广告。博客同时列出五项广告原则：使命一致、回答独立不受广告影响、对话隐私（不向广告商出售数据）、用户可关闭个性化并随时清除广告数据、以及不优化使用时长。Pro、Business、Enterprise 订阅不包含广告。
 
-**阅读价值：**可用于了解当时广告测试的用户范围、展示方式与隐私承诺，为评估免费 AI 服务的商业模式及用户控制机制提供参考。
+**阅读价值：**可了解当时官方对 ChatGPT 广告投放范围、展示形式与用户控制的承诺细节，以及免费版、Go 版与付费订阅在广告待遇上的区别，便于评估该广告机制对使用体验和数据隐私的影响。
 
-**证据与限制：**这是测试计划与官方原则声明，没有实际投放效果、隐私审计或用户体验数据；文中的交互式广告属于未来设想。
+**证据与限制：**文中广告原则为官方自述承诺，尚未实际上线，测试计划仅针对美国部分用户；Go 的价格、功能范围和广告细节以博客发布当时的信息为准，后续可能变化。
 
 [原文](https://openai.com/index/our-approach-to-advertising-and-expanding-access)

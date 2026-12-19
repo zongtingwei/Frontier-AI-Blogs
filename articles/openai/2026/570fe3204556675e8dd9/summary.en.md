@@ -1,30 +1,30 @@
 ---
 article_id: 570fe3204556675e8dd9
-source_content_hash: 2bd73fb60f66e0dd6e2e4e397fa6ee6eab64bff07a28f3fc2352ce3aaece1b1f
-source_summary_hash: b277d4e2e1cd048bae865e576bbb2b5065b6e78b8225e71941678033bc137abd
-generated_at: '2026-11-13T10:45:43+00:00'
+source_content_hash: c330c0b8ba274e0b55ae79d7ba2a67843ea00fc125cc4592be59e354132b1cc6
+source_summary_hash: 7f2fee0b30f3b4debdb9905bbfb426aaff1d3a097bbb76d918de49ff5b615a76
+generated_at: '2026-12-19T06:34:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The same boundaries apply whether work is completed by a person or
-  an agent.
+source_anchor: the average response time for cases using those agents has fallen to
+  about 89 seconds
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:46+00:00'
-  input_hash: 7c9d3bdd59940dd260cdeb4d2000cacb2fd41f39b370883afc43aec692baa0d1
+  checked_at: '2026-12-19T06:36:48+00:00'
+  input_hash: af0970a4b7b32c601b59e79cce48adc7cd52de08ceca60425b166eb51604e7eb
 ---
 
 # Sophos cuts threat investigation time by 96% with OpenAI Daybreak
 
-The article describes how Sophos integrated the OpenAI Daybreak model into threat investigation, with agents gathering customer context, detections, and threat intelligence, then producing response recommendations through plan, execute, and review loops. The company reported average response time dropping from about 38 minutes to 89 seconds for agent-assisted cases, with 52% of MDR cases handled end-to-end by AI. Customer authorization models and human oversight of high-risk actions still constrain automation.
+The post describes how Sophos, through the OpenAI Daybreak program, combined OpenAI models with its own threat intelligence and response workflows to build investigation agents with a plan-execute-review loop. It reports that average MDR response time fell from about 38 minutes to 89 seconds, with 52% of MDR cases resolved end-to-end by AI, drawing on the Sophos Fusion system and sensor data from 500+ third-party integrations. Customers can control response permissions via Notify, Collaborate, and Authorise modes, with potentially destructive actions still requiring human oversight.
 
 ## Practical use
 
-Demonstrates an approach to decomposing security operations automation and embedding customer authorization, analyst review, and escalation mechanisms into agent workflows.
+Shows how security operations centers can use AI agents to automate threat investigation and response, and how to design permission tiers and human oversight when adopting such agents; also useful for teams planning layered defenses (patching, MFA, network segmentation).
 
 ## Evidence and limitations
 
-The efficiency figures are company-reported, the text alternates between investigation time and response time, and no sample size, case-difficulty matching, or independent evaluation is provided; faster processing and automation rates do not directly prove reduced attack losses.
+The figures are Sophos-reported results at the time, based on its own workflows and data scale, and do not guarantee comparable outcomes for other organizations. The boundary of end-to-end resolution was calibrated by Sophos analysts, and the post does not disclose evaluation methodology details.
 
 [Source](https://openai.com/index/sophos)

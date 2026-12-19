@@ -1,22 +1,28 @@
 ---
 article_id: 0b05d5ebb510f7c5aa40
-source_content_hash: 2fd8a685eee418b99a30c0e5d48f77b117a0c691d8a6a8c3415207dca15e39b2
-generated_at: '2026-11-13T06:31:14+00:00'
+source_content_hash: 7f4c2ff33408a754933508ac7a7c252094a38753d8223c2bda883e0f5fccac07
+generated_at: '2026-12-19T06:32:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1a27731b7ab429
-source_anchor: 'This approach is what the team calls **context engineering**: assembling
-  the right evidence *before* generation begins.'
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7f4c2ff33408a7549335
+source_anchor: Built on GPT‑5 and the Responses API, the system now runs a coordinated
+  workflow
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:14+00:00'
+  source_content_hash: 7f4c2ff33408a754933508ac7a7c252094a38753d8223c2bda883e0f5fccac07
+  reading_scope: full_text
 ---
 
-# Consensus 借助 GPT‑5 和 Responses API 将数周研究流程缩短至数分钟
+# Consensus 基于 GPT-5 与 Responses API 构建多智能体科研助手 Scholar Agent
 
-文章介绍 Consensus 使用 GPT‑5 和 Responses API 构建 Scholar Agent，将文献研究拆分为规划、检索、阅读和综合分析四类智能体。系统在生成前整理论文、元数据和关键发现，形成可追溯的证据包，并在缺少符合质量门槛的研究时选择不回答。团队称其早期评测中 GPT‑5 的工具调用和规划更稳定，并将产品延伸到临床证据检索场景。
+博客介绍 Consensus 用 GPT-5 和 Responses API 搭建 Scholar Agent 多智能体系统，覆盖超 2.2 亿篇论文的检索与综合。系统由规划、搜索、阅读、分析四个分工明确的智能体协作，每个答案附带可溯源的 research context pack；内部评测显示 GPT-5 在工具调用准确性和规划稳定性上优于 GPT-4.1、Sonnet 4 和 Gemini 2.5 Pro。产品采用面向研究者的直销策略，用户超 800 万，收入一年增长 8 倍，并上线面向临床医生的 Medical Mode。
 
-**阅读价值：**为文献研究助手提供架构参考，尤其是职责拆分、生成前证据整理、引用追溯、拒答条件和跨智能体评测。
+**阅读价值：**了解多智能体架构如何通过窄职责分工降低幻觉、以及 context engineering（先生成证据包再生成答案）在科研检索产品中的具体实现；Responses API 相比 Chat Completions 在子智能体调用控制、可靠性与成本上的差异也有参考价值。
 
-**证据与限制：**速度、可靠性和模型比较来自企业案例，所给正文未提供完整评测设计；医学检索功能不构成临床效果验证，实验复现等新智能体仍属未来方向。
+**证据与限制：**内容由 OpenAI 与企业方自述，评测对比缺乏第三方验证，具体指标数值未公开；效率提升（周级任务缩短至分钟）为官方报告，非独立验证；产品的长期可用性与后续演进以官方最新信息为准。
 
 [原文](https://openai.com/index/consensus)

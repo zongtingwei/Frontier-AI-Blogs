@@ -1,30 +1,30 @@
 ---
 article_id: c0986f6628d189a1ac37
-source_content_hash: 92c1c1915304e6fe14b20cd46c8d6f831e1627f78ed067f440d9d58ab1986738
-source_summary_hash: d3c163987e35a63ad4f89b0f8ef8302f90456ca98c3a8734402498d9e2f1cf80
-generated_at: '2026-11-13T10:44:08+00:00'
+source_content_hash: 7cc757bfc75732aea87f8f329898853e9f6450bcc18c1b87e67b3989fee4e642
+source_summary_hash: 05c7d9f3d4f0cb28a1bccd145a4547a3286d5fd1afd67e63a6c2032e9199fd4a
+generated_at: '2026-12-19T06:34:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Ultrafast generates up to 750 output tokens per second, bringing our
-  most intelligent model
+source_anchor: runs GPT‑5.6 Sol up to 14× faster than Standard processing, launching
+  first in the OpenAI API
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 6a20dc98d958369b30953118b31e9e11364fe36526e1f7c1470880795e53fe1b
+  checked_at: '2026-12-19T06:37:13+00:00'
+  input_hash: 91b3733d762c668d6acbdefd19617b6002e217ff21613587a25224d1651fd0a9
 ---
 
-# Previewing Ultrafast mode: GPT‑5.6 Sol at up to 14X the speed
+# Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed
 
-The article introduces the Ultrafast service tier backed by Cerebras, previewed at the time to a small number of customers on the OpenAI API. The company says GPT-5.6 Sol output speed reaches up to 750 tokens per second, up to 14 times faster than Standard processing. The article uses incident response, customer service, business interactions, and research iteration to illustrate the potential value of low latency, and describes internal teams using it to read logs, organize information, and prepare fixes, with judgment and deployment remaining the engineers' responsibility.
+The post is an early preview of OpenAI's new Ultrafast service tier, which runs GPT-5.6 Sol in the API via Cerebras support at up to 14X Standard processing speed, with output up to 750 tokens per second. Cited use cases include incident response, financial research and security, customer service and voice, e-commerce, and real-time research experiments, and OpenAI internal teams use it to speed up incident response and research iteration. The feature is available to selected customers in limited preview, with access expanding as capacity grows.
 
 ## Practical use
 
-Provides an evaluation approach for latency-sensitive applications: identify the stages that need continuous reasoning and tool interaction, and test whether faster output actually shortens decision or experiment iteration cycles.
+Helps API users understand the Ultrafast tier's speed metrics, suitable use cases, and how to obtain access, to evaluate high-speed inference for latency-sensitive workflows.
 
 ## Evidence and limitations
 
-The speed figures are company-reported maxima, and the article does not give full measurement conditions, pricing, or end-to-end task comparisons. The early scenario descriptions cannot be read as universal production gains, and access was limited at the time.
+This is a preview announcement from launch time; the feature is not yet broadly available, and the 14X speedup and 750 tokens/second are officially reported figures. Use cases reflect vendor examples and early customer experience, not independent evaluations.
 
 [Source](https://openai.com/index/previewing-ultrafast)

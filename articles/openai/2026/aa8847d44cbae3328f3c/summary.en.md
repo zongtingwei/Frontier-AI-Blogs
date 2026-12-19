@@ -1,29 +1,30 @@
 ---
 article_id: aa8847d44cbae3328f3c
-source_content_hash: f4a18d9a9099ead9771ee4b43a79677ab624dd6f8efbfedf40a0cbb8b633c576
-source_summary_hash: 47d3a29e3ee3642d2beaec22c860cd6d76e846ec76bff79182e20c5eef36c629
-generated_at: '2026-11-13T10:43:42+00:00'
+source_content_hash: a385508f8ad4b7c733b033ec474e36d4051ece044c86da150b9e048c9e645b03
+source_summary_hash: 10ee3434f298e7786c2a8e30959c33a9934e67f1dd08c23180bb2aab147ffe1f
+generated_at: '2026-12-19T06:34:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Eval Agent checks each output against a 54-criterion rubric.
+source_anchor: agreed with the senior human reviewer 88.6% of the time, vs. 86.4%
+  for the next-best model
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:11+00:00'
-  input_hash: 6e7dcf6dd5dbbe26258691555b53c5a63f799d23a26f90100689fa07fc4bfe96
+  checked_at: '2026-12-19T06:37:25+00:00'
+  input_hash: 142304689a09d48e9c66046c9d2dcee382b2beba90c70b7eda82d3c94e514179
 ---
 
 # Terminal X matches senior investor judgment 88.6% with GPT-6.1
 
-Terminal X turns investment firms' experience into traceable Memory and agent workflows, and uses an Eval Agent that checks outputs against a 54-criterion rubric for compliance with the firm's requirements. In its own evaluation, GPT-6.1 Sol agreed with senior human reviewers on 88.6% of 500 judgments versus 86.4% for the comparison model; detection of recommendations deviating from the fund's investment requirements was about 25% higher, and comparable workflows cost about 30% less per query.
+Terminal X's Capital Memory system encodes investment firms' decision processes into hundreds of asset-class-specific agents, with GPT-6.1 Sol handling judgment-heavy, long-context stages and GPT-6 Luna running high-throughput steps. Its Eval Agent scores every output against a 54-criterion rubric, agreeing with senior human reviewers 88.6% of the time across 500 scoring judgments — 220 basis points above the next-best model (86.4%) — while flagging about 25% more recommendations that deviate from fund mandates and costing roughly 30% less per query. One private equity firm reports $2.4 million in annualized savings on due diligence and investment memo workflows.
 
 ## Practical use
 
-An engineering reference for building firm-specific evaluation standards, recording corrective feedback, and auditing investment research workflows.
+Shows how investment firms can turn senior investor reasoning into auditable, versioned agent workflows, including private data-room deployment, multilingual document processing (English, Korean, Japanese, Chinese), and an evaluation loop that converts failures into new test cases.
 
 ## Evidence and limitations
 
-The results come from Terminal X's own evaluation, with the comparison model's identity and sample representativeness not detailed. Agreement rates do not equal investment returns or correctness, and the single customer's $2.4 million annualized savings is company-reported.
+All data is self-reported by Terminal X or its clients: the 88.6% agreement rate rests on the company's own 500-item benchmark, and the $2.4M savings is a single customer's annualized, self-reported figure with no third-party verification. Results apply to investment due diligence scenarios.
 
 [Source](https://openai.com/index/terminal-x)

@@ -1,22 +1,28 @@
 ---
 article_id: 175f05b6e283a13cdb74
-source_content_hash: 5e5a2458df6def735a03ac8003010e90ec7e0e9dc7d95e25a81af72bd419bae7
-generated_at: '2026-11-13T07:28:24+00:00'
+source_content_hash: 8bb97e60686da653ff895e1f62395c473d80f49e7efb42043de793182e95bd69
+generated_at: '2026-12-19T06:32:35+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 384e15a485e2cb
-source_anchor: After enriching the context, we run multiple passes to ensure the comments
-  are accurate
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8bb97e60686da653ff89
+source_anchor: When a developer submits a pull request, CodeRabbit clones the repository
+  into a sandboxed environment
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:34+00:00'
+  source_content_hash: 8bb97e60686da653ff895e1f62395c473d80f49e7efb42043de793182e95bd69
+  reading_scope: full_text
 ---
 
-# CodeRabbit 利用 OpenAI 模型提升代码审查准确性
+# CodeRabbit 使用 OpenAI o3、o4-mini 与 GPT-4.1 提升 AI 代码审查准确性
 
-文章介绍 CodeRabbit 的多阶段代码审查流程：在沙箱中克隆仓库，结合历史、静态检查、代码图和工单补充差异上下文，再使用多个模型递归审查。o3 与 o4-mini 负责复杂缺陷及跨文件问题，GPT‑4.1 负责摘要、文档字符串和常规检查。公司报告采用 o3 后准确建议增加50%，客户报告 PR 周期缩短25%至50%、生产缺陷减少50%。
+博客介绍 CodeRabbit 的多步代码审查系统：开发者提交 pull request 后，系统将仓库克隆到沙箱环境，结合代码历史、linters、代码图谱分析、issue 工单等上下文，再用 OpenAI 模型做多轮递归审查。其中 o4-mini 与 o3 负责多行 bug、跨文件重构与架构问题等推理任务，GPT-4.1 凭借 1M token 上下文窗口承担审查摘要、docstring 生成和常规 QA 检查，提示词按客户审查要求、安全策略与最佳实践定制。官方报告采用 o3 后准确建议提升 50%，PR 合并周期加快 25-50%，生产 bug 减少 50%，ROI 为 20-60x。
 
-**阅读价值：**为代码审查产品提供具体实现参考：先补足仓库与团队上下文，再按任务复杂度分配模型，并用多轮检查降低无效评论。
+**阅读价值：**了解 AI 代码审查产品的具体架构做法：如何用不同模型分工处理推理型与长上下文任务、如何注入客户定制审查标准，以及新推出的 VS Code 集成支持在编辑器内实时审查。
 
-**证据与限制：**准确率、缺陷和效率改善来自企业及客户自报，正文未给出样本、对照或统计方法；开头的交付速度提升4倍与后文 PR 周期数据也未统一口径。
+**证据与限制：**4x 提速、bug 减半、ROI 等数字均为 CodeRabbit 自报或客户反馈的企业自报数据，博客未给出独立评测方法；与 Sonnet 3.5、Gemini 的对比基准未公开细节，效果不必然适用于其他场景。
 
 [原文](https://openai.com/index/coderabbit)

@@ -1,29 +1,30 @@
 ---
 article_id: 04a283baef83f62fcdde
-source_content_hash: 4ea88c94b18ee1334e1c38b703fe3b339e7c3328e1ff2e3f4c53cf9de412d87e
-source_summary_hash: 916d9d4f72a37ebe6dc03a3cd79c292596ac2a217ad4630f05b2854137c50055
-generated_at: '2026-11-13T10:50:46+00:00'
+source_content_hash: 5784367e15fcfcc820c43fd99f10f9d1e16f51e7b3c7b912a0da43d4dec2b560
+source_summary_hash: 913c867d6d2ba2f3993ac06282f26c8bad7daeff3064335658d13fb64511765c
+generated_at: '2026-12-19T06:35:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Therefore, we used a completely different test set for the final evaluation.
+source_anchor: top performance was 4,692 after training while the theoretical max
+  is 10,000
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:53+00:00'
-  input_hash: 25e1a10afb9cdd8092dcfd3bd120aa6dc11e0fcc4229e8f06edb0d581f664644
+  checked_at: '2026-12-19T06:36:59+00:00'
+  input_hash: 9c41100dc0ebf7a17c4b7cd0d1a501d3025d03a5bcac0ccd1f060a479ae3c393
 ---
 
-# Retro Contest: Results
+# OpenAI Retro Contest Results: PPO and Rainbow-Based Improvements Lead
 
-The article announces results of the first Retro Contest: 923 teams registered and 229 submitted solutions, with leading methods coming mainly from tuning or extending PPO and Rainbow. To reduce overfitting to the public leaderboard, the final evaluation used 11 separate custom levels with three random seeds per level. Champion Dharmaraja scored 4,692 out of a theoretical maximum of 10,000; the top three used pretraining followed by fine-tuning or training from scratch, highlighting the importance of transfer learning and hyperparameter choices.
+The blog presents the results of the first Retro Contest, a reinforcement learning competition testing generalization from past experience: over two months, 923 teams registered, 229 submitted solutions, and the automated evaluation system ran 4,448 evaluations. Final evaluation used 11 hand-designed Sonic levels with 3 runs each; winner Dharmaraja scored 4,692 out of a theoretical maximum of 10,000, and the top three entries were all based on adjusted or extended versions of existing algorithms such as PPO and Rainbow. At the time, the blog claimed the results showed the Sonic benchmark was hard to game with contest-specific tricks, and announced plans for a second round of the contest months later.
 
 ## Practical use
 
-Useful as a reference for hidden test-set design in reinforcement learning competitions and for comparing practical improvements such as exploration bonuses, action spaces, network architectures, and fine-tuning learning rates.
+Provides details on the evaluation design of this transfer learning benchmark and the winning approaches: the champion used RGB images, an augmented action space, and rewards based on perceptual hashing of newly visited states; runner-up mistake improved on the Rainbow baseline with n-step Q-learning, extra CNN layers, and shorter target update intervals; third place aborg used additional training levels and hyperparameters tuned for fast learning. These serve as reference material for research on rapid adaptation in reinforcement learning.
 
 ## Evidence and limitations
 
-Results are limited to the Sonic benchmark and its compute budget, and the finals evaluated only the latest submissions from the top ten on the public leaderboard. Multiple changes in the winning solutions cannot individually be treated as ablation-validated independent gains.
+The results and conclusions come from the official contest report at the time and only reflect performance on rapid adaptation tasks in Sonic levels. The leaderboard's test set consisted of five low-quality self-built levels with overfitting risk, which is why an independent test set was used for final evaluation; some mentioned approaches (e.g., DeepMimic, YOLO) did not work, and the planned second round was only a statement of intent at the time.
 
 [Source](https://openai.com/index/retro-contest-results)

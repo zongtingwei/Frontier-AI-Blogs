@@ -1,29 +1,30 @@
 ---
 article_id: 7a6650f45302971b2687
-source_content_hash: ffb22a91ab846724572894f654b518e98efa5b28754908d06090800b7811d383
-source_summary_hash: a9d52ef299f2ce3e1833b14ef17d67ed39c41a48336f8cba3db8b69a69762c8d
-generated_at: '2026-11-13T10:46:22+00:00'
+source_content_hash: ea012c9388a524148606e78dccd10aa2d8a12b29a33b388a8d0303a7e9c9f602
+source_summary_hash: 6e8f236944e0d233dfd44f3c67df1bceb53f1a6eae1990cac3935bbb62f19d37
+generated_at: '2026-12-19T06:35:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: over 80% of employees became active weekly users within three months
+source_anchor: MIXI collaborated with OpenAI to roll out ChatGPT Enterprise throughout
+  the organization in just 45 days
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: 7e3f1348b3e19a0585f4e596fe52efb7b00d56b4a003fadee191928810c20dd0
+  checked_at: '2026-12-19T06:36:51+00:00'
+  input_hash: 90a5e046af90634279f3fc17975e22b30271ffd9552c7d9d3ebbf29c82cf8bae
 ---
 
 # MIXI reimagines communication with ChatGPT
 
-MIXI completed a company-wide ChatGPT Enterprise deployment in 45 days, using a unified environment to address data settings from personal subscriptions and internal information use rules, and drove adoption through all-staff training, new-hire workshops, and hackathons. The company reports that within three months over 80% of employees became weekly active users, creating more than 1,600 GPTs, with applications including FamilyAlbum ad copy, brand review, and investment preliminary screening. The investment team said a single preliminary review shrank from one to two hours to five to ten minutes, with some projects reducing workload by over 90%.
+Japanese company MIXI worked with OpenAI to deploy ChatGPT Enterprise to all staff in 45 days, after earlier subsidizing ChatGPT Plus for over a thousand employees but facing inconsistent data settings and internal policies. Post-launch, three adoption programs were run: all-hands training, new-hire workshops, and hackathons using the OpenAI Agents SDK. Within three months over 80% of employees became weekly active users and more than 1,600 GPTs were created; examples include a FamilyAlbum ad-copy GPT saving about 28 hours monthly, and a 'VC Fund Initial Review Support' GPT that cut per-project evaluation from 1–2 hours to 5–10 minutes.
 
 ## Practical use
 
-Provides organizational implementation references for enterprise AI rollout: unify the data-use environment, provide training tailored to different groups, and build up applications from concrete workflows like brand copy and document organization.
+Shows how a large company phased an organization-wide AI rollout: first establishing a secure, unified environment, then using the vendor's customer success playbooks to address departmental concerns, and driving actual usage through training, onboarding, and hackathons. The GPT use cases (brand-tone review, multilingual ad copy, VC initial screening) can serve directly as references for internal tool design.
 
 ## Evidence and limitations
 
-Adoption rates, time savings, and quality improvements are all company self-reported case figures without independent verification or controlled design. Gains in specific projects do not represent company-wide averages, and faster investment screening does not equal higher investment returns.
+This is an official OpenAI-published customer case; efficiency figures (some tasks cut over 90%, departmental workload cut over 70%, 28 hours saved monthly) come from MIXI employee self-reports and are company-reported results, not independently verified. Effects reflect the deployment at that time, and actual benefits vary by department and use case.
 
 [Source](https://openai.com/index/mixi)

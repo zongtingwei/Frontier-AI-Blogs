@@ -1,17 +1,17 @@
-# Patch the Planet: global response coordination as agents uncover critical vulnerabilities
+# Patch the Planet: Global Response Coordination as Agents Uncover Critical Vulnerabilities
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-21
 
-Using the response to a critical PHP vulnerability as an example, the article describes how Patch the Planet helps maintainers, researchers, and infrastructure providers prepare fixes and protections before disclosure. OpenAI proposes a five-phase framework covering upstream validated fixes, advance notification, government collaboration, downstream updates, and support for public deployment, and discusses notification scope, leak risk, and disclosure timing, stressing that operators still need help applying updates after fixes ship.
+The post describes OpenAI's Patch the Planet initiative, in which its Calif agent using GPT-5.6 Sol found a critical vulnerability in PHP; Wiz independently discovered and reported it, PHP maintainers led the fix and release, and Wiz, Cloudflare, and others provided research and coordination support. The authors propose a five-stage vulnerability response framework: upstream validation and patching, giving affected organizations preparation time, coordinating with government agencies to protect critical systems, preparing updates across products, and providing deployment guidance after patch release. Operators are offered a Codex skill for checking PHP versions and interim mitigation advice.
 
 ## Practical use
 
-It offers a reference for designing coordinated disclosure processes for widely used open-source components, especially vulnerabilities requiring joint response across distributors, hosting providers, and critical infrastructure.
+PHP users can check versions and apply fixes following the official patch and upgrade guidance. Maintainers and response teams can reference the five-stage disclosure coordination framework and provide feedback on open questions such as disclosure windows and emergency patching, while open-source projects can apply for Patch the Planet hands-on support.
 
 ## Evidence and limitations
 
-The framework remains a proposal seeking feedback, and the article provides no systematic evaluation of its response efficiency or coverage. The claim that models find vulnerabilities before attackers is a judgment within the authors' knowledge, and temporary mitigations are not the same as completed fixes.
+The content is OpenAI's own account of its discovery and coordination process; vulnerability details, impact scope, and fix effectiveness should be confirmed against official announcements from PHP maintainers. The claim that frontier AI found the vulnerability before attackers is the organization's own statement and is not independently verified, and the $1 billion Daybreak subsidy and classifier balancing are described as official program plans whose actual availability and restrictions are not elaborated.
 
 [Source](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities)

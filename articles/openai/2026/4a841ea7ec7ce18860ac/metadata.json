@@ -26,9 +26,15 @@
   "language": "en-US",
   "content_hash": "53e4cb6b26c2f0be08d097a3d092928fead3aaf7cce3ba5dfb85538b4f2d907a",
   "word_count": 1074,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "On SWE-Bench Pro and Terminal-Bench 2.0, two benchmarks evaluating agentic software engineering capability, GPT‑5.3‑Codex‑Spark demonstrates strong performance",
+    "productivity": "Codex-Spark is our first model designed specifically for working with Codex in real-time—making targeted edits, reshaping logic, or refining interfaces"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
   "last_checked_at": "2026-12-19T02:20:39+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
   ],
   "page_published_at": "2026-02-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f4370d24b6889edd04b15d49f314c740d9d7b58f6e624aaef79bfe8d77577c84"
 }

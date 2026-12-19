@@ -1,30 +1,29 @@
 ---
 article_id: 15311c4f8d51652cabc6
-source_content_hash: 90680dc4a62fc718aec497560955f48458c4831268f44a7dfe219e23db3b0f2b
-source_summary_hash: 376e9cec380396d42a6cba5b2a1e9e7a12b5ee86f12d5d31361adb1d752659b1
-generated_at: '2026-11-13T10:55:41+00:00'
+source_content_hash: fc6a818413abd9bd07272dcb473a65fc95ef6aa2b70ea362923fc5b8607b30a7
+source_summary_hash: 52652fbc3fb5a88cbb495cca723691cf1aa8ecba6c2213968778b222720b6b4f
+generated_at: '2026-12-19T06:35:21+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Instead, they describe their business or project, and Wix generates
-  a complete website
+source_anchor: hundreds of thousands of sites have been created using this tool
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: 15e391b456d797e3984d47bee4a683ded88fb51cc3562aa4a57e7cdfd92da7e6
+  checked_at: '2026-12-19T06:36:48+00:00'
+  input_hash: 4e2319dfbbbd11b4c42c23d79837fb76c44f5352c7bcd9e9bcc08f63904883d4
 ---
 
-# Wix uses GPT-4o and other models to enable conversational website creation
+# Wix helps anyone create fully functional websites in minutes with GPT-4o
 
-The article describes how Wix integrates OpenAI models into its website creation flow, letting users generate layouts, images, copy, and business applications by describing their business. Use cases include website and SEO copywriting, image descriptions and menu parsing via GPT-4o vision, natural-language reporting, and a site-building experience that at the time covered nine languages. Wix reports the tool has created hundreds of thousands of websites since its 2024 launch and claims some copywriting tasks that previously took 10 hours may now take 10 minutes.
+The post describes Wix's AI website builder built on OpenAI models including ChatGPT and GPT-4o: users describe their business conversationally, and the system generates layouts, images, and text and configures business applications. OpenAI models support copywriting, image classification and menu parsing via GPT-4o's vision capabilities, natural-language report generation, and translation into nine languages. Wix reports that hundreds of thousands of sites have been created with the tool since its 2024 launch.
 
 ## Practical use
 
-Provides a case study of integrating a conversational entry point, domain-specific prompts, visual understanding, and business tools into a website-building product, and shows a path from single-paragraph copy to full-site content.
+Explains the concrete components of Wix's AI website builder, the iteration history of its early AI text creator (starting with GPT-3.5), and how a company integrates the OpenAI API into content generation, image processing, and multilingual features.
 
 ## Evidence and limitations
 
-The scale and time-saving figures are company-reported, with no evaluation sample or control conditions disclosed. They do not guarantee quality, SEO outcomes, or time to launch for all websites.
+This is joint promotional case-study content from OpenAI and Wix; efficiency claims such as 'from 10 hours to 10 minutes' are self-reported by Wix without independent verification. Mentioned expansions in customer service and marketing are only planned directions.
 
 [Source](https://openai.com/index/wix)

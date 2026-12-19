@@ -26,9 +26,15 @@
   "language": "en-US",
   "content_hash": "228328b6c15171100cd54f800a6285a25cfb047ea20250608ffa18fa710a17fe",
   "word_count": 2075,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "On ExploitGym, which tests whether models can exploit a specified vulnerability, GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber.",
+    "productivity": "Customers have put it to work on large codebases, long-running exploit development, and security review"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-cyber",
   "last_checked_at": "2026-12-19T02:19:46+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
   "page_published_at": "2026-11-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "97211c85d64598aba78a99b76e65e241a91ccac8e2c3324eb115564d0cd30e06"
 }

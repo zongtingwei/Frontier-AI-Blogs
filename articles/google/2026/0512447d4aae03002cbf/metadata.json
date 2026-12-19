@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Global teams: Create training and onboarding videos in the language and accent your team speaks."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:11+00:00",
   "content_updated_at": "2026-12-19T02:19:11+00:00",
-  "path": "articles/google/2026/0512447d4aae03002cbf"
+  "path": "articles/google/2026/0512447d4aae03002cbf",
+  "classification_input_hash": "a511c116db8b6d67ab03ad59b1584e40cc98b193b6508554fb47c0cc09c44e1d"
 }

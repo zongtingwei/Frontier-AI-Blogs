@@ -26,9 +26,15 @@
   "language": "en-US",
   "content_hash": "fd76e55297615ac6751d77d895637249e776cedd251baee119d89a2e2da8690d",
   "word_count": 1239,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.1‑Codex‑Max was trained on real-world software engineering tasks, like PR creation, code review, frontend coding, and Q&A and outperforms our previous models on many frontier coding evaluations.",
+    "productivity": "internally, 95% of OpenAI engineers use Codex weekly, and these engineers ship roughly 70% more pull requests since adopting Codex"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-codex-max",
   "last_checked_at": "2026-12-19T02:20:50+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
   ],
   "page_published_at": "2025-11-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9a068d0c82eb2c9096196b0f68755d467c5ec08077a753b64b5e0665e55df630"
 }

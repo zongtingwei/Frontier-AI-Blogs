@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "ea9eac04081bffd019bf97e98fb0de5180399b97328031362dcfd317c23a989d",
   "word_count": 2008,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate a range of frontier models from Anthropic, OpenAI, and Alibaba on these environments."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/worse-together",
   "last_checked_at": "2026-12-19T02:19:43+00:00",
   "last_error": null,
@@ -65,5 +69,6 @@
       "label": "previous work"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "0bbb280294255d660cf5d465bffbe9377fd348ef94c71bbae5f11e197579346a"
 }

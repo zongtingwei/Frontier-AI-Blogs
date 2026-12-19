@@ -4,14 +4,14 @@
 
 Published: 2026-04-16
 
-The article introduces GPT-Rosalind, aimed at biology, drug discovery, and translational medicine for evidence synthesis, hypothesis generation, experiment planning, and tool-intensive analysis. OpenAI reported it outperformed GPT-5.4 on six of eleven LABBench2 tasks and achieved high human-expert percentile results on undisclosed RNA sequence tasks; a companion Codex plugin connects to more than fifty tools and data sources. A later update noted the model had ended its research preview and became available globally to eligible organizations via a trusted access program.
+OpenAI introduces GPT-Rosalind, a frontier reasoning model for biology, drug discovery, and translational medicine, intended for multi-step research workflows such as literature review, sequence-to-function interpretation, experiment planning, and data analysis. Evaluations show leading published scores on BixBench, outperformance of GPT-5.4 on 6 of 11 LABBench2 tasks (largest gain on CloningQA), and a partnership with Dyno Therapeutics in which RNA sequence-to-function prediction and generation reached roughly the 95th and 84th percentiles, respectively, of human-expert best-of-ten submissions in Codex. The model is available through a trusted access program to eligible institutions, with a Life Sciences research plugin for Codex connecting over 50 public databases and tools.
 
 ## Practical use
 
-Offers a reference for research teams evaluating how domain models collaborate with databases and analysis tools, especially for multi-step workflows spanning literature retrieval, sequence analysis, and experiment planning.
+Provides official evaluation results and benchmark scores for molecular, protein, gene, and pathway reasoning tasks, helping assess fit for workflows like literature synthesis, hypothesis generation, experiment planning, and bioinformatics analysis; also details the plugin's connected scientific tools and trusted-access eligibility requirements.
 
 ## Evidence and limitations
 
-The RNA results used best-of-ten model submissions compared against 57 historical expert scores and cannot be read as consistent single-run performance; these are computational benchmarks that do not demonstrate wet-lab success, shortened drug development timelines, or clinical efficacy.
+All performance figures are OpenAI self-reported, and the Dyno comparisons are against historical human-expert scores in AI-bio, not wet-lab validation or clinical outcomes. Initial access is limited to eligible US Enterprise customers subject to eligibility, governance, and safety review, and the claim of accelerating drug discovery (typically 10–15 years in the US) is a forward-looking statement, not a demonstrated effect.
 
 [Source](https://openai.com/index/introducing-gpt-rosalind)

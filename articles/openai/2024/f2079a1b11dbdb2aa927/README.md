@@ -1,17 +1,17 @@
-# 审查完成：Altman与Brockman继续领导OpenAI
+# OpenAI宣布审查完成，Altman与Brockman继续领导公司
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-03-08
 
-公告称，WilmerHale审阅逾三万份文件并开展数十次访谈后完成审查，董事会据此支持Altman与Brockman继续领导OpenAI，并宣布Altman重返董事会。所公布结论将此前罢免归因于旧董事会与Altman之间的信任破裂，而非产品安全、开发速度或财务等担忧。公告同时宣布三名新董事，以及利益冲突政策强化、匿名举报热线和新增委员会等治理措施。
+OpenAI董事会特别委员会宣布WilmerHale完成对2023年11月17日罢免事件的审查，该审查访谈数十名相关人员、审阅超过3万份文件。WilmerHale认定事件源于前董事会与Altman之间的信任破裂，而非产品安全、发展速度或财务等问题；前董事会行事仓促、未事先通知关键利益相关者，Altman的行为并未构成必须撤职的理由。董事会一致表达对Altman和Brockman的信任，Altman将重回董事会，并新增Sue Desmond-Hellmann、Nicole Seligman和Fidji Simo三名董事。
 
 ### 用途
 
-为追踪领导层事件的官方审查结论与随后治理改革提供集中材料，便于区分人事决定、调查判断和制度安排。
+可用于了解OpenAI当时2023年11月高管风波的官方调查结论、董事会改组名单及治理结构改进措施，包括新的治理准则、利益冲突政策强化、匿名举报热线和新设董事会委员会。
 
 ### 证据与限制
 
-文章提供的是董事会特别委员会公布的审查摘要，并非完整报告或原始证据；调查结论和治理成效应分开看待。
+内容为OpenAI官方发布的调查总结与董事会声明，属于单方陈述；公司当时对调查范围、资源和合作情况的描述未附独立核验信息。
 
 [原文](https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai)

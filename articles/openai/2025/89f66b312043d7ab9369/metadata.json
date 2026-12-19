@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "1bd494e2cd0f76f7661b932d7adb1fa5427ee7afc3865ed26384e0c144cbee5d",
   "word_count": 1573,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AI-powered tools can instantly analyze all that data, offering precise diagnostics, parts lists, and repair instructions, making dealers’ jobs much easier."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/john-deere-justin-rose",
   "last_checked_at": "2026-12-19T02:21:12+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2025-05-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b3b9fda33cdab1b1268e66860b12b79a939cb8f3ef15878f24430d0e1011c0a8"
 }

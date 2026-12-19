@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "c330c0b8ba274e0b55ae79d7ba2a67843ea00fc125cc4592be59e354132b1cc6",
   "word_count": 824,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A planning model then creates a plan–execute–review loop: building an investigation plan, completing the steps and producing a summary"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sophos",
   "last_checked_at": "2026-12-19T02:19:56+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-10-09",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cc19f76aeb9df616ab271e17889e3379814ec461d6299ac25e75b3deb3af8082"
 }

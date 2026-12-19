@@ -1,28 +1,27 @@
 ---
 article_id: 2d3a533e91db8cea0f48
-source_content_hash: db75ad4272c0a4458f911d2c9048f42d55a803972f36f9bc1488171003d35918
-generated_at: '2026-12-12T02:42:20+00:00'
+source_content_hash: 0bf6f7e5c4db36b00e3aea90c23bd45dc81b1825f41514810832e9c124d71ab6
+generated_at: '2026-12-19T06:32:56+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: db75ad4272c0a4458f91
-source_anchor: accepts as input any combination of text, audio, image, and video and
-  generates any combination of text, audio, and image outputs
+batch_id: 0bf6f7e5c4db36b00e3a
+source_anchor: can reason across audio, vision, and text in real time
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:42:20+00:00'
-  source_content_hash: db75ad4272c0a4458f911d2c9048f42d55a803972f36f9bc1488171003d35918
+  checked_at: '2026-12-19T06:32:55+00:00'
+  source_content_hash: 0bf6f7e5c4db36b00e3aea90c23bd45dc81b1825f41514810832e9c124d71ab6
   reading_scope: full_text
 ---
 
-# GPT-4o 发布介绍：端到端跨文本、音频与视觉的旗舰模型
+# Hello GPT-4o：OpenAI 发布跨文本、音频与视觉的实时旗舰模型
 
-官方介绍 GPT-4o，一个端到端训练的单一模型，可接受文本、音频、图像和视频组合输入，并输出文本、音频和图像组合。其音频响应平均 320 毫秒、最快 232 毫秒；文本和代码能力与 GPT-4 Turbo 相当，非英语文本有显著提升，API 上速度快 2 倍、价格低一半、速率限制高 5 倍。当时先开放文本和图像输入、文本输出，音频和视频能力随后逐步推出。
+博客介绍 2024 年发布的 GPT-4o（"o"为 omni），是一个端到端训练的单一模型，可接受文本、音频、图像和视频的任意组合输入，生成文本、音频和图像输出。音频响应最快 232 毫秒、平均 320 毫秒，接近人类对话反应时间；文本与代码能力与 GPT-4 Turbo 相当，非英语文本显著提升，API 上速度快 2 倍、价格减半、速率限制高 5 倍。当时仅公开文本与图像输入和文本输出，音频输出限定预设声音，其他模态待后续基础设施和安全工作完成后发布。
 
-**阅读价值：**了解 GPT-4o 与此前三模型串联 Voice Mode 的架构区别、新 tokenizer 在多语言上的压缩效果（如印地语 token 减少 2.9 倍）、当时的安全评估流程与外部红队测试情况，以及发布时的 API 定价与限流变化。
+**阅读价值：**了解 GPT-4o 当时的模态架构（替代此前三模型串联的 Voice Mode）、新分词器在 20 种语言上的压缩效果（如古吉拉特语 token 数从 145 降至 33）、发布范围与 API 定价，以及 Preparedness Framework 下的风险评估结果（网络安全、CBRN、说服、模型自主各项目最高为中等风险，70+ 外部专家参与红队测试）。
 
-**证据与限制：**该文为 2024 年 5 月的产品发布公告，描述的能力、定价与发布节奏均为当时状态；音频响应延迟、基准表现等数据为官方自报，音频与视频模态发布时未全面开放，安全评级为 OpenAI 内部评估结果。
+**证据与限制：**为 2024 年发布时的官方介绍，能力和可用性描述不代表当前状态；音频、视频模态当时尚未完全开放；各语言 token 压缩比基于特定示例句测算，不代表所有文本；风险评分为 OpenAI 自报结果。
 
 [原文](https://openai.com/index/hello-gpt-4o)

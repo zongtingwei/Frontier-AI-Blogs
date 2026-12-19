@@ -40,10 +40,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Our new [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) model brings best-in-class intelligence with speed and efficiency for high-volume workloads",
+    "life-sciences": "We also extended our Nobel Prize winning work in [protein structure prediction](https://antigravity.google/blog/gemini-extends-protein-structure-prediction/), delivering major accuracy gains for difficult-to-predict proteins."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:11+00:00",
   "content_updated_at": "2026-12-19T02:19:11+00:00",
-  "path": "articles/google/2026/4f3661a5955767928c8c"
+  "path": "articles/google/2026/4f3661a5955767928c8c",
+  "classification_input_hash": "4327441dd5c5cdcfdc2e4e22d9909b93fe485d8e96e00cf1fcd0df1520c04b50"
 }

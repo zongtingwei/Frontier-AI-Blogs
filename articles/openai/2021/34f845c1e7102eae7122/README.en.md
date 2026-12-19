@@ -1,17 +1,17 @@
-# Solving math word problems
+# Training Verifiers to Solve Math Word Problems and Releasing the GSM8K Dataset
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2021.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2021-10-29
 
-The research builds GSM8K, a dataset of about 8,500 grade-school math word problems typically requiring two to eight solution steps, and trains verifiers to judge the correctness of model-generated solutions. At test time the system generates 100 candidate solutions per problem and picks the highest-scoring one; OpenAI reported accuracy nearly twice that of directly fine-tuned GPT-3, and on the same test questions given to a small group of children aged 9-12 the system scored 55% versus 60% for the children.
+The blog describes OpenAI's approach of training verifiers to evaluate the correctness of model-generated solutions: at test time the model generates 100 candidate solutions and a verifier selects the highest-ranked answer, achieving roughly double the accuracy of fine-tuned GPT-3. Alongside this, OpenAI released GSM8K, a dataset of 8.5K grade-school math word problems, each requiring 2 to 8 steps, involving only basic arithmetic such as addition, subtraction, multiplication, and division, with answers written in natural language.
 
 ## Practical use
 
-Demonstrates a method combining multi-candidate generation with learned verifiers to improve multi-step reasoning, useful as a reference for generate-and-filter evaluation design.
+Useful for understanding the basic mechanism of the verifier approach and when it applies: with sufficiently large training data, verification yields clear performance gains, and a 6B-parameter verifier slightly outperforms a 175B-parameter fine-tuned model; when data is too small, the verifier overfits by memorizing final answers.
 
 ## Evidence and limitations
 
-The verifier is not a formal correctness proof, and effectiveness depends on sufficient training data and multiple samples. The child comparison group was small and not representative of general human performance, and extrapolating data-scale benefits was not directly tested.
+The results are model evaluation performance as reported in the original blog post, limited to grade-school math word problems, with no clinical or wet-lab validation; the small-sample human comparison comes only from roughly 60% test scores of children aged 9-12, serving as a reference point.
 
 [Source](https://openai.com/index/solving-math-word-problems)

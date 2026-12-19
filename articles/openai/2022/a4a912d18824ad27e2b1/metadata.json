@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "e494671df920cc41d85dbb61adf729ca17b968887ce30a433b62b99377316d32",
   "word_count": 181,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a GPT‑3 model can learn to express uncertainty about its own answers in natural language—without use of model logits"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words",
   "last_checked_at": "2026-12-19T02:21:46+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "page_published_at": "2022-05-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "67efc2874b7a92f04b01a2791e3f7ebb7facd9ccdca27309899c229aa447da1d"
 }

@@ -1,22 +1,27 @@
 ---
 article_id: 999eb69e8466877542e8
-source_content_hash: cd791ef7205012c05797a616b0ea91b7bfb0e48430e1007b13fc8a6485496302
-generated_at: '2026-11-13T08:34:46+00:00'
+source_content_hash: 9588c1d48abbd99aec7674d24fec31a7fa6448d729055ffab68d3133f0f4d3aa
+generated_at: '2026-12-19T06:33:12+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 3774c0acd52b1f
-source_anchor: After integrating GPT‑3, users now receive original, custom scripts
-  for their business in seconds.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9588c1d48abbd99aec76
+source_anchor: users now receive original, custom scripts for their business in seconds
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:12+00:00'
+  source_content_hash: 9588c1d48abbd99aec7674d24fec31a7fa6448d729055ffab68d3133f0f4d3aa
+  reading_scope: full_text
 ---
 
-# Waymark：用微调 GPT‑3 生成定制广告脚本
+# Waymark 介绍页：用 GPT-3 为视频广告自动生成定制脚本
 
-文章介绍视频广告制作平台 Waymark 如何用微调 GPT‑3 改善脚本生成，解决行业模板和规则式文案过于笼统、用户仍需大量编辑的问题。接入后，用户当时可在数秒内获得面向自身业务的原创定制脚本；公司负责人称，更贴合业务的初稿减少了编辑时间，并帮助服务本地广告主的企业节省时间与成本。
+博客介绍 Waymark 自 2017 年推出的视频广告制作平台，用户此前虽能轻松制作视频，但三分之二的人仍为“视频里说什么”发愁，原有基于规则的脚本工具输出过于笼统。接入微调后的 GPT-3 后，用户可在几秒内收到为其业务定制的原创脚本，编辑时间明显减少。
 
-**阅读价值：**为广告制作产品提供应用参考：将业务信息转化为定制脚本，降低用户从空白文案开始创作的负担。
+**阅读价值：**了解 GPT-3 早期在营销文案生成场景的实际应用方式，以及从 DIY 到 done-for-you 模式的产品转变思路，可为企业服务类 AI 产品设计提供参考。
 
-**证据与限制：**编辑时间、准确性和成本改善主要依据公司陈述；原文未披露微调数据、对照评测或实际广告投放效果。
+**证据与限制：**这是 OpenAI 发布的客户案例介绍页，效果描述（如节省时间、文案更相关）来自 Waymark 官方和其高管自述，无独立评测数据；仅反映发布当时的情况。
 
 [原文](https://openai.com/index/waymark)

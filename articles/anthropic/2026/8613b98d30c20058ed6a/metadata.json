@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-16T03:40:24+00:00",
   "content_updated_at": "2026-12-19T02:19:31+00:00",
-  "path": "articles/anthropic/2026/8613b98d30c20058ed6a"
+  "path": "articles/anthropic/2026/8613b98d30c20058ed6a",
+  "classification_input_hash": "cda0926ed698e8684673d92d441ac9a670e9b7dbcada335abf5853122090ad21"
 }

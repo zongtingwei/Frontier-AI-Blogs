@@ -4,14 +4,14 @@
 
 Published: 2025-11-19
 
-OpenAI introduced GPT-5.1-Codex-Max, which works across multiple windows via natively trained context compaction, supporting large refactors, debugging, and long-running agentic tasks; it was available in Codex at the time with API access pending. OpenAI reported that on SWE-bench Verified at medium reasoning effort it outperformed the previous model at the same effort while using 30% fewer thinking tokens, with internal evaluations observing tasks running over 24 hours. The article also emphasizes sandboxing, safety monitoring, and human review.
+OpenAI released GPT-5.1-Codex-Max, an agentic coding model designed for long-horizon, complex coding tasks and the first natively trained to work across multiple context windows via compaction, handling millions of tokens in a single task for project-scale refactoring, deep debugging, and multi-hour agent loops. On SWE-bench Verified it scores 77.9% at the xhigh setting versus 73.7% for GPT-5.1-Codex at high, and the medium setting outperforms GPT-5.1-Codex at the same level while using 30% fewer thinking tokens. It is available in Codex's CLI, IDE extension, cloud, and code review, and replaces GPT-5.1-Codex as the default model.
 
 ## Practical use
 
-A reference for model selection on long-horizon coding tasks, comparing inference costs, and designing review workflows, explaining how context compaction mitigates window-length limits.
+Useful for deciding whether to upgrade Codex workflows: compaction helps long refactors and multi-hour agent tasks avoid context overflow; medium suits daily tasks to cut token cost, while xhigh suits latency-insensitive hard problems. The blog provides benchmark data (SWE-bench Verified, SWE-Lancer IC SWE, Terminal-Bench 2.0) as selection guidance.
 
 ## Evidence and limitations
 
-Benchmark and long-run results are official evaluations and don't guarantee success on any given project; the employee PR-growth statistic reflects internal adoption and cannot be attributed to a single model. The article also explicitly states it cannot replace human code review.
+The model is recommended only for agentic coding in Codex or Codex-like environments, not general use; benchmarks ran with compaction and Extra High reasoning, and Terminal-Bench 2.0 used Codex CLI with the Laude Institute Harbor harness. API access was not yet open (ChatGPT Plus, Pro, Business, Edu, Enterprise only); the 95% weekly internal engineer usage and 70% PR growth figures are OpenAI self-reported; OpenAI says its cyber capabilities are below High under the Preparedness Framework.
 
 [Source](https://openai.com/index/gpt-5-1-codex-max)

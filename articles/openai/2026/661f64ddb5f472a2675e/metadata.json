@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "df650bf14f8012b00d05ebb46011d4e9a8cb6a242b0bed905552d3debc1856f9",
   "word_count": 1352,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re designing it to help students manage the practical steps of applying to college"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teens-learn-and-plan",
   "last_checked_at": "2026-12-19T02:19:57+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   "page_published_at": "2026-10-07",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "60340662c69a1d8591538137a7c968585fe5f1914e703185eccfa8a416899f52"
 }

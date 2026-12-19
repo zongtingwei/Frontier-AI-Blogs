@@ -1,30 +1,30 @@
 ---
 article_id: d47075c8df33f8064b0d
-source_content_hash: e520f27c0f7466f2fa2586dfb9525ecbc68aeae99305bc899156581c070acf9e
-source_summary_hash: 89ad8e405c189239900770de41d5b314b933cda56f8b20933e3d6e4b29bd4b63
-generated_at: '2026-11-13T10:56:20+00:00'
+source_content_hash: 9def196eb3806153a8346c1f7c96142510e6fafbeae85d36cab5a56712a8657d
+source_summary_hash: 404fbb673af6cd0e16608e54ea62e69f6c1ec31bf3afed17dd05628f46625a4b
+generated_at: '2026-12-19T06:35:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Roboschool also makes it easy to train multiple agents together in
-  the same environment.
+source_anchor: Roboschool provides new OpenAI Gym environments for controlling robots
+  in simulation
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:13+00:00'
-  input_hash: 69efaa93e44908d4af747d8f99f6298710fdb70b983bf7f56b6fca3c8e20afa6
+  checked_at: '2026-12-19T06:37:22+00:00'
+  input_hash: 8a56d8ab76b99fb57222fcf66a9e07295bdd4a60a201e3387de90c26ceaf4ae2
 ---
 
-# Roboschool: Open-Source Robotics Simulation Environments
+# Roboschool
 
-The article introduces Roboschool, an open-source robotics simulation built on Bullet and integrated with OpenAI Gym, launched with 12 environments—8 serving as free replacements for existing MuJoCo environments with adjusted locomotion behavior. New humanoid tasks include following a moving target, turning, and recovering from falls, and the platform supports training multiple agents together, such as multiplayer Pong. It also shows a failure case where policies in adversarial training oscillate repeatedly.
+Roboschool is an open-source robotics simulation software integrated with OpenAI Gym, built on the Bullet physics engine, avoiding MuJoCo's paid license restrictions. At release it offered twelve environments: eight free alternatives to MuJoCo environments adjusted to be more realistic, harder Humanoid variants (HumanoidFlagrun, HumanoidFlagrunHarder), and multiplayer Pong. It supports training multiple agents in the same environment, includes an agent_zoo folder with trained policies, and a demo_race script.
 
 ## Practical use
 
-Offers a reference for environment design in interactive locomotion control, disturbance recovery, and multi-agent training, and highlights that simple forward-progress tasks can mask policy fragility.
+Readers can reproduce and extend robotics control experiments from Gym without a paid license, using the officially provided trained policies and racing demo scripts, and reference the analysis of policy oscillation issues in multi-agent adversarial training.
 
 ## Evidence and limitations
 
-The policies shown are simulated, with no evidence of transfer to real robots; some gaits remain unnatural, multi-agent co-training may fail to converge, and licensing and availability descriptions reflect the situation at the time.
+Content reflects the product state at release (officially reported); some experimental environments, such as multiplayer Pong, worked poorly for simultaneous training, with neither agent's policy learning anything useful after hours of training.
 
 [Source](https://openai.com/index/roboschool)

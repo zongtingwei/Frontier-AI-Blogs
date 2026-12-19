@@ -1,29 +1,30 @@
 ---
 article_id: 5bea303cfdb176bb1a01
-source_content_hash: fea52de92691b1ffd06ffdf0dfbf7d51171b3977424e55ba514aa0f5fa23fe74
-source_summary_hash: 58ba7acebbef8d70cf6d4e9e55acad00593042d04c77e8466292fe125cc80dcc
-generated_at: '2026-11-13T10:49:09+00:00'
+source_content_hash: a4065c88c4562ae15f106e134f374206137e1b70e6b7fe819716534ece6b19f1
+source_summary_hash: 1f978ca360c08cc623edc1dcb1532a305a384a43793071b6cab3a62a15108b31
+generated_at: '2026-12-19T06:35:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It now adapts its thinking time more precisely to the question
+source_anchor: roughly twice as fast on the fastest tasks and twice as slow on the
+  slowest tasks
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:00+00:00'
-  input_hash: 501d00c392f330a8b437210082be987b74ee9507a15d30c25017d62bb220ec2b
+  checked_at: '2026-12-19T06:37:13+00:00'
+  input_hash: 233b19d0caccad8ba1683fd3e23c35603f038c63346bdd5d51aa95ec80e57991
 ---
 
-# GPT‑5.1: A smarter, more conversational ChatGPT
+# GPT-5.1: A smarter, more conversational ChatGPT
 
-The article introduces GPT‑5.1 Instant and Thinking: Instant emphasizes more natural communication, instruction following, and thinking on demand; Thinking allocates reasoning time more finely—faster on simple questions, more effort on complex ones—with less jargon. OpenAI also announced updated ChatGPT tone presets and experiments with granular controls for conciseness, warmth, and emoji frequency, with personalization settings applying immediately to existing conversations. At the time, the model rolled out by user plan in batches, with Auto continuing to choose models automatically.
+OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking. Instant has a warmer default tone, better instruction following, and adaptive reasoning that thinks before answering hard questions; Thinking adjusts thinking time to question complexity, with the company reporting roughly twice as fast on the fastest tasks and twice as slow on the slowest tasks across a representative task distribution, plus less jargon. Both roll out to paid users (Pro, Plus, Go, Business) starting the same day, then to free and logged-out users, with API access later that week. Tone presets were updated (new Professional, Candid, Quirky) and experiments allow direct control of conciseness, warmth, emoji frequency, and similar traits.
 
 ## Practical use
 
-Helps users distinguish the two models' interaction positioning and learn how to adjust answer style via presets, custom instructions, and granular preferences.
+Helps ChatGPT users understand the differences between the two GPT-5.1 models, the rollout schedule, the three-month retention of older GPT-5 versions, and API model names, so they can pick a model and adjust tone preferences.
 
 ## Evidence and limitations
 
-Speed claims are based on a specific task distribution and the Standard thinking setting and should not be read as faster on all requests; math and coding improvements are not given specific scores in the text. Rollout pacing, legacy-model retention periods, and experimental features reflect arrangements at the time.
+Speed comparisons and benchmark improvements are company-reported figures; the personalization fine-tuning features are gradually rolled-out experiments limited to some users; deployment plans reflect the blog's publication date.
 
 [Source](https://openai.com/index/gpt-5-1)

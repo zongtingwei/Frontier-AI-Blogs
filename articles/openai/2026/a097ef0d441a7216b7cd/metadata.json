@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "95c4d7f8cfa0537724919ab8e6a15e7196f188533bafd1b0a442181079e3aaa0",
   "word_count": 1224,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve trained GPT‑6 to compose responses using text, visuals and interactive elements"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-for-everyone",
   "last_checked_at": "2026-12-19T02:19:57+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-10-07",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "71ecb429ae7c002cbf59fcfa66919b4fd509d52d86c64fd3b1699f7e86a1150b"
 }

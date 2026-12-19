@@ -1,29 +1,29 @@
 ---
 article_id: eb71f165025c2507b7b7
-source_content_hash: 0c3e8aaa48506917e490dc50e5212de0d6ed9d630b8751c9adb1f2c64ee4886b
-source_summary_hash: 13f92129aa6b94cf73d072b84d6a796c0d9db31031e23c0f07adbbf61856f911
-generated_at: '2026-11-13T10:47:03+00:00'
+source_content_hash: 9e70be52fccb583d50ea4730a24b8d443435d2469ce02c8bbdb22bc4bfed4017
+source_summary_hash: 9d786a7ce024cd18c11ea534c7587b588f401e4ca03fcf0a80677efdb269ac2a
+generated_at: '2026-12-19T06:34:56+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our primary objective is to serve more tokens with the same hardware
+source_anchor: reduced end-to-end serving costs by 20%
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:49+00:00'
-  input_hash: 7182cb8f40fb8b911ff26e29aa6ab31dbf6a2d5284f8d80e0200f7dd4bf753d7
+  checked_at: '2026-12-19T06:36:58+00:00'
+  input_hash: b4ba9c08252c0cf69df02ce6533e27f2498474fee55167c7d593d476f711f15a
 ---
 
 # How GPT-5.6 fuses frontier intelligence with frontier efficiency
 
-The article describes GPT-5.6 efficiency optimizations spanning model training, inference infrastructure, and agent orchestration layers, including load balancing, GPU kernel rewrites, speculative decoding, and per-workload tuning. Official reports state kernel-related improvements cut end-to-end serving cost by 20%, and draft-model improvements raised token generation efficiency by over 15%. The orchestration layer reduces context bloat and repeated computation—and improves prompt-cache reuse—via on-demand tool discovery, limiting tool outputs, and keeping history append-only.
+The post describes how the GPT-5.6 family (Sol, Terra, Luna) balances capability and cost, attributing gains to two sources beyond the models themselves: the inference stack (load balancing, speculative decoding, caching, and kernel optimizations) and a Rust-based agentic harness that reduces repeated work via lazy tool discovery, a default 10,000-token cap on tool outputs, and append-only context to preserve prompt-cache prefixes. It also notes that GPT-5.6 Sol autonomously rewrote a production kernel in Codex and optimized a speculative-decoding draft model.
 
 ## Practical use
 
-Offers referenceable optimization paths for inference serving and agent systems: examine hardware utilization, kernel execution, context organization, and caching together, rather than only per-generation model speed.
+Useful as a reference for concrete optimization techniques across inference layers (routing, scheduling, kernels, caching) and agent orchestration, including the FpSan kernel-verification tool and the role of Triton and Gluon languages.
 
 ## Evidence and limitations
 
-Cost and efficiency data come from official production practice, without full experimental configurations or independent replication. Different optimizations use different metric definitions that cannot be simply summed, and gains are not fixed across all user workloads.
+All reported figures—such as kernel optimizations cutting end-to-end serving costs by 20%, token-generation efficiency gains over 15%, and cost comparisons of Sol against Claude Fable 5—are OpenAI self-reported without independent evaluation, and the results target OpenAI's own production environment, so they may not transfer directly to other systems.
 
 [Source](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency)

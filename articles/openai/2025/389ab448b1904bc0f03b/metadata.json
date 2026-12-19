@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "f8d1d45021d15a304ba1946371682d8045b13fd8052803f1467ed4170310338a",
   "word_count": 1504,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We trained our models on the joint distribution of online images and text, learning not just how images relate to language, but how they relate to each other."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-4o-image-generation",
   "last_checked_at": "2026-12-19T02:21:14+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "page_published_at": "2025-03-25",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "88bab235275b48fed22adeaf166c6ff7e94e11361a8831646698979d569a086d"
 }

@@ -1,8 +1,8 @@
 ---
 article_id: b276b4af9d56c95521c9
-source_content_hash: a0a7c72473f9be99536b3fc275ade746ea07519c37d1a8a7fcdb6af80e10330b
-source_summary_hash: 4f8f66b55929e06d721d4cb65769b00395c02e23bd283726398b009f91862e3c
-generated_at: '2026-12-11T03:02:39+00:00'
+source_content_hash: f9223131eca42e87a15e624cf2c79c0e8db202917171a19b02cfc6a5c1fd765d
+source_summary_hash: efb2aaca3b910ae2528518d1b0409446ceb4b166f8e2d0e12e2e350efea9487d
+generated_at: '2026-12-19T06:35:39+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: the resulting model typically performs somewhere between GPT‑3 
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-11T03:03:28+00:00'
-  input_hash: 24027b953f11851c2122ff957f525cbed4b73dfcf82e53a32757e2b49f2b0b98
+  checked_at: '2026-12-19T06:37:23+00:00'
+  input_hash: bfee8cc88a6981a44b2986e86791644fb005c8246ecee5a9e89d72b2e2ed8f07
 ---
 
-# Weak-to-strong generalization
+# Weak-to-Strong Generalization
 
-OpenAI's Superalignment team introduces its first research direction: using a weak supervisor (analogous to a small model) to supervise a stronger model. In experiments, GPT-2-level models fine-tuned GPT-4 as weak supervisors, with simple methods encouraging the strong model to stay confident and disagree with the weak supervisor when warranted; on NLP tasks the resulting model typically performs somewhere between GPT-3 and GPT-3.5, recovering much of GPT-4's capability. The team concludes that naive human supervision (such as RLHF) may not scale well to superhuman models, but weak-to-strong generalization can substantially improve it.
+This blog introduces OpenAI's Superalignment team research on whether a weak supervisor (e.g., a GPT-2-level model) can elicit stronger models' capabilities. In experiments, a GPT-4 model fine-tuned with GPT-2-level supervision, using simple methods that encourage the strong model to stay confident and disagree with the weak supervisor when warranted, typically performed between GPT-3 and GPT-3.5 on NLP tasks, recovering part of GPT-4's capabilities. OpenAI notes the method is a proof of concept that does not yet work on ChatGPT preference data, and released open-source code plus a $10 million grants program to support related research.
 
 ## Practical use
 
-Helps ML researchers understand the experimental setup, initial results, and open-sourced code for weak-to-strong generalization, plus a $10 million grants program, enabling replication and improvement work in alignment research.
+Readers learn the experimental setup, main results, and limitations of weak-to-strong generalization, useful for assessing whether human-feedback-based alignment scales to superhuman models; researchers can reproduce the experiments using the released open-source code.
 
 ## Evidence and limitations
 
-The method is only a proof of concept and does not yet work on ChatGPT preference data; the setup has important mismatches with truly aligning superhuman models—for example, future models may more easily imitate weak supervisors' mistakes—so the results are preliminary research rather than a solved problem.
+The results come from OpenAI's officially reported NLP benchmark experiments and the method is a proof of concept that failed on ChatGPT preference data. The current weak-model-supervising-strong-model setup differs from aligning truly superhuman models, so the findings do not mean superintelligence alignment has been solved.
 
 [Source](https://openai.com/index/weak-to-strong-generalization)

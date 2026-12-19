@@ -1,17 +1,17 @@
-# The Future of the Firm: Three Ways AI Enters Organizational Structures
+# The Future of the Firm
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-28
 
-A commentary by two young OpenAI managers explores how AI enters corporate organizational structures through three scenarios: AI below employees (everyone becomes a manager), AI alongside employees as coworkers adopted by managers, and AI between employees as a consultant coordinating layers. The authors argue that more capable AI is more easily adopted because labor onboards itself. They discuss implications for bureaucratic processes, employee autonomy, firm size, and pay gaps.
+In the second essay of the authors' "Next Economy" series, they propose three scenarios for AI entering organizational structure: beneath (AI works under each person, making everyone a manager), beside (AI as a colleague taking direct assignments from existing managers), and between (AI sits between layers of humans as a coordinator or executive advisor). The essay discusses implications for process bureaucracy, employee autonomy, firm size, and pay gaps, and argues that more capable AI with broader scope is easier to adopt because companies need to learn the technology while the workforce will figure out how to fit into companies on its own.
 
 ## Practical use
 
-Provides a concrete framework for thinking about organizational change in the AI era: the three structural scenarios and their implications for junior employees' career paths, management layers, monitoring and trust mechanisms, and firm boundaries, useful for enterprise AI adoption strategy and career planning discussions.
+Offers an analytical framework for how AI may gradually integrate into organizations, useful for thinking about AI adoption sequencing, changes in management layers, and employee role transitions.
 
 ## Evidence and limitations
 
-The authors state the piece is their personal view and does not represent OpenAI's position; it is speculative, with cited economics literature serving only as analogy. The three scenarios are illustrative assumptions, actual organizational evolution may differ, and fictional character vignettes are for illustration only.
+This is an opinion piece expressing the two authors' personal views and explicitly does not represent OpenAI's position. The three scenarios are illustrative speculation the authors admit reality won't follow exactly, and the fictional cases (Jace, Sheila, Asha) are imaginary illustrations, not field research or validated data.
 
 [Source](https://openai.com/index/the-future-of-the-firm)

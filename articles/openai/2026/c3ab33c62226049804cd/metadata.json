@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "c0971179a43a6b22ac5b4a84c988c79897e6f376f891c8792e7b27b6c4d4e86a",
   "word_count": 1411,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we are launching a significantly more capable and compute-efficient memory architecture built on top of dreaming"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-memory-dreaming",
   "last_checked_at": "2026-12-19T02:20:21+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   ],
   "page_published_at": "2026-06-04",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "caafd02934b824c39bc37294da6d903eb4499af3e2d3e85d4ac2290411057688"
 }

@@ -1,22 +1,27 @@
 ---
 article_id: 15311c4f8d51652cabc6
-source_content_hash: 90680dc4a62fc718aec497560955f48458c4831268f44a7dfe219e23db3b0f2b
-generated_at: '2026-11-13T06:40:37+00:00'
+source_content_hash: fc6a818413abd9bd07272dcb473a65fc95ef6aa2b70ea362923fc5b8607b30a7
+generated_at: '2026-12-19T06:32:25+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: e80d3b242c793a
-source_anchor: Instead, they describe their business or project, and Wix generates
-  a complete website
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fc6a818413abd9bd0727
+source_anchor: hundreds of thousands of sites have been created using this tool
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:32:25+00:00'
+  source_content_hash: fc6a818413abd9bd07272dcb473a65fc95ef6aa2b70ea362923fc5b8607b30a7
+  reading_scope: full_text
 ---
 
-# Wix借助GPT‑4o等模型实现对话式网站创建
+# Wix 用 GPT-4o 让用户几分钟内创建功能完整的网站
 
-文章介绍Wix将OpenAI模型接入网站创建流程，让用户通过描述业务生成布局、图片、文案和业务应用。具体用途包括网站与SEO文案、GPT‑4o视觉支持的图片描述和菜单解析，以及自然语言报表和当时覆盖九种语言的建站体验。Wix自报该工具自2024年推出后已创建数十万个网站，并称部分原需10小时的文案任务可能缩短至10分钟。
+博客介绍 Wix 基于 OpenAI 模型（包括 ChatGPT 与 GPT-4o）构建的 AI 网站生成器：用户通过对话描述业务，系统自动生成布局、图片、文字并配置商业应用。OpenAI 模型支持文案生成、GPT-4o 视觉能力的图片分类与菜单解析、自然语言报表生成及九种语言的翻译。官方报告称 2024 年上线以来已有数十万个网站由该工具创建。
 
-**阅读价值：**为建站产品整合对话入口、领域提示词、视觉理解和业务工具提供案例，也展示从单段文案扩展到整站内容的路径。
+**阅读价值：**了解 Wix AI 网站生成器的具体功能组成、早期 AI text creator（始于 GPT-3.5）的迭代过程，以及企业如何把 OpenAI API 集成进内容生成、图像处理与多语言产品。
 
-**证据与限制：**建站规模和节时数据来自企业陈述，未交代评估样本或对照条件；不能据此保证所有网站的质量、SEO成效或上线所需时间。
+**证据与限制：**内容为 OpenAI 与 Wix 联合发布的案例宣传，“10 小时缩至 10 分钟”等效率表述来自 Wix 自报，无独立验证数据；文中提及的客户服务、营销等扩展方向仅为规划。
 
 [原文](https://openai.com/index/wix)

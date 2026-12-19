@@ -1,22 +1,28 @@
 ---
 article_id: 0fdcee56178e3cbc065f
-source_content_hash: 660e95388f314495626951144414dc3634888017c33ffa4bb3f00e1375137614
-generated_at: '2026-11-13T06:30:11+00:00'
+source_content_hash: 4be78ceb0f8290b178cbbb9ae7ac76841cae7d1be343ece80e7faef3acee2eca
+generated_at: '2026-12-19T06:31:59+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1eca9ab88776f4
-source_anchor: Our qualitative analysis does not draw a causal link between interaction
-  patterns and learning outcomes
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 4be78ceb0f8290b178cb
+source_anchor: using AI assistance led to a statistically significant decrease in
+  mastery
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:59+00:00'
+  source_content_hash: 4be78ceb0f8290b178cbbb9ae7ac76841cae7d1be343ece80e7faef3acee2eca
+  reading_scope: full_text
 ---
 
-# AI 辅助如何影响编程技能的形成
+# 随机对照试验：AI辅助编程对技能形成的影响
 
-Anthropic 对五十二名主要为初级的软件工程师开展随机对照试验，比较使用或不使用 AI 学习陌生 Python 库 Trio 的表现。AI 组即时测验平均得分为50%，手写组为67%，差异显著且调试题差距最大；AI 组平均快约两分钟，但速度差异不显著。对交互录像的定性分析发现，追问解释和概念问题与较高成绩相关，而大量委托生成或调试与较低成绩相关。
+Anthropic招募52名每周使用Python的（多为初级）软件工程师，随机分组学习不熟悉的Trio库：AI组可用侧边栏AI助手，对照组纯手写编码。结果AI组任务平均快约2分钟但未达统计显著，测验得分50% vs 67%（Cohen's d=0.738, p=0.01），调试题差距最大。质性分析归纳六种交互模式：AI委托、渐进依赖AI、迭代AI调试等模式测验均分低于40%；先生成后理解、代码解释混合、概念提问等模式均分65%以上。
 
-**阅读价值：**为编程培训和团队 AI 使用规范提供参考：在追求交付速度时保留概念解释、独立调试与理解检查，并分别测量任务完成和技能掌握。
+**阅读价值：**帮助开发者、管理者理解AI辅助的不同使用方式与学习效果的关系：可参考概念提问、生成后追问解释等高得分模式，避免完全委托式依赖；为团队设计AI使用规范与学习模式提供依据。
 
-**证据与限制：**样本较小，任务限定于陌生库学习，测验仅反映短期理解，不能据此断言长期技能退化或所有编程任务都会受损；交互模式分析是相关性观察，不能证明某种提问方式造成成绩差异。
+**证据与限制：**样本量小（52人），多为初级工程师，仅针对一个Python库的单次任务；测验在任务后立即进行，不能预测长期技能发展；交互模式与学习结果之间是相关性而非因果结论。
 
 [原文](https://www.anthropic.com/research/AI-assistance-coding-skills)

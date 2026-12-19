@@ -1,21 +1,28 @@
 ---
 article_id: f951bda6a0f47540544d
-source_content_hash: a810ea7335198ff0cae81af984d270cf11a5620ca093cdf81f5e521c06007f21
-generated_at: '2026-11-13T07:43:17+00:00'
+source_content_hash: 86aa77042a88edc2fce0ff2112c7c096fb2ed25ff5a2159938f0c44b088c3274
+generated_at: '2026-12-19T06:33:06+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d545084ce42c7a
-source_anchor: We are beginning to roll out new voice and image capabilities in ChatGPT.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 86aa77042a88edc2fce0
+source_anchor: We’re rolling out voice and images in ChatGPT to Plus and Enterprise
+  users over the next two weeks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:33:06+00:00'
+  source_content_hash: 86aa77042a88edc2fce0ff2112c7c096fb2ed25ff5a2159938f0c44b088c3274
+  reading_scope: full_text
 ---
 
-# ChatGPT 新增看图、听音与语音对话能力
+# ChatGPT 推出语音与图像功能
 
-文章介绍 ChatGPT 当时开始推出语音和图像功能，计划在两周内向 Plus 与 Enterprise 用户开放，其中语音面向移动端，图像覆盖所有平台。语音交互结合 Whisper 转录与新文本转语音模型，图像理解由多模态 GPT‑3.5 和 GPT‑4 支持，可讨论照片、截图和图文文档。官方同时说明分阶段部署、限制人物分析，以及针对冒充、幻觉和高风险使用的防护考虑。
+博客介绍 ChatGPT 开始向 Plus 和 Enterprise 用户在两周内逐步推出语音与图像功能。语音基于新文本转语音模型（与专业配音演员合作录制五种声音）和 Whisper 语音识别；图像理解由多模态 GPT-3.5 和 GPT-4 驱动，可讨论照片、截图和含文字图片，移动端可用绘图工具指定图像局部。官方说明限制：语音合成仅用于配音演员授权的语音聊天及 Spotify 试点；视觉模型限制对人的直接分析；英文文本转写较好，非拉丁字母语言表现差，建议非英语用户勿用于转写。
 
-**阅读价值：**帮助理解语音输入、语音生成和图像理解各自的作用，并为设计拍照问答、辅助阅读及无障碍交互提供应用参考。
+**阅读价值：**说明语音和图像功能的开启步骤（移动端 Settings → New Features 开启语音，点耳机按钮选五种声音；图像通过拍照按钮上传或用绘图工具圈选重点）、典型用法（旅行讲解、看冰箱食材定菜谱、拍照辅导数学、分析图表）及官方安全与限制说明，帮助了解当时功能范围与使用边界。
 
-**证据与限制：**这是当时的发布范围与部署计划；模型可能误读图像或产生幻觉，对部分非英语尤其非拉丁文字的转录表现较差，高风险用途需要额外核验。
+**证据与限制：**当时仅向 Plus 与 Enterprise 用户推出，其他用户和开发者后续才扩展。博客为产品发布公告，提及对高风险用途应核实、模型可能对图像产生幻觉等官方自述，非第三方评测。
 
 [原文](https://openai.com/index/chatgpt-can-now-see-hear-and-speak)

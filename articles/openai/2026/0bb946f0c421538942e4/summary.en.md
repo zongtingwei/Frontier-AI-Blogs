@@ -1,30 +1,30 @@
 ---
 article_id: 0bb946f0c421538942e4
-source_content_hash: a488a7a275a7a399cce5fc80ab788620fd6d6b478b71f1da4be5db58c574cd1d
-source_summary_hash: 3f2578494c14a0b8ca58b7802540edd0d4c67d39a0d087c5d25ea2a80edaced1
-generated_at: '2026-11-13T10:46:29+00:00'
+source_content_hash: 2e5ab4c0c940310e82635e6e3d9442c4faad9075e403b350c4c17eb13facfeeb
+source_summary_hash: fea681a87ab435b1c239ca61a51748e110f1b194b720f258581b441506377943
+generated_at: '2026-12-19T06:34:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We index and host this data on OpenAI infrastructure, allowing us to
-  improve retrieval
+source_anchor: a tailored ChatGPT Work experience that combines built-in financial
+  data
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:59+00:00'
-  input_hash: 1eaf0c40441054146f1f9024a667f672b2260e6c701fa9440863bb55c5faa546
+  checked_at: '2026-12-19T06:37:02+00:00'
+  input_hash: d01ed49c953451c1d5657b63f48c7bf708f6d849fc9aaeb1f55fad973acc65da
 ---
 
 # Introducing ChatGPT for Financial Services
 
-OpenAI introduced a ChatGPT Work experience tailored for financial institutions, pairing GPT-6 Astra with built-in financial data, initially focused on investment banking and equity research and shaped by feedback from Morgan Stanley and Evercore. Features include fine-grained source citations, cross-source financial analysis, interactive charts, and template-based document generation, plus identity management, role permissions, retention periods, and audit logs; it was available to eligible financial institutions at the time.
+The post introduces ChatGPT for Financial Services, a tailored ChatGPT Work product for investment banking and equity research that combines built-in financial data (Daloopa, PitchBook, LSEG News, Crunchbase, and others) with GPT-6 Astra reasoning. Data is hosted and indexed by OpenAI with fine-grained citations to trace figures back to their sources; the product supports enterprise template publishing, Excel/Word/PowerPoint outputs, and SSO, SCIM, and access controls built on ChatGPT Enterprise. Its design was shaped by collaborations with Morgan Stanley and Evercore, and OpenAI is working with S&P Capital IQ, MSCI, Moody's, and others on shared login and entitlements integration.
 
 ## Practical use
 
-Helps financial teams map workflows from data retrieval and number traceability to valuation models and research material generation, and assess data access, template management, and information isolation needs.
+Financial practitioners can learn about the product's data access model (no separate contracts or connector setup needed), citation traceability, templated document generation, and compliance governance options; institutions can assess whether it covers research reports, valuation models, and client material workflows.
 
 ## Evidence and limitations
 
-This is a product announcement without quantitative validation of financial analysis accuracy or realized benefits. Some subscription entitlement integrations and model improvements were still in progress, so the full roadmap cannot be assumed delivered.
+The content is an official launch blog limited to product descriptions and partner statements; the product is offered only to eligible financial institutions, capabilities and data coverage are as described at launch, and the post provides no independent evaluations or usage-effectiveness data.
 
 [Source](https://openai.com/index/introducing-chatgpt-financial-services)

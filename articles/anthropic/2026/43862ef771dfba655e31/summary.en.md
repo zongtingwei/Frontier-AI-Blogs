@@ -1,29 +1,30 @@
 ---
 article_id: 43862ef771dfba655e31
-source_content_hash: 8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e
-source_summary_hash: 4bd587ef10b0f53bb6f2bac11bdcbb934988ce7ac2d676a7ee3ea3c228d40271
-generated_at: '2026-11-13T10:55:36+00:00'
+source_content_hash: ae08aa217ff1177fbf993788db74c818bbde2a639a6bf40407f0f4f55e68a1b0
+source_summary_hash: 3ebc12290572d19537cf1f61bceac1fb5875fe983fd83cbdbaa0721c5cec1eba
+generated_at: '2026-12-19T06:34:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We prove an exact integer version of the published weights
+source_anchor: a single H100 GPU generates proofs at around 110 tokens/second, with
+  a proof size
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:16+00:00'
-  input_hash: 6526fd94e3f2e3ab9bce18c0a3d619fb1523ada3aed423fec8626890d714181c
+  checked_at: '2026-12-19T06:37:25+00:00'
+  input_hash: bfde7612dcb0d028c5470d6bce5412947592b4c8d8b309e9760587b491503f21
 ---
 
-# Progress on provable inference for large language models
+# FlashProve: a zkSNARK prototype system for provable inference in large language models
 
-The article presents FlashProve, a research prototype that uses zkSNARKs to verify that outputs come from a pre-committed model while hiding the model weights, with code, protocols, and Lean formal proofs released. On 4-bit quantized Llama 4 Maverick, official reports state proof throughput of about 110 tokens per second on a single H100 and roughly 19 MB of proof per 1,024-token request. The scheme proves after the fact, with GPU time overhead about 70 to 95 times the paper's vLLM baseline.
+Anthropic released the open-source FlashProve system, which uses zkSNARKs to let model providers prove that a response genuinely came from a specified model without revealing the weights. On the 4-bit quantized 400B-parameter MoE model Llama 4 Maverick, a single H100 GPU generates proofs at around 110 tokens/second, with a proof size of about 19 MB per 1024-token request and GPU overhead roughly 70–95x that of vLLM native inference, while verification takes only seconds to a dozen-plus seconds on CPU. The system splits offline commitment from online proving, formalizes completeness, soundness, and zero-knowledge properties in Lean, and publishes code, Lean proofs, and documentation under Apache 2.0.
 
 ## Practical use
 
-Provides an open-source, researchable approach for model identity verification, inference traffic auditing, and third-party service integrity, and illustrates the boundary between formal protocols and high-performance implementations that must be audited separately.
+Useful for assessing whether provable inference is feasible for tamper detection, model approval compliance, and text provenance authentication; developers can reproduce or improve the system from the open-source code, Lean formal proofs, and technical report, and the formalized part can help audit cryptographic protocol claims.
 
 ## Evidence and limitations
 
-It only proves greedy decoding of the integer model, with a current context limit of 1,024 tokens; the fast C++ code has no formal guarantees, the architecture is not hidden, and side channels are not covered. The baseline uses FP8 inference, and the proof does not ensure answer correctness or the absence of other training activity.
+This is a research prototype, not a complete research result: the fast execution code has no formal guarantees; proofs cover integer models and greedy decoding, while floating-point implementations or sampled decoding may diverge; only MoE architectures are supported and the model architecture is not hidden; context is limited to 1024 tokens; and side-channel attacks are not considered. The performance figures are officially self-reported measurements for a specific configuration, and the early prototype was built on the VerInf project before being rewritten with a different proof system.
 
 [Source](https://www.anthropic.com/research/provable-inference)

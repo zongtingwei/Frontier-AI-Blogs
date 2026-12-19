@@ -1,17 +1,17 @@
-# Previewing Ultrafast mode: GPT‑5.6 Sol at up to 14X the speed
+# Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-13
 
-The article introduces the Ultrafast service tier backed by Cerebras, previewed at the time to a small number of customers on the OpenAI API. The company says GPT-5.6 Sol output speed reaches up to 750 tokens per second, up to 14 times faster than Standard processing. The article uses incident response, customer service, business interactions, and research iteration to illustrate the potential value of low latency, and describes internal teams using it to read logs, organize information, and prepare fixes, with judgment and deployment remaining the engineers' responsibility.
+The post is an early preview of OpenAI's new Ultrafast service tier, which runs GPT-5.6 Sol in the API via Cerebras support at up to 14X Standard processing speed, with output up to 750 tokens per second. Cited use cases include incident response, financial research and security, customer service and voice, e-commerce, and real-time research experiments, and OpenAI internal teams use it to speed up incident response and research iteration. The feature is available to selected customers in limited preview, with access expanding as capacity grows.
 
 ## Practical use
 
-Provides an evaluation approach for latency-sensitive applications: identify the stages that need continuous reasoning and tool interaction, and test whether faster output actually shortens decision or experiment iteration cycles.
+Helps API users understand the Ultrafast tier's speed metrics, suitable use cases, and how to obtain access, to evaluate high-speed inference for latency-sensitive workflows.
 
 ## Evidence and limitations
 
-The speed figures are company-reported maxima, and the article does not give full measurement conditions, pricing, or end-to-end task comparisons. The early scenario descriptions cannot be read as universal production gains, and access was limited at the time.
+This is a preview announcement from launch time; the feature is not yet broadly available, and the 14X speedup and 750 tokens/second are officially reported figures. Use cases reflect vendor examples and early customer experience, not independent evaluations.
 
 [Source](https://openai.com/index/previewing-ultrafast)

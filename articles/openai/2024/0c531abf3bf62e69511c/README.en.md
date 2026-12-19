@@ -1,17 +1,17 @@
-# Minnesota's Enterprise Translation Office uses ChatGPT to bridge language gaps
+# Minnesota's Enterprise Translation Office uses ChatGPT to improve government translation services
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-09-26
 
-Minnesota's Enterprise Translation Office uses ChatGPT for initial drafts, then has translation experts review and quality-assure them, while incorporating culturally relevant terminology and revised translations for Hmong and Somali into custom GPTs. Case reporting says delivery times dropped from weeks to under 48 hours, urgent requests as fast as two hours, with financial benefits exceeding $100,000 per month. The process expanded language coverage of public services; real-time voice interpreting remained in limited pilot.
+The blog describes how Minnesota's Enterprise Translation Office (ETO), established in 2023, uses ChatGPT to generate first drafts of government translations, which ETO translation experts then review and correct piece by piece. Corrected terminology and translations are fed back into a custom GPT for future reference, and the office works with TAIGA on safety and transparency. According to official reports, a beta launched and, four months later in July, rolled out to all staff; since then the office has handled over 3,000 requests and translated more than 2 million words, cut common request turnaround to under 48 hours (urgent requests as fast as 2 hours), saved over $100,000 per month, and expanded languages from Spanish, Somali, and Hmong to French, Arabic, and others. ETO has also run a limited pilot with another state agency testing ChatGPT's voice feature for real-time interpretation.
 
 ## Practical use
 
-A reference process for public agencies: combine cultural terminology resources, expert review, and revision feedback to gain speed while retaining quality control.
+It shows a concrete public-sector workflow combining AI translation with human review, including using terminology lists and correction feedback into a custom GPT to reduce repeated errors, which can serve as a reference for governments or organizations needing multilingual services.
 
 ## Evidence and limitations
 
-Efficiency and financial benefits are case-reported, lacking independent evaluation and detailed cost accounting. No standardized per-language accuracy is provided, so outcomes cannot be attributed to the model alone rather than the human review process, and the interpreting pilot does not prove broad scalability.
+The efficiency gains, cost savings, and translation volumes are officially self-reported, and the blog provides no third-party audit or quantified quality assessment; the voice interpretation pilot is early-stage and unproven. As of the blog's publication, real-time interpretation had not been broadly rolled out.
 
 [Source](https://openai.com/index/state-of-minnesota)

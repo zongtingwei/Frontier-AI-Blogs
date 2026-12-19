@@ -1,30 +1,30 @@
 ---
 article_id: 004cd593adabcd24c97d
-source_content_hash: 502e234551f27820e16a851d6c9853e37409e347006f476894e0bcb446032955
-source_summary_hash: 55f1f85e5e06212c16fa296e938dd89b2f32eb2f22b9f7bea5164a6e8ff78965
-generated_at: '2026-11-13T10:52:14+00:00'
+source_content_hash: 5aa634e797455cd4cb8a5d204839e692188744be19177e14981590d8f32b7270
+source_summary_hash: ac055b2be8b1d74c3fde7cc77cce3376df98de6851394251637206b4d8689507
+generated_at: '2026-12-19T06:34:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Faster analysis gives its researchers more capacity to investigate
-  additional samples.
+source_anchor: OpenAI Daybreak can now produce human-level reverse-engineering output
+  in roughly eight hours
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:45+00:00'
-  input_hash: e0aa01bab80b3c70c8cd9163bb3f1bfe738b832a5b9e782e36ae8fcff87d6a78
+  checked_at: '2026-12-19T06:36:48+00:00'
+  input_hash: cb781ce29c018771390c19f9950d7b48ae61da85c2a59d7c6370a97fc3b7e2fc
 ---
 
 # SentinelOne cuts malware analysis from weeks to hours
 
-Citing SentinelOne's Chief AI Officer, the article says that after adopting OpenAI Daybreak, complex malware reverse engineering that took top researchers four to six weeks could produce human-level results in about eight hours. This lets the team study more samples, compare shared components, and track threat connections, while humans retain final responsibility, with manual review required especially for software architecture changes.
+SentinelOne uses model capabilities from OpenAI's Daybreak to reverse-engineer malware. The company says top security researchers previously needed four to six weeks to reverse a complex malware sample, and that near human-level analysis can now be produced in about eight hours. Faster analysis lets the team cover more samples, compare shared components to link related threats, and lets more team members investigate security issues instead of relying on a few experts.
 
 ## Practical use
 
-Illustrates how AI can be used for malware reverse engineering and cross-sample correlation research, and distinguishes automatable partial fixes from architecture decisions requiring human judgment.
+Shows how AI-assisted malware reverse engineering is applied within an enterprise security team, the claimed efficiency gains, and how faster analysis is used to find threat connections across samples.
 
 ## Evidence and limitations
 
-The time and quality gains are self-reported by a company interviewee, with no disclosed sample sizes, task-difficulty matching, independent scoring, or full costs; the speedup cannot be generalized as fixed for all analysis tasks.
+The content is SentinelOne's own account of results; the efficiency figures (eight hours versus four to six weeks) come from company executives without independent verification, and the vendor case study is not a product review or third-party comparison.
 
 [Source](https://openai.com/index/sentinelone)

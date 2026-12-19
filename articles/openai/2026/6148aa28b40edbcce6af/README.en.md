@@ -1,17 +1,17 @@
-# Using projects in ChatGPT
+# Using Projects in ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-10
 
-The article explains how Projects group chats, files, instructions, and context under one goal so that context carries over across ongoing research, multi-round writing, and periodic planning. It covers the basic steps for creating projects, adding materials, and moving chats in at the time, plus optional project-only memory: chats can reference other conversations within the project but not outside it. Some plans support shared collaboration, and enterprise admins can control availability through workspace settings and role permissions.
+The post explains ChatGPT's Projects feature: dedicated spaces for specific bodies of work that keep chats, files, and project instructions together, avoiding repeated context-setting in new conversations. Setup involves opening Projects from the left menu, creating and naming a project, then adding files, setting instructions, or moving existing chats in; some plans support inviting collaborators, and Enterprise admins can manage shared projects at the workspace level. It also covers the project-only memory setting, which limits project conversations to referencing only other chats within the same project, useful for isolating different workstreams.
 
 ## Practical use
 
-Helps decide when scattered chats should be organized into a project, and supports planning material archiving, unified instructions, context boundaries, and collaborator access for ongoing work.
+Helps users decide when to use Projects rather than regular chats: ongoing-context work such as long-term research, multi-draft writing, recurring planning, file collections around one goal, and team collaboration should go in Projects, while quick standalone tasks stay in normal chats; project-only memory can isolate context between projects.
 
 ## Evidence and limitations
 
-Sharing and project-only memory depend on plan or setting conditions; the in-project reference boundary is not proof of full data security or permission isolation, and the article provides no efficiency benchmarks.
+The post does not specify which plans support the feature, only that sharing and collaborator invites are available on some plans. Descriptions reflect the official documentation at publication time, so current availability may differ.
 
 [Source](https://openai.com/academy/projects)

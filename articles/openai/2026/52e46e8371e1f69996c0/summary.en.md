@@ -1,30 +1,29 @@
 ---
 article_id: 52e46e8371e1f69996c0
-source_content_hash: 14303ce0e1904a9c17b3357c4afb7eb5dec6c9df3d2a75290488e6b674bda8d7
-source_summary_hash: 9d0d40d1dada25b8230ff02592ce66fcdc942f4cef6c7dd898499b897c2efe80
-generated_at: '2026-11-13T10:52:14+00:00'
+source_content_hash: ebcfc2c9208cfce56b75315646b9ff4f2632767982c956a80fef4f6303eea376
+source_summary_hash: e94455dabd06ada76413734929fd29ce33d5db650faff2e5c4151cd151700fde
+generated_at: '2026-12-19T06:34:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: They complete training and a facilitation assessment before leading
-  Academy sessions.
+source_anchor: OpenAI Academy has hosted more than 250 events
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:49+00:00'
-  input_hash: d6a551dbb4bf0e5e3b2b6a6e277d04165571eb557140d469d6e0d750c966ab7a
+  checked_at: '2026-12-19T06:36:53+00:00'
+  input_hash: 4ec0319bab4fdbd840766f4f385ab81fdbe3c240a3e2de854fa0c02bf27adc18
 ---
 
-# Two years of OpenAI Academy
+# Two Years of OpenAI Academy: Practical AI Skills Training and Community Instructor Program
 
-The article reviews OpenAI Academy's two years since launching in September 2024; officially, it has run over 250 events reaching more than four million people with content, spanning self-paced courses, practical guides, and in-person workshops. The next phase pilots a Community Trainer Program in which partner organizations nominate staff to complete coursework and facilitation training and pass an assessment before leading local sessions, giving communities more sustained hands-on AI support.
+This post reviews OpenAI Academy's first two years since launching in September 2024: more than 250 events held and content reaching over 4 million people, training educators, small business owners, developers, and nonprofit leaders. OpenAI is launching a pilot community instructor program, in which partner organizations nominate staff to complete Academy courses and, after passing a facilitation assessment, run practical workshops in their local communities.
 
 ## Practical use
 
-Reference for education, workforce, and community organizations designing AI training, including role-based curricula, real-task practice, peer learning, and trainer certification processes.
+Readers can learn about the Academy's course formats (self-paced courses, hands-on guides, in-person workshops, and multi-city AI Skills Jam events), its target audiences (knowledge workers, developers, leaders, educators, and university students), and how to participate in or bring community instructor training to their organizations.
 
 ## Evidence and limitations
 
-Content reach does not equal course completion or skill improvement; the trainer program was still a pilot at the time, and no long-term learning-outcome evaluation is provided.
+The figures are OpenAI's self-reported event scale and reach, with no third-party verification. Training outcomes, course quality, and the scope of the community instructor program reflect the official blog's description at the time.
 
 [Source](https://openai.com/index/two-years-of-openai-academy)

@@ -1,21 +1,27 @@
 ---
 article_id: fe23f369e01db08d4a04
-source_content_hash: 53b9b8395a43c6c0e19de977f6706bda6dc7d324b85076e8b1b4b4551c326145
-generated_at: '2026-11-13T06:14:36+00:00'
+source_content_hash: 7dfe47824332a2ded4d9a0ee02809c24764ee525968c2d8120571889799c3e4c
+generated_at: '2026-12-19T06:31:12+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 7bec34865b0853
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7dfe47824332a2ded4d9
 source_anchor: Brazil is one of ChatGPT’s three largest markets by weekly active users.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:12+00:00'
+  source_content_hash: 7dfe47824332a2ded4d9a0ee02809c24764ee525968c2d8120571889799c3e4c
+  reading_scope: full_text
 ---
 
-# OpenAI 扩大在巴西的业务布局
+# OpenAI 在巴西启动商业运营并扩展合作
 
-文章宣布 OpenAI 在巴西启动商业运营，由圣保罗团队支持企业、开发者、研究机构和公共部门。官方数据显示，巴西当时位列 ChatGPT 周活用户前三大市场，使用 OpenAI API 的开发者数量排名全球第二；合作计划覆盖高校接入、科研、法律行业 AI 素养、小企业培训和公共服务探索。文章还通过本地创业者、开发者活动及创作者案例，说明其围绕巴西需求推进应用与生态合作的方向。
+OpenAI 宣布在巴西（总部设于圣保罗）启动商业运营，本地团队将服务巴西企业、开发者、研究者和公共机构。博客介绍巴西是 ChatGPT 按周活跃用户计的三大市场之一，用户数一年内近翻倍，每天发送约 2.15 亿条消息；按 OpenAI API 开发者数量巴西全球排名第二，ChatGPT Enterprise 席位数同比增长五倍。官方还列出与 ITA、IMPA、HCFMUSP、ENTER、Estímulo 及圣保罗市（通过 Prodam）等机构的合作，并举办 OpenAI para Devs 路演，覆盖累西腓、里约热内卢、弗洛里亚诺波利斯和圣保罗共 285 名开发者。
 
-**阅读价值：**可用于梳理巴西市场的官方采用指标、合作机构与应用领域，了解本地化支持如何结合培训、研究和开发者社区。
+**阅读价值：**了解 OpenAI 当时在巴西的商业布局、本地合作项目（教育、研究、法律 AI 素养培训、小微企业培训、公共服务）和开发者生态数据，可用于评估拉美市场 AI 采用情况。
 
-**证据与限制：**采用数据主要来自官方统计，案例未提供对照评估；2030 年经济增量是 OpenAI 资助研究的预测，公共卫生合作涉及原型评估而非临床成效。
+**证据与限制：**经济影响预测来自 OpenAI 资助的 RegLab 独立研究估算，属预测而非已实现结果；使用数据由 OpenAI 自报；合作项目为当时宣布的启动计划，未给出后续成效。
 
 [原文](https://openai.com/index/expanding-our-presence-in-brazil)

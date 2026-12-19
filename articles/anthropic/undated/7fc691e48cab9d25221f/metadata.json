@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A quote that once took an advisor 20 to 30 minutes to assemble is ready for that advisor’s review in about 5"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:16+00:00",
   "content_updated_at": "2026-12-19T02:19:16+00:00",
-  "path": "articles/anthropic/undated/7fc691e48cab9d25221f"
+  "path": "articles/anthropic/undated/7fc691e48cab9d25221f",
+  "classification_input_hash": "dac70f173f0ec5ffd8c21c8759771e897edc5943b26c42dd1fb4f6fdeda911fb"
 }

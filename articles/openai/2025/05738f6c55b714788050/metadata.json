@@ -29,9 +29,15 @@
   "language": "en-US",
   "content_hash": "c7638fb3444c7cec3babc358c757431b2508848ee6e46aa93f4abb163b441c92",
   "word_count": 3748,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5 is a unified system with a smart, efficient model that answers most questions, a deeper reasoning model (GPT‑5 thinking) for harder problems, and a real‑time router",
+    "life-sciences": "Compared to previous models, it acts more like an active thought partner, proactively flagging potential concerns and asking questions to give more helpful answers."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5",
   "last_checked_at": "2026-12-19T02:21:04+00:00",
   "last_error": null,
@@ -66,5 +72,6 @@
   ],
   "page_published_at": "2025-08-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1455e43e5502d545655756613f24202ce96708e7acf4414a86f943d3c7c88c56"
 }

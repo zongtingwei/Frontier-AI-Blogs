@@ -4,14 +4,14 @@
 
 Published: 2016-08-16
 
-This OpenAI post introduces team members joining at the time: Dario Amodei, Filip Wolski, Jack Clark, Scott Gray, and Zain Shah, with backgrounds spanning speech, AI safety, modeling, communications, GPU optimization, and multimodal applications. It also lists five periodic collaborators, including Catherine Olsson, working on areas such as the Gym interface, rapid adaptation, control and robotics, equivariant representations, and reinforcement learning. Together it presents the team's staffing and expertise composition at that time.
+An OpenAI team update announcing new full-time staff and intern/visiting researchers. Full-time hires include Dario Amodei (previously involved with Deep Speech 2 and 'Concrete Problems in AI Safety'), Filip Wolski (high-frequency trading background), Jack Clark (Director of Strategy and Communications), Scott Gray (GPU optimization, from Nervana), and Zain Shah (deep learning work at Clara Labs). Interns and visiting researchers listed are Catherine Olsson (built OpenAI Gym's REST API), Harri Edwards, Igor Mordatch, Taco Cohen (proposer of G-CNNs), and Tambet Matiisen, with brief notes on each person's research background.
 
 ## Practical use
 
-Useful for mapping the research backgrounds and collaboration formats of early OpenAI members, as well as how technical research and policy communications roles were staffed.
+Useful for learning about the backgrounds and research experience of early OpenAI team members, such as prior work in speech, deep learning optimization, reinforcement learning, and representation learning.
 
 ## Evidence and limitations
 
-This is a historical personnel announcement, so roles and future moves only reflect statements made at the time. Brief mentions of past work and performance cannot substitute for independent evaluation of the underlying research.
+It is only a personnel introduction page from the time, containing no project results or technical details; the member information reflects the state at publication and does not represent later role changes.
 
 [Source](https://openai.com/index/team-update-august)

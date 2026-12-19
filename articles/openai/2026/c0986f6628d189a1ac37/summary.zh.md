@@ -1,22 +1,28 @@
 ---
 article_id: c0986f6628d189a1ac37
-source_content_hash: 92c1c1915304e6fe14b20cd46c8d6f831e1627f78ed067f440d9d58ab1986738
-generated_at: '2026-11-13T06:18:39+00:00'
+source_content_hash: 7cc757bfc75732aea87f8f329898853e9f6450bcc18c1b87e67b3989fee4e642
+generated_at: '2026-12-19T06:31:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: f3b1c1277a70dd
-source_anchor: Ultrafast generates up to 750 output tokens per second, bringing our
-  most intelligent model
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7cc757bfc75732aea87f
+source_anchor: runs GPT‑5.6 Sol up to 14× faster than Standard processing, launching
+  first in the OpenAI API
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-19T06:31:15+00:00'
+  source_content_hash: 7cc757bfc75732aea87f8f329898853e9f6450bcc18c1b87e67b3989fee4e642
+  reading_scope: full_text
 ---
 
-# 预览 Ultrafast 模式：GPT‑5.6 Sol 速度最高提升至14倍
+# Ultrafast 模式预览：GPT-5.6 Sol 速度提升至 14 倍
 
-文章介绍由 Cerebras 支持的 Ultrafast 服务层，当时在 OpenAI API 向少量客户提供预览；官方称 GPT‑5.6 Sol 的输出速度最高达每秒750个 token，相比 Standard 处理最高快14倍。文章以故障响应、客服、商业交互和研究迭代说明低延迟的潜在价值，并介绍内部团队用其读取日志、整理信息和准备修复，但判断与部署仍由工程师负责。
+博客介绍 OpenAI 推出的新服务层级 Ultrafast 的早期预览，通过 Cerebras 支持在 API 中运行 GPT-5.6 Sol，速度最高达 Standard 处理的 14 倍，输出最高每秒 750 tokens。官方列举了事故响应、金融研究与安全、客服与语音、电商、实时研究实验等适用场景，并说明 OpenAI 内部团队用它加快事故响应和研究迭代。该功能以有限预览形式向部分客户开放，随容量扩大逐步扩展访问。
 
-**阅读价值：**为延迟敏感的应用提供评估思路：识别需要连续推理与工具交互的环节，检验更快输出是否真正缩短决策或实验迭代周期。
+**阅读价值：**帮助 API 用户了解 Ultrafast 服务层级的速度指标、适用场景和获取方式，评估是否将高速推理用于对时延敏感的业务流程。
 
-**证据与限制：**速度数字为官方报告的最高值，原文未给出完整测量条件、价格或端到端任务对照；早期场景描述不能视为普遍生产收益，开放范围当时有限。
+**证据与限制：**内容为发布时的预览公告，功能尚未全面开放，14 倍加速和 750 tokens/秒为官方报告的指标；场景描述为厂商给出的示例和早期客户经验，非独立评测结果。
 
 [原文](https://openai.com/index/previewing-ultrafast)

@@ -4,14 +4,14 @@
 
 Published: 2025-05-14
 
-Through an interview with Expedia Group's marketing lead, the article discusses AI's impact on insight analysis, creative content production, and how users discover brands. The interviewee describes using generative AI to scale text, image, and video production, OpenAI tools to help filter content quality, and cross-functional teams to advance specific use cases. On travel agents, the interview emphasizes potential for inspiration exploration and distinguishes current demos from future ideas for automated trip handling.
+This tenth installment in OpenAI's executive interview series features Expedia Group CMO Jochen Koedijk discussing AI applications in three areas: insights and analytics (customer lifetime value modeling, bidding systems, real-time trend analysis), productivity and creative development (generating text, image, and video content at scale), and changing consumer behavior (younger users shifting from traditional search to tools like ChatGPT). The blog describes building AI capability internally through cross-functional teams pairing creatives with ML scientists, developers, and marketers, plus a partnership with OpenAI on a generative search demo and use of OpenAI tools to review content quality.
 
 ## Practical use
 
-Offers marketing teams a reference for starting from brand, traffic, and conversion goals, especially having creatives, developers, and ML teams experiment together around clearly defined use cases.
+Helps marketing leaders understand concrete AI applications across the full marketing funnel, including scaled content production, cross-functional team structures, and approaches to traffic acquisition changes in the AI search era; its observation that agentic systems compress multiple searches into one or two interactions can inform travel industry product planning.
 
 ## Evidence and limitations
 
-The content is mainly executive experience and outlook, with no verifiable controlled data on productivity, engagement, or conversion; the future travel-agent scenarios should not be treated as fully deployed.
+The content reflects the CMO's personal views and Expedia's self-reported efficiency and content-output improvements, with no independent quantitative data; the blog describes practices as of the time of writing, and the effectiveness of its internal tools and One Key program is unverified. Descriptions of agentic systems are forward-looking, not deployed features.
 
 [Source](https://openai.com/index/expedia-jochen-koedijk)

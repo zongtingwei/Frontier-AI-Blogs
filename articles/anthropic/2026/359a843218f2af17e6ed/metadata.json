@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "give Claude a task, like making a presentation, writing a document, or updating a spreadsheet, and keep talking while it works"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:17+00:00",
   "content_updated_at": "2026-12-19T02:19:17+00:00",
-  "path": "articles/anthropic/2026/359a843218f2af17e6ed"
+  "path": "articles/anthropic/2026/359a843218f2af17e6ed",
+  "classification_input_hash": "9793298cf5697d50524e1a80216e0fb8d40b5344a8831b50bbeeca6f6bb08a6b"
 }

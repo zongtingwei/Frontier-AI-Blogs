@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-18T13:50:45.850Z",
   "title": "How to manage AI investments in the agentic era",
   "published_at": "2026-07-14",
-  "last_attempt_at": "2026-11-19T03:42:55+00:00",
+  "last_attempt_at": "2026-12-19T06:27:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
@@ -23,27 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "895444e579f306cc0441ec299bbbbe4f1162ac6d05c456b54a95984e76211803",
-  "word_count": 1221,
+  "content_hash": "2541939da9ddde4600f918b02738d0b2b209a2d6661eb561c198d6768ca6c77d",
+  "word_count": 1077,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Evaluate models on the work they need to perform. Use evals that reflect real tasks, including edge cases, and define “good enough” before testing.",
-    "productivity": "Enterprise leaders should treat governance as the operating layer that determines which AI work can scale."
+    "productivity": "Five practical steps to understand AI usage, control spend, and invest in the work that creates the most value."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
-  "last_checked_at": "2026-11-19T03:43:00+00:00",
+  "last_checked_at": "2026-12-19T06:27:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:06+00:00",
-  "content_updated_at": "2026-11-13T05:04:06+00:00",
+  "content_updated_at": "2026-12-19T06:27:53+00:00",
   "path": "articles/openai/2026/0a5ca4c5b5238e08c45b",
   "feed_published_at": "2026-07-14",
-  "classification_input_hash": "523ff2e3853c2e3647085a1338b26fc65d70b9da110df022789d6369acc5329e",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -53,5 +50,6 @@
   "page_published_at": "2026-07-14",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "35d8288e5b480e7dd315c7c50e8a2e51d7978f37507873786bff224d0c960651"
 }
