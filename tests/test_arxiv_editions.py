@@ -52,3 +52,35 @@ def test_repository_edition_requires_reviewed_hash(tmp_path, monkeypatch):
     assert records['current']['file_hash'] == 'current'
     assert records['current']['revisions'][0]['ownership']['evidence'] == url
     assert not m.preserve_older_arxiv(entry, dict(fetched, file_hash=m.sha(b'changed')), {}, records, tmp_path)
+
+
+def test_recompiled_pdf_uses_verified_arxiv_first_submission(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    import pytest
+    calls = []
+    def request(url):
+        calls.append(url)
+        return SimpleNamespace(content=b'<meta name="citation_arxiv_id" content="2507.13618">'
+                                      b'<meta name="citation_date" content="2025/07/18">')
+    monkeypatch.setattr(m, 'request', request)
+    base = 'https://arxiv.org/pdf/2507.13618'
+    records = {}
+    cache = tmp_path/'.cache/model-reports/article'
+    cache.mkdir(parents=True)
+    for date in ('2025-08-22', '2025-09-22', '2025-10-22'):
+        body = 'ByteDance Seed ' + date
+        data = b'%PDF-' + date.encode()
+        (cache/'original.pdf').write_bytes(data)
+        (cache/'body.md').write_text(body)
+        proof = dict(version=1, file_hash=m.sha(data), publisher='bytedance', authors=['bytedance'],
+                     evidence='ByteDance Seed', method='source_affiliation_review')
+        entry = dict(id='article', url=base, first_seen_at=m.now(), publisher='bytedance',
+                     discovered_via=['https://seed.bytedance.com/'], ownership=proof)
+        fetched = dict(format='pdf', final_url=base, file_hash=m.sha(data), content_hash=m.sha(body))
+        m.persist(entry, fetched, dict(kind='technical_report', title='Example', published_at=date), records, tmp_path)
+    assert calls == ['https://arxiv.org/abs/2507.13618']
+    assert records['article']['published_at'] == '2025-07-18'
+    assert records['article']['date_source_url'] == calls[0]
+    assert len(records['article']['revisions']) == 3
+    with pytest.raises(ValueError, match='mismatched'):
+        m.arxiv_first_submission('2507.13619')

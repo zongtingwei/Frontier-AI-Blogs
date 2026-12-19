@@ -532,6 +532,18 @@ def preserve_older_arxiv(entry, fetched, decision, records, root):
     return True
 
 
+def arxiv_first_submission(number):
+    """A PDF can be recompiled with a new title-page date even for the same version."""
+    url = 'https://arxiv.org/abs/' + number
+    response = request(url)
+    doc = BeautifulSoup(response.content, 'lxml')
+    identifier = doc.select_one('meta[name="citation_arxiv_id"]')
+    date = doc.select_one('meta[name="citation_date"]')
+    if not identifier or identifier.get('content') != number or not date:
+        raise ValueError('Missing or mismatched arXiv publication metadata: ' + number)
+    return datetime.strptime(date['content'], '%Y/%m/%d').date().isoformat(), url
+
+
 def persist(entry, fetched, decision, records, root=ROOT):
     from archive.report_ownership import resolve
     entry['ownership'] = resolve(dict(id=entry['id'], file_hash=fetched['file_hash'],
@@ -574,6 +586,15 @@ def persist(entry, fetched, decision, records, root=ROOT):
                 edition.setdefault('ownership', existing['ownership'])
                 edition.setdefault('published_at', existing.get('published_at'))
         rec.update(url=replacement, canonical_url=replacement)
+    date_source = 'official_report' if published else None
+    if existing and not entry.get('trusted_report') and not entry.get('published_at'):
+        arxiv = re.fullmatch(r'https://arxiv\.org/pdf/(\d{4}\.\d{4,5})', existing.get('canonical_url') or '')
+        if arxiv and existing.get('date_source') == 'arxiv_first_submission':
+            published = existing['published_at']
+            date_source = existing['date_source']
+        elif arxiv and previous_file_hash != fetched['file_hash'] and fetched['final_url'] == arxiv[0]:
+            published, rec['date_source_url'] = arxiv_first_submission(arxiv[1])
+            date_source = 'arxiv_first_submission'
     year = (published or '')[:4] or 'undated'
     path = f'articles/{publisher}/{year}/{rid}'
     if rec.get('path') and rec['path'] != path:
@@ -604,7 +625,7 @@ def persist(entry, fetched, decision, records, root=ROOT):
         canonical_url=rec.get('canonical_url') or fetched['final_url'],final_url=fetched['final_url'],
         aliases=sorted(set(rec.get('aliases',[])+[entry['url'],fetched['final_url']])),
         published_at=published,publication_label=entry.get('publication_label') or rec.get('publication_label'),
-        date_source='official_report' if published else None,path=path,content_hash=fetched['content_hash'],
+        date_source=date_source,path=path,content_hash=fetched['content_hash'],
         file_hash=fetched['file_hash'],file_path=filename,pages=fetched.get('pages'),
         extraction_quality={k:fetched[k] for k in ('pages','low_text_pages') if k in fetched},
         revisions=revisions,word_count=len(body.split()),status='archived',last_error=None,
