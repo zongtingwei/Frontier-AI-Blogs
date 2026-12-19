@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:37:02.073Z",
+  "sitemap_lastmod": "2026-12-19T00:38:17.297Z",
   "title": "How ChatGPT adoption has expanded",
   "published_at": "2026-06-30",
-  "last_attempt_at": "2026-12-08T08:19:13+00:00",
+  "last_attempt_at": "2026-12-19T02:20:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
@@ -22,22 +22,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "23a064b18b7cd86df2b2e186518978c2a12b0abff3cdbfd0ac7e0cfef9585fb3",
-  "word_count": 929,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "how people around the world are incorporating ChatGPT into work, learning, and daily life"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d7deabe536cf49e9128d8023c5db8bdb63b7308df9362e8779c9d8778bad64d7",
+  "word_count": 936,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
-  "last_checked_at": "2026-12-08T08:19:15+00:00",
+  "last_checked_at": "2026-12-19T02:20:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:57+00:00",
-  "content_updated_at": "2026-11-21T03:14:34+00:00",
+  "content_updated_at": "2026-12-19T02:20:19+00:00",
   "path": "articles/openai/2026/068c9bc43551fee5154c",
   "feed_published_at": "2026-06-30",
   "aliases": [],
@@ -49,6 +45,5 @@
   ],
   "page_published_at": "2026-06-30",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "fe3c08b0b977a03dbb73d1a84b68f67b7baaddda7bcc99f5b9329fda5ac04504"
+  "content_quality": "extracted"
 }

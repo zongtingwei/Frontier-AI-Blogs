@@ -1,0 +1,57 @@
+{
+  "id": "88f5bfc0a828ea1a25fb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T02:18:08+00:00",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-12-19T02:04:29.221Z",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "published_at": "2026-12-18",
+  "aliases": [],
+  "feed_published_at": "2026-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+  "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2611.30711",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2611.30711",
+      "label": "offloading ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-18",
+  "content_hash": "ec5955291c2d54e3935b6e065bc5ea7260a3b0a9362e1e8d70decc1084019ee7",
+  "word_count": 1959,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/human-oversight-of-ai-research",
+  "last_checked_at": "2026-12-19T02:19:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-19T02:19:11+00:00",
+  "content_updated_at": "2026-12-19T02:19:11+00:00",
+  "path": "articles/openai/2026/88f5bfc0a828ea1a25fb"
+}

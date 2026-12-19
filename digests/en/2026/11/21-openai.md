@@ -56,7 +56,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;06&#8209;30 | [How ChatGPT adoption has expanded](../../../../articles/openai/2026/068c9bc43551fee5154c/README.en.md) | [↗](https://openai.com/index/how-chatgpt-adoption-has-expanded) | [Chinese](../../../../articles/openai/2026/068c9bc43551fee5154c/README.md) |
+| 2026&#8209;06&#8209;30 | [How ChatGPT adoption has expanded](../../../../articles/openai/2026/068c9bc43551fee5154c/original.md) | [↗](https://openai.com/index/how-chatgpt-adoption-has-expanded) | — |
 | 2026&#8209;06&#8209;29 | [Mapping Europe&#x27;s AI Workforce Opportunity](../../../../articles/openai/2026/247324a6d137edef9b4c/README.en.md) | [↗](https://openai.com/index/mapping-ai-jobs-transition-eu) | [Chinese](../../../../articles/openai/2026/247324a6d137edef9b4c/README.md) |
 | 2026&#8209;06&#8209;25 | [How Agents Are Transforming Work](../../../../articles/openai/2026/3d99cf87d464b7af5461/README.en.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) | [Chinese](../../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) |
 
@@ -68,7 +68,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;05&#8209;25 | [AI is becoming a first hire for small businesses](../../../../articles/openai/2026/1667df8c425045fb8a67/README.en.md) | [↗](https://openai.com/index/ai-first-hire-small-business) | [Chinese](../../../../articles/openai/2026/1667df8c425045fb8a67/README.md) |
-| 2026&#8209;05&#8209;11 | [OpenAI Signals: Q1 2026 data report on ChatGPT consumer usage broadening](../../../../articles/openai/2026/6262633bf72808700d3f/README.en.md) | [↗](https://openai.com/signals/research/2026q1-update) | [Chinese](../../../../articles/openai/2026/6262633bf72808700d3f/README.md) |
+| 2026&#8209;05&#8209;11 | [How ChatGPT adoption broadened in early 2026](../../../../articles/openai/2026/6262633bf72808700d3f/original.md) | [↗](https://openai.com/signals/research/2026q1-update) | — |
 
 </details>
 

@@ -4,14 +4,14 @@
 
 [OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**50 篇博客** · 中文摘要与原文链接
+**49 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
 | [🧠 大模型技术与能力](#llm) | 13 |
 | [💼 办公与生产力](#productivity) | 33 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
-| [📁 其他博客](#other) | 7 |
+| [📁 其他博客](#other) | 6 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -124,14 +124,13 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 7 篇</summary>
+<summary><strong>未标注日期</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [OpenAI Academy &quot;ChatGPT for work&quot; 介绍页](../../../../articles/openai/undated/cdd8a058842867703cad/README.md) | [↗](https://openai.com/academy/chatgpt-for-work) |
 | — | [OpenAI《部署鸿沟》指南介绍页](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) | [↗](https://openai.com/business/learn/the-deployment-gap) |
 | — | [OpenAI 获评 2026 Gartner 企业 AI 助手魔力象限领导者](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
-| — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [OpenAI DevDay 2026 活动预告](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |

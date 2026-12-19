@@ -9,38 +9,33 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-03T04:38:37.350Z",
+  "sitemap_lastmod": "2026-12-19T02:06:41.133Z",
   "title": "ChatGPT can now see, hear, and speak",
   "published_at": "2023-09-25",
-  "last_attempt_at": "2026-12-13T10:08:04+00:00",
+  "last_attempt_at": "2026-12-19T02:21:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
-  "description": null,
+  "description": "We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.",
   "author": null,
   "resources": [
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "a810ea7335198ff0cae81af984d270cf11a5620ca093cdf81f5e521c06007f21",
-  "word_count": 1064,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Image understanding is powered by multimodal GPT‑3.5 and GPT‑4. These models apply their language reasoning skills to a wide range of images"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "86aa77042a88edc2fce0ff2112c7c096fb2ed25ff5a2159938f0c44b088c3274",
+  "word_count": 1047,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
-  "last_checked_at": "2026-12-13T10:08:05+00:00",
+  "last_checked_at": "2026-12-19T02:21:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:39+00:00",
-  "content_updated_at": "2026-11-13T05:13:39+00:00",
+  "content_updated_at": "2026-12-19T02:21:38+00:00",
   "path": "articles/openai/2023/f951bda6a0f47540544d",
   "feed_published_at": "2023-09-25",
-  "classification_input_hash": "99546872feccd590e16e8ed9db5f7a188246692c9db2fb7f0182313dda83e6ae",
   "aliases": [],
   "resource_links": [
     {

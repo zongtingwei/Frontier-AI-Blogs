@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/api/"
   ],
-  "sitemap_lastmod": "2026-12-04T05:31:23.459Z",
+  "sitemap_lastmod": "2026-12-18T16:38:34.780Z",
   "title": "How CRED is tapping AI to deliver premium customer experiences",
   "published_at": "2025-11-05",
-  "last_attempt_at": "2026-12-05T00:40:04+00:00",
+  "last_attempt_at": "2026-12-19T02:20:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cred-swamy-seetharaman",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "2519f52d54e3ac142e763a260796e1e493bbf9a08e12271b5027cb267493d574",
-  "word_count": 828,
+  "word_count": 804,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cred-swamy-seetharaman",
-  "last_checked_at": "2026-12-05T00:40:08+00:00",
+  "last_checked_at": "2026-12-19T02:20:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:31.617Z",
+  "sitemap_lastmod": "2026-12-18T16:07:08.381Z",
   "title": "BrowseComp: a benchmark for browsing agents",
   "published_at": "2025-04-10",
-  "last_attempt_at": "2026-12-13T10:06:49+00:00",
+  "last_attempt_at": "2026-12-19T02:21:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/browsecomp",
@@ -27,25 +27,20 @@
     "https://github.com/openai/simple-evals"
   ],
   "language": "en-US",
-  "content_hash": "c0b2042dcd543d30c34cfe587158b3b39231e71fd45d683bc13c17082439c894",
-  "word_count": 2173,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluated a range of models on BrowseComp, including models without browsing—GPT‑4o, GPT‑4.5, and OpenAI o1 (medium)—as well as GPT‑4o with browsing and Deep Research"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "46a7e6db04e88fa07565be1334092eeea9864fd20e516fa727194a9082fd4e5e",
+  "word_count": 2131,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/browsecomp",
-  "last_checked_at": "2026-12-13T10:06:52+00:00",
+  "last_checked_at": "2026-12-19T02:21:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
-  "content_updated_at": "2026-11-13T05:04:28+00:00",
+  "content_updated_at": "2026-12-19T02:21:13+00:00",
   "path": "articles/openai/2025/13a8c4bf46a315c29a94",
   "feed_published_at": "2025-04-10",
-  "classification_input_hash": "78d06924eb31b47de3ecaae26d91abba57cb27c74d51cf513dbc5279d4da1789",
   "aliases": [],
   "resource_links": [
     {

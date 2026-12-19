@@ -9,8 +9,8 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:26:22.923Z",
-  "last_attempt_at": "2026-12-04T02:18:06+00:00",
+  "sitemap_lastmod": "2026-12-19T02:07:01.870Z",
+  "last_attempt_at": "2026-12-19T02:21:13+00:00",
   "title": "Introducing GPT‑4.5",
   "published_at": "2025-02-27",
   "date_source": "visible_article_header",
@@ -23,26 +23,21 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "06f57a30ff942570ad4d5e5110690210fd8ab310464d39b17d8e9e7e13d8b587",
-  "word_count": 2048,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑4.5 is a step forward in scaling up pre-training and post-training. By scaling unsupervised learning, GPT‑4.5 improves its ability to recognize patterns"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "62fad46c09966d8544e37af64af4c4110153350ffd7b6f73111f70231b32cbd1",
+  "word_count": 2014,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-gpt-4-5",
-  "last_checked_at": "2026-12-04T02:18:11+00:00",
+  "last_checked_at": "2026-12-19T02:21:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:15+00:00",
-  "content_updated_at": "2026-11-13T05:06:15+00:00",
+  "content_updated_at": "2026-12-19T02:21:16+00:00",
   "path": "articles/openai/2025/3d4c2aabbd9c32255963",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "3b49612f0c38b402bf2f20fe849b91a63dbaf072d764ae79b0f63ad78b3a8a9d",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",

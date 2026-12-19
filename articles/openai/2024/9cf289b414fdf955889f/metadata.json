@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:55:57.726Z",
+  "sitemap_lastmod": "2026-12-18T15:59:43.661Z",
   "title": "Deliberative alignment: reasoning enables safer language models",
   "published_at": "2024-12-20",
-  "last_attempt_at": "2026-12-03T01:49:55+00:00",
+  "last_attempt_at": "2026-12-19T02:21:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/deliberative-alignment",
@@ -25,25 +25,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "57a5490a32832f8e1dead65dfb672270c9d97e17eed4b758cb09200aa8a69af9",
-  "word_count": 1279,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We used deliberative alignment to align OpenAI’s o-series models, enabling them to use chain-of-thought (CoT) reasoning to reflect on user prompts"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c2ccba2393526b39a04de6ec0ce2be2bb1a426ad50f41a2d09ffa1d80a19ef39",
+  "word_count": 1283,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/deliberative-alignment",
-  "last_checked_at": "2026-12-03T01:50:01+00:00",
+  "last_checked_at": "2026-12-19T02:21:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:03+00:00",
-  "content_updated_at": "2026-11-13T05:10:03+00:00",
+  "content_updated_at": "2026-12-19T02:21:19+00:00",
   "path": "articles/openai/2024/9cf289b414fdf955889f",
   "feed_published_at": "2024-12-20",
-  "classification_input_hash": "735996a921f5576bad0758051bb9ee494f1e950db368947bdba9e77f031607fe",
   "aliases": [],
   "resource_links": [
     {

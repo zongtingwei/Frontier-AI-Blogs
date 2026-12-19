@@ -12,6 +12,8 @@ In transactional diligence, lawyers need to work through large volumes of docume
 
 “AI is really one of the key ways—if not the only way—to make sure you can maintain the same quality and consistency of advice while moving at a faster pace.”
 
+## Building a first pass for commercial contract diligence
+
 Before finalizing any acquisition, the buyer must carry out a thorough investigation to validate the seller’s financial and legal claims. That process of transactional diligence uncovers risks and liabilities, requiring data-heavy research that usually involves an entire team of lawyers.
 
 From parsing through an enormous number of documents to analyzing patterns, putting together a bid on a short timeline can take days of intensive work. To help their lawyers help their clients move more quickly, Ropes & Gray developed a transactional diligence AI tool with OpenAI.
@@ -26,20 +28,28 @@ Ropes & Gray designed the tool with a consistent query and framework that mimics
 
 “Our lawyers still need to review everything,” says Lichtenstein. “Because anything that we’re going to deliver to a client, we need to be able to stand behind 100%. This is why the tool is designed to allow lawyers to easily review interim summaries and actual documents.” With the initial review taken care of, lawyers can spend more time reviewing and refining the work, resulting in a more carefully crafted final judgment.
 
+## Applying AI to complex transactions
+
 Ropes & Gray has publicly described an ambition for the tool to produce a detailed, issue-level diligence report in hours rather than weeks.
 
 With tools like their proprietary diligence tool and GPT‑6 Astra, Ropes & Gray has been able to solve client problems far faster than before.
+
+## Results at a glance
 
 - The tool inventories and categorizes a data room, grouping related documents by themes and issues.
 - The workflow produces summaries and a report in Ropes & Gray’s format.
 - Lawyers review interim summaries and source documents before delivering work to clients.
 - Testing compares draft outputs with lawyer-authored diligence reports to refine the rubric and report format.
 
+## Leadership lessons
+
 Lichtenstein and Glazer offer two lessons from their experience with AI.
 
 Experiment with using AI for everything. From finding dress shoes to vibecoding games for his kids, Lichtenstein has been using AI in every facet of his life. “Just by using it for so many different things, I feel like I’ve learned a lot of what it does well, how you can make it work better,” Lichtenstein explains. “The most rewarding part is not when it does well, it’s when you see the mistake and try to figure out what to do. That’s where it transformed from something I was playing with to a really powerful professional tool.”
 
 Put the clients first. While designing AI tools and workflows, Ropes & Gray emphasizes the importance of keeping the firm’s greatest goal in mind. “It’s exciting to think there is so much opportunity, but only if we learn how to use it and make sure that our clients are the ones who are winning,” says Glazer. “That’s what we’re focused on: how can we use this to benefit the clients? And if we do that, then everything will work out fine.”
+
+## What’s next
 
 - While today, AI is helping Ropes & Gray with legal diligence, Glazer believes that the next stage of AI will help create collective knowledge within the firm.
 - With 340 partners and 1500 lawyers, Ropes & Gray sees value in creating access to every person’s knowledge, from their client meetings to past projects, to better solve client problems.

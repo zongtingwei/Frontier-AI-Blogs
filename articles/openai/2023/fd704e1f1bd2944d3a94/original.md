@@ -12,11 +12,15 @@ Extracting meaningful insights from feedback is a time-consuming and tedious pro
 
 ![viable](https://images.ctfassets.net/kftzwdyauwt9/5vKJyOhZEhu7yB4nllYact/08fe963ecaca6a1ea11a73bc8e9db250/viable.png?w=3840&q=90&fm=webp)
 
+## True comprehension requires context
+
 Summarization and analysis are distinct ML tasks with different training data and models: summarization compresses information, while analysis adds context for better comprehension. When converting vast data into accurate reports, summarization overlooks crucial nuances essential for grasping true customer sentiment and can distort data, leading to flawed business decisions. Text like online reviews and support tickets are often rife with ambiguity, sarcasm, and negation, requiring additional context for real comprehension.
 
 Viable has tackled this challenge by [fine-tuning OpenAI’s LLMs(opens in a new window)](https://www.askviable.com/blog/revolutionizing-sentiment-analysis-with-gpt-4-part-1) to deliver fast and accurate insights from customer support interactions to recorded transcripts and everything in between, using GPT‑4 to analyze qualitative data on a scale that exceeds current techniques and performance. Viable’s platform provides companies with actionable insights to improve their Net Promoter Score (NPS), reduce support ticket volumes, and better inform their product roadmaps, all while saving on operating costs.
 
 ![Viable Net Promoter Score](https://images.ctfassets.net/kftzwdyauwt9/df161c45-eec7-4c14-c86620001318/b0f5d75bb34ac776a476cebc9ac9ca3d/viable-net-promoter-score.png?w=3840&q=90&fm=webp)
+
+## Analyzing data manually just isn’t viable
 
 Viable was founded in 2020 with the initial aim of helping businesses achieve product-market fit. They quickly realized that even the most data-driven organizations were unable to make full use of their qualitative data in decision-making.
 
@@ -27,6 +31,8 @@ Viable was founded in 2020 with the initial aim of helping businesses achieve pr
 OpenAI’s LLMs have enabled Viable to fine-tune their analysis of unstructured data, making it easier and faster for customers to get more from their data. Viable has been working closely with OpenAI for nearly three years to develop AI models that can analyze data on a scale that was previously impossible.
 
 ![Viable Chart Volume By Theme](https://images.ctfassets.net/kftzwdyauwt9/c58a3377-df4a-44a4-c06c1f4f4ac4/b6ac7273a7287c88db6d0a2c49e89ac6/viable-chart-volume-by-theme.png?w=3840&q=90&fm=webp)
+
+## Unleashing the full potential of unstructured data
 
 Viable’s platform makes it effortless for customers to extract insights from their unstructured data in platforms like Zendesk, Intercom, Gong, and more through their seamless integrations, continuous syncing, and automated analysis. In just a few clicks, the platform categorizes data into themes, and provides a week-over-week analysis to help customers understand the context behind their data, churn risk, and even the user profiles of those delivering that specific feedback. Viable's customers can also ask the AI more complex questions about their data and receive insights based on the relevant data set.
 

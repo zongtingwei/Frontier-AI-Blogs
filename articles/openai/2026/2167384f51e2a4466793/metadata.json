@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:05:16.903Z",
+  "sitemap_lastmod": "2026-12-18T02:41:18.690Z",
   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
   "published_at": "2026-10-01",
-  "last_attempt_at": "2026-12-16T03:41:05+00:00",
+  "last_attempt_at": "2026-12-19T02:19:57+00:00",
   "last_error": null,
   "path": "articles/openai/2026/2167384f51e2a4466793",
   "feed_published_at": "2026-10-01",
@@ -26,24 +26,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-10-01",
-  "content_hash": "dc541d0ae6fe19d075cb93518615cd2a7b01d400f28db75816e3a29390b90467",
-  "word_count": 807,
-  "tags": [
-    "productivity"
-  ],
+  "content_hash": "1a33a8c6c8bc1bdf73ae5845c88eca921e8e71a8f57279a2d3946a1e5df6f28b",
+  "word_count": 761,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "productivity": "Applying for grants now takes two hours, down from three days, and that means more opportunities to support The Den’s growth."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/the-den-family-social",
-  "last_checked_at": "2026-12-16T03:41:10+00:00",
+  "last_checked_at": "2026-12-19T02:20:00+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:19:17+00:00",
-  "content_updated_at": "2026-11-13T05:19:17+00:00",
-  "classification_input_hash": "f33c9382257c6768b50c30bdd8c4172e2f983027c24a2cc011ee83ba9674a4e9",
+  "content_updated_at": "2026-12-19T02:20:00+00:00",
   "aliases": [],
   "resource_links": [
     {

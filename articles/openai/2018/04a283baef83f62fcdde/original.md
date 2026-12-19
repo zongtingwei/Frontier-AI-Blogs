@@ -18,6 +18,8 @@ Over the two-month contest, 923 teams registered and 229 submitted solutions to 
 
 Because contestants got feedback about their submission in the form of a score and a video of the agent being tested on a level, they could easily overfit to the leaderboard test set. Therefore, we used a completely different test set for the final evaluation. Once submissions closed, we took the latest submission from the top 10 entrants and tested their agents against 11 custom Sonic levels made by skilled level designers. To reduce noise, we evaluated each contestant on each level three times, using different random seeds for the environment. The ranking changed in this final evaluation, but not to a large extent.
 
+## Top scores
+
 The top 5 scoring teams are:
 
 | **Rank** | **Team** | **Score** | 
@@ -44,33 +46,55 @@ Averaging over all levels, we can see the following learning curves.
 
 Note that **Dharmaraja** and **aborg** start at similar scores, whereas **mistake** starts much lower. As we will describe in more detail below, these two teams fine-tuned (using PPO) from a pre-trained network, whereas **mistake** trained from scratch (using Rainbow DQN). **mistake**’s learning curves end early because they timed out at 12 hours.
 
+## Meet the winners
+
+### Dharmaraja
+
 Dharmaraja is a six-member team including Qing Da, Jing-Cheng Shi, Anxiang Zeng, Guangda Huzhang, Run-Ze Li, and Yang Yu. [Qing Da(opens in a new window)](http://www.daqings.net/) and Anxiang Zeng are from the AI team within the search department of Alibaba in Hangzhou, China. In recent years, they have studied how to apply reinforcement learning to real world problems, especially in an e-commerce setting, together with [Yang Yu(opens in a new window)](http://lamda.nju.edu.cn/yuy), who is an Associate Professor of the Department of Computer Science at Nanjing University, Nanjing, China.
 
 Dharmaraja’s solution is a variant of joint PPO (described in our [tech report(opens in a new window)](https://arxiv.org/abs/1804.03720)) with a few improvements. First, it uses RGB images rather than grayscale; second, it uses a slightly augmented action space, with more common button combinations; third, it uses an augmented reward function, which rewards the agent for visiting new states (as judged by a perceptual hash of the screen). In addition to these modifications, the team also tried a number of things that didn’t pan out: [DeepMimic(opens in a new window)](https://arxiv.org/abs/1804.02717), object detection through [YOLO(opens in a new window)](https://arxiv.org/abs/1506.02640), and some Sonic-specific ideas.
+
+### Mistake
 
 Team mistake consists of Peng Xu and Qiaoling Zhong. Both are second-year graduate students in Beijing, China, studying at the CAS Key Laboratory of Network Data Science and the Technology Institute of Computing Technology, Chinese Academy of Sciences. In their spare time, Peng Xu enjoys playing basketball, and Qiaoling Zhong likes to play badminton. Their favorite video games are Contra and Mario.
 
 Mistake’s solution is based on the Rainbow baseline. They made several modifications that helped boost performance: a better value of n for n-step Q learning; an extra CNN layer added to the model, which made training slower but better; and a lower DQN target update interval. Additionally, the team tried joint training with Rainbow, but found that it actually hurt performance in their case.
 
+### Aborg
+
 Team Aborg is a solo effort from Alexandre Borghi. After completing a PhD in computer science in 2011, Alexandre worked for different companies in France before moving to the United Kingdom where he is a research engineer in deep learning. As both a video game and machine learning enthusiast, he spends most of his free time studying deep reinforcement learning, which led him to take part in the OpenAI Retro Contest.
 
 Aborg’s solution, like Dharmaraja’s, is a variant of joint PPO with many improvements: more training levels from the Game Boy Advance and Master System Sonic games; a different network architecture; and fine-tuning hyper-parameters that were designed specifically for fast learning. Elaborating on the last point, Alexandre noticed that the first 150K timesteps of fine-tuning were unstable (i.e. the performance sometimes got worse), so he tuned the learning rate to fix this problem. In addition to the above changes, Alexandre tried several solutions that did not work: different optimizers, [MobileNetV2(opens in a new window)](https://arxiv.org/abs/1801.04381), using color images, etc.
+
+## Best write-ups
 
 The Best Write-up Prize is awarded to contestants that produced high-quality essays describing the approaches they tried.
 
 Now, let’s meet the winners of this prize category.
 
+### Dylan Djian
+
 Dylan currently lives in Paris, France. He is a student in software development at [school 42 in Paris(opens in a new window)](<https://en.wikipedia.org/wiki/42_(school)>). He got into machine learning after watching [a video(opens in a new window)](https://www.youtube.com/watch?v=qv6UVOQ0F44) of a genetic algorithm learning how to play Mario a year and a half ago. This video sparked his interest and made him want to learn more about the field. His favorite video games are Zelda Twilight Princess and World of Warcraft.
+
+### Oleg Mürk
 
 [Oleg Mürk(opens in a new window)](https://www.linkedin.com/in/oleg-m%C3%BCrk-5634b71/) hails from the San Francisco Bay Area, but is originally from Tartu, Estonia. During the day, he works with distributed data processing systems as a Chief Architect at Planet OS. In his free time, he burns “too much money” on renting GPUs for running deep learning experiments in TensorFlow. Oleg likes traveling, hiking, and kite-surfing and intends to finally learn to surf over the next 30 years. His favorite computer game (also the only one he has completed) is Wolfenstein 3D. His masterplan is to develop an automated programmer over the next 20 years and then retire.
 
+### Felix Yu
+
 Felix is an entrepreneur who lives in Hong Kong. His first exposure to machine learning was a school project where he applied PCA to analyse stock data. After several years pursuing entrpreneurship, he got into ML in late 2015; he has become an [active Kaggler(opens in a new window)](https://www.kaggle.com/renman) and has worked on several [side projects(opens in a new window)](https://flyyufelix.github.io/) on computer vision and reinforcement learning.
 
+## Best Supporting Material
+
 One of the best things that came from this contest was seeing contestants helping each other out. Lots of people contributed guides for getting started, useful scripts, and troubleshooting support for other contestants.
+
+### Tristan Sokol
 
 The winner of our Best Supporting Material award is [Tristan Sokol(opens in a new window)](https://tristansokol.com/), who wrote [many(opens in a new window)](https://medium.com/@tristansokol/discovering-q-learning-f7780a77b927) [helpful(opens in a new window)](https://medium.com/@tristansokol/a-deep-dive-into-the-jerk-agent-3c553dbab442) [blog(opens in a new window)](https://medium.com/@tristansokol/day-one-of-the-openai-retro-contest-1651ddcd6aa5) [posts(opens in a new window)](https://medium.com/@tristansokol/openai-retro-contest-day-3-7a75289a1c9c) throughout the contest and [made a tool(opens in a new window)](https://medium.com/@tristansokol/making-fun-visuals-history-maps-and-other-tool-improvements-eb5ffe187fd3) for visualizing trajectories through Sonic levels.
 
 During the day, Tristan works for Square, helping to build their developer platform; at night, he is a designer and entrepreneur. This was the first time that he has done any AI/ML, and also his first time using Python for any real use case. Looking forward, Tristan is going to try to make cool things with TensorFlow.js. Whenever he isn’t in front of a computer, Tristan is probably in his Oakland backyard watching plants grow.
+
+## Lessons and next steps
 
 Contests have the potential to overhaul the prevailing consensus on what works the best, since contestants will try a diverse set of different approaches and the best one will win. In this particular contest, the top performing approaches were not radically different from the ones that we at OpenAI had found to be successful prior to the contest.
 

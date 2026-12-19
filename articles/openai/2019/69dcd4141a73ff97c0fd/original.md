@@ -18,13 +18,15 @@ A full solve of the Rubik’s Cube. This video plays at real-time and was not ed
 
 Solving a Rubik’s Cube one-handed is a challenging task even for humans, and it takes children several years to gain the dexterity required to master it. Our robot [still hasn’t perfected its technique](https://openai.com/index/solving-rubiks-cube/#challenges) though, as it solves the Rubik’s Cube 60% of the time (and only 20% of the time for a [maximally difficult(opens in a new window)](http://cube20.org/qtm/) scramble).
 
-We train neural networks to solve the Rubik’s Cube in [simulation(opens in a new window)](https://mujoco.org/) using [reinforcement learning](https://openai.com/index/openai-five-defeats-dota-2-world-champions/) and [Kociemba’s algorithm(opens in a new window)](https://en.wikipedia.org/wiki/Optimal_solutions_for_Rubik%27s_Cube#Kociemba's_algorithm) for picking the solution steps. [Domain(opens in a new window)](https://arxiv.org/abs/1703.06907) [randomization(opens in a new window)](https://arxiv.org/abs/1710.06537) enables networks trained solely in simulation to transfer to a real robot.
+## Our approach
+
+We train neural networks to solve the Rubik’s Cube in [simulation(opens in a new window)](https://mujoco.org/) using [reinforcement learning](https://openai.com/index/openai-five-defeats-dota-2-world-champions/) and [Kociemba’s algorithm(opens in a new window)](https://en.wikipedia.org/wiki/Optimal_solutions_for_Rubik%27s_Cube#Kociemba's_algorithm) for picking the solution steps.[A](https://openai.com#citation-bottom-A)[Domain(opens in a new window)](https://arxiv.org/abs/1703.06907) [randomization(opens in a new window)](https://arxiv.org/abs/1710.06537) enables networks trained solely in simulation to transfer to a real robot.
 
 ![A colorful collage of robotic arms](https://images.ctfassets.net/kftzwdyauwt9/cd53f310-7934-4b89-32c4ad0a62d5/70c5bdbc6b839586ada3b37f29f28883/dr.jpg?w=3840&q=90&fm=webp)
 
 The biggest challenge we faced was to create environments in simulation diverse enough to capture the physics of the real world. Factors like friction, elasticity and dynamics are incredibly difficult to measure and model for objects as complex as Rubik’s Cubes or robotic hands and we found that domain randomization alone is not enough.
 
-To overcome this, we developed a new method called *Automatic Domain Randomization* (ADR), which endlessly generates progressively more difficult environments in simulation. <sup>This frees us from having an accurate model of the real world, and enables the transfer of neural networks learned in simulation to be applied to the real world.</sup>
+To overcome this, we developed a new method called *Automatic Domain Randomization* (ADR), which endlessly generates progressively more difficult environments in simulation.<sup>[B](https://openai.com#citation-bottom-B)</sup> This frees us from having an accurate model of the real world, and enables the transfer of neural networks learned in simulation to be applied to the real world.
 
 ADR starts with a single, nonrandomized environment, wherein a neural network learns to solve Rubik’s Cube. As the neural network gets better at the task and reaches a performance threshold, the amount of domain randomization is increased automatically. This makes the task harder, since the neural network must now learn to generalize to more randomized environments. The network keeps learning until it again exceeds the performance threshold, when more randomization kicks in, and the process is repeated.
 
@@ -34,19 +36,27 @@ Domain randomization required us to manually specify randomization ranges, which
 
 We compared ADR to manual domain randomization on the block flipping task, where we already had a [strong baseline](https://openai.com/index/learning-dexterity/). In the beginning ADR performs worse in terms of number of successes on the real robot. But as ADR increases the entropy, which is a measure of the complexity of the environment, the transfer performance eventually doubles over the baseline—without human tuning.
 
+## Analysis
+
+### Testing for robustness
+
 Using ADR, we are able to train neural networks in simulation that can solve the Rubik’s Cube on the real robot hand. This is because ADR exposes the network to an endless variety of randomized simulations. It is this exposure to complexity during training that prepares the network to transfer from simulation to the real world since it has to learn to quickly identify and adjust to whatever physical world it is confronted with.
 
 To test the limits of our method, we experiment with a variety of perturbations while the hand is solving the Rubik’s Cube. Not only does this test for the robustness of our control network but also tests our vision network, which we here use to estimate the cube’s position and orientation.
 
 We find that our system trained with ADR is surprisingly robust to perturbations even though we never trained with them: The robot can successfully perform most flips and face rotations under all tested perturbations, though not at peak performance.
 
-We believe that [meta-learning(opens in a new window)](<https://en.wikipedia.org/wiki/Meta_learning_(computer_science)>), or learning to learn, is an important prerequisite for building general-purpose systems, since it enables them to quickly adapt to changing conditions in their environments. The hypothesis behind ADR is that a memory-augmented networks combined with a sufficiently randomized environment leads to *emergent meta-learning*, where the network implements a learning algorithm that allows itself to rapidly adapt its behavior to the environment it is deployed in.
+### Emergent meta-learning
+
+We believe that [meta-learning(opens in a new window)](<https://en.wikipedia.org/wiki/Meta_learning_(computer_science)>), or learning to learn, is an important prerequisite for building general-purpose systems, since it enables them to quickly adapt to changing conditions in their environments. The hypothesis behind ADR is that a memory-augmented networks combined with a sufficiently randomized environment leads to *emergent meta-learning*, where the network implements a learning algorithm that allows itself to rapidly adapt its behavior to the environment it is deployed in.[C](https://openai.com#citation-bottom-C)
 
 To test this systematically, we measure the time to success per cube flip (rotating the cube such that a different color faces up) for our neural network under different perturbations, such as resetting the network’s memory, resetting the dynamics, or breaking a joint. We perform these experiments in simulation, which allows us to average performance over 10,000 trials in a controlled setting.
 
 In the beginning, as the neural network successfully achieves more flips, each successive time to success decreases because the network learns to adapt. When perturbations are applied (vertical gray lines in the above chart), we see a spike in time to success. This is because the strategy the network is employing doesn’t work in the changed environment. The network then relearns about the new environment and we again see time to success decrease to the previous baseline.
 
-We also measure failure probability and performed the same experiments for face rotations (rotating the top face 90 degrees clockwise or counterclockwise) and find the same pattern of adaptation.
+We also measure failure probability and performed the same experiments for face rotations (rotating the top face 90 degrees clockwise or counterclockwise) and find the same pattern of adaptation.[D](https://openai.com#citation-bottom-D)
+
+### Understanding our neural networks
 
 Visualizing our networks enables us to understand what they are storing in memory. This becomes increasingly important as the networks grow in complexity.
 
@@ -54,11 +64,15 @@ The memory of our neural network is visualized above. We use a [building block 
 
 We find that each memory group has a semantically meaningful behavior associated with it. For example, we can tell by looking at only the dominant group of the network’s memory if it is about to spin the cube or rotate the top clockwise *before it happens*.
 
+## Challenges
+
 Solving the Rubik’s Cube with a robot hand is still not easy. Our method currently solves the Rubik’s Cube 20% of the time when applying a [maximally difficult scramble(opens in a new window)](http://cube20.org/qtm/) that requires 26 face rotations. For simpler scrambles that require 15 rotations to undo, the success rate is 60%. When the Rubik’s Cube is dropped or a timeout is reached, we consider the attempt failed. However, our network is capable of solving the Rubik’s Cube from any initial condition. So if the cube is dropped, it is possible to put it back into the hand and continue solving.
 
 We generally find that our neural network is much more likely to fail during the first few face rotations and flips. This is the case because the neural network needs to balance solving the Rubik’s Cube with adapting to the physical world during those early rotations and flips.
 
-In order to benchmark our progress and make the problem tractable, we built and designed custom versions of cubes as stepping stones towards ultimately solving a regular Rubik’s Cube.
+### Behind the scenes: Rubik’s Cube prototypes
+
+In order to benchmark our progress and make the problem tractable, we built and designed custom versions of cubes as stepping stones towards ultimately solving a regular Rubik’s Cube.[E](https://openai.com#citation-bottom-E)
 
 ![Openai Robotics Rubiks Prototypes](https://images.ctfassets.net/kftzwdyauwt9/d28a707a-a3b5-4325-fe750345c31c/6012421de5b956e985952f1239243fc8/openai-robotics-rubiks-prototypes.jpg?w=3840&q=90&fm=webp)
 
@@ -71,11 +85,19 @@ Rubik’s Cube prototypes, from left to right: Locked cube, Face cube, Full cube
 | Giiker cube | Vision | 6 (Built-in sensors) | 
 | Regular Rubik’s Cube | Vision | 6 (Vision) | 
 
+## Next steps
+
 We believe that human-level dexterity is on the path towards building general-purpose robots and we are excited to push forward in this direction.
 
 *If you want to help make increasingly general AI systems, whether robotic or virtual, we’re hiring**!*
 
 ## Footnotes
+
+1. A
+2. B Our work is strongly related to [POET(opens in a new window)](https://arxiv.org/abs/1901.01753), which automatically generates 2D environments. However, our work learns a joint policy over all environments, which transfers to any newly generated environment.
+3. C More concretely, we hypothesize that a neural network with finite capacity trained on environments with unbounded complexity forces the network to learn a special-purpose learning algorithm since it cannot memorize solutions for each individual environment and there exists no single robust policy that works under all randomizations.
+4. D Please refer to our [paper(opens in a new window)](https://arxiv.org/abs/1910.07113) for full results.
+5. E The only modification we made was cutting out a small piece of each center cublet’s colorful sticker. This was necessary to break [rotational symmetry(opens in a new window)](https://en.wikipedia.org/wiki/Rotational_symmetry).
 
 ## Authors
 

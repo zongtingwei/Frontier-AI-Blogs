@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-04T21:03:47.504Z",
+  "sitemap_lastmod": "2026-12-18T22:30:20.432Z",
   "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
   "published_at": "2026-10-07",
-  "last_attempt_at": "2026-12-05T00:39:28+00:00",
+  "last_attempt_at": "2026-12-19T02:19:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/radisson",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "9a18045447ba966b9a5ba70d34d79dba60e9247c3fb53508e2d1be75929f6bad",
-  "word_count": 1248,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "It lets users see Radisson Hotel suggestions on a map, compare pricing, and view hotel amenities in detail directly in ChatGPT"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1c8bdea593599b18b5ff0723f5d59221dd8a137191523255a1334c7b8cd6a0ca",
+  "word_count": 1133,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/radisson",
-  "last_checked_at": "2026-12-05T00:39:33+00:00",
+  "last_checked_at": "2026-12-19T02:19:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:57+00:00",
-  "content_updated_at": "2026-11-13T05:06:57+00:00",
+  "content_updated_at": "2026-12-19T02:19:57+00:00",
   "path": "articles/openai/2026/4e324623ab7ca6fee0e1",
   "feed_published_at": "2026-10-07",
-  "classification_input_hash": "0ec42cf3c77c8b8f2baf120bc541a6ef8bbc81c5e13e00574e752e5db800c390",
   "aliases": [],
   "resource_links": [
     {

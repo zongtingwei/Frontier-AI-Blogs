@@ -8,6 +8,8 @@ We’re expanding ChatGPT ads with new ways for advertisers to buy and manage ca
 
 We’re taking the next step in our ChatGPT ads pilot by making it easier for businesses to participate while keeping the experience useful, private, and clearly separate from ChatGPT’s answers. Advertisers can now create ChatGPT ads through partners or a new beta self-serve Ads Manager. We’re also introducing cost-per-click (CPC) bidding and expanded measurement tools, giving businesses more flexible ways to buy, manage, and understand campaign performance without sharing conversations or personal details with advertisers. These updates make it easier for more businesses to participate and lay the groundwork for a broader ads platform built around how people use ChatGPT.
 
+## Expanding how businesses can buy ChatGPT ads
+
 We initially worked directly with a small group of advertisers to launch campaigns in ChatGPT. As we’ve expanded the pilot, we’ve broadened access through partners and are now introducing beta self-serve tools for advertisers.
 
 We have been collaborating with leading agency partners including Dentsu, Omnicom, Publicis, and WPP to support businesses purchasing ChatGPT ads. We’ve also added technology partners such as Adobe, Criteo, Kargo, Pacvue, and StackAdapt, and will continue to invest in and expand our partner ecosystem.
@@ -18,13 +20,17 @@ Today, we’re beginning to roll out a beta self-serve Ads Manager that allows a
 
 Ads Manager makes it easier for companies of all sizes, from SMBs and startups to global brands, to grow their businesses via ChatGPT. Businesses can register as advertisers, add payment information, set budgets, bids and pacing, upload ads, launch and manage campaigns, and view performance in the portal.
 
-We’re gradually opening Ads Manager to more businesses as we continue to test and refine the experience. Businesses interested in learning more can sign up for an account [<u>here</u>(opens in a new window)](https://ads.openai.com/).
+We’re gradually opening Ads Manager to more businesses as we continue to test and refine the experience. Businesses interested in learning more can sign up for an account [<u>here</u>](https://openai.com/ads/).
+
+## Launching CPC bidding
 
 In the first phase of the pilot, advertisers could buy ChatGPT ads on a CPM (cost-per-mille impressions) basis, as a preliminary means to understand demand, delivery, and early performance in a new environment. Now, we’re adding cost-per-click (CPC) bidding so advertisers can align their spend more directly with the actions people take after seeing an ad.
 
 That matters because many ChatGPT conversations are active and decision-oriented. People are often learning about a category, comparing options, or deciding what to do next. In those moments, a click can be a meaningful signal that an ad was relevant and helped someone move forward. Advertisers are only charged based on a click outcome.
 
 We’ll continue to support CPM and CPC buying, and over time expect to support more ways for advertisers to bid and optimize for the outcomes they care about most.
+
+## Developing more ways to measure results
 
 One of the most requested capabilities during the ads pilot has been more robust measurement to help advertisers understand performance and what drives results.
 
@@ -33,6 +39,8 @@ We recently launched Conversions API and pixel-based measurement so advertisers 
 These tools are designed to improve measurement while protecting user privacy. Advertisers receive aggregated performance insights that help them understand campaign impact, without access to individual conversations.
 
 Better measurement helps advertisers understand performance, and also helps improve the experience for people using ChatGPT. Stronger signals help us show more relevant ads, increase quality of ads matching, and build optimization systems that are accountable to real outcomes rather than impressions alone.
+
+## Building the ChatGPT ad platform
 
 We’re still early in building advertising in ChatGPT, and our focus remains on supporting broader access to powerful AI and staying consistent with our [<u>principles</u>](https://openai.com/index/our-approach-to-advertising-and-expanding-access/) that ChatGPT’s answers stay independent, conversations stay private, and users remain in control of their experience.
 

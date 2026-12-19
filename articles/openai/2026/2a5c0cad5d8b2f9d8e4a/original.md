@@ -18,6 +18,8 @@ Premium seats cost $125 per user per month, or $100 per user per month when bill
 
 And for a limited time, eligible workspace owners who [sign up](https://openai.com/form/business/premium-offer/) early will receive **$100 worth of workspace credits (2,500 credits) for every Premium seat they add, up to $500 for five seats**. Some customers may also receive early access before Premium becomes generally available, as a bonus for signing up now.
 
+## Take on more ambitious work without losing momentum
+
 Premium gives your most active teammates the capacity to take on bigger projects and keep work moving.
 
 Business owners can turn sales reports, customer feedback, and inventory data into an operating plan. Marketers can build whole campaigns from customer insights. Developers can use Codex to build, test, and improve features across larger codebases. Premium seats unlock added productivity so your team never breaks their flow.
@@ -29,6 +31,8 @@ The new Premium seat usage includes:
 - Predictable weekly usage resets.
 
 Need even more intelligence? If you hit a usage limit, businesses can add shared workspace credits, managed by your workspace owner.
+
+## Give each teammate the right seat for their work
 
 Every team is different, and we know there’s no one-size-fits-all level of AI usage. The Business plan now gives you complete flexibility to tailor your plan to your team’s needs.
 

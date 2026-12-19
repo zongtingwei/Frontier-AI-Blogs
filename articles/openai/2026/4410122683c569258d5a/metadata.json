@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:25:46.051Z",
+  "sitemap_lastmod": "2026-12-19T02:06:48.343Z",
   "title": "How to connect AI usage to business value",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-12-04T02:17:31+00:00",
+  "last_attempt_at": "2026-12-19T02:20:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3b71e62b2f7fbd82b2b0c5c904c4f1e3c7bd6af7a4cffdd6789d75e5a6c6520e",
-  "word_count": 1719,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Analytics in the ChatGPT Admin Console bring together usage and cost data, task insights, and outcome metrics across ChatGPT Work and Codex."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c78d509688109186d53b83d71a3dfd1ab8587da2aa8b840ab4930e0d676eb1ba",
+  "word_count": 1628,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-  "last_checked_at": "2026-12-04T02:17:36+00:00",
+  "last_checked_at": "2026-12-19T02:20:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:32+00:00",
-  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-12-19T02:20:05+00:00",
   "path": "articles/openai/2026/4410122683c569258d5a",
   "feed_published_at": "2026-09-16",
-  "classification_input_hash": "daa3342ca7df808bf11e5f97d31f8697b51af86becfbdc846b0ebc1d31cd4792",
   "resource_links": [
     {
       "url": "https://github.com/openai",

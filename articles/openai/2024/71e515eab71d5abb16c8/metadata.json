@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:25:54.586Z",
+  "sitemap_lastmod": "2026-12-18T16:13:23.241Z",
   "title": "Memory and new controls for ChatGPT",
   "published_at": "2024-02-13",
-  "last_attempt_at": "2026-12-04T02:18:11+00:00",
+  "last_attempt_at": "2026-12-19T02:21:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d3828c98887830b4a62fe9445cad6fad6b7052513d9fa17526577b5d2d8f0544",
-  "word_count": 1393,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Remembering things you discuss across all chats saves you from having to repeat information and makes future conversations more helpful.",
-    "productivity": "When coding, you tell ChatGPT your programming language and frameworks. It can remember these preferences for subsequent tasks, streamlining the process."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b2bda1138b56e2a911497715197f14771610cb4002c9463485ab4e10a67a0a87",
+  "word_count": 1329,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
-  "last_checked_at": "2026-12-04T02:18:16+00:00",
+  "last_checked_at": "2026-12-19T02:21:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
-  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-12-19T02:21:33+00:00",
   "path": "articles/openai/2024/71e515eab71d5abb16c8",
   "feed_published_at": "2024-02-13",
-  "classification_input_hash": "f385cd3affba23b3087c1aa7d40649fecaa88b025e30fa7e3ec0b3859a943ea6",
   "aliases": [],
   "resource_links": [
     {

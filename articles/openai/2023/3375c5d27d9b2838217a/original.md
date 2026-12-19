@@ -8,11 +8,13 @@ Over the past two years, we rebuilt our entire deep learning stack and, together
 
 We are releasing GPT‑4’s text input capability via ChatGPT and the API (with a [waitlist](https://openai.com/waitlist/gpt-4-api/)). To prepare the image input capability for wider availability, we’re collaborating closely with a [single partner(opens in a new window)](https://www.bemyeyes.com/) to start. We’re also open-sourcing [OpenAI Evals(opens in a new window)](https://github.com/openai/evals), our framework for automated evaluation of AI model performance, to allow anyone to report shortcomings in our models to help guide further improvements.
 
+## Capabilities
+
 In a casual conversation, the distinction between GPT‑3.5 and GPT‑4 can be subtle. The difference comes out when the complexity of the task reaches a sufficient threshold—GPT‑4 is more reliable, creative, and able to handle much more nuanced instructions than GPT‑3.5.
 
 To understand the difference between the two models, we tested on a variety of benchmarks, including simulating exams that were originally designed for humans. We proceeded by using the most recent publicly-available tests (in the case of the Olympiads and AP free response questions) or by purchasing 2022–2023 editions of practice exams. We did no specific training for these exams. A minority of the problems in the exams were seen by the model during training, but we believe the results to be representative—see our [technical report(opens in a new window)](https://arxiv.org/abs/2303.08774) for details.
 
-internal reference
+internal reference [1](https://openai.com#citation-bottom-1)
 
 Estimated percentile lower bounds on 26 exams. The GPT-4 bars extend well above GPT-3.5 on several exams, including the Uniform Bar Exam. Bars overlap, so some results are obscured.
 
@@ -24,13 +26,19 @@ GPT-4 outperforms the English GPT-3.5 baseline in most of the languages tested. 
 
 We’ve also been using GPT‑4 internally, with great impact on functions like support, sales, content moderation, and programming. We also are using it to assist humans in evaluating AI outputs, starting the second phase in our [alignment strategy](https://openai.com/index/our-approach-to-alignment-research/).
 
+### Visual inputs
+
 GPT‑4 can accept a prompt of text and images, which—parallel to the text-only setting—lets the user specify any vision or language task. Specifically, it generates text outputs (natural language, code, etc.) given inputs consisting of interspersed text and images. Over a range of domains—including documents with text and photographs, diagrams, or screenshots—GPT‑4 exhibits similar capabilities as it does on text-only inputs. Furthermore, it can be augmented with test-time techniques that were developed for text-only language models, including few-shot and [chain-of-thought(opens in a new window)](https://arxiv.org/abs/2201.11903) prompting. Image inputs are still a research preview and not publicly available.
 
 We preview GPT‑4’s performance by evaluating it on a narrow suite of standard academic vision benchmarks. However, these numbers do not fully represent the extent of its capabilities as we are constantly discovering new and exciting tasks that the model is able to tackle. We plan to release further analyses and evaluation numbers as well as thorough investigation of the effect of test-time techniques soon.
 
-internal footnote
+internal footnote[A](https://openai.com#citation-bottom-A)
+
+### Steerability
 
 We’ve been working on each aspect of the plan outlined in our post about [defining the behavior of AIs](https://openai.com/index/how-should-ai-systems-behave/), including steerability. Rather than the classic ChatGPT personality with a fixed verbosity, tone, and style, developers (and soon ChatGPT users) can now prescribe their AI’s style and task by describing those directions in the “system” message. System messages allow API users to significantly customize their users’ experience [within bounds(opens in a new window)](https://platform.openai.com/docs/usage-policies). We will keep making improvements here (and particularly know that system messages are the easiest way to “jailbreak” the current model, i.e., the adherence to the bounds is not perfect), but we encourage you to try it out and let us know what you think.
+
+## Limitations
 
 Despite its capabilities, GPT‑4 has similar limitations as earlier GPT models. Most importantly, it still is not fully reliable (it “hallucinates” facts and makes reasoning errors). Great care should be taken when using language model outputs, particularly in high-stakes contexts, with the exact protocol (such as human review, grounding with additional context, or avoiding high-stakes uses altogether) matching the needs of a specific use-case.
 
@@ -52,6 +60,8 @@ GPT‑4 generally lacks knowledge of events that have occurred after the vast ma
 
 GPT‑4 can also be confidently wrong in its predictions, not taking care to double-check work when it’s likely to make a mistake. Interestingly, the base pre-trained model is highly calibrated (its predicted confidence in an answer generally matches the probability of being correct). However, through our current post-training process, the calibration is reduced.
 
+## Risks & mitigations
+
 We’ve been iterating on GPT‑4 to make it safer and more aligned from the beginning of training, with efforts including selection and filtering of the pretraining data, evaluations and expert engagement, model safety improvements, and monitoring and enforcement.
 
 GPT‑4 poses similar risks as previous models, such as generating harmful advice, buggy code, or inaccurate information. However, the additional capabilities of GPT‑4 lead to new risk surfaces. To understand the extent of these risks, we engaged over 50 experts from domains such as AI alignment risks, cybersecurity, biorisk, trust and safety, and international security to adversarially test the model. Their findings specifically enabled us to test model behavior in high-risk areas which require expertise to evaluate. Feedback and data from these experts fed into our mitigations and improvements for the model; for example, we’ve collected additional data to improve GPT‑4’s ability to refuse requests on how to synthesize dangerous chemicals.
@@ -66,11 +76,15 @@ Overall, our model-level interventions increase the difficulty of eliciting bad 
 
 GPT‑4 and successor models have the potential to significantly influence society in both beneficial and harmful ways. We are collaborating with external researchers to improve how we understand and assess potential impacts, as well as to build evaluations for dangerous capabilities that may emerge in future systems. We will soon share more of our thinking on the potential social and economic impacts of GPT‑4 and other AI systems.
 
+## Training process
+
 Like previous GPT models, the GPT‑4 base model was trained to predict the next word in a document, and was trained using publicly available data (such as internet data) as well as data we’ve licensed. The data is a web-scale corpus of data including correct and incorrect solutions to math problems, weak and strong reasoning, self-contradictory and consistent statements, and representing a great variety of ideologies and ideas.
 
 So when prompted with a question, the base model can respond in a wide variety of ways that might be far from a user’s intent. To align it with the user’s intent within guardrails, we fine-tune the model’s behavior using reinforcement learning with human feedback ([RLHF](https://openai.com/index/learning-from-human-preferences/)).
 
 Note that the model’s capabilities seem to come primarily from the pre-training process—RLHF does not improve exam performance (without active effort, it actually degrades it). But steering of the model comes from the post-training process—the base model requires prompt engineering to even know that it should answer the questions.
+
+### Predictable scaling
 
 A large focus of the GPT‑4 project has been building a deep learning stack that scales predictably. The primary reason is that, for very large training runs like GPT‑4, it is not feasible to do extensive model-specific tuning. We developed infrastructure and optimization that have very predictable behavior across multiple scales. To verify this scalability, we accurately predicted in advance GPT‑4’s final loss on our internal codebase (not part of the training set) by extrapolating from models trained using the same methodology but using 10,000x less compute:
 
@@ -82,6 +96,8 @@ Accuracy falls from Ada through GPT-3.5, then rises sharply to 100 for GPT-4.
 
 We believe that accurately predicting future machine learning capabilities is an important part of safety that doesn’t get nearly enough attention relative to its potential impact (though we’ve been encouraged by efforts across several institutions). We are scaling up our efforts to develop methods that provide society with better guidance about what to expect from future systems, and we hope this becomes a common goal in the field.
 
+## OpenAI Evals
+
 We’re open-sourcing [OpenAI Evals(opens in a new window)](https://github.com/openai/evals), our software framework for creating and running benchmarks for evaluating models like GPT‑4, while inspecting their performance sample by sample. We use Evals to guide development of our models (both identifying shortcomings and preventing regressions), and our users can apply it for tracking performance across model versions (which will now be coming out regularly) and evolving product integrations. For example, Stripe has used Evals to complement their human evaluations to measure the accuracy of their GPT‑powered documentation tool.
 
 Because the code is all open-source, Evals supports writing new classes to implement [custom evaluation logic(opens in a new window)](https://github.com/openai/evals/blob/main/docs/custom-eval.md). In our own experience, however, many benchmarks follow one of a few “templates,” so we have also [included the templates(opens in a new window)](https://github.com/openai/evals/blob/main/docs/eval-templates.md) that have been most useful internally (including a template for “model-graded evals”—we’ve found that GPT‑4 is surprisingly capable of checking its own work). Generally the most effective way to [build a new eval(opens in a new window)](https://github.com/openai/evals/blob/main/docs/build-eval.md) will be to instantiate one of these templates along with providing data. We’re excited to see what others can build with these templates and with Evals more generally.
@@ -90,9 +106,13 @@ We are hoping Evals becomes a vehicle to share and crowdsource benchmarks, repre
 
 We invite everyone to use Evals to test our models and submit the most interesting examples. We believe that Evals will be an integral part of the process for using and building on top of our models, and we welcome [direct contributions, questions, and feedback(opens in a new window)](https://github.com/openai/evals).
 
+## ChatGPT Plus
+
 ChatGPT Plus subscribers will get GPT‑4 access on [chatgpt.com(opens in a new window)](https://chatgpt.com) with a usage cap. We will adjust the exact usage cap depending on demand and system performance in practice, but we expect to be severely capacity constrained (though we will scale up and optimize over upcoming months).
 
 Depending on the traffic patterns we see, we may introduce a new subscription level for higher-volume GPT‑4 usage; we also hope at some point to offer some amount of free GPT‑4 queries so those without a subscription can try it too.
+
+## API
 
 To get access to the GPT‑4 API (which uses the same [ChatCompletions API(opens in a new window)](https://platform.openai.com/docs/guides/chat/chat-vs-completions) as gpt-3.5-turbo), please [sign up for our waitlist](https://openai.com/waitlist/gpt-4/). We will start inviting some developers today, and scale up gradually to balance capacity with demand. If you are a researcher studying the societal impact of AI or AI alignment issues, you can also apply for subsidized access via our [Researcher Access Program](https://openai.com/form/researcher-access-program/).
 
@@ -100,13 +120,19 @@ Once you have access, you can make text-only requests to the gpt-4 model (image 
 
 gpt-4 has a context length of 8,192 tokens. We are also providing limited access to our 32,768–context (about 50 pages of text) version, gpt-4-32k, which will also be updated automatically over time (current version gpt-4-32k-0314, also supported until June 14). Pricing is $0.06 per 1K prompt tokens and $0.12 per 1k completion tokens. We are still improving model quality for long context and would love feedback on how it performs for your use-case. We are processing requests for the 8K and 32K engines at different rates based on capacity, so you may receive access to them at different times.
 
+## Conclusion
+
 We look forward to GPT‑4 becoming a valuable tool in improving people’s lives by powering many applications. There’s still a lot of work to do, and we look forward to improving this model through the collective efforts of the community building on top of, exploring, and contributing to the model.
+
+## Appendix
 
 Example of MMLU questions, translated into other languages. Note, we use consistent choice tokens (A–D):
 
 ## Footnotes
 
 ## References
+
+1. 1 P. Arredondo (Casetext/Stanford CodeX), D. Katz (Stanford CodeX), M. Bommarito (Stanford CodeX), S. Gao (Casetext). Further analysis is available [in the paper(opens in a new window)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4389233).
 
 ## Author
 

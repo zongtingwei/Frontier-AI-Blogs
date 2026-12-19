@@ -46,8 +46,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;28 | [企业的未来：AI 进入组织架构的三种方式](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) | [↗](https://openai.com/index/the-future-of-the-firm) |
-| 2026&#8209;10&#8209;01 | [永恒的补充：论AI在“深度文明”与“宽度文明”中的角色](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) | [↗](https://openai.com/index/the-eternal-complement) |
+| 2026&#8209;10&#8209;28 | [The future of the firm](https://openai.com/index/the-future-of-the-firm) | [↗](https://openai.com/index/the-future-of-the-firm) |
+| 2026&#8209;10&#8209;01 | [The eternal complement](https://openai.com/index/the-eternal-complement) | [↗](https://openai.com/index/the-eternal-complement) |
 
 </details>
 

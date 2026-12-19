@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:27.503Z",
+  "sitemap_lastmod": "2026-12-18T16:06:41.411Z",
   "title": "Introducing ChatGPT agent: bridging research and action",
   "published_at": "2025-07-17",
-  "last_attempt_at": "2026-12-13T10:06:25+00:00",
+  "last_attempt_at": "2026-12-19T02:21:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-agent",
@@ -24,27 +24,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "dc380359c2469126d659a497636fe7ae418bad33ef543ce5441baa0727413d14",
-  "word_count": 3300,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "At the core of this new capability is a unified agentic system. It brings together three strengths of earlier breakthroughs: Operator’s ability to interact with websites, deep research’s skill in synthesizing information, and ChatGPT’s intelligence and conversational fluency.",
-    "productivity": "At work, you can automate repetitive tasks, like converting screenshots or dashboards into presentations composed of editable vector elements"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "20ce6bf83d88d693415ddc130f6a1e8497366ab31e7d2e1d4b8d24273295a84e",
+  "word_count": 3262,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-chatgpt-agent",
-  "last_checked_at": "2026-12-13T10:06:28+00:00",
+  "last_checked_at": "2026-12-19T02:21:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:47+00:00",
-  "content_updated_at": "2026-11-13T05:10:47+00:00",
+  "content_updated_at": "2026-12-19T02:21:05+00:00",
   "path": "articles/openai/2025/b074ccdb2d9ec0277b65",
   "feed_published_at": "2025-07-17",
-  "classification_input_hash": "342dbae33764cec5ef79487fffd075af3b19f0ee2834f417e25dd1205559e625",
   "aliases": [],
   "resource_links": [
     {

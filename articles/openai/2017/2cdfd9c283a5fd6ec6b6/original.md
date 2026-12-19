@@ -10,9 +10,13 @@ We’ve created a robotics system, trained entirely in simulation and deployed o
 
 Illustration: Ben Barry
 
+## Algorithms
+
 Last month, we showed an [earlier version(opens in a new window)](https://blog.openai.com/spam-detection-in-the-physical-world/) of this robot where we’d trained its vision system using [domain randomization(opens in a new window)](https://arxiv.org/abs/1703.06907), that is, by showing it simulated objects with a variety of color, backgrounds, and textures, without the use of any real images.
 
 Now, we’ve developed and deployed a new algorithm, [one-shot imitation learning(opens in a new window)](https://arxiv.org/abs/1703.07326), allowing a human to communicate how to do a new task by performing it in [VR(opens in a new window)](https://en.wikipedia.org/wiki/Virtual_reality). Given a single demonstration, the robot is able to solve the same task from an arbitrary starting configuration.
+
+## General procedure
 
 ![Stacking Demo](https://images.ctfassets.net/kftzwdyauwt9/7c8cee91-0a4e-4a47-9ed2bd64af2c/9a783be91492634924703c801a653fbd/stacking_demo.gif?w=3840&q=90&fm=webp)
 
@@ -27,6 +31,8 @@ The imitation network observes a demonstration, processes it to infer the intent
 The network learns this from the distribution of training examples. It is trained on dozens of different tasks with thousands of demonstrations for each task. Each training example is a pair of demonstrations that perform the same task. The network is given the entirety of the first demonstration and a single observation from the second demonstration. We then use supervised learning to predict what action the demonstrator took at that observation. In order to predict the action effectively, the robot must learn how to infer the relevant portion of the task from the first demonstration.
 
 Applied to block stacking, the training data consists of pairs of trajectories that stack blocks into a matching set of towers in the same order, but start from different start states. In this way, the imitation network learns to match the demonstrator’s ordering of blocks and size of towers without worrying about the relative location of the towers.
+
+## Block stacking
 
 The task of creating color-coded stacks of blocks is simple enough that we were able to solve it with a scripted policy in simulation. We used the scripted policy to generate the training data for the imitation network. At test time, the imitation network was able to parse demonstrations produced by a human, even though it had never seen messy human data before.
 

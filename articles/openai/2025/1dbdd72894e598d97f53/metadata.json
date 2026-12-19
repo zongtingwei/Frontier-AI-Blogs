@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T03:25:34.892Z",
+  "sitemap_lastmod": "2026-12-18T16:38:41.143Z",
   "title": "Unify engineers growth by using the right model for every task",
   "published_at": "2025-06-24",
-  "last_attempt_at": "2026-12-13T10:06:30+00:00",
+  "last_attempt_at": "2026-12-19T02:21:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/unify",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "079e10ebe73e7b7c3da400769a7d0c9c44c290bf4cd23bc2277ffe34278fae25",
-  "word_count": 851,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The team evaluated OpenAI o3 against other open-source models. o3 stood out for its two- to three-turn reasoning",
-    "productivity": "it detects high-signal events from publicly available sources, like new hires or stack changes and uses multi-agent workflows to surface strategic insights"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e33b91c84ab62f711df8c4bf42eb62e33aab3f97f59b91b6a103ca2935d362e3",
+  "word_count": 868,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/unify",
-  "last_checked_at": "2026-12-13T10:06:32+00:00",
+  "last_checked_at": "2026-12-19T02:21:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:54+00:00",
-  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-12-19T02:21:06+00:00",
   "path": "articles/openai/2025/1dbdd72894e598d97f53",
   "feed_published_at": "2025-06-24",
-  "classification_input_hash": "8d5ced38808d6e7a5c68ac34d562b48ff644eadb30927e6aa99a180441ee0b38",
   "aliases": [],
   "resource_links": [
     {

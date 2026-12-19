@@ -37,9 +37,9 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;16 | [Deutsche Telekom 借 OpenAI 模型与 Codex 打造通话内实时翻译](../../../articles/openai/2026/b9e09e746230010f2793/README.md) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) |
-| 2026&#8209;12&#8209;15 | [动态怪机编程：AI 模型在漏洞利用运行时自适应定制载荷](../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) |
+| 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | [↗](https://openai.com/index/dynamic-weird-machine-programming) |
 | 2026&#8209;12&#8209;15 | [OpenAI 企业 AI 报告：2026 年使用加速增长，企业与前沿公司差距扩大](../../../articles/openai/2026/297804c941d40c1c012f/README.md) | [↗](https://openai.com/index/enterprise-ai-in-2027) |
-| 2026&#8209;12&#8209;14 | [Skydive：ChatGPT 桌面端实时电脑操作功能介绍](../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) | [↗](https://openai.com/index/meet-skydive) |
+| 2026&#8209;12&#8209;14 | [Meet Skydive](https://openai.com/index/meet-skydive) | [↗](https://openai.com/index/meet-skydive) |
 | 2026&#8209;12&#8209;14 | [Ollive AI 用 Decisions API 和 Codex 为 AI 责任构建保险层](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) |
 | 2026&#8209;12&#8209;14 | [MIXI 团队使用 Codex 构建软件的实践案例](../../../articles/openai/2026/be7dd943d58146611d41/README.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) |
 | 2026&#8209;12&#8209;14 | [CodeRabbit 设计师用 Codex 将设计直接推进到生产](../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) |
@@ -65,7 +65,7 @@
 | 2026&#8209;11&#8209;17 | [Astra for Law 法律智能评测成绩与使用场景更新](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
 | 2026&#8209;11&#8209;16 | [OpenAI 宣布第一阶段嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 | 2026&#8209;11&#8209;09 | [OpenAI 介绍 Control Room 研究推理集中管控系统](../../../articles/openai/2026/952d2516af2e905436ad/README.md) | [↗](https://openai.com/index/control-room) |
-| 2026&#8209;11&#8209;05 | [GPT‑6 Cyber发布：OpenAI官方介绍对齐网络安全智能体的能力与防护措施](../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) |
+| 2026&#8209;11&#8209;05 | [GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents](https://openai.com/index/introducing-gpt-6-cyber) | [↗](https://openai.com/index/introducing-gpt-6-cyber) |
 
 </details>
 

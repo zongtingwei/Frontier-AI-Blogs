@@ -29,6 +29,8 @@ ChatGPT can help you stay informed and feel more confident managing your finance
 
 Starting today, we’re rolling out the ability for Pro users in the U.S. to connect their financial accounts in ChatGPT on web and iOS, with support for more than 12,000 financial institutions. We’ll learn and improve from early use before rolling it out to Plus, with the goal of making it available to everyone.
 
+## How to get started
+
 *Connect your financial information*
 
 To get started, open Finances from the sidebar in ChatGPT and select ‘Get started’ or start a conversation from anywhere in ChatGPT by saying ‘@Finances, connect my accounts’.
@@ -47,7 +49,11 @@ That broader context is part of what makes this experience useful – instead of
 
 ## With Finances connected
 
+## From answers to action, with ecosystem partners like Intuit
+
 The vision for ChatGPT is to go beyond answering questions to help users take action towards improving their financial lives, and we’re working with trusted ecosystem partners like Intuit to do this. For example, a user could go from getting a credit card recommendation to understanding their approval odds and submitting an application, or from asking about tax implications of a stock sale to getting a trusted tax estimate and scheduling a session with a live, local tax expert, powered by Intuit and all inside ChatGPT.
+
+## Keeping your information private and secure
 
 Your financial data is sensitive, and we have built this experience to respect your privacy and ensure that you’re in control of your information.
 
@@ -63,6 +69,8 @@ You are always in control of your information:
 
 To further secure your ChatGPT account, you can [<u>enable multi-factor authentication (MFA)</u>(opens in a new window)](https://chatgpt.com#settings/Security), which adds an extra layer of protection to help prevent unauthorized access.
 
+## Designed and evaluated for accuracy and quality
+
 Conversations with connected financial accounts default to [<u>GPT‑5.5 Thinking</u>](https://openai.com/index/introducing-gpt-5-5/), our latest reasoning model in ChatGPT.
 
 Financial questions are personal, complex, and highly context-dependent. A helpful response needs to account for someone’s income, spending, balances, debts, goals, and timing, while being clear about uncertainty, assumptions, and when more information is needed.
@@ -74,6 +82,8 @@ GPT‑5.5 Thinking outperforms earlier models on complex personal finance tasks.
 \* Personal finance benchmark score across challenging finance tasks. This is a weighted composite of expert-graded response quality and response accuracy; higher is better. GPT‑5.5 Thinking, the default model in Finances, scored 79 out of 100 across the benchmark. GPT‑5.5 Pro scored 82.5 out of 100.
 
 This benchmark gives us a clearer way to measure progress, and we will continue to improve how ChatGPT handles complex personal finance tasks over time.
+
+## What our ChatGPT Pro community testers are saying
 
 ## Keep reading
 

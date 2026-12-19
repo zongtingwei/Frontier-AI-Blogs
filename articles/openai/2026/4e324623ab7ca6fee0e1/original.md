@@ -26,11 +26,13 @@ Delivery speed
 
 Weeks to build and launch the ChatGPT plugin
 
-Travelers increasingly turn to AI to decide where to stay, often shortlisting hotels or building an entire itinerary before they ever visit a hotel website. Through its partnership with Accenture Song, Radisson Hotel Group is using OpenAI technology to reach guests earlier in that planning journey. The [<u>Radisson Hotels ChatGPT plugin</u>(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b) helps travelers compare hotels and explore travel options through an interactive experience, and early results show booking conversion approximately 1.5 times that of Radisson’s organic search. Alongside the plugin, Radisson is among the hospitality pioneers running [<u>sponsored advertising in ChatGPT</u>(opens in a new window)](https://ads.openai.com/), bringing its branded plugin and paid advertising together as part of an integrated discovery strategy.
+Travelers increasingly turn to AI to decide where to stay, often shortlisting hotels or building an entire itinerary before they ever visit a hotel website. Through its partnership with Accenture Song, Radisson Hotel Group is using OpenAI technology to reach guests earlier in that planning journey. The [<u>Radisson Hotels ChatGPT plugin</u>(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b) helps travelers compare hotels and explore travel options through an interactive experience, and early results show booking conversion approximately 1.5 times that of Radisson’s organic search. Alongside the plugin, Radisson is among the hospitality pioneers running [<u>sponsored advertising in ChatGPT</u>](https://openai.com/ads/), bringing its branded plugin and paid advertising together as part of an integrated discovery strategy.
 
 “AI is radically transforming how people search for and book hotel stays, and we are committed to being at the forefront of this shift. With Accenture and OpenAI, we are reimagining hotel discovery for the next generation of travelers, meeting guests in the planning moment with a branded experience that makes it easier to find, compare, and book Radisson Hotels properties.”
 
 “We want guests to move naturally from a travel idea to a hotel they can book with confidence. Working with Accenture Song and OpenAI, we are bringing our branded app and sponsored advertising together in ChatGPT as part of one discovery strategy. Our focus is to connect those conversations to our direct booking experience, making the journey easier for guests and building a channel we can develop as travel planning evolves.”
+
+## A new front door for hotel discovery
 
 Radisson Hotel Group brings together ten distinctive hotel brands across EMEA and APAC, with more than 1,640 hotels in operation and under development. For the past seven years, Accenture has helped Radisson grow bookings through its direct digital channel, combining digital media strategy and execution with a transformation roadmap for its core digital capabilities. A stronger direct digital channel helps Radisson attract guests more efficiently and build relationships that encourage repeat stays. For hotel owners, this translates into stronger commercial performance and greater long-term value from their partnership with Radisson Hotel Group.
 
@@ -49,6 +51,8 @@ With the help of agentic development, the team built and launched the Radisson H
 Early results from the Radisson Hotels plugin in ChatGPT show a visit-to-booking conversion rate approximately 1.5 times Radisson’s organic search for July–August 2026. The plugin gives travelers a direct path from conversational hotel discovery to Radisson’s own booking channel.
 
 A recent ChatGPT update means users no longer have to type @RadissonHotels before their query; if they have the plugin installed, ChatGPT will automatically show it whenever relevant. “If you’re planning a trip to Madrid, and there’s a new Radisson Hotel you might want to consider, now in ChatGPT it will just automatically work,” says Brittny Cantor, Agentic Commerce Lead at Accenture. “We’re really excited about that change to increase discoverability.”
+
+## Building for the next era of travel
 
 The plugin gives Radisson a new way to reach travelers organically in ChatGPT. Radisson is also among the hospitality pioneers launching sponsored advertising campaigns in ChatGPT as part of an integrated discovery strategy. Since launching in July, its campaigns have expanded into additional markets across Europe and beyond. More than half of the campaign’s recorded checkout and booking events were attributed through view-through measurement, extending Radisson’s assessment of discovery beyond direct ad clicks.
 

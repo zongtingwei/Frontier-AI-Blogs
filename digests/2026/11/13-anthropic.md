@@ -47,7 +47,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;04 | [Anthropic 生物学实验室用 Claude 解析原核生物 vault 颗粒首个三维结构](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |
 | 2026&#8209;11&#8209;02 | [用消息线程加快长时间运行的智能体](../../../articles/anthropic/2026/b22d8c99fffc95fe1ddb/README.md) | [↗](https://claude.com/resources/articles/message-threads) |
-| 2026&#8209;11&#8209;02 | [大语言模型可证明推理的研究进展](../../../articles/anthropic/2026/43862ef771dfba655e31/README.md) | [↗](https://www.anthropic.com/research/provable-inference) |
+| 2026&#8209;11&#8209;02 | [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference) | [↗](https://www.anthropic.com/research/provable-inference) |
 
 </details>
 

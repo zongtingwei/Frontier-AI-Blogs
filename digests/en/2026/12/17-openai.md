@@ -33,9 +33,9 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;16 | [How Deutsche Telekom turns conversation into connection](../../../../articles/openai/2026/b9e09e746230010f2793/README.en.md) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | [Chinese](../../../../articles/openai/2026/b9e09e746230010f2793/README.md) |
-| 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming: AI Models Adapt Payloads at Exploit Runtime](../../../../articles/openai/2026/e86aae62215a24bc76a7/README.en.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) | [Chinese](../../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) |
+| 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming](../../../../articles/openai/2026/e86aae62215a24bc76a7/original.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) | — |
 | 2026&#8209;12&#8209;15 | [AI use is accelerating. So is the gap between companies.](../../../../articles/openai/2026/297804c941d40c1c012f/README.en.md) | [↗](https://openai.com/index/enterprise-ai-in-2027) | [Chinese](../../../../articles/openai/2026/297804c941d40c1c012f/README.md) |
-| 2026&#8209;12&#8209;14 | [Meet Skydive](../../../../articles/openai/2026/db0dc8bb8f4891559202/README.en.md) | [↗](https://openai.com/index/meet-skydive) | [Chinese](../../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) |
+| 2026&#8209;12&#8209;14 | [Meet Skydive](../../../../articles/openai/2026/db0dc8bb8f4891559202/original.md) | [↗](https://openai.com/index/meet-skydive) | — |
 | 2026&#8209;12&#8209;14 | [Ollive AI keeps agents in check with the Decisions API and Codex](../../../../articles/openai/2026/cf43bdf1328935a67eb6/README.en.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | [Chinese](../../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) |
 | 2026&#8209;12&#8209;14 | [How teams across MIXI build software with Codex](../../../../articles/openai/2026/be7dd943d58146611d41/README.en.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) | [Chinese](../../../../articles/openai/2026/be7dd943d58146611d41/README.md) |
 | 2026&#8209;12&#8209;14 | [At CodeRabbit, a designer turns ideas into software with Codex](../../../../articles/openai/2026/5410625b4f9dcddccce5/README.en.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) | [Chinese](../../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) |
@@ -61,7 +61,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;11&#8209;17 | [Astra for Law legal intelligence benchmark results and use cases update](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
 | 2026&#8209;11&#8209;16 | [Our first phase of embedded assessments](../../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
 | 2026&#8209;11&#8209;09 | [Control Room](../../../../articles/openai/2026/952d2516af2e905436ad/README.en.md) | [↗](https://openai.com/index/control-room) | [Chinese](../../../../articles/openai/2026/952d2516af2e905436ad/README.md) |
-| 2026&#8209;11&#8209;05 | [GPT-6 Cyber launch: OpenAI details capabilities and safeguards of its aligned cybersecurity agent](../../../../articles/openai/2026/14e90e72d3401ddf817f/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) | [Chinese](../../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) |
+| 2026&#8209;11&#8209;05 | [GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents](../../../../articles/openai/2026/14e90e72d3401ddf817f/original.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) | — |
 
 </details>
 

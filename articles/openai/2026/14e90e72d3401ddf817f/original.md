@@ -81,7 +81,7 @@ We used feedback from Dragos to refine our safeguards, aiming to block harmful a
 
 GPT‑6 Cyber is initially available through the API and Codex to a select group of approved Daybreak Red customers. We will progressively expand access to all Daybreak Red customers soon, and are also making GPT‑5.6 Cyber available to all Daybreak Red customers. We’re also expanding Daybreak Blue alpha access for GPT‑6 Astra to more organizations and individual security researchers; [let us know(opens in a new window)](https://docs.google.com/forms/d/e/1FAIpQLSdQu8mNYXDpUW_0kRS6JBWBPMWfUjjxi6xLi8AkFPObLupkpg/viewform) if you’re interested.
 
-New users and organizations can [apply for Daybreak](https://openai.com/daybreak/) and get started with our [cyber skills, products, and partners](https://openai.com/business/solutions/cybersecurity/).
+New users and organizations can [apply for Daybreak](https://openai.com/daybreak/access/#for-my-organization) and get started with our [cyber skills, products, and partners](https://openai.com/business/solutions/cybersecurity/).
 
 ## Author
 

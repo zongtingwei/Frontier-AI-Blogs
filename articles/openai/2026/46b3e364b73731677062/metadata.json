@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:24.779Z",
+  "sitemap_lastmod": "2026-12-18T16:07:14.979Z",
   "title": "GPT‑5.3 Instant: Smoother, more useful everyday conversations",
   "published_at": "2026-03-03",
-  "last_attempt_at": "2026-12-13T10:05:16+00:00",
+  "last_attempt_at": "2026-12-19T02:20:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-3-instant",
@@ -23,25 +23,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e41544c4d9685032932c4997324570571d801fd3cb13be92d05bb6edfb95ed38",
-  "word_count": 966,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑5.3 Instant reduces hallucination rates by 26.8% when using the web"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f7d7d38913e0f138c8b05726feb7bc758aa0fd4c34de230849d24571059a83bf",
+  "word_count": 989,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/gpt-5-3-instant",
-  "last_checked_at": "2026-12-13T10:05:19+00:00",
+  "last_checked_at": "2026-12-19T02:20:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:38+00:00",
-  "content_updated_at": "2026-11-13T05:06:38+00:00",
+  "content_updated_at": "2026-12-19T02:20:38+00:00",
   "path": "articles/openai/2026/46b3e364b73731677062",
   "feed_published_at": "2026-03-03",
-  "classification_input_hash": "d4da65ded76ad474ca1d2fd6e72ffd4645efeae3257780ce8b4c58f285e12a5d",
   "aliases": [],
   "resource_links": [
     {

@@ -27,7 +27,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;19 | [Prompting GPT-Live for languages and regional accents](../../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.en.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) | [Chinese](../../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) |
 | 2026&#8209;11&#8209;17 | [Astra for Law legal intelligence benchmark results and use cases update](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
-| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.en.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | [Chinese](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) |
+| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../../articles/openai/2026/991ad48e8559b2fefa9f/original.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | — |
 
 </details>
 
@@ -45,6 +45,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2021&#8209;01&#8209;25 | [Scaling Kubernetes to 7,500 Nodes: OpenAI&#x27;s Large-Scale Cluster Operations Experience](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.en.md) | [↗](https://openai.com/index/scaling-kubernetes-to-7500-nodes) | [Chinese](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.md) |
+| 2021&#8209;01&#8209;25 | [Scaling Kubernetes to 7,500 nodes](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/original.md) | [↗](https://openai.com/index/scaling-kubernetes-to-7500-nodes) | — |
 
 </details>

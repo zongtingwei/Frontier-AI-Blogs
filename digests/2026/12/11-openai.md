@@ -37,7 +37,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2023&#8209;12&#8209;14 | [弱监督到强模型泛化：OpenAI superalignment 研究方向介绍](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
+| 2023&#8209;12&#8209;14 | [Weak-to-strong generalization](https://openai.com/index/weak-to-strong-generalization) | [↗](https://openai.com/index/weak-to-strong-generalization) |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2023&#8209;08&#8209;15 | [OpenAI 博客介绍用 GPT-4 进行内容审核与政策迭代](../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) |
+| 2023&#8209;08&#8209;15 | [Using GPT‑4 for content moderation](https://openai.com/index/using-gpt-4-for-content-moderation) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) |
 
 </details>
 
@@ -73,7 +73,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2021&#8209;07&#8209;28 | [Triton 1.0 发布：面向神经网络的开源类 Python GPU 编程语言](../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) | [↗](https://openai.com/index/triton) |
+| 2021&#8209;07&#8209;28 | [Introducing Triton: Open-source GPU programming for neural networks](https://openai.com/index/triton) | [↗](https://openai.com/index/triton) |
 
 </details>
 

@@ -31,6 +31,8 @@ It didn’t just take brighter minds to see farther. It took a larger bureaucrac
 
 ![James Webb telescope and supporting civilization](https://images.ctfassets.net/kftzwdyauwt9/5G9bp7wFN0Av3uecNujFIV/021258f790caaaa8a15863de5561ffc0/02-source-image.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
+## Progress needs a support system
+
 We question more than we can investigate. We design more experiments than we can run. We dream up creative possibilities faster than we can realize them. And across many fields: the further we advance, the more complicated it becomes to build what we imagine.
 
 [<u>Nick Bloom and his coauthors</u>(opens in a new window)](https://web.stanford.edu/~chadj/IdeaPF.pdf) studied research productivity across the American economy. Sustaining Moore’s law now requires more than eighteen times as many researchers as it did in the early 1970s. Economy-wide effective research effort rose twenty-three-fold from the 1930s, while measured research productivity fell by a factor of forty-one.
@@ -38,6 +40,8 @@ We question more than we can investigate. We design more experiments than we can
 The technician workforce is [<u>growing twice as fast</u>(opens in a new window)](https://ncses.nsf.gov/pubs/nsf25354/assets/data-tables/tables/nsf25354-tab050.pdf) as the scientists. The use of specialized equipment in science has [<u>doubled</u>(opens in a new window)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7017658) over four decades. A chip fab today is [<u>five times as costly</u>(opens in a new window)](https://www.congress.gov/crs_external_products/R/HTML/R47508.html)—and a much more sprawling operation—than thirty years ago.
 
 These statistics hint at a rising cost to further progress. The economy still advances because a vast increase in research enterprise has compensated for the declining yield of each unit.
+
+## The ingredients of progress
 
 That history should make us think differently about genius: not to be considered in a vacuum, but as one input to a production process. A brilliant hypothesis still needs evidence, instruments, and the means to carry it out. An idea isn’t yet progress without the machinery and the support staff to actualize it.
 
@@ -55,6 +59,8 @@ We sometimes imagine superintelligence as a billion Einsteins. But a civilizatio
 
 Like human intelligence, AI will be channeled toward both brilliant insight and institutional competence. The question is where it will spend the preponderance of its time.
 
+## The bottleneck today
+
 AI is already making execution less scarce. It writes the code, searches an unfamiliar literature, and turns a sketch into a working prototype. Ideas that once required a whole organization can increasingly be pursued by one ambitious person.
 
 Most aspiring filmmakers are never given two hundred million dollars to shoot their shot. Most game designers spend their entire careers implementing the creative visions of others. We try to promote the most gifted people but we inevitably miss out on talent. Viewed in this light, the intelligence age begins by complementing human ingenuity, giving more of us the support staff to build ideas of our own.
@@ -64,6 +70,8 @@ This could yield a profusion of idiosyncratic projects, with more creative work 
 But this may not be the end of the story. As AI grows capable of arriving at brilliant new insights on its own—which we might already be seeing in domains such as math—it supplies agendas as well as labor. Rather than implementing one human research program, it designs thousands of its own. AI geniuses explode the number of film concepts worth developing and hypotheses worth testing. Ideas abound faster than supporting infrastructure can absorb them.
 
 Today’s AI offers a long-awaited reprieve, where our good ideas finally get their due. Tomorrow there may be so many good ideas that we become more execution-starved than ever before.
+
+## Two civilizations
 
 We ultimately do not know whether the complements needed to make productive use of new insights will grow, shrink, or remain stable. How much intellectual progress can one make by thinking alone? How much bureaucracy does brilliance need?
 
@@ -80,6 +88,8 @@ Genius can also substitute for some of its complements. Einstein was able to thi
 And genius can maximize taste, choosing the best hypotheses to test and avoiding wasteful failures. If each additional genius increases the quality of the plan, even if ever-larger bureaucracies are needed, we would still invest heavily into genius precisely because execution is so expensive to squander on the wrong thing.
 
 Neither pathway will perfectly describe our actual future, but they can be thought of as two directional possibilities for our civilization.
+
+### A civilization of depth
 
 Intelligence can advance knowledge in three ways. It can <u>reason from principles</u>. It can draw <u>new insights from existing evidence</u>. Or it can <u>gather new evidence</u> by observing and intervening in the world.
 
@@ -106,6 +116,8 @@ Superintelligence might achieve a civilization of depth by understanding the pat
 If those efficiencies dominate, civilization could rapidly deepen its mastery over nature, with less need for institutional intelligence to govern vast new experimental apparatuses. Its physical footprint may stay small while its wisdom ripens.
 
 We humans have already understood so much about our universe without ever leaving home. The civilization of depth would be a continuation of that tradition.
+
+### A civilization of width
 
 But the demand for new evidence can overwhelm these efficiencies. Intelligence may cheapen each consultation with reality while discovering many more reasons to consult it. Better instruments open finer frontiers. Faster experiments can make additional experiments worthwhile.
 
@@ -139,6 +151,8 @@ The revolutions of agriculture and industry would look like the frenzied opening
 
 ![Conceptual graph of pace of progress over time: after AI, a civilization of depth accelerates while a civilization of width slows.](https://images.ctfassets.net/kftzwdyauwt9/6cGJOZyKF9yhDyH0AhFu9U/afe5239c9a60ae1c36458290184986c4/eternal-09.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
+## A place for human curiosity
+
 It may well be the case that future AI systems surpass humans in both the production of frontier insights and the coordination of resources needed to make those insights practically useful. But this possibility does not diminish the importance of human curiosity.
 
 First, our obligation to enlightenment remains, even if machines appear better at it. The universe may already contain minds far wiser than ours, with answers to scientific and moral questions beyond our comprehension. Yet we still try to understand the world ourselves. The arrival of another intelligence—even one we build ourselves—doesn’t change that. Until we know with certainty that humanity has nothing distinctive left to contribute, giving up wastes whatever we alone can add to the world. Our duty remains to keep asking and trying to answer.
@@ -156,9 +170,6 @@ Much of human intelligence today goes toward the unsung work of turning ideas in
 Our story to come—and the pace of its progress—depend on whether great minds need more of the world, or whether they do more with less.
 
 ![A person stands on a thin line between an orange cosmic spiral and a sweeping blue field of stars.](https://images.ctfassets.net/kftzwdyauwt9/43NJfTUsEJ1JviLHhMbD4O/8f9ec16b8a002a6a2fbe3fbaa65ae19f/eternal-11.png?w=3840&q=90&fm=webp) Made with ChatGPT
-
-- 2026
-- The Next Economy
 
 ## Authors
 

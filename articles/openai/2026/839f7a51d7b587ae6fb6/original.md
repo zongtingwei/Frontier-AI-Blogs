@@ -10,6 +10,8 @@ Each deployment starts with a specific job, such as resolving billing issues, su
 
 OpenAI works alongside each customer to identify each high-value workflow, connect the necessary knowledge and systems, establish permissions and policies, test the agent, and bring it into production. As the deployment expands, OpenAI and select systems integrators can continue to support it. Presence was developed in tight collaboration with OpenAI’s Research team, with generalized insights from every deployment informing ongoing research and product development and improving the product for all customers over time.
 
+## Available today for voice and chat agents
+
 Today, Presence supports real-time experiences across voice and chat, such as customer support, outbound sales, and high-risk internal workflows. A customer might use it to resolve a billing issue—from understanding the request and verifying the customer to looking up account information, applying company policy, and taking an approved action.
 
 Companies decide what remains consistent across deployments—such as policies, evaluations, and escalation rules—and what should change for each workflow or channel. This lets teams build on what works and expand to new use cases without starting over.
@@ -19,6 +21,8 @@ Presence brings together the components teams need to run agents in production: 
 Together, these components help teams connect company systems, define how agents should behave, evaluate performance, enforce policies, and manage changes after launch.
 
 ![OpenAI Presence interface mockup showing a customer support conversation and related tool action.](https://images.ctfassets.net/kftzwdyauwt9/7FgrwtDxicVhqi90R8xgcb/cd3875f42be331450c82ce2ee818cc68/openai-presence-still-1.png?w=3840&q=90&fm=webp)
+
+## Proven in leading enterprises
 
 Built through years of deploying agents with customers, Presence is an ambitious product shaped by the demands of mission-critical environments. Every deployment generated insights that continuously inform OpenAI research and product development, creating compounding benefits for customers.
 
@@ -30,6 +34,8 @@ Leading enterprises are also building on the same proven foundation:
 - SoftBank is testing natural Japanese-language customer conversations.
 - IAG is exploring timely support during high-demand events such as severe weather.
 
+## Built for trust before, during, and after launch
+
 Before a Presence deployment reaches users, teams can test it against common requests, edge cases, and higher-risk scenarios. Simulations and graders check whether it reached the right outcome, followed policy, used tools correctly, and escalated when appropriate. Guardrails can intervene when an interaction moves outside the company’s boundaries.
 
 ![OpenAI Presence interface screenshot showing simulation results for a new annual refund policy.](https://images.ctfassets.net/kftzwdyauwt9/2PPivatQqaXmZy1bHZcJyp/c592465f8ab09b351a2ea43c399abfbf/openai-presence-still-2.png?w=3840&q=90&fm=webp)
@@ -39,6 +45,8 @@ That work does not stop at launch. Production sessions, escalations, and quality
 Presence is also designed to learn with you—improving as your business, customers, and employees evolve while the business stays in control. Built on OpenAI’s world-class research, it continues to advance as our models and capabilities improve. When a use case goes beyond what the product supports today, OpenAI Forward Deployed Engineers (FDEs) and partners can work with the customer to bring it into production.
 
 ![OpenAI Presence interface screenshot showing production health metrics and customer intent analytics.](https://images.ctfassets.net/kftzwdyauwt9/XItm8mZ0le835zne22uio/28fd00d88e7c845d03e6add1198aebc3/openai-presence-still-3.png?w=3840&q=90&fm=webp)
+
+## Availability
 
 OpenAI Presence is available to eligible enterprise customers as a deployed product through a limited general availability program. Deployments are led by OpenAI Forward Deployed Engineers and select global systems integrators. Presence is not yet available as a self-serve product.
 

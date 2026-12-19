@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/intelligence-age/"
   ],
-  "sitemap_lastmod": "2026-12-04T21:44:10.722Z",
+  "sitemap_lastmod": "2026-12-18T02:41:19.565Z",
   "title": "The future of the firm",
   "published_at": "2026-10-28",
-  "last_attempt_at": "2026-12-05T00:39:17+00:00",
+  "last_attempt_at": "2026-12-19T02:19:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-future-of-the-firm",
@@ -26,22 +26,18 @@
     "https://www.hbs.edu/ris/Publication%20Files/Bernstein_TransparencyParadox_ASQ_June2012_cdaaee20-3a45-4a07-8867-9761a5d4b5e8.pdf"
   ],
   "language": "en-US",
-  "content_hash": "1bc33f0535d3abe56a4c3559a0a2fe1c328bc5ba021b85924cac0891eb68fd99",
-  "word_count": 6014,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "productive adoption of AI isn't instantaneous. When the models only do a subset of tasks, adoption may be easiest by ground-level employees"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1ec4ad1247f72a877045eb14b7149b3e6dc8901676c899c759a185c21fc553ca",
+  "word_count": 5419,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/the-future-of-the-firm",
-  "last_checked_at": "2026-12-05T00:39:23+00:00",
+  "last_checked_at": "2026-12-19T02:19:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:46+00:00",
-  "content_updated_at": "2026-12-05T00:39:23+00:00",
+  "content_updated_at": "2026-12-19T02:19:50+00:00",
   "path": "articles/openai/2026/e2ed7680c50ae3f074e0",
   "feed_published_at": "2026-10-28",
   "resource_links": [
@@ -69,6 +65,5 @@
   "page_published_at": null,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "98a446a1dd675855f821a5ff279986d8f47768374a7faac1362c6927d77b25cd"
+  "aliases": []
 }

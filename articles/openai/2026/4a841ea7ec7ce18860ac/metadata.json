@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-01T18:07:47.445Z",
+  "sitemap_lastmod": "2026-12-18T15:58:08.347Z",
   "title": "Introducing GPT‑5.3‑Codex‑Spark",
   "published_at": "2026-02-12",
-  "last_attempt_at": "2026-12-13T10:05:23+00:00",
+  "last_attempt_at": "2026-12-19T02:20:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
@@ -24,27 +24,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3950b810811d0970ea90e5584363cf27801786300a60303b4a5b768ebdbeabcd",
-  "word_count": 1076,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "On SWE-Bench Pro and Terminal-Bench 2.0, two benchmarks evaluating agentic software engineering capability, GPT‑5.3‑Codex‑Spark demonstrates strong performance",
-    "productivity": "With Codex-Spark, Codex now supports both long-running, ambitious tasks and getting work done in the moment."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "53e4cb6b26c2f0be08d097a3d092928fead3aaf7cce3ba5dfb85538b4f2d907a",
+  "word_count": 1074,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
-  "last_checked_at": "2026-12-13T10:05:24+00:00",
+  "last_checked_at": "2026-12-19T02:20:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:48+00:00",
-  "content_updated_at": "2026-11-13T05:06:48+00:00",
+  "content_updated_at": "2026-12-19T02:20:39+00:00",
   "path": "articles/openai/2026/4a841ea7ec7ce18860ac",
   "feed_published_at": "2026-02-12",
-  "classification_input_hash": "e9f21888e1125352efe9885e5c66077bd8dcd81567d26070d0b7fa27485195ab",
   "aliases": [],
   "resource_links": [
     {

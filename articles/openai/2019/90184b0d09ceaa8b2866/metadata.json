@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T01:54:15.642Z",
+  "sitemap_lastmod": "2026-12-18T02:37:40.057Z",
   "title": "Testing robustness against unforeseen adversaries",
   "published_at": "2019-08-22",
-  "last_attempt_at": "2026-12-08T08:19:46+00:00",
+  "last_attempt_at": "2026-12-19T02:21:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/testing-robustness",
@@ -30,25 +30,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "35ad836fc46f665808e7af2a720b3d70636e01b4d683c9d5b343f5fb06b60549",
-  "word_count": 1064,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a method to assess whether a neural network classifier can reliably defend against adversarial attacks not seen during training"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1316ec303e1635887f29c86eebc4729528aef462c3a7d34096202e2e19524b66",
+  "word_count": 944,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/testing-robustness",
-  "last_checked_at": "2026-12-08T08:19:48+00:00",
+  "last_checked_at": "2026-12-19T02:21:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:34+00:00",
-  "content_updated_at": "2026-11-13T05:09:34+00:00",
+  "content_updated_at": "2026-12-19T02:21:55+00:00",
   "path": "articles/openai/2019/90184b0d09ceaa8b2866",
   "feed_published_at": "2019-08-22",
-  "classification_input_hash": "96c3822c24a05963d7f370ce582efe9dfe78a936ad3d5e8b1827f7c22abc36b4",
   "aliases": [],
   "resource_links": [
     {

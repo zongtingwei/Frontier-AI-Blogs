@@ -20,6 +20,8 @@ This work builds on our partnership with the [American Federation of Teachers](h
 
 Get [verified(opens in a new window)](https://chatgpt.com/k12-verification) or learn more on our [website(opens in a new window)](https://chatgpt.com/plans/k12-teachers).
 
+## Key features
+
 ChatGPT for Teachers brings the most helpful tools in ChatGPT—like unlimited messages with GPT‑5.1 Auto, search, file uploads, connectors, and image generation—into a workspace where teachers can securely work with classroom materials and student information, collaborate with colleagues, and learn from other educators.
 
 ![“ChatGPT interface showing a group space titled ‘End of year exam prep.’ At the top, participant icons appear. A button shows ‘2 files.’ Below, the text field reads ‘New chat in End of year exam prep.’ Under it are two recent chats: one asking for ‘9th grade math quizzes’ and another titled ‘End of year lesson.’ The background has a colorful gradient.](https://images.ctfassets.net/kftzwdyauwt9/2bWVk4SzNnsWyJ8W3fivdJ/8e5f2121a83d9c567bee9635f1a4685c/BlogHero_16x9__1_.png?w=3840&q=90&fm=webp)
@@ -37,6 +39,8 @@ Here’s what it includes:
 
 The current free period runs through June 2028. After that, we may adjust pricing, but our goal is to keep ChatGPT for Teachers affordable for educators. If anything changes, we’ll give advance notice so teachers and schools can decide whether to continue.
 
+## How teachers already use ChatGPT
+
 To help teachers get started, we talked with educators who already use ChatGPT for classroom work. Here are a few examples they shared:
 
 Tripp Reed  |  [Try this now(opens in a new window)](https://chatgpt.com/?prompt=I+need+help+creating+a+%5Bsubject%5D+unit+based+on+the+attached+goals.+Please+come+up+with+a+plan+for+a+%5Bnumber%5D-day+unit+with+%5Blength%5D-minute+classes.+%5BAdd+additional+direction.%5D%0A%0A%5BUpload+docs%5D&openaicom-did=58207700-d5d0-4da0-be58-7fb87f2b67fc&openaicom_referred=true)
@@ -47,9 +51,13 @@ Coral Riley  |  [Try this now(opens in a new window)](https://chatgpt.com?prompt
 
 You can explore the full set of shared prompts on our [website(opens in a new window)](https://chatgpt.com/use-cases/high-school-teachers), or find them right inside ChatGPT.
 
+## Our growing work with U.S. schools
+
 To help guide how ChatGPT for Teachers rolls out to teachers across the U.S., we’re also working with our first cohort of leading districts representing nearly 150,000 teachers and staff. Together, we’re learning what supports teachers best at scale—districts are sharing real classroom needs and implementation insights. Their feedback will be used to help shape how we improve ChatGPT for Teachers and support teachers and schools over time.
 
 Cohort 1 includes: Capistrano Unified School District (CA), Dallas Independent School District (TX), Fairfax County Public Schools (VA), Fulton County Schools (GA), Houston Independent School District (TX), Humble Independent School District (TX), Idaho Digital Learning Alliance (ID), KIPP Miami Public Schools (FL), KIPP New Jersey Public Schools (NJ), KIPP Public Schools Northern California (CA), Lynwood Unified School District (CA), Prince William County Public Schools (VA), Region One Education Service Center (TX), School District U-46 (IL), Township High School District 211 (IL), and Waukee Community School District (IA). We are also working with the Delaware Department of Education, which has adopted ChatGPT for its employees and is supporting districts and charters statewide in exploring implementation for their educators.
+
+## Empowering teachers to lead
 
 Every student today is growing up with AI, and teachers play a central role in helping them learn how to use these tools responsibly and effectively. To support that work, educators need space to explore AI for themselves. ChatGPT for Teachers is built to help them do just that—offering practical, hands-on experience they can bring back to their classrooms. And by making it free for millions of educators, we hope to make it easier for all types of schools to benefit from safe, thoughtful uses of AI in learning.
 

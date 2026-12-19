@@ -26,7 +26,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;07 | [OpenAI介绍ChatGPT for Teens使用情况并推出College Planner与学习工具](../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) | [↗](https://openai.com/index/teens-learn-and-plan) |
+| 2026&#8209;10&#8209;07 | [Helping teens learn, plan, and shape the future of AI](https://openai.com/index/teens-learn-and-plan) | [↗](https://openai.com/index/teens-learn-and-plan) |
 
 </details>
 

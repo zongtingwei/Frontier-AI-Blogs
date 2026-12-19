@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-09T23:48:39.989Z",
+  "sitemap_lastmod": "2026-12-18T16:39:06.740Z",
   "title": "Using projects in ChatGPT",
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:01+00:00",
+  "last_attempt_at": "2026-12-19T02:20:30+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/projects",
   "description": "Learn how to use projects in ChatGPT to organize chats, files, and instructions, manage ongoing work, and collaborate more effectively.",
@@ -24,26 +24,21 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-04-10",
-  "content_hash": "481d0d7a969e071117c1a5d24e5428f4cfd4120090291c697e6b5eaccf036566",
-  "word_count": 639,
-  "tags": [
-    "productivity"
-  ],
+  "content_hash": "1cfdb4ff93bf8e430856409bddd5316e3b6b8612d7c1f4417ef715733d5a8f80",
+  "word_count": 645,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "productivity": "Projects help address this by keeping related materials—chats, files, and instructions—in one place. This creates a more stable working context"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/academy/projects",
-  "last_checked_at": "2026-12-13T10:05:04+00:00",
+  "last_checked_at": "2026-12-19T02:20:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:27+00:00",
-  "content_updated_at": "2026-11-13T05:15:27+00:00",
+  "content_updated_at": "2026-12-19T02:20:33+00:00",
   "path": "articles/openai/2026/6148aa28b40edbcce6af",
-  "classification_input_hash": "66a6c71d81f9fd91fedf42d1afbfba6fccf56671fb1e8df50c72b0e87970bb55",
   "aliases": [],
   "resource_links": [
     {

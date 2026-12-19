@@ -12,6 +12,8 @@ That’s where **workspace agents** in ChatGPT fit. They’re designed to be use
 
 If you’re new to agent building, let’s focus on the core concepts first so when you start building, you’ll know how to set up your workspace agent for consistent results.
 
+## What is an agent?
+
 Generally speaking, an agent is a system that carries out a task with three components: a trigger, a process that may include specialized skills, and tools or systems it can connect to.
 
 | **Component** | **Description** | **Examples** | 
@@ -31,6 +33,8 @@ For open-ended thinking, brainstorming, or exploratory writing, regular chat is 
 
 Agents are also different from traditional API workflows you may have built in the past. Traditional workflows in other tools are often **deterministic**, meaning each step is explicitly defined, and the system follows the same path each time unless you change the logic. Agents are more **probabilistic**. They still operate within instructions, tools, and guardrails, but they use a model to interpret context, make bounded decisions, and adjust how they move through the work.
 
+## Anatomy of an agent
+
 A helpful way to design a workspace agent is to break it into parts. Think about what you would clarify before handing work to a person: what they are responsible for, when they should begin, what should make them pause or stop, which tools and information they can use, the process they should follow, and the rules they must stay within. 
 
 An agent may require access to plugins. Learn more about [plugins in ChatGPT.](https://openai.com/business/plugins/)
@@ -45,6 +49,8 @@ See some examples of agent breakdowns below:
 | **Tools:** What systems or applications do you need access to? | Analytics tools and a shared summary document | Slack, ticketing system, and a summary document | CRM, email or Slack, and a pipeline tracker | 
 | **Governance:** What controls do you need? When should it stop and escalate? | Draft recommendations; approval required before budget changes | Create draft tickets; escalate high-priority issues; approval required before submission | Draft insights and recommendations; notify owners; no direct outreach without approval | 
 
+## Agent workflow examples
+
 The examples below can be thought of as **agent workflow patterns**: common, repeatable patterns of work that show up across teams and functions. Each one represents a core type of workflow an agent can carry out. The specific tools, data, and outputs may vary, but the underlying pattern stays consistent.
 
 | **Workflow** | **How it works** | **Example use cases** | 
@@ -55,11 +61,15 @@ The examples below can be thought of as **agent workflow patterns**: common, rep
 | **Content creation** Create or update content, then tailor it for a specific audience or channel. | 1) Generate first draft from notes or source material 2) Edit for tone and accuracy 3) Tailor to audience and channel 4) Publish or send | **Marketing:** Turn a brief into campaign assets and circulate for feedback. **Manager:** Turn notes into onboarding plan or training module. **Sales:** Write follow-up emails, QBR summaries, or stakeholder recaps. | 
 | **Planning and coordination** Turn goals into scheduled work and system updates | 1) Build plan from constraints 2) Check dependencies and availability 3) Take action or prepare action 4) Update systems and notify people | **PM/Chief of Staff:** Block work, schedule meetings, and update trackers. **Events:** Coordinate off-sites, registrations, or travel plans. **Admin:** Manage forms, reminders, orders, bookings, and follow-ups. | 
 
+## Using an agent in ChatGPT
+
 You may start by using agents your organization has already built. Begin by understanding what the agent is designed to do well—what tasks it supports, which tools it relies on, and the kind of output it produces.
 
 Start with a few low-risk requests to see how it behaves. Try simple inputs first, then review the results to understand how it approaches the task.
 
 Keep in mind that even a well-built agent still benefits from human judgment. You are often the one who knows the broader context, the stakes of the task, and what a good answer should look like.
+
+## Building your own agent in ChatGPT
 
 Once you understand the basics and have identified a strong use case, you can start building your own workspace agent. You may even already have skills built in ChatGPT. Workspace agents can use skills in their instructions.
 
@@ -70,9 +80,13 @@ Once you understand the basics and have identified a strong use case, you can st
 3. **Choose a trigger:** Decide when the agent should run. An agent trigger is the event that starts the agent running. For workspace agents, it can be human-triggered (someone asks it to do something), schedule-triggered (it runs at a set time). You can use the agent builder chat to set up your trigger using plain language.
 4. **Add guardrails:** Set boundaries, required approvals, and any human-in-the-loop checkpoints for sensitive actions. You can add these directly into the agent builder chat, and the agent builder will modify the instructions.
 
+## Testing your agent using preview
+
 Agent building works best as an iterative process. In ChatGPT, the builder is part of that loop. As you test your agent, use the conversation to understand what happened, spot issues, and refine the instructions step-by-step.
 
 Start with a few realistic examples, including both straightforward requests and messier ones with missing context or ambiguity. This helps you see how the agent behaves and where it may need clearer instructions or guardrails.
+
+## Editing your agent
 
 As you test your agent, it’s expected that the first version won’t be perfect. When something feels off, there are two effective ways to improve it.
 
@@ -80,6 +94,8 @@ As you test your agent, it’s expected that the first version won’t be perfec
 - **Coach it in natural language:** When the issue is less clear, use the builder conversation to work through it. You can point out what it missed, ask open-ended questions, or have it explain its reasoning to surface gaps in the instructions.
 
 After making changes, test again to confirm the update worked.
+
+## Scaling your agents to your team
 
 Workspace agents are designed for shared, repeatable work. [Sharing an agent](https://openai.com/business/workspace-agents/) gives your team a consistent way to complete a task instead of reinventing the process each time.
 

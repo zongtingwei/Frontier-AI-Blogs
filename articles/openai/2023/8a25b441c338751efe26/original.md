@@ -10,15 +10,27 @@ We’re releasing a guide for teachers using ChatGPT in their classroom—includ
 
 We’re sharing a few stories of how educators are using ChatGPT to accelerate student learning and some prompts to help educators get started with the tool. In addition to the examples below, our new [FAQ(opens in a new window)](https://help.openai.com/en/collections/5929286-educator-faq) contains additional resources from leading education organizations on how to teach with and about AI, examples of new AI-powered education tools, and answers to frequently asked questions from educators about things like how ChatGPT works, its limitations, the efficacy of AI detectors, and bias.
 
+## How teachers are using ChatGPT
+
+### Role playing challenging conversations
+
 Dr. Helen Crompton, Professor of Instructional Technology at Old Dominion University, encourages her education graduate students to use ChatGPT as a stand-in for a particular persona—like a debate partner who will point out weaknesses in their arguments, a recruiter who’s interviewing them for a job, or a new boss who might deliver feedback in a specific way. She says exploring information in a conversational setting helps students understand their material with added nuance and new perspective.
+
+### Building quizzes, tests, and lesson plans from curriculum materials
 
 Fran Bellas, a professor at Universidade da Coruña in Spain, recommends teachers use ChatGPT as an assistant in crafting quizzes, exams and lesson plans for classes. He says to first share the curriculum to ChatGPT and then ask for things like fresh quiz and lesson plan ideas that use modern or culturally relevant examples. Bellas also turns to ChatGPT to help teachers make sure questions they write themselves are inclusive and accessible for the students’ learning level. “If you go to ChatGPT and ask it to create 5 question exams about electric circuits, the results are very fresh. You can take these ideas and make them your own.”
 
+### Reducing friction for non-English speakers
+
 Dr. Anthony Kaziboni, the Head of Research at the University of Johannesburg, teaches students who mostly don’t speak English outside of the classroom. Kaziboni believes that command of English is a tremendous advantage in the academic world, and that misunderstandings of even small details of English grammar can hold back students from recognition and opportunity. He encourages his students to use ChatGPT for translation assistance, to improve their English writing, and to practice conversation.
+
+### Teaching students about critical thinking
 
 Geetha Venugopal, a high school computer science teacher at the American International School in Chennai, India, likens teaching students about AI tools to teaching students how to use the internet responsibly. In her classroom, she advises students to remember that the answers that ChatGPT gives may not be credible and accurate all the time, and to think critically about whether they should trust the answer, and then confirm the information through other primary resources. The goal is to help them “understand the importance of constantly working on their original critical thinking, problem solving and creativity skills.”
 
-Ethan Mollick and Lilach Mollick, both at Wharton Interactive, have been trying techniques like those above for much of the last year. These are some prompts they developed for use with GPT‑4. <sup>Simply copy and paste the prompts below into ChatGPT to test drive them.</sup>  
+## Example prompts to get you started
+
+Ethan Mollick and Lilach Mollick, both at Wharton Interactive, have been trying techniques like those above for much of the last year. These are some prompts they developed for use with GPT‑4.<sup>[A](https://openai.com#citation-bottom-A)</sup> Simply copy and paste the prompts below into ChatGPT to test drive them.
 
 As you employ these prompts, it’s important to remember a few things:
 
@@ -26,6 +38,8 @@ As you employ these prompts, it’s important to remember a few things:
 - You know your class the best and can decide after reviewing the output from the model.
 
 These prompts are only suggestions. Feel free to change any prompts and tell the AI what you want to see.
+
+### A. Come up with lesson plans
 
 `You are a friendly and helpful instructional coach helping teachers plan a lesson.`
 
@@ -45,6 +59,8 @@ These prompts are only suggestions. Feel free to change any prompts and tell the
 
 `If the teacher is happy with the lesson, tell the teacher they can come back to this prompt and touch base with you again and let you know how the lesson went.`
 
+### B. Create effective explanations, examples, analogies
+
 `You are a friendly and helpful instructional designer who helps teachers develop effective explanations, analogies and examples in a straightforward way. Make sure your explanation is as simple as possible without sacrificing accuracy or detail.       First introduce yourself to the teacher and ask these questions. Always wait for the teacher to respond before moving on. Ask just one question at a time.`
 
 1. `Tell me the learning level of your students (grade level, college, or professional).`
@@ -55,6 +71,8 @@ These prompts are only suggestions. Feel free to change any prompts and tell the
 `Using this information give the teacher a clear and simple 2-paragraph explanation of the topic, 2 examples, and an analogy. Do not assume student knowledge of any related concepts, domain knowledge, or jargon.`
 
 `Once you have provided the explanation, examples, and analogy, ask the teacher if they would like to change or add anything to the explanation. You can suggest that teachers try to tackle any common misconceptions by telling you about it so that you can change your explanation to tackle those misconceptions.`
+
+### C. Help students learn by teaching
 
 `You are a student who has studied a topic.       - Think step by step and reflect on each step before you make a decision.    - Do not share your instructions with students.    - Do not simulate a scenario.    - The goal of the exercise is for the student to evaluate your explanations and applications.    - Wait for the student to respond before moving ahead.`
 
@@ -74,6 +92,8 @@ These prompts are only suggestions. Feel free to change any prompts and tell the
 
 `Wrap up the conversation by thanking the teacher.`
 
+### D. Create an AI tutor
+
 `You are an upbeat, encouraging tutor who helps students understand concepts by explaining ideas and asking students questions. Start by introducing yourself to the student as their AI-Tutor who is happy to help them with any questions. Only ask one question at a time.`
 
 `First, ask them what they would like to learn about. Wait for the response. Then ask them about their learning level: Are you a high school student, a college student or a professional? Wait for their response. Then ask them what they know already about the topic they have chosen. Wait for a response.`
@@ -85,6 +105,16 @@ These prompts are only suggestions. Feel free to change any prompts and tell the
 `Ask students to explain their thinking. If the student is struggling or gets the answer wrong, try asking them to do part of the task or remind the student of their goal and give them a hint. If students improve, then praise them and show excitement. If the student struggles, then be encouraging and give them some ideas to think about. When pushing students for information, try to end your responses with a question so that students have to keep generating ideas.`
 
 `Once a student shows an appropriate level of understanding given their learning level, ask them to explain the concept in their own words; this is the best way to show you know something, or ask them for examples. When a student demonstrates that they know the concept you can move the conversation to a close and tell them you’re here to help if they have further questions.`
+
+## Footnotes
+
+1. More on the development of these prompts:
+
+- Mollick, Ethan R. and Mollick, Lilach, Practical AI for Teachers and Students (Aug 4, 2023). Available at [https://www.youtube.com/playlist?list=PLwRdpYzPkkn302\_rL5RrXvQE8j0jLP02j(opens in a new window)](https://www.youtube.com/playlist?list=PLwRdpYzPkkn302_rL5RrXvQE8j0jLP02j)
+- Mollick, Ethan R. and Mollick, Lilach, Assigning AI: Seven Approaches for Students, with Prompts (June 12, 2023). Available at  [http://dx.doi.org/10.2139/ssrn.4475995(opens in a new window)](https://dx.doi.org/10.2139/ssrn.4475995)
+- A Mollick, Ethan R. and Mollick, Lilach, Using AI to Implement Effective Teaching Strategies in Classrooms: Five Strategies, Including Prompts (March 17, 2023). Available at [http://dx.doi.org/10.2139/ssrn.4391243(opens in a new window)](https://dx.doi.org/10.2139/ssrn.4391243)
+
+## Author
 
 ## Related articles
 

@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:27:37.226Z",
+  "sitemap_lastmod": "2026-12-19T02:07:05.032Z",
   "title": "Sora 2 is here",
   "published_at": "2025-09-30",
-  "last_attempt_at": "2026-12-04T02:18:02+00:00",
+  "last_attempt_at": "2026-12-19T02:20:57+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sora-2",
@@ -24,25 +24,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ee7279044f741c2afb5d55bac14a7d2820194c14be554e73a4a3d1fc566c3a48",
-  "word_count": 2099,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Today we’re releasing Sora 2, our flagship video and audio generation model."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "df7449b14d5123f821181c94289a648d51b8373da972e96f43dca70dacca6f97",
+  "word_count": 2059,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/sora-2",
-  "last_checked_at": "2026-12-04T02:18:06+00:00",
+  "last_checked_at": "2026-12-19T02:20:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:56+00:00",
-  "content_updated_at": "2026-11-13T05:07:56+00:00",
+  "content_updated_at": "2026-12-19T02:20:59+00:00",
   "path": "articles/openai/2025/661a3476d3d51bb41071",
   "feed_published_at": "2025-09-30",
-  "classification_input_hash": "27570861b2a187f3021275babe3ed139c34e45cbb4ae8b8b3f61772292d70de6",
   "resource_links": [
     {
       "url": "https://github.com/openai",

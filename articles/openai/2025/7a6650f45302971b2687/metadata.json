@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T08:26:23.580Z",
+  "sitemap_lastmod": "2026-12-18T16:39:02.487Z",
   "title": "MIXI reimagines communication with ChatGPT",
   "published_at": "2025-08-20",
-  "last_attempt_at": "2026-12-13T10:06:15+00:00",
+  "last_attempt_at": "2026-12-19T02:21:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/mixi",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ffb22a91ab846724572894f654b518e98efa5b28754908d06090800b7811d383",
-  "word_count": 1125,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Some projects have cut work hours by over 90%."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ea012c9388a524148606e78dccd10aa2d8a12b29a33b388a8d0303a7e9c9f602",
+  "word_count": 1091,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/mixi",
-  "last_checked_at": "2026-12-13T10:06:16+00:00",
+  "last_checked_at": "2026-12-19T02:21:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:42+00:00",
-  "content_updated_at": "2026-11-13T05:08:42+00:00",
+  "content_updated_at": "2026-12-19T02:21:03+00:00",
   "path": "articles/openai/2025/7a6650f45302971b2687",
   "feed_published_at": "2025-08-20",
-  "classification_input_hash": "b1a734b4157711e094016db4587ba03516e0b3bc4d565dfe9a1b6c90010f296b",
   "aliases": [],
   "resource_links": [
     {

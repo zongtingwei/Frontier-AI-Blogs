@@ -16,6 +16,8 @@ Healthcare is under unprecedented strain. Demand is rising, clinicians are overw
 
 OpenAI for Healthcare helps close that gap by giving organizations a secure, enterprise-grade foundation for AI—so teams can use the same tools to deliver better, more reliable care, while supporting HIPAA compliance.
 
+## ChatGPT for Healthcare
+
 ChatGPT for Healthcare is built to support the careful, evidence-based reasoning required in real patient care, while reducing administrative burden so teams can spend more time with patients. Organizations can bring clinicians, administrators, and researchers into a secure workspace with the controls they need to deploy AI securely and at scale.
 
 Here’s what it includes:
@@ -33,13 +35,19 @@ Here’s what it includes:
 
 [<u>Reach out to our team</u>](https://openai.com/contact-sales/) to learn more and get started, or visit the [<u>OpenAI Academy</u>(opens in a new window)](https://academy.openai.com/chatgpt-for-healthcare) for examples of how clinicians, researchers, and administrators can use ChatGPT for Healthcare in their daily work.
 
+## Early hospital partners
+
 Healthcare is among the fastest-growing [<u>enterprise markets</u>](https://openai.com/index/the-state-of-enterprise-ai-2025-report/) adopting AI, and hospitals and academic medical centers are already rolling out ChatGPT for Healthcare across their teams.
+
+## OpenAI API for Healthcare
 
 With the OpenAI API platform, developers can power tools and products with our latest models—including GPT‑5.2—and embed AI directly into healthcare systems and workflows. Eligible customers can apply for a Business Associate Agreement (BAA) with OpenAI to support HIPAA compliance requirements.
 
 In practice, teams are using our APIs to build healthcare applications including patient chart summarization, care team coordination, and discharge workflows. Companies like Abridge, Ambience, and EliseAI are building capabilities like ambient listening, automated clinical documentation, and appointment scheduling for clinicians and patients.
 
 To get started, [<u>explore our API platform</u>](https://openai.com/api/). If you need a BAA for our API services, [<u>learn how to apply</u>(opens in a new window)](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai-for-the-api-services). Enterprise API customers can contact their account team to request access.
+
+## AI models optimized for healthcare
 
 All OpenAI for Healthcare products are powered by GPT‑5.2 models, which outperform earlier OpenAI models and were developed through ongoing research and real-world evaluation that reflect how clinicians actually use AI.
 
@@ -52,6 +60,8 @@ Benchmarks like [<u>HealthBench</u>](https://openai.com/index/healthbench/), an 
 GPT‑5.2 models score higher on a subset of challenging health professional workflows from HealthBench Consensus compared to other models. Scores reflect performance across clinical tasks and should not be interpreted as percentage accuracy.
 
 In real-world healthcare tasks, GPT‑5.2 also performs better than human baselines across every role measured in [<u>GDPval</u>](https://openai.com/index/gdpval/), surpassing earlier OpenAI models.
+
+## What’s next
 
 This announcement builds on OpenAI’s longstanding work across health, biopharma, and life sciences. That includes products like [<u>ChatGPT Health</u>](https://openai.com/index/introducing-chatgpt-health/), which helps people better understand and more confidently navigate their health, ongoing research into how AI can accelerate scientific discovery with companies like [<u>Retro Biosciences</u>](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/), and work with leading life sciences organizations like [<u>Amgen</u>](https://openai.com/index/gpt-5-amgen/), [<u>Thermo Fisher</u>(opens in a new window)](https://corporate.thermofisher.com/us/en/index/newsroom/Our-stories/Thermo-fisher-scientific-open-ai-collaboration.html), [<u>Moderna</u>](https://openai.com/index/moderna/), and others. We also collaborate with leading professional services and consulting firms including Boston Consulting Group (BCG), Bain, McKinsey & Company, and Accenture to help healthcare organizations move faster with AI.
 

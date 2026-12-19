@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-08-26T15:25:39.055Z",
+  "sitemap_lastmod": "2026-12-18T02:30:39.557Z",
   "title": "Scaling laws for neural language models",
   "published_at": "2020-01-23",
-  "last_attempt_at": "2026-12-13T10:08:31+00:00",
+  "last_attempt_at": "2026-12-19T02:21:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-laws-for-neural-language-models",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "49c8af5d19783534eb5ecd45219ee94365258611a209aa6adf41235a68527ed2",
-  "word_count": 159,
+  "word_count": 136,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-laws-for-neural-language-models",
-  "last_checked_at": "2026-12-13T10:08:33+00:00",
+  "last_checked_at": "2026-12-19T02:21:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -55,5 +55,5 @@
   ],
   "page_published_at": "2020-01-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "short_page"
 }

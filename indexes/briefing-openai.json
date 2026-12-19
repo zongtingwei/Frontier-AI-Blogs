@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T02:58:56+00:00",
+  "generated_at": "2026-12-19T02:24:16+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-18T02:25:02+00:00",
-    "finished_at": "2026-12-18T02:27:28+00:00",
+    "started_at": "2026-12-19T02:17:45+00:00",
+    "finished_at": "2026-12-19T02:22:31+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 11215,
-    "archived": 11215,
+    "status": "partial",
+    "discovered": 11253,
+    "archived": 11253,
     "pending": 0,
-    "new": 0,
-    "updated": 73,
+    "new": 38,
+    "updated": 192,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -264,35 +264,6 @@
       "summary_en_path": "articles/openai/2026/5f721228af3682c2417b/README.en.md"
     },
     {
-      "id": "e86aae62215a24bc76a7",
-      "source": "openai",
-      "title": "Dynamic Weird Machine Programming",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:11+00:00",
-      "content_updated_at": "2026-12-17T03:21:39+00:00",
-      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "content_hash": "ef3bbfa2a9d0a5326858f4f18e2f08bedc7c47c5bc623e635a97db3b4f7a6ce4",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/e86aae62215a24bc76a7",
-      "word_count": 2185,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e86aae62215a24bc76a7/README.md",
-      "summary_en_path": "articles/openai/2026/e86aae62215a24bc76a7/README.en.md"
-    },
-    {
       "id": "4e8d7ac29fe69b03c9dc",
       "source": "openai",
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -347,35 +318,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/297804c941d40c1c012f/README.md",
       "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
-    },
-    {
-      "id": "db0dc8bb8f4891559202",
-      "source": "openai",
-      "title": "Meet Skydive",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:43+00:00",
-      "canonical_url": "https://openai.com/index/meet-skydive",
-      "content_hash": "61f8cd43a2ef3f76761e93db6e9813602480daa7a90e822089015ab2d06e57f6",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/db0dc8bb8f4891559202",
-      "word_count": 1591,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/db0dc8bb8f4891559202/README.md",
-      "summary_en_path": "articles/openai/2026/db0dc8bb8f4891559202/README.en.md"
     },
     {
       "id": "cf43bdf1328935a67eb6",
@@ -775,7 +717,7 @@
         "life-sciences"
       ],
       "path": "articles/openai/2026/4009cd96dd7293702503",
-      "word_count": 1888,
+      "word_count": 1804,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -903,34 +845,6 @@
       "summary_en_path": "articles/openai/2026/669c97b490d40c186243/README.en.md"
     },
     {
-      "id": "991ad48e8559b2fefa9f",
-      "source": "openai",
-      "title": "Introducing Businesses in ChatGPT",
-      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-12-08T08:19:07+00:00",
-      "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "content_hash": "ecfbfd3e3c2886cf7051122396658c3f8775fce3c367cf60556048a6aac5c52e",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/991ad48e8559b2fefa9f",
-      "word_count": 998,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
-      "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
-    },
-    {
       "id": "ed1489c8631c87b39cf4",
       "source": "openai",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -999,7 +913,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/4f74d0be62886077cb1d",
-      "word_count": 423,
+      "word_count": 354,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1119,6 +1033,89 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.md",
       "summary_en_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md"
+    },
+    {
+      "id": "945434b71ed25cba0649",
+      "source": "openai",
+      "title": "How we measure alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-17T03:21:54+00:00",
+      "canonical_url": "https://openai.com/index/how-we-measure-alignment",
+      "content_hash": "81ad7dd5d0e870be461e767175d1a7f342bfb4bf3f592344a1b02019d4d0dcfe",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/945434b71ed25cba0649",
+      "word_count": 1459,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/945434b71ed25cba0649/README.md",
+      "summary_en_path": "articles/openai/2026/945434b71ed25cba0649/README.en.md"
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "source": "openai",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-18T01:49:56+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/intuit",
+      "content_hash": "d68fefb72f57882642b2590a5a2736a3f059a6aa2dbec1adbf2f9981deef5ef5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/4cb875fa8c036c79f5f0",
+      "word_count": 960,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.md",
+      "summary_en_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md"
+    },
+    {
+      "id": "3e66faa090f5761e701a",
+      "source": "openai",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-18T01:49:57+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/pillsbury",
+      "content_hash": "8bc583a004f00472a5575c1c63d1286dde6e9cf12aebfffa688b8be2f3437e9f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/3e66faa090f5761e701a",
+      "word_count": 612,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/3e66faa090f5761e701a/README.md",
+      "summary_en_path": "articles/openai/2026/3e66faa090f5761e701a/README.en.md"
     }
   ],
   "report_candidates": [

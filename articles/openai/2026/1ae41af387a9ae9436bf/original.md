@@ -12,11 +12,15 @@ Today, we’re introducing [**Frontier**](https://openai.com/business/frontier/)
 
 [HP(opens in a new window)](https://www.hp.com/us-en/home.html), [Intuit(opens in a new window)](https://www.intuit.com/), [Oracle(opens in a new window)](https://www.oracle.com/), [State Farm(opens in a new window)](https://www.statefarm.com/), [Thermo Fisher(opens in a new window)](https://www.thermofisher.com/us/en/home.html), and [Uber(opens in a new window)](https://www.uber.com/) are among the first to adopt Frontier, and dozens of existing customers–including [BBVA(opens in a new window)](https://www.bbva.com/en/), [Cisco(opens in a new window)](https://www.cisco.com/), and [T-Mobile(opens in a new window)](https://www.t-mobile.com/)–have already piloted Frontier’s approach to power some of their most complex and valuable AI work.
 
+## The AI opportunity gap
+
 Companies are already overwhelmed with the disconnected systems and governance spread across clouds, data platforms, and applications. AI made that fragmentation more visible, and in many cases, more acute. Agents are now getting deployed everywhere, and each one is isolated in what it can see and do. Every new agent can end up adding complexity instead of helping, because it doesn’t have enough context to do the job well.
 
 As agents have gotten more capable, the opportunity gap between what models can do and what teams can actually deploy has grown. The gap isn’t just driven by technology. Teams are still building the knowledge to move agents past early pilots and into real work as fast as AI is improving. At OpenAI alone, something new ships roughly every three days, and that pace is getting faster.<sup>1</sup> Keeping up means balancing control and experimentation, and that’s hard to get right.
 
 Enterprises are feeling the pressure to figure this out now, because the gap between early leaders and everyone else is growing fast.
+
+## OpenAI Frontier
 
 We’ve learned that teams don’t just need better tools that solve pieces of the puzzle. They needed help getting agents into production with an end-to-end approach to build, deploy, and manage agents.
 
@@ -35,9 +39,13 @@ The superpower of this approach is that AI coworkers are accessible and useful t
 
 ![Layered architecture diagram showing ChatGPT Enterprise, OpenAI Atlas, and Business Applications at the top; Your Agents, OpenAI Agents, and Third-Party Agents beneath; and foundational layers for Evaluation and Optimization, Agent Execution, and Business Context supporting enterprise AI workflows.](https://images.ctfassets.net/kftzwdyauwt9/74VrBsnsEegjyFCyN2CDdb/56a9e9a98745c87d08d4f4036a41badd/Desktop_Lightmode__1_.png?w=3840&q=90&fm=webp)
 
+### Understand the work
+
 Every effective employee knows how the business works, where information lives, and what good decisions look like.
 
 Frontier connects siloed data warehouses, CRM systems, ticketing tools, and internal applications to give AI coworkers that same shared **business context**. They understand how information flows, where decisions happen, and what outcomes matter. It becomes a semantic layer for the enterprise that all AI coworkers can reference to operate and communicate effectively.
+
+### Plan, act, and solve problems
 
 With shared context in place, agents need to be able to actually do the work.
 
@@ -45,13 +53,19 @@ Teams across the organization, technical and non-technical, can use Frontier to 
 
 Once deployed, AI coworkers can run across local environments, enterprise cloud infrastructure, and OpenAI-hosted runtimes without forcing teams to reinvent how work gets done. And for time-sensitive work, Frontier prioritizes low-latency access to OpenAI’s models so responses stay quick and consistent.
 
+### Improve quality on real work
+
 For agents to be useful over time, they need to learn from experience, just like people do.
 
 Built-in ways to **evaluate and optimize** performance make it clear to human managers and AI coworkers what’s working and what isn’t, so good behaviors improve over time. Over time, AI coworkers learn what good looks like and get better at the work that matters most.
 
 This is how agents move from impressive demos to dependable teammates.
 
+### Identity, permissions, and boundaries
+
 Frontier makes sure AI coworkers operate within clear boundaries. Each AI coworker has its own identity, with explicit permissions and guardrails. That makes it possible to use them confidently in sensitive and regulated environments. [<u>Enterprise security and governance</u>](https://openai.com/business-data/) are built in, so teams can scale without losing control.
+
+## Combining technology with know-how
 
 Closing the opportunity gap isn’t just a technology problem.
 
@@ -61,11 +75,15 @@ We pair OpenAI Forward Deployed Engineers (FDEs) with your teams, working side b
 
 The FDEs also give teams **a direct connection to OpenAI Research**. As you deploy agents, we learn not just how to improve your systems around the model. We also learn how the models themselves need to evolve to be more useful for your work. That feedback loop, from your business problem to deployment to research and back, helps both sides move faster.
 
+## Opening the AI ecosystem
+
 AI works best in the enterprise when the platform and the applications work together. Because Frontier is built on open standards, software teams can plug in and build agents that benefit from the same shared context.
 
 This matters because many agent apps fail for a simple reason: they don’t have the context they need. Data is scattered across systems, permissions are complex, and each integration becomes a one-off project. Frontier makes it easier for applications to access the business context they need (with the right controls), so they can work inside real workflows from day one. For enterprises, that means faster rollouts without a long integration cycle every time.
 
 We’re also working with a small group of Frontier Partners—AI-native builders like [Abridge(opens in a new window)](https://www.abridge.com/), [Clay(opens in a new window)](https://www.clay.com/), [Ambience(opens in a new window)](https://www.ambiencehealthcare.com/), [Decagon(opens in a new window)](https://decagon.ai/), [Harvey(opens in a new window)](https://www.harvey.ai/), and [Sierra(opens in a new window)](https://sierra.ai/)—who are committing to go deep with Frontier. They’ll work closely with OpenAI to learn what customers need, design solutions, and support deployment. Over time, we’ll expand the program and welcome more builders focused on enterprise AI.
+
+## Let’s build
 
 The question now isn’t whether AI will change how work gets done, but how quickly your organization can turn agents into a real advantage.
 

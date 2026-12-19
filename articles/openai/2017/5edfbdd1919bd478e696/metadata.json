@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-06-01T19:21:41.066Z",
+  "sitemap_lastmod": "2026-12-18T02:23:17.909Z",
   "title": "Prediction and control with temporal segment models",
   "published_at": "2017-03-12",
-  "last_attempt_at": "2026-12-13T10:09:13+00:00",
+  "last_attempt_at": "2026-12-19T02:22:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/prediction-and-control-with-temporal-segment-models",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "a9086c1160e70d92c34e46239f32570f22f68ecf0b2a2f413652fb64649d9217",
-  "word_count": 171,
+  "word_count": 148,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prediction-and-control-with-temporal-segment-models",
-  "last_checked_at": "2026-12-13T10:09:16+00:00",
+  "last_checked_at": "2026-12-19T02:22:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -51,5 +51,5 @@
   ],
   "page_published_at": "2017-03-12",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "short_page"
 }

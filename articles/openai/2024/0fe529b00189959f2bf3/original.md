@@ -14,6 +14,8 @@ The team behind Rox comes equipped with deep expertise in AI and data integratio
 
 “We saw a rich ecosystem of humans interacting and engaging in revenue teams but realized they needed to be grounded in data,” she shared. The result was a three-tiered vision: a system of record, system of workflow, and AI-powered assistance—brought to life using OpenAI’s API.
 
+## Addressing revenue teams’ evolving needs
+
 For Rox, launching in 2024 wasn’t just about timing—it was about opportunity. The rise of usage-based revenue models and the shift toward AI-powered sales operations revealed gaps in many revenue teams’ systems.
 
 OpenAI’s API provided Rox the flexibility to handle everything from data cleaning to long workflows to nuanced sales outreach for go-to-market strategies. “Using OpenAI’s API allowed us to create something novel and inject creativity into a GTM workflow,” notes Amol Singh, one of Rox’s founding AI engineers.
@@ -30,6 +32,8 @@ While reps are offline, the agents monitor accounts; during work hours, they mak
 
 ##### Performance Comparison on Sales Rep. Tasks
 
+## Building Rox: A configurable revenue platform informed by top sellers
+
 Rox’s journey to launch was shaped by early experimentation and customer feedback. Initially, the team explored an open-ended chat interface but found it didn’t align with sellers’ needs; instead, “sellers needed a solution tailored to their specific workflow, with outputs that were more creative and unique,” says Alex Derhacobian, one of Rox’s founding AI engineers.
 
 The team pivoted to an end-to-end configurable platform where each agent adapts to a rep’s specific accounts and workflows.
@@ -37,6 +41,8 @@ The team pivoted to an end-to-end configurable platform where each agent adapts 
 This approach, informed by partnerships with companies like Ramp, Couchbase and Confluent, also scales the expertise of top-performing sellers across teams by building their best practices into Rox's platform.
 
 The team credits their iterative approach—shipping updates daily—with accelerating development. “Traditionally, this would take multiple data engineers and a whole team. We did it with two people because of OpenAI’s models and how much easier it is to build,” says Singh.
+
+## Doubling sales-accepted pipeline
 
 Sales teams using Rox have reported substantial improvements:
 
@@ -50,6 +56,8 @@ Rox has gained rapid traction among enterprise clients, growing from zero to 25 
 
 Rox’s platform, built on OpenAI, pulls from publicly available information.
 
+## Building with the right partner
+
 OpenAI’s models are central to Rox’s approach, enabling flexible AI solutions across tasks. OpenAI “has a full library of models that you can choose from, with different capabilities and different prices,” says Narayan.
 
 This flexibility allows Rox to deploy cost-effective models for data processing while reserving higher-tier models for complex reasoning tasks.
@@ -59,6 +67,8 @@ Rox’s co-founders shared three key lessons for building effective AI-based sol
 1. **Start with a strong data layer:** “The most important thing is having your data layer set up well and the context management problem solved,” shares Derhacobian. Indexing semi-structured and unstructured data ensures that insights are actionable.
 2. **Focus on Applied AI:** Rox chose to work with OpenAI rather than building their own models. “We’re not here to research or create base models. We work with OpenAI to deliver amazing applications,” says Rox’s co-founder and CEO Ishan Mukherjee.
 3. **Iterate quickly:** Modern applied AI allows for a faster pace. “We pretty much ship daily,” says Damon Lin, one of Rox’s founding AI engineers, crediting their success to continuous iteration.
+
+## Maximizing GTM revenue potential with OpenAI
 
 Rox envisions a future where revenue teams will start and end their days in the platform, fully equipped with the insights and support needed to engage customers effectively.
 

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:11.350Z",
+  "sitemap_lastmod": "2026-12-18T16:07:00.834Z",
   "title": "Codex is now generally available",
   "published_at": "2025-10-06",
-  "last_attempt_at": "2026-12-10T07:37:57+00:00",
+  "last_attempt_at": "2026-12-19T02:20:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/codex-now-generally-available",
@@ -23,27 +23,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "14ab3d334a8a2596ac14a3abba7c96c7919eb27ec84ca0f911f9fe55e46fd2db",
-  "word_count": 921,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑5‑Codex was trained for Codex—specifically, the open-source agent implementation that powers the Codex CLI.",
-    "productivity": "At Cisco, engineers are using Codex to speed up the review of complex pull requests, reducing review times by up to 50%."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8770809adb8aafe001da1e0c16f68cee1d8ee79fc34a9eec3daa8fae9eb2ccdb",
+  "word_count": 864,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/codex-now-generally-available",
-  "last_checked_at": "2026-12-10T07:38:01+00:00",
+  "last_checked_at": "2026-12-19T02:20:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:06+00:00",
-  "content_updated_at": "2026-11-13T05:04:06+00:00",
+  "content_updated_at": "2026-12-19T02:20:58+00:00",
   "path": "articles/openai/2025/0a0c5c86c5bf86bec468",
   "feed_published_at": "2025-10-06",
-  "classification_input_hash": "7e9a4c9e20ab6b2be1dd327d3f0942816e03413bccd385d35b695eaaf611f433",
   "aliases": [],
   "resource_links": [
     {

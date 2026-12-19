@@ -16,6 +16,8 @@ Now, as competition expands beyond the court, the Spurs use ChatGPT Enterprise t
 
 Today, teams across the Spurs organization—spanning data analytics, community engagement, and partnerships—have rapidly developed their own GPT solutions, boosting employees’ AI fluency from **14% to over 85%** in months.
 
+## Driving cultural change to meet global fan expectations
+
 Like every professional sports organization, the San Antonio Spurs face rising expectations. Fans want hyper-personalized stadium experiences, and the Spurs also sought ways to connect authentically with fans beyond San Antonio—especially in France, Argentina, and South Korea.
 
 Inside the club, teams look for faster ways to analyze data, create content, and expand leadership programs and community impact, often with less overhead.
@@ -23,6 +25,8 @@ Inside the club, teams look for faster ways to analyze data, create content, and
 The Spurs realized that meeting these goals required more than a new technology mandate; it called for new ways of working together.
 
 “We’re very intentional about not chasing shiny objects,” says Charlie Kurian, Director of Business Strategy & Innovation at Spurs Sports & Entertainment. “We start with the goals, not the tools. Then we ask: what’s the most human-centered, efficient way to get there? We didn’t want to just push a tool. We wanted to create genuine pull.”
+
+## Building momentum with a people-first rollout
 
 After reviewing several AI vendors, the Spurs chose OpenAI for its cultural fit and the ease with which teams could weave ChatGPT Enterprise into daily workflows.
 
@@ -34,6 +38,8 @@ Kurian and his team introduced ChatGPT Enterprise in phases, beginning with 150 
 
 ![Split-screen image showing two men: on the left, a man with a backpack looks upward while walking outside under a canopy of trees; on the right, a smiling man stands on a professional basketball court with a hoop and scoreboard in the background.](https://images.ctfassets.net/kftzwdyauwt9/1MjlNv9Xl8C162fsawgzjC/da4a375d4445100c1411ca5f2caa2b8e/P2.png?w=3840&q=90&fm=webp)
 
+## Delivering business value with purpose-built GPTs
+
 With a strong foundation in place, teams across the San Antonio Spurs began creating GPTs that solve specific business problems in community outreach, operations, partnerships, and fan engagement. Dozens are already in use:
 
 - **Fan Voice GPT**: Business intelligence analyst Daniel Arzouman built a custom GPT that scans thousands of post-game comments and delivers sentiment summaries in minutes.  “What took hours now takes minutes,” Arzouman says. “We quickly see where experiences shine, what to improve, and why it matters emotionally.”
@@ -44,6 +50,8 @@ With a strong foundation in place, teams across the San Antonio Spurs began crea
 - **Cultivating Conversations through Feedback GPT**: A custom GPT that equips staff with conversation frameworks and toolkits grounded in Spurs University psychological safety content, effective feedback, and DISC profiles.
 
 Each solution was built by employees who saw a clear need and felt increasingly fluent with AI. To continue to accelerate progress, the Spurs recently hosted an AI Challenge Day where more than 150 staff members prototyped their own GPTs.
+
+## Realizing ROI in months
 
 By prioritizing comfort and fluency rather than usage quotas, the San Antonio Spurs saw rapid returns in months:
 
@@ -58,6 +66,8 @@ Spurs employees say one reason adoption has stuck is because the tool itself, Ch
 
 ![Collage of a boy on a Spurs court, a group collaborating at a table, and an overhead view of a Spurs-themed basketball court.](https://images.ctfassets.net/kftzwdyauwt9/2fUX8K8ySjecYHJxJCfLvx/7d0549008732acd6940b38a15e31b80a/P3.png?w=3840&q=90&fm=webp)
 
+## Cultivating a culture of continuous AI learning
+
 San Antonio Spurs leadership treat AI as a lever for learning, alignment, and lasting impact, not a disruption. “I hope to create efficiencies that allow the brilliant minds around me to solve even bigger problems,” says Buford.
 
 That outlook now shapes their roadmap. The upcoming Spurs Performance Institute will feature a research track on AI and coaching, developed with partners such as UTSA and the Air Force to study decision-making and cognitive performance.
@@ -67,6 +77,8 @@ Inside the organization they are moving from exploration to enablement: supporti
 “What excites me most is seeing people light up,” Kurian says. “They try something new, it works, and they start imagining what else is possible.”
 
 ![Split-screen image of a woman walking on a basketball court and a patterned wall featuring Texas and basketball-themed icons.](https://images.ctfassets.net/kftzwdyauwt9/3BPCIBufoBdAlnxWhOzTmv/c2bd1c356806f58c62a7424ddb9b52eb/P4.png?w=3840&q=90&fm=webp)
+
+## An adoption blueprint any organization can follow
 
 The San Antonio Spurs’ [<u>adoption model</u>(opens in a new window)](https://sse.spurs.com/ai-playbook) comes down to two transferable principles:
 

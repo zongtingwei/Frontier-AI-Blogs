@@ -20,15 +20,21 @@ Our mission is to ensure that artificial general intelligence benefits all of hu
 
 This expansion gives marketers across Europe a new way to reach people while they are actively exploring, comparing, and making decisions.
 
+## Where decisions take shape
+
 People come to ChatGPT with goals. They might be planning a trip, choosing software for their business, furnishing a home, learning to understand a new concept or how to start a new hobby. Instead of entering a few keywords, people can explain what they want to accomplish, what matters to them, and the constraints they face.
 
 ChatGPT Ads give marketers an opportunity to reach people across the customer journey as they explore and evaluate their options—and to be useful in the moments that spur discovery, shape decisions, and lead to purchase.
+
+## Guided by our ads principles
 
 Protecting the trust people place in ChatGPT is foundational to our approach to advertising.
 
 Guided by OpenAI’s [<u>ads principles</u>](https://openai.com/index/our-approach-to-advertising-and-expanding-access/), we keep conversations private from advertisers and never sell customer data. Ads in ChatGPT are always clearly labeled and separate from ChatGPT’s answers, and advertising does not influence the answers ChatGPT provides. People also have control over ad personalization, with ad-free paid plans available for those who prefer not to see ads.
 
 Our goal is straightforward: ads should be useful to people as they pursue their goals and make decisions—and effective for the businesses that advertise with us.
+
+## Building a global ads platform
 
 In February, we began testing ads in ChatGPT with a pilot in the United States. Over the past six months, we have expanded to eight additional markets. The addition of 31 European markets marks our largest expansion to date.
 

@@ -10,6 +10,8 @@ We’ve developed a simple meta-learning algorithm called Reptile which works by
 
 Meta-learning is the process of learning how to learn. A meta-learning algorithm takes in a distribution of tasks, where each task is a learning problem, and it produces a quick learner—a learner that can generalize from a small number of examples. One well-studied meta-learning problem is few-shot classification, where each task is a classification problem where the learner only sees 1–5 input-output examples from each class, and then it must classify new inputs. Below, you can try out our interactive demo of 1-shot classification, which uses Reptile.
 
+## How Reptile works
+
 Like MAML, Reptile seeks an initialization for the parameters of a neural network, such that the network can be fine-tuned using a small amount of data from a new task. But while MAML unrolls and differentiates through the computation graph of the gradient descent algorithm, Reptile simply performs [stochastic gradient descent (SGD)(opens in a new window)](https://en.wikipedia.org/wiki/Stochastic_gradient_descent) on each task in a standard way—it does not unroll a computation graph or calculate any second derivatives. This makes Reptile take less computation and memory than MAML. The pseudocode is as follows:
 
 As an alternative to the last step, we can treat $\Phi - W$ as a gradient and plug it into a more sophisticated optimizer like [Adam(opens in a new window)](https://arxiv.org/abs/1412.6980).
@@ -23,6 +25,8 @@ In our experiments, we show that Reptile and MAML yield similar performance on t
 Our analysis of Reptile suggests a plethora of different algorithms that we can obtain using different combinations of the SGD gradients. In the figure below, assume that we perform k steps of SGD on each task using different minibatches, yielding gradients $g_1, g_2, \dots, g_k$. The figure below shows the learning curves on Omniglot obtained by using each sum as the meta-gradient. $g_2$ corresponds to first-order MAML, an algorithm proposed in the original MAML paper. Including more gradients yields faster learning, due to variance reduction. Note that simply using $g_1$ (which corresponds to $k=1$) yields no progress as predicted for this task since zero-shot performance cannot be improved.
 
 ![Reptile Chart](https://images.ctfassets.net/kftzwdyauwt9/63bf934c-82d3-4aba-c3e9ca12a984/db62050b46c37712fbf9d978353f9c8f/reptile-chart.png?w=3840&q=90&fm=webp)
+
+## Implementations
 
 Our implementation of Reptile is [available on GitHub(opens in a new window)](https://github.com/openai/supervised-reptile). It uses TensorFlow for the computations involved, and includes code for replicating the experiments on Omniglot and Mini-ImageNet. We’re also releasing [a smaller JavaScript implementation(opens in a new window)](https://github.com/openai/supervised-reptile/tree/master/web) that fine-tunes a model pre-trained with TensorFlow—we used this to create the above demo.
 

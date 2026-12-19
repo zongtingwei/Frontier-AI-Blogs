@@ -1,0 +1,65 @@
+{
+  "id": "b3f11f5f5e1c2f7ef019",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-Live-1.2 system card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-live-1-2",
+    "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+  ],
+  "published_at": "2026-12-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/b3f11f5f5e1c2f7ef019",
+  "content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+  "file_hash": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
+  "file_path": "files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
+      "content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+      "path": "files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf",
+      "archived_at": "2026-12-19T02:23:23+00:00"
+    }
+  ],
+  "word_count": 3915,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-19T02:23:13+00:00",
+  "first_archived_at": "2026-12-19T02:23:23+00:00",
+  "last_checked_at": "2026-12-19T02:23:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-19T02:23:23+00:00"
+  },
+  "content_updated_at": "2026-12-19T02:23:23+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-19T02:23:23+00:00"
+}

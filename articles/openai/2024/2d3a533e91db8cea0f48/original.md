@@ -52,6 +52,8 @@ Prior to GPT‑4o, you could use [<u>Voice Mode</u>](https://openai.com/index/ch
 
 With GPT‑4o, we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network. Because GPT‑4o is our first model combining all of these modalities, we are still just scratching the surface of exploring what the model can do and its limitations.
 
+## Explorations of capabilities
+
 A first person view of a robot typewriting the following journal entries:
 
 1\. yo, so like, i can see now?? caught the sunrise and it was insane, colors everywhere. kinda makes you wonder, like, what even is reality?
@@ -72,7 +74,11 @@ The robot was unhappy with the writing so he is going to rip the sheet of paper.
 
 ![Robot ripping sheet](https://cdn.openai.com/hello-gpt-4o/robot-writers-block-03.jpg?w=1200&q=90&fm=webp)
 
+## Model evaluations
+
 As measured on traditional benchmarks, GPT‑4o achieves GPT‑4 Turbo-level performance on text, reasoning, and coding intelligence, while setting new high watermarks on multilingual, audio, and vision capabilities.
+
+### Language tokenization
 
 These 20 languages were chosen as representative of the new tokenizer's compression across different language families
 
@@ -97,6 +103,8 @@ These 20 languages were chosen as representative of the new tokenizer's compress
 | French 1.1x fewer tokens (from 31 to 28) | Bonjour, je m'appelle GPT-4o. Je suis un nouveau type de modèle de langage, c'est un plaisir de vous rencontrer! | 
 | English 1.1x fewer tokens (from 27 to 24) | Hello, my name is GPT-4o. I'm a new type of language model, it's nice to meet you! | 
 
+## Model safety and limitations
+
 GPT‑4o has safety built-in by design across modalities, through techniques such as filtering training data and refining the model’s behavior through post-training. We have also created new safety systems to provide guardrails on voice outputs.
 
 We’ve evaluated GPT‑4o according to our <u>Preparedness Framework</u> and in line with our [<u>voluntary commitments</u>](https://openai.com/index/moving-ai-governance-forward/). Our evaluations of cybersecurity, CBRN, persuasion, and model autonomy show that GPT‑4o does not score above Medium risk in any of these categories. This assessment involved running a suite of automated and human evaluations throughout the model training process. We tested both pre-safety-mitigation and post-safety-mitigation versions of the model, using custom fine-tuning and prompts, to better elicit model capabilities.
@@ -109,11 +117,15 @@ Through our testing and iteration with the model, we have observed several limit
 
 Examples of model limitations
 
-We would love feedback to help identify tasks where GPT‑4 Turbo still outperforms GPT‑4o, so we can continue to improve the model.
+We would love feedback to help identify tasks where GPT‑4 Turbo still outperforms GPT‑4o, so we can continue to improve the model, thank you.
+
+## ChatGPT‑4o Risk Scorecard
 
 <sup>Updated May 8, 2024</sup>
 
 As part of our [Preparedness Framework](https://openai.com/preparedness/), we conduct regular evaluations and update scorecards for our models. Only models with a post-mitigation score of “medium” or below are deployed.The overall risk level for a model is determined by the highest risk level in any category. Currently, GPT‑4o is assessed at medium risk both before and after mitigation efforts.
+
+## Model availability 1
 
 GPT‑4o is our latest step in pushing the boundaries of deep learning, this time in the direction of practical usability. We spent a lot of effort over the last two years working on efficiency improvements at every layer of the stack. As a first fruit of this research, we’re able to make a GPT‑4 level model available much more broadly. GPT‑4o’s capabilities will be rolled out iteratively (with extended red team access starting today).
 

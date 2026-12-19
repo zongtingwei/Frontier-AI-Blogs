@@ -20,15 +20,21 @@ The number of labeled examples it takes two variants of our model (the green and
 
 We were very surprised that our model learned an interpretable feature, and that simply [predicting(opens in a new window)](http://karpathy.github.io/2015/05/21/rnn-effectiveness/) the next character in Amazon reviews resulted in discovering the concept of sentiment. We believe the phenomenon is not specific to our model, but is instead a general property of certain large neural networks that are trained to predict the next step or dimension in their inputs.
 
+## Methodology
+
 We first trained a [multiplicative LSTM(opens in a new window)](https://arxiv.org/abs/1609.07959) with 4,096 units on a corpus of 82 million Amazon reviews to predict the next character in a chunk of text. Training took one month across four NVIDIA Pascal GPUs, with our model processing 12,500 characters per second.
 
 These 4,096 units (which are just a vector of floats) can be regarded as a feature vector representing the string read by the model. After training the mLSTM, we turned the model into a sentiment classifier by taking a linear combination of these units, learning the weights of the combination via the available supervised data.
+
+## Sentiment neuron
 
 While training the linear model with L1 regularization, we noticed it used surprisingly few of the learned units. Digging in, we realized there actually existed a single “sentiment neuron” that’s highly predictive of the sentiment value.
 
 ![Graph depicting positive and negative reviews of the value of the sentiment neuron](https://images.ctfassets.net/kftzwdyauwt9/31d10395-5a1b-40a5-c2411a224af0/3b42eaab6952a05b26091152b7cfafa7/image03-1.png?w=3840&q=90&fm=webp)
 
 Just like with similar models, our model can be used to generate text. Unlike those models, we have a direct dial to control the sentiment of the resulting text: we simply overwrite the value of the sentiment neuron.
+
+## Example
 
 The diagram below represents the character-by-character value of the sentiment neuron, displaying negative values as red and positive values as green. Note that strongly indicative words like “*best*” or “*horrendous*” cause particularly big shifts in the color.
 
@@ -38,9 +44,13 @@ The sentiment neuron adjusting its value on a character-by-character basis.
 
 It’s interesting to note that the system also makes large updates after the completion of sentences and phrases. For example, in “*And about 99.8 percent of that got lost in the film*”, there’s a negative update after “*lost*” and a larger update at the sentence’s end, even though “*in the film*” has no sentiment content on its own.
 
+## Unsupervised learning
+
 Labeled data are the fuel for today’s machine learning. Collecting data is easy, but scalably labeling that data is hard. It’s only feasible to generate labels for important problems where the reward is worth the effort, like machine translation, speech recognition, or self-driving.
 
 Machine learning researchers have long dreamed of developing [unsupervised(opens in a new window)](https://en.wikipedia.org/wiki/Word2vec) [learning(opens in a new window)](https://arxiv.org/abs/1506.06726) [algorithms(opens in a new window)](http://www.mitpressjournals.org/doi/pdfplus/10.1162/neco.2006.18.7.1527) [to(opens in a new window)](http://www-cs.stanford.edu/~acoates/papers/coatesng_nntot2012.pdf) [learn(opens in a new window)](https://arxiv.org/abs/1505.05192) a good representation of a dataset, which can then be used to solve tasks using only a few labeled examples. Our research implies that simply training large unsupervised next-step-prediction models on large amounts of data may be a good approach to use when creating systems with good representation learning capabilities.
+
+## Next steps
 
 Our results are a promising step towards general unsupervised representation learning. We found the results by exploring whether we could learn good quality representations as a side effect of language modeling, and scaled up an existing model on a carefully-chosen dataset. Yet the underlying phenomena remain more mysterious than clear.
 

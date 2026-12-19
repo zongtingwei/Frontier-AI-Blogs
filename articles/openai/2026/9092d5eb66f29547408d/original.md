@@ -26,6 +26,8 @@ AI is becoming part of how Singapore Airlines serves customers, empowers employe
 
 Across these deployments, Singapore Airlines pairs OpenAI models with orchestration, internal data controls, validation, and human review, giving teams a consistent way to bring AI into production workflows responsibly.
 
+## Moving from scripted service to conversational support
+
 One of Singapore Airlines’ most visible AI applications is Kris, its customer-facing chatbot. After moving Kris from a traditional dialog-flow system to an LLM-powered conversational experience using the OpenAI API, Singapore Airlines saw a 2x increase in customer satisfaction.
 
 Alongside that, the airline deployed AI-assisted tools for customer service representatives, including OpenAI API-powered call summarization, so that representatives spend less time on after-call work and more time on the customer. Singapore Airlines saw an approximately 10% reduction in average handling time for its customer service representatives.
@@ -38,6 +40,8 @@ Today, customers use Kris for general queries, special requests, real-time fligh
 
 “Kris has become a more capable self-service channel with OpenAI. It understands customer intent more naturally, helps customers get to the right answer, and gives customer service representatives clearer context when they need to step in.”
 
+## Helping customers discover travel through natural language
+
 Flight Recommender lets customers describe the trip they want in natural language instead of repeatedly adjusting filters, dates, and destinations. Usage has grown nearly 3x over the past year.
 
 “Flight Recommender makes travel discovery feel more like a natural conversation. Powered by OpenAI models through the API, it helps customers describe what they want and find relevant options faster.”
@@ -45,6 +49,8 @@ Flight Recommender lets customers describe the trip they want in natural languag
 Built on the OpenAI API, Flight Recommender uses an orchestration layer connected to fare and availability data. It interprets customer intent, calls the relevant tools, and returns personalized travel recommendations in natural language.
 
 The team has also implemented guardrails for input and output validation, malicious or inappropriate query handling, hallucination reduction, PII handling, and authenticated access to only the context required for each query. Singapore Airlines is preparing to expand the experience into a more conversational chatbot interaction, where customers can keep refining travel ideas rather than restarting a search.
+
+## Bringing AI into the software development lifecycle
 
 Beyond customer-facing experiences, Singapore Airlines is also using OpenAI models in parts of the software development lifecycle to help teams plan, refine, test, and review work more efficiently. Across selected software development lifecycle activities, teams have achieved productivity gains of up to 20%.
 
@@ -56,13 +62,19 @@ During deployment and beyond, AI also helps to interpret how the system is behav
 
 More broadly, OpenAI models are helping Singapore Airlines improve requirements quality, test coverage, and conformance with internal standards. Teams use these workflows to generate edge cases for testing, review architecture plans, and support human validation before work moves further through the development lifecycle.
 
+## Making AI easier for employees to use
+
 Beyond engineering teams, Singapore Airlines is making AI accessible across the business through Jarvis, its internal AI platform. Powered by OpenAI models, Jarvis gives employees a governed way to use AI in their day-to-day work, from summarizing documents to creating custom workflows.
 
 Employees use Jarvis to work across PDFs, Word documents, Excel files, PowerPoint decks, and other file types in a secure environment, while creating custom workflows and lightweight knowledge bases for their day-to-day work. Today, more than 60% of Singapore Airlines employees are using Jarvis monthly with adoption continuing to increase.
 
+## Results at a glance
+
 - **2x increase in customer satisfaction score (CSAT)** after changing to AI-based Kris chatbot
 - **\~10% reduction in average handling time** for customer service agents using AI-assisted tools
 - **3x growth** in monthly users of Flight Recommender, its customer-facing travel discovery tool, over the past year
+
+## What’s next
 
 Singapore Airlines is continuing to expand AI across customer and employee workflows. For Kris, the next phase is deeper self-service, with more transactional capabilities that help customers resolve requests directly in chat. Flight Recommender is moving toward a more conversational travel discovery experience, where customers can refine ideas over multiple turns rather than restarting a search.
 

@@ -14,11 +14,15 @@ Built-in premium data from providers like Daloopa, PitchBook, LSEG News, and Cru
 
 The product also offers state of the art frontier intelligence, including GPT‑6 Astra, natively and will continue to have newer models available out of the box as they are released. Firms can also centrally manage access and data connections, supported by ChatGPT’s enterprise security and governance controls.
 
+## Frontier research, shaped by financial expertise
+
 Our early work with Morgan Stanley and Evercore has helped steer where we have started: investment banking and equity research. Reliable access to data and high quality artifact creation proved to be the biggest pain points for their teams. Our work with partners will inform post training, product improvements, and our expansion into other financial services categories.
 
 “The promise of frontier research becomes real when it helps our people do the work that matters for our clients. We’re working alongside OpenAI to bring that intelligence into how we research companies, develop analysis, and prepare advice. We can test ideas together and help shape how the technology develops. For our firm, that means a product increasingly informed by our people, our methods, and the work that matters to our clients.”
 
 “At Evercore, we focus on the questions that matter most to our clients, and we have an opportunity to apply frontier intelligence to help address them. We are working closely with OpenAI to shape how its technology can deepen the insights behind our advice, while building on the judgment and rigorous standards our clients expect from Evercore.”
+
+## Data is the foundation of all financial analysis
 
 ChatGPT for Financial Services brings together the financial data teams need, with the depth of detail expected. We’ve included premium financial data, streamlined existing provider connections, and improved MCP performance.
 
@@ -40,6 +44,11 @@ Our partners are central to this work and as we expand coverage, we will continu
 
 ![group of partner logos](https://images.ctfassets.net/kftzwdyauwt9/4tSOTqM18xtreyDHtHe4dX/f19f5d6fefa4ab7c8e62cb66707097d7/OAI_Finances_4_16x9-_SEO__4_.png?w=3840&q=90&fm=webp)
 
+### 
+
+
+Access through your firm’s existing subscriptions
+
 We know many customers already have existing data subscriptions. So we’re working with S&P Capital IQ, LSEG, MSCI, Dow Jones Factiva, and Moody’s on shared sign-in and entitlement integrations. Providers will be able to recognize users through their ChatGPT sign-in to enable automatic access to data they’re already entitled to.
 
 “Trusted data is the foundation every AI workflow is built on. Bringing the S&P Global AI Data Portal to ChatGPT gives financial professionals the full breadth of our verified intelligence, from financials and transcripts to market and energy data, right where they're already working. We're proud to collaborate with OpenAI to deliver Adaptive and Deterministic Retrieval through ChatGPT for Financial Services.”
@@ -48,11 +57,15 @@ We know many customers already have existing data subscriptions. So we’re work
 
 ![group of partner logos](https://images.ctfassets.net/kftzwdyauwt9/lBvrEq9jMzVtWlh4aCPwn/adb0f6e5d96c54493c9f9519cbd9eff2/OAI_Finances_4_16x9-_SEO__2_.png?w=3840&q=90&fm=webp)
 
+### More reliable connections to financial providers
+
 It can be challenging to effectively use MCP connectors for data providers. We have focused on making some of the most used MCPs in financial services optimized for immediate use in the product, so teams can spend less time troubleshooting requests and more time on analysis.
 
 Our broader connector ecosystem includes over 50+ connectors including Datasite, Box, Preqin, FactSet and Intapp.
 
 ![group of finserv logos](https://images.ctfassets.net/kftzwdyauwt9/6wsVsBhZmLjNCqKAXJpSEN/62ce84ac1f5d6bcda201b7e22516a5ff/OAI_Finances_4_16x9-_SEO__3_.png?w=3840&q=90&fm=webp)
+
+## Put GPT‑6 Astra to work on financial analysis
 
 GPT‑6 Astra is state of the art across three of the core capabilities required for financial services work: information retrieval, financial reasoning, and artifact generation.
 
@@ -64,11 +77,15 @@ We’ve built fundamental capabilities into the product so that it can research 
 
 *Compare company performance in interactive charts, with the underlying data and sources available for review.*
 
+## Turn the analysis into work your team can use
+
 In ChatGPT for Financial Services, administrators can publish Excel, Word, and PowerPoint templates through a dedicated admin page. With firm templates and style guides configured, teams can turn their analysis into valuation models, research notes, and pitchbooks in their firm’s format and style.
 
 ![Product screen showing ChatGPT using a firm-approved template to create a company overview deck.](https://images.ctfassets.net/kftzwdyauwt9/bZoYw0hzd3YPvQ3BssVCR/adc8f9a83d6bd50a8cfee28a42487a6d/finserv-templates-2x-refresh.png?w=3840&q=90&fm=webp)
 
 *Publish firm templates to the teams who use them.*
+
+## Work with security and governance you can trust
 
 Protecting material non-public information and client confidentiality is critical for financial institutions. ChatGPT for Financial Services builds on ChatGPT Enterprise’s SAML SSO, SCIM provisioning, and role-based access controls.
 
@@ -76,7 +93,11 @@ Your firm’s business data is not used to train our models by default. It is en
 
 Firms can manage access to skills and apps by role and enable or disable supported app read and write actions. Multiple workspaces can also be created to enforce information barriers.
 
+## Expanding what the industry can achieve
+
 ChatGPT for Financial Services is one way we serve customers across the industry, but we recognize that it will require a range of solutions to address the needs of the finance industry. OpenAI has a long history of collaborating with innovators to unlock novel AI solutions. Financial services firms and developers can use our API to build specialized applications for the needs they understand best. OpenAI brings frontier models and the capabilities to put them to work. Financial institutions, data providers, and software partners bring specialized expertise, trusted information, and customer relationships.
+
+## Availability
 
 ChatGPT for Financial Services is available to eligible financial institutions. If you’re interested, please contact us or reach out to your account team.
 

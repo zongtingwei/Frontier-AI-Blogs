@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:25:50.835Z",
+  "sitemap_lastmod": "2026-12-19T02:06:55.556Z",
   "title": "Strengthening societal resilience with Rosalind Biodefense",
   "published_at": "2026-05-29",
-  "last_attempt_at": "2026-12-04T02:17:49+00:00",
+  "last_attempt_at": "2026-12-19T02:20:21+00:00",
   "last_error": null,
   "path": "articles/openai/2026/1c9b44953320e0b2e76c",
   "feed_published_at": "2026-05-29",
@@ -28,26 +28,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-05-29",
-  "content_hash": "31237cb5fe3e10ac2f8dda3408ffaf75f9c0bd08aac16ad81994a0e86fb13d4e",
-  "word_count": 1345,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
+  "content_hash": "58b43165e3cc8108cc6c5ae3ae2a33ce753b50a1126b70cbcb206b075d4155f3",
+  "word_count": 1302,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "GPT‑Rosalind, our frontier reasoning model built for life sciences research",
-    "life-sciences": "epidemiological modeling, early detection, screening, preparedness, non-pharmaceutical interventions (NPIs) and other public-health-relevant capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
-  "last_checked_at": "2026-12-04T02:17:55+00:00",
+  "last_checked_at": "2026-12-19T02:20:24+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:06+00:00",
-  "content_updated_at": "2026-11-13T05:15:06+00:00",
-  "classification_input_hash": "c8a41539e67c183a7f9149ee76212ab8b4d67d2d1d400169c37f405aaa25fd7a",
+  "content_updated_at": "2026-12-19T02:20:24+00:00",
   "resource_links": [
     {
       "url": "https://github.com/openai",

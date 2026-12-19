@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;14 | [Skydive：ChatGPT 桌面端实时电脑操作功能介绍](../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) | [↗](https://openai.com/index/meet-skydive) |
+| 2026&#8209;12&#8209;14 | [Meet Skydive](https://openai.com/index/meet-skydive) | [↗](https://openai.com/index/meet-skydive) |
 | 2026&#8209;12&#8209;14 | [Ollive AI 用 Decisions API 和 Codex 为 AI 责任构建保险层](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) |
 | 2026&#8209;12&#8209;14 | [MIXI 团队使用 Codex 构建软件的实践案例](../../../articles/openai/2026/be7dd943d58146611d41/README.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) |
 | 2026&#8209;12&#8209;14 | [OpenAI 与 NORAD 合作在 ChatGPT 推出圣诞节日活动体验](../../../articles/openai/2026/974ad9b2839a5e5f6e74/README.md) | [↗](https://openai.com/index/norad-tracks-santa-2026) |
@@ -52,8 +52,8 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;17 | [Astra for Law 法律智能评测成绩与使用场景更新](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
-| 2026&#8209;11&#8209;16 | [ChatGPT for Academic Researchers 计划扩展至20万科研人员](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
-| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新功能：计算机使用代理、临床搜索与医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
+| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 
 </details>
 
@@ -62,7 +62,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;09&#8209;29 | [OpenAI 介绍 Dots：由 GPT-6 Astra 驱动的常驻智能代理](../../../articles/openai/2026/dec620cb7225d2434a9b/README.md) | [↗](https://openai.com/index/introducing-dots) |
+| 2026&#8209;09&#8209;29 | [Introducing dots](https://openai.com/index/introducing-dots) | [↗](https://openai.com/index/introducing-dots) |
 | 2026&#8209;09&#8209;02 | [ATV Big Air Tour 用 ChatGPT Work 将三天工作压缩为三小时](../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.md) | [↗](https://openai.com/index/atv-big-air-tour) |
 
 </details>
@@ -83,7 +83,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;14 | [数据科学团队如何用 ChatGPT 生成分析初稿](../../../articles/openai/2026/a8fe7ab45085b1b3f26a/README.md) | [↗](https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex) |
 | 2026&#8209;07&#8209;14 | [销售团队使用 ChatGPT 的工作流程介绍页](../../../articles/openai/2026/1018915a22e8f7b1692c/README.md) | [↗](https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex) |
-| 2026&#8209;07&#8209;09 | [ChatGPT Work 发布：跨应用执行任务的智能体功能介绍](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
+| 2026&#8209;07&#8209;09 | [ChatGPT is now a partner for your most ambitious work](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
 
 </details>
 

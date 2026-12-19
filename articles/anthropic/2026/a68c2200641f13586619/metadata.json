@@ -11,7 +11,7 @@
   ],
   "title": "The path to an AI-native SDLC: where and how to start",
   "aliases": [],
-  "last_attempt_at": "2026-12-18T01:49:32+00:00",
+  "last_attempt_at": "2026-12-19T02:19:20+00:00",
   "published_at": "2026-12-17",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -37,26 +37,19 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "a1c2990e0c356f086270b7e710a658ad2e7ef641492e319844c1baa6c12bb611",
-  "word_count": 3898,
+  "content_hash": "5310dbd2086028c269771e742e8efe7da19563571ca67bc488710f22540405da",
+  "word_count": 3896,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-  "last_checked_at": "2026-12-18T01:49:35+00:00",
+  "last_checked_at": "2026-12-19T02:19:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Code's sandbox limits where shell commands can write and which sites they can reach.",
-    "productivity": "Speeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-18T01:49:35+00:00",
-  "content_updated_at": "2026-12-18T01:49:35+00:00",
-  "path": "articles/anthropic/2026/a68c2200641f13586619",
-  "classification_input_hash": "1f326d5f2569523df444908f924cd9fe5b8dd6614da43bf359d46ebfa809f11a"
+  "content_updated_at": "2026-12-19T02:19:21+00:00",
+  "path": "articles/anthropic/2026/a68c2200641f13586619"
 }

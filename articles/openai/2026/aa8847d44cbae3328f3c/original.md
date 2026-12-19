@@ -34,6 +34,8 @@ OpenAI models, including GPT‑6.1 Sol and GPT‑6 Luna, handle the reasoning in
 
 ![Capital Memory connects a firm’s investment judgment, research work, and entities to Terminal X’s private data room and investment workflows.](https://images.ctfassets.net/kftzwdyauwt9/5CzaqF5VSGZhQKktbbrlca/db3ce28c2c38484bd0e160b015561946/terminal-x-capital-memory-paper-background-thin-border.png?w=3840&q=90&fm=webp)
 
+## Encoding the reasoning of each firm’s best investors
+
 For each customer, Terminal X builds agents designed to invest the way the firm’s best investors do. Terminal X engineers spend weeks onsite with the customer, reverse-engineering the firm’s trusted memos and capturing processes that were never written down, such as how the credit desk screens a borrower or which sources the co-investment team pulls before a memo.
 
 Next, those processes are encoded in hundreds of agents, customized by asset class and strategy, with sub-agents for each investment stage. GPT‑6.1 Sol handles the stages that require judgment and a huge context window: synthesizing the investment thesis, identifying key considerations, and assessing fit with the firm’s mandate. GPT‑6 Luna runs the high-volume steps where token efficiency matters more than depth.
@@ -43,6 +45,8 @@ The agents work inside each firm’s private data room, a dedicated environment 
 Engineers turn each Memory into a repeatable workflow on Terminal X’s platform, where every production query is auditable with its full trail: the steps taken, sources retrieved, model used, and the reasoning.
 
 According to Terminal X, customers see significant savings as a result of this approach, including one private equity firm that reported $2.4 million in annualized savings from automated due diligence and investment memo workflows.
+
+## Scoring answers with an Eval Agent and improving the system
 
 To check agents’ answers against the firm’s own standard, Terminal X built an Eval Agent. It’s an orchestrated workflow on GPT‑6.1 Sol and other OpenAI models designed to read every agent output the way a VP reads an analyst’s work.
 
@@ -54,6 +58,8 @@ Each check scores pass or fail. Every fail includes a one-line reason and a bett
 
 “Every answer gets eval’d, and whatever the analyst corrects teaches the system a little more about how that firm works,” says Ken Lee, Co-Founder and CTO of Terminal X. “So the longer a firm uses it, the more it thinks like their own team.”
 
+## Testing every model, choosing by task
+
 Terminal X picks models based on its own evaluation results. Across 500 scored judgments, its Eval Agent on GPT‑6.1 Sol agreed with the senior human reviewer 88.6% of the time, vs. 86.4% for the next-best model, an improvement of 220 basis points.
 
 One class of error where GPT‑6.1 Sol outperformed is style drift. For example, a buyout fund’s mandate is to find take-private candidates trading at a discount to NAV, underwrite the business, and structure the financing. When scenario models suggest a market turn, deals start recommending a distressed credit position or a rescue financing. The Eval Agent on GPT‑6.1 Sol caught about 25% more of these departures than the next-best model did.
@@ -61,6 +67,8 @@ One class of error where GPT‑6.1 Sol outperformed is style drift. For example,
 GPT‑6.1 Sol’s token efficiency on long-context work enabled Terminal X to build a deeper review workflow within the same budget. The thesis is tested first against the fund’s mandate, then against its recent deals. Uncertain verdicts are re-run, and the agent reconciles the results before reporting.
 
 That deeper review flagged deals that a single pass on a comparable model had waved through. GPT‑6.1 Sol also ran the same workflows at about 30% lower cost per query than the next-best model, at similar speed.
+
+## Moving toward a Memory for every investor
 
 Using GPT‑6.1 Sol and GPT‑6 Luna, Terminal X has built 1,700 firm Memories, run more than 1 million custom workflows, and reached a weekly active user count equal to 81% of its monthly active users.
 

@@ -37,6 +37,8 @@ Nearly 100% of teams inside OpenAI, including finance and sales, now use ChatGPT
 
 On web and mobile, ChatGPT Work is rolling out today now for Pro, Enterprise, and Edu plans. It will roll out to Plus and Business plans over the next few days. In the ChatGPT desktop app, Chat, Work, and Codex are available on every plan, including Free, and is available globally to <u>download on Windows and Mac.</u>(opens in a new window)
 
+## Work anywhere. Go further on desktop.
+
 ![ChatGPT Work displayed on desktop and mobile, with Google Calendar, Slack, and Gmail integrations against a starry background.](https://images.ctfassets.net/kftzwdyauwt9/3zuG1U7vovcdCnrvHKD29K/00129a9e8d57a02da54c9e9e57d9f87a/OAI_ChatGPTWork_PressBlog_WebMobilePicker_16x9_260708.png?w=3840&q=90&fm=webp)
 
 ChatGPT Work is designed to keep tasks moving forward wherever you are. You can ask it to start a task from your phone, review a draft on the go, or check the status of a longer-running workflow between meetings. When you return to your desk, you can pick up the same work on the web.
@@ -46,6 +48,8 @@ For an even more powerful experience, the ChatGPT desktop app now goes further. 
 Starting today, the Codex app is merging with the new ChatGPT desktop app. Codex remains the same powerful coding agent for developers and technical professionals, [<u>now with new capabilities</u>(opens in a new window)](https://learn.chatgpt.com/docs/whats-new#take-on-ambitious-work-with-chatgpt-work) across core workflows, including inline editing within diffs, pull request review in the side panel, faster computer use (powered by GPT‑5.6), and support for multiple repositories in a single project.
 
 ![ChatGPT desktop app menu with Work selected above Codex, Scheduled, and Sites.](https://images.ctfassets.net/kftzwdyauwt9/2T3eFCXl7i3DxCl3E7jXiC/95e52f4f44f85827a8844cc5051cd4e1/OAI_ChatGPTWork_PressBlog_DesktopPicker-Work_16x9_260708.png?w=3840&q=90&fm=webp)
+
+## Create slides, sheets, docs, and Sites from your apps and workflows
 
 ![ChatGPT plugins directory showing connected tools including Google Drive, Outlook Email, Gmail, Teams, Slack, SharePoint, Salesforce, and Adobe Acrobat.](https://images.ctfassets.net/kftzwdyauwt9/3340Q2XYfbsirvvYoKTrMY/12887973ea8709d9dd2a25c0d11d0abe/OAI_ChatGPTWork_PressBlog_PluginDirectory_16x9_260708.png?w=3840&q=90&fm=webp)
 
@@ -58,6 +62,8 @@ Plugins connect ChatGPT to apps and systems like Slack and Microsoft Teams, Goog
 Once your apps and tools are connected, ChatGPT can understand what you’re trying to do, pull in information from relevant sources, create documents, decks, and analyses, and keep refining drafts in the background while you stay in control.
 
 We’re also introducing Sites in ChatGPT in public beta. With Sites, you can turn your work or ideas into an interactive site or web app and share it with your team or publicly through a URL. Sites are useful when you want to create things like live dashboards, project trackers, launch calendars, prototypes, internal portals, and interactive reports. You can test the Sites you build right inside ChatGPT and bring fresh web context into your project, too. ChatGPT can also update them as the underlying information changes.
+
+## Delegate repetitive tasks to focus on work that matters
 
 ![ChatGPT Scheduled tasks for a weekly business review, customer meeting preparation, and campaign optimization on mobile.](https://images.ctfassets.net/kftzwdyauwt9/1GM4e0XmVFo6k9DZTN0k3x/6dceac33a28359ff9cbbe2b2b1f4a0d6/OAI_ChatGPTWork_PressBlog_Scheduled_16x9_260708.png?w=3840&q=90&fm=webp)
 
@@ -74,6 +80,8 @@ Scheduled Tasks can use your connected apps and browser to:
 
 You remain in control of how ChatGPT works with you. You decide what it can access, when it should check in, and when it needs your approval before taking action. You can review progress and steer the work as priorities change.
 
+## Get work done faster across the web and your desktop apps
+
 ![ChatGPT Work creates and edits a master program tracker in Google Sheets with timelines and tasks.](https://images.ctfassets.net/kftzwdyauwt9/2q1hcq6tWZ7FawSYE5CP9J/c71384d63f82b6aec870dc768f7e3a46/OAI_ChatGPTWork_PressBlog_DesktopArtifact_16x9_260708.png?w=3840&q=90&fm=webp)
 
 On desktop, ChatGPT now includes a built-in browser to help you gather information online, use web-based tools, and refine web-based work in one place.
@@ -84,13 +92,19 @@ On desktop, Computer Use lets ChatGPT use your computer on your behalf to execut
 
 We are also updating our Chrome extension to make it possible to use ChatGPT directly in Chrome’s sidebar. These capabilities build on what we learned from Atlas and from the users who helped us understand how agentic tools can make browser-based work more useful. We’ll begin sunsetting the standalone Atlas browser, and will share information with users about how to transition to ChatGPT.
 
+## From goals to real outcomes across every team
+
 ChatGPT Work is powerful out of the box for all kinds of work: it can support complex workflows using the apps, files, and tools each team chooses to connect. Below are real use cases we’ve seen across teams:
+
+## Security and governance for organizations
 
 Your organization remains in control even as ChatGPT takes on more substantive work for your teams. ChatGPT is built on the security, privacy, compliance, and workspace management [<u>foundation of ChatGPT Enterprise</u>](https://openai.com/business-data/). Enterprise and Edu admins can centrally manage who has access, what company context ChatGPT can use, which tools it can connect to, and what actions it can take. The [<u>Compliance API</u>(opens in a new window)](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-customers) provides visibility into ChatGPT Work conversations and actions at scale to support enterprise oversight.
 
 Controls are tailored to each environment. On web, admins can manage access to plugins and connected tools, configure browser use and network access for cloud environments, and restrict sensitive actions in connected systems. On desktop, ChatGPT Work builds on Codex’s [<u>enterprise governance model</u>(opens in a new window)](https://developers.openai.com/codex/enterprise/governance) and [<u>admin controls</u>(opens in a new window)](https://developers.openai.com/codex/enterprise/admin-setup), bringing enterprise safeguards to work involving local files, apps, browsers, and tools—including policies for managing agent network access.
 
 Auto-review adds another layer of protection by using our most advanced models to review important actions involving connected tools and APIs before they happen, helping prevent unauthorized sharing of sensitive information.
+
+## Availability and pricing
 
 ChatGPT Work starts rolling out today on web and mobile, beginning with Pro, Enterprise, and Edu users and expanding to Plus and Business users over the next few days. The [<u>updated ChatGPT desktop app</u>(opens in a new window)](https://chatgpt.com/download/) is available globally today for Mac and Windows, with Chat, Work, and Codex available to users on every plan, including Free.
 
@@ -99,6 +113,8 @@ If you already use the Codex app, you can update it as usual and it will become 
 ChatGPT Work is designed for longer, more involved work than a typical chat request, so usage works differently. Usage varies with the amount of work required, and more complex tasks may use more of your plan’s included usage. ChatGPT Work follows [<u>the same usage structure as Codex</u>(opens in a new window)](https://help.openai.com/articles/20001275).
 
 ChatGPT Enterprise and Edu admins can also set [<u>spend controls</u>(opens in a new window)](https://help.openai.com/articles/20001001) in the [<u>Admin Console</u>(opens in a new window)](https://admin.openai.com) to manage ChatGPT Work usage as adoption grows. Admins can support high-impact work across teams without raising limits broadly by setting workspace-level defaults, configuring group limits, creating individual overrides for people who need more capacity, and reviewing requests for additional credits with user-submitted project details and rationale.
+
+## What’s next
 
 This is the first step towards a broader vision for ChatGPT—where intelligence goes beyond answering questions to helping everyone turn their biggest ideas into reality.
 

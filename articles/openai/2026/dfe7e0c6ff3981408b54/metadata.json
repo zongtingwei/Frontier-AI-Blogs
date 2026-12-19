@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:33:02.726Z",
+  "sitemap_lastmod": "2026-12-18T16:06:51.924Z",
   "title": "Introducing GPT‑5.5",
   "published_at": "2026-04-23",
-  "last_attempt_at": "2026-12-12T02:39:51+00:00",
+  "last_attempt_at": "2026-12-19T02:20:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5-5",
@@ -28,26 +28,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "85ed4834e30003afb8b7ec7f5ee825f1f2371d3d494ab8f60198db1db639fa00",
-  "word_count": 4583,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet",
-    "productivity": "It excels at writing and debugging code, researching online, analyzing data, creating documents and spreadsheets, operating software",
-    "life-sciences": "GeneBench, a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cc8d32d69dcf24bb5c42033a2eac18159a0c6dd25191f90c7ab3ae0b047c2a78",
+  "word_count": 4397,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-gpt-5-5",
-  "last_checked_at": "2026-12-12T02:39:56+00:00",
+  "last_checked_at": "2026-12-19T02:20:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:38+00:00",
-  "content_updated_at": "2026-12-12T02:39:56+00:00",
+  "content_updated_at": "2026-12-19T02:20:29+00:00",
   "path": "articles/openai/2026/dfe7e0c6ff3981408b54",
   "feed_published_at": "2026-04-23",
   "aliases": [],
@@ -79,6 +71,5 @@
   ],
   "page_published_at": "2026-04-23",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "78241e3785248f37ba691210068d9f2af9ca0a3141b5d821c4660980323b1df4"
+  "content_quality": "extracted"
 }

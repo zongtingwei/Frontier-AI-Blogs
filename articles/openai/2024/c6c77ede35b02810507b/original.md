@@ -24,15 +24,25 @@ ChatGPT Team offers access to our advanced models like GPT‑4 and DALL·E 3, an
 - Admin console for workspace and team management
 - Early access to new features and improvements
 
+## Customize ChatGPT for any type of work
+
 We recently [announced GPTs](https://openai.com/index/introducing-gpts/)—custom versions of ChatGPT that you can create for a specific purpose with instructions, expanded knowledge, and custom capabilities. These can be especially useful for businesses and teams. With GPTs, you can customize ChatGPT to your team’s specific needs and workflows (no code required) and publish them securely to your team’s workspace. GPTs can help with a wide range of tasks, such as assisting in project management, team onboarding, generating code, performing data analysis, securely taking action in your existing systems and tools, or creating collateral to match your brand tone and voice. Today, we announced the [GPT Store(opens in a new window)](http://chat.openai.com/gpts) where you can find useful and popular GPTs from your workspace.
 
-Integrating AI into everyday organizational workflows can make your team more productive. In a recent study by the Harvard Business School, employees at Boston Consulting Group who were given access to GPT‑4 reported completing tasks 25% faster and achieved a 40% higher quality in their work as compared to their peers who did not have access.
+## Improve team efficiency and work quality
+
+Integrating AI into everyday organizational workflows can make your team more productive. In a recent study by the Harvard Business School, employees at Boston Consulting Group who were given access to GPT‑4 reported completing tasks 25% faster and achieved a 40% higher quality in their work as compared to their peers who did not have access.[1](https://openai.com#citation-bottom-1)
 
 Connor O’Brien, VP of GTM Strategy & Operations at Sourcegraph, shares, "We use ChatGPT in almost every part of our business, from financial modeling for pricing and packaging to internal and external communications to board prep to recruiting and note taking—it’s accelerated everything we do allowing us to execute at a high level."
 
 Dr. John Brownstein, Chief Innovation Officer at Boston Children’s Hospital says, “With ChatGPT Team, we’ve been able to pilot innovative GPTs that enhance our team’s productivity and collaboration. As we integrate GPTs safely and responsibly across internal operations, we know the transformative impact this will have in strengthening the systems that enable our doctors, researchers, students, and administrative staff to provide exceptional care to every patient that walks through our doors.”
 
 ChatGPT Team costs $25/month per user when billed annually, or $30/month per user when billed monthly. You can [explore the details(opens in a new window)](https://chatgpt.com/business/business-plan) or get started now by upgrading in your ChatGPT settings.
+
+## References
+
+1. 1 Dell’Acqua, F., McFowland III, E., Mollick, E., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2023). [Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality(opens in a new window)](https://www.hbs.edu/faculty/Pages/item.aspx?num=64700). Harvard Business School Working Paper, No. 24-013.
+
+## Author
 
 ## Related articles
 

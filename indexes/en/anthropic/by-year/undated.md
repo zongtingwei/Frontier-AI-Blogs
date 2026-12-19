@@ -4,14 +4,14 @@
 
 [Anthropic blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/anthropic/by-year/undated.md)
 
-**417 blog posts** · English summaries and archived originals
+**421 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 272 |
 | [💼 Work & productivity](#productivity) | 320 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 25 |
-| [📁 Other blog posts](#other) | 9 |
+| [📁 Other blog posts](#other) | 13 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -861,16 +861,20 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 9 blog posts</summary>
+<summary><strong>Undated</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [How Runway is directing 60+ media models from one brief with Claude](../../../../articles/anthropic/undated/fa6ba7f394c1f31878d3/original.md) | [↗](https://claude.com/customers/runway) | — |
 | — | [Security](../../../../articles/anthropic/undated/f5181232575fa5dec618/README.en.md) | [↗](https://www.anthropic.com/news/security) | [Chinese](../../../../articles/anthropic/undated/f5181232575fa5dec618/README.md) |
 | — | [What will our economic future look like?](../../../../articles/anthropic/undated/eaff98a3f97710858822/README.en.md) | [↗](https://www.anthropic.com/institute/econ-scenarios) | [Chinese](../../../../articles/anthropic/undated/eaff98a3f97710858822/README.md) |
 | — | [Partnerships](../../../../articles/anthropic/undated/ce196ca9fba47cb74cfc/README.en.md) | [↗](https://www.anthropic.com/news/partnerships) | [Chinese](../../../../articles/anthropic/undated/ce196ca9fba47cb74cfc/README.md) |
 | — | [Physical AI](../../../../articles/anthropic/undated/9669cb99f8e518f5f0d8/README.en.md) | [↗](https://www.anthropic.com/news/physical-ai) | [Chinese](../../../../articles/anthropic/undated/9669cb99f8e518f5f0d8/README.md) |
+| — | [World Wide Technology brings enterprise infrastructure customers faster quotes and sharper insight with Claude](../../../../articles/anthropic/undated/7fc691e48cab9d25221f/original.md) | [↗](https://claude.com/customers/world-wide-technology) | — |
 | — | [Features](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.en.md) | [↗](https://www.anthropic.com/news/features) | [Chinese](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.md) |
+| — | [How many neurons does a model use to store someone’s birthday?](../../../../articles/anthropic/undated/5a2fb5a1fba432c26474/original.md) | [↗](https://transformer-circuits.pub/2026/birthyears/index.html) | — |
 | — | [Announcements](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.en.md) | [↗](https://www.anthropic.com/news/announcements) | [Chinese](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.md) |
+| — | [Magnific moves creative production from tools to agents with Claude](../../../../articles/anthropic/undated/4ae7c78e1fb9d032caa8/original.md) | [↗](https://claude.com/customers/magnific) | — |
 | — | [Policy](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.en.md) | [↗](https://www.anthropic.com/news/policy) | [Chinese](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.md) |
 | — | [Policy on the AI Exponential](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.en.md) | [↗](https://www.anthropic.com/policy-on-the-ai-exponential) | [Chinese](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.md) |
 | — | [Customer stories](../../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.en.md) | [↗](https://claude.com/customers) | [Chinese](../../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) |

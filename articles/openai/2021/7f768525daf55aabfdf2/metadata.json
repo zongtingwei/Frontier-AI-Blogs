@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:18:37.875Z",
+  "sitemap_lastmod": "2026-12-18T02:35:33.059Z",
   "title": "Summarizing books with human feedback",
   "published_at": "2021-09-23",
-  "last_attempt_at": "2026-12-08T08:19:39+00:00",
+  "last_attempt_at": "2026-12-19T02:21:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/summarizing-books",
@@ -25,25 +25,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "01a54fdb774a7494ee93db1741ed5270140c36a8f9851dc1ec9c85dd075dfde7",
-  "word_count": 808,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our best model is fine-tuned from GPT‑3 and generates sensible summaries of entire books"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e851e559a45f7149f845cf7f977972f4312792188bb29a62dde01c3b70f09f1a",
+  "word_count": 781,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/summarizing-books",
-  "last_checked_at": "2026-12-08T08:19:41+00:00",
+  "last_checked_at": "2026-12-19T02:21:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:55+00:00",
-  "content_updated_at": "2026-11-13T05:08:55+00:00",
+  "content_updated_at": "2026-12-19T02:21:48+00:00",
   "path": "articles/openai/2021/7f768525daf55aabfdf2",
   "feed_published_at": "2021-09-23",
-  "classification_input_hash": "54a94ef704c9d5fbb28687b1c99bdd25643630b3b892da21f0f852a2c01503fc",
   "aliases": [],
   "resource_links": [
     {

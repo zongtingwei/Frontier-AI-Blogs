@@ -1,4 +1,4 @@
-# Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams
+# Worse together: How performance breaks down in multi-user multi-agent teams
 
 Source: https://alignment.anthropic.com/2026/worse-together
 

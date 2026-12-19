@@ -8,9 +8,11 @@ Source: https://openai.com/index/reinforcement-learning-with-prediction-based-re
 
 We’ve developed [Random Network Distillation (RND)](https://openai.com/index/reinforcement-learning-with-prediction-based-rewards/#RNDjump), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time exceeds average human performance on [Montezuma’s Revenge(opens in a new window)](https://www.retrogames.cz/play_124-Atari2600.php?language=EN).
 
-We’ve developed [Random Network Distillation (RND)](https://openai.com/index/reinforcement-learning-with-prediction-based-rewards/#RNDjump), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time <sup>exceeds average human performance on</sup> [Montezuma’s Revenge(opens in a new window)](https://www.retrogames.cz/play_124-Atari2600.php?language=EN). RND achieves state-of-the-art performance, periodically finds all 24 rooms and solves the first level without using demonstrations or having access to the underlying state of the game.
+We’ve developed [Random Network Distillation (RND)](https://openai.com/index/reinforcement-learning-with-prediction-based-rewards/#RNDjump), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time<sup>[A](https://openai.com#citation-bottom-A)</sup> exceeds average human performance on [Montezuma’s Revenge(opens in a new window)](https://www.retrogames.cz/play_124-Atari2600.php?language=EN). RND achieves state-of-the-art performance, periodically finds all 24 rooms and solves the first level without using demonstrations or having access to the underlying state of the game.
 
 RND incentivizes visiting [unfamiliar states](https://openai.com/index/reinforcement-learning-with-prediction-based-rewards/#implementationjump) by measuring how hard it is to predict the output of a fixed random neural network on visited states. In unfamiliar states it’s hard to guess the output, and hence the reward is high. It can be applied to any reinforcement learning algorithm, is simple to implement and efficient to scale. Below we release a reference implementation of RND that can reproduce the results from our paper.
+
+## Progress in Montezuma’s Revenge
 
 For an agent to achieve a desired goal it must first explore what is possible in its environment and what constitutes progress towards the goal. Many games’ reward signals provide a curriculum such that even simple exploration strategies are sufficient for achieving the game’s goal. In the [seminal work introducing DQN(opens in a new window)](https://www.nature.com/articles/nature14236), Montezuma’s Revenge was the **only game where DQN got 0% of the average human score (4.7K)**. Simple exploration strategies are highly unlikely to gather any rewards, or see more than a few of the 24 rooms in the level. Since then advances in Montezuma’s Revenge have been seen by many as synonymous with advances in exploration.
 
@@ -20,11 +22,15 @@ We ran a large scale RND experiment with 1024 rollout workers resulting in a **
 
 The visualization below shows the progress of the smaller scale experiment in discovering the rooms. Curiosity drives the agent to discover new rooms and find ways of increasing the in-game score, and this extrinsic reward drives it to revisit those rooms later in the training.
 
+## Large-scale study of curiosity-driven learning
+
 Prior to developing RND, we, together with collaborators from UC Berkeley, investigated learning without *any* environment-specific rewards. Curiosity gives us an easier way to teach agents to interact with any environment, rather than via an extensively engineered task-specific reward function that we hope corresponds to solving a task. Projects like [ALE(opens in a new window)](https://github.com/mgbellemare/Arcade-Learning-Environment), [Universe(opens in a new window)](https://github.com/openai/universe), [Malmo(opens in a new window)](https://github.com/Microsoft/malmo), [Gym(opens in a new window)](https://github.com/openai/gym), [Gym Retro(opens in a new window)](https://github.com/openai/retro/), [Unity(opens in a new window)](https://github.com/Unity-Technologies/ml-agents), [DeepMind Lab(opens in a new window)](https://github.com/deepmind/lab), [CommAI(opens in a new window)](https://github.com/facebookresearch/CommAI-env) make a large number of simulated environments available for an agent to interact with through a standardized interface. An agent using a generic reward function not specific to the particulars of an environment can acquire a basic level of competency in a wide range of environments, resulting in the agent’s ability to determine what useful behaviors are even in the absence of carefully engineered rewards.
 
 In standard reinforcement learning set-ups, at every discrete time-step the agent sends an action to the environment, and the environment responds by emitting the next observation, transition reward and an indicator of episode end. In our [previous paper(opens in a new window)](https://arxiv.org/abs/1808.04355) we require the environment to [output(opens in a new window)](https://arxiv.org/abs/1606.01868) [only(opens in a new window)](https://pathak22.github.io/noreward-rl/) the next observation. There, the agent learns a next-state predictor model from its experience, and uses the error of the prediction as an intrinsic reward. As a result it is attracted to the unpredictable. For example, it will find a change in a game score to be rewarding only if the score is displayed on the screen and the change is hard to predict. The agent will typically find interactions with new objects rewarding, as the outcomes of such interactions are usually harder to predict than other aspects of the environment.
 
 Similar to [prior(opens in a new window)](https://arxiv.org/abs/1507.00814) [work(opens in a new window)](https://pathak22.github.io/noreward-rl/), we tried to avoid modeling all aspects of the environment, whether they are relevant or not, by choosing to model features of the observation. Surprisingly, we found that even *random features* worked well.
+
+## What do curious agents do?
 
 We tested our agent across 50+ different environments and observed a range of competence levels from seemingly random actions to deliberately interacting with the environment. To our surprise, in some environments the agent achieved the game’s objective even though the game’s objective was not communicated to it through an extrinsic reward.
 
@@ -36,11 +42,15 @@ We tested our agent across 50+ different environments and observed a range of co
 
 **Mario** The intrinsic reward is particularly well-aligned with the game’s objective of advancing through the levels. The agent is rewarded for finding new areas because the details of a newly found area are impossible to predict. As a result the agent discovers 11 levels, finds secret rooms, and even defeats bosses.
 
+## The noisy-TV Problem
+
 Like a gambler at a slot machine attracted to chance outcomes, the agent sometimes gets trapped by its curiosity as the result of the noisy-TV problem. The agent finds a source of randomness in the environment and keeps observing it, always experiencing a high intrinsic reward for such transitions. Watching a TV playing static noise is an example of such a trap. We demonstrate this literally by placing the agent in a Unity maze environment with a TV playing random channels.
 
 While the noisy-TV problem is a concern in theory, for largely deterministic environments like Montezuma’s Revenge, we anticipated that curiosity would drive the agent to discover rooms and interact with objects. We tried several variants of next-state prediction based curiosity combining the exploration bonus with the score from the game.
 
 In these experiments the agent controls the environment through a noisy controller that repeats the last action instead of the current one with some probability. This setup with sticky actions was [suggested(opens in a new window)](https://arxiv.org/abs/1709.06009) as a best practice for training agents on fully deterministic games like Atari to prevent memorization. Sticky actions make the transition from room to room unpredictable.
+
+## Random Network Distillation
 
 Since next-state prediction is inherently susceptible to the noisy-TV problem, we identified the following relevant sources of prediction errors:
 
@@ -56,7 +66,11 @@ We combine the exploration bonus with the extrinsic rewards through a variant of
 
 The visualization of the RND bonus below shows a graph of the intrinsic reward over the course of an episode of Montezuma’s Revenge where the agent finds the torch for the first time.
 
+## Implementation matters
+
 Big-picture considerations like susceptibility to the noisy-TV problem are important for the choice of a good exploration algorithm. However, we found that getting seemingly-small details right in our simple algorithm made the difference between an agent that never leaves the first room and an agent that can pass the first level. To add stability to the training, we avoided saturation of the features and brought the intrinsic rewards to a predictable range. We also noticed **significant improvements in performance of RND every time we discovered and fixed a bug** (our favorite one involved accidentally zeroing an array which resulted in extrinsic returns being treated as non-episodic; we realized this was the case only after being puzzled by the extrinsic value function looking suspiciously periodic). Getting such details right was a significant part of achieving high performance even with algorithms conceptually similar to prior work. This is one reason to prefer simpler algorithms where possible.
+
+## Future directions
 
 We suggest the following paths forward for future research:
 
@@ -67,6 +81,8 @@ We suggest the following paths forward for future research:
 If you are interested in working on overcoming these challenges then [apply](https://openai.com/careers/) to work with us!
 
 ## Footnotes
+
+1. A There is an anonymous [ICLR submission(opens in a new window)](https://openreview.net/forum?id=HyxGB2AcY7) concurrent with our own work which exceeds human performance, though not to the same extent.
 
 ## Authors
 

@@ -16,6 +16,8 @@ For example, if you have an upcoming client call, ChatGPT can create a briefing 
 
 Starting today, anyone on ChatGPT Business, Enterprise, and Edu can use company knowledge. Company knowledge respects your existing company permissions, so ChatGPT only has access to what each user is already authorized to view.
 
+## How it works
+
 To get started, tap “Company knowledge” under the message composer. When using it for the first time, you’ll need to connect your work apps. After that, whenever you enable it, ChatGPT will look across all your apps to bring relevant context into its answers.
 
 ![ChatGPT interface with a prompt field asking ‘What can I help with?’ and a button labeled ‘Company knowledge.’ On the right, a setup panel titled ‘Connect apps you use at work’ lists integration options including Google Drive, Gmail, GitHub, SharePoint, and HubSpot, each with a plus icon for connecting accounts.](https://images.ctfassets.net/kftzwdyauwt9/7chvullEfOQmXA02RWRG1I/2ca5b3ea2964f4f4858b92165a672131/HowItWorks_16x9_desktop.png?w=3840&q=90&fm=webp)
@@ -26,11 +28,15 @@ As it works, you can follow along in the sidebar to see what it’s looking at a
 
 ![Interface showing a summary of connected workplace sources labeled ‘32 sources,’ including Outlook, Linear, and SharePoint. The content preview lists items such as an Outlook email titled ‘October Results & Next Steps,’ a Linear task ‘Q4 Rollout Checklist,’ and a SharePoint document ‘Q4 Growth Plan,’ each containing short text excerpts about campaign planning and growth preparation.](https://images.ctfassets.net/kftzwdyauwt9/PSRC610AwcmjqZJ5DRsGC/7b84d7daf973150e55b4836ef0230018/Sources_16x9_desktop.png?w=3840&q=90&fm=webp)
 
+## Built to understand what’s going on at work
+
 Company knowledge can run multiple searches to resolve conflicting details, making it more effective at handling ambiguous questions and situations where there isn’t a clear answer. This is especially useful when teams aren’t on the same page or a decision hasn’t been made. For example, if you ask *“*Where did we land on company goals for next year?*”* ChatGPT can summarize what’s been discussed and highlight differing viewpoints, so you can take the right next step with the team.
 
 It can also provide more balanced, comprehensive responses. For example, if you say, “Report on customer feedback from the mobile launch,” it won’t just recap sentiment but will also bring in related support tickets, customer quotes, and even recommend next steps. This gives you a more complete picture of what’s really happening to help you make better decisions.
 
 And because it can think while it searches and use date filters, company knowledge is good at finding time-based information. For example, if you ask *“*Give me a quick update on our company performance,” ChatGPT can pull from multiple Slack channels and Google Docs and Sheets, ranking sources by recency and quality to give you the most current view. It can also track down information from a specific moment in time, like “Look back at our company performance in Q1,” so you don’t have to dig through past files or messages yourself.
+
+## Your company data stays private, protected, and in your control
 
 As ChatGPT becomes even more helpful at work, we’re giving organizations more control over who can access what, where data lives, and how it’s protected.
 
@@ -50,6 +56,8 @@ Use it to help you:
 - **Turn customer insights into strategy docs:** ChatGPT can synthesize the most recent customer feedback shared in Slack channels, survey results insights from Google Slides, and key themes from support tickets to help inform roadmap planning.
 - **Create reports using the latest info:** After a campaign, ChatGPT can pull contacts or deals tied to your campaign from HubSpot, briefs and post-mortem notes from Google Docs, and highlights shared in email threads to generate a performance summary.
 - **Build release plans**: ChatGPT can scan your GitHub repo for open TODOs, check Linear for related tickets, and look through your Slack engineering channels for any unresolved bug reports to help plan your next feature release. It can then summarize what’s outstanding, what’s already tracked, and what still needs to be logged.
+
+## Limitations and what’s next
 
 To use company knowledge today, you’ll need to manually select it when you start a new conversation. When it’s not selected, ChatGPT may still use your connected apps to help answer questions, but its responses won’t include the same depth or detailed citations. We’re working to bring these experiences together in the coming months.
 

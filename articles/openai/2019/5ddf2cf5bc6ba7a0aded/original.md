@@ -12,6 +12,8 @@ We hosted \~90 people at our office and engaged nearly 300 more through our live
 
 ![Person speaking into a microphone in front of a room with a live audience](https://images.ctfassets.net/kftzwdyauwt9/667f1ffa-0562-417c-ae7321e61e95/953ce3eac4275fe9e8d244748b9c82be/NM3A2096.jpg?w=3840&q=90&fm=webp)
 
+## Building educational tools
+
 One of the goals for education at OpenAI is to help people develop the skills needed to participate in research and development in AI—especially in deep RL, a core area of research at OpenAI. From our experience working with [Scholars(opens in a new window)](https://blog.openai.com/openai-scholars-2018-final-projects/) and [Fellows(opens in a new window)](https://blog.openai.com/openai-summer-fellows-2018/), we’ve found that the key ingredients for skill development are:
 
 1. a flexible curriculum that includes core material and a review of research frontiers,
@@ -20,17 +22,23 @@ One of the goals for education at OpenAI is to help people develop the skills ne
 
 The challenge for education at OpenAI is to figure out how to deliver these at scale. While sharing a curriculum at scale is relatively easy, it isn’t obvious how to scale up mentorship and guidance on projects. Our working theory is that workshops might help us do just that. Our first Spinning Up workshop has given us several positive signs that this is a useful direction, and we’re excited to share what we learned.
 
+## The crowd
+
 ![A large audience listening intently while looking ahead](https://images.ctfassets.net/kftzwdyauwt9/b3daa128-12c8-4c36-2f04caa4f9a8/d8a88cccc0219a73c90baa9f8c2207bd/NM3A2136.jpg?w=3840&q=90&fm=webp)
 
 We hosted around 90 people at our office and involved nearly 300 more through our livestream. Our guests came from a wide range of backgrounds, including academic research, software engineering, data science, ML engineering, medicine, and education. The level of ML experience varied quite significantly across the group, from “almost none” to “built their own Dota bot!”
 
 More than 500 people, from all around the world, applied to participate in this workshop. Although we sadly couldn’t invite everyone to this one because of space constraints, we want to continue engaging the community with future events.
 
+## The talks
+
 The workshop kicked off with three hours of talks. To start us off, [Joshua Achiam(opens in a new window)](https://twitter.com/jachiam0) laid out the conceptual foundations of reinforcement learning and gave an overview of different kinds of RL algorithms. If you’d like to study this material, check out [Spinning Up in Deep RL(opens in a new window)](https://blog.openai.com/spinning-up-in-deep-rl/).
 
 Matthias Plappert presented on OpenAI’s [recent(opens in a new window)](https://blog.openai.com/learning-dexterity/) [work(opens in a new window)](https://arxiv.org/abs/1808.00177) training a dexterous robot hand in simulation to manipulate objects in the real world. Domain randomization, recurrent neural networks, and large-scale distributed training were necessary ingredients in bridging the “sim2real” gap for this task.
 
 Dario Amodei, the leader of the Safety Team at OpenAI, presented an overview of problems in AI safety and [recent(opens in a new window)](https://blog.openai.com/amplifying-ai-training/) [work(opens in a new window)](https://blog.openai.com/debate/) in this space. He described the central safety problem: the fact that correctly specifying agent behavior is hard! It is easy to inadvertently give agents incentives to perform different behavior than what you would have wanted, and when agents are very powerful, this could be dangerous. Dario also described [work(opens in a new window)](https://blog.openai.com/deep-reinforcement-learning-from-human-preferences/) that OpenAI and collaborators at DeepMind have done to address this issue, in which reward functions are learned from human preferences instead of designed.
+
+## The afternoon
 
 The workshop continued into the afternoon with a semi-structured program of hacking and breakout sessions. Participants were able to seek guidance on project ideas and research tips from our slate of volunteers, which included [Amanda Askell(opens in a new window)](https://twitter.com/AmandaAskell), [Alex Ray(opens in a new window)](https://twitter.com/machinaut), [Daniel Ziegler(opens in a new window)](https://www.linkedin.com/in/daniel-ziegler-b4b61882), [Dylan Hadfield-Menell(opens in a new window)](https://twitter.com/dhadfieldmenell), [Ethan Knight(opens in a new window)](https://github.com/hyperdo?tab=repositories), [Karl Cobbe(opens in a new window)](https://twitter.com/karlcobbe), [Matthias Plappert(opens in a new window)](https://twitter.com/mplappert), and [Sam McCandlish(opens in a new window)](https://www.linkedin.com/in/sam-mccandlish).
 
@@ -43,6 +51,8 @@ The breakout sessions turned out to be the main highlight of the afternoon. Wher
 In the first session, Karl Cobbe gave an introduction to [TensorFlow(opens in a new window)](https://www.tensorflow.org/), a key library used in deep learning research. In the second session, “Writing DQN Together,” Daniel Ziegler led participants step-by-step through the process of implementing a deep RL algorithm. In the third session, “Advanced RL Q&A,” Joshua Achiam described recent research frontiers in RL and took audience questions about doing RL research.
 
 ![People sitting around large tables, working on their laptops, and talking in a crowded room.](https://images.ctfassets.net/kftzwdyauwt9/c33a8111-947d-4aef-7e9b2fa17e02/29ac3feee6a33d04e356a2b414743c68/NM3A2537.jpg?w=3840&q=90&fm=webp)
+
+## Our takeaways
 
 This was our first experiment with the workshop format, and we were generally pleased with the outcome. In particular, we found it quite gratifying to work directly with such a capable and enthusiastic group of participants. The experience, along with feedback from the group, gave us a good sense of what to keep and what to change for future workshops.
 
@@ -78,6 +88,8 @@ We think this kind of feedback is a good indicator that the 1-day workshop forma
 
 
 ![Two people standing and talking while holding food and beverages](https://images.ctfassets.net/kftzwdyauwt9/8765b803-c1c5-4876-74ca82011976/7af8e4c299485ed37fbf6eca304e150a/NM3A2225.jpg?w=3840&q=90&fm=webp)
+
+## What’s next
 
 OpenAI’s [Charter(opens in a new window)](https://blog.openai.com/openai-charter/) gives us a mandate “to create a global community working together to address AGI’s global challenges,” and we’ll continue developing education at OpenAI to help serve that goal. This includes more work on resources like [Spinning Up in Deep RL(opens in a new window)](https://spinningup.openai.com/en/latest/) and more events like this Spinning Up Workshop. We are currently planning a second workshop with [CHAI at Berkeley(opens in a new window)](https://humancompatible.ai/), which we expect to formally announce soon.
 

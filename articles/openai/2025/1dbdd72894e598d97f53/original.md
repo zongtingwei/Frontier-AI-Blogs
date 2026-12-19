@@ -14,6 +14,8 @@ Unify built its system with AI at its foundation. The team believes sales growth
 
 “There’s something really special about human-to-human interactions that isn’t going away,” says co-founder Connor Heggie. “We’re using AI to automate the busywork and give teams the leverage to spend more time where it matters most: talking to customers and making timely decisions.”
 
+## Turning go-to-market into a search problem and solving it with AI
+
 The job of GTM teams is to find the companies and people who have a problem your product can uniquely solve and get in front of them. While many consider this an acquisition problem, Unify thinks of this as a search problem over huge amounts of unstructured, semantically rich data.
 
 Historically, solving this problem meant hiring large teams of sellers to manually research prospects, comb through websites, and write outreach from scratch. With OpenAI’s models and Unify’s agentic architecture, teams can now run this search at scale with consistency, context, and speed.
@@ -24,17 +26,23 @@ Unify’s AI product stack includes three core components:
 - **The research agent** helps users answer open-ended questions and generate outbound copy, like flagging if a company has recently made an expansion into a new region. It uses GPT‑4.1 for planning, CUA for dynamic browsing, and GPT‑4o for synthesis.
 - **Copywriting**, powered by agentic research and GPT‑4o, takes relevant data surfaced by the platform and turns it into drafts of hyper-personalized emails, with details tailored to each lead.
 
+## Pairing OpenAI o3, GPT‑4.1, and CUA with the right tasks
+
 Unify built its platform expecting models to improve dramatically in reasoning, tool use, and interaction. That foresight allowed them to invest ahead, scoping their Observation Model before the models to power it were released.
 
 When OpenAI o3 became available, Unify had already built and tested evaluations to determine whether it could reason through complex upstream decisions. Once validated, the team immediately deployed o3 into its workflows, improving signal detection and enabling a more agentic system overall.
 
 Similarly, GPT‑4.1 and CUA unlocked new research and planning tasks that had not been possible before, and were integrated directly into the product’s decisioning layer.
 
+## Evaluating every model for reasoning quality
+
 Rather than evaluating models by accuracy or latency alone, Unify built structured tests for reasoning quality in real-world GTM scenarios. Those evaluations are critical at upstream stages like signal classification and directive planning, where model output shapes everything that follows.
 
 “One of the hardest parts of the search problem is identifying the right signals,” Kunal Rai, Software Engineer at Unify, notes. “Reasoning quality really matters in those early steps, and we needed models that could perform near human-level reasoning, understand nuance, and adapt across diverse use cases.”
 
 The team evaluated OpenAI o3 against other open-source models. o3 stood out for its two- to three-turn reasoning, powering early stage logic in Unify’s Observation Model. GPT‑4o became the default for synthesis and reply classification thanks to its structured outputs and fluency. CUA unlocked complex research tasks that static scraping could not support, including UI-level work like navigating review sites or Trust and Safety pages.
+
+## Redefining go-to-market around product fit
 
 Unify’s mission is to help the best products win. By designing their platform around AI agents and task-specific models, Unify turns growth into a science, surfacing high-intent signals to drive timely, relevant outreach.
 

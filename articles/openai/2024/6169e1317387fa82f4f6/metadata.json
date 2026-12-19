@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:29.972Z",
   "title": "Arizona State University personalizes learning and advances research with ChatGPT",
   "published_at": "2024-08-26",
-  "last_attempt_at": "2026-11-18T04:35:50+00:00",
+  "last_attempt_at": "2026-12-19T02:21:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/asu",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "522202d2d607b897a1872ed94410ed56de089dd1bb3aede939fd3ad7923d05f3",
-  "word_count": 1168,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "ASU invited faculty and staff to submit proposals for using ChatGPT to maximize their teaching, research, and operations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b0f9a3be08e62c6c3b48f07c9c4b49a248381fe1b5c90cae4309d3ce09a03720",
+  "word_count": 1078,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/asu",
-  "last_checked_at": "2026-11-18T04:35:53+00:00",
+  "last_checked_at": "2026-12-19T02:21:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:44+00:00",
-  "content_updated_at": "2026-11-13T05:07:44+00:00",
+  "content_updated_at": "2026-12-19T02:21:27+00:00",
   "path": "articles/openai/2024/6169e1317387fa82f4f6",
   "feed_published_at": "2024-08-26",
-  "classification_input_hash": "3df46d31c19d5ae50317a7ac50234dbd39638657876f4cb867f5ef031c335846",
   "aliases": [],
   "resource_links": [
     {

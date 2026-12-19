@@ -37,7 +37,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;22 | [Introducing GPT-6 Sol and Luna](../../../../articles/openai/2026/73461b3e97af0d93277a/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-sol-and-luna) | [Chinese](../../../../articles/openai/2026/73461b3e97af0d93277a/README.md) |
+| 2026&#8209;09&#8209;22 | [Introducing GPT‑6 Sol and Luna](../../../../articles/openai/2026/73461b3e97af0d93277a/original.md) | [↗](https://openai.com/index/introducing-gpt-6-sol-and-luna) | — |
 
 </details>
 

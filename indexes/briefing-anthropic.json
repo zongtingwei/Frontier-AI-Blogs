@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T02:58:56+00:00",
+  "generated_at": "2026-12-19T02:24:16+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-18T02:25:02+00:00",
-    "finished_at": "2026-12-18T02:27:28+00:00",
+    "started_at": "2026-12-19T02:17:45+00:00",
+    "finished_at": "2026-12-19T02:22:31+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 11215,
-    "archived": 11215,
+    "status": "partial",
+    "discovered": 11253,
+    "archived": 11253,
     "pending": 0,
-    "new": 0,
-    "updated": 73,
+    "new": 38,
+    "updated": 192,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -203,34 +203,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ac1855c3cea396860a1f/README.md",
       "summary_en_path": "articles/anthropic/2026/ac1855c3cea396860a1f/README.en.md"
-    },
-    {
-      "id": "a68c2200641f13586619",
-      "source": "claude",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "description": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:35+00:00",
-      "canonical_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "content_hash": "a1c2990e0c356f086270b7e710a658ad2e7ef641492e319844c1baa6c12bb611",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a68c2200641f13586619",
-      "word_count": 3898,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a68c2200641f13586619/README.md",
-      "summary_en_path": "articles/anthropic/2026/a68c2200641f13586619/README.en.md"
     },
     {
       "id": "9cf48390637806f7ae5f",
@@ -1060,31 +1032,60 @@
       "summary_en_path": "articles/anthropic/2026/aa3f083048a4981c1b18/README.en.md"
     },
     {
-      "id": "8613b98d30c20058ed6a",
-      "source": "anthropic",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "id": "40246fadd0184db6970b",
+      "source": "claude",
+      "title": "Voice conversations in Claude Code",
+      "description": "You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans.",
       "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:22+00:00",
-      "content_updated_at": "2026-12-16T03:40:24+00:00",
-      "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "content_hash": "a627091f0f3eafbd38a72479b6e9b26b6e36124ab5c4dce33e8eb4d759fa3564",
+      "first_seen_at": "2026-12-16T03:38:27+00:00",
+      "content_updated_at": "2026-12-16T03:40:27+00:00",
+      "canonical_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "content_hash": "813d797fb5c90b16959cc7d1cd2dba44cbe48c08727c5bff1ef7cbd49fc3988e",
       "tags": [
-        "llm"
+        "productivity"
       ],
-      "path": "articles/anthropic/2026/8613b98d30c20058ed6a",
-      "word_count": 7132,
+      "path": "articles/anthropic/2026/40246fadd0184db6970b",
+      "word_count": 57,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://www.anthropic.com/news",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/40246fadd0184db6970b/README.md",
+      "summary_en_path": "articles/anthropic/2026/40246fadd0184db6970b/README.en.md"
+    },
+    {
+      "id": "0bd92d5ec1998d78363c",
+      "source": "anthropic",
+      "title": "Evidence from scaling agents at Anthropic",
+      "description": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-15T16:53:16+00:00",
+      "content_updated_at": "2026-12-15T16:54:16+00:00",
+      "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
+      "content_hash": "896bc17b626e9bb66a054c7bd77b8f619b5b914c5e58b73c32d23eda5dbd9a09",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/0bd92d5ec1998d78363c",
+      "word_count": 5747,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
         "https://www.anthropic.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8613b98d30c20058ed6a/README.md",
-      "summary_en_path": "articles/anthropic/2026/8613b98d30c20058ed6a/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/0bd92d5ec1998d78363c/README.md",
+      "summary_en_path": "articles/anthropic/2026/0bd92d5ec1998d78363c/README.en.md"
     }
   ],
   "report_candidates": [

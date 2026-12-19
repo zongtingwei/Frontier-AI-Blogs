@@ -12,6 +12,8 @@ For many learners, math and science concepts feel abstract and hard to understan
 
 Today, we’re making learning these concepts in ChatGPT even more interactive with new dynamic visual explanations. Starting with more than 70 core math and science concepts, ChatGPT will guide learners by showing how formulas, variables, and relationships behave in real time. These experiences will be available globally across all plans starting today.
 
+## Understanding concepts through interactive visuals
+
 Research [<u>suggests</u>(opens in a new window)](https://www.sciencedirect.com/science/article/pii/S1747938X24000484) that visual, interaction based learning can lead to stronger conceptual understanding than traditional instruction for many students. When learners can manipulate variables and instantly see the effects, they may be better able to internalize the relationships behind mathematical and scientific concepts.
 
 Now when someone asks ChatGPT about one of the core topics, it can explain it and present an interactive visual module. Users can adjust variables, manipulate formulas, and instantly see how those changes affect graphs and outcomes—turning abstract equations into something they can experiment with directly.
@@ -21,6 +23,8 @@ To try it out, you can ask ChatGPT:
 - Help me understand the Pythagorean Theorem
 - Explain how PV=nRT works
 - How can I find the area of a circle?
+
+## Our work to strengthen learning with ChatGPT
 
 Helping people explore ideas, experiment with concepts, and build deeper understanding is one of the most meaningful ways we can bring the benefits of AI to people everywhere.
 

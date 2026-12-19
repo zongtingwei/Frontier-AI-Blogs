@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:47:21.875Z",
+  "sitemap_lastmod": "2026-12-18T16:06:31.415Z",
   "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
   "published_at": "2025-10-30",
-  "last_attempt_at": "2026-12-09T00:46:59+00:00",
+  "last_attempt_at": "2026-12-19T02:20:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-aardvark",
@@ -25,27 +25,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "da04e95384c9d6e2474c04b6a6ffbca75514db55841069ddce06c0b64f0b099f",
-  "word_count": 902,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Aardvark does not rely on traditional program analysis techniques like fuzzing or software composition analysis. Instead, it uses LLM-powered reasoning and tool-use to understand code behavior",
-    "productivity": "Aardvark works alongside engineers, integrating with GitHub, Codex, and existing workflows to deliver clear, actionable insights without slowing development"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "161d975cfc2082c41d16bcb16316ed08db78387dcf9fb9e4905aa8029c0fe608",
+  "word_count": 887,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-aardvark",
-  "last_checked_at": "2026-12-09T00:47:04+00:00",
+  "last_checked_at": "2026-12-19T02:20:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:51+00:00",
-  "content_updated_at": "2026-11-13T05:13:51+00:00",
+  "content_updated_at": "2026-12-19T02:20:53+00:00",
   "path": "articles/openai/2025/fed198f10f4df35b5cc4",
   "feed_published_at": "2025-10-30",
-  "classification_input_hash": "19084f603ca3e9777b6cfb9f68e1b2df3a86b9d7969686f3de20c4a2ace857c8",
   "resource_links": [
     {
       "url": "https://github.com/openai",

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T16:24:43.164Z",
+  "sitemap_lastmod": "2026-12-18T02:40:58.246Z",
   "title": "Text and code embeddings by contrastive pre-training",
   "published_at": "2022-01-24",
-  "last_attempt_at": "2026-12-13T10:08:22+00:00",
+  "last_attempt_at": "2026-12-19T02:21:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "d4cbc8c1deb8a693fd752c376d0dcd01e7650e544c3a0405aeb1a78b0c4bda71",
-  "word_count": 230,
+  "word_count": 207,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
-  "last_checked_at": "2026-12-13T10:08:24+00:00",
+  "last_checked_at": "2026-12-19T02:21:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

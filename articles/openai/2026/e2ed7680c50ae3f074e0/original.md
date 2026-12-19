@@ -37,6 +37,8 @@ We believe the hybrid firm is conceptually important because productive adoption
 
 We’ll dissect the three new classes of org chart, then examine what they mean for the future of red tape, worker agency, firm size, and pay disparity.
 
+## The Promoting
+
 Our first scenario seems least disruptive. Here, people stay in the same seats with the same reporting lines, ostensibly doing the same jobs as before. The human org chart looks unchanged between today and this future.
 
 The difference is below us. Beneath each individual contributor, a new AI labor force reports up to each of us. Our org chart gets a basement, and we all become managers.
@@ -53,6 +55,8 @@ But as models improve, our agents take on more tasks with less supervision. They
 
 *The accounting team hasn’t shrunk because the rest of the company has grown more productive too and demands more accounting than ever before. The agents can’t yet do everything his team does. The execs wouldn’t know the first thing about assembling financial data and need his domain expertise to use the agents effectively.*
 
+### Automation without pink slips
+
 Notice how this scenario doesn’t imply layoffs. Here we adopt AI without automating ourselves. We instead automate *our past selves*, and we move up in the hierarchy. AI takes on more and more of what we used to do. Our jobs remain because there is more to manage, and we gain responsibility for a greater sum of output.
 
 [<u>Jobs aren’t static</u>(opens in a new window)](https://shapingwork.mit.edu/research/why-are-there-still-so-many-jobs-the-history-and-future-of-workplace-automation/). Suppose that AI can do ninety percent of what you did before. You might conclude you’re left with only ten percent of the work. The other possibility is that you’re still doing a full job, just a different one—now focused on an objective ten times larger. That is the classic gift of technology: productivity rises, ambition rises to meet it, and [<u>wages can rise</u>(opens in a new window)](https://www.nber.org/papers/w24165) with the ambition.
@@ -65,9 +69,13 @@ It also depends on our appetite. If, as consumers, we don’t care for ten times
 
 There are more objections we discuss later (e.g. whether we’ll have a larger number of smaller firms). We still think this scenario is important because adoption has to start somewhere. Firms need a way to stably evolve from their current org structures. Bolstering the work of existing employees may be an easier first step than wholesale restructuring. We see this in action today: one worker after another delegating to AI, without an organizational revolution so far.
 
+### Why adoption might start at the bottom
+
 This scenario relies on the front line hiring first. Ground-level workers—not managers and executives—lead on AI adoption. That appears likely, so long as the person who best gets AI to do the work is the person who used to do it themselves.
 
 Models can already automate many data science tasks, but a department head unfamiliar with the methods and minutiae will struggle to leverage the tools. Until AI becomes proactive enough to tell you what you don’t know (see our next scenario), it will probably work best for those already familiar with how the work is done.
+
+### Entry level is no longer the lowest level
 
 The biggest change in this scenario is for entry-level workers. There would no longer be a lowest rung, at least not for humans. When we hire young people, it won’t be to place them at the drudgerous bottom of the firm. Those positions will be filled by something that doesn’t mind.
 
@@ -76,6 +84,8 @@ With that, we lose some traditional routes to educate young workers: the [<u>app
 ![Unfinished clay bowls and finished ceramic bowls sit on a potter’s workbench.](https://images.ctfassets.net/kftzwdyauwt9/6FecOjcwMZaDSwvZX1QbSo/0384239d77fe87d9eac7f94b076d4831/future-of-the-firm-inline-05.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 In our view, this “promoting” scenario still has much for junior workers to learn—judgment, taste, the muscles of management and creative vision. We will be incentivized to cultivate these skills because they show up in our work product. We will still [<u>learn by doing</u>(opens in a new window)](https://academic.oup.com/restud/article-abstract/29/3/155/1539235), but at a higher level of scope. Firm elders remain incentivized to help us as responsible stewards (with equity stakes in our success). The opportunity here is a more stimulating role for everyone at every rung. Any worker can showcase their talents with a bigger remit, which matters most to entry workers who had no remit at all.
+
+## The Interleaving
 
 AI’s second way into the firm weaves through the existing org chart. Here the agents aren’t dregs but colleagues. A traditional manager hands a slice of the team’s work to a model the way she might delegate to any employee. AI inserts itself next to humans, not just under them.
 
@@ -87,6 +97,8 @@ The key difference from the first scenario: here, productive AI is adopted by *e
 
 *The drafts and revisions pass between them without crossing her desk. Her human sales and design teams still report to her, alongside the team of marketing agents. On Monday, she is handed a campaign to approve and a question about whether the photos make the sofa look too blue. She would never have realized that sort of detail without an ad expert proactively flagging it. She authorizes the agents to coordinate with the human photographer on a reshoot.*
 
+### The escalator of scope
+
 Humans are generalists. A hammer helps with one task; a human does a whole lot more. AI’s journey from tool to labor is a widening ambit: automating the task, then the job, then a team, and finally a firm. Every step up in scope requires broader competence.
 
 A job is a suitcase full of many tasks. For a whole team, that suitcase is crammed with all sorts of diverse work. More tasks in the remit mean more potential chokepoints. If even one essential task in the team involves physical labor, a whole new set of peripherals is required. To be a slot-in substitute for an entire team, the AI must be capable across all its varied responsibilities.
@@ -97,6 +109,8 @@ AI that can handle bigger scope is harder to build. But for firms—and this is 
 
 An end-to-end automated team or broad function can be directly adopted by an executive. A tool with narrower capabilities can’t so simply be implemented from on high. The simpler tool relies on widespread buy-in and retraining across the workforce.
 
+### Firms learn technology; labor learns the firm
+
 New technologies traditionally make it cheaper to do a confined set of tasks. Then the burden shifts to the buyer. The firm must figure out how to leverage the new tool, and must [<u>retrain, reorganize, and rebuild its processes</u>(opens in a new window)](https://www.researchgate.net/publication/4724731_The_Dynamo_and_the_Computer_An_Historical_Perspective_On_the_Modern_Productivity_Paradox) around it. Spreadsheet software didn’t install itself into the accounting department—the accounting department reshaped itself around the software.
 
 Labor is the opposite. An intern, an employee, and a good team figure out how to be useful to *you*. They interrogate you, absorb your context, notice your needs. They tell you what you didn’t even realize you didn’t know. The best labor onboards itself.
@@ -104,6 +118,8 @@ Labor is the opposite. An intern, an employee, and a good team figure out how to
 The more AI becomes like labor in this sense, with initiative and adaptability, the less the firm must learn how to harness it and the more it figures out how to be useful to the firm. An executive probably won’t sit through a design software 101 lecture to learn a new tool. But he will happily entertain an offer that sounds like: *say the word, and I’ll set up your whole marketing function*.
 
 ![Two wooden blocks show a square-shaped opening and a stepped opening fitted by different arrangements of smaller blocks.](https://images.ctfassets.net/kftzwdyauwt9/6a2kD9WCOh3xlhruc0jioF/5ab2c96ad64dddc31a0663cfa3e6e348/future-of-the-firm-inline-08.png?w=3840&q=90&fm=webp) Made with ChatGPT
+
+### This isn’t a lone-wolf economy
 
 Too often, we name the holy grail of AGI as automating a job. Granted, we haven’t even reached that yet. Jobs are so extraordinarily complicated because we are so impressively capable. Even so, [<u>very little</u>(opens in a new window)](https://www.census.gov/fedcasic/fc2021/pdf/4A_Noon.pdf#page=3) of our economy’s output comes from lone-wolf workers. Productive jobs contribute to teams, teams to firms, and firms produce most everything we consume.
 
@@ -115,7 +131,11 @@ We see a race between earlier, less capable implementations and later, more capa
 
 ![Workers cross a river using stepping stones beside a bridge awaiting its final span.](https://images.ctfassets.net/kftzwdyauwt9/55vsoUIDzCiO03DEcKy45g/83d2c352c93598fc80c2a6ae2c75bd21/future-of-the-firm-inline-09.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
+### The two scenarios so far
+
 This “interleaving” scenario can coexist with the first “promoting” scenario. We may see firms shrink their human footprint as AI automates certain functions, while the remaining humans get much broader mandates aided by their agent workforces. Importantly, by itself this scenario doesn’t imply lower overall human employment. We could find ourselves with more firms, each with a lower headcount.
+
+## The Layering
 
 Our third scenario is the most confounding. Here, AI enters the firm *above* people. The stack is no longer humans over machines but human, AI, human: an automation sandwich. Some people “report” to an AI.
 
@@ -127,6 +147,8 @@ It sounds far-fetched, especially as a starting point for firm adoption. But we 
 
 *The AI consultancy proposes she delay the launch and reassign three engineers. It also notices that Sarah, a work-from-home engineer, has already built some useful infrastructure for the project even though no one told her to. The consultancy ensures Sarah’s proactive contribution is recognized and communicated to Asha. Asha calls Sarah, thanks her for going above and beyond, and commends her by designating her the engineering lead of the new effort.*
 
+### The ladder might burn from the top
+
 Even when we think of AI as a mechanizer of cognitive labor, we tend to focus on the lower rungs. We typically say AI automates spreadsheets and slide decks, not management. Our instinct is that automation climbs the hierarchy: cognitive gruntwork first and judgment last, with the manager as the final redoubt.
 
 But a manager’s work largely lives on a computer and in the mind: reading, meeting, weighing, holding context, making decisions. There is value to physical presence, to touring the office floors and being around the troops. Yet it is ground-level work, even when it is mostly cognitive work, that tangles with atoms and tools more than management. The intern is sent to the photocopier, not his boss.
@@ -136,6 +158,8 @@ Managerial decision-making is hard to teach to a model, because success is ambig
 It is still worth considering that today’s models may actually be *closer* in capability to human managers than ground-level workers. Some managerial functions may automate before the work they oversee.
 
 ![A ladder burns at its top while a skeletal hand rests on one of the upper rungs.](https://images.ctfassets.net/kftzwdyauwt9/6cOUUwGdiF1afAtn5IOfrn/c71a33f245812979faf1b26231588f55/future-of-the-firm-inline-11.png?w=3840&q=90&fm=webp) Made with ChatGPT
+
+### Consultants everywhere, all the time
 
 Perhaps the full version of this “layering” scenario is an AI that does the thinking, then fills its capability gaps with human contractors who report to it. That world seems quite foreign to us. A lot would need to change.
 
@@ -148,6 +172,8 @@ Models are just beginning to reliably parse firm documents and communications. T
 Whether this is beneficial or detrimental will depend on the executive. The structural effect is *centralization*. We see this shortening the distance between C-suite and the company proper. It vests more power at the top, where information frictions used to favor more decentralized decision-making.
 
 We find this scenario profound not just for how it shifts authority, but for how easily adoptable AI-as-a-consultancy can be. Just like with traditional consulting, the AI consultancy doesn’t require technical acumen from the executive. This is not the computer, adopted from below by whoever could type and terminal. You just talk to your consultant, and it handles the technical know-how. This adoption wave can start from the corner office. The consultancy, in turn, could accelerate AI adoption throughout the rest of the organization.
+
+### The evolving employment contract
 
 One reason looms large for why firms distrust remote work and contracting: enforceability. There has never been a cheap way for firms to observe the doing of work in its deserving richness. So they [<u>measure pantomimes</u>(opens in a new window)](https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf) of it, clicks counted, mouse wiggles, green status dots, signals so divorced from whether good work is happening.
 
@@ -165,7 +191,11 @@ There are many problems that ground-floor employees have with the org chart toda
 
 We see the previous wave of business hyperoptimization as being built on limited data, rough guidelines, and dumb algorithms. If all you can process is gear ratios, then everyone looks like a cog. Firms have long had a measurement problem of their workforce. An intelligent monitor could recognize valuable contributions and unique approaches that today’s crude metrics miss.
 
+## Four big questions
+
 Drawing from across the three stylized scenarios, we now explore some of the determinative questions on the future of the firm.
+
+### Will firms have more or less red tape?
 
 Building is generally quite expensive. An app, a film, a deck, a feature, an analysis: these are all costly, slow, and agonizing to redo. When you effectively get one shot, you invest in aim. There are planning cycles and roadmap ceremonies and sign-off committees all to ensure that when the firm finally says go, it goes at something worthwhile. Many checks in our hierarchies exist because execution was precious.
 
@@ -178,6 +208,8 @@ The simplest version of this is a team that iterates more quickly. In a more rad
 Cheap building may tilt the firm toward individuals. This would mean fewer layers of middle management and less asking for permission, because asking used to be cheaper than doing and now it is not.
 
 All that said, as we discuss next, the same technology which empowers individuals to prototype with less risk can also enforce larger spools of red tape.
+
+### Will workers have more or less agency?
 
 A major reason firms enforce top-down management is the belief that executives make better [<u>business-relevant decisions</u>(opens in a new window)](https://www.journals.uchicago.edu/doi/10.1086/317671) than junior workers. Firms pay more for highly competent veterans at the top, and managers are often trained in business strategy while individual contributors are specialized in their expertise. If AI offers excellent advice to all workers, the gap in decision-making quality shrinks. There would be less reason for managers to meddle. This would increase worker autonomy, and potentially reduce layers of management.
 
@@ -193,6 +225,8 @@ We believe that AI will act as a scaffold—even if executives wish to maintain 
 
 ![A flowering clematis grows beyond the edges of a supporting trellis.](https://images.ctfassets.net/kftzwdyauwt9/38piIie3vANEZNY0vzj8K/6d9300a39835463230e38d51edc8c3f8/future-of-the-firm-inline-14.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
+### Will firms shrink or widen?
+
 The same logic on worker autonomy also applies to firm size. [<u>Ronald Coase</u>(opens in a new window)](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x) asked why we organize production inside firms rather than through a web of contracts. Even an airplane could be constructed purely through peer-to-peer contracting, but it would be very inefficient. Firms muster economies of scale, align incentives, organize large projects, and absolve the need for constant bartering.
 
 By easing communication, AI could justify larger or smaller firms. The classical firm is infrastructure for passing information up and instructions down, full of frictions and telephone-game. A larger firm (with more human employees) is less unwieldy if AI acts as a coordination layer. With the “AI consultancy,” an executive can know her firm the way a founder knows a twenty-person startup. She can watch an initiative’s implementation rather than await its quarterly retelling, and be pinged if anything happens. Her vision can infuse more broadly. Everyone is more aware of what everyone else is doing, and of the organization’s overall priorities.
@@ -207,6 +241,8 @@ We expect to see many smaller firms, but also sprawling AI “holding companies�
 
 The large “holding company” can also be justified by *aligned incentives*. If a large organization of AIs and capital is entirely devoted to a common mission—say, curing cancer—there is less need for separate smaller initiatives. An AI firm could avoid power struggles, share all information, and, where needed, *instantiate* creative diversity among its agents so that different paths are explored.
 
+### Will pay disparity rise or fall?
+
 Today’s system is supposed to reward standout workers. They rise through the ranks and are better compensated. But in a world of superb model advisors, how will workers distinguish themselves?
 
 If AI gives the same great idea to everyone, we have fewer opportunities to differentiate. Pay scales should compress.
@@ -220,9 +256,6 @@ The more at stake, the more your small edge over someone else shows up in your p
 Here and elsewhere, the prevailing force will perhaps hinge on whether we are mostly providing judgment or following it.
 
 ![A director sits in front of robot arms constructing a colorful architectural scene.](https://images.ctfassets.net/kftzwdyauwt9/127acAaZ8RENLM6S9GVmYx/9639ddf6a0a15fac785958d526465ca1/future-of-the-firm-inline-16.png?w=3840&q=90&fm=webp) Made with ChatGPT
-
-- 2026
-- The Next Economy
 
 ## Authors
 

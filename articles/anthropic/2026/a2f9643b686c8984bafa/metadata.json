@@ -1,0 +1,62 @@
+{
+  "id": "a2f9643b686c8984bafa",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T02:18:15+00:00",
+  "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Seven security projects for defenders to start now",
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T02:19:13+00:00",
+  "published_at": "2026-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+  "description": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Moore",
+      "jobTitle": "Head of Cyber Products @ Anthropic"
+    }
+  ],
+  "resources": [
+    "https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf",
+    "https://www.ic3.gov/CSA/2025/250813.pdf",
+    "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.ic3.gov/CSA/2025/250813.pdf",
+      "label": "asset inventory guidance (opens in new tab)"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf",
+      "label": "actively targeting (opens in new tab)"
+    },
+    {
+      "url": "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf",
+      "label": "Data Breach Investigations Report (opens in new tab)"
+    }
+  ],
+  "language": "en",
+  "content_hash": "4f8aac4231985c22e49cd97cad7b3fe4233755ab5f43eee7947c306dec22f627",
+  "word_count": 3024,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+  "last_checked_at": "2026-12-19T02:19:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-19T02:19:15+00:00",
+  "content_updated_at": "2026-12-19T02:19:15+00:00",
+  "path": "articles/anthropic/2026/a2f9643b686c8984bafa"
+}

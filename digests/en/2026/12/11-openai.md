@@ -33,7 +33,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;12&#8209;14 | [Weak-to-strong generalization](../../../../articles/openai/2023/b276b4af9d56c95521c9/README.en.md) | [↗](https://openai.com/index/weak-to-strong-generalization) | [Chinese](../../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) |
+| 2023&#8209;12&#8209;14 | [Weak-to-strong generalization](../../../../articles/openai/2023/b276b4af9d56c95521c9/original.md) | [↗](https://openai.com/index/weak-to-strong-generalization) | — |
 
 </details>
 
@@ -42,7 +42,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;08&#8209;15 | [Using GPT-4 for Content Moderation](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.en.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | [Chinese](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) |
+| 2023&#8209;08&#8209;15 | [Using GPT‑4 for content moderation](../../../../articles/openai/2023/08af580a2cf07093ccb1/original.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | — |
 
 </details>
 
@@ -69,7 +69,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2021&#8209;07&#8209;28 | [Introducing Triton: Open-source GPU programming for neural networks](../../../../articles/openai/2021/03e8feb802d3a2648af4/README.en.md) | [↗](https://openai.com/index/triton) | [Chinese](../../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) |
+| 2021&#8209;07&#8209;28 | [Introducing Triton: Open-source GPU programming for neural networks](../../../../articles/openai/2021/03e8feb802d3a2648af4/original.md) | [↗](https://openai.com/index/triton) | — |
 
 </details>
 

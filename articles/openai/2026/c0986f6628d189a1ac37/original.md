@@ -22,7 +22,11 @@ During the preview period, we’re working with an initial group of customers to
 
 GPT‑5.6 Sol Ultrafast and standard build a working 3D warehouse simulator from the same text prompt, side by side.
 
+## What early customers are experiencing
+
 We’ve been testing GPT‑5.6 Sol on Ultrafast mode with an initial group of companies across coding, commerce, financial research, support, and other interactive applications. Starting with business workflows lets us study these conditions in real production environments. Their early work is helping us understand where an order-of-magnitude change in speed creates the most value and how products change when the model can keep pace with the person using it. We will use these findings to guide deployment as capacity grows.
+
+## How OpenAI is using Ultrafast
 
 Inside OpenAI, a group of developers has been testing GPT‑5.6 Sol on Ultrafast mode to understand which workflows benefit from frontier intelligence that can answer in real-time.
 
@@ -30,7 +34,11 @@ Incident response is one example where our team is using Ultrafast. When an aler
 
 For research, our team uses Ultrafast to rapidly search knowledge sources, query data, and quickly gather, organize, and summarize information across connected tools. A common workflow in research is for our team members to launch a batch of experiments over night, and review the results in the morning. With Ultrafast, we see this loop tightening to support multiple iterations during the workday instead.
 
+## Powered by Cerebras
+
 Ultrafast marks the next step in our partnership with Cerebras to bring ultra-low-latency inference to OpenAI’s platform. Now, with GPT‑5.6 Sol on Ultrafast mode, Cerebras is supporting OpenAI’s most intelligent model at the time of this announcement, delivering up to 750 output tokens per second, enabling businesses to build more responsive products, make faster decisions, and bring powerful AI directly into their most demanding workflows.
+
+## Availability
 
 GPT‑5.6 Sol on Ultrafast mode is available in a limited preview today to a select group of customers. We’ll expand access as capacity grows. Sign up for updates.
 

@@ -20,6 +20,8 @@ To get started, click Agents in the ChatGPT sidebar and describe a workflow your
 
 *Editor’s note: GPTs will remain available while teams test workspace agents with their workflows. Soon, we’ll make it easy to convert GPTs into workspace agents.*
 
+## Build a powerful workspace agent in minutes
+
 *Turn sound on for guided walkthroughs of five agents your team can build today.*
 
 *A software review agent that triages software requests, enforces policy, routes approvals, and opens IT tickets with clear next steps.*
@@ -46,6 +48,8 @@ You can also get started quickly with [templates(opens in a new window)](https:/
 
 Learn how to build workspace agents in the [OpenAI Academy](https://openai.com/academy/workspace-agents/), and find more details in the [Help Center(opens in a new window)](https://help.openai.com/en/articles/20001143).
 
+## Put agents to work across tools and teams
+
 ![Mockup of a Slack workspace where a teammate asks for the latest feedback on a mobile app, and an AI agent named Sola the Product Feedback Router replies with summarized user insights.](https://images.ctfassets.net/kftzwdyauwt9/5F912CO6XJQKhgyrmlhnRE/54322d0b38cc0b74d9c2355b2505b903/OAI_Blog_Agents_Slack.png?w=3840&q=90&fm=webp)
 
 *Workspace agents can gather context and take action across dozens of tools.*
@@ -66,6 +70,8 @@ For example, our accounting team built an agent that prepares key parts of month
 
 Because agents have memory and can be guided and corrected in conversation, they get better as teams use them. Over time, agents become a practical way to keep team knowledge current: build once, improve through use, then share or duplicate for new workflows.
 
+## Stay in control, with the right safeguards
+
 ![Dashboard interface displaying analytics for AI agents, including total runs, unique users, recent activity, and a bar chart of usage over time.](https://images.ctfassets.net/kftzwdyauwt9/3y2ULZFqLb3Ykmh13RHvPl/b6d0ab1d70349e1a556e0f608c1422fb/image__12_.png?w=3840&q=90&fm=webp)
 
 *View analytics for your live workspace agents from the menu in the editor.*
@@ -74,17 +80,25 @@ When you delegate work to an agent, you stay in control. You decide what tools a
 
 After you share an agent, analytics help you see how it’s being used, including how many runs it has completed and how many people are using it.
 
+## Enterprise governance and visibility
+
 Workspace agents come with enterprise-grade monitoring and controls, so admins can protect sensitive data while giving teams a safe way to move faster with AI. ChatGPT Enterprise and Edu admins can control which connected tools and actions user groups can access. Admins can also manage who has access to use, build, and share agents. Built-in safeguards help agents stay aligned with your instructions when they encounter misleading external content, including [<u>prompt injection</u>](https://openai.com/safety/prompt-injections/) attacks.
 
 The [<u>Compliance API</u>(opens in a new window)](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-customers) gives admins visibility into every agent’s configuration, updates, and runs, so they can monitor and control how agents are being built and used. Admins can also suspend agents if needed.
 
 Soon, admins will also be able to view every agent built across their organization in the admin console, including usage patterns and connected data sources.
 
+## Early feedback from customers
+
 Early testers of workspace agents are already seeing more consistent results and time for higher-value work.
+
+## Availability and pricing
 
 Workspace agents are available in research preview for ChatGPT Business, Enterprise, Edu, and Teachers plans. For Enterprise and Edu plans, admins can enable agents using role-based controls.
 
 Workspace agents will be free until May 6, 2026, with credit-based pricing starting on that date.
+
+## What’s next
 
 We’ll keep adding more great things in the weeks ahead to help teams get more work done with less manual effort. This includes new triggers that can start work automatically, better dashboards to understand and improve performance, more ways for agents to take action across your [business tools](https://openai.com/business/workspace-agents/), and support for workspace agents in the Codex app.
 

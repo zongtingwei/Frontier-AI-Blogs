@@ -10,6 +10,8 @@ We’ve developed the Sparse Transformer, a deep neural network which sets new r
 
 One existing challenge in AI research is modeling long-range, subtle interdependencies in complex data like images, videos, or sounds. The Sparse Transformer incorporates an $O(N \sqrt{N})$ reformulation of the $O(N^2)$ [Transformer(opens in a new window)](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html) self-attention mechanism, along with several other improvements, to apply it directly to these rich data types. Previously, models used on these data were specifically crafted for one domain or difficult to scale to sequences more than a few thousand elements long. In contrast, our model can model sequences with tens of thousands of elements using hundreds of layers, achieving state-of-the-art performance across multiple domains. At OpenAI, we’re using it to help us build AI systems that possess a greater ability to understand the world.
 
+## Deep attention
+
 In Transformers, every output element is connected to every input element, and the weightings between them are dynamically calculated based upon the circumstances, a process called *attention*. While it is believed that this allows Transformers to be more flexible than models with fixed connectivity patterns, in practice it requires the creation of an $N\times N$ *attention matrix* for every layer and attention head, which can consume large amounts of memory when applied to data types with many elements, like images or raw audio.
 
 | **Data type** | **Stored** | **Recomputed** | 
@@ -24,6 +26,8 @@ One way to reduce this is by recomputing the attention matrix from *checkpoints
 
 To train these models with increased depth, we made several adjustments to the ordering of operations in the transformer and modified the initialization scheme. Full details can be seen in our paper.
 
+## Sparse attention
+
 Even computing a single attention matrix, however, can become impractical for very large inputs. We instead use sparse attention patterns, where each output position only computes weightings from a subset of input positions. When the subset is small relative to the full set of inputs (say, $\sqrt{N}$ elements instead of $N$ elements), the resulting attention computation becomes tractable even for very long sequences, with an algorithmic complexity of $O(N \sqrt{N})$ instead of $O(N^2)$.
 
 To assess the feasibility of the approach, we first visualized the learned attention patterns for deep Transformers on images, finding that many showed interpretable and structured sparsity patterns. Each of the below images shows which input pixels (highlighted in white) are attended to by a given attention head in order to predict the next value in the image. When the input portions are focused on small subsets and show a high degree of regularity, the layer is amenable to sparsification. A sampling of them are displayed here for a 128-layer model on CIFAR-10 images:
@@ -31,6 +35,8 @@ To assess the feasibility of the approach, we first visualized the learned atten
 While many layers displayed sparse structure, some layers clearly display dynamic attention that stretch over the entirety of the image. In order to preserve the ability of our network to learn such patterns, we implemented a two-dimensional factorization of the attention matrix, where the network can attend to all positions through two steps of sparse attention.
 
 The first version, *strided* attention, is roughly equivalent to each position attending to its row and its column, and is similar to the attention pattern learned by the network above. (Note that the column attention can be equivalently formulated as attending to the row of the transposed matrix). The second version, *fixed* attention, attends to a fixed column and the elements after the latest column element, a pattern we found useful for when the data didn’t fit into a two-dimensional structure (like text). For more details, we refer readers to our paper.
+
+## Experimental results
 
 Sparse Transformers set new state-of-the-art scores for density estimation of CIFAR-10, Enwik8, and Imagenet 64.
 
@@ -56,6 +62,8 @@ Density modeling performance in bits per byte (or dim) on a variety of benchmark
 
 We also found that sparse attention achieved lower loss than full attention, in addition to being significantly faster (see our paper for comparisons). This may point to a useful inductive bias from our sparsity patterns, or an underlying optimization issue with dense attention.
 
+## Generating images
+
 Transformers that use sparse attention seem to have a notion of global structure, which can be qualitatively evaluated by looking at image completions. Here we visualize a model trained on $64\times 64$ ImageNet:
 
 ![Half-images used to train a sparse attention transformer to complete images](https://images.ctfassets.net/kftzwdyauwt9/80f4bb40-ddc0-4df3-7af675a97ea4/4a753784c553181e7b1c0512650c72c0/cond-prompt-1.png?w=3840&q=90&fm=webp)
@@ -74,11 +82,17 @@ Model samples
 
 Real data
 
+## Generating raw audio waveforms
+
 Sparse Transformers can also be adapted to generate raw audio instead of images by simply changing the position embeddings. As deep learning expands to novel data types, we believe the ease of specifying inductive biases with this class of networks will be a useful tool.
 
 This model was trained on raw classical music clips and uses sparse attention to generate sequences of length 65,000. This corresponds to \~5 seconds of raw audio, and we have concatenated several samples together in each of the clips below.
 
+## Code release
+
 Normally, implementing sparse attention would involve slicing query and key matrices in blocks, so to ease experimentation we implemented a set of [block-sparse kernels](https://openai.com/index/block-sparse-gpu-kernels/) which efficiently perform these operations on the the GPU. We open-source these kernels and provide example sparse attention functions in [this repository(opens in a new window)](https://github.com/openai/sparse_attention).
+
+## Future work and limitations
 
 - The sparse attention patterns we introduced are only preliminary steps in the direction of efficient modeling of long sequences. We think exploring different patterns and combinations of sparsity is useful, and that learning sparse patterns is a particularly promising avenue of research for the next generation of neural network architectures.
 - Even with the improvements we described above, autoregressive sequence generation still seems impractical for very high resolution images or video. The optimized attention operations we have introduced, however, may be useful primitives to combine with other approaches to modeling high dimensional data, like multi-scale approaches.

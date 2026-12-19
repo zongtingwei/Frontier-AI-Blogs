@@ -1,0 +1,127 @@
+{
+  "id": "5a2fb5a1fba432c26474",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T02:18:18+00:00",
+  "url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "How many neurons does a model use to store someone’s birthday?",
+  "feed_updated_at": "2026-12-18T00:00:00+00:00",
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T02:19:14+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+  "description": "Some facts have an interpretable neuron, but many can't be understood by looking at one neuron at a time.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2506.05209",
+    "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
+    "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+    "https://huggingface.co/datasets/HuggingFaceFW/finewiki",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-Base",
+    "https://huggingface.co/google/gemma-4-31B",
+    "https://huggingface.co/meta-llama/Llama-3.1-405B",
+    "https://huggingface.co/mistralai/Mistral-Large-3-675B-Base-2512",
+    "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-Base-BF16",
+    "https://huggingface.co/openai/gpt-oss-120b",
+    "https://huggingface.co/thinkingmachines/Inkling",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#computation"
+  ],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#computation",
+      "label": "computation in superposition"
+    },
+    {
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/finewiki",
+      "label": "FineWiki"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.05209",
+      "label": "Common Pile v0.1"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-Base-BF16",
+      "label": "Nemotron 3 Ultra"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16",
+      "label": "Super"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16",
+      "label": "Nano"
+    },
+    {
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-405B",
+      "label": "Llama 3.1"
+    },
+    {
+      "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
+      "label": "Llama 3.1 Community License"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+      "label": "Mistral Large 4"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE",
+      "label": "Modified MIT"
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-Base",
+      "label": "DeepSeek V4"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-31B",
+      "label": "Gemma 4"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "label": "Qwen3.6"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Base-2512",
+      "label": "Mistral Large 3"
+    },
+    {
+      "url": "https://huggingface.co/thinkingmachines/Inkling",
+      "label": "Inkling"
+    },
+    {
+      "url": "https://huggingface.co/openai/gpt-oss-120b",
+      "label": "gpt-oss"
+    }
+  ],
+  "language": "en",
+  "content_hash": "4f420e0e85caad58171e2e7869be684cc17bde8a0db675291ee746fa4334946d",
+  "word_count": 1623,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+  "last_checked_at": "2026-12-19T02:19:14+00:00",
+  "last_error": null,
+  "etag": "W/\"2b012e9d24462dbc4f461b7d6168cd18\"",
+  "http_last_modified": "Fri, 18 Dec 2026 17:56:46 GMT",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-19T02:19:14+00:00",
+  "content_updated_at": "2026-12-19T02:19:14+00:00",
+  "path": "articles/anthropic/undated/5a2fb5a1fba432c26474"
+}

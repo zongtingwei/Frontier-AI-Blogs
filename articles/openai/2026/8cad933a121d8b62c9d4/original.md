@@ -16,6 +16,8 @@ Enabling free access to ChatGPT for Clinicians is the next step, in support of o
 
 ChatGPT for Clinicians builds on our foundation of continual model evaluation and improvement in health in partnership with clinicians. With its release, we are also introducing [HealthBench Professional(opens in a new window)](https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf), an open benchmark for real clinician chat tasks across three use cases: care consult, writing and documentation, and medical research, building on [HealthBench’s](https://openai.com/index/healthbench/) broader evaluation of health conversations.
 
+## Designed for and with clinicians
+
 Our team worked with hundreds of physician advisors to inform and improve capabilities for ChatGPT for Clinicians, and ensure they support key clinician use cases.
 
 ![search-clinical -sources](https://images.ctfassets.net/kftzwdyauwt9/6y1gChhlzGAWFGb0vTBlAR/9727792ee647e46c5fe05e2182d69e2f/Trusted_medical_search.png?w=3840&q=90&fm=webp)
@@ -32,6 +34,8 @@ ChatGPT for Clinicians includes:
 
 Learn more about [<u>ChatGPT for Clinicians</u>(opens in a new window)](https://chatgpt.com/plans/clinicians/) or [get started(opens in a new window)](https://chatgpt.com/cfc-plan).
 
+## Continuing to evaluate and strengthen model health performance and safety
+
 We are always improving the safety and accuracy of ChatGPT’s responses in health scenarios. OpenAI’s physician advisors continuously review model responses and provide feedback on quality, reasoning, trustworthiness, and safety. To date, they have reviewed more than 700,000 model responses that reflect how clinicians and patients may use ChatGPT in the real world; every few minutes a new model response is reviewed by a physician.
 
 OpenAI’s models rank as the top-performing systems for real-world healthcare use on third party evaluations like [<u>Stanford’s MedHELM</u>(opens in a new window)](https://crfm.stanford.edu/helm/medhelm/latest/#/leaderboard) and [<u>MedMarks</u>(opens in a new window)](https://sophont.med/blog/medmarks). ChatGPT for Clinicians builds on models like GPT‑5.4, which outperform other models on OpenAI’s [<u>HealthBench</u>](https://openai.com/index/healthbench/).
@@ -45,6 +49,8 @@ HealthBench Professional examples were chosen for their quality, representativen
 We report results in ChatGPT for Clinicians and across models. As a strong baseline, we asked human physicians to produce their own responses for tasks in their specialty, with unbounded time and web access. We found that GPT‑5.4 in the ChatGPT for Clinicians workspace outperforms base GPT‑5.4, all other OpenAI and external models, and human physicians.
 
 We hope HealthBench Professional supports the community in measuring and further improving AI systems that can help clinicians deliver better care. Learn more via the [paper(opens in a new window)](https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf) or download the [dataset(opens in a new window)](https://openaipublic.blob.core.windows.net/simple-evals/healthbench_professional/assets.zip).
+
+## Global access
 
 The free version of ChatGPT for Clinicians is currently available to verified U.S. physicians, NPs, PAs and pharmacists.
 

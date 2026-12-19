@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://alignment.anthropic.com/"
   ],
-  "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
-  "last_attempt_at": "2026-11-18T03:04:40+00:00",
+  "title": "Worse together: How performance breaks down in multi-user multi-agent teams",
+  "last_attempt_at": "2026-12-19T02:19:43+00:00",
   "published_at": "2026-11-11",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,16 +25,12 @@
   ],
   "language": "en",
   "content_hash": "ea9eac04081bffd019bf97e98fb0de5180399b97328031362dcfd317c23a989d",
-  "word_count": 2158,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluate a range of frontier models from Anthropic, OpenAI, and Alibaba on these environments."
-  },
-  "classification_method": "semantic_topics_v2",
+  "word_count": 2008,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://alignment.anthropic.com/2026/worse-together",
-  "last_checked_at": "2026-11-18T03:04:41+00:00",
+  "last_checked_at": "2026-12-19T02:19:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,7 +39,6 @@
   "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "9cbd156a3b7959929ce7c7041ef56ac05f94441d9727482f9578048ffba05fae",
   "resource_links": [
     {
       "url": "https://arxiv.org/abs/2610.00583",

@@ -16,6 +16,8 @@ For scientists, the challenge isn’t access to knowledge but the overwhelming t
 
 But the goal isn’t just faster research—it’s a faster path to discovery. “Science advances when it’s more accessible,” Salem says. “Our job is to give researchers everywhere the ability to find, trust, and act on evidence.”
 
+## From search engine to agentic assistant
+
 The first version of Consensus worked like a vertical search engine for science: it indexed academic papers, retrieved relevant results, and generated summaries grounded in citations. But search alone wasn’t enough.
 
 “Research isn’t just finding papers,” Salem says. “It’s interpreting results, comparing findings, and connecting ideas. The more time scientists spend searching, reading, and interpreting past knowledge for the right study, the less time they have to discover and createdo real research.”
@@ -39,11 +41,15 @@ This approach is what the team calls **context engineering**: assembling the rig
 
 “We don’t want researchers wasting time double-checking every claim,” Salem says. “If the system can’t ground an answer in real evidence, it won’t make one up.”
 
+## Building with Responses API
+
 Consensus migrated from Chat Completions to the **Responses API** to support its multi-agent routing. The switch improved both reliability and cost efficiency, giving the team finer control over sub-agent calls. With GPT‑5 long-context reasoning and reliable tool-calling, the choice was clear.
 
 Early evaluations confirmed the bet: GPT‑5 outperformed GPT‑4.1, Sonnet 4, and Gemini 2.5 Pro on tool-calling accuracy and planning stability. That allowed the Consensus team to focus less on prompt gymnastics and more on building agent behaviors that map directly to research workflows.
 
 ![Table comparing GPT-5 Research Agent metrics for OAI, Anthropic, and Google models across accuracy, precision, structure, and latency.](https://images.ctfassets.net/kftzwdyauwt9/QZQqMakhCEPTRwpqRyIRs/32b1d412f6c9fe76968e2f1c1368bf33/Eval_Chart_Consensus.png?w=3840&q=90&fm=webp)
+
+## A consumer bet in a world of institutions
 
 From the beginning, Consensus approached the market differently than expected. Rather than selling through institutions, the team focused on the people doing the research itself: students, faculty, and clinicians who needed answers today. That direct-to-researcher focus shaped both the product’s design and its rapid growth.
 
@@ -56,6 +62,8 @@ Graduate students and PhD candidates became the first power users, followed by f
 “We didn’t set out to build for doctors,” Salem says. “But they need the same thing researchers do: fast access to reliable evidence.”
 
 The company recently signed the Mayo Clinic’s medical library and just launched ‘Medical Mode,’ a new feature designed for practitioners searching for clinical evidence.
+
+## Scaling with the science
 
 In the past year, Consensus has expanded rapidly, growing to more than 8 million researchers worldwide and increasing revenue by 8x.
 

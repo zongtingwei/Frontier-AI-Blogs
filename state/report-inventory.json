@@ -84,7 +84,7 @@
       "ocr_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-12-11T12:09:07+00:00",
+    "last_checked_at": "2026-12-19T02:23:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -8112,7 +8112,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8156,7 +8156,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11328,7 +11328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11695,7 +11695,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18029,7 +18029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18743,7 +18743,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18834,7 +18834,8 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors"
+      "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors",
+      "https://www.anthropic.com/research/progress-on-flashprove"
     ],
     "contexts": [
       {
@@ -18846,6 +18847,11 @@
         "article_id": "b3d8a86c92be8a5824b0",
         "title": "Disrupting malicious uses of AI by state-affiliated threat actors",
         "label": "red team assessments ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "ff99b5a74103e413e062",
+        "title": "Progress on FlashProve: New features and improved efficiency",
+        "label": "[Ope23]"
       }
     ],
     "fetched": {
@@ -18895,7 +18901,8 @@
       "checked_at": "2026-12-04T12:49:26+00:00"
     },
     "discovered_by": [
-      "openai"
+      "openai",
+      "anthropic"
     ]
   },
   "12bab0b557298f3ad634": {
@@ -20364,7 +20371,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20543,7 +20550,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21120,7 +21127,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22060,7 +22067,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22244,7 +22251,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22282,7 +22289,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -22477,7 +22484,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22516,7 +22523,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24445,7 +24452,7 @@
       "ocr_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-12-11T12:09:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -25507,7 +25514,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -26943,7 +26950,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29397,7 +29404,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29493,7 +29500,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30269,7 +30276,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -31146,6 +31153,11 @@
         "article_id": "23e8ac3f97dad8c18289",
         "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
         "label": "the paper"
+      },
+      {
+        "article_id": "23e8ac3f97dad8c18289",
+        "title": "Worse together: How performance breaks down in multi-user multi-agent teams",
+        "label": "the paper"
       }
     ],
     "fetched": {
@@ -31787,7 +31799,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -31903,7 +31915,7 @@
       "ocr_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-12-11T12:09:08+00:00",
+    "last_checked_at": "2026-12-19T02:23:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -33498,7 +33510,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -41170,7 +41182,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -42170,7 +42182,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -48122,7 +48134,7 @@
       "ocr_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-12-11T12:09:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -49481,7 +49493,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -54279,7 +54291,7 @@
       "ocr_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-11T12:09:12+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -57311,7 +57323,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -57359,7 +57371,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "discovered_by": [
       "google"
     ]
@@ -63017,7 +63029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -64486,7 +64498,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64578,7 +64590,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64821,7 +64833,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65266,7 +65278,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -67702,7 +67714,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -70512,7 +70524,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "discovered_by": [
       "google"
     ]
@@ -70535,7 +70547,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70574,7 +70586,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71280,7 +71292,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72227,7 +72239,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72731,7 +72743,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72770,7 +72782,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72809,7 +72821,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72854,7 +72866,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72898,7 +72910,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72943,7 +72955,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73516,7 +73528,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -73565,7 +73577,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74288,7 +74300,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74492,7 +74504,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75841,7 +75853,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76452,7 +76464,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76754,7 +76766,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:15+00:00",
     "discovered_by": [
       "google"
     ]
@@ -76841,7 +76853,7 @@
       "ocr_pages": [],
       "pdf_title": "Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health"
     },
-    "last_checked_at": "2026-12-11T12:09:08+00:00",
+    "last_checked_at": "2026-12-19T02:23:16+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -77289,7 +77301,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77801,7 +77813,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77893,7 +77905,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77997,7 +78009,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:17+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78363,7 +78375,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:17+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78564,7 +78576,7 @@
       "ocr_pages": [],
       "pdf_title": "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry"
     },
-    "last_checked_at": "2026-12-18T02:28:04+00:00",
+    "last_checked_at": "2026-12-19T02:23:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79401,7 +79413,7 @@
       "ocr_pages": [],
       "pdf_title": "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations"
     },
-    "last_checked_at": "2026-12-18T02:28:06+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81315,7 +81327,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:26+00:00",
+    "last_checked_at": "2026-12-19T02:23:17+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82011,7 +82023,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-18T02:28:06+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83894,7 +83906,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:27+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84570,7 +84582,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:27+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84719,7 +84731,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:27+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85026,7 +85038,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:27+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85333,7 +85345,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-18T02:45:27+00:00",
+    "last_checked_at": "2026-12-19T02:23:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85685,7 +85697,7 @@
       ],
       "pdf_title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models"
     },
-    "last_checked_at": "2026-12-18T02:28:09+00:00",
+    "last_checked_at": "2026-12-19T02:23:21+00:00",
     "scope": {
       "include": true,
       "kind": "technical_report",
@@ -85735,7 +85747,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-18T02:28:05+00:00",
+    "last_checked_at": "2026-12-19T02:23:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85800,7 +85812,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-18T02:28:05+00:00",
+    "last_checked_at": "2026-12-19T02:23:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85865,7 +85877,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-18T02:28:06+00:00",
+    "last_checked_at": "2026-12-19T02:23:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85995,7 +86007,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-18T02:28:07+00:00",
+    "last_checked_at": "2026-12-19T02:23:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86059,7 +86071,7 @@
       "ocr_pages": [],
       "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
     },
-    "last_checked_at": "2026-12-18T02:28:07+00:00",
+    "last_checked_at": "2026-12-19T02:23:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86114,7 +86126,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Audio Model Card"
     },
-    "last_checked_at": "2026-12-18T02:28:07+00:00",
+    "last_checked_at": "2026-12-19T02:23:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86905,7 +86917,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-11T12:09:14+00:00",
+    "last_checked_at": "2026-12-19T02:23:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -87831,7 +87843,7 @@
       "ocr_pages": [],
       "pdf_title": "Nano Banana 3 Model Card"
     },
-    "last_checked_at": "2026-12-18T02:28:08+00:00",
+    "last_checked_at": "2026-12-19T02:23:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88007,7 +88019,7 @@
       "ocr_pages": [],
       "pdf_title": "Inference Water and Energy Use"
     },
-    "last_checked_at": "2026-12-18T02:28:08+00:00",
+    "last_checked_at": "2026-12-19T02:23:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88125,7 +88137,7 @@
       "ocr_pages": [],
       "pdf_title": "Appendix: The political economy of multi-agent governance"
     },
-    "last_checked_at": "2026-12-18T02:28:08+00:00",
+    "last_checked_at": "2026-12-19T02:23:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88404,7 +88416,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model card"
     },
-    "last_checked_at": "2026-12-18T02:28:09+00:00",
+    "last_checked_at": "2026-12-19T02:23:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -88623,7 +88635,7 @@
       "ocr_pages": [],
       "pdf_title": "CryoAnalysisBench"
     },
-    "last_checked_at": "2026-12-18T02:28:16+00:00",
+    "last_checked_at": "2026-12-19T02:23:27+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -89851,7 +89863,7 @@
       "ocr_pages": [],
       "pdf_title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations"
     },
-    "last_checked_at": "2026-12-18T02:28:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:23+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -90281,7 +90293,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.3 Astra System Card"
     },
-    "last_checked_at": "2026-12-18T02:28:11+00:00",
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -90356,7 +90368,8 @@
     "first_seen_at": "2026-12-12T02:53:07+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+      "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
     ],
     "discovered_by": [
       "anthropic"
@@ -90366,6 +90379,11 @@
         "article_id": "94c587d502ac6dc57170",
         "title": "Giving defenders the advantage in the AI transition",
         "label": "Data Breach Investigation Report"
+      },
+      {
+        "article_id": "a2f9643b686c8984bafa",
+        "title": "Seven security projects for defenders to start now",
+        "label": "Data Breach Investigations Report (opens in new tab)"
       }
     ],
     "fetched": {
@@ -92473,7 +92491,7 @@
       "ocr_pages": [],
       "pdf_title": "Evidence from scaling agents at Anthropic"
     },
-    "last_checked_at": "2026-12-18T02:28:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:22+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -93159,7 +93177,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Live 1 Model card"
     },
-    "last_checked_at": "2026-12-18T02:28:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -93214,7 +93232,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini Live Duplex 1 Model card"
     },
-    "last_checked_at": "2026-12-18T02:28:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -93314,7 +93332,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-18T02:28:10+00:00",
+    "last_checked_at": "2026-12-19T02:23:22+00:00",
     "last_error": null,
     "ownership": {
       "version": 1,
@@ -93519,5 +93537,259 @@
         "reason": "This is a corporate annual public benefit / impact report covering governance, structure, users, philanthropy, and business activities — not a technical research report, system card, or model card presenting OpenAI's own models, methods, training, or evaluations in technical substance."
       }
     }
+  },
+  "b3f11f5f5e1c2f7ef019": {
+    "id": "b3f11f5f5e1c2f7ef019",
+    "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-19T02:23:13+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deploymentsafety.openai.com/",
+      "https://deploymentsafety.openai.com/sitemap.xml"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "title": "GPT-Live-1.2 system card",
+    "published_at": "2026-12-18",
+    "date_source": "official_report_hub",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "ownership": {
+      "version": 1,
+      "file_hash": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-19T02:23:23+00:00"
+    },
+    "fetched": {
+      "title": "GPT-Live-1.2 system card",
+      "published_at": "2026-12-18",
+      "format": "pdf",
+      "final_url": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+      "landing_url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+      "file_hash": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
+      "content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+      "pages": 13,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "GPT-Live-1.2 system card"
+    },
+    "last_checked_at": "2026-12-19T02:23:23+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "GPT-Live-1.2 system card",
+      "published_at": "2026-12-18",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deploymentsafety.openai.com/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "b3f11f5f5e1c2f7ef019"
+  },
+  "8eb9663ddef08f2654e5": {
+    "id": "8eb9663ddef08f2654e5",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium",
+    "publisher": "google",
+    "first_seen_at": "2026-12-19T02:23:13+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/models/model-cards/"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "title": "Gemini Helium Model Card",
+    "publication_label": "Updated 18 December 2026",
+    "report_kind": "model_card",
+    "trusted_report": true,
+    "ownership": {
+      "version": 1,
+      "file_hash": "a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-19T02:23:24+00:00"
+    },
+    "fetched": {
+      "title": "Gemini Helium Model Card",
+      "published_at": "2026-12-18",
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
+      "landing_url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "file_hash": "a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350",
+      "content_hash": "ef3d09cafaeb26515901249a47161272f890fb5f9378a70fbfa2c1d71dffcdc0",
+      "pages": 10,
+      "low_text_pages": [
+        1
+      ],
+      "ocr_pages": [],
+      "pdf_title": "Gemini-Helium-Model-Card"
+    },
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "model_card",
+      "title": "Gemini Helium Model Card",
+      "published_at": "2026-12-18",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deepmind.google/models/model-cards/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "8eb9663ddef08f2654e5"
+  },
+  "089f302aa74dbd583f72": {
+    "id": "089f302aa74dbd583f72",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-19T02:23:14+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "contexts": [
+      {
+        "article_id": "624afa75f327c5f9ad8d",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "label": "the Safety and Security Report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+      "landing_url": null,
+      "file_hash": "1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f",
+      "content_hash": "7a6c767f3cc133476e66ebc032a4a41f181a60adb408d2d99b056f1b30c4db71",
+      "pages": 36,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Gemini Titanium Safety & Security Report [FOR PUBLICATION] - Google Docs"
+    },
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
+    "last_error": null
+  },
+  "c07f9c0865034d2e324c": {
+    "id": "c07f9c0865034d2e324c",
+    "url": "https://arxiv.org/pdf/2611.30711",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-19T02:23:14+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/human-oversight-of-ai-research"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "88f5bfc0a828ea1a25fb",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "label": "offloading ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2611.30711",
+      "landing_url": null,
+      "file_hash": "186e5147d6b4909c8e22d22fc275f520c778ebb56f5d076544dd512895d5121e",
+      "content_hash": "bc1843d6fa2faa0a8af63bc743385d9719bc4d8c2b01e75a5d2ca08687af7421",
+      "pages": 25,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Handoff at Frontier AI Companies"
+    },
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
+    "last_error": null
+  },
+  "aaadfe48a8f14e98f7bc": {
+    "id": "aaadfe48a8f14e98f7bc",
+    "url": "https://arxiv.org/pdf/2506.05209",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-19T02:23:14+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://transformer-circuits.pub/2026/birthyears/index.html"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "5a2fb5a1fba432c26474",
+        "title": "How many neurons does a model use to store someone’s birthday?",
+        "label": "Common Pile v0.1"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2506.05209",
+      "landing_url": null,
+      "file_hash": "4bf477296986011ef6535bc7e3ef385c7de5911c77b7ef84b9a811cd3fb99a49",
+      "content_hash": "f9d4f1307b45ba22af8ee4f1691d43307e91002b12af385ce79fa60a917f6a86",
+      "pages": 55,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text"
+    },
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
+    "last_error": null
+  },
+  "57ee0af1842494df2836": {
+    "id": "57ee0af1842494df2836",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-19T02:23:14+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "contexts": [
+      {
+        "article_id": "bbc9f70e777a5d3f8d06",
+        "title": "Introducing Gemini Helium",
+        "label": "Safety and Security Report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+      "landing_url": null,
+      "file_hash": "6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d",
+      "content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
+      "pages": 81,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Gemini Helium Safety & Security Report [FOR PUBLICATION] - Google Docs"
+    },
+    "last_checked_at": "2026-12-19T02:23:24+00:00",
+    "last_error": null
   }
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:26:08.512Z",
+  "sitemap_lastmod": "2026-12-19T02:06:51.209Z",
   "title": "Advancing the price-performance frontier with GPT‑5.6",
   "published_at": "2026-07-30",
-  "last_attempt_at": "2026-12-04T02:17:41+00:00",
+  "last_attempt_at": "2026-12-19T02:20:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "b4bdf0bf318d2ff05bdc5b311adbd2277c232e4ce01232d89c8d518b99528f77",
-  "word_count": 1090,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Our efficiency edge comes from improving the models, the inference systems that run them, and the agentic harness that connects them to tools and context.",
-    "productivity": "A coding workflow, for example, might use Sol to resolve uncertainty and define the plan, then use Luna to implement well-specified changes, write and run tests"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "392c15b5cfaa89320b42f01eeefe9abab397f8843b7bfc96c6de0f83ed1679cb",
+  "word_count": 1044,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
-  "last_checked_at": "2026-12-04T02:17:48+00:00",
+  "last_checked_at": "2026-12-19T02:20:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:25+00:00",
-  "content_updated_at": "2026-11-13T05:12:25+00:00",
+  "content_updated_at": "2026-12-19T02:20:15+00:00",
   "path": "articles/openai/2026/dca7adc62d79fe1cd1f1",
   "feed_published_at": "2026-07-30",
-  "classification_input_hash": "27f24fc0acba94e5c824a9fafba797db75fc22ed1b579e410e3030aa7381de89",
   "resource_links": [
     {
       "url": "https://github.com/openai",

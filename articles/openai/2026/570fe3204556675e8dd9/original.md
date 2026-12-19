@@ -18,6 +18,8 @@ reduction in investigation time using OpenAI models
 
 of MDR cases resolved end-to-end by AI
 
+## Staying ahead as the defender’s window narrows
+
 Frontier AI is [<u>changing cybersecurity on both sides</u>(opens in a new window)](https://www.youtube.com/watch?v=3jDhHA9JGUE&list=PLEMCKj4AZ_iI&index=3). Advanced models can help defenders find and investigate threats faster. But those capabilities are also spreading to open-weight models, giving attackers new ways to discover vulnerabilities and accelerate exploitation.
 
 [<u>Sophos</u>(opens in a new window)](https://www.sophos.com/) is one of the companies standing in their way, protecting more than 625,000 organisations across sectors and regions. “We see a huge variety of different attacks,” says John Peterson, the company’s Chief Technology Officer. “We’ve cultivated vast expertise in combating them over four decades in the cybersecurity business.”
@@ -27,6 +29,8 @@ Through [<u>OpenAI Daybreak</u>](https://openai.com/daybreak/), Sophos is combin
 *“Sophos brings the domain expertise and the know-how to combat attacks at scale. Programmes like Daybreak, and companies like OpenAI, bring frontier intelligence that allows us to take that domain expertise and scale it to support all of our customers.”*
 
 
+## Inside the rollout
+
 At the centre of the work is Sophos Fusion, the Sophos AI-native cyber defense system that includes Sophos Managed Detection and Response (MDR). It brings together sensor data from more than 500 third-party integrations alongside Sophos’s own products. Together, those sensors generate trillions of events every day, which Sophos distills into roughly 1,000 to 2,000 cases for its nine security operations centres to investigate.
 
 Agents built through Daybreak have changed how those cases are handled. An investigation agent gathers the customer context, detections, indicators of compromise (IoCs) and relevant threat intelligence for each case. A planning model then creates a plan–execute–review loop: building an investigation plan, completing the steps and producing a summary with recommended response actions for analysts to review. Other agents can carry out parts of the response.
@@ -35,6 +39,8 @@ Before Daybreak, investigating and responding to a case depended primarily on hu
 
 *“Now, because of the agents we’ve been able to build through the Daybreak programme, the average response time for cases using those agents has fallen to about 89 seconds. About half of the cases we handle are now being automated by agents we developed using the Daybreak models.”*
 
+
+## Keeping judgement at the centre
 
 Sophos has built customer control into its MDR service through three operating modes:
 
@@ -46,11 +52,15 @@ The same boundaries apply whether work is completed by a person or an agent. Sop
 
 “Anything we don’t feel comfortable with an agent handling gets passed off for human judgement,” Peterson confirms.
 
+## Results at a glance
+
 - Reduced the average response time for cases using agents from approximately 38 minutes to 89 seconds.
 - Enabled Sophos to resolve 52% of MDR cases end-to-end with AI, within boundaries calibrated by Sophos analysts.
 - Gives customers a faster and more consistent investigation experience.
 - Helps Sophos scale compute rather than relying on equivalent growth in scarce cybersecurity headcount.
 - Returns analysts’ attention to the threats, exceptions and decisions where their expertise matters most.
+
+## What’s next
 
 Peterson says Sophos will keep expanding what its agents can do. “The response capabilities are going to continue to become more sophisticated, and we’re going to broaden the range of use cases we address with the agents we’ve built.”
 

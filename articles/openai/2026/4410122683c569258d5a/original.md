@@ -12,11 +12,15 @@ Analytics in the ChatGPT Admin Console bring together usage and cost data, task 
 
 Here’s how admins can use these tools to understand adoption, support teams, and assess business value.
 
+## Understand AI usage and spend
+
 Usage analytics show where adoption is growing and spend is concentrated, helping admins focus support, review costs, and assess capacity requests. The **Usage** view brings together active users, credits, and token usage across ChatGPT Work and Codex. For example, filtering by group or user can reveal where adoption is low, giving admins a reason to review starting workflows and training needs with the team owner.
 
 ![Usage overview showing active users and credit trends across ChatGPT Work and Codex.](https://images.ctfassets.net/kftzwdyauwt9/42junALmw7MNvMfaWUOJCc/d315ef1910e886597f64ea2ad23de7a5/01.png?w=3840&q=90&fm=webp)
 
 *The* **Usage** *overview shows active users and credit trends across ChatGPT Work and Codex. All screenshots use illustrative demo data.*
+
+## See what work teams are doing with AI
 
 The task classifier in **Insights** helps admins understand what work AI supports by grouping a sample of messages into use cases and tasks. Software engineering, for example, includes feature development and code maintenance, while sales & revenue include account research and planning. The **Overview** tab shows the mix of work at a glance; the **Use cases** tab provides a detailed table with task breakdowns. Admins can filter by group to see how teams use AI, then work with business owners to decide which workflows and outcomes to evaluate.
 
@@ -30,11 +34,15 @@ For the sales team shown below, account research and planning is the largest use
 
 *The* **Use cases** *table breaks down a team’s work by task, with credits, messages, and active users.*
 
+## Identify where teams need training and support
+
 In task details, the **Models**, **Reasoning**, and **Speed** breakdowns show each setting’s share of credits for a task. This helps admins assess whether the setup fits the work and target training on model selection. A routine brief, for example, may be worth testing with a faster or lower-cost setup, comparing quality and the time spent reviewing and correcting it.
 
 The **Plugin leaderboard** and **Skills** view show which tools support a task, helping admins focus training and decide which workflows to maintain or share. Low use of a relevant plugin may point to an access or training need; a frequently used skill may need a clear owner and regular updates.
 
 ![Account research and planning analytics showing credit shares by model, reasoning level, and speed, alongside plugin and skill use. Google Drive leads plugins with 308.1K invocations; Account Brief leads skills with 96K invocations.](https://images.ctfassets.net/kftzwdyauwt9/2canWmDhulJDPByOrSviSD/7f29995bc761423c0f09466ce93da586/04.png?w=3840&q=90&fm=webp)
+
+## Track Codex contributions to engineering outcomes
 
 The **Outcomes** view shows Codex contributions to merged commits and lines of code, alongside code-review activity. Trends and available group, user, or repository filters help admins and engineering leaders understand adoption and decide where to expand access or support teams.
 
@@ -51,6 +59,8 @@ With the Admin API, teams can automate reports in their own dashboards and combi
 ![ChatGPT Admin plugin response to a monthly AI rollout review request. Illustrative usage totals 6.81 million credits, up 45.3%, with charts comparing daily Work and Codex credits for Engineering and Sales from August 12 to September 10, 2026.](https://images.ctfassets.net/kftzwdyauwt9/3LbSDXkO9Ss096eMFAswH3/48745c3bf9a4387a76197cc5820d6b08/07.png?w=3840&q=90&fm=webp)
 
 *The Admin plugin compares team credit trends and summarizes changes for a monthly rollout review.*
+
+## Connect analytics to business outcomes
 
 Usage and task data are a starting point for admins to investigate value with business owners. Business owners add the context needed to assess it: what changed in the workflow, whether results improved, and what that improvement is worth. Together, they can connect product activity to measures such as delivery time, quality, or profitability.
 
@@ -94,6 +104,8 @@ The value of a workflow can extend beyond productivity. In sales, better account
 
 *All figures are hypothetical. ROI reflects estimated capacity value and excludes potential benefits from higher win rates, larger deal sizes, or other sales outcomes.*
 
+## The business impact customers are seeing with AI
+
 From shipping software to running live events, customers are putting AI to work on tasks that matter to their businesses:
 
 <u>**1Password**</u> uses Codex to build, review, and test software so engineers can ship features faster. It estimates 553% ROI and $0.8M in annual engineering capacity value, using Codex to build production-ready features and internal tools faster while maintaining rigorous security policies.
@@ -101,6 +113,8 @@ From shipping software to running live events, customers are putting AI to work 
 <u>**ATV Big Air Tour**</u> uses ChatGPT Work to check event listings, plan inventory, and improve its website’s visibility. Listing reviews fell from eight hours to one hour a week, and inventory work from two to three days to two to three hours, giving the team more time to focus on the tour and its customers.
 
 [<u>**Playco**</u>](https://openai.com/index/playco-game-prototyping-with-astra/) uses GPT‑6 Astra through OpenAI’s API to build and test playable game prototypes. The team created three themed prototypes from one foundation and reported 50% fewer manual fixes than with the previous model, helping developers test and compare more ideas.
+
+## How to get started
 
 Open **Insights** in the Admin Console and choose a common task that supports a business priority. Review it with a business owner, agree on a baseline and the outcome to measure, and set a date to review progress. Use the results to decide whether to expand the workflow, improve how teams use it, or test a different approach. [<u>Learn more</u>(opens in a new window)](< https://learn.chatgpt.com/docs/enterprise/usage-insights>) in our docs.
 

@@ -36,6 +36,8 @@ Ringg’s agents now handle more than 7 million connected calls each month, and 
 
 ![Ringg AI product UI shown over the selected raised-dot texture, illustrating a health insurance renewal agent workflow.](https://images.ctfassets.net/kftzwdyauwt9/4nQCRTHCurrGZ2UNoi0dPz/7aa62e850b998fa460fab1c72b6e5b7c/image__18_.png?w=3840&q=90&fm=webp)
 
+## Building an agent platform around customer outcomes
+
 For agents to complete a customer request, it may require checking a policy, retrieving an account record, scheduling an appointment, updating a CRM, or transferring the conversation to a specialist with the relevant context intact.
 
 For real-time interactions, Ringg uses GPT‑5.6 Luna and other models to interpret customer requests, select tools, and guide customers through multi-step workflows. Ringg’s orchestration layer executes actions across CRMs, ticketing platforms, payment systems, scheduling tools, and internal APIs, escalating cases to a human with a conversation summary when needed.
@@ -43,6 +45,8 @@ For real-time interactions, Ringg uses GPT‑5.6 Luna and other models to interp
 Ringg’s knowledge system combines structured filtering with semantic retrieval across datasets, PDFs, CSVs, and business documents, helping agents answer questions using relevant enterprise information.
 
 Ringg can also divide work among specialized subagents for qualification, support, verification, scheduling, and escalation. The platform coordinates those steps while maintaining a consistent conversation with the customer across voice, chat, WhatsApp, and the web.
+
+## Routing each task to the right OpenAI model
 
 After evaluating OpenAI alongside alternatives across conversational quality, latency, instruction following, tool calling, multilingual performance, reliability, and cost, Ringg found that OpenAI delivered the strongest overall balance for production workloads.
 
@@ -56,6 +60,8 @@ When a customer speaks during a voice call or sends a chat, Ringg’s orchestrat
 
 For longer interactions, the system creates a structured summary when the context approaches approximately 80,000 tokens. The conversation can then continue with the important information preserved, without repeatedly sending the entire history.
 
+## Using production evals to improve quality and cost
+
 Ringg tests models using historical conversations and simulated customer flows before production deployment. Its evaluation platform uses those results to identify weaknesses and recommend prompt improvements, creating a continuous improvement loop for its agents and configurations.
 
 One evaluation involved Ringg’s post-call analysis workflow. The company tested GPT‑5.6 Terra against alternatives like Gemini 2.5 Flash, and Terra came out on top. Ringg moved summaries and sentiment classification to GPT‑5.6 Terra. Terra maintained high accuracy for summaries and sentiment analysis while materially improving unit economics.
@@ -68,6 +74,8 @@ This approach also helps Ringg improve unit economics. Migrating certain real-ti
 
 “OpenAI has been highly responsive when we’ve needed support with model migrations. The dedicated Slack support and access to the core engineering team help us move quickly with less engineering uncertainty, ship faster, and expand what our agents can accomplish.”
 
+## Delivering customer results across industries
+
 For its customers, Ringg’s agents resolve up to 65% of routine customer inquiries without any involvement from a human agent.
 
 Policybazaar, one of India’s largest online insurance platforms, uses Ringg to connect more than 57,000 customer requests, and 67% of calls are handled without human intervention. Policybazaar’s average response time fell from 8–12 minutes to under 60 seconds, an improvement of approximately 88%.
@@ -75,6 +83,8 @@ Policybazaar, one of India’s largest online insurance platforms, uses Ringg to
 At Practo, a global healthcare platform, Ringg’s agents help customers book healthcare appointments and complete service requests. Following deployment, Practo achieved an 85% first-call resolution rate and response times below three seconds. Operating costs declined by 70% compared with its previous human-led workflow, while Ringg now completes more than 1,000 appointment bookings each day.
 
 Online investment platform Groww uses Ringg to resolve 72% of inbound queries related to IPOs, futures, and options entirely through self-service, with an average handling time of two minutes.
+
+## Extending agents into the browser
 
 Using OpenAI’s computer-use capabilities, Ringg is developing browser agents for platform onboarding, Know Your Customer (KYC) processes, IT troubleshooting, on-call incident support, and claims processing.
 

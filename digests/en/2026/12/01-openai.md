@@ -43,6 +43,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2023&#8209;03&#8209;14 | [GPT-4 Release: Multimodal Large Model and Evaluation Results](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.en.md) | [↗](https://openai.com/index/gpt-4-research) | [Chinese](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) |
+| 2023&#8209;03&#8209;14 | [GPT‑4](../../../../articles/openai/2023/3375c5d27d9b2838217a/original.md) | [↗](https://openai.com/index/gpt-4-research) | — |
 
 </details>

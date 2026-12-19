@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/openai/README.md)
 
-**1,602 blog posts** · **1,602 English summaries**
+**1,610 blog posts** · **1,414 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,27 +12,27 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 859 |
-| [💼 Work & productivity](productivity.md) | 705 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 75 |
+| [🧠 LLM research & capabilities](llm.md) | 747 |
+| [💼 Work & productivity](productivity.md) | 621 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 65 |
 
 ## Browse by year
 
-[2026 (716)](by-year/2026.md) · [2025 (367)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (70)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (50)](by-year/undated.md)
+[2026 (724)](by-year/2026.md) · [2025 (367)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (70)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (50)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;18 | [Market beyond your means](../../../articles/openai/2026/d83a856607b58afde171/original.md) | [↗](https://openai.com/index/market-beyond-your-means) | — |
+| 2026&#8209;12&#8209;18 | [Qodo reviews code 1.5x as fast with 50% fewer tokens](../../../articles/openai/2026/cafa28babd98a68fd2cb/original.md) | [↗](https://openai.com/business/customer-stories/qodo) | — |
+| 2026&#8209;12&#8209;18 | [Staying in the loop: Measuring human oversight of agent-mediated AI research](../../../articles/openai/2026/88f5bfc0a828ea1a25fb/original.md) | [↗](https://openai.com/index/human-oversight-of-ai-research) | — |
+| 2026&#8209;12&#8209;18 | [How we built b u i l t verb → interface Intelligent UI in ChatGPT](../../../articles/openai/2026/88243b2551bd3a7bd598/original.md) | [↗](https://openai.com/index/how-we-built-intelligent-ui) | — |
+| 2026&#8209;12&#8209;18 | [How a small wealth firm puts ChatGPT, Codex, and dots to work](../../../articles/openai/2026/5bd559d3620895a8d14f/original.md) | [↗](https://openai.com/business/customer-stories/abundance-wealth-counselors) | — |
+| 2026&#8209;12&#8209;18 | [Introducing GPT‑Live‑1.2 with full-duplex video](../../../articles/openai/2026/59a3bc9939b05d6be576/original.md) | [↗](https://openai.com/index/introducing-gpt-live-1-2) | — |
+| 2026&#8209;12&#8209;18 | [From better models to faster inference with Etched](../../../articles/openai/2026/30bc467cf00aa22895aa/original.md) | [↗](https://openai.com/index/faster-inference-with-etched) | — |
+| 2026&#8209;12&#8209;18 | [How loveholidays grew bookings with ChatGPT Ads](../../../articles/openai/2026/0d3905231b473f228e17/original.md) | [↗](https://openai.com/ads/customers/loveholidays) | — |
 | 2026&#8209;12&#8209;17 | [PerfectTed: making AI everyone&#x27;s advantage](../../../articles/openai/2026/a9e79e8ade0e86345d99/README.en.md) | [↗](https://openai.com/business/customer-stories/perfectted) | [Chinese](../../../articles/openai/2026/a9e79e8ade0e86345d99/README.md) |
 | 2026&#8209;12&#8209;17 | [OpenAI 2026 Global Post-Election Report](../../../articles/openai/2026/87588e29dd0215bb9508/README.en.md) | [↗](https://openai.com/index/global-post-election-report) | [Chinese](../../../articles/openai/2026/87588e29dd0215bb9508/README.md) |
 | 2026&#8209;12&#8209;16 | [How Luxury Escapes optimizes ChatGPT Ads for bookings](../../../articles/openai/2026/de693ba68a6cf5aa4e68/README.en.md) | [↗](https://openai.com/ads/customers/luxuryescapes) | [Chinese](../../../articles/openai/2026/de693ba68a6cf5aa4e68/README.md) |
 | 2026&#8209;12&#8209;16 | [How Deutsche Telekom turns conversation into connection](../../../articles/openai/2026/b9e09e746230010f2793/README.en.md) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | [Chinese](../../../articles/openai/2026/b9e09e746230010f2793/README.md) |
-| 2026&#8209;12&#8209;16 | [How Brex is testing Daybreak to speed up security reviews](../../../articles/openai/2026/620dd4cd8a62a45fc010/README.en.md) | [↗](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) | [Chinese](../../../articles/openai/2026/620dd4cd8a62a45fc010/README.md) |
-| 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming: AI Models Adapt Payloads at Exploit Runtime](../../../articles/openai/2026/e86aae62215a24bc76a7/README.en.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) | [Chinese](../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) |
-| 2026&#8209;12&#8209;15 | [How Meesho lets AI clear low-risk pull requests](../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.en.md) | [↗](https://openai.com/business/customer-stories/meesho-code-review-codex) | [Chinese](../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.md) |
-| 2026&#8209;12&#8209;15 | [The Judgement Bubble](../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md) | [↗](https://openai.com/index/the-judgement-bubble) | [Chinese](../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.md) |
-| 2026&#8209;12&#8209;15 | [AI use is accelerating. So is the gap between companies.](../../../articles/openai/2026/297804c941d40c1c012f/README.en.md) | [↗](https://openai.com/index/enterprise-ai-in-2027) | [Chinese](../../../articles/openai/2026/297804c941d40c1c012f/README.md) |
-| 2026&#8209;12&#8209;14 | [Meet Skydive](../../../articles/openai/2026/db0dc8bb8f4891559202/README.en.md) | [↗](https://openai.com/index/meet-skydive) | [Chinese](../../../articles/openai/2026/db0dc8bb8f4891559202/README.md) |
-| 2026&#8209;12&#8209;14 | [Ollive AI keeps agents in check with the Decisions API and Codex](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.en.md) | [↗](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | [Chinese](../../../articles/openai/2026/cf43bdf1328935a67eb6/README.md) |
-| 2026&#8209;12&#8209;14 | [How teams across MIXI build software with Codex](../../../articles/openai/2026/be7dd943d58146611d41/README.en.md) | [↗](https://openai.com/business/customer-stories/mixi-codex) | [Chinese](../../../articles/openai/2026/be7dd943d58146611d41/README.md) |

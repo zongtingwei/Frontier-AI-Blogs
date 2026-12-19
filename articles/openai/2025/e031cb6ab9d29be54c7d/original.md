@@ -10,6 +10,8 @@ Mercari, one of Japan’s leading online marketplaces, saw downloads soar after 
 
 To simplify listings and boost sales, Mercari incorporated OpenAI’s API into two key features. These enhancements reduce friction, helping users create high-quality product pages that drive more successful transactions.
 
+## Optimizing product listings to drive sales with the Mercari AI Assistant
+
 Launched in October 2023, the Mercari AI Assistant helps users optimize their listings. If an item remains unsold for a certain period, the AI evaluates the listing against best practices and provides tailored suggestions.
 
 ![A Japanese AI assistant chat interface offering options to change a product name or add size details. The design features a white chat window on a gradient background with a red send button.](https://images.ctfassets.net/kftzwdyauwt9/2qQLzdawnZshH93AHNw2op/c1d7841ccd3b7c1ef59cf34a2366ac13/oai_Mercari_Product_Visual-2.png?w=3840&q=90&fm=webp)
@@ -22,6 +24,8 @@ This feature initially relied on a hybrid model approach using the OpenAI models
 The result? Mercari observed a statistically significant increase in average sales per user, demonstrating the feature’s effectiveness in improving listing quality.
 
 “Today, these features are seamlessly integrated into the listing experience, allowing users to benefit from AI without even being aware of it,” says Yasuo Hishii, Supply Team Director at Mercari. This approach ensures the technology works behind the scenes, enhancing the process without adding complexity.
+
+## Streamlining the listing process with AI Listing Support
 
 Taking the AI-driven selling experience further, Mercari introduced AI Listing Support in September 2024.
 
@@ -44,6 +48,8 @@ Originally developed with GPT‑4, the feature later transitioned to GPT‑4o mi
 
 “Other competitors would occasionally catch up or even briefly surpass OpenAI’s models, but OpenAI always swiftly released a new version that put them back on top.”
 
+## Investing in AI with a top-down and bottom-up approach
+
 Strong leadership and grassroots innovation were both critical in embracing AI initiatives at Mercari.
 
 The rise of ChatGPT and rapid advancements in AI prompted the company to reassess its strategy. “We had very strong top-down support to make these initiatives happen,” Frenzel explains. “Our leadership, from the Group CEO to the C2C Marketplace CEO, emphasized the importance of not missing this AI wave.”
@@ -53,6 +59,8 @@ This top-down approach was complemented by grassroots innovation. Developers acr
 This dynamic combination of top-down leadership and bottom-up innovation has been instrumental in Mercari's successful integration of AI.
 
 ![Mercari app interface in Japanese on a smartphone screen, showing a search bar, balance, and liked items, including a light blue sweater, blue watch, and green Starbucks bag. The background has a soft blue and pink gradient.](https://images.ctfassets.net/kftzwdyauwt9/6beTPVV8f70cZDVc4hgEd4/d3c49d4d66b3dd9c183bfd7f343fd6cd/oai_Mercari_Product_Visual-1.png?w=3840&q=90&fm=webp)
+
+## The Future of AI at Mercari
 
 Looking ahead, Mercari envisions AI playing a pivotal role in shaping the company’s future products and services. “We believe AI can have a transformative impact across the entire Mercari ecosystem,” says Frenzel. “We plan to explore these possibilities much more deeply.”
 

@@ -24,13 +24,19 @@ Baseline results on the Retro Contest (test set) show that RL algorithms fall fa
 
 You can use any environments or datasets you want at training time, but at test time you only get about 18 hours (1 million timesteps) on each never-before-seen level. 18 hours may sound like a long time to play a single game level, but existing RL algorithms perform far worse than humans given this training budget.
 
+## Sonic Benchmark
+
 To describe the benchmark in detail, as well as provide some baseline results, we are releasing a technical report: [Gotta Learn Fast: A New Benchmark for Generalization in RL(opens in a new window)](https://arxiv.org/abs/1804.03720). This report contains details about the benchmark as well as results from running [Rainbow DQN(opens in a new window)](https://arxiv.org/abs/1710.02298), [PPO](https://openai.com/index/openai-baselines-ppo/), and a simple random guessing algorithm called JERK. JERK samples random action sequences in a way that is optimized for Sonic, and as training progresses it replays the top-scoring sequence of actions more frequently.
 
 We found that we could significantly boost PPO’s performance on the test levels by leveraging experience from the training levels. When the network was pre-trained on the training levels and fine-tuned on the test levels, its performance nearly doubled, making it better than the strongest alternative baselines. While this is not the first reported instance of successful transfer learning in RL, it is exciting because it shows that transfer learning can have a large and reliable effect.
 
 But we have a long way to go before our algorithms can rival human performance. As shown above, after two hours of practice on the training levels and one hour of play on each test level, humans are able to attain scores that are significantly higher than those attained by RL algorithms, including ones that perform transfer learning.
 
+## Sonic Recordings
+
 We’ve created a [dataset of recordings of humans(opens in a new window)](https://github.com/openai/retro-movies) beating the Sonic levels used in the Retro Contest. These recordings can be used to have the agent start playing from random points sampled from the course of each level, exposing the agent to a lot of areas it may not have seen if it only started from the beginning of the level. Researchers can also use these recordings to try to train agents that learn from demonstrations.
+
+## Gym Retro Beta
 
 We are releasing Gym Retro, a system for wrapping classic video games as RL environments. This preliminary release includes 30 SEGA Genesis games from the [SEGA Mega Drive and Genesis Classics Steam Bundle(opens in a new window)](http://store.steampowered.com/app/34270/) as well as 62 of the Atari 2600 games from the Arcade Learning Environment.
 

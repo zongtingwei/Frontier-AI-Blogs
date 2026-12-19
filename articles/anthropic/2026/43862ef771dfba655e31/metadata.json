@@ -9,12 +9,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-17T16:59:22.149Z",
+  "sitemap_lastmod": "2026-12-18T16:30:54.684Z",
   "title": "Progress on provable inference for large language models",
-  "last_attempt_at": "2026-12-18T01:50:05+00:00",
+  "last_attempt_at": "2026-12-19T02:19:45+00:00",
   "published_at": "2026-11-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-17",
+  "modified_at": "2026-12-18",
   "canonical_url": "https://www.anthropic.com/research/provable-inference",
   "description": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
   "author": {
@@ -37,64 +37,60 @@
     "https://arxiv.org/abs/2511.20621",
     "https://ddkang.github.io/papers/2024/zkml-eurosys.pdf",
     "https://eprint.iacr.org/2025/1184.pdf",
+    "https://eprint.iacr.org/2026/391.pdf",
     "https://github.com/JamesPetrie/VerInf",
-    "https://github.com/anthropics/FlashProve",
-    "https://github.com/anthropics/FlashProve/blob/main/lean/STATEMENTS.html",
-    "https://github.com/anthropics/FlashProve/blob/main/paper/paper.pdf",
-    "https://github.com/anthropics/FlashProve/tree/main/lean",
-    "https://github.com/anthropics/FlashProve/tree/main/prover",
-    "https://github.com/anthropics/FlashProve/tree/main/tools/lean-verify",
-    "https://github.com/anthropics/FlashProve/tree/main/verifier",
+    "https://github.com/anthropics/FlashProve/blob/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/STATEMENTS.html",
+    "https://github.com/anthropics/FlashProve/blob/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/paper/paper.pdf",
+    "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c",
+    "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean",
+    "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/prover",
+    "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/tools/lean-verify",
+    "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/verifier",
     "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
     "https://proceedings.neurips.cc/paper_files/paper/2017/file/6048ff4e8cb07aa60b6777b6f7384d52-Paper.pdf"
   ],
   "language": "en",
-  "content_hash": "8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e",
-  "word_count": 4678,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "FlashProve is a system for provable inference of large Mixture-of-Experts (MoE) language models."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ae08aa217ff1177fbf993788db74c818bbde2a639a6bf40407f0f4f55e68a1b0",
+  "word_count": 4801,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/provable-inference",
-  "last_checked_at": "2026-12-18T01:50:07+00:00",
+  "last_checked_at": "2026-12-19T02:19:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:30+00:00",
-  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-12-19T02:19:45+00:00",
   "path": "articles/anthropic/2026/43862ef771dfba655e31",
-  "classification_input_hash": "9cee74edcdd9ae1e5ef7249409c7f70585259651b4310be25c4648dc319a14f8",
   "aliases": [],
   "resource_links": [
     {
-      "url": "https://github.com/anthropics/FlashProve/blob/main/paper/paper.pdf",
+      "url": "https://github.com/anthropics/FlashProve/blob/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/paper/paper.pdf",
       "label": "protocol specification"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve",
+      "url": "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c",
       "label": "Executable code"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/tree/main/prover",
+      "url": "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/prover",
       "label": "prover"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/tree/main/verifier",
+      "url": "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/verifier",
       "label": "fast verifier"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/tree/main/tools/lean-verify",
+      "url": "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/tools/lean-verify",
       "label": "provably correct verifier"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/tree/main/lean",
+      "url": "https://github.com/anthropics/FlashProve/tree/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean",
       "label": "Lean proofs"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/blob/main/lean/STATEMENTS.html",
+      "url": "https://github.com/anthropics/FlashProve/blob/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/STATEMENTS.html",
       "label": "interactive visualizer"
     },
     {
@@ -138,7 +134,7 @@
       "label": "Llama 4 Maverick"
     },
     {
-      "url": "https://github.com/anthropics/FlashProve/blob/main/lean/STATEMENTS.html",
+      "url": "https://github.com/anthropics/FlashProve/blob/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/STATEMENTS.html",
       "label": "interactive visualizer"
     },
     {
@@ -168,6 +164,14 @@
     {
       "url": "https://github.com/JamesPetrie/VerInf",
       "label": "VerInf"
+    },
+    {
+      "url": "https://github.com/JamesPetrie/VerInf",
+      "label": "VerInf"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/391.pdf",
+      "label": "CFW26"
     }
   ],
   "extractor_version": 2,

@@ -10,10 +10,14 @@ We’ve had some fantastic people join over the past few months (and we’re sti
 
 Illustration: Justin Jay Wang × DALL·E
 
+## Full-timers
+
 - **Yura Burda**. [Yura(opens in a new window)](https://sites.google.com/site/yburda/) finished a math PhD at the age of 24, and switched into machine learning a year and a half ago. He’s focusing on [generative models(opens in a new window)](https://en.wikipedia.org/wiki/Generative_model). He [discovered(opens in a new window)](http://arxiv.org/abs/1509.00519) a simple but fundamental improvement to the variational lower bound that had evaded notice since its original discovery decades ago.
 - **Ian Goodfellow**. [Ian(opens in a new window)](https://www.linkedin.com/in/ian-goodfellow-b7187213) is well known for his many contributions to machine learning, including the [MaxOut Network(opens in a new window)](http://arxiv.org/abs/1302.4389) and the [Generative Adversarial Network(opens in a new window)](http://arxiv.org/abs/1406.2661), the latter of which is a driver of excitement in generative modeling research. In addition, he’s the lead author of the [book(opens in a new window)](http://www.deeplearningbook.org/) on deep learning.
 - **Alec Radford**. [Alec(opens in a new window)](https://twitter.com/alecrad) created [DCGAN(opens in a new window)](http://arxiv.org/abs/1511.06434), a neural model that could generate large, coherent images containing an unprecedented level of global coherence and detail. In addition, his model has learned to do [image analogies(opens in a new window)](https://github.com/Newmu/dcgan_code#arithmetic-on-faces) in an entirely unsupervised way.
 - **Tim Salimans**. [Tim(opens in a new window)](http://timsalimans.com/) is an expert on variational methods. The author of the first [paper(opens in a new window)](http://projecteuclid.org/euclid.ba/1386166315) on stochastic gradient variational inference (for which he won the [Lindley prize(opens in a new window)](https://bayesian.org/awards/LindleyPrize.html)), he was at one point ranked [number 2 overall(opens in a new window)](https://www.kaggle.com/timsalimans) on Kaggle.
+
+## Interns
 
 Also joining us for the summer (and in some cases, to continue the collaboration once they return to their home institution):
 

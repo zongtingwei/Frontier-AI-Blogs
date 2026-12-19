@@ -6,6 +6,8 @@ Source: https://openai.com/index/meet-skydive
 
 Use your computer at the speed of thought.
 
+**Update on December 18, 2026***: Skydive is now available in the ChatGPT desktop app for Windows.*
+
 Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster** **than ChatGPT’s existing computer use capabilities**. You can access Skydive through the ChatGPT desktop app for macOS.
 
 With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.

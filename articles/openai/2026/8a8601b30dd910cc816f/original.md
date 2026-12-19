@@ -8,6 +8,8 @@ But when we built Codex Security, we made a deliberate design choice: we didn’
 
 The reason is simple: the hardest vulnerabilities usually aren’t dataflow problems. They happen when code appears to enforce a security check, but that check doesn’t actually guarantee the property the system relies on. In other words, the challenge isn’t just tracking how data moves through a program—it’s determining whether the defenses in the code really work.
 
+## The problem: SAST is optimized for dataflow
+
 SAST is often framed as a clean pipeline: identify a source of untrusted input, track data through the program, and flag cases where that data reaches a sensitive sink without sanitization. It’s an elegant model, and it covers a lot of real bugs.
 
 In practice, SAST has to make approximations to stay tractable at scale—especially in real codebases with indirection, dynamic dispatch, callbacks, reflection, and framework-heavy control flow. Those approximations aren’t a knock on SAST; they’re the reality of trying to reason about code without executing it.
@@ -16,13 +18,19 @@ That, by itself, is not why Codex Security doesn’t start with a SAST report.
 
 The deeper issue is what happens after you successfully trace a source to a sink.
 
+### Where static analysis struggles: constraints and semantics
+
 Even when static analysis correctly traces input across multiple functions and layers, it still has to answer the question that actually determines whether a vulnerability exists:
+
+### Did the defense really work?
 
 Take a common pattern: code calls something like `sanitize_html()` before rendering untrusted content. A static analyzer can see that the sanitizer ran. What it usually can’t determine is whether that sanitizer is actually sufficient for the specific rendering context, template engine, encoding behavior, and downstream transformations involved.
 
 That’s where things get tricky. The problem isn’t just whether data reaches a sink. It’s whether the checks in the code actually constrain the value in the way the system assumes they do.
 
 Put differently: there’s a big difference between **“the code calls a sanitizer”** and **“the system is safe.”**
+
+## Example: validation before decoding
 
 Here’s a pattern that shows up in real systems all the time.
 
@@ -42,6 +50,8 @@ Many of the vulnerabilities that matter in practice look like this: order-of-ope
 
 This isn’t just a theoretical pattern. In [CVE-2024-29041(opens in a new window)](https://nvd.nist.gov/vuln/detail/CVE-2024-29041), Express was affected by an open redirect issue where malformed URLs could bypass common allowlist implementations because of how redirect targets were encoded and then interpreted. The dataflow was straightforward. The harder question—and the one that determined whether the bug existed—was whether the validation still held after the transformation chain.
 
+## Our approach: start from behavior, then validate
+
 Codex Security is built around a simple goal: reduce triage by surfacing issues with stronger evidence. In the product, that means using repo-specific context (including a threat model) and validating high-signal issues in an isolated environment before surfacing them.
 
 When Codex Security encounters a boundary that looks like “validation” or “sanitization,” it doesn’t treat that as a checkbox. It tries to understand what the code is attempting to guarantee—and then it tries to falsify that guarantee.
@@ -55,6 +65,8 @@ In practice, that tends to look like a mix of:
 
 This is the key shift: instead of stopping at “a check exists,” the system pushes toward “the invariant holds (or it doesn’t), and here’s the evidence”. And the model chooses the best tool for that job.
 
+## Why we don’t seed Codex Security with a SAST report
+
 A reasonable reaction is: why not do both? Start with a SAST report, then use the agent to reason deeper.
 
 There are cases where precomputed findings are helpful—especially for narrow, known bug classes. But for an agent designed to discover and validate vulnerabilities in context, starting from a SAST report creates three predictable failure modes.
@@ -67,11 +79,15 @@ Third, it can make it harder to evaluate the reasoning system. If the pipeline s
 
 So we built Codex Security to begin where security research begins: from the code and the system’s intent, with validation used to raise the confidence bar before we interrupt a human.
 
+## SAST tools are still very important
+
 SAST tools can be excellent at what they’re designed for: enforcing secure coding standards, catching straightforward source-to-sink issues, and detecting known patterns at scale with predictable tradeoffs. They can be a strong part of defense-in-depth.
 
 This post is narrower: it’s about why an agent designed to reason about behavior and validate findings should not start its work anchored to a static findings list.
 
 It’s also worth calling out a related limitation of pure source-to-sink thinking: not every vulnerability is a dataflow problem. Many real failures are state and invariant problems—workflow bypasses, authorization gaps, and “the system is in the wrong state” bugs. For these types of bugs, a tainted value does not reach a single “dangerous sink.” The risk is in what the program assumes will always be true.
+
+## Looking ahead
 
 We expect the security tooling ecosystem to keep improving: static analysis, fuzzing, runtime guards, and agentic workflows will all have roles.
 

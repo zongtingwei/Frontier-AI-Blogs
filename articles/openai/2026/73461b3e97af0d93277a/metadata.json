@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:25:01.170Z",
+  "sitemap_lastmod": "2026-12-19T02:06:46.842Z",
   "title": "Introducing GPT‑6 Sol and Luna",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-12-12T02:39:38+00:00",
+  "last_attempt_at": "2026-12-19T02:20:01+00:00",
   "last_error": null,
   "path": "articles/openai/2026/73461b3e97af0d93277a",
   "feed_published_at": "2026-09-22",
@@ -28,29 +28,24 @@
   ],
   "language": "en-US",
   "page_published_at": null,
-  "content_hash": "73bc94b26bac2880efb97448408c98009cffa9af582d42703e1f53b306655540",
-  "word_count": 1880,
-  "tags": [
-    "llm"
-  ],
+  "content_hash": "6a18823f25d59890792771e342fe06534165ad6ef00fa7106b354653706ea77c",
+  "word_count": 1809,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "On **DeepSWE v1.1,** which tests performance on complex software-engineering tasks in real codebases, GPT‑6 Sol at max effort scores 68.8%"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-  "last_checked_at": "2026-12-12T02:39:43+00:00",
+  "last_checked_at": "2026-12-19T02:20:04+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:33+00:00",
-  "content_updated_at": "2026-12-12T02:39:43+00:00",
+  "content_updated_at": "2026-12-19T02:20:04+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ],
-  "classification_input_hash": "21b38dbe1147308156f58614c1c2f9b71bf694038feb6ca648ab016c25bf95de"
+  ]
 }

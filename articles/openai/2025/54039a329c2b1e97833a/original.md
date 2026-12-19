@@ -14,6 +14,8 @@ In early 2023, Zendesk began working closely with OpenAI to explore how AI could
 - Increasing automation rates toward **80%**
 - Giving teams **full control** over how the AI behaves
 
+## Moving from intent-based bots to proactive AI agents
+
 Even the most sophisticated service platforms face limitations when it comes to traditional automation. The standard model relied on intent classification: predict an intent, trigger a predefined dialogue or workflow, and hope the customer followed the script.
 
 This setup worked for structured interactions, but broke down quickly with nuance, follow-ups, or edge cases.
@@ -21,6 +23,8 @@ This setup worked for structured interactions, but broke down quickly with nuanc
 “The old world was message in, response out,” says Adrian McDermott, CTO at Zendesk. “Real customers change their minds, ask clarifying questions, and expect the AI to follow along naturally. In service, the only outcome that matters is resolution, and until now, bots have been somewhat limited in their ability to achieve it.”
 
 Zendesk began working with OpenAI to adopt a generative approach using Retrieval-Augmented generation (RAG) for basic FAQ interactions. Today, their focus has shifted to generative reasoning that enables AI agents to plan and execute tasks independently.
+
+## A new class of AI agents, built for resolution
 
 Zendesk’s new class of agentic AI agents is purpose-built for service. Powered by OpenAI models like GPT‑4o, the agents don’t just answer questions—they lead conversations, reason through context, and drive toward resolution.
 
@@ -35,6 +39,8 @@ By combining RAG with reasoning, Zendesk’s AI agents can now engage in multi-s
 
 “We’ve given the bot more agency in guiding the conversation while operating within Zendesk’s guardrails for quality and accuracy,” says McDermott. “The process started by understanding the customer’s issue with a high focus on driving towards resolution.”
 
+## Shifting from static flows to adaptive reasoning
+
 One of the biggest shifts in Zendesk’s AI agent development has been their evolution to a hybrid development model, where agents can seamlessly move between dialogue flows and generative procedures within a single conversation.
 
 With the new AI agent builder, businesses can define procedures in natural language. The AI agent then plans a course of action using adaptive reasoning and presents a preview of its proposed steps before going live.
@@ -45,6 +51,8 @@ This shift reduces setup time from **days to minutes**, and makes generative aut
 
 “We’ve broken down the biggest barriers to AI adoption. Customers can now use these new agentic AI agents out of the box.”
 
+## Benchmarking the best models for every use case
+
 Under the hood, Zendesk runs a rigorous internal benchmarking program to select and deploy the best models and tune prompts for each use case. The team considers latency, cost, and quality, testing new models like OpenAI’s o3‑mini across use cases ranging from RAG to background reasoning tasks.
 
 This process allows Zendesk to evaluate, test, and deploy new models in under 24 hours.
@@ -52,6 +60,8 @@ This process allows Zendesk to evaluate, test, and deploy new models in under 24
 Zendesk tracks performance both before and after deployment, using offline evals and live metrics like resolution rate, edit rate, and latency. Each model decision is documented and auditable, ensuring transparency and reliability as the system evolves.
 
 This year, Zendesk plans to go a step further: rolling out a **self-service benchmarking platform** so any Zendesk engineering team can test and deploy models without needing hands-on support from machine learning experts.
+
+## Accelerating the path to 80% automation
 
 Zendesk is currently piloting the new agentic AI platform with early adopter customers. The platform is designed to integrate easily with existing setups, accelerating customers’ path to **80% automation** without requiring them to rebuild from scratch.
 

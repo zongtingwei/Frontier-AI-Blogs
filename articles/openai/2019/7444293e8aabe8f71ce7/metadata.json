@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:48.597Z",
+  "sitemap_lastmod": "2026-12-18T03:19:17.469Z",
   "title": "Transfer of adversarial robustness between perturbation types",
   "published_at": "2019-05-03",
-  "last_attempt_at": "2026-12-03T01:50:25+00:00",
+  "last_attempt_at": "2026-12-19T02:21:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a0edd88da3ad19a078c3c2b476a08d4609e98f5d391602e7957133f497472b6d",
-  "word_count": 174,
+  "word_count": 151,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types",
-  "last_checked_at": "2026-12-03T01:50:30+00:00",
+  "last_checked_at": "2026-12-19T02:21:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

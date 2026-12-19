@@ -1,0 +1,45 @@
+{
+  "id": "0d3905231b473f228e17",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T02:18:08+00:00",
+  "url": "https://openai.com/ads/customers/loveholidays",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T02:19:16+00:00",
+  "title": "How loveholidays grew bookings with ChatGPT Ads",
+  "published_at": "2026-12-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/loveholidays",
+  "description": "Five months after launching ChatGPT Ads, loveholidays reported 16x as many weekly bookings attributed to ChatGPT as it had in early July.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "208dacef233e16688a6c82fdf686fe33ef6d247077bf89798185b99373ada1f8",
+  "word_count": 658,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/loveholidays",
+  "last_checked_at": "2026-12-19T02:19:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-19T02:19:17+00:00",
+  "content_updated_at": "2026-12-19T02:19:17+00:00",
+  "path": "articles/openai/2026/0d3905231b473f228e17"
+}

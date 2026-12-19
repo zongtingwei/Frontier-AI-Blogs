@@ -10,11 +10,15 @@ Today, ASU is enhancing educational outcomes by integrating [ChatGPT Edu(opens i
 
 ![ASU > Media > Professor Asset > Media Item](https://images.ctfassets.net/kftzwdyauwt9/7zwIUBTBSm6d9OTES2y5c1/da084c9781de96e44dd185d559b72597/ASU-Professor_Asset_Desktop.png?w=3840&q=90&fm=webp)
 
+## Democratizing higher education and creating ‘lifelong learners’
+
 In the spring of 2024, ASU graduated 20,000 students—its largest class yet. “No two people learn in exactly the same way, and innovation has proven to be the most powerful asset that we have,” says Michael M. Crow, President of ASU. “Essential to ASU’s success is that we use technology, and now AI, to deliver lifelong learning and to drive human potential.”
 
 By bringing ChatGPT into higher education, ASU is setting a new precedent for universities to enhance learning, creativity, and student outcomes while remaining committed to leading in innovation and responsible use of technology. President Crow envisions a future where AI will continue transforming higher education, making it more personalized and inclusive. “Higher education in 50 years will be highly diversified, technologically enhanced, and throughout a person’s life.”
 
 ![ASU > Media > President Crow > Desktop](https://images.ctfassets.net/kftzwdyauwt9/1xz5CBhnbYPKKcJGvQScNQ/d0a1dea4fbc83d7f5e0d1de54cb40a5d/ASU-President_Crow.png?w=3840&q=90&fm=webp)
+
+## Deploying ChatGPT in over 200 projects
 
 ASU adopted ChatGPT the same way it adopted other technology: by being intentional about its impact. “What we’ve learned at ASU is that if you want to focus on the impact of technology, start by asking the community what they want to solve for,” says Lev Gonick, ASU's Chief Information Officer.
 
@@ -27,6 +31,8 @@ The [<u>AI Innovation Challenge</u>(opens in a new window)](http://ai.asu.edu) w
 Within weeks, the ASU team received proposals representing more than 80% of ASU’s schools and colleges. “We thought we’d get a few early adopters,” says Gonick. “Our few adopters quickly became hundreds of faculty interested in using ChatGPT for research and in the classroom.” The demand was so high that in March, ASU initiated a second round of proposals that included student researchers.
 
 By July, ASU had received over 400 proposals, with more than 200 projects activated across the majority of their departments and colleges.
+
+## Using ChatGPT to impact curriculum and research
 
 The projects range from AI-driven behavioral health training to bias detection and enhanced workforce development. “While we expected that ChatGPT would find a home in engineering and the sciences, we’ve been surprised by just how diverse adoption has been across almost every department,” Gonick notes.
 
@@ -42,6 +48,8 @@ ASU is also seeing excitement for how OpenAI’s technologies influence research
 “We are convinced that training students to use AI is essential for their future workforce success,” says Anne Jones, Vice Provost for Undergraduate Education. “People are excited because they now have concrete examples to point to in which AI is improving their outcomes in the classroom.”
 
 ![ASU > Media > Students > Desktop](https://images.ctfassets.net/kftzwdyauwt9/8wjLplaD8QRqaxlMSVnxR/86c630130a8af41fb6c322c16694dbc0/AUS-Students_desktop.png?w=3840&q=90&fm=webp)
+
+## Enacting responsible AI practices to meet higher ed needs
 
 As with any technology ASU considers, maintaining faculty and student privacy is key. “The introduction of OpenAI’s product for education, in the form of ChatGPT Edu, was enormously important,” says Gonick. “It helps us protect our student privacy, protect our research output which is our intellectual property, and supports our security requirements, whether that’s in the research or in the teaching and learning environments. And that is something that every CIO—and every university president—needs to be mindful of.”
 

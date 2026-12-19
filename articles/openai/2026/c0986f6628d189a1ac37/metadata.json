@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:26:21.546Z",
+  "sitemap_lastmod": "2026-12-19T02:06:57.190Z",
   "title": "Previewing Ultrafast mode: GPT‑5.6 Sol at up to 14X the speed",
   "published_at": "2026-08-13",
-  "last_attempt_at": "2026-12-04T02:17:39+00:00",
+  "last_attempt_at": "2026-12-19T02:20:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/previewing-ultrafast",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "92c1c1915304e6fe14b20cd46c8d6f831e1627f78ed067f440d9d58ab1986738",
-  "word_count": 822,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Ultrafast, a new service tier that runs GPT‑5.6 Sol up to 14× faster than Standard processing",
-    "productivity": "When a critical system fails, analyze application logs, recent code changes, and engineer reports to identify the likely cause"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7cc757bfc75732aea87f8f329898853e9f6450bcc18c1b87e67b3989fee4e642",
+  "word_count": 791,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/previewing-ultrafast",
-  "last_checked_at": "2026-12-04T02:17:44+00:00",
+  "last_checked_at": "2026-12-19T02:20:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:24+00:00",
-  "content_updated_at": "2026-11-13T05:11:24+00:00",
+  "content_updated_at": "2026-12-19T02:20:13+00:00",
   "path": "articles/openai/2026/c0986f6628d189a1ac37",
   "feed_published_at": "2026-08-13",
-  "classification_input_hash": "3bcb2b3aed6041a68f40b2b54fcc352cc4c4be739154234c5bc3a5d71472404b",
   "resource_links": [
     {
       "url": "https://github.com/openai",

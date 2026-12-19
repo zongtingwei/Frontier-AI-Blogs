@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-15T23:31:22.070Z",
+  "sitemap_lastmod": "2026-12-18T21:37:01.877Z",
   "title": "Sharing AI progress in mathematics",
   "published_at": "2026-10-06",
-  "last_attempt_at": "2026-12-16T03:41:03+00:00",
+  "last_attempt_at": "2026-12-19T02:19:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "be4e1182bf35fd9285ba19ccc092d1e4e755d456733952fc5449e1ea596a2c98",
-  "word_count": 490,
+  "word_count": 471,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-  "last_checked_at": "2026-12-16T03:41:08+00:00",
+  "last_checked_at": "2026-12-19T02:19:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

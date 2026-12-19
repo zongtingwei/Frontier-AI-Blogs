@@ -1,0 +1,49 @@
+{
+  "id": "4f3661a5955767928c8c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-19T02:18:22+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-18",
+  "aliases": [],
+  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "published_at": "2026-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+  "description": "Google recaps its 2026 AI research breakthroughs, from new Gemini models to custom TPUs and science tools. Read the full review.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [
+    "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1.full.pdf",
+      "label": "AlphaProtein Novo"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4b14bcf0cb3bf8fd14da871a63e84c9ce2e65f92c0f9e7f33ce3813251221cce",
+  "word_count": 2970,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+  "last_checked_at": "2026-12-19T02:19:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-19T02:19:11+00:00",
+  "content_updated_at": "2026-12-19T02:19:11+00:00",
+  "path": "articles/google/2026/4f3661a5955767928c8c"
+}

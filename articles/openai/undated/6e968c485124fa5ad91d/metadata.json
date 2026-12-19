@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-15T23:32:12.323Z",
-  "last_attempt_at": "2026-12-16T03:40:24+00:00",
+  "sitemap_lastmod": "2026-12-19T02:06:53.930Z",
+  "last_attempt_at": "2026-12-19T02:19:17+00:00",
   "title": "Get access to OpenAI on AWS",
   "published_at": null,
   "date_source": null,
@@ -21,22 +21,21 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "2cc0f695ccc33c79aded66a01efc4b059d3acf427bf23ea3413053b06310160f",
-  "word_count": 146,
+  "content_hash": "0db295d5d3807d05b15a8eb8fa5b7fcc9adfde7046778612481dde7c3bb11782",
+  "word_count": 149,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/business/learn/gartner-2026-agentic-coding-leader",
-  "last_checked_at": "2026-12-16T03:40:26+00:00",
+  "last_checked_at": "2026-12-19T02:19:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:32+00:00",
-  "content_updated_at": "2026-11-13T05:15:32+00:00",
+  "content_updated_at": "2026-12-19T02:19:17+00:00",
   "path": "articles/openai/undated/6e968c485124fa5ad91d",
-  "classification_input_hash": "1625abefff6568072f4977d735ba1e81b0e11eb2a0ef0aa0c27e88695e258044",
   "resource_links": [
     {
       "url": "https://github.com/openai",

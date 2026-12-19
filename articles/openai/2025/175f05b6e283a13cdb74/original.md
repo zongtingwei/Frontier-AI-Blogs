@@ -14,6 +14,8 @@ With OpenAI, CodeRabbit helps developers ship 4x faster and cut production bugs 
 
 The insight was simple but powerful: the bottleneck in software development had shifted from code generation to code review. So the team focused on using OpenAI’s models not only to write code, but also to unlock the speed, accuracy, and intelligence required to review it. Over the last year, CodeRabbit has been used by more than 5,000 customers and 70,000 open-source projects.
 
+## Shifting AI from code generation to code review
+
 As engineering teams leaned into AI for code generation, the limitations of manual code reviews became more apparent. Reviews were slow, repetitive, and missed critical issues—particularly across large, distributed teams, unfamiliar codebases or edge cases that are hard to detect. Valuable developer time was spent reviewing instead of building, and costly bugs were escaping into production.
 
 CodeRabbit’s team knew the problem intimately. “Even when teams used AI to generate more code, they weren’t shipping faster,” Bansal explains. “The code review cycle was the bottleneck.”
@@ -21,6 +23,8 @@ CodeRabbit’s team knew the problem intimately. “Even when teams used AI to g
 And while some companies attempted to solve this by encouraging reviews during development, CodeRabbit believed that the most effective check came just before shipping—once all the code came together, like tributaries feeding a river.
 
 “We realized this was the most strategic moment to apply AI for code reviews,” says Aravind Putrevu, Director of Developer Marketing at CodeRabbit. “It’s when the risk is highest and the context is most complex.”
+
+## Unblocking reviews with OpenAI models
 
 To solve the problem, CodeRabbit built a powerful multi-step review system powered by OpenAI’s LLMs.
 
@@ -40,6 +44,8 @@ CodeRabbit also recently launched integration into Visual Studio (VS) Code, allo
 
 ![Image showing a development IDE with Python code, and the Coderabbit assistant making a suggestion to improve the code](https://images.ctfassets.net/kftzwdyauwt9/3MnXrxXdmbZGcFL11tm9gT/095e85e6f58e53f417756b1983220bc8/oai_Coderabbit_UI_asset_16x9.png?w=3840&q=90&fm=webp)
 
+## 50% more accurate suggestions and faster PR merges
+
 Since adopting OpenAI’s o3 model, CodeRabbit has achieved measurable improvements:
 
 - **50% increase in accurate suggestions**: CodeRabbit’s reviews are significantly more precise, helping developers focus on meaningful issues without getting bogged down by unnecessary feedback.
@@ -47,6 +53,8 @@ Since adopting OpenAI’s o3 model, CodeRabbit has achieved measurable improveme
 - **Higher customer satisfaction**: The reduction in false positives and improved code insights have led to greater customer satisfaction, especially among enterprises dealing with complex codebases.
 
 CodeRabbit continues to benchmark OpenAI’s models against competitors like Sonnet 3.5 and Google Gemini, consistently finding OpenAI’s models to be effective for their use case. Looking ahead, they’re exploring further customization around o3‑mini and considering reinforcement fine-tuning to continue elevating their AI code review capabilities.
+
+## Delivering 4x speed, 50% fewer bugs, and 60x ROI
 
 Developers using CodeRabbit already shipping code more quickly, with fewer errors, and freeing up time to focus on harder engineering problems:
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-10T17:49:46.556Z",
+  "sitemap_lastmod": "2026-12-18T03:21:50.532Z",
   "title": "Weak-to-strong generalization",
   "published_at": "2023-12-14",
-  "last_attempt_at": "2026-12-11T02:59:39+00:00",
+  "last_attempt_at": "2026-12-19T02:21:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/weak-to-strong-generalization",
@@ -24,22 +24,18 @@
     "https://github.com/openai/weak-to-strong"
   ],
   "language": "en-US",
-  "content_hash": "a0a7c72473f9be99536b3fc275ade746ea07519c37d1a8a7fcdb6af80e10330b",
-  "word_count": 1026,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We show that we can use a GPT‑2‑level model to elicit most of GPT‑4’s capabilities—close to GPT‑3.5‑level performance"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f9223131eca42e87a15e624cf2c79c0e8db202917171a19b02cfc6a5c1fd765d",
+  "word_count": 975,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/weak-to-strong-generalization",
-  "last_checked_at": "2026-12-11T02:59:41+00:00",
+  "last_checked_at": "2026-12-19T02:21:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
-  "content_updated_at": "2026-12-11T02:59:41+00:00",
+  "content_updated_at": "2026-12-19T02:21:35+00:00",
   "path": "articles/openai/2023/b276b4af9d56c95521c9",
   "feed_published_at": "2023-12-14",
   "aliases": [],
@@ -59,6 +55,5 @@
   ],
   "page_published_at": "2023-12-14",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "7ae34cc183e0d31ababf0c6f50108360e7660aceb3488c3c1166d11fb4adc2d1"
+  "content_quality": "extracted"
 }

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-03T15:47:24.596Z",
+  "sitemap_lastmod": "2026-12-19T02:06:58.202Z",
   "title": "Introducing next-generation audio models in the API",
   "published_at": "2025-03-20",
-  "last_attempt_at": "2026-12-04T02:18:06+00:00",
+  "last_attempt_at": "2026-12-19T02:21:13+00:00",
   "last_error": null,
   "path": "articles/openai/2025/ef935fda21318cae55da",
   "feed_published_at": "2025-03-20",
@@ -27,24 +27,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-03-20",
-  "content_hash": "d33959cb85daf6eabaacd1df44bfdfd2625a4b50eb501b545cb9ea3985764477",
-  "word_count": 1273,
-  "tags": [
-    "llm"
-  ],
+  "content_hash": "18690ea588acb378437f9bcd535d73969a1dec593ff049ba2a626820e4e6dd3b",
+  "word_count": 1230,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "we’ve integrated a reinforcement learning (RL)-heavy paradigm, pushing transcription accuracy to state-of-the-art levels"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-our-next-generation-audio-models",
-  "last_checked_at": "2026-12-04T02:18:12+00:00",
+  "last_checked_at": "2026-12-19T02:21:15+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:15+00:00",
-  "content_updated_at": "2026-11-13T05:16:15+00:00",
-  "classification_input_hash": "5312f85ce4fad17aa0f6ab015de53de57a054759ab3a5d12ebf197a23f18e14b",
+  "content_updated_at": "2026-12-19T02:21:15+00:00",
   "resource_links": [
     {
       "url": "https://github.com/openai",

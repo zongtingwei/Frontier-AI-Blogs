@@ -10,6 +10,8 @@ We’ve created the world’s first Spam-detecting AI trained entirely in simula
 
 ![Video recording still of a robotic arm picking up a mixture of items on a small square table](https://images.ctfassets.net/kftzwdyauwt9/b61dd248-b0d5-4831-adf1bacb244a/0089f28a12c4ff9c3ea95d6351cc07e4/fetch_spam_wide_shot5.gif?w=3840&q=90&fm=webp)
 
+## Sim-to-real transfer
+
 Deep learning-driven robotic systems are bottlenecked by data collection: it’s extremely costly to obtain the hundreds of thousands of images needed to train the perception system alone. It’s cheap to generate simulated data, but simulations diverge enough from reality that people typically retrain models from scratch when moving to the physical world.
 
 We’ve [shown(opens in a new window)](https://arxiv.org/abs/1703.06907) that domain randomization, an existing idea for making detectors trained on simulated images transfer to real images, works well for cluttered scenes. The method is simple: we randomly vary colors, textures, lighting conditions, and camera settings in simulated scenes. The resulting dataset is sufficiently variable to allow a deep neural network trained on it to generalize to reality.
@@ -18,9 +20,13 @@ We’ve [shown(opens in a new window)](https://arxiv.org/abs/1703.06907) that 
 
 Randomly generated scenes. Each frame contains Spam, often hidden among distractor objects. Our Spam model is sourced from the YCB dataset.
 
+## Our implementation
+
 The detector is a neural network based on the [VGG16(opens in a new window)](https://www.cs.toronto.edu/~frossard/post/vgg16/) architecture that predicts the precise 3-D location of Spam in simulated images. Though it has only been trained on simulated scenes, the resulting network is able to detect Spam in real images, even in the presence of never-before-seen “distractor” items arranged in random configurations.
 
 The video below demonstrates the system in action:
+
+## Future work
 
 In the future, we plan to extend this work to detect [phishing(opens in a new window)](https://en.wikipedia.org/wiki/Phishing) and to defend against [adversarial](https://openai.com/index/attacking-machine-learning-with-adversarial-examples/) Spam.
 

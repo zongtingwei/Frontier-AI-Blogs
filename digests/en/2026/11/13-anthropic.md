@@ -46,7 +46,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;04 | [Investigating vault particles with Claude](../../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | [Chinese](../../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) |
 | 2026&#8209;11&#8209;02 | [Make long-running agents faster with message threads](../../../../articles/anthropic/2026/b22d8c99fffc95fe1ddb/README.en.md) | [↗](https://claude.com/resources/articles/message-threads) | [Chinese](../../../../articles/anthropic/2026/b22d8c99fffc95fe1ddb/README.md) |
-| 2026&#8209;11&#8209;02 | [Progress on provable inference for large language models](../../../../articles/anthropic/2026/43862ef771dfba655e31/README.en.md) | [↗](https://www.anthropic.com/research/provable-inference) | [Chinese](../../../../articles/anthropic/2026/43862ef771dfba655e31/README.md) |
+| 2026&#8209;11&#8209;02 | [Progress on provable inference for large language models](../../../../articles/anthropic/2026/43862ef771dfba655e31/original.md) | [↗](https://www.anthropic.com/research/provable-inference) | — |
 
 </details>
 

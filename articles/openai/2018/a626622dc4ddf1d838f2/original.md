@@ -20,9 +20,13 @@ We’re incredibly grateful to everyone in the Dota community for helping to cre
 
 Five’s progress from extremely restricted Dota against low-ranked players in May to competing at Dota with the latest restriction set.
 
+## The games
+
 The purpose of the games were to showcase the capabilities of Five against the world’s best humans, playing games of “Real Dota”. Going into The International, we weren’t sure exactly who we would get to play, as it depended on the availability of people willing to play us on the mainstage. We were grateful to play against teams far stronger than the one at the Benchmark.
 
 Five played its first match on Wednesday against [paiN Gaming(opens in a new window)](https://liquipedia.net/dota2/PaiN_Gaming), one of the top 18 Dota 2 teams in the world and were eliminated from The International earlier on in the tournament. PaiN players have won an average of $350,000 in career tournament earnings. The match lasted around 51 minutes (games usually last 45 minutes) and after strong start for the humans, Five regained some ground in the mid-game, before succumbing to various high-level strategic pushes by human players. On Thursday, we played our second game against a [team(opens in a new window)](https://liquipedia.net/dota2/Xiao8) [of(opens in a new window)](https://liquipedia.net/dota2/BurNIng) [Chinese(opens in a new window)](https://liquipedia.net/dota2/ROtK) [superstar(opens in a new window)](https://liquipedia.net/dota2/Ferrari_430) [players(opens in a new window)](https://liquipedia.net/dota2/SanSheng), three of whom had played on a competitive team together. After some exciting back-and-forth teamfights, Five lost after 45 minutes. The average tournament earnings for each of these players were about $1 million.
+
+## Rules change
 
 ![Large, dimly lit Dota 2 competition venue with large OpenAI logo in the center](https://images.ctfassets.net/kftzwdyauwt9/aa575b59-3bf5-418c-18e9db9a0fe5/08e6b7db66d5edc6bfa046463e323d9d/44208846691_aed640d4e3_z.jpg?w=3840&q=90&fm=webp)
 
@@ -31,6 +35,8 @@ The [Benchmark games](https://openai.com/index/openai-five-benchmark/#restricti
 The extra couriers led Five to develop its signature high-pressure playstyle, since the couriers constantly delivered regeneration items, allowing Five’s heroes to constantly attack towards the enemy’s base. During a normal Dota game, heroes at low health would instead have to abandon the attack to heal up. Many observers felt the extra couriers made the games feel like they were watching a game unlike “Real Dota.”
 
 We began training with single courier six days ago (the courier itself, like its predecessors, is scripted). While we expected transitioning to single courier would temporarily decrease Five’s performance, community feedback made it clear that single courier gameplay would be much more exciting.
+
+## Next steps
 
 We don’t believe that the courier change was responsible for the losses. We think we need more training, bugfixes, and to remove the last pieces of scripted logic in our model.
 

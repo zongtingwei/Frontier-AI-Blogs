@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:47:16.582Z",
+  "sitemap_lastmod": "2026-12-18T02:23:58.057Z",
   "title": "Preparing our next security sprint to harden OpenAI",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-12-09T00:45:35+00:00",
+  "last_attempt_at": "2026-12-19T02:19:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "78cd43fb616647f909adb6a94d656d04333340e6c083f00dbb4592f263588dc0",
-  "word_count": 405,
+  "word_count": 337,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-  "last_checked_at": "2026-12-09T00:45:40+00:00",
+  "last_checked_at": "2026-12-19T02:19:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

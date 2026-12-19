@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:37.101Z",
+  "sitemap_lastmod": "2026-12-19T02:06:47.995Z",
   "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-12-15T16:54:50+00:00",
+  "last_attempt_at": "2026-12-19T02:20:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-6",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "deb1ad2958dd2076ba3b32ce00b1c327cbf14d782265d9bf41e5cc7a14fb1986",
-  "word_count": 4222,
+  "word_count": 3981,
   "tags": [
     "llm",
     "productivity"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6",
-  "last_checked_at": "2026-12-15T16:54:52+00:00",
+  "last_checked_at": "2026-12-19T02:20:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

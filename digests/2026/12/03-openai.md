@@ -187,7 +187,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants：1000万美元资助超人类AI对齐研究](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
+| 2023&#8209;12&#8209;14 | [Superalignment Fast Grants](https://openai.com/index/superalignment-fast-grants) | [↗](https://openai.com/index/superalignment-fast-grants) |
 
 </details>
 

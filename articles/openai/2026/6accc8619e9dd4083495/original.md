@@ -10,6 +10,8 @@ People trust ChatGPT for many important and personal tasks, so as we introduce a
 
 Given that, we want to be clear about the principles that guide our approach to advertising:
 
+## Our ads principles
+
 - **Mission alignment:** Our mission is to ensure AGI benefits all of humanity; our pursuit of advertising is always in support of that mission and making AI more accessible.
 - **Answer independence:** Ads do not influence the answers ChatGPT gives you. Answers are optimized based on what’s most helpful to you. Ads are always separate and clearly labeled.
 - **Conversation privacy:** We keep your conversations with ChatGPT private from advertisers, and we never sell your data to advertisers.

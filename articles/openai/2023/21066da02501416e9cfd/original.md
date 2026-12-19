@@ -16,7 +16,9 @@ Applications for this phase of the OpenAI Red Teaming Network closed on December
 
 We’re announcing an open call for the OpenAI Red Teaming Network and invite domain experts interested in improving the safety of OpenAI’s models to join our efforts. We are looking for experts from various fields to collaborate with us in rigorously evaluating and red teaming our AI models.
 
-Red teaming <sup>is an integral part of our</sup> [iterative deployment process](https://openai.com/index/language-model-safety-and-misuse/). Over the past few years, our red teaming efforts have grown from a focus on internal adversarial testing at OpenAI, to working with a cohort of external experts <sup>to help develop domain specific taxonomies of risk and evaluating possibly harmful capabilities in new systems. You can read more about our prior red teaming efforts, including our past work with external experts, on models such as</sup> [DALL·E 2(opens in a new window)](https://github.com/openai/dalle-2-preview/blob/main/system-card.md) and [GPT‑4(opens in a new window)](https://cdn.openai.com/papers/gpt-4-system-card.pdf).
+## What is the OpenAI Red Teaming Network?
+
+Red teaming<sup>[A](https://openai.com#citation-bottom-A)</sup> is an integral part of our [iterative deployment process](https://openai.com/index/language-model-safety-and-misuse/). Over the past few years, our red teaming efforts have grown from a focus on internal adversarial testing at OpenAI, to working with a cohort of external experts<sup>[B](https://openai.com#citation-bottom-B)</sup> to help develop domain specific taxonomies of risk and evaluating possibly harmful capabilities in new systems. You can read more about our prior red teaming efforts, including our past work with external experts, on models such as [DALL·E 2(opens in a new window)](https://github.com/openai/dalle-2-preview/blob/main/system-card.md) and [GPT‑4(opens in a new window)](https://cdn.openai.com/papers/gpt-4-system-card.pdf).[C](https://openai.com#citation-bottom-C)
 
 Today, we are launching a more formal effort to build on these earlier foundations, and deepen and broaden our collaborations with outside experts in order to make our models safer. Working with individual experts, research institutions, and civil society organizations is an important part of our process. We see this work as a complement to externally specified governance practices, such as third party audits.
 
@@ -24,7 +26,11 @@ The OpenAI Red Teaming Network is a community of trusted and experienced experts
 
 Outside of red teaming campaigns commissioned by OpenAI, members will have the opportunity to engage with each other on general red teaming practices and findings. The goal is to enable more diverse and continuous input, and make red teaming a more iterative process. This network complements other collaborative AI safety opportunities including our [Researcher Access Program](https://openai.com/form/researcher-access-program/) and [open-source evaluations(opens in a new window)](https://github.com/openai/evals/tree/main).
 
+## Why join the OpenAI Red Teaming Network?
+
 This network offers a unique opportunity to shape the development of safer AI technologies and policies, and the impact AI can have on the way we live, work, and interact. By becoming a part of this network, you will be a part of our bench of subject matter experts who can be called upon to assess our models and systems at multiple stages of their deployment.
+
+## Seeking diverse expertise
 
 Assessing AI systems requires an understanding of a wide variety of domains, diverse perspectives and lived experiences. We invite applications from experts from around the world and are prioritizing geographic as well as domain diversity in our selection process.
 
@@ -46,9 +52,15 @@ Some domains we are interested in include, but are not limited to:
 
 Prior experience with AI systems or language models is not required, but may be helpful. What we value most is your willingness to engage and bring your perspective to how we assess the impacts of AI systems.
 
+## Compensation and confidentiality
+
 All members of the OpenAI Red Teaming Network will be compensated for their contributions when they participate in a red teaming project. While membership in this network won’t restrict you from publishing your research or pursuing other opportunities, you should take into consideration that any involvement in red teaming and other projects are often subject to Non-Disclosure Agreements (NDAs) or remain confidential for an indefinite period.
 
+## How to apply
+
 **Applications are now closed.**
+
+## FAQ
 
 **Q: What will joining the network entail?**
 
@@ -101,6 +113,14 @@ Evaluations can range from simple Q&A tests to more-complex simulations. As conc
 We encourage creativity and experimentation in evaluating AI systems. Once completed, we welcome you to contribute your evaluation to the open-source [Evals(opens in a new window)](https://github.com/openai/evals/tree/main) repo for use by the broader AI community.
 
 You can also apply to our [Researcher Access Program](https://openai.com/form/researcher-access-program/), which provides credits to support researchers using our products to study areas related to the responsible deployment of AI and mitigating associated risks.
+
+## Footnotes
+
+1. A The term red teaming has been used to encompass a broad range of risk assessment methods for AI systems, including qualitative capability discovery, stress testing of mitigations, automated red teaming using language models, providing feedback on the scale of risk for a particular vulnerability, etc. In order to reduce confusion associated with the term “red team”, help those reading about our methods to better contextualize and understand them, and especially to avoid false assurances, we are working to adopt clearer terminology, as advised in [Khlaaf, 2023(opens in a new window)](https://www.trailofbits.com/documents/Toward_comprehensive_risk_assessments.pdf), however, for simplicity and in order to use language consistent with that we used with our collaborators, we use the term “red team”.
+2. B
+3. C We have also taken feedback on the risk profile of our systems in other forms, such as the [Bug Bounty Program](https://openai.com/index/bug-bounty-program/) and the [ChatGPT Feedback Contest](https://openai.com/index/chatgpt/).
+
+## Author
 
 ## Related articles
 

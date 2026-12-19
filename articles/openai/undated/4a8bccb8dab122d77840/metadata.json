@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:30.027Z",
-  "last_attempt_at": "2026-12-13T10:03:38+00:00",
+  "sitemap_lastmod": "2026-12-18T16:06:52.602Z",
+  "last_attempt_at": "2026-12-19T02:19:17+00:00",
   "title": "DALL·E 2",
   "published_at": null,
   "date_source": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "562a4a2d3c528a326debac7ca1fbf9fedb83a0add89b026fcf40071f2732cda3",
-  "word_count": 631,
+  "word_count": 562,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-2",
-  "last_checked_at": "2026-12-13T10:03:38+00:00",
+  "last_checked_at": "2026-12-19T02:19:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

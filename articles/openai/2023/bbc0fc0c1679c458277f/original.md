@@ -18,6 +18,8 @@ This is one of the most important unsolved technical problems in the world. But 
 
 As part of our [Superalignment](https://openai.com/superalignment/) project, we want to rally the best researchers and engineers in the world to meet this challenge—and we’re especially excited to bring new people into the field.
 
+## Superalignment Fast Grants
+
 In partnership with Eric Schmidt, we are launching a $10M grants program to support technical research towards ensuring superhuman AI systems are aligned and safe:
 
 - We are offering $100K–$2M grants for academic labs, nonprofits, and individual researchers.
@@ -33,6 +35,8 @@ With these grants, we are particularly interested in funding the [following rese
 - Many other research directions, including but not limited to: **honesty**, **chain-of-thought faithfulness**, **adversarial robustness**, **evals and testbeds**, and more.
 
 For more on the research directions, FAQs, and other details, see our [Superalignment Fast Grants page(opens in a new window)](https://openai.notion.site/Superalignment-Fast-Grants-and-OpenAI-Generalization-Prizes-fd12c66a286a4cbc9dc0f2fef1c62e92).
+
+## Join us in this challenge
 
 **We think new researchers could make enormous contributions!** This is a young field with many tractable research problems; outstanding contributions could not just help shape the field, but be critical for the future of AI. There has never been a better time to start working on alignment.
 

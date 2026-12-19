@@ -10,6 +10,8 @@ Source: https://openai.com/index/genmab
 
 ![Genmab > Media > Lifestyle 1](https://downloads.ctfassets.net/kftzwdyauwt9/74eSCF2lbg7KRRPKN1PvkT/ccd78c904d1095c9ec7450b44487235d/Genmab_1.jpg?w=3840&q=90&fm=webp)
 
+## Adopting ChatGPT across operations
+
 As a company that has recently tripled in size, Genmab wanted to use AI to address operational challenges—and develop new ways of working with vast amounts of complex scientific data.
 
 As part of its strategic vision to innovate and leverage AI, Genmab identified a unique opportunity to partner with ChatGPT by launching its Enterprise offering and rolling it out to 1,000 employees. Now, less than a year later, they’ve launched “AI Everywhere” to give ChatGPT access to almost everyone at the company—more than 2,000 licenses.
@@ -21,6 +23,8 @@ By scaling the adoption of tools like ChatGPT, Genmab invests in every employee�
 “Learning to use ChatGPT has been a transformative journey for our employees. Our comprehensive training programs and personalized guidance have empowered them to embrace innovative ways of thinking and problem-solving.”
 
 In a recent survey, employees reported that ChatGPT Enterprise **saves them an average of 3.5 hours per week**, and many could not imagine performing aspects of their jobs without these newfound capabilities.
+
+## Using ChatGPT for research, workflows, and translation
 
 Genmab now has more than 100 custom GPTs that help with everything from drafting documents, summarizing scientific literature to simple and advanced analytics of data.
 
@@ -43,6 +47,8 @@ Genmab has rapidly developed **AI Translator GPT,** a cutting-edge tool that tra
 Recognizing both the benefits and risks of emerging technologies such as artificial intelligence, Genmab assessed OpenAI’s security and data privacy controls prior to rolling out the tool and conducts periodic reviews and evaluations of the tool to ensure its compliant, responsible, and transparent use.
 
 ![Genmab > Media > Lifestyle 3](https://images.ctfassets.net/kftzwdyauwt9/5GNQVRoYLrmYyE3dzVC5sZ/614bf597b0092a0a4ce8cf1ff701d54b/Genmab_3.jpg?w=3840&q=90&fm=webp)
+
+## Building a meaningful partnership to advance science
 
 Working directly with OpenAI means Genmab gets to work hands-on with AI experts that share a mission to advance and accelerate scientific progress.
 

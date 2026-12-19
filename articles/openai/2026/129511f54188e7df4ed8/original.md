@@ -12,6 +12,8 @@ As students and educators return to classrooms and campuses this fall, we’re i
 
 This builds on the principle that guides our work in education: AI should support learning, not shortcut it, and the best learning experiences keep educators and students in control.
 
+## Helping students and educators do more with AI
+
 The new plugins include one for college students, one for K–12 educators, and one for college educators. By connecting to the tools and materials they already rely on, from documents and course materials to calendars and other approved apps, the plugins understand the context and task at hand and help students and educators move from curiosity to practice, lesson idea to classroom material, and project concept to execution.
 
 We have been focused on partnering with schools and universities to make AI available in secure, institution-managed environments. Introduced in 2024, [ChatGPT Edu](https://openai.com/business/solutions/education/) gives educational institutions managed workspaces with enterprise-level privacy, security, and administrative controls. [ChatGPT for Teachers(opens in a new window)](https://chatgpt.com/plans/k12-teachers/), introduced in 2025, is free for verified U.S. K–12 educators and districts and offers education-grade protections and compliance features. School and district leaders can claim their domain to bring educators into a shared workspace with greater oversight and guidance, including protections to support FERPA requirements and a data privacy agreement.
@@ -32,6 +34,8 @@ Together, these plugins give students and educators a more useful starting point
 
 ### College Student plugin
 
+## Ensuring AI use in education leads to opportunity
+
 As AI becomes more capable, the opportunity for education is bigger than simply helping people learn how to use a new technology. It is helping students develop agency: the ability to direct these tools toward meaningful goals, exercise judgment, learn continuously, solve hard problems, and turn ideas into something real.
 
 More than 200 million young adults ages 18–24 now use ChatGPT every week, making them some of the stronger mainstream users. However, among college-age users, we see a widening global “capability overhang,” defined as the gap between what AI tools can do and how people actually use them. Even advanced student users leverage ChatGPT’s capabilities roughly 90–99% less than power users, pointing to significant room to deepen AI skills.
@@ -39,6 +43,8 @@ More than 200 million young adults ages 18–24 now use ChatGPT every week, maki
 Structured access can help [close that gap](https://openai.com/index/ai-education-opportunity/). Across ChatGPT Edu deployments, students develop more advanced patterns of use over time, outperforming free users across nearly every capability and moving closer to power-user behavior, particularly in analysis, calculation, and learning. Since the launch of ChatGPT Edu in 2024, we have partnered with K–12 schools and districts including Houston ISD, Texas; Fairfax, Virginia and Fulton, Georgia and hundreds of college and university campuses, including the Wharton School of the University of Pennsylvania, The University of Texas at Austin, and the California State University system to responsibly deploy AI to teachers and campuses.
 
 Through our investments in education, hundreds of thousands of educators across K**–**12 and higher education have free access to OpenAI tools, training, and research to advance equity and innovation. Now, we’re delivering new features to support teachers and students to better leverage the full capabilities of ChatGPT.
+
+## Expanding access and practical support with partners
 
 Frontier technology needs to be paired with education-specific workspaces, training, peer-led programs, rigorous research, and trusted partners to build the confidence to leverage new capabilities responsibly.
 
@@ -53,6 +59,8 @@ OpenAI K–12 Teacher Jam in Jonesboro, Georgia
 Through OpenAI [Education for Countries](https://openai.com/index/the-next-phase-of-education-for-countries/), we work with governments and national leaders to develop deployments designed for local needs and evidence-based research. In Estonia, for example, ChatGPT Edu now reaches more than 20,000 students and 4,600 teachers alongside a longitudinal research initiative with the University of Tartu and Stanford.
 
 Academic research is also central to the mission of higher education, and frontier AI is opening new possibilities for scientific discovery. The new [ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers/) program gives eligible researchers 12 months of free Pro-level access to apply ChatGPT Work and Codex to ambitious scientific work in a secure workspace.
+
+## The year ahead
 
 The next chapter of AI in education will be shaped by what students create, what educators make possible, and what institutions and partners discover together. Throughout the school year, we’ll keep building alongside the education community to advance new tools, expand training and research, and deliver evidence-based insights. Our shared goal is to empower every student and educator with the confidence and capabilities to expand what they can learn, imagine, create, and achieve.
 

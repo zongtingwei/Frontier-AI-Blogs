@@ -24,6 +24,8 @@ In the agent-harness setting, GPT‑5.5 reduced errors by 46% compared to GPT‑
 
 “Codex with 5.5 is now state-of-the-art amongst all the agents and models out there.”
 
+## SOTA performance on OfficeQA Pro
+
 OfficeQA Pro includes large numbers of scanned or legacy enterprise documents, where small extraction errors during parsing can cascade downstream through the rest of the workflow. “Once you can’t extract a certain digit or number, that changes the entire trajectory of what the agent works with,” Singhvi explains.
 
 Databricks saw the largest gains from GPT‑5.5 in these parsing-heavy workflows. “Earlier models like 5.4 were unable to parse all the digits correctly, but it seems like 5.5 has a step-function lift in parsing older documents and scanned PDFs,” Singhvi says.
@@ -31,6 +33,8 @@ Databricks saw the largest gains from GPT‑5.5 in these parsing-heavy workflows
 The team also saw improvements in orchestration across multi-step tasks. “One thing that we saw with 5.4 is sometimes it would go on these unnecessary search detours, and that would cause very inefficient trajectories,” Singhvi says.
 
 Compared to earlier models, GPT‑5.5 was more reliable at retrieving relevant context and completing complex workflows without additional supervision.
+
+## Bringing GPT‑5.5 into production workflows
 
 Databricks now makes GPT‑5.5 available through AI Unity Gateway, where customers use the model inside workflows built with AgentBricks and the Agent Supervisor API. In these systems, GPT‑5.5 orchestrates parsing, retrieval, and execution across specialized agents.
 

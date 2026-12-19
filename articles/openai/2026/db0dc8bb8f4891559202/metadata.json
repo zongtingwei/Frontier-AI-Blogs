@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-15T21:44:52.542Z",
+  "sitemap_lastmod": "2026-12-19T02:06:38.871Z",
   "title": "Meet Skydive",
   "published_at": "2026-12-14",
   "aliases": [],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-18T01:49:46+00:00",
+  "last_attempt_at": "2026-12-19T02:19:33+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/meet-skydive",
   "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
@@ -32,26 +32,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-14",
-  "content_hash": "61f8cd43a2ef3f76761e93db6e9813602480daa7a90e822089015ab2d06e57f6",
-  "word_count": 1591,
+  "content_hash": "02cca3c5bec642e54e6ded4e002e38eaaa563e0069ec7e92993cd1491aa874be",
+  "word_count": 1607,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/meet-skydive",
-  "last_checked_at": "2026-12-18T01:49:48+00:00",
+  "last_checked_at": "2026-12-19T02:19:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously",
-    "productivity": "It accelerates workflows by handling the steps you know by heart"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-15T06:04:52+00:00",
-  "content_updated_at": "2026-12-17T03:21:43+00:00",
-  "path": "articles/openai/2026/db0dc8bb8f4891559202",
-  "classification_input_hash": "3b11241c93020633d13aacb52c9c14fe67c87d351a4e8d3b56e76af8d2ea3805"
+  "content_updated_at": "2026-12-19T02:19:33+00:00",
+  "path": "articles/openai/2026/db0dc8bb8f4891559202"
 }

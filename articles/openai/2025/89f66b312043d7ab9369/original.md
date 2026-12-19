@@ -12,6 +12,8 @@ A conversation with Justin Rose, President of Lifecycle Solutions, Supply Manage
 
 John Deere helps produce food, fiber, fuel, and infrastructure, and works for every single person on the planet. It all started nearly 200 years ago with a steel plow. Today, John Deere drives innovation in agriculture, construction, forestry, turf, power systems, and more. We spoke with Justin Rose about AI transforming agriculture, its impact on traditional customer success teams, and insights from its AI deployment at John Deere.
 
+## Can you elaborate on the different components of the business and who John Deere’s customers are across its ecosystem?
+
 John Deere is almost 200 years old—we’re celebrating our 188th year this year. From the start, our focus has been on serving customers and driving innovation. The company was founded on an original innovation: a self-scouring steel plow that could cut through the thick, rich soil of the Midwest without clogging. That initial product set the stage for what we’ve become.
 
 Today, our portfolio is *much* broader—we operate in agriculture, construction, road building, forestry, and turf care, with over 100 different product lines. Our customers range from individual farmers and ranchers, including hobbyists, to vast agricultural enterprises farming millions of acres per year. We also serve construction companies, forestry operators, homeowners, and more, across every continent and climate.
@@ -19,6 +21,8 @@ Today, our portfolio is *much* broader—we operate in agriculture, construction
 Fun fact: our machines roll over about one-third of the Earth’s surface every year, and that number continues to grow. It’s really a large-scale endeavor to support human civilization.
 
 As we dig deeper, I see huge potential to optimize individual practices—whether in turf management, agriculture, or construction. This is just the beginning, and that’s what excites me. It also gives me confidence in a company that’s been around for nearly 200 years. I have no doubt we’ll be here for another century, and the next 100 years might be even more exciting than the last.
+
+## How do you see AI transforming agriculture? What challenges can it help solve?
 
 Agriculture is a huge focus for us, and it’s more than just food—it’s also fuel, fiber, and building materials. A single U.S. farm feeds about 169 people annually, so making farming more efficient and sustainable is critical.
 
@@ -30,11 +34,15 @@ Imagine applying this level of precision across millions of acres and trillions 
 
 “\[AI\] is necessary for us to be able to work at a global scale.”
 
+## Many of Deere’s customers aren’t technologists by trade. How do you communicate the value of AI to them?
+
 Let’s dispel the myth: farmers *are* tech-savvy. They’re practical, and they adopt technology when it proves its worth. Farming is also high stakes—one bad year could mean losing everything. They don’t have endless chances to get it right, but with AI, we can turn their 40 harvests into 40,000 opportunities to learn and optimize.
 
 At the core, it’s about giving farmers something invaluable—time. They’re not just farmers; they’re CEOs, CFOs, and CTOs, all while physically working the land. With labor shortages and an intense planting window of just three weeks for 12 trillion plants, every moment counts.
 
 AI helps simplify that complexity and overcome challenges. Whether it’s precision equipment like *See & Spray* or digital tools that optimize farm operations, technology ensures tasks get done efficiently and on time. It’s not just farmers who benefit—dealers face immense pressure too. Right now, diagnosing a machine issue can take hours, sifting through thousands of pages of manuals and repair records. AI-powered tools can instantly analyze all that data, offering precise diagnostics, parts lists, and repair instructions, making dealers’ jobs much easier.
+
+## With AI, have there been any changes in the way you approach customer success?
 
 One area is our business model. We’re shifting to subscription-based, renewable licenses for our cutting-edge technology, reducing upfront costs and ensuring customers pay only when they use it—delivering value before full commitment. Our success depends on theirs.
 
@@ -46,6 +54,8 @@ Our vision is an AI-powered customer success function where a small team, aided 
 
 “This is the slowest it’s ever going to go and we’re all going to have to raise our game and move more quickly all the time.”
 
+## What insights have you uncovered about deploying and scaling AI as more of it goes into production?
+
 The key to moving beyond the pilot stage and scaling successfully is having a clear, unified vision. If the team isn’t aligned from the start, you risk constant rework and misalignment. That’s why we focus on being crystal clear about where we’re headed.
 
 Ultimately, scaling AI requires a close collaboration between our business, tech teams, and OpenAI. We’re tackling complex questions—how to structure AI networks, set up evaluations, and integrate cutting-edge reasoning models. We’re not claiming to lead the world, but we’re definitely at the forefront, pushing aggressively to stay ahead.
@@ -53,6 +63,8 @@ Ultimately, scaling AI requires a close collaboration between our business, tech
 For any leader looking to adopt AI, one thing is clear—this is the slowest AI will ever move. The pace of development is only going to accelerate, and organizations will have to keep raising their game. It’s an exciting challenge, and I feel confident in our ability to stay ahead. We’re ready to get after it.
 
 “It’s about taking an end-to-end view of where we can weave AI in at every step \[...\]”
+
+## Are there any particular use cases or examples you’re proud of where AI is really making a difference?
 
 AI is transforming customer success for us at every step of the journey. Once a customer buys a new piece of equipment, they often don’t fully grasp its capabilities right away. AI helps by allowing them to ask natural language questions, get personalized setup guidance, and even receive preseason recommendations—like how much less chemical product they’ll need with *See & Spray* based on their past usage and upcoming weather patterns.
 

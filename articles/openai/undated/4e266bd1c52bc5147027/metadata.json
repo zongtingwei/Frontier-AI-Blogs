@@ -8,9 +8,9 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-17T22:47:18.415Z",
+  "sitemap_lastmod": "2026-12-19T00:44:34.224Z",
   "aliases": [],
-  "last_attempt_at": "2026-12-18T01:49:30+00:00",
+  "last_attempt_at": "2026-12-19T02:19:17+00:00",
   "title": "OpenAI Public Benefit Impact Report 2026",
   "published_at": null,
   "date_source": null,
@@ -42,7 +42,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/pbc-impact-report-2026",
-  "last_checked_at": "2026-12-18T01:49:32+00:00",
+  "last_checked_at": "2026-12-19T02:19:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

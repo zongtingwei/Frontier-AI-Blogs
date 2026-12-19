@@ -8,6 +8,8 @@ Mira Murati as CTO, Greg Brockman returns as President. Read messages from CEO S
 
 *Below are messages CEO Sam Altman and board chair Bret Taylor shared with the company this afternoon.*
 
+## Message from Sam to the company
+
 I am returning to OpenAI as CEO. Mira will return to her role as CTO. The new initial board will consist of Bret Taylor (Chair), Larry Summers, and Adam D’Angelo.
 
 I have never been more excited about the future. I am extremely grateful for everyone’s hard work in an unclear and unprecedented situation, and I believe our resilience and spirit set us apart in the industry. I feel so, so good about our probability of success for achieving our mission.
@@ -53,6 +55,8 @@ I am so looking forward to finishing the job of building beneficial AGI with you
 Love,
 
 Sam
+
+## Message from Bret to the company
 
 On behalf of the OpenAI Board, I want to express our gratitude to the entire OpenAI community, especially all the OpenAI employees, who came together to help find a path forward for the company over the past week. Your efforts helped enable this incredible organization to continue to serve its mission to ensure that artificial general intelligence benefits all of humanity. We are thrilled that Sam, Mira and Greg are back together leading the company and driving it forward. We look forward to working with them and all of you.
 

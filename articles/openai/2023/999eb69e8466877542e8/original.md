@@ -10,6 +10,8 @@ Waymark was perfecting their easy-to-use video creation platform. GPT‑3 helped
 
 ![Photo of a user looking at a computer monitor with the Waymark template page pulled up.](https://images.ctfassets.net/kftzwdyauwt9/57siY089TT1wsEjn4wwMnC/c2d9aa9fa2400c50d7e7058a7ddcd41e/waymark.png?w=3840&q=90&fm=webp)
 
+## Simple tools for creating fast, high-quality commercials
+
 Since launching in 2017, Waymark has established itself as the leading platform to create TV commercials and digital video ads—one of the most powerful ways for businesses to introduce their products, services, and events. With an extensive library of professionally-produced templates that anyone can edit, regardless of technical background, Waymark reduces the barriers that prevent so many would-be advertisers from launching successful video campaigns.
 
 While Waymark made video creation accessible and easy for anyone, their product research showed that two out of three people still struggled with *what to say in those videos*. Their copywriters had created industry-based video scripts for top industries, but they often proved too vague and required a lot of customer input. Waymark started to solve this problem with a proprietary script-writing feature, but the results were still too generic for many businesses. As Waymark’s business grew and their customer base diversified, the challenge only grew more complex.
@@ -19,6 +21,8 @@ Waymark founder Nathan Labenz was never satisfied with the limitations of the ru
 ![Person on their monitor looking at Waymark's interface](https://images.ctfassets.net/kftzwdyauwt9/11fe9784-a529-4fdd-eeea2ba02b55/cb0b564aa9c4ff3c03c537f3e5efd639/waymark-1.jpg?w=3840&q=90&fm=webp)
 
 “I’ve tried every AI-powered product available over the last five years, but found nothing that could effectively summarize a business’s online footprint, let alone write effective marketing copy, until GPT-3.”
+
+## Using GPT‑3 to create tailored scripts for every customer
 
 Waymark uses fine-tuned GPT‑3 models to create a qualitatively different script writing experience. After integrating GPT‑3, users now receive original, custom scripts for their business in seconds. For Waymark, the evolution from a *do-it-yourself* to a *done-for-you* model elevates their mission to make video creation accessible. They now describe themselves as “the world’s first natural-language video creation platform.”
 

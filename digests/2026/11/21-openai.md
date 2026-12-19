@@ -60,7 +60,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;06&#8209;30 | [OpenAI Signals 数据揭示 ChatGPT 全球普及的扩展趋势](../../../articles/openai/2026/068c9bc43551fee5154c/README.md) | [↗](https://openai.com/index/how-chatgpt-adoption-has-expanded) |
+| 2026&#8209;06&#8209;30 | [How ChatGPT adoption has expanded](https://openai.com/index/how-chatgpt-adoption-has-expanded) | [↗](https://openai.com/index/how-chatgpt-adoption-has-expanded) |
 | 2026&#8209;06&#8209;29 | [OpenAI 发布欧盟版 AI 就业转型框架报告](../../../articles/openai/2026/247324a6d137edef9b4c/README.md) | [↗](https://openai.com/index/mapping-ai-jobs-transition-eu) |
 | 2026&#8209;06&#8209;25 | [OpenAI 经济研究博客介绍：Codex 如何转变知识工作方式](../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) |
 
@@ -72,7 +72,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;25 | [OpenAI 报告：AI 正成为小企业的“第一雇员”](../../../articles/openai/2026/1667df8c425045fb8a67/README.md) | [↗](https://openai.com/index/ai-first-hire-small-business) |
-| 2026&#8209;05&#8209;11 | [OpenAI Signals：2026年Q1 ChatGPT消费端使用范围扩大数据报告](../../../articles/openai/2026/6262633bf72808700d3f/README.md) | [↗](https://openai.com/signals/research/2026q1-update) |
+| 2026&#8209;05&#8209;11 | [How ChatGPT adoption broadened in early 2026](https://openai.com/signals/research/2026q1-update) | [↗](https://openai.com/signals/research/2026q1-update) |
 
 </details>
 

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-10-30T00:53:04.586Z",
+  "sitemap_lastmod": "2026-12-18T16:35:07.564Z",
   "title": "CodeRabbit improves code review accuracy with OpenAI o3, o4-mini, and GPT‑4.1",
   "published_at": "2025-05-22",
-  "last_attempt_at": "2026-12-13T10:06:36+00:00",
+  "last_attempt_at": "2026-12-19T02:21:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/coderabbit",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "5e5a2458df6def735a03ac8003010e90ec7e0e9dc7d95e25a81af72bd419bae7",
-  "word_count": 946,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "o4-mini and o3: use reasoning-heavy capabilities to power tasks like multi-line bugs and code refactors or architecture issues across files",
-    "productivity": "25-50% faster pull request cycles"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8bb97e60686da653ff895e1f62395c473d80f49e7efb42043de793182e95bd69",
+  "word_count": 933,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/coderabbit",
-  "last_checked_at": "2026-12-13T10:06:38+00:00",
+  "last_checked_at": "2026-12-19T02:21:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:37+00:00",
-  "content_updated_at": "2026-11-13T05:04:37+00:00",
+  "content_updated_at": "2026-12-19T02:21:09+00:00",
   "path": "articles/openai/2025/175f05b6e283a13cdb74",
   "feed_published_at": "2025-05-22",
-  "classification_input_hash": "2f080a5f33b3398e5d93b5535b1e6da542eade266beb8c27d71bbd441c57758f",
   "aliases": [],
   "resource_links": [
     {

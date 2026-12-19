@@ -10,11 +10,15 @@ Out-of-the-box [adversarial examples(opens in a new window)](https://blog.opena
 
 However, we’d suspected that active effort could produce a robust adversarial example, as adversarial examples have been shown to [transfer(opens in a new window)](https://arxiv.org/pdf/1607.02533.pdf) to the physical world.
 
+## Scale-invariant adversarial examples
+
 Adversarial examples can be created using an optimization method called projected gradient descent to find small perturbations to the image that arbitrarily fool the classifier.
 
 Instead of optimizing for finding an input that’s adversarial from a single viewpoint, we optimize over a large [ensemble(opens in a new window)](https://people.eecs.berkeley.edu/~liuchang/paper/transferability_iclr_2017.pdf) of stochastic classifiers that randomly rescale the input before classifying it. Optimizing against such an ensemble produces robust adversarial examples that are scale-invariant.
 
 Even when we restrict ourselves to only modifying pixels corresponding to the cat, we can create a single perturbed image that is simultaneously adversarial at all desired scales.
+
+## Transformation-invariant adversarial examples
 
 By adding random rotations, translations, scales, noise, and mean shifts to our training perturbations, the same technique produces a single input that remains adversarial under any of these transformations.
 

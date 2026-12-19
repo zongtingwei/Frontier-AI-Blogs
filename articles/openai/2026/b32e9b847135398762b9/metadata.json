@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/api/",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-09T09:43:06.304Z",
+  "sitemap_lastmod": "2026-12-19T02:06:58.625Z",
   "title": "Introducing the Agents API",
   "published_at": "2026-09-10",
-  "last_attempt_at": "2026-12-10T07:37:20+00:00",
+  "last_attempt_at": "2026-12-19T02:20:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-the-agents-api",
@@ -24,25 +24,20 @@
     "https://github.com/openai/codex"
   ],
   "language": "en-US",
-  "content_hash": "b44dbc6e7637c022f33987a709e6c65180176e5d4df8c11b54d29de012728a3d",
-  "word_count": 1067,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we’ve built context management that helps agents carry relevant information across longer sessions"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "85ec49130c708f22bfde3857bc83545bea73054d823a2dff2a6375f8ef9f2d8a",
+  "word_count": 951,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/introducing-the-agents-api",
-  "last_checked_at": "2026-12-10T07:37:27+00:00",
+  "last_checked_at": "2026-12-19T02:20:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:53+00:00",
-  "content_updated_at": "2026-11-13T05:10:53+00:00",
+  "content_updated_at": "2026-12-19T02:20:07+00:00",
   "path": "articles/openai/2026/b32e9b847135398762b9",
   "feed_published_at": "2026-09-10",
-  "classification_input_hash": "31432e45a4802d2519bf075af9a74ae29d374666dcbda898c2b802a3019fc0c3",
   "resource_links": [
     {
       "url": "https://github.com/openai/codex",

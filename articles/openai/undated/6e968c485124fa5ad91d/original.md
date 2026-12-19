@@ -4,6 +4,8 @@ Source: https://openai.com/business/learn/gartner-2026-agentic-coding-leader
 
 OpenAI
 
+## Download the Gartner Magic Quadrant
+
 OpenAI was named a Leader in the Gartner<sup>®</sup> Magic Quadrant™ for Enterprise AI Coding Agents, recognized for Codex.
 
 Complete the form to download the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents.

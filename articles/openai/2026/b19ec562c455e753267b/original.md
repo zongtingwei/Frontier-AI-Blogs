@@ -26,7 +26,11 @@ Today, we’re beginning to test ads in ChatGPT in the U.S. The test will be for
 
 We previously shared the [<u>principles</u>](https://openai.com/index/our-approach-to-advertising-and-expanding-access/) that guide our approach for advertising in ChatGPT. This test puts those principles into practice so we can begin learning from real-world use:
 
+## Mission alignment
+
 ChatGPT is used by hundreds of millions of people for learning, work, and everyday decisions. Keeping the Free and Go tiers fast and reliable requires significant infrastructure and ongoing investment. Ads help fund that work, supporting broader access to AI through higher quality free and low cost options, and enabling us to keep improving the intelligence and capabilities we offer over time. If you prefer not to see ads, you can upgrade to our Plus or Pro plans, or opt out of ads in the Free tier in exchange for fewer daily free messages.
+
+## Answer independence
 
 Ads do not influence the answers ChatGPT gives you. Answers are optimized based on what’s most helpful to you. When you see an ad, they are always clearly labeled as sponsored and visually separated from the organic answer.
 
@@ -34,19 +38,27 @@ During the test, we decide which ad to show by matching ads submitted by adverti
 
 ![Chat interface showing potluck planning tips followed by a clearly labeled sponsored listing from Heirloom Groceries featuring a La Mesa Roja Enchilada Kit with price and cook time, plus a note stating that ads do not influence ChatGPT’s answers and chats remain private.](https://images.ctfassets.net/kftzwdyauwt9/4A3jICYim83c9WUZG3vapA/0039df14fd68cebc447f689effce8e83/10.png?w=3840&q=90&fm=webp)
 
+## Conversation privacy
+
 Ads are designed to respect your privacy. Advertisers do not have access to your chats, chat history, memories, or personal details. Advertisers only receive aggregate information about how their ads perform such as number of views or clicks.
 
 During our test, we will not show ads in accounts where the user tells us or we predict that they are under 18, and ads are not eligible to appear near sensitive or regulated topics like health, mental health or politics. We’ll expand responsibly as safeguards mature and we learn from this test.
 
 As we evolve our advertising program over time, protecting user privacy and safety will remain central to how we design and scale, including guardrails to prevent narrow ads targeting. We will continue to be deliberate about who we allow into the advertiser program and build protections to reduce the risk of scams and other harmful or misleading ads.
 
+## Choice and control
+
 You can control the ads you see in ChatGPT, including dismissing ads, sharing feedback, learning how and why you’re being shown a particular ad, deleting your ad data with one tap, and managing ad personalization at any time.
 
 ![Two mobile-style screens showing ad settings and history. The left screen displays “Ads controls” with options for History, Interests, deleting ads data, and toggles for personalizing ads and using past chats and memory. The right screen shows “Ads History,” listing ads viewed today with timestamps and brand names, along with a note that users can clear their history at any time.](https://images.ctfassets.net/kftzwdyauwt9/LrJfR8gAl5GVhXW9kg8Ol/82eea05cdef9a1bf9ee213931e839e99/12.png?w=3840&q=90&fm=webp)
 
+## Long-term value
+
 People often use ChatGPT when they’re actively exploring options, comparing ideas, or working toward a decision. In those moments, ads can help people discover relevant products or services they’ll love from businesses of all sizes. We’ll use early ad performance and feedback to keep improving relevance, while always maintaining a clear separation between ads and ChatGPT’s answers and keeping your data private.
 
 More broadly, we see an opportunity for advertising in ChatGPT to be uniquely valuable for people. In a conversational interface, ads can be more relevant and useful, connecting people to new products and services that fit naturally with what they’re trying to do.
+
+## What’s next
 
 Our focus with this test is learning. We’re paying close attention to feedback so we can make sure ads feel useful and fit naturally into the ChatGPT experience before expanding.
 

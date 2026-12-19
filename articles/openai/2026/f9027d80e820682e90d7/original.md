@@ -10,6 +10,8 @@ GPT‑6 enables persistent agents to work for hours on complex tasks, from refac
 
 With the GPT‑6 family, we launched an improved prompt caching system that delivers higher cache hit rates by default. We now give cache discounts for eligible shared prefixes reused within a 30-minute window. We’re also introducing new tools to help developers monitor cache performance, diagnose misses, and choose how much of a prompt to cache.
 
+## Monitor caching and diagnose cache misses
+
 The new [<u>Prompt Caching Dashboard</u>(opens in a new window)](https://platform.openai.com/usage?usage_section=prompt-caching) shows how much of your application’s input is served from cache. Track hit rates over time and use the input composition chart to compare cached and uncached tokens. These views help you spot drops in cache hits and evaluate how changes to your application impact caching performance.
 
 ![Prompt caching dashboard showing cache hit rate, cache performance over time, and input token composition.](https://images.ctfassets.net/kftzwdyauwt9/29DVnNtIz2bkMRa1wWULXs/062723af9185edeb09c27071e68b589d/image__17_.png?w=3840&q=90&fm=webp)
@@ -26,6 +28,8 @@ When you see an unexpected cache miss, use the [<u>prompt caching diagnostics to
   }
 }
 ```
+## Optimize caching for your application
+
 **Choose what to cache.** Explicit cache breakpoints let you choose which prompt prefixes to reuse. The refreshed [<u>prompt caching guide</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/prompt-caching) explains how to use them, how long cached prefixes remain eligible, and how changes to tools and inputs affect reuse.
 
 **Adjust reasoning effort without breaking cache.** On GPT‑6 models, you can now [<u>change reasoning effort</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/reasoning?api-mode=responses#change-reasoning-mid-conversation) between responses without breaking cache. Raise effort for a harder task or lower it for a routine follow-up by appending a `configuration_update` while leaving request-level reasoning effort unchanged. This lets you adjust how much reasoning a task needs while preserving reusable context.
@@ -35,6 +39,8 @@ When you see an unexpected cache miss, use the [<u>prompt caching diagnostics to
 **Prewarm the cache to reduce latency.** [<u>Prewarming</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/prompt-caching#prewarm-the-cache) prepares known context ahead of time so the model can start responding sooner when a request arrives. For example, an application can prewarm shared instructions, tool definitions, or reference material during startup, before the user asks their first question. This moves processing out of the user’s wait time.
 
 These optional controls build on the engine’s default performance, helping you tailor caching to your workload.
+
+## Get started
 
 - Monitor cache hit rates in the [<u>Prompt Caching Dashboard</u>(opens in a new window)](https://platform.openai.com/usage?usage_section=prompt-caching).
 - Investigate unexpected misses with the [<u>diagnostics tool</u>(opens in a new window)](https://developers.openai.com/api/docs/guides/prompt-caching/diagnostics).

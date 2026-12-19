@@ -9,13 +9,13 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-16T16:34:18.781Z",
+  "sitemap_lastmod": "2026-12-18T23:46:46.848Z",
   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
   "aliases": [],
-  "last_attempt_at": "2026-12-18T01:49:44+00:00",
+  "last_attempt_at": "2026-12-19T02:19:31+00:00",
   "published_at": "2026-12-15",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-16",
+  "modified_at": "2026-12-18",
   "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
   "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
   "author": {
@@ -26,24 +26,19 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "a627091f0f3eafbd38a72479b6e9b26b6e36124ab5c4dce33e8eb4d759fa3564",
+  "content_hash": "f2cf46b629fc52820fe9cdd6ad4262cecbcfdc62ca09eb578a4fe71907020eba",
   "word_count": 7132,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-  "last_checked_at": "2026-12-18T01:49:46+00:00",
+  "last_checked_at": "2026-12-19T02:19:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-16T03:40:24+00:00",
-  "content_updated_at": "2026-12-16T03:40:24+00:00",
-  "path": "articles/anthropic/2026/8613b98d30c20058ed6a",
-  "classification_input_hash": "486d45d628b09d24aa1c3e2cfcfc50121f473eb1190bfd8cfe611615c08bacfc"
+  "content_updated_at": "2026-12-19T02:19:31+00:00",
+  "path": "articles/anthropic/2026/8613b98d30c20058ed6a"
 }

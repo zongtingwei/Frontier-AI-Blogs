@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-03T18:25:55.819Z",
+  "sitemap_lastmod": "2026-12-19T02:07:03.069Z",
   "title": "New ways to learn and teach with ChatGPT Work and Codex",
   "published_at": "2026-08-04",
-  "last_attempt_at": "2026-12-04T02:17:40+00:00",
+  "last_attempt_at": "2026-12-19T02:20:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "016b5801827b08d9e6a082ffcc9dd77b0e5e797b0673e2cba94e4adae5ae2f96",
-  "word_count": 1478,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "The College Student plugin helps students turn what they are already studying into more personalized learning experiences. Students can work with a guided tutor, practice difficult concepts, and create study guides"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "edc4f15fb5fcca6408e5fcb82b92b3b789530b820c8e6aa3bde8cf1370ccb9e2",
+  "word_count": 1410,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
-  "last_checked_at": "2026-12-04T02:17:48+00:00",
+  "last_checked_at": "2026-12-19T02:20:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
-  "content_updated_at": "2026-11-13T05:04:28+00:00",
+  "content_updated_at": "2026-12-19T02:20:14+00:00",
   "path": "articles/openai/2026/129511f54188e7df4ed8",
   "feed_published_at": "2026-08-04",
-  "classification_input_hash": "f6796f5b2843aa3e155632f4a793497fc0302c4a40c63f26f3dabca09d46b36f",
   "resource_links": [
     {
       "url": "https://github.com/openai",

@@ -12,6 +12,8 @@ Over the years, Wix has expanded its AI capabilities, integrating OpenAI models 
 
 This paved the way for Wix’s latest innovation: an AI website builder, powered by ChatGPT, that lets users create an entire website just by chatting with AI.
 
+## A conversational website builder for everyone
+
 Today, Wix offers a fully-fledged [<u>AI website builder</u>(opens in a new window)](https://www.wix.com/ai-website-builder) that makes creating a site as simple as having a conversation.
 
 Users no longer need to manually design layouts or write content from scratch. Instead, they describe their business or project, and Wix generates a complete website, customizing the layout, images, text, and business apps automatically.
@@ -27,6 +29,8 @@ By integrating OpenAI’s technology, Wix enables users to go from an idea to a 
 
 ![Chat UI on the left showing an the Wix AI assistant interpreting a brief for a website and explaining the layout it’s creating. On the right, the actual visual layout is displayed.](https://images.ctfassets.net/kftzwdyauwt9/60LX1mmxmIICnlAoq7fi6X/6a09ef38d51e5cc9c21ae0a34aff8ee7/oai_WIX_UI_2.png?w=3840&q=90&fm=webp)
 
+## Populating quality site content with OpenAI’s API
+
 The key to a professional website is strong copy. Wix uses its technology, together with OpenAI, to power tools like their AI text creator and image generation within their platform.
 
 “We started building the AI text creator with GPT‑3.5 since it was the best and fastest tool available,” says Oz Golan, Product Manager at Wix. “We then customize prompts based on our expertise—essentially decades’ worth of experience—in writing content for websites and observing online behaviors.”
@@ -41,11 +45,15 @@ The team behind the AI text creator initially scoped the tool to focus on produc
 
 ![Chat UI on the left showing a user requesting the Wix AI assistant to generate a new layout for a website.. On the right, the actual visual layout is displayed.](https://images.ctfassets.net/kftzwdyauwt9/3pNusrIzIvrm0suMNNQhLq/978c49d398a604f6ed6031f5f8e5c570/oai_WIX_UI_1.png?w=3840&q=90&fm=webp)
 
+## Making website creation accessible to everyone through ChatGPT
+
 Since the rollout of its AI text creator, tasks that may have taken users 10 hours may now only take 10 minutes. “By combining our website building expertise with OpenAI’s GPT models, Wix now provides users with unmatched text quality, which is key to a professional website,” says Hila Gat, Head of Data Science at Wix.
 
 To make this technology as broadly accessible as possible, Wix built a [<u>website builder GPT</u>(opens in a new window)](https://chatgpt.com/g/g-CP5IEz236-wix-ai-website-builder) that brings the full capabilities of the AI website builder to all. Now anyone can create an enterprise-grade website conversationally, using the Website Builder GPT powered by ChatGPT Enterprise and OpenAI’s models.
 
 “The feedback on the AI Website Builder has been incredible,” says Wix CEO and co-founder Avishai Abrahami. “Since its launch in 2024, hundreds of thousands of sites have been created using this tool. Now, users can create their digital visions in their preferred language.”
+
+## Using AI to benefit every role
 
 The team at Wix is just getting started. Using OpenAI’s LLMs, they want to expand their AI offerings to help every role:
 

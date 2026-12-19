@@ -125,6 +125,8 @@ Safety and security are foundational to our model development. Titanium builds o
 - **Built-in safeguards:** Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon.
 - **Prompt injection:** To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released [Indirect Prompt Injection Benchmark 2.0](https://grayswan.ai/hazards/prompt-injection) — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon).
 
+For more safety and security information about Gemini Titanium, see [the Safety and Security Report](https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf).
+
 ![An evaluation chart showing indirect prompt injection benchmark](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__indirect-prompt-injection-benchmark-v2-0.gif) 
 
 ## Securing your system with Gemini Titanium

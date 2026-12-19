@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:58:14.200Z",
+  "sitemap_lastmod": "2026-12-18T16:03:40.723Z",
   "title": "DALL·E 3 system card",
   "published_at": "2023-10-03",
-  "last_attempt_at": "2026-12-03T01:50:10+00:00",
+  "last_attempt_at": "2026-12-19T02:21:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e-3-system-card",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a6ce1b8e1fd7f511153f35161bdda717e5ce0ad80114cff74f2f24a5cb1fce6a",
-  "word_count": 114,
+  "word_count": 91,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-3-system-card",
-  "last_checked_at": "2026-12-03T01:50:15+00:00",
+  "last_checked_at": "2026-12-19T02:21:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

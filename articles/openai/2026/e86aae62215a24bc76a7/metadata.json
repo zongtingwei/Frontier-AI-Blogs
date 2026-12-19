@@ -11,13 +11,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-17T16:29:13.118Z",
+  "sitemap_lastmod": "2026-12-19T00:36:16.197Z",
   "title": "Dynamic Weird Machine Programming",
   "published_at": "2026-12-15",
   "aliases": [],
   "feed_published_at": "2026-12-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-18T01:49:40+00:00",
+  "last_attempt_at": "2026-12-19T02:19:28+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
   "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
@@ -38,24 +38,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-15",
-  "content_hash": "ef3bbfa2a9d0a5326858f4f18e2f08bedc7c47c5bc623e635a97db3b4f7a6ce4",
-  "word_count": 2185,
+  "content_hash": "85df1860aa439cec9f290bc45ebee91e629e0339610c90a84e0c6a782ff9fdd5",
+  "word_count": 2198,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "last_checked_at": "2026-12-18T01:49:42+00:00",
+  "last_checked_at": "2026-12-19T02:19:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-16T03:40:23+00:00",
-  "content_updated_at": "2026-12-17T03:21:39+00:00",
-  "path": "articles/openai/2026/e86aae62215a24bc76a7",
-  "classification_input_hash": "41292b3ff3e11372391aff2e04929731317ae5539964b9b6bcdb9b1de78ec2d8"
+  "content_updated_at": "2026-12-19T02:19:28+00:00",
+  "path": "articles/openai/2026/e86aae62215a24bc76a7"
 }

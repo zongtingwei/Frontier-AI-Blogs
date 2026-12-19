@@ -44,6 +44,8 @@ ChatGPT Work returns a spreadsheet with recommended in-store and delivery prices
 
 The first time Ted used ChatGPT Work for pricing, he also ran the analysis manually. “ChatGPT Work made a deeper local comparison and helped me avoid increases that would have made some items uncompetitive,” he said. Ted immediately switched to using ChatGPT to develop the first recommendations.
 
+## Finding ways to optimize labor and free up cash flow
+
 Ted uses ChatGPT Work to help manage labor costs in two ways: reviewing how labor is tracking across his three restaurants and testing a better way to build the weekly schedule.
 
 For the labor analysis, Ted gave ChatGPT Work read-only access to his sales and labor data. When he runs the analysis, it compares scheduled, budgeted, and actual hours with forecast and actual sales. It also reviews the previous 12 weeks to account for stores that routinely come in above or below their sales forecasts. The resulting report flags overtime, shifts running longer than planned, and gaps in coverage, and highlights what a manager should review.
@@ -52,6 +54,8 @@ For the scheduling test, Ted gave ChatGPT Work an employee roster with each pers
 
 ChatGPT Work now produces a full schedule for that location. The manager checks it over, makes adjustments if needed, and enters it into the restaurant’s scheduling system. Ted estimates that better scheduling could eventually reduce hourly labor costs by one to two percentage points of sales across all three restaurants, which could add $50,000 to $100,000 in free cash flow annually that can be utilized for increased pay, bonuses, investment in the business, or increased profit distributions.
 
+## Accelerating back-office tasks with ChatGPT Work
+
 Ted also uses ChatGPT Work for day-to-day operations, from developing HR policies to reconciling cash and managing supply and repair requests.
 
 When New Mexico started requiring restaurants to keep a written procedure for bodily-fluid incidents, Ted used ChatGPT to write a draft in about 30 seconds. When Ted needed a social media policy for his employee handbook, ChatGPT helped him quickly draft guidance that an outside HR firm later reviewed without making any changes.
@@ -59,6 +63,8 @@ When New Mexico started requiring restaurants to keep a written procedure for bo
 Ted uses ChatGPT Work to reconcile cash monthly across his three restaurants. He uploads each store’s cash transaction data and bank records, and ChatGPT Work compares the transactions with the corresponding deposits. Monthly reconciliation used to take three hours, and now it takes 5-10 minutes. He also cut four hours of manual work from every payroll cycle by using ChatGPT Work to summarize payroll inputs.
 
 To help keep restaurants running smoothly, Ted also used ChatGPT Work to build a web portal where employees can request supplies or repairs. The portal notifies him through a dedicated email address and tracks each request’s status.
+
+## More time to improve the business, not just run it
 
 Ted’s approach to using ChatGPT Work is practical for any small-business owner. He gives ChatGPT the same data and guidelines he’d use to make a decision and compares its output with how he’d do the work himself. As he gains confidence in the results, he expands his use to more tasks around the business, always reviewing the results before implementing.
 

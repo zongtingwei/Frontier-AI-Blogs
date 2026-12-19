@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:33:27.461Z",
+  "sitemap_lastmod": "2026-12-18T16:04:49.761Z",
   "title": "GPT‑4 is OpenAI’s most advanced system, producing safer and more useful responses",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-12-12T02:39:59+00:00",
+  "last_attempt_at": "2026-12-19T02:21:38+00:00",
   "last_error": null,
   "path": "articles/openai/2023/97ef93e629bf70ac4912",
   "feed_published_at": "2023-03-14",
@@ -26,29 +26,24 @@
   ],
   "language": "en-US",
   "page_published_at": "2023-03-14",
-  "content_hash": "a629d3c33efdc9f4ccab51a0cee5c5db418d502a49aab4ed1498063a95602ec0",
+  "content_hash": "7b6e1416951e3f60b8725776c95eb0065b68dab429106f5692ae5fb80c774753",
   "word_count": 349,
-  "tags": [
-    "llm"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "GPT‑4 is 82% less likely to respond to requests for disallowed content and 40% more likely to produce factual responses"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/gpt-4",
-  "last_checked_at": "2026-12-12T02:40:03+00:00",
+  "last_checked_at": "2026-12-19T02:21:40+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:43+00:00",
-  "content_updated_at": "2026-12-12T02:40:03+00:00",
+  "content_updated_at": "2026-12-19T02:21:40+00:00",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ],
-  "classification_input_hash": "bf08f797d623b95a0bdd4e1bf3c7d204996f7b7e221e934b35df780324617dfd"
+  ]
 }
