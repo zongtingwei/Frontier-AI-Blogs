@@ -1,8 +1,8 @@
 # UI-TARS-2 技术报告：多轮强化学习驱动的 GUI 智能体
 
-[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[字节豆包 报告目录](../../../../indexes/zh/bytedance/reports.md) · [原始 PDF](files/78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：2025-09-05
+报告日期：2025-09-02
 
 报告介绍字节跳动 Seed 的 UI-TARS-2，一个以 GUI 为中心的原生智能体模型，架构为 532M 视觉编码器加 23B 激活参数（230B 总参数）的 MoE LLM，从 Seed-thinking-1.6 预训练检查点初始化。训练方法包含四个支柱：数据飞轮（CT、SFT、RFT 与多轮 RL 迭代，采用原地出声思考标注和在线交互式标注）、稳定化多轮 PPO 框架（含 Decoupled GAE、Length-Adaptive GAE、价值预训练、非对称裁剪）、融合文件系统与终端的混合 GUI 环境及 GUI-SDK 扩展、支持大规模 rollout 的统一沙箱平台；并通过参数插值合并 GUI-Browsing、GUI-General、Game、GUI-SDK 等垂直智能体。评测上，模型在 Online-Mind2Web 达 88.2、OSWorld 47.5、WindowsAgentArena 50.6、AndroidWorld 73.3，超过 UI-TARS-1.5 及 Claude、OpenAI 等基线；接入 GUI-SDK 后 Terminal Bench 45.3、SWE-Bench Verified 68.7、BrowseComp-zh 50.5、BrowseComp-en 29.6。游戏方面，15 局内测游戏集的平均归一化得分为 59.8（约为人类水平 60%），LMGame-Bench 上与前沿专有模型具竞争力（如 Candy Crush 163.2 高于 o3 的 106.0）。报告还分析了训练熵上升、思考长度变化、VLM 作为验证器可行（ORM F1 83.8）、推理时步数扩展和 W4A8 量化（生成速率 29.6→47 tokens/s，OSWorld 47.5→44.4）等现象。
 

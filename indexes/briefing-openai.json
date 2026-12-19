@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:47:24+00:00",
+  "generated_at": "2026-12-19T07:28:30+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-19T06:24:39+00:00",
@@ -154,6 +154,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/cafa28babd98a68fd2cb/README.md",
       "summary_en_path": "articles/openai/2026/cafa28babd98a68fd2cb/README.en.md"
+    },
+    {
+      "id": "b3f11f5f5e1c2f7ef019",
+      "source": "model-reports",
+      "title": "GPT-Live-1.2 system card",
+      "description": null,
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-19T02:23:13+00:00",
+      "content_updated_at": "2026-12-19T02:23:23+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+      "content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/b3f11f5f5e1c2f7ef019",
+      "word_count": 3915,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/b3f11f5f5e1c2f7ef019/README.md",
+      "summary_en_path": "articles/openai/2026/b3f11f5f5e1c2f7ef019/README.en.md"
     },
     {
       "id": "88f5bfc0a828ea1a25fb",
@@ -1096,38 +1123,36 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/4009cd96dd7293702503/README.md",
       "summary_en_path": "articles/openai/2026/4009cd96dd7293702503/README.en.md"
-    },
-    {
-      "id": "d07834eb3d561c9210d3",
-      "source": "openai",
-      "title": "How much water and electricity does AI use?",
-      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-16T03:40:41+00:00",
-      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/d07834eb3d561c9210d3",
-      "word_count": 1470,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
-      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "b3f11f5f5e1c2f7ef019",
+      "source": "model-reports",
+      "title": "GPT-Live-1.2 system card",
+      "description": null,
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-19T02:23:13+00:00",
+      "content_updated_at": "2026-12-19T02:23:23+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+      "content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/b3f11f5f5e1c2f7ef019",
+      "word_count": 3915,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/b3f11f5f5e1c2f7ef019/README.md",
+      "summary_en_path": "articles/openai/2026/b3f11f5f5e1c2f7ef019/README.en.md"
+    },
     {
       "id": "9ce313f63a874a90af20",
       "source": "model-reports",
@@ -2175,35 +2200,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d9436abebb3166dd113e/README.md",
       "summary_en_path": "articles/openai/2026/d9436abebb3166dd113e/README.en.md"
-    },
-    {
-      "id": "9e8fa1a69e9ead62f7d3",
-      "source": "model-reports",
-      "title": "HealthBench Professional: Evaluating Large Language Models on Real Clinician Chats",
-      "description": null,
-      "published_at": "2026-04-30",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:07:20+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2604.27470v1",
-      "content_hash": "6fd93f1009cf966fed6e383ab6d5ca1a34ee97b43fc8b02dc09c928df3f02b25",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/9e8fa1a69e9ead62f7d3",
-      "word_count": 10995,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/health-in-chatgpt",
-        "https://openai.com/index/improving-health-intelligence-in-chatgpt"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.md",
-      "summary_en_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.en.md"
     }
   ]
 }

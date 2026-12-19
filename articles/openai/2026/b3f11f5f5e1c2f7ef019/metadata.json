@@ -58,8 +58,13 @@
     "checked_at": "2026-12-19T02:23:23+00:00"
   },
   "content_updated_at": "2026-12-19T02:23:23+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-19T02:23:23+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT-Live-1.2 is the first model in the GPT-Live family with native support for full-duplex video."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-19T02:23:23+00:00",
+  "classification_input_hash": "9bdb30f7dbbe0df67e2262eb57127c49f2806a65144593448ea8dca3765ccd86"
 }

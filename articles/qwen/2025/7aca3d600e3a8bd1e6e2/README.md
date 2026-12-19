@@ -1,17 +1,17 @@
 # Qwen-Image 技术报告：图像生成基础模型
 
-[阿里 Qwen 报告目录](../../../../indexes/zh/qwen/reports.md) · [原始 PDF](files/16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[阿里 Qwen 报告目录](../../../../indexes/zh/qwen/reports.md) · [原始 PDF](files/82fe794aed120f92f8619e93aa0e6f41470be5adff4a3f0fc1dec3bbae9d8ea6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：2025-08-05
+报告日期：2025-08-04
 
-该报告介绍 Qwen-Image，一个约 20B MMDiT 参数的图像生成基础模型，架构由三部分组成：Qwen2.5-VL 作为条件编码器、单编码器双解码器 VAE（图像解码器基于 Wan-2.1-VAE 微调，仅训图像解码器）以及双流 MMDiT 扩散主干，并提出多模态可扩展位置编码 MSRoPE，将文本视为沿图像对角线拼接的二维位置。数据方面构建了数十亿图文对、按 Nature（约55%）、Design（约27%）、People（约13%）、合成数据（约5%）分类，经七阶段渐进过滤（清晰度、图文对齐、文字渲染增强、高分辨率精修等），并通过纯渲染、场景合成、结构化模板三种策略合成文字渲染数据。训练采用 flow matching 目标与课程式策略（分辨率从 256p 经 640p 到 1328p，从非文本到文本、从粗到精数据），基于 Megatron 的 Producer-Consumer 分布式框架（实测关闭激活检查点使每迭代时间从 7.5s 降至 2s，显存从 63GB 增至 71GB），后训练包括 SFT、DPO 和 GRPO。图像编辑通过双编码机制（Qwen2.5-VL 提供语义特征、VAE 提供重建特征）并扩展 MSRoPE 增加帧维度。评测上，模型在 GenEval 达 0.87（RL 后 0.91）、DPG 达 88.32，自建中文渲染基准 ChineseWord 总体准确率 58.30（对比 GPT Image 1 [High] 的 36.14、Seedream 3.0 的 33.05），LongText-Bench 中文 0.946；编辑任务在 GEdit-Bench 中英均为最高分（7.56/7.52），ImgEdit 总分 4.27；GSO 新视角合成 PSNR 15.11，深度估计在五个数据集上接近专用模型但未超越。在自建 AI Arena 人类评测中排第三，落后 Imagen 4 Ultra Preview 0606 约 30 Elo。
+报告介绍 Qwen-Image，一个 Qwen 系列的图像生成基础模型，重点提升复杂文字渲染与精确图像编辑。架构上采用双流 MMDiT（20B 参数），以 Qwen2.5-VL（7B）作为条件编码器提取语义特征，VAE（编码器 54M、解码器 73M，单编码器双解码器设计）保留视觉细节，并提出 MSRoPE 多模态位置编码，将文本沿图像对角线编码以支持分辨率扩展与图文对齐。数据方面收集数十亿图文对，分为 Nature（约55%）、Design（约27%）、People（约13%）与 Synthetic（约5%）四类，采用七阶段渐进过滤，并通过纯渲染、组合渲染与复杂模板渲染三种策略合成文字数据。训练采用 flow matching 目标，从 256p 渐进到 1328p 多分辨率课程学习，后训练用 DPO 与 GRPO 强化学习；工程上使用 Producer-Consumer 框架与 Megatron 混合并行。评测显示：DPG 总分 88.32，GenEval RL 后达 0.91，LongText-Bench 中文 0.946，自建 ChineseWord 基准上中文渲染总体准确率 58.30，明显高于 Seedream 3.0（33.05）和 GPT Image 1 [High]（36.14）；图像编辑在 GEdit-Bench 中英双榜均居首位（英文 Overall 7.56，中文 7.52）。在 AI Arena 平台上为排名第三的模型，与领先闭源模型相差约30 Elo。
 
 ### 用途
 
-适合图像生成与编辑模型的研究者了解大规模训练工程细节：七阶段数据过滤管线、文字渲染数据合成策略、MSRoPE 位置编码设计、DPO/GRPO 用于 flow matching 的公式化，以及 Producer-Consumer 分布式训练的具体取舍（如激活检查点的显存与速度权衡）。报告还给出了 ChineseWord 中文渲染基准的构建方法，可用于评测复现。
+为理解大规模图像生成模型的文字渲染训练路线（数据管线、课程学习、多任务编辑训练）、MSRoPE 位置编码设计以及 DPO/GRPO 用于 flow matching 模型的方法提供完整技术细节，可用于图像生成模型研发和评测基准设计参考。
 
 ### 证据与限制
 
-评测分数多来自自建基准（ChineseWord、AI Arena）或由 GPT-4.1 评分的基准，AI Arena 对比中排除了含中文文字的提示；深度估计结果基于 DepthPro 教师监督的独立 SFT，未超越专用判别模型；新视角合成与深度估计仅为生成式框架在传统任务上的探索；训练数据规模、算力预算与具体超参数未完整披露；所有结果为报告发布时（2025 年 8 月）的自报评测。
+评测结果多为报告自报或基于 GPT-4.1 等自动评分，人工评测限于约 5000 提示和 200 余位评估者；ChineseWord 为报告自建基准，第三方验证有限；深度估计等理解任务未超越专用判别式模型；报告未披露训练数据来源细节与完整许可证信息。
 
 [原文](https://arxiv.org/pdf/2508.02324)

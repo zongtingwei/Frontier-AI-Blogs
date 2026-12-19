@@ -36,7 +36,7 @@ arXiv:2505.14683v3 [cs.CV] 27 Jul 2025
                                                 of facilitating further opportunities for multimodal research, we share the key findings, pretraining
                                                 details, data creation protocal, and release our code and checkpoints to the community.
 
-                                                Date: July 29, 2025
+                                                Date: September 2, 2025
                                                 Corresponding: shiguang.sg@bytedance.com
                                                 Project Page: https://bagel-ai.org/
 

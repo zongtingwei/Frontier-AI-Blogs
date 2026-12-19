@@ -17,7 +17,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-18 | [GPT-Live-1.2 system card](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/original.md) | 其他 | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
+| 2026-12-18 | [GPT-Live-1.2 系统卡：全双工语音视频模型的安全评测与 Preparedness 评估](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/README.md) | 大模型 | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
 | 2026-12-11 | [GPT-6.3 Astra System Card：OpenAI前沿推理模型安全评估报告](../../../articles/openai/2026/9ce313f63a874a90af20/README.md) | 大模型 | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus 系统卡：dots 智能体扩展的安全评估](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2（11月23日版）ChatGPT 系统 Card：安全评估与 Agent 能力报告](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf?raw=1) |

@@ -1,8 +1,8 @@
 # HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels
 
-[Tencent Hunyuan reports](../../../../indexes/en/tencent/reports.md) · [Archived PDF](files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Tencent Hunyuan reports](../../../../indexes/en/tencent/reports.md) · [Archived PDF](files/0c7e84fc4483e5abd44ba3ce2dc7d7fbb44c6944f8bcb89237f4b3aceafb9e65.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  2025-08-13
+Report date:  2025-07-29
 
 Tencent Hunyuan's HunyuanWorld 1.0 is a framework that generates immersive, explorable, interactive 3D worlds from text or a single image. To address video methods' lack of 3D consistency and 3D methods' data scarcity and inefficient representations, it uses panoramas as a world proxy: a DiT-based Panorama-DiT generates a 360° panorama, a VLM-driven agentic process splits the scene into sky, background, and multiple foreground object layers, followed by cross-layer aligned depth estimation and layered mesh reconstruction, supporting mesh export, 3DGS representations, and long-range scene expansion via the Voyager video diffusion model. The team also built a panorama data pipeline with automatic filtering and human annotation, plus mesh compression (about 90% with Draco) and TensorRT inference acceleration, with applications in VR, physical simulation, and game development. Reported evaluations show it beats baselines like Diffusion360, MVDiffusion, and LayerPano3D on BRISQUE, NIQE, Q-Align, and CLIP-I/T metrics, e.g., text-to-panorama Q-Align of 4.4 and CLIP-T of 24.3.
 

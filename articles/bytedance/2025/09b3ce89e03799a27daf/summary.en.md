@@ -1,30 +1,30 @@
 ---
 article_id: 09b3ce89e03799a27daf
-source_content_hash: 0b8325cff84051a8fde4ae8600b43a1e1226efbe135d94c5c3c630c56f15cf81
-source_summary_hash: 55527b92de1216f3e8ddc2f6a470b69ab868b3d734333a19fbd42048d52fe2b7
-generated_at: '2026-11-19T05:33:04+00:00'
+source_content_hash: f399bd2cd7c78b29253e7af38ec1dd82f1ab4b0037904cb01d914d6532982f07
+source_summary_hash: 3686f69df502caa2de6df869a95a3e0e0518f94000af901fc5c5395895253cf4
+generated_at: '2026-12-19T06:55:49+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: trained on trillions of tokens curated from large-scale interleaved
-  text, image, video, and web data
+source_anchor: BAGEL is a unified, decoder-only model pretrained on trillions of tokens
+  curated from large-scale interleaved
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T05:34:17+00:00'
-  input_hash: b5cb5f415328e1fc02d593762e1e24dbe01c3ab3f4ee88fd03f8df7c1ea5c3e5
+  checked_at: '2026-12-19T06:56:37+00:00'
+  input_hash: a6c670a338c25f1d7e14185a9bd5624e09e4593855c00196793bcd307ef42757
 ---
 
-# BAGEL Technical Report: An Open-Source Unified Multimodal Foundation Model and Analysis of Emerging Capabilities
+# BAGEL Technical Report: An Open-Source Unified Multimodal Foundation Model with Emergent Capability Analysis
 
-ByteDance Seed and collaborators released BAGEL, an open-source unified multimodal foundation model using a Mixture-of-Transformer-Experts (MoT) architecture with separate understanding and generation transformer experts that share self-attention without bottleneck connections. Text uses next-token prediction and visual generation uses rectified flow; it is initialized from Qwen2.5 LLM and SigLIP2 ViT on the understanding side and FLUX's VAE on the generation side, with 7B active parameters (14B total), pretrained on trillions of tokens of interleaved text, image, video, and web data across four stages (Alignment, PT, CT, SFT; PT ~2.5T tokens, CT ~2.6T). BAGEL outperforms unified models like Janus-Pro on understanding benchmarks (MME, MMMU), scores 0.82 on GenEval (0.88 with LLM rewriting), matches GEdit-Bench and Step1X-Edit, and scores 44.9 on its own IntelligentBench (rising to 55.3 with CoT), while WISE improves from 0.52 to 0.70 with CoT. The report observes emerging capabilities with scale: understanding and generation converge first (~0.18T and 0.68T tokens to reach 85% of peak), basic editing next (2.64T), and complex intelligent editing last (3.61T); removing ViT tokens drops intelligent editing by 16%.
+BAGEL is an open-source unified multimodal foundation model with 14B total parameters and 7B active, using a Mixture-of-Transformer-Experts (MoT) architecture where understanding and generation experts interact through shared self-attention; text uses next-token prediction and image generation uses Rectified Flow, with a SigLIP2 ViT encoder and a frozen FLUX VAE on the vision side. Initialized from Qwen2.5 LLM, it was trained in four stages (Alignment, PT with 2.5T tokens, CT with 2.6T tokens, SFT with 72.7B tokens) on over 5.1T tokens of interleaved multimodal data including text, image-text pairs, video, web data, and 500K reasoning-augmented samples. It outperforms specialized models like Qwen2.5-VL and InternVL2.5 on understanding benchmarks, scores 0.82 on GenEval (0.88 with an LLM rewriter), 0.52 on WISE (0.70 with Self-CoT), matches Step1X-Edit on GEdit-Bench, and scores 44.9 on its own IntelligentBench (55.3 with Self-CoT) versus Step1X-Edit's 14.9. Emergence analysis finds understanding, generation, basic editing, and intelligent editing reach 85% of peak performance at roughly 0.18T, 0.68T, 2.64T, and 3.61T tokens respectively, and the report demonstrates world-modeling capabilities like free-form image manipulation, world navigation, and multi-frame generation.
 
 ## Practical use
 
-Provides a complete open-source reference for building unified multimodal models: MoT architecture ablations showing it outperforms Dense and MoE variants, data construction protocols (inter-frame video caption distillation, web caption-first strategy, reasoning-enhanced data), the four-stage training recipe with data sampling ratios and learning-rate tradeoffs, and IntelligentBench for evaluating complex multimodal reasoning-editing.
+Offers reusable practical guidance on architecture choices (bottleneck-free Integrated Transformer vs external diffusion modules), interleaved data construction protocols (video inter-frame captioning distillation, caption-first web pipeline), and generation/understanding data mixing ratios and learning-rate tradeoffs. The capability emergence curves provide a quantitative reference for when complex multimodal reasoning appears, and code and weights are open-sourced for reproduction and follow-up research.
 
 ## Evidence and limitations
 
-Main results are self-reported; editing and reasoning scores on GenEval, IntelligentBench, RISEBench, and KRIS-Bench rely on GPT-4.1/GPT-4o auto-judging, introducing evaluator bias. The emergence conclusions use tokens-to-85%-of-peak as the metric, which the report itself acknowledges may reflect real capability non-linearly; architecture ablations were run only at 1.5B scale, and failure cases show IP generation, complex text rendering, and object swapping remain challenging. Dated July 2025, reflecting the official state at that time.
+GenEval, WISE, GEdit-Bench, and IntelligentBench scores are largely auto-rated by GPT-4.1/GPT-4o, so subjectivity remains; IntelligentBench has only 350 samples (GPT-4o answered 318, Gemini 2.0 answered 349), making comparisons not fully aligned. The claimed emergence is based on historical checkpoint curves, which the authors note may produce spurious emergence signals; architecture ablations were run only at 1.5B scale, MoE/MoT advantages are clear mainly on generation MSE loss with small CE differences, and the report (dated September 2, 2025) is a snapshot that later versions may change.
 
 [Source](https://arxiv.org/pdf/2505.14683)

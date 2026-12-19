@@ -181,7 +181,7 @@ Require: Raw 3D mesh X = (V, F ) (vertices and faces)
 14: Psharp ← SharpSample(Viso , Fiso , N )                                  ▷ N = 124928 total points
 15: 5. Hammersley Condition Rendering:
 16: Generate Hammersley sequence H150 on unit sphere
-17: Apply random offset δ ∼ U([0, 1)2 ) to H150
+17: Apply random offset δ ∼ U ([0, 1)2 ) to H150
 18: for each camera position ci ∈ H150 do
 19:     Sample FoV θi ∼ U(10◦ , 70◦ )
 20:     Compute radius ri ∼ U(θmin , θmax )

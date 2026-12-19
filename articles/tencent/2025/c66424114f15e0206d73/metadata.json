@@ -16,11 +16,11 @@
   ],
   "published_at": "2025-06-18",
   "publication_label": null,
-  "date_source": "official_report",
+  "date_source": "arxiv_first_submission",
   "path": "articles/tencent/2025/c66424114f15e0206d73",
-  "content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
-  "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
-  "file_path": "files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf",
+  "content_hash": "bab468ff8c2f8df6632faa5ee8375378a3600f522582db172411e2e465b57fba",
+  "file_hash": "84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad",
+  "file_path": "files/84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad.pdf",
   "pages": 14,
   "extraction_quality": {
     "pages": 14,
@@ -32,38 +32,45 @@
       "content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
       "path": "files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf",
       "archived_at": "2026-12-12T02:53:42+00:00"
+    },
+    {
+      "file_hash": "84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad",
+      "content_hash": "bab468ff8c2f8df6632faa5ee8375378a3600f522582db172411e2e465b57fba",
+      "path": "files/84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad.pdf",
+      "archived_at": "2026-12-19T07:23:15+00:00"
     }
   ],
-  "word_count": 6044,
+  "word_count": 6045,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-11T12:09:06+00:00",
   "first_archived_at": "2026-12-12T02:53:42+00:00",
-  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-19T07:23:15+00:00",
   "resources": [],
   "discovered_via": [
     "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/README.md"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
+    "file_hash": "84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad",
     "publisher": "tencent",
     "authors": [
       "tencent"
     ],
     "evidence": "Tencent Hunyuan",
-    "reason": "The title page lists Tencent Hunyuan as the corporate author.",
+    "reason": "Author affiliation is listed as Tencent Hunyuan on the title page.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-11T03:16:57+00:00"
+    "checked_at": "2026-12-19T07:23:14+00:00"
   },
-  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "content_updated_at": "2026-12-19T07:23:15+00:00",
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder (Hunyuan3D-ShapeVAE)"
+    "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder"
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-12T02:53:42+00:00",
-  "classification_input_hash": "c31fced493420cf665f936228d374ed821c9d5834744688e155abe5d949f2f1f"
+  "file_updated_at": "2026-12-19T07:23:15+00:00",
+  "date_source_url": "https://arxiv.org/abs/2506.15442",
+  "classification_input_hash": "ea4dda0587fda2543f1afa33c4274ce9279090e596d92b2a3598e59034af986c"
 }

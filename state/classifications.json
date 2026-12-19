@@ -193794,13 +193794,13 @@
     }
   },
   "09b3ce89e03799a27daf": {
-    "input_hash": "0d432dbc3214c2e7dc4c707257bd283582e138a1d66ae4fd2601d8b04748d484",
-    "source_content_hash": "0b8325cff84051a8fde4ae8600b43a1e1226efbe135d94c5c3c630c56f15cf81",
+    "input_hash": "78847504809f14be2ee0704cec49b8e27c42aabf9e75a660a2202a8566135d5f",
+    "source_content_hash": "f399bd2cd7c78b29253e7af38ec1dd82f1ab4b0037904cb01d914d6532982f07",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T03:33:26+00:00",
+    "checked_at": "2026-12-19T07:00:39+00:00",
     "result": {
       "article_id": "09b3ce89e03799a27daf",
       "tags": [
@@ -193809,7 +193809,7 @@
       "evidence": {
         "llm": "BAGEL is a unified, decoder-only model pretrained on trillions of tokens curated from large-scale interleaved text, image, video, and web data."
       },
-      "reason": "A technical report on a unified multimodal foundation model: it details the MoT transformer architecture built on a Qwen2.5 LLM backbone, pretraining data construction, training recipes, scaling, emerging capabilities, and extensive benchmark evaluation (MME, MMMU, GenEval, GEdit-Bench, IntelligentBench). This is substantive foundation-model technology. No productivity or life-sciences focus is present."
+      "reason": "Technical report on the BAGEL unified multimodal foundation model: MoT architecture, pretraining data pipelines, training recipe, emergent capabilities, and benchmarks for understanding/generation/editing. Productivity and life-sciences are not substantive subjects."
     }
   },
   "9d6af6cae33a93b6249b": {
@@ -205802,13 +205802,13 @@
     }
   },
   "cbf3bc00ed3069198ff6": {
-    "input_hash": "7943919d25739e359d2ec92d3ecaf75967f35d14913c9e549d9bdfcba87a0e5f",
-    "source_content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+    "input_hash": "4c75a0c6143506a3fb8a5a4b1389698290a81073478b21e3c8d477dc3eab00b9",
+    "source_content_hash": "e41e3da76cbaece776c694a62e05cbd961e6367ee96b488b90e858714e6da22b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-11T03:26:18+00:00",
+    "checked_at": "2026-12-19T07:00:39+00:00",
     "result": {
       "article_id": "cbf3bc00ed3069198ff6",
       "tags": [
@@ -205817,7 +205817,7 @@
       "evidence": {
         "llm": "we introduce Seed-X, a family of open-source LLMs comprising instruct and reasoning models, pushing the limits of translation capability with 7B parameter size."
       },
-      "reason": "Full research paper on training a multilingual translation LLM: pre-training data curation, SFT, PPO reinforcement learning, benchmarks (FLORES, WMT), ablations, and human evaluation. Central subject is model development and evaluation technology. Translation is the research task rather than a workplace productivity workflow, and there is no life-sciences content (only incidental domain mentions like healthcare in testset descriptions)."
+      "reason": "Technical report on building a multilingual translation LLM: pretraining data construction, SFT with CoT, RL (PPO/DuPO), ablations, and evaluations against larger models. Translation is a model capability; no substantive productivity workflows or life-sciences content (medicine appears only in a related-work citation)."
     }
   },
   "df3a2fb63c3e425bcc87": {
@@ -205918,13 +205918,13 @@
     }
   },
   "7aca3d600e3a8bd1e6e2": {
-    "input_hash": "e95a57e1194a1c8852eef47b8506be4ce8915c9d4720055b93d8d4924995372a",
-    "source_content_hash": "f4c47740cbe5c3e3939bb7af90e539d34e38101e33034948610380f9b1453be7",
+    "input_hash": "3341fd19bc0e63e4ab3f795f90a28108a5634003218f7ef6e8ee34953a8de7ba",
+    "source_content_hash": "2240bf1ee5af7f36e63fd371255527cc833d5e77479d36c71629ae9eb5475b2b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-11T03:26:00+00:00",
+    "checked_at": "2026-12-19T07:00:43+00:00",
     "result": {
       "article_id": "7aca3d600e3a8bd1e6e2",
       "tags": [
@@ -205933,26 +205933,26 @@
       "evidence": {
         "llm": "We present Qwen-Image, an image generation foundation model in the Qwen series that achieves significant advances in complex text rendering and precise image editing."
       },
-      "reason": "Full technical report on a generative multimodal image foundation model: MMDiT architecture built on Qwen2.5-VL, VAE design, MSRoPE positional encoding, data pipeline, DPO/GRPO post-training, and extensive benchmark evaluation. No productivity or life-sciences content."
+      "reason": "Technical report on an image generation foundation model: architecture (MMDiT, VAE, MSRoPE), data pipelines, SFT/RL post-training, and benchmark evaluations. No biomedical or productivity content."
     }
   },
   "4f8ac050c532aeab7fda": {
-    "input_hash": "ae3567e7619e5321dba9e5c7a0426852a6206c81347a86a84395aa399dddf02b",
-    "source_content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+    "input_hash": "6100be2e06c5643b21b5c096638cd0f64e64e88f91f939099e2990500b2981c3",
+    "source_content_hash": "44874a24318ee53876e52970fdba3f260dfe4e37c1bb60a523454c45c34c24a5",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-11T03:26:01+00:00",
+    "checked_at": "2026-12-19T07:00:47+00:00",
     "result": {
       "article_id": "4f8ac050c532aeab7fda",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "The system can process audio recordings up to 40 minutes per instance for ASR and spoken-language understanding"
+        "llm": "We present Qwen3-Omni, a single multimodal model that for the first time maintains state-of-the-art performance across text, image, audio, and video"
       },
-      "reason": "Technical report on a multimodal LLM covering architecture (Thinker–Talker MoE, AuT audio encoder, multi-codebook speech generation), pretraining, post-training (SFT, distillation, GSPO), and extensive benchmark evaluations across text, audio, vision, and speech. No productivity workflows or life-sciences content."
+      "reason": "Technical report on a multimodal LLM covering architecture (Thinker-Talker MoE, AuT encoder), pretraining and post-training pipelines, and benchmark evaluations across text, audio, vision, and speech generation. No life-sciences or productivity subject matter."
     }
   },
   "e406883ab1442733f548": {
@@ -206028,22 +206028,22 @@
     }
   },
   "c66424114f15e0206d73": {
-    "input_hash": "c31fced493420cf665f936228d374ed821c9d5834744688e155abe5d949f2f1f",
-    "source_content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
+    "input_hash": "ea4dda0587fda2543f1afa33c4274ce9279090e596d92b2a3598e59034af986c",
+    "source_content_hash": "bab468ff8c2f8df6632faa5ee8375378a3600f522582db172411e2e465b57fba",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-11T03:26:14+00:00",
+    "checked_at": "2026-12-19T07:00:43+00:00",
     "result": {
       "article_id": "c66424114f15e0206d73",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder (Hunyuan3D-ShapeVAE)"
+        "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder"
       },
-      "reason": "A technical report on developing, training, and evaluating a generative model system (image-to-3D shape diffusion and PBR texture synthesis), including data preprocessing and benchmarks. It is not language-model-based or agent-focused, has no concrete workplace workflow or customer story, and contains no life-sciences content."
+      "reason": "Tutorial/technical report on a 3D generative system (shape diffusion transformer and multi-view PBR texture diffusion model) with data processing, training, and evaluation details. No language-agent or biomedical subject."
     }
   },
   "1c6c208e77e87fa6a954": {
@@ -210697,6 +210697,82 @@
         "productivity": "tag projects, chats, and sessions with a code your organization already uses, like a charge code or client-matter number"
       },
       "reason": "Enterprise administrative feature for cost tracking across Claude projects and sessions. Concrete workplace/organizational workflow; no technical model discussion, so llm and life-sciences are excluded."
+    }
+  },
+  "b3f11f5f5e1c2f7ef019": {
+    "input_hash": "9bdb30f7dbbe0df67e2262eb57127c49f2806a65144593448ea8dca3765ccd86",
+    "source_content_hash": "13598a4b0d367b9680e6625b9c70b4a9d8440a009bb3b4ca8b5af21714b56dcc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-19T07:00:43+00:00",
+    "result": {
+      "article_id": "b3f11f5f5e1c2f7ef019",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "GPT-Live-1.2 is the first model in the GPT-Live family with native support for full-duplex video."
+      },
+      "reason": "System card for a real-time voice/video multimodal model: training data, audio/video safety evaluations, red teaming, alignment, and Preparedness Framework capability assessments. The biological sections are misuse-risk capability tests and safeguards on a general model, which per report policy stay under llm, not life-sciences; no concrete productivity workflows are discussed."
+    }
+  },
+  "8eb9663ddef08f2654e5": {
+    "input_hash": "e0da7c324fb25b8601ba97164b8f865c1d67fa227eca1072cf7ee6dcdc72aced",
+    "source_content_hash": "ef3d09cafaeb26515901249a47161272f890fb5f9378a70fbfa2c1d71dffcdc0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-19T07:00:34+00:00",
+    "result": {
+      "article_id": "8eb9663ddef08f2654e5",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Gemini Helium brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+      },
+      "reason": "A model card describing a general-purpose multimodal LLM: architecture/training lineage, capabilities, benchmarks, intended usage, and safety evaluations. Biosecurity/CBRN capability assessments are safety evaluations of the general model, not a life-sciences research purpose, so life-sciences is excluded; no concrete productivity workflows are detailed, so productivity is excluded."
+    }
+  },
+  "089f302aa74dbd583f72": {
+    "input_hash": "da6a5bdd3696c2ea34b0c34ebdfd8fa65333d7a3ac8665fee9170b281d75be5b",
+    "source_content_hash": "7a6c767f3cc133476e66ebc032a4a41f181a60adb408d2d99b056f1b30c4db71",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-19T07:16:31+00:00",
+    "result": {
+      "article_id": "089f302aa74dbd583f72",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+      },
+      "reason": "The report substantively evaluates a cybersecurity-focused foundation model, including capability benchmarks, alignment, reasoning transparency, prompt-injection resistance, deployment safeguards, and anti-distillation controls. Its CBRN material concerns misuse risk rather than life-sciences research, and its coding evaluations are model assessments rather than a productivity-workflow focus."
+    }
+  },
+  "57ee0af1842494df2836": {
+    "input_hash": "2b5da417c4a5140fb0fff3e738b9cdf5da117f27416dede3a42f1b5b9204cf2a",
+    "source_content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-19T07:16:31+00:00",
+    "result": {
+      "article_id": "57ee0af1842494df2836",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+      },
+      "reason": "This is a detailed model safety and security report covering training, inference safeguards, alignment, agent behavior, cybersecurity capabilities, prompt injection, hallucination, and robotics evaluations. Under the report policy, its CBRN, health, and mental-health evaluations are general-model safety and capability assessments, not life-sciences research; coding benchmarks likewise do not make productivity a primary subject."
     }
   }
 }

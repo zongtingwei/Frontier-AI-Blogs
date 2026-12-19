@@ -51,9 +51,9 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2025-08-13 | [HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels](../../../articles/tencent/2025/1c6c208e77e87fa6a954/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/1c6c208e77e87fa6a954/files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf?raw=1) |
+| 2025-07-29 | [HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels](../../../articles/tencent/2025/1c6c208e77e87fa6a954/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/1c6c208e77e87fa6a954/files/0c7e84fc4483e5abd44ba3ce2dc7d7fbb44c6944f8bcb89237f4b3aceafb9e65.pdf?raw=1) |
 | 2025-06-26 | [Hunyuan-A13B Technical Report](../../../articles/tencent/2025/d7391a913dca44a4eaa1/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/d7391a913dca44a4eaa1/files/fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0.pdf?raw=1) |
-| 2025-06-18 | [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](../../../articles/tencent/2025/c66424114f15e0206d73/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/c66424114f15e0206d73/files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf?raw=1) |
+| 2025-06-18 | [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](../../../articles/tencent/2025/c66424114f15e0206d73/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/c66424114f15e0206d73/files/84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad.pdf?raw=1) |
 | 2025-05-22 | [Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought](../../../articles/tencent/2025/4725b012f8bbb8e55340/README.en.md) | LLMs | [PDF](../../../articles/tencent/2025/4725b012f8bbb8e55340/files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf?raw=1) |
 
 </details>

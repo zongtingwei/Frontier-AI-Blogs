@@ -17,7 +17,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12-18 | [GPT-Live-1.2 system card](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/original.md) | Other | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
+| 2026-12-18 | [GPT-Live-1.2 System Card: Safety Evaluations and Preparedness Assessment for Full-Duplex Voice-Video Models](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
 | 2026-12-11 | [GPT-6.3 Astra System Card](../../../articles/openai/2026/9ce313f63a874a90af20/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card: Safety Evaluation of the Dots Agent Rollout](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2 (November 23) in ChatGPT System Card: Safety Evaluations and Agent Capabilities Report](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf?raw=1) |

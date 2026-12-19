@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**324 reports** · PDFs, original text and bilingual summaries
+**326 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deepmind.google/models/model-cards/)
 
@@ -13,7 +13,7 @@
 ## System Card
 
 <details open>
-<summary><strong>Undated</strong> · 5 reports</summary>
+<summary><strong>Undated</strong> · 7 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -21,7 +21,9 @@
 | Undated | [Gemini 4 Argon Safety & Security Report](../../../articles/google/undated/b78dc1338f077a832447/README.en.md) | LLMs | [PDF](../../../articles/google/undated/b78dc1338f077a832447/files/8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb.pdf?raw=1) |
 | Undated | [Gemini 4 Neon Safety & Security Report](../../../articles/google/undated/87e8bdf4558e6be69fc1/README.en.md) | LLMs | [PDF](../../../articles/google/undated/87e8bdf4558e6be69fc1/files/f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b.pdf?raw=1) |
 | Undated | [Gemini 3 Pro Frontier Safety Framework Report](../../../articles/google/undated/6da7086f305ec48b2967/README.en.md) | LLMs | [PDF](../../../articles/google/undated/6da7086f305ec48b2967/files/0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46.pdf?raw=1) |
+| Undated | [Gemini Helium Safety & Security Report](../../../articles/google/undated/57ee0af1842494df2836/README.en.md) | LLMs | [PDF](../../../articles/google/undated/57ee0af1842494df2836/files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf?raw=1) |
 | Undated | [Gemini 4 Carbon Safety & Security Report](../../../articles/google/undated/1b798d37e9bb542ed1f2/README.en.md) | LLMs | [PDF](../../../articles/google/undated/1b798d37e9bb542ed1f2/files/78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb.pdf?raw=1) |
+| Undated | [Gemini Titanium Safety & Security Report: A Dedicated Cybersecurity Defense Model](../../../articles/google/undated/089f302aa74dbd583f72/README.en.md) | LLMs | [PDF](../../../articles/google/undated/089f302aa74dbd583f72/files/1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f.pdf?raw=1) |
 
 </details>
 
@@ -35,7 +37,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12-18 | [Gemini Helium Model Card](../../../articles/google/2026/8eb9663ddef08f2654e5/original.md) | Other | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf?raw=1) |
+| 2026-12-18 | [Gemini Helium Model Card](../../../articles/google/2026/8eb9663ddef08f2654e5/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live Duplex 1 Model Card](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/README.en.md) | LLMs | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live 1 Model Card](../../../articles/google/2026/37db39016347584da83a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |

@@ -28,7 +28,7 @@ arXiv:2507.13618v4 [cs.CL] 21 Aug 2025
                                                                                 metrics and human evaluations. We share the best practices through our optimization process,
                                                                                 and make the parameter public available for advancing translation research and applications.
 
-                                                                                Date: August 22, 2025
+                                                                                Date: September 22, 2025
                                                                                 Correspondence: chengshanbo@bytedance.com
                                                                                 Project Page: https://github.com/ByteDance-Seed/Seed-X-7B
 

@@ -1,28 +1,27 @@
 ---
 article_id: cbf3bc00ed3069198ff6
-source_content_hash: add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a
-generated_at: '2026-12-11T03:18:39+00:00'
+source_content_hash: e41e3da76cbaece776c694a62e05cbd961e6367ee96b488b90e858714e6da22b
+generated_at: '2026-12-19T06:55:20+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: add9267bd838e6414feb
-source_anchor: achieves performance comparable to leading closed-source models, including
-  Gemini-2.5 and GPT-
+batch_id: e41e3da76cbaece776c6
+source_anchor: Seed-X achieves performance comparable to leading closed-source models
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-11T03:18:39+00:00'
-  source_content_hash: add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a
+  checked_at: '2026-12-19T06:55:20+00:00'
+  source_content_hash: e41e3da76cbaece776c694a62e05cbd961e6367ee96b488b90e858714e6da22b
   reading_scope: full_text
 ---
 
-# Seed-X：7B参数多语言翻译大模型技术报告
+# Seed-X 技术报告：7B 参数的开源多语言翻译大模型
 
-报告介绍ByteDance Seed开源的Seed-X翻译模型家族（7B，基于Mistral-7B架构，词表扩展至65,269），包含instruct模型、RL模型和奖励模型。预训练分三阶段：通用阶段（以中英文为主的约6万亿单语token）、多语言主导阶段和纯平行语料阶段，覆盖28种语言；双语数据通过弱到强迭代方式构造与精炼。后训练阶段用236K实例做SFT（含职业语言学家标注的CoT数据），再用PPO强化学习，奖励来自人类偏好数据（约2万对）和无参考答案的DuPO双向回译奖励，刻意不用BLEU/BLEURT/COMET作奖励。在FLORES-200（756个翻译方向）和WMT-25上，Seed-X-PPO平均BLEURT为76.25、COMET为90.81，与Gemini-2.5-Pro、GPT-4o、Claude-3.5等超大闭源模型相当，显著超过Gemma3-27B、Qwen3-235B-A22B等更大开源模型；人工评测（0-4分）中Seed-X-PPO在14个方向平均3.73分居首，EN⇒XX表现最强。报告还分享训练经验：单语数据质量与多样性提升翻译能力，200B单语数据可将事实准确率从59.1%提升至67.7%；语言标签分隔符优于其他分隔符；指令微调中加入多平行数据反而损害性能。
+报告介绍字节跳动 Seed 团队推出的开源翻译模型系列 Seed-X，含 instruct 模型、RL 模型和奖励模型，基于 Mistral-7B 架构从头训练，词表扩至 65,269。预训练分三阶段：先用约 6 万亿 token 的单语数据（覆盖 28 语言）建立基础能力，再逐步增加多语言与双语数据，最后仅用经多轮过滤和重写的高质量平行语料继续训练。后训练采用 236K 条翻译指令（含语言学家人工标注的 CoT 数据）做 SFT，再用 PPO 强化学习，奖励来自约 2 万对高资源语言的人类偏好数据及基于 DuPO 的回译对偶奖励，避免直接用 BLEU/BLEURT/COMET 等自动指标作为奖励。评测显示 Seed-X 在 FLORES-200 和 WMT-25 上自动指标（BLEURT 均值约 76.25）可比肩 Gemini-2.5-Pro、GPT-4o、Claude-3.5 等闭源大模型，在 Seed-X-Challenge 集合上人工评分（14 个方向平均 3.73）居首，且显著优于 Gemma3-27B、Qwen3-235B-A22B 等更大的开源模型。报告还分享经验：单语数据质量与多样性提升事实准确性与翻译质量、纯平行数据继续训练需防过拟合、多平行语料在指令微调阶段反而损害性能等。
 
-**阅读价值：**为构建翻译专用LLM提供完整可复用的训练配方，包括三阶段预训练数据配比、CoT标注方案、PPO/DuPO奖励设计和消融实验结论；开源权重可直接用于28种语言间的翻译应用或作为翻译研究基线；其Seed-X-Challenge测试集可用于评测俚语、成语、网络用语等难例翻译。
+**阅读价值：**可了解 7B 级翻译专用模型的完整训练配方（数据构建、三阶段预训练、CoT SFT、PPO）；其消融结论（语言标签分隔符优于 <SEP>、省略源语言提示更稳健、多平行数据过拟合风险、单语数据增强事实准确性）可直接指导构建翻译类 LLM；发布的人工标注 CoT 方法、Seed-X-Challenge 难题集与开源权重可用于翻译研究和应用开发。
 
-**证据与限制：**模型刻意排除STEM、代码和推理数据，代码等通用能力有限；纯平行语料阶段导致部分核心语言能力和英文推理性能下降；评测中Tier 1超大模型在低资源语言方向仍保持明显优势；人工评测由项目方组织，覆盖中英到7种语言，不代表全部方向；报告发布于2025年8月，对标模型版本为当时版本。
+**证据与限制：**评测以 FLORES-200/WMT-25 自动指标和官方自建 Seed-X-Challenge 的人工评测为主，人工评测覆盖中/英到 7 种语言，低资源语言覆盖有限；为翻译专门化训练，报告明确说明数学、代码等领域能力受限，通用能力（尤其推理）在纯平行数据阶段有下降；人类偏好奖励数据仅覆盖高资源语言对；对比为报告发布时点的系统表现，部分对比模型为闭源接口，结果由报告方自行组织评测。
 
 [原文](https://arxiv.org/pdf/2507.13618)

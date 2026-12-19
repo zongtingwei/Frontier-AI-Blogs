@@ -1,0 +1,68 @@
+{
+  "id": "089f302aa74dbd583f72",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini Titanium Safety & Security Report",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/089f302aa74dbd583f72",
+  "content_hash": "7a6c767f3cc133476e66ebc032a4a41f181a60adb408d2d99b056f1b30c4db71",
+  "file_hash": "1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f",
+  "file_path": "files/1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f",
+      "content_hash": "7a6c767f3cc133476e66ebc032a4a41f181a60adb408d2d99b056f1b30c4db71",
+      "path": "files/1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f.pdf",
+      "archived_at": "2026-12-19T07:22:54+00:00"
+    }
+  ],
+  "word_count": 7982,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-19T02:23:14+00:00",
+  "first_archived_at": "2026-12-19T07:22:54+00:00",
+  "last_checked_at": "2026-12-19T07:22:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-19T07:08:13+00:00"
+  },
+  "content_updated_at": "2026-12-19T07:22:54+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-19T07:22:54+00:00",
+  "classification_input_hash": "da6a5bdd3696c2ea34b0c34ebdfd8fa65333d7a3ac8665fee9170b281d75be5b"
+}

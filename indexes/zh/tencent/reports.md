@@ -51,9 +51,9 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2025-08-13 | [HunyuanWorld 1.0 技术报告：从文本或图像生成可探索、可交互的 3D 世界](../../../articles/tencent/2025/1c6c208e77e87fa6a954/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/1c6c208e77e87fa6a954/files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf?raw=1) |
+| 2025-07-29 | [HunyuanWorld 1.0 技术报告：从文本或图像生成可探索、可交互的 3D 世界](../../../articles/tencent/2025/1c6c208e77e87fa6a954/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/1c6c208e77e87fa6a954/files/0c7e84fc4483e5abd44ba3ce2dc7d7fbb44c6944f8bcb89237f4b3aceafb9e65.pdf?raw=1) |
 | 2025-06-26 | [Hunyuan-A13B 技术报告：80B 总参、13B 激活的 MoE 开源模型](../../../articles/tencent/2025/d7391a913dca44a4eaa1/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/d7391a913dca44a4eaa1/files/fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0.pdf?raw=1) |
-| 2025-06-18 | [Hunyuan3D 2.1 技术报告：图像生成带 PBR 材质的高保真 3D 资产](../../../articles/tencent/2025/c66424114f15e0206d73/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/c66424114f15e0206d73/files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf?raw=1) |
+| 2025-06-18 | [Hunyuan3D 2.1 技术报告：图像生成带 PBR 材质的高保真 3D 资产](../../../articles/tencent/2025/c66424114f15e0206d73/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/c66424114f15e0206d73/files/84270a4b1ff1c5f5827b7c42e4e3c2c6ca667dfbb0f708862ad34969c629f9ad.pdf?raw=1) |
 | 2025-05-22 | [Hunyuan-TurboS 技术报告：Mamba-Transformer 混合 MoE 架构与自适应长短思维链](../../../articles/tencent/2025/4725b012f8bbb8e55340/README.md) | 大模型 | [PDF](../../../articles/tencent/2025/4725b012f8bbb8e55340/files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf?raw=1) |
 
 </details>

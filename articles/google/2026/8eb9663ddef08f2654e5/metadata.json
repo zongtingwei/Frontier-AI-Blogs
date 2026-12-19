@@ -59,8 +59,13 @@
     "checked_at": "2026-12-19T02:23:24+00:00"
   },
   "content_updated_at": "2026-12-19T02:23:24+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-19T02:23:24+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Helium brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-19T02:23:24+00:00",
+  "classification_input_hash": "e0da7c324fb25b8601ba97164b8f865c1d67fa227eca1072cf7ee6dcdc72aced"
 }

@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**324 份报告** · PDF、原文与中英文摘要
+**326 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -13,7 +13,7 @@
 ## System Card
 
 <details open>
-<summary><strong>未标注日期</strong> · 5 份报告</summary>
+<summary><strong>未标注日期</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -21,7 +21,9 @@
 | 未标注日期 | [Gemini 4 Argon 安全与安保报告：前沿安全框架评估与缓解措施全文](../../../articles/google/undated/b78dc1338f077a832447/README.md) | 大模型 | [PDF](../../../articles/google/undated/b78dc1338f077a832447/files/8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb.pdf?raw=1) |
 | 未标注日期 | [Gemini 4 Neon 安全与安保报告（2026年11月）](../../../articles/google/undated/87e8bdf4558e6be69fc1/README.md) | 大模型 | [PDF](../../../articles/google/undated/87e8bdf4558e6be69fc1/files/f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b.pdf?raw=1) |
 | 未标注日期 | [Gemini 3 Pro 前沿安全框架（FSF）报告：关键能力阈值评估结果](../../../articles/google/undated/6da7086f305ec48b2967/README.md) | 大模型 | [PDF](../../../articles/google/undated/6da7086f305ec48b2967/files/0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46.pdf?raw=1) |
+| 未标注日期 | [Gemini Helium 安全与安保报告](../../../articles/google/undated/57ee0af1842494df2836/README.md) | 大模型 | [PDF](../../../articles/google/undated/57ee0af1842494df2836/files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf?raw=1) |
 | 未标注日期 | [Gemini 4 Carbon 安全与安保报告](../../../articles/google/undated/1b798d37e9bb542ed1f2/README.md) | 大模型 | [PDF](../../../articles/google/undated/1b798d37e9bb542ed1f2/files/78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb.pdf?raw=1) |
+| 未标注日期 | [Gemini Titanium 安全与安保报告：专用网络安全防御模型](../../../articles/google/undated/089f302aa74dbd583f72/README.md) | 大模型 | [PDF](../../../articles/google/undated/089f302aa74dbd583f72/files/1d2fb6d3353ac22634487a77e294280d80e5205b767bfbaa4f56ed6fa064703f.pdf?raw=1) |
 
 </details>
 
@@ -35,7 +37,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-18 | [Gemini Helium Model Card](../../../articles/google/2026/8eb9663ddef08f2654e5/original.md) | 其他 | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf?raw=1) |
+| 2026-12-18 | [Gemini Helium Model Card：面向高吞吐任务的 Gemini Hydrogen 衍生模型报告](../../../articles/google/2026/8eb9663ddef08f2654e5/README.md) | 大模型 | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live Duplex 1 模型卡](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/README.md) | 大模型 | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live 1 模型卡：实时语音与交互音频能力说明](../../../articles/google/2026/37db39016347584da83a/README.md) | 大模型 | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |

@@ -14,13 +14,13 @@
   "aliases": [
     "https://arxiv.org/pdf/2509.02544"
   ],
-  "published_at": "2025-09-05",
+  "published_at": "2025-09-02",
   "publication_label": null,
-  "date_source": "official_report",
+  "date_source": "arxiv_first_submission",
   "path": "articles/bytedance/2025/df3a2fb63c3e425bcc87",
   "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
-  "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
-  "file_path": "files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf",
+  "file_hash": "78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2",
+  "file_path": "files/78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2.pdf",
   "pages": 30,
   "extraction_quality": {
     "pages": 30,
@@ -32,6 +32,12 @@
       "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
       "path": "files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf",
       "archived_at": "2026-12-12T02:53:41+00:00"
+    },
+    {
+      "file_hash": "78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2",
+      "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
+      "path": "files/78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2.pdf",
+      "archived_at": "2026-12-19T07:22:54+00:00"
     }
   ],
   "word_count": 14799,
@@ -39,22 +45,22 @@
   "last_error": null,
   "first_seen_at": "2026-12-11T12:09:06+00:00",
   "first_archived_at": "2026-12-12T02:53:41+00:00",
-  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-19T07:22:54+00:00",
   "resources": [],
   "discovered_via": [
     "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
+    "file_hash": "78d686a84c11b1338e3fb608155d6798c27fe789764f996ecc3e34ff9c0c2ae2",
     "publisher": "bytedance",
     "authors": [
       "bytedance"
     ],
     "evidence": "ByteDance Seed",
-    "reason": "The report is authored by ByteDance Seed, with corresponding author emails at bytedance.com; Claude/OpenAI models are only evaluation baselines.",
+    "reason": "Institutional author affiliation on title page; bytedance.com correspondence emails confirm ByteDance Seed authorship.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-11T03:16:49+00:00"
+    "checked_at": "2026-12-19T07:22:48+00:00"
   },
   "content_updated_at": "2026-12-12T02:53:41+00:00",
   "tags": [
@@ -64,6 +70,7 @@
     "llm": "we present UI-TARS-2, a native GUI-centered agent model that addresses these challenges through a systematic training methodology"
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-12T02:53:41+00:00",
-  "classification_input_hash": "e8e079d0facf830ea976887d7afbf9fa62c959b01692b00c4d7a4152624c39cc"
+  "file_updated_at": "2026-12-19T07:22:54+00:00",
+  "classification_input_hash": "e8e079d0facf830ea976887d7afbf9fa62c959b01692b00c4d7a4152624c39cc",
+  "date_source_url": "https://arxiv.org/abs/2509.02544"
 }
