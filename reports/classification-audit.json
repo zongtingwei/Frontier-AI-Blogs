@@ -1,56 +1,14 @@
 {
-  "checked_at": "2026-12-20T01:25:31+00:00",
-  "scope": "blogs",
-  "total": 10435,
-  "reviewed": 10435,
+  "checked_at": "2026-12-20T01:34:56+00:00",
+  "scope": "all",
+  "total": 11261,
+  "reviewed": 11261,
   "pending": 0,
-  "changed": 5,
+  "changed": 0,
   "topics": {
-    "llm": 3025,
-    "productivity": 6445,
-    "life-sciences": 479
+    "llm": 3639,
+    "productivity": 6549,
+    "life-sciences": 544
   },
-  "changes": [
-    {
-      "article_id": "333ccaae81484d3a4e17",
-      "title": "GPT‑6 Astra: The next generation in intelligence for work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0c8cda120d5678536a4a",
-      "title": "The Claude Tag guide for startups",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3007f82c38138e35a867",
-      "title": "Building strong safety evaluations",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2fce942bef9f44eb17ef",
-      "title": "Building always-on agents",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "d6aa18c5f02ff355fee8",
-      "title": "Expanding our safeguards on AI research",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
