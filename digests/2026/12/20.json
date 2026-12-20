@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-20",
+  "new": [
+    "6df9cdc6cd2ffe8bb0f2"
+  ],
+  "updated": [
+    "d6aa18c5f02ff355fee8",
+    "3007f82c38138e35a867",
+    "333ccaae81484d3a4e17",
+    "2fce942bef9f44eb17ef",
+    "0c8cda120d5678536a4a"
+  ],
+  "runs": [
+    {
+      "started_at": "2026-12-20T01:15:40+00:00",
+      "finished_at": "2026-12-20T01:19:31+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 11261,
+      "archived": 11261,
+      "pending": 0,
+      "new": 1,
+      "updated": 5,
+      "failures": 0
+    }
+  ]
+}

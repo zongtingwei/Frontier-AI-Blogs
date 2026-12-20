@@ -1,17 +1,17 @@
-# GPT‑6 Astra: The next generation in intelligence for work
+# GPT-6 Astra: The next generation in intelligence for work
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-09
 
-The article introduces GPT‑6 Astra, then available in ChatGPT Work, Codex and the API, emphasizing its handling of complex business tasks via code and computer use and its adaptation to enterprises' existing apps, templates and design conventions. The company reports Astra produced unintended outcomes 89% less often than GPT‑5.6 Sol and 74.7% less often than Claude Fable 5.1 in an internal computer-use safety evaluation. It also covers enterprise access controls, action confirmation and automated review, and states the model reached the Preparedness Framework's Critical cybersecurity capability threshold, prompting strengthened safeguards.
+The post introduces OpenAI's GPT-6 Astra model, available in ChatGPT Work, Codex, and the API, emphasizing computer use, browsing, and software engineering capabilities, including operating everyday apps without an API. The blog states that an internal switch-allocator change cut Codex test-environment turn latency 25x with roughly 30% higher peak memory, and pricing is $10 per million input tokens and $50 per million output tokens. On safety, OpenAI reports Astra produced 89% fewer unintended outcomes than GPT-5.6 Sol and 74.7% fewer than Claude Fable 5.1 on an internal computer-use safety benchmark, with enterprise admin controls, confirmation policies, and automated review mechanisms.
 
 ## Practical use
 
-Offers evaluation dimensions for enterprises assessing computer-use AI: app access scope, upload/download controls, approval of critical actions and task cost, rather than comparing only general model capability.
+Readers can learn Astra's positioning, access channels, token pricing, enterprise deployment options (disabled by default), and Zero Data Retention compliance features, helping enterprises decide whether to enable it in existing workflows.
 
 ## Evidence and limitations
 
-Capability and safety conclusions come mainly from company-run evaluations and cases and cannot be generalized to all business scenarios. The claimed 25x latency improvement applies to a specific test environment with higher peak memory; pricing, access permissions and zero data retention should be understood as of the then-current conditions.
+Performance and safety figures are OpenAI's self-reported benchmarks or internal cases, not independently verified; the latency and memory gains come from test environments and may not generalize, and enterprise access was off by default at launch, with availability governed by official terms and rates.
 
 [Source](https://openai.com/index/gpt-6-astra-next-generation-work)

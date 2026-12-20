@@ -11,7 +11,7 @@
   ],
   "title": "Building a photorealistic browser game with GPT-6.3 Astra",
   "aliases": [],
-  "last_attempt_at": "2026-12-19T02:19:36+00:00",
+  "last_attempt_at": "2026-12-20T01:19:07+00:00",
   "published_at": "2026-12-13",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-  "last_checked_at": "2026-12-19T02:19:36+00:00",
+  "last_checked_at": "2026-12-20T01:19:08+00:00",
   "last_error": null,
-  "etag": "W/\"ba78f3d8f7ad959c0ba554341bcf40d9\"",
-  "http_last_modified": "Sat, 19 Dec 2026 01:16:13 GMT",
+  "etag": "W/\"375154965b11f361ab8f15586718fef0\"",
+  "http_last_modified": "Sat, 19 Dec 2026 23:26:02 GMT",
   "tags": [
     "llm",
     "productivity"

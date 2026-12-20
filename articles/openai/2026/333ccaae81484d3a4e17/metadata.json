@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-19T02:06:46.217Z",
+  "sitemap_lastmod": "2026-12-19T10:15:58.726Z",
   "title": "GPT‑6 Astra: The next generation in intelligence for work",
   "published_at": "2026-09-09",
-  "last_attempt_at": "2026-12-19T02:20:05+00:00",
+  "last_attempt_at": "2026-12-20T01:19:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-astra-next-generation-work",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "f1256ea178013b0f9ab5ec266ace496e908bcaf5b42d229651df2a856f935d06",
-  "word_count": 805,
+  "content_hash": "dd9cc6860f244a837783c341c52044cbe03474d8b115d3be53669ca55e883ac1",
+  "word_count": 833,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Astra is state-of-the-art on computer use, browsing, professional work, software engineering, cybersecurity, and science",
-    "productivity": "Our engineering team used Astra to uncover and resolve a memory-allocation bottleneck that was causing slow Codex sessions in a test environment."
+    "productivity": "businesses can put AI to work within their existing workflows from day one, without extensive preparation or engineering work."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-  "last_checked_at": "2026-12-19T02:20:08+00:00",
+  "last_checked_at": "2026-12-20T01:19:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:49+00:00",
-  "content_updated_at": "2026-11-13T05:05:49+00:00",
+  "content_updated_at": "2026-12-20T01:19:11+00:00",
   "path": "articles/openai/2026/333ccaae81484d3a4e17",
   "feed_published_at": "2026-09-09",
-  "classification_input_hash": "23958b1fa77ec2b388071e580b7453cd1f83ef5cf2e445deaffc510764e5238f",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7a43361e5ed8f7adef345619b25151e0a2fb8e379c3ac433e838a516cb0d4d09"
 }

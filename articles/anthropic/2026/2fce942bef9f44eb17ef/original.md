@@ -8,7 +8,9 @@ Always-on agents run indefinitely, deciding how and when to act across many sess
 
 Over the past few months, we’ve seen a resurgence of always-on agents.
 
-Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision. Underneath, they run on the same [core loop](https://www.anthropic.com/research/building-effective-agents) as other agents. The difference is the surrounding architecture, which is built from primitives that control when the agents wake up, what carries over between runs, and how their work reaches the user.
+Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision. Underneath, they run on the same [core loop](https://www.anthropic.com/research/building-effective-agents) as other agents.
+
+The difference is the surrounding architecture, which is built from primitives that control when the agents wake up, what carries over between runs, and how their work reaches the user.
 
 The resurgence is largely due to recent model advancements, which have made always-on agents more practical to run. First, the latest models have better judgment: they’re more reliable at understanding user intent and knowing when to check in. Second, intelligence is becoming cheaper, with long-horizon tasks benefiting the most. For example, on [one long-horizon coding benchmark](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence), Opus 5.5 cost 78% less per solved task than Opus 5, compared with 40% less on typical workloads.
 
@@ -18,19 +20,21 @@ This post breaks down the primitives behind always-on agents and walks through h
 
 ## The cycle behind the always-on agent
 
-An always-on agent is not actually “always on.” This is just a description of the user experience.
+An always-on agent runs as a repeating cycle of brief runs separated by long stretches asleep. An always-on agent is not actually “always on.” This is just a description of the user experience.
 
-In reality, the agent spends most of its time asleep, waking up periodically to do work. Each stretch of work is called a **run**: the agent receives an event, completes its task, and then saves information about what happened. A run works inside a **session**, which is the transcript of messages and tool calls. Once the run is finished, the agent goes back to sleep, and the cycle repeats indefinitely.
+Each period of work is called a **run**: the agent receives an event, completes its task, and then saves information about what happened. A run works inside a **session**, which is the transcript of messages and tool calls. Once the run is finished, the agent goes back to sleep, and the cycle repeats indefinitely.
 
 ![Animated diagram of an always-on agent’s timeline: long stretches asleep with no tokens spent, broken by brief runs. Each run has four steps: an event arrives, a session starts, the agent loop runs, and the run writes back to stored state that carries over between runs.](https://assets.claude.com/5dc803bf06d6e92e4aecae762da096626e2fa9ec.gif)
 
 ## The core primitives
 
-The surrounding architecture of an always-on agent has five core primitives: an event inbox, timers, memory, permissions, and an outbox. Let’s take a look at each.
+The surrounding architecture of an always-on agent has five core primitives: an event inbox, timers, memory, permissions, and an outbox.
+
+Let’s take a look at each component.
 
 ### Event inbox
 
-Most AI agents only run when the user sends a message. In contrast, always-on agents can be triggered by many types of events, including webhooks, scheduled tasks, and background jobs.
+The event inbox is a durable list that every event source writes to, so a single worker can start runs without losing or duplicating events. Most AI agents only run when the user sends a message. In contrast, always-on agents can be triggered by many types of events, including webhooks, scheduled tasks, and background jobs.
 
 One tempting approach is to have each event source call the agent directly, but that has a few failure modes. For example, two events arriving at the same time can start competing runs, and a crash can lose an event entirely.
 
@@ -57,7 +61,7 @@ From there, the worker passes the events to the agent loop, waits for the run to
 
 ### Timers
 
-Together with the event inbox, timers let always-on agents be proactive. Timers generally fall into one of two categories: follow-ups or schedules. A follow-up is a deadline that the agent sets for itself, such as checking in on a reply. A schedule, on the other hand, is a recurring task that happens on a known cadence, such as a daily newsletter.
+Together with the event inbox, timers let always-on agents be proactive. Timers generally fall into one of two categories: **follow-ups** or **schedules**. A follow-up is a deadline that the agent sets for itself, such as checking in on a reply. A schedule, on the other hand, is a recurring task that happens on a known cadence, such as a daily newsletter.
 
 Timers live in their own durable store, usually another database table, separate from the inbox. The inbox should only hold events that are ready to be worked on. A follow-up and a schedule can share a similar schema, but a schedule needs to track its recurrence as well.
 
@@ -109,12 +113,12 @@ Permissions are where always-on agents carry the most risk. A run [holds the use
 The components for permissions are the same ones other agents use:
 
 - **Credential store:** Always-on agents often need sensitive user credentials like passwords or access tokens to be useful. The [recommended pattern](https://code.claude.com/docs/en/agent-sdk/secure-deployment#credential-management) is a proxy outside the agent’s environment that adds credentials to outgoing requests. The agent sends requests without credentials, and the proxy injects the real credentials before forwarding.
-- **Auto mode:** An always-on agent should be able to work without constant user input. We’ve already tackled a version of this problem with [auto mode](https://www.anthropic.com/research/claude-code-auto-mode) in Claude Code. Auto mode uses classifiers to review higher-risk actions and block the ones they identify as dangerous so Claude can find a safer approach. User review, however, is still necessary for the most important decisions.
+- **Auto mode:** An always-on agent should be able to [work without constant user input](https://claude.com/resources/articles/auto-mode-in-production). We’ve already tackled a version of this problem with [auto mode](https://www.anthropic.com/research/claude-code-auto-mode) in Claude Code. Auto mode uses [classifiers to review higher-risk actions](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-3) and block the ones they identify as dangerous so Claude can find a safer approach. User review, however, is still necessary for the most important decisions.
 - **Deferred tool calls:** In Claude Code, [a hook can defer a tool call](https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later) and wait for additional input from the user. The same pattern applies to always-on agents, which may need clarification or approval before taking certain actions. When a call is deferred, the run ends and the session is saved mid-call. The request is shown to the user (e.g., through an interactive card built with [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview)), and their answer comes back as an event in the inbox. That event starts a new run, which resumes the saved session with the user’s input. While the deferred call waits for a response, the worker can pick up other events, so the agent isn’t blocked.
 
 ### Outbox
 
-With most AI agents, the response is streamed to the user as it’s generated, so they can follow along as Claude reasons through the problem, calls tools, and writes its answer.
+The outbox is where an always-on agent’s finished work waits to be delivered, so the user gets the outcome rather than a live stream of every step. With most AI agents, the response is streamed to the user as it’s generated, so they can follow along as Claude reasons through the problem, calls tools, and writes its answer.
 
 Always-on agents, on the other hand, do most of their work in the background. The user gets the outcome and a few details, rather than the entire step-by-step breakdown.
 
@@ -132,15 +136,25 @@ The outbox is a separate table of outgoing messages, analogous to the event inbo
 
 Beyond delivery, it’s important to tune how many messages the agent sends. An agent that sends too many becomes noisy, while an agent that doesn’t send enough misses things that the user needs to know. We recommend [building evals](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) to find the right balance. In practice, it’s better for the agent to start quiet and then earn more of the user’s attention over time.
 
+| **Primitive** | **What it does** | **Where it lives** | **What runs it** | 
+|---|---|---|---|
+| Event inbox | Holds events that are ready to start a run. | A durable list, usually a database table. | Read by a worker. | 
+| Timers | Hold follow-ups and schedules until they are due. | Stored separately from the inbox. | Polled by a scheduler. | 
+| Memory | Carries what the agent can’t look up again across runs. | A directory of files on durable storage, usually a database or object store. | Used by the agent during each run. | 
+| Permissions | Decide whether each tool call proceeds, is blocked or waits for approval. | A credential proxy, auto mode classifiers and deferred tool calls. | Applied during the run. | 
+| Outbox | Holds outgoing messages until they are delivered. | A database table. | Delivered by a dispatcher. | 
+
 ## How everything fits together
 
-Here is how the five primitives fit together:
+Here is how the five primitives fit together for a custom build:
 
 ![Animated diagram of how the five primitives fit together. Timers and the event inbox start a run, the run works with memory and permissions inside a session, and the outbox delivers messages to the user, whose answer comes back as an event.](https://assets.claude.com/9f8df7b2dcc9d4637d27f37dae6e40a2a5851c8a.gif)
 
 Every run starts with an event from the inbox, whether it’s a user message, a webhook, or a timer. When the worker picks up an event, it kicks off a run and wakes the agent in a new or existing session. The agent reads its memory to get a baseline, works within its permissions to take actions, and then updates its memory with anything it has learned. Once the run is finished, the agent pushes a row to the outbox, and the dispatcher delivers the message to the user.
 
 Together, these form a cycle. A run can set a timer that wakes the agent again later, and when the user replies to a message, their answer comes back as an event in the inbox. Each run is brief, but the cycle keeps going indefinitely, and that’s what makes the agent feel like it’s always on.
+
+![Animated diagram of an always-on agent built with Claude Managed Agents. Schedules, memory, permissions, and the session and run are built in; follow-up timers, the event inbox, and the outbox are parts you build. A scheduled deployment starts a session directly, without going through the inbox.](https://assets.claude.com/80bc5b4a24843e8211d5f22ca4c86bebc3219797.gif)
 
 ## Acknowledgements
 

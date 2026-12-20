@@ -423,7 +423,7 @@
 | 2026&#8209;09&#8209;10 | [ChatGPT for Financial Services 介绍：面向金融行业的定制化 ChatGPT](../../../articles/openai/2026/0bb946f0c421538942e4/README.md) | [↗](https://openai.com/index/introducing-chatgpt-financial-services) |
 | 2026&#8209;09&#8209;09 | [AI 政策窗口已经打开，我们需要采取行动](../../../articles/openai/2026/a7c183de5112de4747c2/README.md) | [↗](https://openai.com/index/ai-policy-window) |
 | 2026&#8209;09&#8209;09 | [Paul Christiano加入OpenAI基金会董事会](../../../articles/openai/2026/3eb3e9557eb7038ef8ad/README.md) | [↗](https://openai.com/index/paul-christiano-joins-openai-foundation-board) |
-| 2026&#8209;09&#8209;09 | [GPT‑6 Astra：面向工作的下一代智能](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) |
+| 2026&#8209;09&#8209;09 | [GPT‑6 Astra 发布博客：面向企业工作的模型能力、成本与安全控制说明](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) |
 | 2026&#8209;09&#8209;08 | [1Password报告：借助Codex，工程生产力提升约21%](../../../articles/openai/2026/a1b72811dd254b5043b5/README.md) | [↗](https://openai.com/index/1password) |
 | 2026&#8209;09&#8209;08 | [OpenAI 官方博客：介绍 GPT-6 Astra、全栈算力战略与业务增长逻辑](../../../articles/openai/2026/a00fc889a2dd293b4204/README.md) | [↗](https://openai.com/index/the-work-now-within-reach) |
 | 2026&#8209;09&#8209;08 | [OpenAI 宣布 500 万美元资助 AI 与青少年发展研究](../../../articles/openai/2026/7948c39493cbd65ea48c/README.md) | [↗](https://openai.com/index/teen-development-research-grants) |

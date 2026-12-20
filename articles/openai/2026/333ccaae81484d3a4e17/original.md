@@ -43,3 +43,7 @@ Zero Data Retention is available for eligible API customers on supported endpoin
 Try GPT‑6 Astra in [<u>ChatGPT Work</u>(opens in a new window)](https://chatgpt.com/?openaicom-did=6f16164e-3417-4d34-9157-8c63ea60434c&openaicom_referred=true) or [<u>Codex</u>(opens in a new window)](https://chatgpt.com/?openaicom-did=6f16164e-3417-4d34-9157-8c63ea60434c&openaicom_referred=true), or build it into your own products and workflows through the [<u>API</u>(opens in a new window)](https://developers.openai.com/api/docs/models/gpt-6-astra).
 
 Enterprise administrators can enable Astra under their applicable rate card and agreement. Enterprise access is off by default at launch.
+
+## FOOTNOTES
+
+1. 2 GPT-5.6 Sol refers to the version available in our API, ChatGPT Codex, and ChatGPT Work. [The version in ChatGPT Chat is slightly different.](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/)

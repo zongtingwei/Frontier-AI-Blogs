@@ -1,30 +1,30 @@
 ---
 article_id: 2fce942bef9f44eb17ef
-source_content_hash: 34510faba3c7ea6933ecc2f006c1030254946fc8dda4255f122ac2c28e0e3eba
-source_summary_hash: e5dec455a1ef2581b5874dac2f82a7ee660dd639e2ec504562edbdbd65bf0955
-generated_at: '2026-11-19T03:46:17+00:00'
+source_content_hash: 7c65d4ef8f9b2fb590da0366a92742254777c0ae987f0e21316985c1386cb5eb
+source_summary_hash: 51560d882f4d3078783f774b8da92ae93b502932f4296694d368c58708e3cee7
+generated_at: '2026-12-20T01:21:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'The surrounding architecture of an always-on agent has five core primitives:
-  an event inbox'
+source_anchor: always-on agents are stateful and proactive, meaning they manage context
+  across sessions
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:00+00:00'
-  input_hash: a025dc162b36aa8e99399a4bdccdd6966d7dadc0e3868aed4c1d0ecb64bc4464
+  checked_at: '2026-12-20T01:21:48+00:00'
+  input_hash: 3032938ac8202412b731a8f0522acea1e707db7f68cdd085c297e175cbefb225
 ---
 
-# Building Always-on Agents
+# Building always-on agents
 
-An architecture guide for always-on agents, which mostly sleep and run periodically in response to events. It describes a core loop and five primitives: an event inbox (with deduplication, a single worker, and batching practices), timers (follow-ups and schedules), memory (directory-based storage of four file types: user instructions, notes, message history, and task progress), permissions (agent-injected credentials, an auto-mode classifier, and deferrable tool calls), and an outbox. It recommends concrete implementations, such as a database table for the inbox and storing in memory only information that cannot be looked up again.
+An official resource article explains the runtime model for always-on agents: the agent works in a recurring cycle of "event arrives, run in session, write back state, sleep," rather than being truly always online. It details five core primitives and how to implement them: an event inbox (persistent event table plus worker), timers (follow-up and schedule types, triggered by scheduler polling), memory (storing only content that cannot be re-queried, such as user instructions, preferences, and progress), permissions (credential proxy, auto-mode classifier, deferrable tool calls), and an outbox (results delivered by a dispatcher). It also notes that per-run context loading should stay lean, with prompt caching used to reduce costs.
 
 ## Practical use
 
-Offers teams converting existing agents into proactive, cross-session, continuously running systems a concrete architectural blueprint with implementation details, including minimal implementations (database tables plus a background service) and how to avoid common failure modes.
+Useful for designing background agent architectures that maintain state across sessions and act proactively; the five primitives' data tables and component breakdown (inbox, timer tables, memory file directory, credential proxy, outbox) can be adopted directly, along with engineering practices like event deduplication, a single worker, batch-merging events, and tuning message frequency via evals.
 
 ## Evidence and limitations
 
-It is an official engineering guide illustrated with the Claude ecosystem (Claude Code, Messages API, etc.) as of writing. Its cost data comes from specific benchmark reports (e.g., Opus 5.5 reducing per-task cost by 78% vs. Opus 5 on a long-horizon coding benchmark) and does not generalize; the architecture advice should be validated against your own systems.
+This is architectural guidance, not directly deployable code. The article is implemented against the authors' own products such as Claude Code and the Messages API, and cost figures (e.g., Opus 5.5 solving tasks at 78% lower cost per task than Opus 5 on a long-horizon coding benchmark, and 40% lower on typical workloads) come from a single self-reported benchmark.
 
 [Source](https://claude.com/resources/articles/building-always-on-agents)

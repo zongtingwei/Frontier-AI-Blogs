@@ -1,20 +1,47 @@
 {
-  "generated_at": "2026-12-19T07:28:30+00:00",
+  "generated_at": "2026-12-20T01:27:18+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-19T06:24:39+00:00",
-    "finished_at": "2026-12-19T06:28:09+00:00",
+    "started_at": "2026-12-20T01:15:40+00:00",
+    "finished_at": "2026-12-20T01:19:31+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11258,
-    "archived": 11258,
+    "discovered": 11261,
+    "archived": 11261,
     "pending": 0,
-    "new": 3,
-    "updated": 13,
+    "new": 1,
+    "updated": 5,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "0c8cda120d5678536a4a",
+      "source": "claude",
+      "title": "The Claude Tag guide for startups",
+      "description": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-12-20T01:19:12+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "content_hash": "a3854065721bdcc2749e6bd440714c237156fdeb7892ef69d0b4751c140d1a7c",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/0c8cda120d5678536a4a",
+      "word_count": 3364,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/0c8cda120d5678536a4a/README.md",
+      "summary_en_path": "articles/anthropic/2026/0c8cda120d5678536a4a/README.en.md"
+    },
     {
       "id": "779abe288b1c01daf6b7",
       "source": "claude",
@@ -102,14 +129,14 @@
       "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
       "published_at": "2026-12-18",
       "first_seen_at": "2026-12-19T02:18:13+00:00",
-      "content_updated_at": "2026-12-19T02:19:10+00:00",
+      "content_updated_at": "2026-12-20T01:18:43+00:00",
       "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "content_hash": "c04b38021e98dbf830d9d2bd6c6844849348eef855a4e547988d67590125b398",
+      "content_hash": "f091c8caf24124f8e095b13cde538bf29b4a91d1641eccaa1500c87f96cb9ce3",
       "tags": [
         "llm"
       ],
       "path": "articles/anthropic/2026/d6aa18c5f02ff355fee8",
-      "word_count": 1839,
+      "word_count": 1835,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1055,34 +1082,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/8ea281e59384e48dc265/README.md",
       "summary_en_path": "articles/anthropic/2026/8ea281e59384e48dc265/README.en.md"
-    },
-    {
-      "id": "8a87dc44398f8e832463",
-      "source": "claude-developers",
-      "title": "Rethinking Claude Code best practices",
-      "description": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:33+00:00",
-      "content_updated_at": "2026-12-17T03:21:34+00:00",
-      "canonical_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-      "content_hash": "7c5f649c40d1aba870f86a46575b989a0387bb30daa10a8712cd390a76e40f34",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/8a87dc44398f8e832463",
-      "word_count": 11625,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8a87dc44398f8e832463/README.md",
-      "summary_en_path": "articles/anthropic/2026/8a87dc44398f8e832463/README.en.md"
     }
   ],
   "report_candidates": [

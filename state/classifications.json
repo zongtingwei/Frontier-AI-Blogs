@@ -33788,21 +33788,22 @@
     }
   },
   "0c8cda120d5678536a4a": {
-    "input_hash": "dccc76b8328021dbc3edbec83d07ef3a741876645166d9637a92b591370ae47d",
-    "source_content_hash": "db8178a49606017490c5d51b20d9cf204a79953044e4b8c35ca2f777c3c9606c",
+    "input_hash": "f93c8853e335a18505fcac7f9b1a0bdb9e1cdba2bfe95fc39070f61ed4813a35",
+    "source_content_hash": "a3854065721bdcc2749e6bd440714c237156fdeb7892ef69d0b4751c140d1a7c",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:49+00:00",
+    "checked_at": "2026-12-20T01:25:21+00:00",
     "result": {
       "article_id": "0c8cda120d5678536a4a",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "With Claude Tag, anyone can draft the PR, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place"
+        "productivity": "How leading startups use Claude Tag to ship faster and scale operations"
       },
-      "reason": "Practical rollout guide covering concrete workplace workflows: incident triage, Slack-to-PR drafting, knowledge Q&A, self-serve data, and reporting across eight startups. Agent behavior is described operationally, not as technical model research, so llm does not apply; no life-sciences content despite Flagler Health being named."
+      "reason": "Substantive concrete workflows: alert triage, Slack-thread-to-PR coding, self-serve data, reporting, handoffs across eight startups. No model research or training content; Flagler Health is just a company name in a table, so life-sciences does not qualify."
     }
   },
   "219997257ca4689c894a": {
@@ -43772,12 +43773,13 @@
     }
   },
   "333ccaae81484d3a4e17": {
-    "input_hash": "23958b1fa77ec2b388071e580b7453cd1f83ef5cf2e445deaffc510764e5238f",
-    "source_content_hash": "f1256ea178013b0f9ab5ec266ace496e908bcaf5b42d229651df2a856f935d06",
+    "input_hash": "7a43361e5ed8f7adef345619b25151e0a2fb8e379c3ac433e838a516cb0d4d09",
+    "source_content_hash": "dd9cc6860f244a837783c341c52044cbe03474d8b115d3be53669ca55e883ac1",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:49+00:00",
+    "checked_at": "2026-12-20T01:25:21+00:00",
     "result": {
       "article_id": "333ccaae81484d3a4e17",
       "tags": [
@@ -43786,9 +43788,9 @@
       ],
       "evidence": {
         "llm": "Astra is state-of-the-art on computer use, browsing, professional work, software engineering, cybersecurity, and science",
-        "productivity": "Our engineering team used Astra to uncover and resolve a memory-allocation bottleneck that was causing slow Codex sessions in a test environment."
+        "productivity": "businesses can put AI to work within their existing workflows from day one, without extensive preparation or engineering work."
       },
-      "reason": "A model release with capability evaluations, safety benchmark results, and pricing—clearly llm. It also centers on concrete workplace use: coding, debugging, video production, enterprise admin controls, and workflow deployment, supporting productivity. No biomedical content, so life-sciences is correctly excluded."
+      "reason": "Model launch with capability claims, evaluation benchmarks, pricing, and safety/alignment controls substantively discussed (llm). The article's framing is workplace adoption in ChatGPT Work, Codex, and enterprise plugins with concrete internal use cases (productivity). No biomedical subject."
     }
   },
   "9137990df72ead76b013": {
@@ -60138,22 +60140,22 @@
     }
   },
   "2fce942bef9f44eb17ef": {
-    "input_hash": "9084768aefea9a010082fcb7407fdb466c22757922fd3af1dafab67d5dd30e12",
-    "source_content_hash": "34510faba3c7ea6933ecc2f006c1030254946fc8dda4255f122ac2c28e0e3eba",
+    "input_hash": "34e22582ab0deaccc6172d83ee3f8c736f5cd98b5a25efe0f20e0a1886a97b05",
+    "source_content_hash": "7c65d4ef8f9b2fb590da0366a92742254777c0ae987f0e21316985c1386cb5eb",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:52+00:00",
+    "checked_at": "2026-12-20T01:25:21+00:00",
     "result": {
       "article_id": "2fce942bef9f44eb17ef",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "the agent spends most of its time asleep, waking up periodically to do work. Each stretch of work is called a run"
+        "llm": "the surrounding architecture, which is built from primitives that control when the agents wake up, what carries over between runs"
       },
-      "reason": "Confirmed: in-depth agent engineering guide on event inboxes, timers, memory, permissions, and outboxes; purely technical agent architecture, not end-user productivity workflows."
+      "reason": "Detailed agent-engineering guide: event inbox, timers, memory, permissions, and outbox primitives for LLM-based always-on agents, including context-window management and deferred tool calls. Not a customer story or productivity workflow guide."
     }
   },
   "2e8f421d2ee2a3dfd36b": {
@@ -60357,22 +60359,22 @@
     }
   },
   "3007f82c38138e35a867": {
-    "input_hash": "2eef77f007aa2624bc263c5fe87cfc043348fe71cfb21017244476fac6f6609b",
-    "source_content_hash": "80a536f4d4e1b3fdcc71b3c16562dd1a60183f9eab71a32624ab02aae21a545c",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "85bffc42954c0e5037dbbbc6e0f18b14dbfcf8ebbb78f1cc2754a2c5d48b961f",
+    "source_content_hash": "aebafb37e3e482a7f489d8c5967355665c22eb27415b6642a9d17d8e6a024611",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:44:56+00:00",
+    "checked_at": "2026-12-20T01:25:21+00:00",
     "result": {
       "article_id": "3007f82c38138e35a867",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Most modern evals use another AI model to review and grade responses, often called an LLM judge or grader."
+        "llm": "A safety eval measures a model’s propensity to cause or contribute to harm, whether its response to a request makes harm more or less likely, and how severe that harm would be"
       },
-      "reason": "The central subject is model safety evaluation: experimental design, multi-turn simulations, grader calibration, statistical validity and reporting. Self-harm cases illustrate evaluation design and mitigation within this broader methodology; they do not establish a standalone healthcare application. Biological risk is brief, and workplace productivity is not a substantive focus."
+      "reason": "Technical guidance on designing, running, and reporting model safety evaluations: construct validity, multi-turn simulations, grader calibration, preregistration, sandboxing. Suicide/self-harm and dual-use chemistry are eval domains with rubrics, not standalone life-sciences subjects."
     }
   },
   "268fa2e07753ba50f743": {
@@ -210147,22 +210149,22 @@
     }
   },
   "d6aa18c5f02ff355fee8": {
-    "input_hash": "336384988fff688e9a7d8b7ab9823368cab23a0b98e1efca1f006004c7a94780",
-    "source_content_hash": "c04b38021e98dbf830d9d2bd6c6844849348eef855a4e547988d67590125b398",
+    "input_hash": "a0e308957c0c6ec024a66a3ac3657b023191fa8a6b6869ccfed5e12d2978733d",
+    "source_content_hash": "f091c8caf24124f8e095b13cde538bf29b4a91d1641eccaa1500c87f96cb9ce3",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-19T06:44:32+00:00",
+    "checked_at": "2026-12-20T01:25:21+00:00",
     "result": {
       "article_id": "d6aa18c5f02ff355fee8",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "we will block research on pretraining, the first stage of building large language models"
+        "llm": "we will block research on pretraining, the first stage of building large language models (LLMs)"
       },
-      "reason": "Technical AI safety policy: restricting Claude's AI R&D capabilities via blocks and training changes, compute-multiplier risk analysis, and capability evaluation data. No productivity or life-sciences subject."
+      "reason": "Frontier AI safety governance: blocking LLM pretraining research, training changes limiting AI R&D capability, compute multipliers, and risks of uncontrolled AI progress. The bioweapons mention is a passing risk example, not a substantial biological subject."
     }
   },
   "ff99b5a74103e413e062": {
@@ -210773,6 +210775,21 @@
         "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
       },
       "reason": "This is a detailed model safety and security report covering training, inference safeguards, alignment, agent behavior, cybersecurity capabilities, prompt injection, hallucination, and robotics evaluations. Under the report policy, its CBRN, health, and mental-health evaluations are general-model safety and capability assessments, not life-sciences research; coding benchmarks likewise do not make productivity a primary subject."
+    }
+  },
+  "6df9cdc6cd2ffe8bb0f2": {
+    "input_hash": "fda01d4ede34e4a26dd36eda802f420b7ee5b56391860043dac1154e5b4d555d",
+    "source_content_hash": "ee18cc7badd5395f663767f74f8b68501b1c0d7cf9470ec43150c1e005de3716",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-20T01:25:21+00:00",
+    "result": {
+      "article_id": "6df9cdc6cd2ffe8bb0f2",
+      "tags": [],
+      "evidence": {},
+      "reason": "Brief changelog note announcing general availability of MCP-delivered skills with plan defaults. No substantive technical discussion, capability evaluation, or concrete workflow content; a product availability announcement alone does not qualify."
     }
   }
 }

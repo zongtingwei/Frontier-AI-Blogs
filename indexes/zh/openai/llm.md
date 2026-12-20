@@ -251,7 +251,7 @@
 | 2026&#8209;09&#8209;10 | [OpenAI Agents API 公测介绍](../../../articles/openai/2026/b32e9b847135398762b9/README.md) | [↗](https://openai.com/index/introducing-the-agents-api) |
 | 2026&#8209;09&#8209;10 | [ChatGPT Work 新增 Data agent：用自然语言分析公司数据并生成仪表盘](../../../articles/openai/2026/6a886414536a09e3da65/README.md) | [↗](https://openai.com/index/put-data-to-work) |
 | 2026&#8209;09&#8209;09 | [AI 政策窗口已经打开，我们需要采取行动](../../../articles/openai/2026/a7c183de5112de4747c2/README.md) | [↗](https://openai.com/index/ai-policy-window) |
-| 2026&#8209;09&#8209;09 | [GPT‑6 Astra：面向工作的下一代智能](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) |
+| 2026&#8209;09&#8209;09 | [GPT‑6 Astra 发布博客：面向企业工作的模型能力、成本与安全控制说明](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) |
 | 2026&#8209;09&#8209;08 | [OpenAI 官方博客：介绍 GPT-6 Astra、全栈算力战略与业务增长逻辑](../../../articles/openai/2026/a00fc889a2dd293b4204/README.md) | [↗](https://openai.com/index/the-work-now-within-reach) |
 | 2026&#8209;09&#8209;08 | [GPT‑5.6 Sol如何协助开展量子计算实验](../../../articles/openai/2026/503e9c2326e78f3e5469/README.md) | [↗](https://openai.com/index/codex-quantum-computing-experiments) |
 | 2026&#8209;09&#8209;08 | [OpenAI 宣称内部模型给出 Navier–Stokes 千禧年问题有限时间奇点解法](../../../articles/openai/2026/2c827cba158d2f26e6e9/README.md) | [↗](https://openai.com/index/navier-stokes-solution) |

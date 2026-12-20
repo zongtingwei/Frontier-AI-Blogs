@@ -9,10 +9,10 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-19T01:40:05.251Z",
+  "sitemap_lastmod": "2026-12-19T16:01:24.149Z",
   "title": "Expanding our safeguards on AI research",
   "aliases": [],
-  "last_attempt_at": "2026-12-19T02:19:10+00:00",
+  "last_attempt_at": "2026-12-20T01:18:42+00:00",
   "published_at": "2026-12-18",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-19",
@@ -26,12 +26,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "c04b38021e98dbf830d9d2bd6c6844849348eef855a4e547988d67590125b398",
-  "word_count": 1839,
+  "content_hash": "f091c8caf24124f8e095b13cde538bf29b4a91d1641eccaa1500c87f96cb9ce3",
+  "word_count": 1835,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "last_checked_at": "2026-12-19T02:19:10+00:00",
+  "last_checked_at": "2026-12-20T01:18:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,11 +39,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "we will block research on pretraining, the first stage of building large language models"
+    "llm": "we will block research on pretraining, the first stage of building large language models (LLMs)"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
-  "content_updated_at": "2026-12-19T02:19:10+00:00",
+  "content_updated_at": "2026-12-20T01:18:43+00:00",
   "path": "articles/anthropic/2026/d6aa18c5f02ff355fee8",
-  "classification_input_hash": "336384988fff688e9a7d8b7ab9823368cab23a0b98e1efca1f006004c7a94780"
+  "classification_input_hash": "a0e308957c0c6ec024a66a3ac3657b023191fa8a6b6869ccfed5e12d2978733d"
 }

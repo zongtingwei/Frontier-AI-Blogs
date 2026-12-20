@@ -1,17 +1,17 @@
-# How to Build Reliable AI Safety Evaluations
+# Building strong safety evaluations
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-13
 
-Drawing on Anthropic’s evaluation practices, the post recommends defining the safety behavior to measure, distinguishing observational from causal questions, and testing both compliance with harmful requests and over-refusal of benign requests. In its multi-turn evaluations, domain experts design scenarios, a separate model simulates users, and a grading model assesses the entire conversation against risk-specific rules, with any inappropriate turn counted as a failure. It emphasizes calibrating graders against human annotations, preregistering analysis plans, and reporting uncertainty; in an official example, two models had appropriate-response rates of 98% and 94%, but the difference was not statistically significant and therefore did not establish which model was better.
+Anthropic's blog presents systematic guidance for building AI safety evaluations, covering team composition (combining domain and methodology experts), sandboxed isolation, evaluation design (distinguishing observational from causal questions, ensuring construct validity and result generalization), execution (avoiding data contamination and reward hacking, calibrating LLM graders), preregistered analysis plans, and full statistical reporting with confidence intervals, configuration documentation, and responsible disclosure of flaws. As an example, after Claude Fable 5.1 flagged issues in a suicide/self-harm evaluation, a system-prompt change raised the appropriate-response rate on claude.ai from 60% (API) to 94%.
 
 ## Practical use
 
-The post can guide safety evaluation design: use multi-turn scenarios to test escalating risks, check agreement between graders and human judgments, and record deployment configurations, classification results, and confidence intervals to support regression checks and reproducibility.
+Offers an actionable checklist for teams building or relying on safety evaluations: avoiding tests that are too easy or too hard, calibrating graders with human labels, sample-size guidance (at least 100 items for complex multi-turn evaluations, at least 1,000 for simple single-turn ones), and reporting uncertainty.
 
 ## Evidence and limitations
 
-The recommendations primarily draw on Anthropic’s own practices and system card examples, rather than independent validation of every method’s effectiveness. Simulated users are simpler than real users, results depend on scenario coverage, graders, and runtime configurations, and observational score differences neither establish intervention effects nor demonstrate reduced real-world harm.
+The blog reflects Anthropic's own experience and company-reported data from its system cards (e.g., response-rate differences of up to 34 percentage points across configurations). It explicitly notes that the recommendations may evolve as evaluation science matures.
 
 [Source](https://www.anthropic.com/research/building-strong-safety-evaluations)

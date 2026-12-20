@@ -11,8 +11,8 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;13 | [How to Build Reliable AI Safety Evaluations](../../../../articles/anthropic/2026/3007f82c38138e35a867/README.en.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | [Chinese](../../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) |
-| 2026&#8209;11&#8209;13 | [Building Always-on Agents](../../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | [Chinese](../../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) |
+| 2026&#8209;11&#8209;13 | [Building strong safety evaluations](../../../../articles/anthropic/2026/3007f82c38138e35a867/README.en.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | [Chinese](../../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) |
+| 2026&#8209;11&#8209;13 | [Building always-on agents](../../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | [Chinese](../../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) |
 
 </details>
 

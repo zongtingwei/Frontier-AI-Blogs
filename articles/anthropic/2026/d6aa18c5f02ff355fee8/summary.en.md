@@ -1,30 +1,30 @@
 ---
 article_id: d6aa18c5f02ff355fee8
-source_content_hash: c04b38021e98dbf830d9d2bd6c6844849348eef855a4e547988d67590125b398
-source_summary_hash: 0f684c31e9e89cf71973251689fffa5ff6efe47525ea34ada3aab01552c75ffb
-generated_at: '2026-12-19T06:37:44+00:00'
+source_content_hash: f091c8caf24124f8e095b13cde538bf29b4a91d1641eccaa1500c87f96cb9ce3
+source_summary_hash: 10febfe8b7f9db18576d4af08fa0f2fa277fb357038c079d0a17fd1028918c34
+generated_at: '2026-12-20T01:21:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we will block research on pretraining, the first stage of building
-  large language models
+source_anchor: block research on pretraining, the first stage of building large language
+  models (LLMs)
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-19T06:37:47+00:00'
-  input_hash: 24cf7b87425a8a8eb8a0e3575118eaf484b453cc841e1bcb3bdc439774dec3ad
+  checked_at: '2026-12-20T01:21:48+00:00'
+  input_hash: 493c2c21612f1a722c955f1bd11e9f7b0706a5ef29a42ab0e95827d3d0f9dc63
 ---
 
-# Expanding Our Safeguards on AI Research
+# Expanding our safeguards on AI research
 
-Anthropic announced that starting with the next Opus model, it will block all users by default from LLM pretraining-related work (data, tokenizers, architecture, optimizers, scaling, across all model sizes). Blocked tasks automatically fall back to an earlier Claude model, with the block visible to users, who can continue on the older model. The company is also making training-level changes to released models to limit how much each new model improves on pretraining methods, AI architecture, and kernels research; these changes are part of the model itself rather than triggered per request, aiming to keep the model from substantially exceeding Claude Opus 5.5's capabilities in these areas. Stated rationales include preventing compute multipliers from spreading dangerous models, progress outpacing human control, and Chinese labs closing the gap. Internal evaluation showed Fable 5.2 with the changes was no worse on honesty (1,137 vs 1,118 Elo), with hallucination, general coding, and traditional ML score differences within noise. Internal research models are not subject to these limits; the company says it can implement safeguards on algorithms discovered there and slow down on demand as needed.
+Anthropic announced two measures: starting with the next Opus model, it will block research related to LLM pretraining data, tokenizers, architectures, optimizers, and scaling across all model sizes. It will also adjust how publicly released models are trained, limiting per-model advances in pretraining methods, architectures, and kernels, with the goal of preventing model capabilities from significantly exceeding Claude Opus 5.5. Blocking is visible to users, and affected work can fall back to earlier Claude models; internal research models are exempt. Stated reasons include dangerous model proliferation, progress exceeding human control, and the risk of algorithm leakage narrowing the gap with China.
 
 ## Practical use
 
-Helps users understand which LLM research tasks will be blocked and how the fallback mechanism works, and assesses the impact of upgrading to the new Opus model or Fable 5.2 on their ML and coding work. It also lays out the company's three arguments on algorithm-diffusion risk and its voluntary safety measures, including delaying pretraining by at least six weeks, a 14-day testing wait period, and external evaluator access.
+Clarifies the specific scope of Anthropic's AI research restrictions, the distinction between fallback mechanisms and training-level limits, and the company's argument about compute multiplier proliferation risks—useful for assessing the impact on research users.
 
 ## Evidence and limitations
 
-Blocking will not be fully accurate and may catch legitimate research, especially work related to LLM training; most RL and kernels work is not currently blocked, but future models may expand scope. Internal evaluation scores are company-reported, and model behavior issues outside the changes (excessive caution, premature stopping) remain and have not been shown to be caused by the safeguards.
+The blog admits blocking is imperfect and may catch legitimate research, especially LLM-training-related work. The effectiveness and side effects of training limits rest mainly on Anthropic's self-reported internal evaluations without independent verification, and all measures are voluntary.
 
 [Source](https://www.anthropic.com/news/expanding-safeguards-ai-research)

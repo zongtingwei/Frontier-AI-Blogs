@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T07:28:30+00:00",
+  "generated_at": "2026-12-20T01:27:18+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-19T06:24:39+00:00",
-    "finished_at": "2026-12-19T06:28:09+00:00",
+    "started_at": "2026-12-20T01:15:40+00:00",
+    "finished_at": "2026-12-20T01:19:31+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11258,
-    "archived": 11258,
+    "discovered": 11261,
+    "archived": 11261,
     "pending": 0,
-    "new": 3,
-    "updated": 13,
+    "new": 1,
+    "updated": 5,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -584,7 +584,7 @@
         "life-sciences"
       ],
       "path": "articles/openai/2026/5f721228af3682c2417b",
-      "word_count": 2771,
+      "word_count": 2463,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -851,34 +851,6 @@
       "summary_en_path": "articles/openai/2026/062ab09e0119b326dbd6/README.en.md"
     },
     {
-      "id": "b7baee2645b4c7251106",
-      "source": "openai-developers",
-      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
-      "description": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
-      "published_at": "2026-12-13",
-      "first_seen_at": "2026-12-15T06:02:42+00:00",
-      "content_updated_at": "2026-12-15T06:04:53+00:00",
-      "canonical_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-      "content_hash": "768d31acf167611bcb468db6848b6bab156a0d5cfd4c20f6f10bcd84369e032e",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/b7baee2645b4c7251106",
-      "word_count": 3733,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
-      "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
-    },
-    {
       "id": "4e15380ee7ce05b52ce0",
       "source": "openai",
       "title": "The judgement bubble",
@@ -928,6 +900,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.md",
       "summary_en_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md"
+    },
+    {
+      "id": "b7baee2645b4c7251106",
+      "source": "openai-developers",
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+      "description": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
+      "published_at": "2026-12-13",
+      "first_seen_at": "2026-12-15T06:02:42+00:00",
+      "content_updated_at": "2026-12-15T06:04:53+00:00",
+      "canonical_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "content_hash": "768d31acf167611bcb468db6848b6bab156a0d5cfd4c20f6f10bcd84369e032e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/b7baee2645b4c7251106",
+      "word_count": 3733,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
+      "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
     },
     {
       "id": "e81222d1930030d56abf",

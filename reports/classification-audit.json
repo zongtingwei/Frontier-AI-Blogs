@@ -1,83 +1,52 @@
 {
-  "checked_at": "2026-12-19T07:26:39+00:00",
-  "scope": "all",
-  "total": 11260,
-  "reviewed": 11260,
+  "checked_at": "2026-12-20T01:25:31+00:00",
+  "scope": "blogs",
+  "total": 10435,
+  "reviewed": 10435,
   "pending": 0,
-  "changed": 9,
+  "changed": 5,
   "topics": {
-    "llm": 3639,
-    "productivity": 6549,
-    "life-sciences": 544
+    "llm": 3025,
+    "productivity": 6445,
+    "life-sciences": 479
   },
   "changes": [
     {
-      "article_id": "09b3ce89e03799a27daf",
-      "title": "Emerging Properties in Unified Multimodal Pretraining",
+      "article_id": "333ccaae81484d3a4e17",
+      "title": "GPT‑6 Astra: The next generation in intelligence for work",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0c8cda120d5678536a4a",
+      "title": "The Claude Tag guide for startups",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3007f82c38138e35a867",
+      "title": "Building strong safety evaluations",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "cbf3bc00ed3069198ff6",
-      "title": "Seed-X: Building Strong Multilingual Translation LLM with 7B Parameters",
+      "article_id": "2fce942bef9f44eb17ef",
+      "title": "Building always-on agents",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "7aca3d600e3a8bd1e6e2",
-      "title": "Qwen-Image Technical Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "4f8ac050c532aeab7fda",
-      "title": "Qwen3-Omni Technical Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "c66424114f15e0206d73",
-      "title": "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b3f11f5f5e1c2f7ef019",
-      "title": "GPT-Live-1.2 system card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "8eb9663ddef08f2654e5",
-      "title": "Gemini Helium Model Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "089f302aa74dbd583f72",
-      "title": "Gemini Titanium Safety & Security Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "57ee0af1842494df2836",
-      "title": "Gemini Helium Safety & Security Report",
+      "article_id": "d6aa18c5f02ff355fee8",
+      "title": "Expanding our safeguards on AI research",
       "before": [],
       "after": [
         "llm"

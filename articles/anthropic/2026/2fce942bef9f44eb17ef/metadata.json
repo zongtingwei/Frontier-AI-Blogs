@@ -10,12 +10,12 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Building always-on agents",
-  "last_attempt_at": "2026-11-20T00:34:51+00:00",
+  "last_attempt_at": "2026-12-20T01:19:08+00:00",
   "published_at": "2026-11-13",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/building-always-on-agents",
-  "description": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
+  "description": "Learn the agentic AI architecture behind always-on agents: an event inbox, timers, memory, permissions, and an outbox, and how they fit together in one cycle.",
   "author": [
     {
       "@type": "Person",
@@ -26,12 +26,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "34510faba3c7ea6933ecc2f006c1030254946fc8dda4255f122ac2c28e0e3eba",
-  "word_count": 2820,
+  "content_hash": "7c65d4ef8f9b2fb590da0366a92742254777c0ae987f0e21316985c1386cb5eb",
+  "word_count": 2873,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/building-always-on-agents",
-  "last_checked_at": "2026-11-20T00:34:52+00:00",
+  "last_checked_at": "2026-12-20T01:19:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,12 +39,12 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "the agent spends most of its time asleep, waking up periodically to do work. Each stretch of work is called a run"
+    "llm": "the surrounding architecture, which is built from primitives that control when the agents wake up, what carries over between runs"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:19+00:00",
-  "content_updated_at": "2026-11-19T03:42:17+00:00",
+  "content_updated_at": "2026-12-20T01:19:11+00:00",
   "path": "articles/anthropic/2026/2fce942bef9f44eb17ef",
   "aliases": [],
-  "classification_input_hash": "9084768aefea9a010082fcb7407fdb466c22757922fd3af1dafab67d5dd30e12"
+  "classification_input_hash": "34e22582ab0deaccc6172d83ee3f8c736f5cd98b5a25efe0f20e0a1886a97b05"
 }
