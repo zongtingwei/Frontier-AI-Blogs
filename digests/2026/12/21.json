@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "new": [
+    "2cf56a0efdc74a55a2bf"
+  ],
+  "updated": [
+    "2d134659d4de90af66b9",
+    "ed98251ab05d389802e7",
+    "ca31d97018ea2c02ba71",
+    "22404f1913aefe6fa3e6"
+  ],
+  "runs": [
+    {
+      "started_at": "2026-12-20T23:44:30+00:00",
+      "finished_at": "2026-12-20T23:46:50+00:00",
+      "mode": "reconcile",
+      "status": "success",
+      "discovered": 11262,
+      "archived": 11262,
+      "pending": 0,
+      "new": 1,
+      "updated": 4,
+      "failures": 0,
+      "full_scan": false
+    }
+  ]
+}

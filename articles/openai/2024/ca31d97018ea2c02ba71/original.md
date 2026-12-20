@@ -18,6 +18,8 @@ Since we launched ChatGPT Enterprise last year, global organizations including t
 
 Today, we’re launching more tools to support enterprise customers with managing their compliance programs, enhancing data security, and securely scaling user access.
 
+## Programmatic control over workspace data to support compliance and data security
+
 The new Enterprise Compliance API and eight integrations developed by leading eDiscovery and Data Loss Prevention (DLP) companies help ChatGPT Enterprise customers in regulated industries such as finance, healthcare, legal services, and government comply with logging and audit requirements.
 
 With the API, [<u>workspace owners</u>(opens in a new window)](https://help.openai.com/en/articles/8266431-what-is-the-difference-between-different-roles-on-my-chatgpt-enterprise-workspace) can efficiently audit and take action on their ChatGPT Enterprise workspace data. The API provides a record of time-stamped interactions, including conversations, uploaded files, workspace GPT configuration and metadata, memories, and workspace users. You can see the full list of permissions in our [<u>help center</u>(opens in a new window)](https://help.openai.com/en/articles/9261474-compliance-apis-for-enterprise-customers).
@@ -42,6 +44,8 @@ Integrations help ChatGPT Enterprise customers with:
 
 We’ll continue to collaborate with compliance providers to add more capabilities and integrations throughout the year.
 
+## Automated user management
+
 Next week, we’ll roll out SCIM (System for Cross-domain Identity Management), enabling admins to sync their internal employee directories with their ChatGPT Enterprise workspace for programmatic provisioning and deprovisioning of user accounts. This ensures user access and information is consistently accurate and up-to-date across systems.
 
 We’ll support custom SCIM and most company directories including Okta Workforce, Microsoft Entra ID, Google Workspace, and Ping.
@@ -49,6 +53,8 @@ We’ll support custom SCIM and most company directories including Okta Workforc
 SCIM is currently in beta, with broader availability coming next week. ChatGPT Enterprise customers can reach out to their OpenAI account team to learn more.
 
 ![The image shows a directory sync setup screen with options to select a provider: Okta, Entra ID (Azure AD), Google Workspace, CyberArk, JumpCloud, OneLogin, or Custom SCIM. It includes a search bar for finding providers.](https://images.ctfassets.net/kftzwdyauwt9/6A1UzBli1v88kSre77zv4S/402703fe0b0bb361b3b516dabb37f8c3/SCIM_Transparent.png?w=3840&q=90&fm=webp)
+
+## Expanded GPT controls
 
 Enterprise workspace admins now have more precise control over GPTs—custom versions of ChatGPT configured with natural language instructions, knowledge via file uploads, and actions.
 
@@ -63,6 +69,8 @@ In addition to this new setting, Enterprise admins also have access to:
 - [<u>Third-party GPT controls</u>(opens in a new window)](https://help.openai.com/en/articles/8840492-what-gpt-settings-can-i-control-for-my-workspace#h_0c5b86d61b): Approve specific third-party GPTs in your workspace, or set global controls to allow or restrict all external GPTs.
 
 GPTs provide more personalized outputs based on the knowledge and information users share and extend the power of ChatGPT by interacting with other systems. With these controls, Enterprise admins can ensure their workspace has safe access to the power of GPTs.
+
+## Supporting secure AI deployments at scale
 
 We continue to invest deeply in enterprise security. In addition to these new tools, ChatGPT Enterprise offers robust [<u>data privacy, security, and admin controls</u>](https://openai.com/enterprise-privacy/), including:
 

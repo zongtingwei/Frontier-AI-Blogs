@@ -2,7 +2,7 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**858 blog posts** · English summaries and archived originals
+**855 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
@@ -10,7 +10,7 @@ Expand a year, then a month to view blog posts.
 | :--- | ---: |
 | [2026](#2026) | 392 |
 | [2025](#2025) | 193 |
-| [2024](#2024) | 112 |
+| [2024](#2024) | 109 |
 | [2023](#2023) | 44 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 15 |
@@ -913,10 +913,10 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 112 blog posts</summary>
+<summary>View 109 blog posts</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 8 blog posts</summary>
+<summary><strong>2024-12</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -924,7 +924,6 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;12&#8209;20 | [Deliberative Alignment: Reasoning Enables Safer Language Models](../../../articles/openai/2024/9cf289b414fdf955889f/README.en.md) | [↗](https://openai.com/index/deliberative-alignment) | [Chinese](../../../articles/openai/2024/9cf289b414fdf955889f/README.md) |
 | 2024&#8209;12&#8209;17 | [OpenAI o1 and New Tools for Developers](../../../articles/openai/2024/3df36fe0bf52bd72762c/README.en.md) | [↗](https://openai.com/index/o1-and-new-tools-for-developers) | [Chinese](../../../articles/openai/2024/3df36fe0bf52bd72762c/README.md) |
 | 2024&#8209;12&#8209;09 | [Sora System Card](../../../articles/openai/2024/a51b48a9155ccfe70ab4/README.en.md) | [↗](https://openai.com/index/sora-system-card) | [Chinese](../../../articles/openai/2024/a51b48a9155ccfe70ab4/README.md) |
-| 2024&#8209;12&#8209;09 | [Sora is here](../../../articles/openai/2024/2d134659d4de90af66b9/README.en.md) | [↗](https://openai.com/index/sora-is-here) | [Chinese](../../../articles/openai/2024/2d134659d4de90af66b9/README.md) |
 | 2024&#8209;12&#8209;05 | [OpenAI o1 System Card](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.en.md) | [↗](https://openai.com/index/openai-o1-system-card) | [Chinese](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.md) |
 | 2024&#8209;12&#8209;05 | [Introducing ChatGPT Pro](../../../articles/openai/2024/a452b2dc7f5d1496d4c8/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-pro) | [Chinese](../../../articles/openai/2024/a452b2dc7f5d1496d4c8/README.md) |
 | 2024&#8209;12&#8209;04 | [Morgan Stanley uses AI evals to shape the future of financial services](../../../articles/openai/2024/93cea8cd9f9d53521503/README.en.md) | [↗](https://openai.com/index/morgan-stanley) | [Chinese](../../../articles/openai/2024/93cea8cd9f9d53521503/README.md) |
@@ -994,7 +993,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 9 blog posts</summary>
+<summary><strong>2024-08</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1006,7 +1005,6 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;08&#8209;08 | [GPT-4o System Card](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card) | [Chinese](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.md) |
 | 2024&#8209;08&#8209;08 | [Zico Kolter Joins OpenAI&#x27;s Board of Directors](../../../articles/openai/2024/ca8431a6ed05f8230acd/README.en.md) | [↗](https://openai.com/index/zico-kolter-joins-openais-board-of-directors) | [Chinese](../../../articles/openai/2024/ca8431a6ed05f8230acd/README.md) |
 | 2024&#8209;08&#8209;07 | [Rakuten pairs data with AI to unlock customer insights and value](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.en.md) | [↗](https://openai.com/index/rakuten-2024) | [Chinese](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) |
-| 2024&#8209;08&#8209;06 | [Introducing Structured Outputs in the API](../../../articles/openai/2024/ed98251ab05d389802e7/README.en.md) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) | [Chinese](../../../articles/openai/2024/ed98251ab05d389802e7/README.md) |
 
 </details>
 
@@ -1067,13 +1065,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-04</strong> · 7 blog posts</summary>
+<summary><strong>2024-04</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;04&#8209;24 | [Introducing APIs for GPT-3.5 Turbo and Whisper](../../../articles/openai/2024/e53397b32e7f3ab85667/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-and-whisper-apis) | [Chinese](../../../articles/openai/2024/e53397b32e7f3ab85667/README.md) |
 | 2024&#8209;04&#8209;24 | [GPT-4 API general availability and deprecation of older models in the Completions API](../../../articles/openai/2024/e348e92308b875980759/README.en.md) | [↗](https://openai.com/index/gpt-4-api-general-availability) | [Chinese](../../../articles/openai/2024/e348e92308b875980759/README.md) |
-| 2024&#8209;04&#8209;23 | [Introducing more enterprise-grade features for API customers](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.en.md) | [↗](https://openai.com/index/more-enterprise-grade-features-for-api-customers) | [Chinese](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.md) |
 | 2024&#8209;04&#8209;19 | [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](../../../articles/openai/2024/7d089e2d11806cb16c85/README.en.md) | [↗](https://openai.com/index/the-instruction-hierarchy) | [Chinese](../../../articles/openai/2024/7d089e2d11806cb16c85/README.md) |
 | 2024&#8209;04&#8209;14 | [Introducing OpenAI Japan](../../../articles/openai/2024/6fdb3dc5f85293077469/README.en.md) | [↗](https://openai.com/index/introducing-openai-japan) | [Chinese](../../../articles/openai/2024/6fdb3dc5f85293077469/README.md) |
 | 2024&#8209;04&#8209;04 | [Introducing improvements to the fine-tuning API and expanding our custom models program](../../../articles/openai/2024/31661e0b7b6607095563/README.en.md) | [↗](https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program) | [Chinese](../../../articles/openai/2024/31661e0b7b6607095563/README.md) |

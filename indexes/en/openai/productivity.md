@@ -2,7 +2,7 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**706 blog posts** · English summaries and archived originals
+**705 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
@@ -10,7 +10,7 @@ Expand a year, then a month to view blog posts.
 | :--- | ---: |
 | [2026](#2026) | 424 |
 | [2025](#2025) | 161 |
-| [2024](#2024) | 48 |
+| [2024](#2024) | 47 |
 | [2023](#2023) | 20 |
 | [2022](#2022) | 5 |
 | [2021](#2021) | 5 |
@@ -895,7 +895,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 48 blog posts</summary>
+<summary>View 47 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 2 blog posts</summary>
@@ -960,12 +960,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-07</strong> · 2 blog posts</summary>
+<summary><strong>2024-07</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;07&#8209;25 | [SearchGPT Prototype](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.en.md) | [↗](https://openai.com/index/searchgpt-prototype) | [Chinese](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.md) |
-| 2024&#8209;07&#8209;18 | [New compliance and administrative tools for ChatGPT Enterprise](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.en.md) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) | [Chinese](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.md) |
 
 </details>
 

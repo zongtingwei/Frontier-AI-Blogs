@@ -38,7 +38,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:25+00:00",
-  "last_checked_at": "2026-12-13T10:13:07+00:00",
+  "last_checked_at": "2026-12-20T23:47:58+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
@@ -47,7 +47,8 @@
     "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
     "https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm",
     "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
-    "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno"
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno",
+    "https://openai.com/index/global-post-election-report"
   ],
   "content_updated_at": "2026-11-13T14:55:25+00:00",
   "tags": [

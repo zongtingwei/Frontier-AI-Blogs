@@ -2,7 +2,7 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 706 篇中文摘要。
+共 705 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -10,7 +10,7 @@
 | :--- | ---: |
 | [2026](#2026) | 424 |
 | [2025](#2025) | 161 |
-| [2024](#2024) | 48 |
+| [2024](#2024) | 47 |
 | [2023](#2023) | 20 |
 | [2022](#2022) | 5 |
 | [2021](#2021) | 5 |
@@ -893,7 +893,7 @@
 ## 2024
 
 <details>
-<summary>查看 48 篇博客</summary>
+<summary>查看 47 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 2 篇</summary>
@@ -958,12 +958,11 @@
 </details>
 
 <details>
-<summary><strong>2024-07</strong> · 2 篇</summary>
+<summary><strong>2024-07</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;07&#8209;25 | [SearchGPT 搜索原型](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.md) | [↗](https://openai.com/index/searchgpt-prototype) |
-| 2024&#8209;07&#8209;18 | [ChatGPT Enterprise 新增合规与管理工具](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.md) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) |
 
 </details>
 

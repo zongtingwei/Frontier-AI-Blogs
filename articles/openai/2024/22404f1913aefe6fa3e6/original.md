@@ -8,11 +8,17 @@ Source: https://openai.com/index/more-enterprise-grade-features-for-api-customer
 
 We work with many enterprises like [Klarna](https://openai.com/customer-stories/klarna), [Morgan Stanley](https://openai.com/customer-stories/morgan-stanley), [Oscar](https://openai.com/customer-stories/oscar), [Salesforce](https://openai.com/customer-stories/salesforce), and [Wix](https://openai.com/customer-stories/wix) to help them build AI solutions from scratch and safely deploy AI across their organizations and products. We’re deepening our support for enterprises with new features that are useful for both large businesses and any developers who are scaling quickly on our platform.
 
+## Enhanced enterprise-grade security
+
 We’ve introduced Private Link, a new way that customers can ensure direct communication between Azure and OpenAI while minimizing exposure to the open internet. We’ve also released native [Multi-Factor Authentication(opens in a new window)](https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai) (MFA) to help ensure compliance with increasing access control requirements. These are new additions to our existing stack of [enterprise security features(opens in a new window)](https://trust.openai.com/) including SOC 2 Type II certification, single sign-on (SSO), data encryption at rest using AES-256 and in transit using TLS 1.2, and role-based access controls. We also offer [Business Associate Agreements(opens in a new window)](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) for healthcare companies that require HIPAA compliance and a zero data retention policy for API customers with a qualifying use case.
+
+## Better administrative control
 
 With our new [Projects(opens in a new window)](https://help.openai.com/en/articles/9186755) feature, organizations will have more granular control and oversight over individual projects in OpenAI. This includes the ability to scope roles and API keys to specific projects, restrict/allow which models to make available, and set usage- and rate-based limits to give access and avoid unexpected overages. Project owners will also have the ability to create service account API keys, which give access to projects without being tied to an individual user.
 
 ![More Enterprise Grade Features Product Demo-1](https://images.ctfassets.net/kftzwdyauwt9/2DzJcEhUQrr55NQuqm5sn/86c12f693859ffc8496559ce0ed5f5bb/projects-crop-2.gif?w=3840&q=90&fm=webp)
+
+## Assistants API improvements
 
 We’ve introduced several updates to the Assistants API for more accurate retrieval, flexibility around model behavior and tools used to complete tasks, and better control over costs. These features include:
 
@@ -24,6 +30,8 @@ New ‘tool\_choice’ parameter to select a specific tool (like ‘file\_search
 - Support for fine-tuned GPT‑3.5 Turbo models in the API (to start, we’ll support fine-tunes of ‘gpt-3.5-turbo-0125’).
 
 ![More Enterprise Grade Features Product Demo-2](https://images.ctfassets.net/kftzwdyauwt9/4ciXL2zuaVHJSE9UV3O7ks/9e25f52db2bb3f53931af765ae4f020f/sArea46.gif?w=3840&q=90&fm=webp)
+
+## More options for cost management
 
 To help organizations scale their AI usage without over-extending their budgets, we’ve added two new ways to reduce costs on consistent and asynchronous workloads:
 

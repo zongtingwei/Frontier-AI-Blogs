@@ -16,13 +16,19 @@ On our evals of complex JSON schema following, our new model `gpt-4o-2024-08-06`
 
 *With Structured Outputs, gpt-4o-2024-08-06 achieves 100% reliability in our evals, perfectly matching the output schemas.*
 
+## How to use Structured Outputs
+
 We’re introducing Structured Outputs in two forms in the API:
 
 1\. **Function calling:** Structured Outputs via `tools` is available by setting `strict: true` within your function definition. This feature works with all models that support tools, including all models `gpt-4-0613` and `gpt-3.5-turbo-0613` and later. When Structured Outputs are enabled, model outputs will match the supplied tool definition.
 
 2\. **A new option for the response\_format parameter:** developers can now supply a JSON Schema via `json_schema`, a new option for the `response_format` parameter. This is useful when the model is not calling a tool, but rather, responding to the user in a structured way. This feature works with our newest GPT‑4o models: `gpt-4o-2024-08-06`, released today, and `gpt-4o-mini-2024-07-18`. When a `response_format` is supplied with `strict: true`, model outputs will match the supplied schema.
 
+## Safe Structured Outputs
+
 Safety is a top priority for OpenAI—the new Structured Outputs functionality will abide by our existing safety policies and will still allow the model to refuse an unsafe request. To make development simpler, there is a new `refusal` string value on API responses which allows developers to programmatically detect if the model has generated a refusal instead of output matching the schema. When the response does not include a refusal and the model’s response has not been prematurely interrupted (as indicated by `finish_reason`), then the model’s response will reliably produce valid JSON matching the supplied schema.
+
+## Native SDK support
 
 Our Python and Node SDKs have been updated with native support for Structured Outputs. Supplying a schema for tools or as a response format is as easy as supplying a Pydantic or Zod object, and our SDKs will handle converting the data type to a supported JSON schema, deserializing the JSON response into the typed data structure automatically, and parsing refusals if they arise.
 
@@ -30,16 +36,28 @@ The following examples show native support for Structured Outputs with function 
 
 Native Structured Outputs support is also available for `response_format`.
 
+## Additional use cases
+
 Developers frequently use OpenAI’s models to generate structured data for various use cases. Some additional examples include:
+
+## Dynamically generating user interfaces based on the user’s intent
 
 For example, developers can use Structured Outputs to create code- or UI-generating applications. All of the following examples use the same `response_format`, and can be used to generate varying UIs based on user input.
 
 `You are a user interface assistant. Your job is to help users visualize their website and app ideas.`
+## Separating a final answer from supporting reasoning or additional commentary
+
 It can be useful to give the model a separate field for chain of thought to improve the final quality of the response.
+
+## Extracting structured data from unstructured data
 
 For example, instructing the model to extract things like to-dos, due dates, and assignments from meeting notes.
 
+## Under the hood
+
 We took a two part approach to improving reliability for model outputs that match JSON Schema. First, we trained our newest model `gpt-4o-2024-08-06` to understand complicated schemas and how best to produce outputs that match them. However, model behavior is inherently non-deterministic—despite this model’s performance improvements (93% on our benchmark), it still did not meet the reliability that developers need to build robust applications. So we also took a deterministic, engineering-based approach to constrain the model’s outputs to achieve 100% reliability.
+
+## Constrained decoding
 
 Our approach is based on a technique known as constrained sampling or constrained decoding. By default, when models are sampled to produce outputs, they are entirely unconstrained and can select any token from the vocabulary as the next output. This flexibility is what allows models to make mistakes; for example, they are generally free to sample a curly brace token at any time, even when that would not produce valid JSON. In order to force valid outputs, we constrain our models to only tokens that would be valid according to the supplied schema, rather than all available tokens.
 
@@ -53,9 +71,13 @@ Thus, for each JSON Schema, we compute a grammar that represents that schema, an
 
 While sampling, after every token, our inference engine will determine which tokens are valid to be produced next based on the previously generated tokens and the rules within the grammar that indicate which tokens are valid next. We then use this list of tokens to mask the next sampling step, which effectively lowers the probability of invalid tokens to 0. Because we have preprocessed the schema, we can use a cached data structure to do this efficiently, with minimal latency overhead.
 
+## Alternate approaches
+
 Alternate approaches to this problem often use finite state machines (FSMs) or regexes (generally implemented with FSMs) for constrained decoding. These function similarly in that they dynamically update which tokens are valid after each token is produced, but they have some key differences from the CFG approach. Notably, CFGs can express a broader class of languages than FSMs. In practice, this doesn’t matter for very simple schemas like the `value` schema shown above. However, we find that the difference is meaningful for more complex schemas that involve nested or recursive data structures. As an example, FSMs cannot generally express recursive types, which means FSM based approaches may struggle to match parentheses in deeply nested JSON. The following is a sample recursive schema that is supported on the OpenAI API with Structured Outputs but would not be possible to express with a FSM.
 
 Note that each UI element can have arbitrary children which reference the root schema recursively. This flexibility is something that the CFG approach affords.
+
+## Limitations and restrictions
 
 There are a few limitations to keep in mind when using Structured Outputs:
 
@@ -67,6 +89,8 @@ There are a few limitations to keep in mind when using Structured Outputs:
 - Structured Outputs is not compatible with parallel function calls. When a parallel function call is generated, it may not match supplied schemas. Set `parallel_tool_calls: false` to disable parallel function calling.
 - JSON Schemas supplied with Structured Outputs aren’t [Zero Data Retention(opens in a new window)](https://platform.openai.com/docs/models/how-we-use-your-data) (ZDR) eligible.
 
+## Availability
+
 Structured Outputs is generally available today in the API. 
 
 Structured Outputs with function calling is available on all models that support function calling in the API. This includes our newest models (`gpt-4o`, `gpt-4o-mini`), all models after and including `gpt-4-0613` and `gpt-3.5-turbo-0613`, and any fine-tuned models that support function calling. This functionality is available on the Chat Completions API, Assistants API, and Batch API. Structured Outputs with function calling is also compatible with vision inputs.
@@ -76,6 +100,8 @@ Structured Outputs with response formats is available on `gpt-4o-mini` and `gpt-
 By switching to the new `gpt-4o-2024-08-06`, developers save 50% on inputs ($2.50/1M input tokens) and 33% on outputs ($10.00/1M output tokens) compared to `gpt-4o-2024-05-13`.
 
 To start using Structured Outputs, check out our [<u>docs</u>(opens in a new window)](https://platform.openai.com/docs/guides/structured-outputs).
+
+## Acknowledgements
 
 Structured Outputs takes inspiration from excellent work from the open source community: namely, the [outlines(opens in a new window)](https://github.com/dottxt-ai/outlines), [jsonformer(opens in a new window)](https://github.com/1rgs/jsonformer), [instructor(opens in a new window)](https://github.com/instructor-ai/instructor), [guidance(opens in a new window)](https://github.com/guidance-ai/guidance), and [lark(opens in a new window)](https://github.com/lark-parser/lark) libraries.
 
