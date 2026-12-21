@@ -185,6 +185,9 @@ def merge_pending_aliases(inventory):
 REPORT_REPLACEMENTS = {
     'https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf':
         'https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf',
+    # https://www.anthropic.com/threat-intelligence-report-september-2026
+    'https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf':
+        'https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf',
 }
 
 

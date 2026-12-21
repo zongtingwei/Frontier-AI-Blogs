@@ -425,3 +425,13 @@ def test_same_day_pdf_retry_requires_identical_source_and_review(tmp_path):
     (root/'.cache/model-reports/a/original.pdf').write_bytes(b'bad')
     entry.pop('last_checked_at')
     assert not m.restore_pdf_checks(root, {'a':entry}, {'a':meta})
+
+
+def test_september_claude_report_move_keeps_prior_id_and_separate_citation():
+    original = 'https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf'
+    replacement = 'https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf'
+    citation = 'https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf'
+    inventory = {m.article_id(original): {'url': original}}
+    assert m.inventory_url(replacement, inventory) == original
+    assert m.inventory_url(original, {}) == replacement
+    assert m.inventory_url(citation, inventory) == citation
