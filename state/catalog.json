@@ -164022,11 +164022,15 @@
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:58:30+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-13T14:53:08+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {},
+    "tag_evidence": {
+      "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
+    },
     "ownership": {
       "version": 1,
       "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
@@ -164037,7 +164041,8 @@
       "evidence": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+    },
+    "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
   },
   "cbe31d3a0cee38f570a8": {
     "id": "cbe31d3a0cee38f570a8",
@@ -174915,19 +174920,20 @@
     "format": "pdf",
     "title": "Detecting and countering misuse of AI: September 2026",
     "description": null,
-    "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
-    "canonical_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
-    "final_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+    "url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
+    "canonical_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
+    "final_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
     "aliases": [
+      "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
       "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf"
     ],
     "published_at": "2026-09-10",
     "publication_label": null,
     "date_source": "official_report",
     "path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20",
-    "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
-    "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
-    "file_path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
+    "content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
+    "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
+    "file_path": "files/58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505.pdf",
     "pages": 154,
     "extraction_quality": {
       "pages": 154,
@@ -174938,43 +174944,75 @@
         "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
         "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
         "path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
-        "archived_at": "2026-11-13T15:00:35+00:00"
+        "archived_at": "2026-11-13T15:00:35+00:00",
+        "source_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+        "ownership": {
+          "version": 1,
+          "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+          "publisher": "anthropic",
+          "authors": [
+            "anthropic"
+          ],
+          "evidence": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-04T12:49:26+00:00"
+        },
+        "published_at": "2026-09-10"
+      },
+      {
+        "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
+        "content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
+        "path": "files/58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505.pdf",
+        "archived_at": "2026-12-21T01:59:19+00:00",
+        "source_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
+        "ownership": {
+          "version": 1,
+          "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
+          "publisher": "anthropic",
+          "authors": [
+            "anthropic"
+          ],
+          "evidence": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-21T01:59:19+00:00"
+        },
+        "published_at": "2026-09-10"
       }
     ],
-    "word_count": 37884,
+    "word_count": 37847,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:35+00:00",
-    "last_checked_at": "2026-12-13T10:13:59+00:00",
+    "last_checked_at": "2026-12-21T01:59:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/threat-intelligence-report-september-2026"
     ],
-    "content_updated_at": "2026-11-13T15:00:35+00:00",
+    "content_updated_at": "2026-12-21T01:59:19+00:00",
     "tags": [
       "llm",
-      "productivity"
+      "life-sciences"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:00:35+00:00",
+    "file_updated_at": "2026-12-21T01:59:19+00:00",
     "report_authority": "official_reference",
     "tag_evidence": {
-      "llm": "We’ve also built classifiers designed specifically to detect adversarial extraction.",
-      "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts."
+      "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity",
+      "life-sciences": "The research focused on viruses’ adaptation to mammals, and the mechanism by which it causes severe disease beyond the respiratory tract."
     },
-    "classification_input_hash": "5ed36585138513c265e62be902a0d883b530eccb510317d8ab8a569ac742ee1f",
     "ownership": {
       "version": 1,
-      "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+      "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "evidence": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+      "checked_at": "2026-12-21T01:59:19+00:00"
+    },
+    "classification_input_hash": "ee78653afcbe5a7115a2ca6870d183ad3e530b0b0f217a6e62c3537b9eda360f"
   },
   "d4182f5e5cc133842077": {
     "id": "d4182f5e5cc133842077",

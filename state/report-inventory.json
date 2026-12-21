@@ -8112,7 +8112,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:47:57+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8156,7 +8156,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:47:57+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11328,7 +11328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:06+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11695,7 +11695,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:07+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18029,7 +18029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:19+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18743,7 +18743,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:20+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20371,7 +20371,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:23+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20550,7 +20550,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:23+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21127,7 +21127,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:24+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22067,7 +22067,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22251,7 +22251,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22289,7 +22289,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -22484,7 +22484,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22523,7 +22523,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25514,7 +25514,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:36+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -26950,7 +26950,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:39+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29404,7 +29404,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:45+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29500,7 +29500,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:45+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29546,45 +29546,46 @@
       "title": null,
       "published_at": null,
       "format": "pdf",
-      "final_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "final_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
       "landing_url": null,
-      "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
-      "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
+      "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
+      "content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
       "pages": 154,
       "low_text_pages": [],
       "ocr_pages": [],
       "pdf_title": "Detecting and countering misuse of AI: September 2026"
     },
-    "last_checked_at": "2026-12-13T10:13:59+00:00",
-    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+    "last_checked_at": "2026-12-21T01:59:19+00:00",
+    "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "Detecting and countering misuse of AI: September 2026",
       "published_at": "2026-09-10",
-      "reason": "Official Anthropic Threat Intelligence report presenting its own investigations, case studies, model-safeguard analysis, and detection/disruption methodology for misuse of Claude — substantive safety research on its own systems, not a cited third-party paper, marketing, or governance document.",
+      "reason": "Official Anthropic Threat Intelligence report by the publisher, presenting case studies of Claude misuse, safeguards, and mitigations—falling within Anthropic's own safety/misuse reporting, not a third-party or governance document.",
       "evidence": "Over the past eight months, our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity.",
       "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
       "scope_version": 1,
       "reviewed": true,
       "initial_decision": {
         "include": true,
         "kind": "technical_report",
         "title": "Detecting and countering misuse of AI: September 2026",
-        "reason": "Official Anthropic Threat Intelligence report presenting case studies of misuse of its Claude models, detection and disruption of threat actors, and safeguards/alignment-safety research on its own systems — not a third-party citation or marketing document."
+        "reason": "Official Anthropic Threat Intelligence team report documenting misuse of Claude across case studies, safeguards, and disruptions; published by Anthropic itself with a stated publication date."
       }
     },
     "record_id": "6c43cfd5a39ae70d0d20",
     "ownership": {
       "version": 1,
-      "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+      "file_hash": "58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "evidence": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-21T01:59:19+00:00"
     },
     "discovered_by": [
       "anthropic"
@@ -30276,7 +30277,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:47+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -31799,7 +31800,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:50+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33510,7 +33511,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:48:52+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -41182,7 +41183,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:04+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -42182,7 +42183,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:06+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -42203,7 +42204,7 @@
     "url": "https://arxiv.org/pdf/2609.28504",
     "publisher": "anthropic",
     "first_seen_at": "2026-11-13T15:05:15+00:00",
-    "status": "scope_pending",
+    "status": "excluded",
     "discovered_via": [
       "https://www.anthropic.com/research/how-researchers-use-claude"
     ],
@@ -42227,7 +42228,7 @@
       "ocr_pages": [],
       "pdf_title": "AI in Science: Early Insights"
     },
-    "last_checked_at": "2026-12-20T23:49:07+00:00",
+    "last_checked_at": "2026-12-21T01:59:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -49493,7 +49494,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -57323,7 +57324,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -57371,7 +57372,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "discovered_by": [
       "google"
     ]
@@ -63029,7 +63030,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -64498,7 +64499,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64590,7 +64591,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64833,7 +64834,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:13+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65278,7 +65279,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -67714,7 +67715,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -70524,7 +70525,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "discovered_by": [
       "google"
     ]
@@ -70547,7 +70548,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70586,7 +70587,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71292,7 +71293,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72239,7 +72240,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72743,7 +72744,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72782,7 +72783,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72821,7 +72822,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72866,7 +72867,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72910,7 +72911,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72955,7 +72956,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73528,7 +73529,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -73577,7 +73578,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74300,7 +74301,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74504,7 +74505,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75853,7 +75854,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76464,7 +76465,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76766,7 +76767,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-20T23:49:14+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "discovered_by": [
       "google"
     ]
@@ -77301,7 +77302,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77813,7 +77814,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77905,7 +77906,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -78009,7 +78010,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78375,7 +78376,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81327,7 +81328,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83906,7 +83907,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84582,7 +84583,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84731,7 +84732,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85038,7 +85039,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85345,7 +85346,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-20T23:49:15+00:00",
+    "last_checked_at": "2026-12-21T01:59:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,

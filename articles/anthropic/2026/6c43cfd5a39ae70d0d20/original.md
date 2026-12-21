@@ -1,6 +1,6 @@
 # Detecting and countering misuse of AI: September 2026
 
-Source: https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf
+Source: https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf
 
 ## Page 1
 
@@ -3576,13 +3576,6 @@ Detecting and countering misuse of AI: September 2026                           
 
 ## Page 92
 
-Figure 4. One of the surveilled individuals was a college instructor at a Falun
-Gong-affiliated institution. The actor compiled profiles on educators and practitioners
-linked to the diaspora as part of the operation's targeting of overseas communities.
-
-
-
-
 Disruption and mitigations
 We banned the cluster of accounts responsible for this activity and enhanced our
 detections to disrupt and reduce the risk of future misuse.
@@ -3709,7 +3702,7 @@ then written up as a manual for the rest of the bureau to use.
 
 
 
-Figure 5. The actor monitored both domestic and transnational targets, from local
+Figure 4. The actor monitored both domestic and transnational targets, from local
 petitioners to prominent Western human rights organizations.
 
 
@@ -3740,14 +3733,14 @@ Detecting and countering misuse of AI: September 2026                           
 
 ## Page 96
 
-Figure 6. The account @whyyoutouzhele ("Teacher Li Is Not Your Teacher"), a
+Figure 5. The account @whyyoutouzhele ("Teacher Li Is Not Your Teacher"), a
 prominent aggregator of protest footage and censored news from inside China, was
 one of the accounts monitored by the operation.
 
 
 
 
-Figure 7. Live test of the domestic monitoring dashboard the actors attempted to
+Figure 6. Live test of the domestic monitoring dashboard the actors attempted to
 develop with Claude's assistance.
 
 
@@ -3911,7 +3904,7 @@ Target category                      Monitoring focus
 
 
 
-Figure 8. The public opinion briefing pipeline consisted of ingesting open-source articles
+Figure 7. The public opinion briefing pipeline consisted of ingesting open-source articles
 like this one, scoring each one for political sensitivity, reframing the narrative, and
 formatting it into a government briefing. Claude was involved at each stage in this
 process.

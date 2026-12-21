@@ -1,55 +1,31 @@
 {
-  "checked_at": "2026-12-21T01:52:28+00:00",
-  "scope": "blogs",
-  "total": 10436,
-  "reviewed": 10436,
+  "checked_at": "2026-12-21T02:05:45+00:00",
+  "scope": "all",
+  "total": 11262,
+  "reviewed": 11262,
   "pending": 0,
-  "changed": 5,
+  "changed": 2,
   "topics": {
-    "llm": 3024,
-    "productivity": 6448,
-    "life-sciences": 479
+    "llm": 3638,
+    "productivity": 6551,
+    "life-sciences": 545
   },
   "changes": [
     {
-      "article_id": "ed98251ab05d389802e7",
-      "title": "Introducing Structured Outputs in the API",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ca31d97018ea2c02ba71",
-      "title": "New compliance and administrative tools for ChatGPT Enterprise",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "22404f1913aefe6fa3e6",
-      "title": "Introducing more enterprise-grade features for API customers",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2d134659d4de90af66b9",
-      "title": "Sora is here",
+      "article_id": "48080cce0db50aec8d61",
+      "title": "Model Card and Evaluations for Claude Models",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2cf56a0efdc74a55a2bf",
-      "title": "Also shipped this week: December 14–18",
+      "article_id": "6c43cfd5a39ae70d0d20",
+      "title": "Detecting and countering misuse of AI: September 2026",
       "before": [],
       "after": [
-        "productivity"
+        "llm",
+        "life-sciences"
       ]
     }
   ]

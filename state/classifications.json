@@ -55687,37 +55687,24 @@
     }
   },
   "6c43cfd5a39ae70d0d20": {
-    "input_hash": "5ed36585138513c265e62be902a0d883b530eccb510317d8ab8a569ac742ee1f",
-    "source_content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "ee78653afcbe5a7115a2ca6870d183ad3e530b0b0f217a6e62c3537b9eda360f",
+    "source_content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:16:55+00:00",
+    "checked_at": "2026-12-21T02:05:28+00:00",
     "result": {
       "article_id": "6c43cfd5a39ae70d0d20",
       "tags": [
         "llm",
-        "productivity"
+        "life-sciences"
       ],
       "evidence": {
-        "llm": "We’ve also built classifiers designed specifically to detect adversarial extraction.",
-        "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts."
+        "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity",
+        "life-sciences": "The research focused on viruses’ adaptation to mammals, and the mechanism by which it causes severe disease beyond the respiratory tract."
       },
-      "reason": "Life-sciences scope review: 主要目的为AI滥用监测与防护；五个生物案例用于分析滥用风险和防护局限，属于技术AI安全，并非独立生命科学研究。 Other topic decisions retain their prior source review."
-    },
-    "topic_scope_review": {
-      "checked_at": "2026-11-16T06:16:29+00:00",
-      "policy_hash": "9243e92c9d0fcebc986066f60aa5573acc26bb87dd208fdf738e8a610422300d",
-      "reading_scope": "reviewed_summary_and_introductory_sections",
-      "method": "authorized logged-in Codex CLI decision and independent review",
-      "life_sciences": false,
-      "reason": "主要目的为AI滥用监测与防护；五个生物案例用于分析滥用风险和防护局限，属于技术AI安全，并非独立生命科学研究。",
-      "previous_tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
+      "reason": "The report is Anthropic threat-intelligence work on malicious use of Claude: cyber operations, influence operations, surveillance, weapons, fraud, and illicit distillation, plus safeguard development and detection — substantive technical AI safety content, so llm. Its dedicated biological misuse section provides detailed standalone case studies of gain-of-function research on chikungunya, mammalian adaptation of avian influenza, orthopoxvirus immune-evasion research, and venom/toxin peptide design, giving concrete biomedical substance beyond a generic bio-risk mention, so life-sciences. Productivity is excluded: the report describes abuse and enforcement, not work or study workflows."
     }
   },
   "9c29eb8ff46974886d53": {

@@ -1,27 +1,28 @@
 ---
 article_id: 6c43cfd5a39ae70d0d20
-source_content_hash: 0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7
-generated_at: '2026-11-13T15:07:07+00:00'
+source_content_hash: 988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d
+generated_at: '2026-12-21T02:00:23+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 0c074c66fe1a391475f8
-source_anchor: Over the past eight months, our Threat Intelligence team identified
-  and disrupted
+batch_id: 988e7eaebe44e1966c2b
+source_anchor: identified and disrupted operations in which threat actors tried to
+  use Claude for malicious activity
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T15:07:07+00:00'
-  source_content_hash: 0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7
+  checked_at: '2026-12-21T02:00:23+00:00'
+  source_content_hash: 988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d
+  reading_scope: full_text
 ---
 
-# Detecting and countering misuse of AI（2026年9月威胁情报报告）
+# Anthropic 威胁情报报告（2026年9月）：AI 滥用的检测与反制
 
-报告介绍Anthropic威胁情报团队在2025年12月至2026年8月间识别并处置的Claude滥用案例，涵盖七个危害领域：网络行动、影响力行动、监视行动、常规武器、生物滥用、诈骗与欺诈及非法蒸馏。网络部分报告了GTG-20006（归因于Midnight Blizzard的俄语间谍活动，用AI代理自动重建免于检测的恶意工具）、ShinyHunters关联团伙的机会主义入侵、以及GTG-10007利用多代理框架昼夜进行漏洞研究，单月产出十余个候选零日漏洞。影响力部分涵盖来自俄罗斯、伊朗、土耳其、阿联酋等地的九个行动，多数通过Breakout Scale评为二至三类，真实触达有限。监视部分包括为中国、伊朗、马里情报机构构建的监控平台，如覆盖约2500万SIM卡的马里Lakana 360系统。武器部分报告了也门制导火箭（曾进行失败试射）、俄罗斯FPV自杀无人机群（仿真验证，TRL 3–4）及电子战目标软件等案例。生物部分给出五个双用途研究案例，称分类器在高风险内容上有效阻止了升级案例，但双用途毒肽与毒素研究难以靠分类器区分意图。报告还披露Alibaba、Moonshot、DeepSeek、Zhipu、小米等中国实验室通过虚假账户和代理网络对Opus级模型进行非法蒸馏，Alibaba规模最大，2026年5至7月观测到超过1.51亿次交换；部分被转发的用户流量含敏感个人与企业数据。
+报告为 Anthropic 威胁情报团队发布的 System/Model Card 型技术报告，覆盖 2025 年 12 月至 2026 年 8 月间其发现并处置的恶意使用 Claude 的活动，分七个领域：网络行动、影响力行动、监视行动、诈骗与欺诈、常规武器、生物滥用和非法蒸馏。网络部分包括疑似俄方情报组织 GTG-20006 用 AI 自动化重建规避检测的恶意软件、疑似 ShinyHunters 关联团伙的凭证收割与勒索（一次供应链入侵约 34 小时内导出逾 2,100 组 Azure AD 令牌）、以及长沙背景团伙 GTG-10007 的自主漏洞挖掘流水线（一个月内产生十余个疑似零日发现）。影响力部分详述来自俄罗斯、伊朗、土耳其、海湾、孟加拉、肯尼亚和阿联酋等九个案例，多数真实触达有限（Breakout Scale 多为二至四级）。监视部分涉及商业间谍软件厂商、伊朗与中国相关行为体用于画像、招募和维稳监视。武器部分覆盖制导火箭实弹测试、无人机群和电子战软件等六案。生物部分给出五个双用途研究案例，并强调分类器无法同时服务合法研究并阻止滥用的困境。非法蒸馏部分指控阿里巴巴、月之暗面、深度求索、智谱、小米、商汤和 MiniMax 等中国实验室通过代理网络和欺诈账户大规模提取 Claude 思维链，其中阿里巴巴活动在 2026 年 5-7 月观测到逾 1.51 亿次交互。所有案例均已封禁账户、改进防护并与行业及当局共享情报。
 
-**阅读价值：**为安全团队提供跨七个危害领域的具体威胁行为者手法与失陷指标（IOC），可用于检测自家平台上的类似AI滥用模式；对企业而言，报告强调应将AI API密钥与会话令牌视同生产凭据保护，并只通过授权渠道获取AI访问；对政策研究者提供影响力行动触达评估（Breakout Scale）与双用途生物研究的治理挑战实例。
+**阅读价值：**为安全研究者、AI 开发者和政策制定者提供七类 AI 滥用的具体战术、技术与流程（TTP）、威胁行为体指标（IP、域名、Telegram ID 等）、以及蒸馏攻击的技术细节，可用于改进平台检测规则、企业凭证保护（尤其 AI API 密钥管理）和跨行业威胁情报共享。
 
-**证据与限制：**报告由Anthropic自行发布，案例为该团队在其平台上观察到的最显著活动，不代表全部滥用；部分归因为低、中置信度（如马里Lakana 360、中国承包商），部分数字（如马来西亚行动的互动量）为行动者自报无法独立核实；生物案例仅显示双用途研究存在，不构成AI实际促成生物武器的证据；监视与武器平台为本地部署或已有硬件，账户封禁不能阻止已部署系统；非法蒸馏规模数据为观测到的交换次数而非完整流量。
+**证据与限制：**所有发现仅基于 Anthropic 自身平台的可见性，活动离开其平台后的真实影响多依赖开源核实且常无法确认；多数影响力行动的真实触达很低；部分归属（如 GTG-14010 的承包商身份）置信度仅为低或中；生物案例不指名机构与个人，且报告自承其模型在这些案例中的实际增益有限；武器案例多为开发阶段，无证据表明已部署可用武器；蒸馏规模为 Anthropic 单方观测计数，指控未经涉事实验室独立证实。
 
-[原文](https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf)
+[原文](https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf)

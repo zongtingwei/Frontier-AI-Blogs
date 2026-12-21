@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:54:15+00:00",
+  "generated_at": "2026-12-21T02:07:34+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-21T01:42:54+00:00",
@@ -1657,18 +1657,18 @@
       "description": null,
       "published_at": "2026-09-10",
       "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:00:35+00:00",
-      "canonical_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
-      "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
+      "content_updated_at": "2026-12-21T01:59:19+00:00",
+      "canonical_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
+      "content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
       "tags": [
         "llm",
-        "productivity"
+        "life-sciences"
       ],
       "path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20",
-      "word_count": 37884,
+      "word_count": 37847,
       "kind": "model_report",
       "report_kind": "technical_report",
-      "file_path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
+      "file_path": "files/58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://www.anthropic.com/threat-intelligence-report-september-2026"

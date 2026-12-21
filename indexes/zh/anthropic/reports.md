@@ -91,7 +91,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2023-11-21 | [Anthropic Claude 模型卡与评测技术报告（Claude 2 及 Claude 2.1 附录）](../../../articles/anthropic/2023/6e8121f89f06759279f7/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2023/6e8121f89f06759279f7/files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf?raw=1) |
-| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 其他 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
+| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
 
 </details>
 
@@ -133,7 +133,7 @@
 | 2026-09-24 | [Project Swap 附录：AI 代理图书交换交易场的实验设计与代理提示词](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/files/5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5.pdf?raw=1) |
 | 2026-09-24 | [Project Swap报告：AI代理图书交易实验](../../../articles/anthropic/2026/7b05633a7b37d8159883/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/7b05633a7b37d8159883/files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf?raw=1) |
 | 2026-09-17 | [Claude加速开源生物分子模型：Exact、Fast与Big推理优化报告](../../../articles/anthropic/2026/69d2412c29b61efb8765/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/69d2412c29b61efb8765/files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf?raw=1) |
-| 2026-09-10 | [Detecting and countering misuse of AI（2026年9月威胁情报报告）](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf?raw=1) |
+| 2026-09-10 | [Anthropic 威胁情报报告（2026年9月）：AI 滥用的检测与反制](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/files/58534b62c55845941f009435a209d468b3cbebf0391059556986811939323505.pdf?raw=1) |
 | 2026-08-26 | [用强化学习训练对齐审计员（技术报告）](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf?raw=1) |
 | 2026-08-18 | [Claude Opus 5 在 Claude Science 上自动处理原始 NMR 与 LC-MS 数据（技术报告）](../../../articles/anthropic/2026/fb047440482edfff4255/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/fb047440482edfff4255/files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf?raw=1) |
 | 2026-08-18 | [Claude自主完成从头蛋白质结合物设计的技术报告](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf?raw=1) |
