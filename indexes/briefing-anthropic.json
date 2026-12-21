@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T02:17:15+00:00",
+  "generated_at": "2026-12-21T02:33:06+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-21T02:14:17+00:00",
-    "finished_at": "2026-12-21T02:15:52+00:00",
+    "started_at": "2026-12-21T02:24:38+00:00",
+    "finished_at": "2026-12-21T02:27:44+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11262,
@@ -1661,8 +1661,7 @@
       "canonical_url": "https://assets.claude.com/3e20b22f7b265665c2acf86ed3738f6c8ef83337.pdf",
       "content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20",
       "word_count": 37847,
