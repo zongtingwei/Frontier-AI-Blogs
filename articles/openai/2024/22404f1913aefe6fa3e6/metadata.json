@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "337b70802591e404cbc158e36dd8c51dcb8ac9dd8a1ca0fa54e5f40bde946a50",
   "word_count": 687,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "to run non-urgent workloads asynchronously. Batch API requests are priced at 50% off shared prices"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/more-enterprise-grade-features-for-api-customers",
   "last_checked_at": "2026-12-20T23:46:32+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2024-04-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7d46627d1ff02c450a1d5300e267b4447655904c947e2b4057b85e8941b892de"
 }

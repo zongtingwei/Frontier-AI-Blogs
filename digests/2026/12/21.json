@@ -22,6 +22,18 @@
       "updated": 4,
       "failures": 0,
       "full_scan": false
+    },
+    {
+      "started_at": "2026-12-21T01:42:54+00:00",
+      "finished_at": "2026-12-21T01:46:33+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 11262,
+      "archived": 11262,
+      "pending": 0,
+      "new": 0,
+      "updated": 0,
+      "failures": 0
     }
   ]
 }

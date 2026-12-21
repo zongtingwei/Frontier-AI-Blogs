@@ -2,7 +2,7 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 855 篇中文摘要。
+共 857 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -10,7 +10,7 @@
 | :--- | ---: |
 | [2026](#2026) | 392 |
 | [2025](#2025) | 193 |
-| [2024](#2024) | 109 |
+| [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 15 |
@@ -911,10 +911,10 @@
 ## 2024
 
 <details>
-<summary>查看 109 篇博客</summary>
+<summary>查看 111 篇博客</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 7 篇</summary>
+<summary><strong>2024-12</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -922,6 +922,7 @@
 | 2024&#8209;12&#8209;20 | [OpenAI 审慎对齐：通过推理提升 o 系列模型安全性](../../../articles/openai/2024/9cf289b414fdf955889f/README.md) | [↗](https://openai.com/index/deliberative-alignment) |
 | 2024&#8209;12&#8209;17 | [OpenAI o1 与开发者新工具](../../../articles/openai/2024/3df36fe0bf52bd72762c/README.md) | [↗](https://openai.com/index/o1-and-new-tools-for-developers) |
 | 2024&#8209;12&#8209;09 | [Sora 系统卡：视频生成模型的能力与安全缓解措施](../../../articles/openai/2024/a51b48a9155ccfe70ab4/README.md) | [↗](https://openai.com/index/sora-system-card) |
+| 2024&#8209;12&#8209;09 | [Sora 正式发布：Sora Turbo 视频生成模型上线](../../../articles/openai/2024/2d134659d4de90af66b9/README.md) | [↗](https://openai.com/index/sora-is-here) |
 | 2024&#8209;12&#8209;05 | [OpenAI o1 系统卡：推理能力、安全评测与风险分级](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.md) | [↗](https://openai.com/index/openai-o1-system-card) |
 | 2024&#8209;12&#8209;05 | [推出 ChatGPT Pro](../../../articles/openai/2024/a452b2dc7f5d1496d4c8/README.md) | [↗](https://openai.com/index/introducing-chatgpt-pro) |
 | 2024&#8209;12&#8209;04 | [摩根士丹利用 AI 评估推动金融服务应用](../../../articles/openai/2024/93cea8cd9f9d53521503/README.md) | [↗](https://openai.com/index/morgan-stanley) |
@@ -991,7 +992,7 @@
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 8 篇</summary>
+<summary><strong>2024-08</strong> · 9 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1003,6 +1004,7 @@
 | 2024&#8209;08&#8209;08 | [GPT‑4o 系统卡：多模态能力、安全评估与风险缓解](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.md) | [↗](https://openai.com/index/gpt-4o-system-card) |
 | 2024&#8209;08&#8209;08 | [Zico Kolter 加入 OpenAI 董事会](../../../articles/openai/2024/ca8431a6ed05f8230acd/README.md) | [↗](https://openai.com/index/zico-kolter-joins-openais-board-of-directors) |
 | 2024&#8209;08&#8209;07 | [乐天结合数据与 AI 挖掘客户洞察和业务价值](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) | [↗](https://openai.com/index/rakuten-2024) |
+| 2024&#8209;08&#8209;06 | [OpenAI API Structured Outputs：模型输出严格遵循开发者提供的 JSON Schema](../../../articles/openai/2024/ed98251ab05d389802e7/README.md) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) |
 
 </details>
 

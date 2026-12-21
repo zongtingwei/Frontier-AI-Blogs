@@ -4,14 +4,14 @@
 
 Published: 2024-07-18
 
-The article introduces the Enterprise Compliance API and eight third-party integrations launched at the time, for auditing interaction records, archiving, and data loss prevention, and previews SCIM account sync plus admin capabilities like domain allowlists for GPT actions. A December 2025 update note states the API has been folded into the OpenAI Compliance Logs Platform, exporting data as immutable, time-window-organized JSONL logs, adding admin audit, user authentication, and Codex usage logs.
+OpenAI announced three administrative capabilities for ChatGPT Enterprise. The Enterprise Compliance API provides timestamped records of workspace data (conversations, uploaded files, GPT configurations, memories, and user information) with integrations from eight eDiscovery and DLP vendors, supporting compliance programs, eDiscovery/legal hold, and data loss prevention such as monitoring deletion of PII and PHI. SCIM user directory sync (supporting Okta Workforce, Microsoft Entra ID, Google Workspace, Ping, and others) was previewed in beta, and admins can set approved domain lists for GPT actions plus manage group permissions, sharing settings, and third-party GPTs. A December 2025 update noted the Compliance API has been merged into the OpenAI Compliance Logs Platform, adding Admin Audit, User Authentication, and Codex Usage logs.
 
 ## Practical use
 
-Maps three admin layers for enterprises: log auditing, employee account lifecycle, and GPT external access control, and helps distinguish the original announcement from later platform updates.
+Helps enterprise admins in regulated industries (finance, healthcare, legal, government) understand how to use the Compliance API or third-party integrations to meet logging and audit requirements under FINRA, HIPAA, GDPR, and to tighten user and GPT access control via SCIM and domain allowlists.
 
 ## Evidence and limitations
 
-The tools support compliance management but do not automatically satisfy all regulations; the article mixes product states from different times, so SCIM testing and rollout arrangements should be read in their original context.
+Aimed at ChatGPT Enterprise and ChatGPT Edu customers; SCIM was in beta at publication and required contacting an OpenAI account team. Feature statuses reflect the time of writing, and after 2025 updates the API has migrated to the Compliance Logs Platform.
 
 [Source](https://openai.com/index/new-tools-for-chatgpt-enterprise)

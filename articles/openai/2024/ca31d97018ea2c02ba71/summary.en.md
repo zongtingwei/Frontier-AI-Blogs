@@ -1,30 +1,30 @@
 ---
 article_id: ca31d97018ea2c02ba71
-source_content_hash: 38b65784391f3e51e40f611b58fef216845f5e65cd763fd041789da7ece6e7ab
-source_summary_hash: bf936b08b8c71dc234507a1f8e9b953a3cb60d2598731d10ff3e2026433ad559
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: 55f45f249ad9c59debdc55f57f2a0e2689788433b636128cd731e775df76cbd8
+source_summary_hash: e0133e8f73d38c15a90ebaacc66a48024e6dc057c6292bb88dabe33378e6d794
+generated_at: '2026-12-21T01:48:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The API provides a record of time-stamped interactions, including conversations,
-  uploaded files
+source_anchor: The new Enterprise Compliance API and eight integrations developed
+  by leading eDiscovery and Data Loss Prevention
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:02+00:00'
-  input_hash: 4f2d8bad1a69662f82fafff6dd5a7c5612ab098d9a0fb605be09fc3e1c8e86b6
+  checked_at: '2026-12-21T01:48:57+00:00'
+  input_hash: e7dcc6196536cb16156042e90a58a5d25169a9ffb00d7b1ec4ca4e8778b609f4
 ---
 
 # New compliance and administrative tools for ChatGPT Enterprise
 
-The article introduces the Enterprise Compliance API and eight third-party integrations launched at the time, for auditing interaction records, archiving, and data loss prevention, and previews SCIM account sync plus admin capabilities like domain allowlists for GPT actions. A December 2025 update note states the API has been folded into the OpenAI Compliance Logs Platform, exporting data as immutable, time-window-organized JSONL logs, adding admin audit, user authentication, and Codex usage logs.
+OpenAI announced three administrative capabilities for ChatGPT Enterprise. The Enterprise Compliance API provides timestamped records of workspace data (conversations, uploaded files, GPT configurations, memories, and user information) with integrations from eight eDiscovery and DLP vendors, supporting compliance programs, eDiscovery/legal hold, and data loss prevention such as monitoring deletion of PII and PHI. SCIM user directory sync (supporting Okta Workforce, Microsoft Entra ID, Google Workspace, Ping, and others) was previewed in beta, and admins can set approved domain lists for GPT actions plus manage group permissions, sharing settings, and third-party GPTs. A December 2025 update noted the Compliance API has been merged into the OpenAI Compliance Logs Platform, adding Admin Audit, User Authentication, and Codex Usage logs.
 
 ## Practical use
 
-Maps three admin layers for enterprises: log auditing, employee account lifecycle, and GPT external access control, and helps distinguish the original announcement from later platform updates.
+Helps enterprise admins in regulated industries (finance, healthcare, legal, government) understand how to use the Compliance API or third-party integrations to meet logging and audit requirements under FINRA, HIPAA, GDPR, and to tighten user and GPT access control via SCIM and domain allowlists.
 
 ## Evidence and limitations
 
-The tools support compliance management but do not automatically satisfy all regulations; the article mixes product states from different times, so SCIM testing and rollout arrangements should be read in their original context.
+Aimed at ChatGPT Enterprise and ChatGPT Edu customers; SCIM was in beta at publication and required contacting an OpenAI account team. Feature statuses reflect the time of writing, and after 2025 updates the API has migrated to the Compliance Logs Platform.
 
 [Source](https://openai.com/index/new-tools-for-chatgpt-enterprise)

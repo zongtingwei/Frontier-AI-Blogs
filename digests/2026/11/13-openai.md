@@ -1382,7 +1382,7 @@
 | 2024&#8209;12&#8209;09 | [Minne Atairu 与 Sora：重新诠释文化符号](../../../articles/openai/2024/9e084b796460d96312bc/README.md) | [↗](https://openai.com/index/sora-minne-atairu) |
 | 2024&#8209;12&#8209;09 | [Vallée Duhamel 与 Sora：以不同方式观看现实](../../../articles/openai/2024/79493e20388ed3e21114/README.md) | [↗](https://openai.com/index/sora-vallee-duhamel) |
 | 2024&#8209;12&#8209;09 | [Lyndon Barrois 谈 Sora 与创作自由](../../../articles/openai/2024/426ad2e6bdd49ead7a02/README.md) | [↗](https://openai.com/index/sora-lyndon-barrois) |
-| 2024&#8209;12&#8209;09 | [Sora is here](https://openai.com/index/sora-is-here) | [↗](https://openai.com/index/sora-is-here) |
+| 2024&#8209;12&#8209;09 | [Sora 正式发布：Sora Turbo 视频生成模型上线](../../../articles/openai/2024/2d134659d4de90af66b9/README.md) | [↗](https://openai.com/index/sora-is-here) |
 | 2024&#8209;12&#8209;05 | [OpenAI o1 系统卡：推理能力、安全评测与风险分级](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.md) | [↗](https://openai.com/index/openai-o1-system-card) |
 | 2024&#8209;12&#8209;05 | [推出 ChatGPT Pro](../../../articles/openai/2024/a452b2dc7f5d1496d4c8/README.md) | [↗](https://openai.com/index/introducing-chatgpt-pro) |
 | 2024&#8209;12&#8209;04 | [摩根士丹利用 AI 评估推动金融服务应用](../../../articles/openai/2024/93cea8cd9f9d53521503/README.md) | [↗](https://openai.com/index/morgan-stanley) |
@@ -1495,7 +1495,7 @@
 | 2024&#8209;08&#8209;08 | [Zico Kolter 加入 OpenAI 董事会](../../../articles/openai/2024/ca8431a6ed05f8230acd/README.md) | [↗](https://openai.com/index/zico-kolter-joins-openais-board-of-directors) |
 | 2024&#8209;08&#8209;08 | [数据驱动团队：ChatGPT Enterprise 数据分析应用网络研讨会介绍页](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.md) | [↗](https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar) |
 | 2024&#8209;08&#8209;07 | [乐天结合数据与 AI 挖掘客户洞察和业务价值](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) | [↗](https://openai.com/index/rakuten-2024) |
-| 2024&#8209;08&#8209;06 | [Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) |
+| 2024&#8209;08&#8209;06 | [OpenAI API Structured Outputs：模型输出严格遵循开发者提供的 JSON Schema](../../../articles/openai/2024/ed98251ab05d389802e7/README.md) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) |
 
 </details>
 
@@ -1507,7 +1507,7 @@
 | 2024&#8209;07&#8209;30 | [欧盟《人工智能法案》入门](../../../articles/openai/2024/6e49e265fde0d1a78686/README.md) | [↗](https://openai.com/global-affairs/a-primer-on-the-eu-ai-act) |
 | 2024&#8209;07&#8209;25 | [SearchGPT 搜索原型](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.md) | [↗](https://openai.com/index/searchgpt-prototype) |
 | 2024&#8209;07&#8209;24 | [用基于规则的奖励改善模型安全行为](../../../articles/openai/2024/dcb04574301fb527601c/README.md) | [↗](https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards) |
-| 2024&#8209;07&#8209;18 | [New compliance and administrative tools for ChatGPT Enterprise](https://openai.com/index/new-tools-for-chatgpt-enterprise) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) |
+| 2024&#8209;07&#8209;18 | [ChatGPT Enterprise 新增合规与行政管理工具（Compliance API、SCIM、GPT 控制）](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.md) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) |
 | 2024&#8209;07&#8209;18 | [GPT‑4o mini：推进高性价比智能](../../../articles/openai/2024/031c86eaad2b766793d4/README.md) | [↗](https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence) |
 | 2024&#8209;07&#8209;17 | [证明者—验证者博弈提升语言模型输出的易核验性](../../../articles/openai/2024/7d4217e43b6950f49988/README.md) | [↗](https://openai.com/index/prover-verifier-games-improve-legibility) |
 | 2024&#8209;07&#8209;10 | [OpenAI 与洛斯阿拉莫斯国家实验室宣布生物科学研究合作](../../../articles/openai/2024/4fb73cf59fb260602a79/README.md) | [↗](https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together) |
@@ -1591,7 +1591,7 @@
 | 2024&#8209;04&#8209;24 | [GPT-4 API 全面开放与旧 Completions API 模型弃用计划](../../../articles/openai/2024/e348e92308b875980759/README.md) | [↗](https://openai.com/index/gpt-4-api-general-availability) |
 | 2024&#8209;04&#8209;24 | [Moderna 通过企业级 AI 支持药物研发与业务运营](../../../articles/openai/2024/b05a89059af7b43ced55/README.md) | [↗](https://openai.com/index/moderna) |
 | 2024&#8209;04&#8209;23 | [OpenAI的儿童安全承诺：采用安全融入设计原则](../../../articles/openai/2024/e66e11aa417bb3f45058/README.md) | [↗](https://openai.com/index/child-safety-adopting-sbd-principles) |
-| 2024&#8209;04&#8209;23 | [Introducing more enterprise-grade features for API customers](https://openai.com/index/more-enterprise-grade-features-for-api-customers) | [↗](https://openai.com/index/more-enterprise-grade-features-for-api-customers) |
+| 2024&#8209;04&#8209;23 | [OpenAI 推出面向 API 企业客户的企业级新功能](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.md) | [↗](https://openai.com/index/more-enterprise-grade-features-for-api-customers) |
 | 2024&#8209;04&#8209;19 | [指令层级：训练大语言模型优先遵循高权限指令](../../../articles/openai/2024/7d089e2d11806cb16c85/README.md) | [↗](https://openai.com/index/the-instruction-hierarchy) |
 | 2024&#8209;04&#8209;14 | [OpenAI 日本启动：东京办公室与日语优化 GPT‑4 模型](../../../articles/openai/2024/6fdb3dc5f85293077469/README.md) | [↗](https://openai.com/index/introducing-openai-japan) |
 | 2024&#8209;04&#8209;05 | [Klarna：将 AI 用于购物、客服与员工工作](../../../articles/openai/2024/7039dde8336dd49d445e/README.md) | [↗](https://openai.com/index/klarna) |

@@ -2,7 +2,7 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 705 篇中文摘要。
+共 708 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -10,7 +10,7 @@
 | :--- | ---: |
 | [2026](#2026) | 424 |
 | [2025](#2025) | 161 |
-| [2024](#2024) | 47 |
+| [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
 | [2022](#2022) | 5 |
 | [2021](#2021) | 5 |
@@ -893,7 +893,7 @@
 ## 2024
 
 <details>
-<summary>查看 47 篇博客</summary>
+<summary>查看 50 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 2 篇</summary>
@@ -945,7 +945,7 @@
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 5 篇</summary>
+<summary><strong>2024-08</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -954,15 +954,17 @@
 | 2024&#8209;08&#8209;20 | [Upwork 将 OpenAI 融入员工协作、内部运营与产品开发](../../../articles/openai/2024/5bfe0314ea2ed0ae1b29/README.md) | [↗](https://openai.com/index/upwork) |
 | 2024&#8209;08&#8209;08 | [数据驱动团队：ChatGPT Enterprise 数据分析应用网络研讨会介绍页](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.md) | [↗](https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar) |
 | 2024&#8209;08&#8209;07 | [乐天结合数据与 AI 挖掘客户洞察和业务价值](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) | [↗](https://openai.com/index/rakuten-2024) |
+| 2024&#8209;08&#8209;06 | [OpenAI API Structured Outputs：模型输出严格遵循开发者提供的 JSON Schema](../../../articles/openai/2024/ed98251ab05d389802e7/README.md) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) |
 
 </details>
 
 <details>
-<summary><strong>2024-07</strong> · 1 篇</summary>
+<summary><strong>2024-07</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;07&#8209;25 | [SearchGPT 搜索原型](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.md) | [↗](https://openai.com/index/searchgpt-prototype) |
+| 2024&#8209;07&#8209;18 | [ChatGPT Enterprise 新增合规与行政管理工具（Compliance API、SCIM、GPT 控制）](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.md) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) |
 
 </details>
 
@@ -992,11 +994,12 @@
 </details>
 
 <details>
-<summary><strong>2024-04</strong> · 5 篇</summary>
+<summary><strong>2024-04</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;04&#8209;24 | [Moderna 通过企业级 AI 支持药物研发与业务运营](../../../articles/openai/2024/b05a89059af7b43ced55/README.md) | [↗](https://openai.com/index/moderna) |
+| 2024&#8209;04&#8209;23 | [OpenAI 推出面向 API 企业客户的企业级新功能](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.md) | [↗](https://openai.com/index/more-enterprise-grade-features-for-api-customers) |
 | 2024&#8209;04&#8209;14 | [OpenAI 日本启动：东京办公室与日语优化 GPT‑4 模型](../../../articles/openai/2024/6fdb3dc5f85293077469/README.md) | [↗](https://openai.com/index/introducing-openai-japan) |
 | 2024&#8209;04&#8209;05 | [Klarna：将 AI 用于购物、客服与员工工作](../../../articles/openai/2024/7039dde8336dd49d445e/README.md) | [↗](https://openai.com/index/klarna) |
 | 2024&#8209;04&#8209;02 | [Harvey：为法律专业人士定制判例模型](../../../articles/openai/2024/bb7be6d70e0792b3917a/README.md) | [↗](https://openai.com/index/harvey) |

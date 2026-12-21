@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "55f45f249ad9c59debdc55f57f2a0e2689788433b636128cd731e775df76cbd8",
   "word_count": 1042,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "enabling admins to sync their internal employee directories with their ChatGPT Enterprise workspace for programmatic provisioning"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-tools-for-chatgpt-enterprise",
   "last_checked_at": "2026-12-20T23:46:31+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2024-07-18",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9963e2d19033bd47e4ff9aeffe297dc164acec23daf0ba8cc1486f2d29f1b339"
 }

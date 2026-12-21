@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;19 | [Also shipped this week: December 14–18](https://claude.com/changelog/also-shipped-december-14-2026) | [↗](https://claude.com/changelog/also-shipped-december-14-2026) |
+| 2026&#8209;12&#8209;19 | [Also shipped this week（12月14–18日）：Claude Code 与 Claude Desktop 功能更新汇总](../../../articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.md) | [↗](https://claude.com/changelog/also-shipped-december-14-2026) |
 
 </details>
 

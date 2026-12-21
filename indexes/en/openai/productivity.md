@@ -2,7 +2,7 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**705 blog posts** · English summaries and archived originals
+**708 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
@@ -10,7 +10,7 @@ Expand a year, then a month to view blog posts.
 | :--- | ---: |
 | [2026](#2026) | 424 |
 | [2025](#2025) | 161 |
-| [2024](#2024) | 47 |
+| [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
 | [2022](#2022) | 5 |
 | [2021](#2021) | 5 |
@@ -895,7 +895,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 47 blog posts</summary>
+<summary>View 50 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 2 blog posts</summary>
@@ -947,7 +947,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 5 blog posts</summary>
+<summary><strong>2024-08</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -956,15 +956,17 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;08&#8209;20 | [Upwork puts AI to work, uniting team members, operations and product development](../../../articles/openai/2024/5bfe0314ea2ed0ae1b29/README.en.md) | [↗](https://openai.com/index/upwork) | [Chinese](../../../articles/openai/2024/5bfe0314ea2ed0ae1b29/README.md) |
 | 2024&#8209;08&#8209;08 | [Enabling a data-driven workforce](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.en.md) | [↗](https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar) | [Chinese](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.md) |
 | 2024&#8209;08&#8209;07 | [Rakuten pairs data with AI to unlock customer insights and value](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.en.md) | [↗](https://openai.com/index/rakuten-2024) | [Chinese](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) |
+| 2024&#8209;08&#8209;06 | [Introducing Structured Outputs in the API](../../../articles/openai/2024/ed98251ab05d389802e7/README.en.md) | [↗](https://openai.com/index/introducing-structured-outputs-in-the-api) | [Chinese](../../../articles/openai/2024/ed98251ab05d389802e7/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2024-07</strong> · 1 blog post</summary>
+<summary><strong>2024-07</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;07&#8209;25 | [SearchGPT Prototype](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.en.md) | [↗](https://openai.com/index/searchgpt-prototype) | [Chinese](../../../articles/openai/2024/6cafd8cf566841b60dd7/README.md) |
+| 2024&#8209;07&#8209;18 | [New compliance and administrative tools for ChatGPT Enterprise](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.en.md) | [↗](https://openai.com/index/new-tools-for-chatgpt-enterprise) | [Chinese](../../../articles/openai/2024/ca31d97018ea2c02ba71/README.md) |
 
 </details>
 
@@ -994,11 +996,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-04</strong> · 5 blog posts</summary>
+<summary><strong>2024-04</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;04&#8209;24 | [Accelerating the development of life-saving treatments](../../../articles/openai/2024/b05a89059af7b43ced55/README.en.md) | [↗](https://openai.com/index/moderna) | [Chinese](../../../articles/openai/2024/b05a89059af7b43ced55/README.md) |
+| 2024&#8209;04&#8209;23 | [Introducing more enterprise-grade features for API customers](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.en.md) | [↗](https://openai.com/index/more-enterprise-grade-features-for-api-customers) | [Chinese](../../../articles/openai/2024/22404f1913aefe6fa3e6/README.md) |
 | 2024&#8209;04&#8209;14 | [Introducing OpenAI Japan](../../../articles/openai/2024/6fdb3dc5f85293077469/README.en.md) | [↗](https://openai.com/index/introducing-openai-japan) | [Chinese](../../../articles/openai/2024/6fdb3dc5f85293077469/README.md) |
 | 2024&#8209;04&#8209;05 | [Klarna](../../../articles/openai/2024/7039dde8336dd49d445e/README.en.md) | [↗](https://openai.com/index/klarna) | [Chinese](../../../articles/openai/2024/7039dde8336dd49d445e/README.md) |
 | 2024&#8209;04&#8209;02 | [Harvey: A Custom Case-Law Model for Legal Professionals](../../../articles/openai/2024/bb7be6d70e0792b3917a/README.en.md) | [↗](https://openai.com/index/harvey) | [Chinese](../../../articles/openai/2024/bb7be6d70e0792b3917a/README.md) |

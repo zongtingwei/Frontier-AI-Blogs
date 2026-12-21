@@ -12586,21 +12586,22 @@
     }
   },
   "ca31d97018ea2c02ba71": {
-    "input_hash": "40e1579def0bf3dbc899598504fd7678157e2e79da3bdf5cd7b6fa26d845de94",
-    "source_content_hash": "38b65784391f3e51e40f611b58fef216845f5e65cd763fd041789da7ece6e7ab",
+    "input_hash": "9963e2d19033bd47e4ff9aeffe297dc164acec23daf0ba8cc1486f2d29f1b339",
+    "source_content_hash": "55f45f249ad9c59debdc55f57f2a0e2689788433b636128cd731e775df76cbd8",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:56+00:00",
+    "checked_at": "2026-12-21T01:52:17+00:00",
     "result": {
       "article_id": "ca31d97018ea2c02ba71",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "managing their compliance programs, enhancing data security, and securely scaling user access"
+        "productivity": "enabling admins to sync their internal employee directories with their ChatGPT Enterprise workspace for programmatic provisioning"
       },
-      "reason": "Enterprise deployment and administration: Compliance API integrations, SCIM identity sync, and admin GPT controls for audit, archiving, and access management. Technical model development is not the focus, so llm is excluded."
+      "reason": "Enterprise compliance, identity management, and admin controls for ChatGPT deployment at work; no model capability research or biomedical content."
     }
   },
   "71e515eab71d5abb16c8": {
@@ -13264,21 +13265,22 @@
     }
   },
   "22404f1913aefe6fa3e6": {
-    "input_hash": "4985d1135f87a1af8fd1f7152d406a53e3116ac693a01b3201d1944248e3849e",
-    "source_content_hash": "5811bc72ce0b48f32081318e26d632efa932de1081aae23b3a402311cd0fa490",
+    "input_hash": "7d46627d1ff02c450a1d5300e267b4447655904c947e2b4057b85e8941b892de",
+    "source_content_hash": "337b70802591e404cbc158e36dd8c51dcb8ac9dd8a1ca0fa54e5f40bde946a50",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:59+00:00",
+    "checked_at": "2026-12-21T01:52:17+00:00",
     "result": {
       "article_id": "22404f1913aefe6fa3e6",
       "tags": [
-        "llm"
+        "productivity"
       ],
       "evidence": {
-        "llm": "Support for fine-tuned GPT‑3.5 Turbo models in the API (to start, we’ll support fine-tunes of ‘gpt-3.5-turbo-0125’)."
+        "productivity": "to run non-urgent workloads asynchronously. Batch API requests are priced at 50% off shared prices"
       },
-      "reason": "Technical platform release covering fine-tuning support, retrieval/vector stores, token limits, and security controls. Productivity was dropped: the article is a feature/pricing announcement without substantive concrete work-task workflows."
+      "reason": "Enterprise platform and API features—security, admin controls, cost management, and retrieval tooling for building applications; deployment focus, not model research."
     }
   },
   "4f916dd940512f5ba390": {
@@ -13300,21 +13302,22 @@
     }
   },
   "2d134659d4de90af66b9": {
-    "input_hash": "4ed5d9245640bdcf1a20f46b49cd7a5b9e45d645fb86b3b0ad986b933dfd65fc",
-    "source_content_hash": "231946c33c68a8e8ac3900b0225d6d643e922980aec4624f3870a8f09f798ae5",
+    "input_hash": "0860345c76abe6bd63f24a44591e94876b09a0919c3de9b003fd1a48323ffe51",
+    "source_content_hash": "bf9bc54eaac7593f4833a7d8374c16ef768b8f7b361ae0cb70ab3666bc0c7d24",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:59+00:00",
+    "checked_at": "2026-12-21T01:52:17+00:00",
     "result": {
       "article_id": "2d134659d4de90af66b9",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "We developed a new version of Sora—Sora Turbo—that is significantly faster than the model we previewed in February."
+        "llm": "We developed a new version of Sora—Sora Turbo—that is significantly faster than the model we previewed in February"
       },
-      "reason": "Release of a video generation (multimodal generative) model with capabilities, limitations, safety mitigations, and pricing. Not about productivity workflows or life sciences."
+      "reason": "Release of a generative video model with capability details, limitations, and deployment safeguards; generative multimodal model focus, no productivity workflows or life sciences."
     }
   },
   "796000f78fab5e9a772a": {
@@ -42606,21 +42609,24 @@
     }
   },
   "ed98251ab05d389802e7": {
-    "input_hash": "7f17ac63578241bb42b87aa2b7bc669ce0758c9f89bc96ed4e406271197878b4",
-    "source_content_hash": "2a6981128dca4f1da610981e28c5fd8e30150c567c1fd075a6aaa716892679f0",
+    "input_hash": "80b8f19f62711bb901a8f5ff73f4a8176e3341171fa346d7138c8c8e983af908",
+    "source_content_hash": "19440f6f8ba3fff916c1f71bf00fb5e54853d8d593fcb08a027b56e419b0dd4c",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:44+00:00",
+    "checked_at": "2026-12-21T01:52:17+00:00",
     "result": {
       "article_id": "ed98251ab05d389802e7",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "evidence": {
-        "llm": "we convert the supplied JSON Schema into a context-free grammar (CFG)"
+        "llm": "we convert the supplied JSON Schema into a context-free grammar (CFG)",
+        "productivity": "instructing the model to extract things like to-dos, due dates, and assignments from meeting notes"
       },
-      "reason": "Technical model/API feature: constrained decoding, schema-following evals, inference and training details. Developer examples are illustrative, not the focus."
+      "reason": "Deep technical treatment of constrained decoding, model training, and evals for schema adherence (llm), plus concrete developer/data-extraction workflows (productivity)."
     }
   },
   "5f3b89c1a732e92cfe18": {
@@ -210790,6 +210796,25 @@
       "tags": [],
       "evidence": {},
       "reason": "Brief changelog note announcing general availability of MCP-delivered skills with plan defaults. No substantive technical discussion, capability evaluation, or concrete workflow content; a product availability announcement alone does not qualify."
+    }
+  },
+  "2cf56a0efdc74a55a2bf": {
+    "input_hash": "89dc58a27d925a3fbc709fc65fc4d0097d9f426e0d9ffc5eb077dea9a8062d8b",
+    "source_content_hash": "3bd9e2534a6b7d62a5923ff93d086204f72eea9f6b8c72c4002e63b11ffc2cb6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-21T01:52:17+00:00",
+    "result": {
+      "article_id": "2cf56a0efdc74a55a2bf",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "run `/code-review --stack` to review a branch and the branches it's stacked on in one run"
+      },
+      "reason": "Changelog of developer workflow improvements for Claude Code and admin deployment settings; concrete coding productivity, no substantive model technology or life sciences."
     }
   }
 }

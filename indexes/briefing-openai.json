@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-20T23:50:34+00:00",
+  "generated_at": "2026-12-21T01:54:15+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-20T23:44:30+00:00",
-    "finished_at": "2026-12-20T23:46:50+00:00",
-    "mode": "reconcile",
+    "started_at": "2026-12-21T01:42:54+00:00",
+    "finished_at": "2026-12-21T01:46:33+00:00",
+    "mode": "daily",
     "status": "success",
     "discovered": 11262,
     "archived": 11262,
     "pending": 0,
-    "new": 1,
-    "updated": 4,
-    "failures": 0,
-    "full_scan": false
+    "new": 0,
+    "updated": 0,
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -684,6 +683,32 @@
       "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
     },
     {
+      "id": "4e15380ee7ce05b52ce0",
+      "source": "openai",
+      "title": "The judgement bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15",
+      "first_seen_at": "2026-12-16T03:38:11+00:00",
+      "content_updated_at": "2026-12-18T01:49:47+00:00",
+      "canonical_url": "https://openai.com/index/the-judgement-bubble",
+      "content_hash": "02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed",
+      "tags": [],
+      "path": "articles/openai/2026/4e15380ee7ce05b52ce0",
+      "word_count": 2753,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/intelligence-age/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.md",
+      "summary_en_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md"
+    },
+    {
       "id": "db0dc8bb8f4891559202",
       "source": "openai",
       "title": "Meet Skydive",
@@ -850,57 +875,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/062ab09e0119b326dbd6/README.md",
       "summary_en_path": "articles/openai/2026/062ab09e0119b326dbd6/README.en.md"
-    },
-    {
-      "id": "4e15380ee7ce05b52ce0",
-      "source": "openai",
-      "title": "The judgement bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:11+00:00",
-      "content_updated_at": "2026-12-18T01:49:47+00:00",
-      "canonical_url": "https://openai.com/index/the-judgement-bubble",
-      "content_hash": "02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed",
-      "tags": [],
-      "path": "articles/openai/2026/4e15380ee7ce05b52ce0",
-      "word_count": 2753,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.md",
-      "summary_en_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md"
-    },
-    {
-      "id": "974ad9b2839a5e5f6e74",
-      "source": "openai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-15T06:04:53+00:00",
-      "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
-      "content_hash": "653a69644c4507b780e11aaa354a83192bbec6af1121fb991193270381142727",
-      "tags": [],
-      "path": "articles/openai/2026/974ad9b2839a5e5f6e74",
-      "word_count": 319,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.md",
-      "summary_en_path": "articles/openai/2026/974ad9b2839a5e5f6e74/README.en.md"
     },
     {
       "id": "b7baee2645b4c7251106",
@@ -1124,6 +1098,35 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/4009cd96dd7293702503/README.md",
       "summary_en_path": "articles/openai/2026/4009cd96dd7293702503/README.en.md"
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "source": "openai",
+      "title": "How much water and electricity does AI use?",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-16T03:40:41+00:00",
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/d07834eb3d561c9210d3",
+      "word_count": 1470,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
+      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
     }
   ],
   "report_candidates": [

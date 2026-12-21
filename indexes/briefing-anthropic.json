@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-20T23:50:34+00:00",
+  "generated_at": "2026-12-21T01:54:15+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-20T23:44:30+00:00",
-    "finished_at": "2026-12-20T23:46:50+00:00",
-    "mode": "reconcile",
+    "started_at": "2026-12-21T01:42:54+00:00",
+    "finished_at": "2026-12-21T01:46:33+00:00",
+    "mode": "daily",
     "status": "success",
     "discovered": 11262,
     "archived": 11262,
     "pending": 0,
-    "new": 1,
-    "updated": 4,
-    "failures": 0,
-    "full_scan": false
+    "new": 0,
+    "updated": 0,
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -96,6 +95,32 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/43862ef771dfba655e31/README.md",
       "summary_en_path": "articles/anthropic/2026/43862ef771dfba655e31/README.en.md"
+    },
+    {
+      "id": "2cf56a0efdc74a55a2bf",
+      "source": "claude",
+      "title": "Also shipped this week: December 14–18",
+      "description": "Developers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.",
+      "published_at": "2026-12-19",
+      "first_seen_at": "2026-12-20T23:44:59+00:00",
+      "content_updated_at": "2026-12-20T23:45:54+00:00",
+      "canonical_url": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "content_hash": "3bd9e2534a6b7d62a5923ff93d086204f72eea9f6b8c72c4002e63b11ffc2cb6",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/2cf56a0efdc74a55a2bf",
+      "word_count": 549,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.md",
+      "summary_en_path": "articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.en.md"
     },
     {
       "id": "e2fa4eb774320f43c4ca",
@@ -1057,32 +1082,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a7700370014aade4c01c/README.md",
       "summary_en_path": "articles/anthropic/2026/a7700370014aade4c01c/README.en.md"
-    },
-    {
-      "id": "8ea281e59384e48dc265",
-      "source": "claude",
-      "title": "MCP tunnels are now generally available on Claude Enterprise",
-      "description": "Connect Claude to MCP servers inside your private network with MCP tunnels, now generally available on Claude Enterprise.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:31+00:00",
-      "content_updated_at": "2026-12-17T03:21:36+00:00",
-      "canonical_url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
-      "content_hash": "8c4a9a76246db8ba393da404e2312d034e6505466e183d41ee06b3c99f92ac80",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/8ea281e59384e48dc265",
-      "word_count": 79,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8ea281e59384e48dc265/README.md",
-      "summary_en_path": "articles/anthropic/2026/8ea281e59384e48dc265/README.en.md"
     }
   ],
   "report_candidates": [

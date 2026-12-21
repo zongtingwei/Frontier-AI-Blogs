@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/openai/README.md)
 
-**1,610 blog posts** · **1,606 English summaries**
+**1,610 blog posts** · **1,610 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,8 +12,8 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 855 |
-| [💼 Work & productivity](productivity.md) | 705 |
+| [🧠 LLM research & capabilities](llm.md) | 857 |
+| [💼 Work & productivity](productivity.md) | 708 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 75 |
 
 ## Browse by year

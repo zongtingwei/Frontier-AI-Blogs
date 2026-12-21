@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-20T23:45:54+00:00",
+  "last_attempt_at": "2026-12-21T01:45:46+00:00",
   "title": "Also shipped this week: December 14–18",
   "published_at": "2026-12-19",
   "date_source": "visible_article_header",
@@ -25,14 +25,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/changelog/also-shipped-december-14-2026",
-  "last_checked_at": "2026-12-20T23:45:54+00:00",
+  "last_checked_at": "2026-12-21T01:45:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "run `/code-review --stack` to review a branch and the branches it's stacked on in one run"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-20T23:45:54+00:00",
   "content_updated_at": "2026-12-20T23:45:54+00:00",
-  "path": "articles/anthropic/2026/2cf56a0efdc74a55a2bf"
+  "path": "articles/anthropic/2026/2cf56a0efdc74a55a2bf",
+  "classification_input_hash": "89dc58a27d925a3fbc709fc65fc4d0097d9f426e0d9ffc5eb077dea9a8062d8b"
 }

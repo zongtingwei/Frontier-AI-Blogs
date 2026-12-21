@@ -29,9 +29,15 @@
   "language": "en-US",
   "content_hash": "19440f6f8ba3fff916c1f71bf00fb5e54853d8d593fcb08a027b56e419b0dd4c",
   "word_count": 2044,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we convert the supplied JSON Schema into a context-free grammar (CFG)",
+    "productivity": "instructing the model to extract things like to-dos, due dates, and assignments from meeting notes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
   "last_checked_at": "2026-12-20T23:46:30+00:00",
   "last_error": null,
@@ -70,5 +76,6 @@
   ],
   "page_published_at": "2024-08-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "80b8f19f62711bb901a8f5ff73f4a8176e3341171fa346d7138c8c8e983af908"
 }

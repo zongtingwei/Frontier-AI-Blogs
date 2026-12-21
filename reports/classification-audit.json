@@ -1,14 +1,56 @@
 {
-  "checked_at": "2026-12-20T02:41:03+00:00",
-  "scope": "all",
-  "total": 11261,
-  "reviewed": 11261,
+  "checked_at": "2026-12-21T01:52:28+00:00",
+  "scope": "blogs",
+  "total": 10436,
+  "reviewed": 10436,
   "pending": 0,
-  "changed": 0,
+  "changed": 5,
   "topics": {
-    "llm": 3639,
-    "productivity": 6549,
-    "life-sciences": 544
+    "llm": 3024,
+    "productivity": 6448,
+    "life-sciences": 479
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "ed98251ab05d389802e7",
+      "title": "Introducing Structured Outputs in the API",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ca31d97018ea2c02ba71",
+      "title": "New compliance and administrative tools for ChatGPT Enterprise",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "22404f1913aefe6fa3e6",
+      "title": "Introducing more enterprise-grade features for API customers",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "2d134659d4de90af66b9",
+      "title": "Sora is here",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2cf56a0efdc74a55a2bf",
+      "title": "Also shipped this week: December 14–18",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    }
+  ]
 }
