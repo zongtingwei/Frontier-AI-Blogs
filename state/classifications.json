@@ -55689,22 +55689,20 @@
   "6c43cfd5a39ae70d0d20": {
     "input_hash": "ee78653afcbe5a7115a2ca6870d183ad3e530b0b0f217a6e62c3537b9eda360f",
     "source_content_hash": "988e7eaebe44e1966c2b71436d6be6ebc562db49c4b05764e3a4c9f5a2293b0d",
-    "model": "glm-5.3-flash",
-    "reading_scope": "full_text",
+    "model": "Codex report topic review",
+    "reading_scope": "overview",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-21T02:05:28+00:00",
+    "checked_at": "2026-12-21T02:12:53+00:00",
     "result": {
       "article_id": "6c43cfd5a39ae70d0d20",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "evidence": {
-        "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity",
-        "life-sciences": "The research focused on viruses’ adaptation to mammals, and the mechanism by which it causes severe disease beyond the respiratory tract."
+        "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity"
       },
-      "reason": "The report is Anthropic threat-intelligence work on malicious use of Claude: cyber operations, influence operations, surveillance, weapons, fraud, and illicit distillation, plus safeguard development and detection — substantive technical AI safety content, so llm. Its dedicated biological misuse section provides detailed standalone case studies of gain-of-function research on chikungunya, mammalian adaptation of avian influenza, orthopoxvirus immune-evasion research, and venom/toxin peptide design, giving concrete biomedical substance beyond a generic bio-risk mention, so life-sciences. Productivity is excluded: the report describes abuse and enforcement, not work or study workflows."
+      "reason": "The report investigates AI misuse and technical safeguards. The incident examples illustrate misuse risk and do not constitute independent biomedical research."
     }
   },
   "9c29eb8ff46974886d53": {
