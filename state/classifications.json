@@ -19964,13 +19964,13 @@
     }
   },
   "4e3ca8a95d36633072bd": {
-    "input_hash": "79bd4d90b9eef30ace2868bce89fa79e35ce33b684566308f1c3e870c0073261",
-    "source_content_hash": "c58017750e0e573607d2510290da810ddbb34899878acffe19660b7cbe460fea",
+    "input_hash": "04768867c5822c31e23698cb19f904714b0392a1afacb58dff7d4529c1a4851f",
+    "source_content_hash": "7da00bd6bd488b0d7dae2de4965b89100e267a2aa11dff22875938ebb538c982",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-13T12:53:20+00:00",
+    "checked_at": "2026-12-22T07:22:01+00:00",
     "result": {
       "article_id": "4e3ca8a95d36633072bd",
       "tags": [
@@ -19978,10 +19978,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%.",
-        "productivity": "We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests."
+        "llm": "On our automated behavioral audit, which tests Claude across roughly 1,850 scenarios, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment",
+        "productivity": "We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests. It made fewer wrong decisions and resolved tickets faster"
       },
-      "reason": "Mid-tier model launch with benchmark tables, alignment audit results, safeguards, and distillation protections (llm). Extensive coding, document creation, support ticket, and enterprise workflow use cases (productivity). Biology is limited to a safeguards paragraph; no substantive life-sciences content."
+      "reason": "Model launch covering benchmarks, alignment testing, cyber/biology safeguards and distillation defenses (llm), with extensive coding, support-ticket, finance and knowledge-work use cases (productivity). Life sciences appears only via safeguard mentions and a customer sector reference, not as a substantive subject."
     }
   },
   "b0e284183065467e6e46": {
@@ -23751,13 +23751,13 @@
     }
   },
   "a989f1582084d0cf153c": {
-    "input_hash": "447c9f20eea98a0a7d73244984af372247c8bd3838cb3af63ef8de5254dde931",
-    "source_content_hash": "21b3d7ae32a1585f28f44a7095b2876c0904231812448f7e6698bd6d6a8ea88a",
+    "input_hash": "90fdd6e432a99017a139e4fb499e98ebb1f065516c7fa799b170978c5b6a0c29",
+    "source_content_hash": "583bb737340f5923c62ea0f3a5b34ffa2236442df952d73c49aea59fd58cb9c9",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-13T12:53:20+00:00",
+    "checked_at": "2026-12-22T07:22:01+00:00",
     "result": {
       "article_id": "a989f1582084d0cf153c",
       "tags": [
@@ -23766,21 +23766,21 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox.",
-        "productivity": "A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust",
-        "life-sciences": "Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure."
+        "llm": "We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways",
+        "productivity": "A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster",
+        "life-sciences": "Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure"
       },
-      "reason": "A model launch announcement centrally about model capabilities, evaluations, and alignment/safety testing (llm). Coding and software-development workflows, migrations, SQL, and security audits are substantive productivity uses. A detailed protein-folding/capsid section with gene-therapy applications is a substantial standalone life-sciences subject."
+      "reason": "Frontier model release with detailed benchmark, alignment, sandbox-escape and safeguard sections (llm). Coding migrations, hardware design, legal and finance analysis workflows (productivity). Protein capsid folding for gene therapy delivery plus protein design benchmarks and life sciences verification provide substantive biomedical content."
     }
   },
   "cdb1d51fae0431106fed": {
-    "input_hash": "b653c309c13f4dc7fea86eb28703a7de66f6b25f626fb025a4d71cacdab53efc",
-    "source_content_hash": "ac56865f88d72fc18bbb72ff551f6b926231841147d77496465688f88fc4485e",
+    "input_hash": "a7cba7a1d9c7c0390b5d28cdcb1cd1d9e81d18387c1125d4ff7838778ad346ff",
+    "source_content_hash": "cf1d988500f3afbb9111be17dee98d60358a60c93820f4073f87a18d4cfd4e6f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-13T12:53:20+00:00",
+    "checked_at": "2026-12-22T07:22:01+00:00",
     "result": {
       "article_id": "cdb1d51fae0431106fed",
       "tags": [
@@ -23788,10 +23788,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5.",
-        "productivity": "We mostly test the smaller, more efficient models, and Claude Haiku 5.5 got the best score we’ve seen on this suite yet, at 92.8%"
+        "llm": "Claude Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5. In particular, we found far fewer instances of misaligned behavior",
+        "productivity": "We ran 400 queries, and Claude Haiku 5.5 was a statistically significant improvement over Haiku 4.5: 0.84 vs. 0.76"
       },
-      "reason": "A model launch with detailed benchmarks, pricing, alignment and safeguards discussion makes llm the core subject. Multiple customer sections describe concrete work deployments (document Q&A, CRM audits, coding subagents), supporting productivity. The biology safeguards mention is a passing policy note, not substantive life-sciences coverage."
+      "reason": "Small-model launch with benchmarks, effort settings, alignment and safeguards (llm), plus concrete high-volume work uses like document Q&A, CRM audits, subagents and summarization (productivity). Biology appears only in safeguard descriptions, not a substantive subject."
     }
   },
   "4132eb3adfd532bf4a25": {
@@ -46348,13 +46348,13 @@
     }
   },
   "e7232d52f37fd859a2ad": {
-    "input_hash": "d83adb0f59077c2336a3db3495164d2c1bdf4806ea9e4a65323cd028520091ea",
-    "source_content_hash": "bc87e1dcbfa3ba9fd24dcc14e5f545a2c10f6628aa45fbe7d25a1a282342ed6e",
+    "input_hash": "d98a791b6062c408cd3049fb935d4b85c8ccc8f8c45c986468d4ebaea1e35c08",
+    "source_content_hash": "adb0c1dff49ceddcec87848171bf72513d9c12b07fd5f70cadeb6d87cf155623",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-13T12:54:41+00:00",
+    "checked_at": "2026-12-22T07:22:01+00:00",
     "result": {
       "article_id": "e7232d52f37fd859a2ad",
       "tags": [
@@ -46363,11 +46363,11 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "Claude Fable 5.1 and Claude Mythos 5.1 are the same model, but with different levels of safeguards",
-        "productivity": "Fable 5.1 sets a new standard for coding, knowledge work, and long-running problem-solving tasks",
+        "llm": "Claude Fable 5.1 and Claude Mythos 5.1. They’re the world’s most advanced models for coding and knowledge work",
+        "productivity": "Claude Fable 5.1 sets a new standard for coding, knowledge work, and long-running problem-solving tasks",
         "life-sciences": "Mythos 5.1 proved able to design very high-affinity binders"
       },
-      "reason": "A model-release announcement with substantial technical detail: benchmarks, safeguards, alignment and red-team evaluations (llm); extensive coding, enterprise workflow, and knowledge-work use cases with customer evaluations (productivity); and a dedicated scientific research section covering protein binder design, GPU-kernel optimization for computational biology, plus detailed chemical/biological risk testing and a Life Sciences access program (life-sciences). All three are central, standalone subjects, not passing mentions."
+      "reason": "Model launch with benchmarks, safeguards, alignment and anti-distillation coverage (llm). Coding, incident investigation, finance and knowledge-work workflows are substantive (productivity). Dedicated sections on protein binder design, computational biology GPU optimization, and chemical/biological risk evaluations make life-sciences substantial."
     }
   },
   "cd349dc891ab2a343d16": {

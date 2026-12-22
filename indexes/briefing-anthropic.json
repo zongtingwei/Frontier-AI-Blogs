@@ -1,20 +1,49 @@
 {
-  "generated_at": "2026-12-22T07:05:42+00:00",
+  "generated_at": "2026-12-22T07:24:01+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-22T06:48:33+00:00",
-    "finished_at": "2026-12-22T06:52:07+00:00",
+    "started_at": "2026-12-22T07:12:28+00:00",
+    "finished_at": "2026-12-22T07:15:55+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11303,
-    "archived": 11303,
+    "discovered": 11304,
+    "archived": 11304,
     "pending": 0,
     "new": 0,
-    "updated": 0,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "a989f1582084d0cf153c",
+      "source": "anthropic",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "description": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
+      "published_at": "2026-11-09",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-22T07:15:39+00:00",
+      "canonical_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "content_hash": "583bb737340f5923c62ea0f3a5b34ffa2236442df952d73c49aea59fd58cb9c9",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/a989f1582084d0cf153c",
+      "word_count": 6243,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/a989f1582084d0cf153c/README.md",
+      "summary_en_path": "articles/anthropic/2026/a989f1582084d0cf153c/README.en.md"
+    },
     {
       "id": "ffed4729e9a09a61da39",
       "source": "claude",
@@ -333,6 +362,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
       "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
+    },
+    {
+      "id": "5685e97eef09b169923c",
+      "source": "anthropic",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:03+00:00",
+      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "content_hash": "2f2fb6fa0c61d033a82fae881fa8510bcf4ec23dc25dbe70d7cec02aed520533",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/5685e97eef09b169923c",
+      "word_count": 7007,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5685e97eef09b169923c/README.md",
+      "summary_en_path": "articles/anthropic/2026/5685e97eef09b169923c/README.en.md"
     },
     {
       "id": "3b62ea3bd715c578ca2b",
@@ -1027,60 +1084,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ca6e11cf433615c07d10/README.md",
       "summary_en_path": "articles/anthropic/2026/ca6e11cf433615c07d10/README.en.md"
-    },
-    {
-      "id": "c8d2eaccbab4873387da",
-      "source": "claude",
-      "title": "How to evaluate new models: four best practices from six teams",
-      "description": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:32+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-      "content_hash": "f53d69accc55df5df7ba1ff71055bcfd26f0a5ebb28e270de5f3782e44be27f8",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/c8d2eaccbab4873387da",
-      "word_count": 1929,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c8d2eaccbab4873387da/README.md",
-      "summary_en_path": "articles/anthropic/2026/c8d2eaccbab4873387da/README.en.md"
-    },
-    {
-      "id": "c869d974daff0290c539",
-      "source": "claude",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "description": "Companies building products on Claude can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, now in beta.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:33+00:00",
-      "canonical_url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
-      "content_hash": "08be85b7e52df9010a633f4b101ebcae87c258fc798cb78ba9816ce9d458c46f",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/c869d974daff0290c539",
-      "word_count": 102,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c869d974daff0290c539/README.md",
-      "summary_en_path": "articles/anthropic/2026/c869d974daff0290c539/README.en.md"
     }
   ],
   "report_candidates": [

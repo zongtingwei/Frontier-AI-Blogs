@@ -1,22 +1,52 @@
 {
-  "checked_at": "2026-12-22T07:03:55+00:00",
-  "scope": "all",
-  "total": 11304,
-  "reviewed": 11304,
+  "checked_at": "2026-12-22T07:22:12+00:00",
+  "scope": "blogs",
+  "total": 10472,
+  "reviewed": 10472,
   "pending": 0,
-  "changed": 1,
+  "changed": 4,
   "topics": {
-    "llm": 3671,
-    "productivity": 6564,
-    "life-sciences": 545
+    "llm": 3052,
+    "productivity": 6460,
+    "life-sciences": 480
   },
   "changes": [
     {
-      "article_id": "bb58cd94e8ee78351d40",
-      "title": "Alignment Risk Update: December 2026",
+      "article_id": "e7232d52f37fd859a2ad",
+      "title": ":Claude: Fable 5.1 and Mythos 5.1",
       "before": [],
       "after": [
-        "llm"
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "a989f1582084d0cf153c",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "cdb1d51fae0431106fed",
+      "title": "Claude Haiku 5.5",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4e3ca8a95d36633072bd",
+      "title": "Claude Sonnet 5.5",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
       ]
     }
   ]

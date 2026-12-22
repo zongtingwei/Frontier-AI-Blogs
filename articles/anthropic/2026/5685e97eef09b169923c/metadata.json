@@ -1,0 +1,47 @@
+{
+  "id": "5685e97eef09b169923c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:03+00:00",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-21T22:35:36.183Z",
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T07:15:37+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "description": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2f2fb6fa0c61d033a82fae881fa8510bcf4ec23dc25dbe70d7cec02aed520533",
+  "word_count": 7007,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "last_checked_at": "2026-12-22T07:15:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+    "life-sciences": "Opus 5.6 has stronger biological research skills than any model we've released so far. To prevent misuse in biology, we've been applying safeguards"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T04:01:05+00:00",
+  "content_updated_at": "2026-12-22T04:01:05+00:00",
+  "path": "articles/anthropic/2026/5685e97eef09b169923c",
+  "classification_input_hash": "82a323e7d263530bd20198452014fdc425bbf3a758a1f559cfa4da2ac37522b5"
+}

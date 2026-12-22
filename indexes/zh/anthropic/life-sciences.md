@@ -8,32 +8,34 @@
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 36 |
+| [2026](#2026) | 39 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
-| [未标注日期](#未标注日期) | 26 |
+| [未标注日期](#未标注日期) | 23 |
 
 ## 2026
 
 <details>
-<summary>查看 36 篇博客</summary>
+<summary>查看 39 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 2 篇</summary>
+<summary><strong>2026-12</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | 2026&#8209;12&#8209;15 | [Claude Science 并入 Claude 网页与桌面端并支持协作共享](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.md) | [↗](https://claude.com/resources/articles/claude-science-easier-to-use-and-share) |
 | 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
 
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 4 篇</summary>
+<summary><strong>2026-11</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [Curative 用 Claude 智能体 Gwen 构建全国医疗服务提供者签约网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
+| 2026&#8209;11&#8209;09 | [Claude Fable 5.2 与 Mythos 5.2 发布：能力、价格与安全测试](../../../articles/anthropic/2026/a989f1582084d0cf153c/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) |
 | 2026&#8209;11&#8209;06 | [教AI构建科学模型：从Hodgkin-Huxley模型看建模三步骤](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) |
 | 2026&#8209;11&#8209;05 | [Anthropic报告：科研人员如何使用Claude进行科学发现](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) |
 | 2026&#8209;11&#8209;04 | [Anthropic 生物学实验室用 Claude 解析原核生物 vault 颗粒首个三维结构](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |
@@ -54,7 +56,7 @@
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 5 篇</summary>
+<summary><strong>2026-09</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -62,6 +64,7 @@
 | 2026&#8209;09&#8209;17 | [Claude 加速生物分子建模：优化30余个深度学习模型](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) |
 | 2026&#8209;09&#8209;17 | [推出生命科学验证计划](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.md) | [↗](https://www.anthropic.com/news/life-sciences-verification-program) |
 | 2026&#8209;09&#8209;17 | [生命科学验证计划面向团队和机构开放](../../../articles/anthropic/2026/2f585b484aa88d978058/README.md) | [↗](https://claude.com/changelog/life-sciences-verification-program) |
+| 2026&#8209;09&#8209;15 | [Claude Fable 5.1 与 Mythos 5.1 发布：编码与科研能力提升、降价及安全机制更新](../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) |
 | 2026&#8209;09&#8209;14 | [医疗机构如何用 Claude Tag 构建 Slack 人机协作团队](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.md) | [↗](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag) |
 
 </details>
@@ -234,15 +237,14 @@
 ## 未标注日期
 
 <details>
-<summary>查看 26 篇博客</summary>
+<summary>查看 23 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期（1–25 / 26）</strong> · 25 篇</summary>
+<summary><strong>未标注日期</strong> · 23 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [Wondr Health 借助 Claude 扩展可信健康辅导](../../../articles/anthropic/undated/fea63a299f36d92f4758/README.md) | [↗](https://claude.com/customers/wondr-health) |
-| — | [Claude Fable 5.1 与 Mythos 5.1 发布公告摘要](../../../articles/anthropic/undated/e7232d52f37fd859a2ad/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) |
 | — | [Benchling 通过 Amazon Bedrock 中的 Claude 辅助科研工作流](../../../articles/anthropic/undated/de477e1864b23b9cf46c/README.md) | [↗](https://claude.com/customers/benchling) |
 | — | [Claude Science 产品指南](../../../articles/anthropic/undated/dd35b0d0e3a26112b787/README.md) | [↗](https://claude.com/resources/guides/claude-science-product-guide) |
 | — | [Anthropic 2026年9月威胁情报报告：检测与遏制Claude滥用](../../../articles/anthropic/undated/d957d6c999575906f6dc/README.md) | [↗](https://www.anthropic.com/threat-intelligence-report-september-2026) |
@@ -250,11 +252,9 @@
 | — | [Bluenote 借助 Claude 构建生命科学运营智能体](../../../articles/anthropic/undated/d4e51d3045999faf31bf/README.md) | [↗](https://claude.com/customers/bluenote) |
 | — | [Banner Health 使用 Claude 平台减轻医生行政负担](../../../articles/anthropic/undated/c6b1d94f4d9a831254f5/README.md) | [↗](https://claude.com/customers/banner-health) |
 | — | [对话 Seth Hain：Epic 如何在内部推广 AI](../../../articles/anthropic/undated/b6222e500979fc32f6aa/README.md) | [↗](https://claude.com/customers/epic-systems) |
-| — | [Claude Fable 5.2 与 Mythos 5.2 发布：编程、推理与科学应用能力升级](../../../articles/anthropic/undated/a989f1582084d0cf153c/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) |
 | — | [癫痫基金会如何在组织工作中使用 Claude](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) |
 | — | [对话 IRC：将布基纳法索一线健康数据转化为行动](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) | [↗](https://claude.com/customers/irc-qa) |
 | — | [Elation Health 借助 Claude 加快病历信息获取](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) | [↗](https://claude.com/customers/elation-health) |
-| — | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | — | [BMS 客户案例：用 Claude 加速新药研发](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [神经网络回路研究进展：2024 年 9 月](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
@@ -266,14 +266,6 @@
 | — | [生命科学企业 AI 转型指南](../../../articles/anthropic/undated/10bd603906e8e1286cde/README.md) | [↗](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences) |
 | — | [Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) | [↗](https://claude.com/customers/carta-healthcare) |
 | — | [Qualified Health 与得克萨斯大学系统用 Claude 识别潜在救命治疗的适用患者](../../../articles/anthropic/undated/0e7381a83084546478f2/README.md) | [↗](https://claude.com/customers/qualified-health) |
-
-</details>
-
-<details>
-<summary><strong>未标注日期（26–26 / 26）</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | — | [神经回路研究动态：2025 年 7 月](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) |
 
 </details>

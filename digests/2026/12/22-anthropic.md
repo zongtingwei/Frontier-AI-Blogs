@@ -8,7 +8,7 @@
 <summary><strong>新增收录</strong> · 28 篇</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 19 篇</summary>
+<summary><strong>2026-12</strong> · 20 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -25,6 +25,7 @@
 | 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 默认要求数据保留](../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | 2026&#8209;12&#8209;21 | [接种式提示（inoculation prompting）效果更新：已在生产训练中移除全局提示](../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) |
 | 2026&#8209;12&#8209;21 | [Anthropic 更新 Claude 的宪法（v2 版）](../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 结构化输出行为变更](../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) | [↗](https://claude.com/changelog/structured-outputs-v2) |
@@ -74,19 +75,10 @@
 
 </details>
 
-<details>
-<summary><strong>未标注日期</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| — | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
-
-</details>
-
 </details>
 
 <details>
-<summary><strong>正文修订</strong> · 2 篇</summary>
+<summary><strong>正文修订</strong> · 6 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -98,11 +90,31 @@
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 1 篇</summary>
+<summary><strong>2026-11</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;09 | [Claude Fable 5.2 与 Mythos 5.2 发布：能力、价格与安全测试](../../../articles/anthropic/2026/a989f1582084d0cf153c/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;22 | [LLM 使大规模形式化软件验证成为可能：用 Claude 证明 123 个开源库的汇编级安全性质](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
+| 2026&#8209;10&#8209;07 | [Claude Haiku 5.5 发布：小型低价高速模型及配套定价调整](../../../articles/anthropic/2026/cdb1d51fae0431106fed/README.md) | [↗](https://www.anthropic.com/claude-haiku-5-5) |
+
+</details>
+
+<details>
+<summary><strong>2026-09</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;09&#8209;28 | [Claude Sonnet 5.5 发布：更快、更低成本的中端模型](../../../articles/anthropic/2026/4e3ca8a95d36633072bd/README.md) | [↗](https://www.anthropic.com/claude-sonnet-5-5) |
+| 2026&#8209;09&#8209;15 | [Claude Fable 5.1 与 Mythos 5.1 发布：编码与科研能力提升、降价及安全机制更新](../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) |
 
 </details>
 

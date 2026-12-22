@@ -8,32 +8,34 @@ Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 36 |
+| [2026](#2026) | 39 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
-| [Undated](#undated) | 26 |
+| [Undated](#undated) | 23 |
 
 ## 2026
 
 <details>
-<summary>View 36 blog posts</summary>
+<summary>View 39 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 2 blog posts</summary>
+<summary><strong>2026-12</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 and Claude Sonnet 5.6: Model Capabilities, Benchmarks, and Safety Guardrails](../../../articles/anthropic/2026/5685e97eef09b169923c/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Chinese](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) |
 | 2026&#8209;12&#8209;15 | [Making Claude Science easier to use and share](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.en.md) | [↗](https://claude.com/resources/articles/claude-science-easier-to-use-and-share) | [Chinese](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.md) |
 | 2026&#8209;12&#8209;15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.en.md) | [↗](https://www.anthropic.com/institute/scaling-agents) | [Chinese](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 4 blog posts</summary>
+<summary><strong>2026-11</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;10 | [How Curative is building a national provider network with agents on Claude](../../../articles/anthropic/2026/6f42239c080ae4968575/README.en.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) | [Chinese](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) |
+| 2026&#8209;11&#8209;09 | [Claude Fable 5.2 and Mythos 5.2: Capabilities, Pricing, and Safety Testing](../../../articles/anthropic/2026/a989f1582084d0cf153c/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) | [Chinese](../../../articles/anthropic/2026/a989f1582084d0cf153c/README.md) |
 | 2026&#8209;11&#8209;06 | [Teaching AI to Build Scientific Models](../../../articles/anthropic/2026/8a424d75a52656da5062/README.en.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) | [Chinese](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) |
 | 2026&#8209;11&#8209;05 | [Anthropic Report: How Researchers Use Claude for Scientific Discovery](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
 | 2026&#8209;11&#8209;04 | [Investigating vault particles with Claude](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | [Chinese](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) |
@@ -54,7 +56,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 5 blog posts</summary>
+<summary><strong>2026-09</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -62,6 +64,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;17 | [How Claude is uplifting biomolecular modeling](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.en.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) | [Chinese](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) |
 | 2026&#8209;09&#8209;17 | [Introducing the Life Sciences Verification Program](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.en.md) | [↗](https://www.anthropic.com/news/life-sciences-verification-program) | [Chinese](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.md) |
 | 2026&#8209;09&#8209;17 | [Life Sciences Verification Program opens to teams and institutions](../../../articles/anthropic/2026/2f585b484aa88d978058/README.en.md) | [↗](https://claude.com/changelog/life-sciences-verification-program) | [Chinese](../../../articles/anthropic/2026/2f585b484aa88d978058/README.md) |
+| 2026&#8209;09&#8209;15 | [Claude Fable 5.1 and Mythos 5.1: Improved Coding and Science Capabilities, Price Cuts, and Updated Safety Mechanisms](../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) | [Chinese](../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.md) |
 | 2026&#8209;09&#8209;14 | [How Healthcare Organizations Use Claude Tag](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.en.md) | [↗](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag) | [Chinese](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.md) |
 
 </details>
@@ -237,15 +240,14 @@ Expand a year, then a month to view blog posts.
 ## Undated
 
 <details>
-<summary>View 26 blog posts</summary>
+<summary>View 23 blog posts</summary>
 
 <details>
-<summary><strong>Undated (1–25 / 26)</strong> · 25 blog posts</summary>
+<summary><strong>Undated</strong> · 23 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Wondr Health scales trusted health coaching with Claude](../../../articles/anthropic/undated/fea63a299f36d92f4758/README.en.md) | [↗](https://claude.com/customers/wondr-health) | [Chinese](../../../articles/anthropic/undated/fea63a299f36d92f4758/README.md) |
-| — | [Announcing Claude Fable 5.1 and Mythos 5.1](../../../articles/anthropic/undated/e7232d52f37fd859a2ad/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) | [Chinese](../../../articles/anthropic/undated/e7232d52f37fd859a2ad/README.md) |
 | — | [Benchling accelerates scientific discovery with Claude in Amazon Bedrock](../../../articles/anthropic/undated/de477e1864b23b9cf46c/README.en.md) | [↗](https://claude.com/customers/benchling) | [Chinese](../../../articles/anthropic/undated/de477e1864b23b9cf46c/README.md) |
 | — | [Claude Science product guide](../../../articles/anthropic/undated/dd35b0d0e3a26112b787/README.en.md) | [↗](https://claude.com/resources/guides/claude-science-product-guide) | [Chinese](../../../articles/anthropic/undated/dd35b0d0e3a26112b787/README.md) |
 | — | [Anthropic Threat Intelligence Report, September 2026: Detecting and Countering Claude Misuse](../../../articles/anthropic/undated/d957d6c999575906f6dc/README.en.md) | [↗](https://www.anthropic.com/threat-intelligence-report-september-2026) | [Chinese](../../../articles/anthropic/undated/d957d6c999575906f6dc/README.md) |
@@ -253,11 +255,9 @@ Expand a year, then a month to view blog posts.
 | — | [Bluenote Powers Intelligent Agents for Life Sciences with Claude](../../../articles/anthropic/undated/d4e51d3045999faf31bf/README.en.md) | [↗](https://claude.com/customers/bluenote) | [Chinese](../../../articles/anthropic/undated/d4e51d3045999faf31bf/README.md) |
 | — | [Banner Health uses Claude-powered platform to reduce physician administrative burden](../../../articles/anthropic/undated/c6b1d94f4d9a831254f5/README.en.md) | [↗](https://claude.com/customers/banner-health) | [Chinese](../../../articles/anthropic/undated/c6b1d94f4d9a831254f5/README.md) |
 | — | [A conversation with Seth Hain about Epic&#x27;s internal AI adoption](../../../articles/anthropic/undated/b6222e500979fc32f6aa/README.en.md) | [↗](https://claude.com/customers/epic-systems) | [Chinese](../../../articles/anthropic/undated/b6222e500979fc32f6aa/README.md) |
-| — | [Claude Fable 5.2 and Mythos 5.2 Released: Upgrades in Coding, Reasoning, and Scientific Applications](../../../articles/anthropic/undated/a989f1582084d0cf153c/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) | [Chinese](../../../articles/anthropic/undated/a989f1582084d0cf153c/README.md) |
 | — | [How the Epilepsy Foundation Uses Claude Across the Organization](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.en.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) | [Chinese](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) |
 | — | [A conversation with IRC on turning frontline health data into action in Burkina Faso](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.en.md) | [↗](https://claude.com/customers/irc-qa) | [Chinese](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) |
 | — | [Elation Health delivers faster clinical insights with Claude](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.en.md) | [↗](https://claude.com/customers/elation-health) | [Chinese](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) |
-| — | [Claude Opus 5.6 and Claude Sonnet 5.6: Model Capabilities, Benchmarks, and Safety Guardrails](../../../articles/anthropic/undated/5685e97eef09b169923c/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Chinese](../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) |
 | — | [Speeding up new medicine discovery](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.en.md) | [↗](https://claude.com/customers/bristol-myers-squibb) | [Chinese](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) |
 | — | [Circuits Updates - September 2024](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.en.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) | [Chinese](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) |
 | — | [How Zingage automates care coordination for 400+ home care agencies with Claude](../../../articles/anthropic/undated/518636e51810e5fee529/README.en.md) | [↗](https://claude.com/customers/zingage) | [Chinese](../../../articles/anthropic/undated/518636e51810e5fee529/README.md) |
@@ -269,14 +269,6 @@ Expand a year, then a month to view blog posts.
 | — | [The Enterprise AI Transformation Guide for Life Sciences](../../../articles/anthropic/undated/10bd603906e8e1286cde/README.en.md) | [↗](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences) | [Chinese](../../../articles/anthropic/undated/10bd603906e8e1286cde/README.md) |
 | — | [Carta Healthcare reports cutting clinical data processing time by up to 66% with Claude](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.en.md) | [↗](https://claude.com/customers/carta-healthcare) | [Chinese](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) |
 | — | [Qualified Health and the University of Texas System use Claude to identify patients needing potentially life-saving care](../../../articles/anthropic/undated/0e7381a83084546478f2/README.en.md) | [↗](https://claude.com/customers/qualified-health) | [Chinese](../../../articles/anthropic/undated/0e7381a83084546478f2/README.md) |
-
-</details>
-
-<details>
-<summary><strong>Undated (26–26 / 26)</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | — | [Circuits Updates - July 2025](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.en.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) | [Chinese](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) |
 
 </details>

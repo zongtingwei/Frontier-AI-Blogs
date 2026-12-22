@@ -7,7 +7,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 ## Newly archived · 28
 
 <details>
-<summary><strong>2026-12</strong> · 19 blog posts</summary>
+<summary><strong>2026-12</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -24,6 +24,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;21 | [Anthropic&#x27;s Alignment Evaluations: Four Types and Their Limitations](../../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.en.md) | [↗](https://alignment.anthropic.com/training/evaluations) | [Chinese](../../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) |
 | 2026&#8209;12&#8209;21 | [Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/962be7f3f9979746fba2/README.en.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) | [Chinese](../../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 requires data retention by default](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.en.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) | [Chinese](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 and Claude Sonnet 5.6: Model Capabilities, Benchmarks, and Safety Guardrails](../../../../articles/anthropic/2026/5685e97eef09b169923c/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Chinese](../../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) |
 | 2026&#8209;12&#8209;21 | [An update on inoculation prompting](../../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.en.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) | [Chinese](../../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) |
 | 2026&#8209;12&#8209;21 | [Updating Claude&#x27;s constitution](../../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.en.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) | [Chinese](../../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) |
 | 2026&#8209;12&#8209;21 | [Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.en.md) | [↗](https://claude.com/changelog/structured-outputs-v2) | [Chinese](../../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) |
@@ -73,16 +74,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-<details>
-<summary><strong>Undated</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| — | [Claude Opus 5.6 and Claude Sonnet 5.6: Model Capabilities, Benchmarks, and Safety Guardrails](../../../../articles/anthropic/undated/5685e97eef09b169923c/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Chinese](../../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) |
-
-</details>
-
-## Revised blog posts · 2
+## Revised blog posts · 6
 
 <details>
 <summary><strong>2026-12</strong> · 1 blog post</summary>
@@ -94,10 +86,30 @@ English summaries and archived originals. Chinese summaries are linked separatel
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 1 blog post</summary>
+<summary><strong>2026-11</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;09 | [Claude Fable 5.2 and Mythos 5.2: Capabilities, Pricing, and Safety Testing](../../../../articles/anthropic/2026/a989f1582084d0cf153c/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-2) | [Chinese](../../../../articles/anthropic/2026/a989f1582084d0cf153c/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;22 | [LLMs Make Formal Software Verification Feasible at Much Larger Scale: Using Claude to Prove Assembly-Level Security Properties for 123 Open Source Libraries](../../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
+| 2026&#8209;10&#8209;07 | [Claude Haiku 5.5 released: a small, low-cost, fast model with pricing changes](../../../../articles/anthropic/2026/cdb1d51fae0431106fed/README.en.md) | [↗](https://www.anthropic.com/claude-haiku-5-5) | [Chinese](../../../../articles/anthropic/2026/cdb1d51fae0431106fed/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-09</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;09&#8209;28 | [Claude Sonnet 5.5: A Faster, Cheaper Mid-Tier Model](../../../../articles/anthropic/2026/4e3ca8a95d36633072bd/README.en.md) | [↗](https://www.anthropic.com/claude-sonnet-5-5) | [Chinese](../../../../articles/anthropic/2026/4e3ca8a95d36633072bd/README.md) |
+| 2026&#8209;09&#8209;15 | [Claude Fable 5.1 and Mythos 5.1: Improved Coding and Science Capabilities, Price Cuts, and Updated Safety Mechanisms](../../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) | [Chinese](../../../../articles/anthropic/2026/e7232d52f37fd859a2ad/README.md) |
 
 </details>

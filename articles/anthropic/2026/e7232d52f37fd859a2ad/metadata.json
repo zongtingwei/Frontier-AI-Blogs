@@ -1,0 +1,48 @@
+{
+  "id": "e7232d52f37fd859a2ad",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09T21:21:39.000Z",
+  "last_attempt_at": "2026-12-22T07:15:37+00:00",
+  "title": ":Claude: Fable 5.1 and Mythos 5.1",
+  "published_at": "2026-09-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "description": "Our most advanced models for coding and knowledge work. Their research capabilities also offer an early glimpse of how AI models will contribute to scientific progress.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "adb0c1dff49ceddcec87848171bf72513d9c12b07fd5f70cadeb6d87cf155623",
+  "word_count": 5201,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Fable 5.1 and Claude Mythos 5.1. They’re the world’s most advanced models for coding and knowledge work",
+    "productivity": "Claude Fable 5.1 sets a new standard for coding, knowledge work, and long-running problem-solving tasks",
+    "life-sciences": "Mythos 5.1 proved able to design very high-affinity binders"
+  },
+  "classification_method": "semantic_topics_v2",
+  "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "last_checked_at": "2026-12-22T07:15:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:55+00:00",
+  "content_updated_at": "2026-12-22T07:15:39+00:00",
+  "path": "articles/anthropic/2026/e7232d52f37fd859a2ad",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "aliases": [],
+  "resource_links": [],
+  "classification_input_hash": "d98a791b6062c408cd3049fb935d4b85c8ccc8f8c45c986468d4ebaea1e35c08"
+}
