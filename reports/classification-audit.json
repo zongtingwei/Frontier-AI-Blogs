@@ -1,53 +1,14 @@
 {
-  "checked_at": "2026-12-22T07:22:12+00:00",
-  "scope": "blogs",
-  "total": 10472,
-  "reviewed": 10472,
+  "checked_at": "2026-12-22T07:31:15+00:00",
+  "scope": "all",
+  "total": 11304,
+  "reviewed": 11304,
   "pending": 0,
-  "changed": 4,
+  "changed": 0,
   "topics": {
-    "llm": 3052,
-    "productivity": 6460,
-    "life-sciences": 480
+    "llm": 3671,
+    "productivity": 6564,
+    "life-sciences": 545
   },
-  "changes": [
-    {
-      "article_id": "e7232d52f37fd859a2ad",
-      "title": ":Claude: Fable 5.1 and Mythos 5.1",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "a989f1582084d0cf153c",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "cdb1d51fae0431106fed",
-      "title": "Claude Haiku 5.5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4e3ca8a95d36633072bd",
-      "title": "Claude Sonnet 5.5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    }
-  ]
+  "changes": []
 }
