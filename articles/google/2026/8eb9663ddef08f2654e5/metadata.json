@@ -65,8 +65,13 @@
     "checked_at": "2026-12-22T04:03:33+00:00"
   },
   "content_updated_at": "2026-12-22T04:03:33+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-22T04:03:33+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated Gemini Helium across a range of benchmarks, including general capabilities, agentic coding, knowledge work, multimodal understanding, long-context, and science and reasoning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-22T04:03:33+00:00",
+  "classification_input_hash": "01b5f8f0b94a1302b341ebcc3a91317ac2ca78012ad883bba6092d5a250b16c1"
 }

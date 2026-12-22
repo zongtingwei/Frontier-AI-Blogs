@@ -1,30 +1,30 @@
 ---
 article_id: b29cd02dde08de0185eb
-source_content_hash: f60d50ffb76a957b7d1f0c1b6be1a955899e51edb4a2b40ab918731f66aac23c
-source_summary_hash: be43535c7598f9ef7ebfdffa9c654d83eeec629b50a4090f00c30f7cc1ae505c
-generated_at: '2026-12-03T02:26:27+00:00'
+source_content_hash: 8e7af4d28c24a00256b75d3c88d05554118ebb9347d2ed13eacb0062596c77c2
+source_summary_hash: 43080e19eae1ebf7ca3c1c3e1e3c4c334e8598f8c5d8e3722ae452c88f6f1075
+generated_at: '2026-12-22T05:58:37+00:00'
 language: en
 method: faithful_translation
-model: k3.1-pro-highspeed
-source_anchor: Across the 19 studied departments, the correlation between capability
-  growth and usage growth was 0.34.
+model: glm-5.3-flash
+source_anchor: Business users now send three times as many requests to large reasoning
+  models as they did seven months ago.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T02:27:13+00:00'
-  input_hash: 6db1d812261e0fede5032f429dfd4d651e172642bbaeae93aec4e7f33034d409
+  checked_at: '2026-12-22T05:59:43+00:00'
+  input_hash: b6fe8fbf8a5656297b78576481a9a20ade3eeda259f16d55a1cac1f50c7a6da0
 ---
 
-# The Demand for Frontier Intelligence
+# The demand for frontier intelligence
 
-An OpenAI economic research report analyzed enterprise usage around three model releases that year. From April 20 to November 22, weekly frontier-model requests per active enterprise user in the sample rose 3.5-fold, while requests across all models rose 1.4-fold; technical fields such as engineering and IT used frontier models more frequently. After classifying GDPval tasks by department, the study found that larger evaluation gains from GPT-5.5 to GPT-5.6 generally coincided with faster growth in the frontier-model usage share, with a correlation of 0.34 between capability growth and usage growth across 19 departments.
+An OpenAI economic research team analyzed changes in enterprise user behavior around the releases of GPT-5.5 (April), GPT-5.6 (July), and GPT-6 (early September). From April 20 to November 22, weekly frontier-model requests per active business user grew 3.5x while overall requests grew 1.4x; technical fields like engineering and IT used frontier models more often (e.g., research departments sent 1.18x the message share of the average business user). Across 19 departments, GPT-5.6's capability gains on the GDPval benchmark correlated 0.34 with growth in frontier-model usage share.
 
 ## Practical use
 
-The findings can inform comparisons of model demand across enterprise departments, model selection, and demand forecasting by linking task evaluation results with changes in actual usage.
+Useful for understanding enterprise demand trends for reasoning models, usage differences across technical roles, and how strongly benchmark improvements track real usage growth; GDPval's department-level task breakdown can serve as a reference for analyzing how model capabilities are distributed.
 
 ## Evidence and limitations
 
-The results are OpenAI’s observations of a sample of enterprise users, and industry and department comparisons cover only the subset that could be matched and classified. The correlation does not establish causation or demonstrate productivity gains, and benchmark performance cannot explain all usage changes.
+Data comes from OpenAI's own sample and official reports, covering only its business users. GDPval measures self-contained professional tasks, which differ from more open-ended real knowledge work; the 0.34 correlation shows benchmarks don't fully explain usage changes, and this is an observational association, not a causal conclusion.
 
 [Source](https://openai.com/index/the-demand-for-frontier-intelligence)

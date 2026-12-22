@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Design it: Start with a description, photo, sketch, or CAD file. Ask Claude for changes, or adjust the model yourself."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:07+00:00",
   "content_updated_at": "2026-12-22T04:01:07+00:00",
-  "path": "articles/anthropic/2026/e2d79a2f442ebfbebedb"
+  "path": "articles/anthropic/2026/e2d79a2f442ebfbebedb",
+  "classification_input_hash": "e16945d17293ae4005f156b5d74883b26c31f9ce4fabf119d9a012df65a67f7c"
 }

@@ -33,10 +33,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:04+00:00",
   "content_updated_at": "2026-12-22T04:01:04+00:00",
-  "path": "articles/google/2026/f4ae65540302e79dac62"
+  "path": "articles/google/2026/f4ae65540302e79dac62",
+  "classification_input_hash": "de6f696cdc08a641f1ddcb93c6329121dd616338a8dcc3d26319c4642defab92"
 }

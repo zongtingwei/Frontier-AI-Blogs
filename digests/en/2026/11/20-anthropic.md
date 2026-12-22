@@ -15,6 +15,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;22 | [LLMs are making formal software verification feasible at a much larger scale](../../../../articles/anthropic/2026/f6a301346a05e615cdbc/original.md) | [↗](https://www.anthropic.com/research/formal-verification) | — |
+| 2026&#8209;10&#8209;22 | [LLMs Make Formal Software Verification Feasible at Much Larger Scale: Using Claude to Prove Assembly-Level Security Properties for 123 Open Source Libraries](../../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
 
 </details>

@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
   "content_updated_at": "2026-12-22T04:01:08+00:00",
-  "path": "articles/openai/2026/d83a856607b58afde171"
+  "path": "articles/openai/2026/d83a856607b58afde171",
+  "classification_input_hash": "d03fa62b9c7f8fe7e452ff4b036cc3adf6e2d3360b0059180f058f71cbe30f43"
 }

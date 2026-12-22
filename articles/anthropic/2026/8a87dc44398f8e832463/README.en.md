@@ -4,14 +4,14 @@
 
 Published: 2026-12-16
 
-The blog argues that Claude Code best practices have shifted from writing good prompts to configuring the environment. It covers four areas: cleaning stale emphasis instructions from CLAUDE.md and running /doctor prompt-audit; replacing per-action approval with an auto mode classifier plus deny rules; enforcing code quality with acceptance tests, a verify skill, Stop hooks, and CI; and orchestrating tasks via the Projects coordinator or multi-session setups. It also details specific configurations such as sandboxing command side effects, isolated cloud session environments, and CODEOWNERS protection for test files.
+The blog argues that Claude Code best practices have shifted from prompting to environment setup, covering onboarding, approvals, checks, and orchestration for long-running sessions. It explains cleaning outdated CLAUDE.md instructions with /doctor prompt-audit, configuring autoMode settings and deny rules, isolating risk via sandboxing or cloud sessions, having Claude self-verify with acceptance tests, Stop hooks, and scripts/check.sh, gating merges with CI, CODEOWNERS, and Claude Code Review, and using Projects main sessions to orchestrate multiple threads.
 
 ## Practical use
 
-Readers can follow the steps directly to configure a repository—trim instruction files, set up autoMode and deny rules, write check.sh and on-stop.sh hooks, and configure CI and code review—so unsupervised long-running sessions run safely and produce code that passes checks; the post ends with a complete paste-ready configuration prompt.
+Readers can follow step-by-step instructions to audit and clean CLAUDE.md, tighten permissions and sandboxing, set up Stop hooks and CI checks, enabling safer unattended long-running Claude Code sessions that produce code passing checks. The post ends with a complete configuration prompt that can be pasted directly into a session.
 
 ## Evidence and limitations
 
-Some features are conditional: cloud sessions require Pro/Max/Ultra/Team/Enterprise subscriptions, Projects is in beta, scheduled tasks are a research preview, native Windows lacks sandboxing, and Linux requires bubblewrap and socat. The blog acknowledges sandboxing is not a security boundary and auto mode reduces but does not eliminate risk; the auto mode versus manual approval comparison comes from an injected-dangerous-command experiment with 1,053 paid testers and may not reflect real-world occurrence in normal sessions.
+All reported figures are company-reported: in an experiment with 1,053 paid testers, only about 14% detected dangerous commands, and auto mode blocked 89%; that test only measured detecting a single planted command, not real-world blocking rates in everyday sessions. The sandbox is not a security boundary and malicious code may still bypass it, Bash rules match only command text, cloud threads do not load repo deny rules and hooks, and some features (Projects, PR Steward, Claude Approvals, scheduled tasks) are beta or research preview, so settings should be checked against current documentation.
 
 [Source](https://claude.dev/blog/rethinking-claude-code-best-practices)

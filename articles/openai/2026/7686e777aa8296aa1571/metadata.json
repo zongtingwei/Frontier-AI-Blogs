@@ -40,10 +40,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort.",
+    "productivity": "Working with GPT‑Ada in Codex, we created and animated it in four hours."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:06+00:00",
   "content_updated_at": "2026-12-22T04:01:06+00:00",
-  "path": "articles/openai/2026/7686e777aa8296aa1571"
+  "path": "articles/openai/2026/7686e777aa8296aa1571",
+  "classification_input_hash": "ee39690b8f5beae01a7d3dc13db77eed7700ec9344f22ce32740aa7b11c4dc71"
 }

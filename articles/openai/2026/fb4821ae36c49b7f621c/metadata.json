@@ -1,0 +1,69 @@
+{
+  "id": "fb4821ae36c49b7f621c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Frontier de Sitter model in M theory",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2612.30255",
+  "canonical_url": "https://arxiv.org/pdf/2612.30255",
+  "final_url": "https://arxiv.org/pdf/2612.30255",
+  "aliases": [
+    "https://arxiv.org/pdf/2612.30255"
+  ],
+  "published_at": "2026-12-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/fb4821ae36c49b7f621c",
+  "content_hash": "0d219790c1bc4ea81fa41a9ba4b4f86d18b876b36dfe04cc038cc35cce227829",
+  "file_hash": "83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164",
+  "file_path": "files/83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164.pdf",
+  "pages": 121,
+  "extraction_quality": {
+    "pages": 121,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164",
+      "content_hash": "0d219790c1bc4ea81fa41a9ba4b4f86d18b876b36dfe04cc038cc35cce227829",
+      "path": "files/83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164.pdf",
+      "archived_at": "2026-12-22T05:56:00+00:00"
+    }
+  ],
+  "word_count": 64226,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-22T04:03:23+00:00",
+  "first_archived_at": "2026-12-22T05:56:00+00:00",
+  "last_checked_at": "2026-12-22T05:56:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-ada-physics"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "2 OpenAI",
+    "reason": "Author Eva Silverstein is affiliated with OpenAI; the other authors are affiliated with academic or research institutions not in the valid company list.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-22T05:56:00+00:00"
+  },
+  "content_updated_at": "2026-12-22T05:56:00+00:00",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Together with various AI models including Astra, we developed the argument further, working through the model setup and ϕ stabilization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-22T05:56:00+00:00",
+  "classification_input_hash": "1260bb3f6e25eaaa0ba5070f5a73c4fc05dfd687310bae447e06b45506323ffe"
+}

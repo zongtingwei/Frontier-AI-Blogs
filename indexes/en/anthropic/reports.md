@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/anthropic/reports.md)
 
-**162 reports** · PDFs, original text and bilingual summaries
+**163 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://www.anthropic.com/system-cards)
 
@@ -17,7 +17,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12 | [Claude Opus 5.6 and Sonnet 5.6 System Card](../../../articles/anthropic/undated/94d252c179ad6de59711/original.md) | Other | [PDF](../../../articles/anthropic/undated/94d252c179ad6de59711/files/50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49.pdf?raw=1) |
+| 2026-12 | [Claude Opus 5.6 and Sonnet 5.6 System Card: CB-2 determination, cyber evaluations, and safety alignment assessments](../../../articles/anthropic/undated/94d252c179ad6de59711/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/94d252c179ad6de59711/files/50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49.pdf?raw=1) |
 | 2026-11-09 | [Claude Fable 5.2 and Claude Mythos 5.2 System Card: Capability, Safety, and Alignment Evaluations](../../../articles/anthropic/2026/3329cb4066045adc924f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
 | 2026-10-07 | [Claude Haiku 5.5 System Card: Model Safety and Capability Evaluations](../../../articles/anthropic/2026/64f682d56dcdee02080e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/64f682d56dcdee02080e/files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf?raw=1) |
 | 2026-09-22 | [Claude Opus 5.5 System Card: Capability Evaluations and Risk Classification](../../../articles/anthropic/2026/b473df8343ee14147808/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
@@ -112,11 +112,12 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 41 reports</summary>
+<summary><strong>2026</strong> · 42 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf?raw=1) |
+| 2026-12-10 | [AI R&D Risk Update: December 2026](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf?raw=1) |
 | 2026-12-09 | [Appendix: The political economy of multi-agent governance](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
 | 2026-11-14 | [Evaluating and Improving Natural Language Autoencoders](../../../articles/anthropic/2026/71ce06f7754d39f2f653/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/71ce06f7754d39f2f653/files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf?raw=1) |
 | 2026-11-08 | [Multi-agent organizations may improve task performance while reducing adherence to behavioral standards](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |

@@ -1,0 +1,69 @@
+{
+  "id": "cdeb7af44506f2328bcd",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI R&D Risk Update: December 2026",
+  "description": null,
+  "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+  "canonical_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+  "final_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+  "aliases": [
+    "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+  ],
+  "published_at": "2026-12-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/cdeb7af44506f2328bcd",
+  "content_hash": "7161470b55f42173b1205cd45a9a55305899ab1b27014e1c88810a4546af02cd",
+  "file_hash": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+  "file_path": "files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf",
+  "pages": 49,
+  "extraction_quality": {
+    "pages": 49,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+      "content_hash": "7161470b55f42173b1205cd45a9a55305899ab1b27014e1c88810a4546af02cd",
+      "path": "files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf",
+      "archived_at": "2026-12-22T05:56:07+00:00"
+    }
+  ],
+  "word_count": 16314,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-22T04:03:23+00:00",
+  "first_archived_at": "2026-12-22T05:56:07+00:00",
+  "last_checked_at": "2026-12-22T05:56:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "https://www.anthropic.com/research/ai-changing-ai-research"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-22T05:56:07+00:00"
+  },
+  "content_updated_at": "2026-12-22T05:56:07+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "risk implications of a recently developed internal model (“Model 7”) that crosses our Responsible Scaling Policy’s (RSP) threshold1 for “Automated R&D in key domains.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-22T05:56:07+00:00",
+  "classification_input_hash": "c57ac5122100eaebae6d6b27562e21a5cb380521f8d272ea7e6d9d8edc0e652a"
+}

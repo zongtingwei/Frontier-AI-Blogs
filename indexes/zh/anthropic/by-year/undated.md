@@ -4,14 +4,14 @@
 
 [Anthropic 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/anthropic/by-year/undated.md)
 
-**421 篇博客** · 中文摘要与原文链接
+**422 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 274 |
-| [💼 办公与生产力](#productivity) | 322 |
-| [🧬 生物医药与生命科学](#life-sciences) | 24 |
-| [📁 其他博客](#other) | 10 |
+| [🧠 大模型技术与能力](#llm) | 275 |
+| [💼 办公与生产力](#productivity) | 323 |
+| [🧬 生物医药与生命科学](#life-sciences) | 26 |
+| [📁 其他博客](#other) | 9 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -20,7 +20,7 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期（1–25 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -86,7 +86,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -119,7 +119,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -152,7 +152,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -185,7 +185,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -218,7 +218,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -251,7 +251,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -260,6 +260,7 @@
 | — | [金融服务行业自主 AI 智能体构建指南](../../../../articles/anthropic/undated/5773ef2442a8d552b93b/README.md) | [↗](https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents) |
 | — | [叠加、记忆与双重下降](../../../../articles/anthropic/undated/577050e8b91f97b665d9/README.md) | [↗](https://transformer-circuits.pub/2023/toy-double-descent/index.html) |
 | — | [Otter 借助 Claude 将会议转化为持续积累的组织知识](../../../../articles/anthropic/undated/571f9a8f76c9e33090d4/README.md) | [↗](https://claude.com/customers/otter) |
+| — | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | — | [Caylent 基于 Claude Agent SDK 将数据库迁移工期从数月压缩至数天](../../../../articles/anthropic/undated/55febd251594eefb2e9b/README.md) | [↗](https://claude.com/customers/caylent) |
 | — | [Perplexity 借助 Claude 提供带来源的相关搜索回答](../../../../articles/anthropic/undated/55e2e5da76cf4354ce86/README.md) | [↗](https://claude.com/customers/perplexity) |
 | — | [Anthropic 模型新闻索引](../../../../articles/anthropic/undated/54d412c8975d9cc405e9/README.md) | [↗](https://www.anthropic.com/news/models) |
@@ -279,15 +280,15 @@
 | — | [癫痫基金会借助 Claude 将多年专家内容转化为个性化助手](../../../../articles/anthropic/undated/462b77b0bcbc2ab50c3d/README.md) | [↗](https://claude.com/customers/epilepsy-foundation) |
 | — | [电路研究进展：2023年7月](../../../../articles/anthropic/undated/4602dbc069544ed8331e/README.md) | [↗](https://transformer-circuits.pub/2023/july-update/index.html) |
 | — | [分布式表示：组合与叠加](../../../../articles/anthropic/undated/45de0d66138eb0c41e14/README.md) | [↗](https://transformer-circuits.pub/2023/superposition-composition/index.html) |
-| — | [分阶段模型差异分析](../../../../articles/anthropic/undated/45d11625eb45b7a731ae/README.md) | [↗](https://transformer-circuits.pub/2024/model-diffing/index.html) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [分阶段模型差异分析](../../../../articles/anthropic/undated/45d11625eb45b7a731ae/README.md) | [↗](https://transformer-circuits.pub/2024/model-diffing/index.html) |
 | — | [Juno 用 Claude 帮慢性病患者追踪症状模式（案例研究）](../../../../articles/anthropic/undated/45124c931e7073474cba/README.md) | [↗](https://claude.com/customers/juno) |
 | — | [FutureHouse 借助 Claude 构建科学发现智能体](../../../../articles/anthropic/undated/44dcca8b38a44a01a431/README.md) | [↗](https://claude.com/customers/futurehouse) |
 | — | [自动化研究助手能够隐蔽地故意降低表现](../../../../articles/anthropic/undated/43ddbcc5294394d395ce/README.md) | [↗](https://alignment.anthropic.com/2025/automated-researchers-sandbag) |
@@ -312,15 +313,15 @@
 | — | [J++ lens：改进的 Jacobian 可解释性读出方法](../../../../articles/anthropic/undated/303c7f3dc85f3c3be420/README.md) | [↗](https://transformer-circuits.pub/2026/october-update/index.html) |
 | — | [电路研究进展：2023年5月](../../../../articles/anthropic/undated/3028b7c225dfa3a6f8ac/README.md) | [↗](https://transformer-circuits.pub/2023/may-update/index.html) |
 | — | [Eve Legal 借助 Claude 帮助原告律所将和解时间最多缩短60天](../../../../articles/anthropic/undated/2f4b5add3326d300c698/README.md) | [↗](https://claude.com/customers/eve-legal) |
-| — | [You.com 借助 Claude 增强搜索与生产力](../../../../articles/anthropic/undated/2dd60b354003b80e519e/README.md) | [↗](https://claude.com/customers/you-dot-com) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 274）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [You.com 借助 Claude 增强搜索与生产力](../../../../articles/anthropic/undated/2dd60b354003b80e519e/README.md) | [↗](https://claude.com/customers/you-dot-com) |
 | — | [Tidio 借助 Claude 实现规模化客服自动化](../../../../articles/anthropic/undated/2b984154b0adb8c89d92/README.md) | [↗](https://claude.com/customers/tidio) |
 | — | [Cyera 如何让 Claude Cowork 成为40种工具的统一入口](../../../../articles/anthropic/undated/2b67a4bdb9b2cb7d736c/README.md) | [↗](https://claude.com/customers/cyera-qa) |
 | — | [Presien 报告借助 Claude 将工地重大安全事件减少逾70%](../../../../articles/anthropic/undated/2ae46e4a8d64f0c9c50a/README.md) | [↗](https://claude.com/customers/presien) |
@@ -345,15 +346,15 @@
 | — | [Biomni 案例：官方报告 Claude 加速生物医学研究流程](../../../../articles/anthropic/undated/19417afcf11b1fe6c549/README.md) | [↗](https://claude.com/customers/biomni) |
 | — | [Wedia Group 借助 Claude 改进数字资产管理](../../../../articles/anthropic/undated/18987f82a415cf4ad867/README.md) | [↗](https://claude.com/customers/wedia-group) |
 | — | [Cox Communications 分享在 15000 名员工中规模化部署 Claude 的经验](../../../../articles/anthropic/undated/167593b03d49d5542e33/README.md) | [↗](https://claude.com/customers/cox-communications-qa) |
-| — | [Emergent 使用 Claude 构建自主编程代理](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) | [↗](https://claude.com/customers/emergent) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（251–274 / 274）</strong> · 24 篇</summary>
+<summary><strong>未标注日期（251–275 / 275）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Emergent 使用 Claude 构建自主编程代理](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) | [↗](https://claude.com/customers/emergent) |
 | — | [Augment 借助 Google Cloud 上的 Claude 理解复杂代码库](../../../../articles/anthropic/undated/12a29ebfe078deb74392/README.md) | [↗](https://claude.com/customers/augment-code) |
 | — | [电路研究进展：2024年1月](../../../../articles/anthropic/undated/123becb44b2f0998fa07/README.md) | [↗](https://transformer-circuits.pub/2024/jan-update/index.html) |
 | — | [Assembled 借助 Claude 协调人工与 AI 客服](../../../../articles/anthropic/undated/11763e097b3e0f83f46b/README.md) | [↗](https://claude.com/customers/assembled) |
@@ -390,7 +391,7 @@
 ## 💼 办公与生产力
 
 <details>
-<summary><strong>未标注日期（1–25 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -423,7 +424,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -456,7 +457,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -489,7 +490,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -522,7 +523,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -555,7 +556,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -588,7 +589,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -621,7 +622,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -654,7 +655,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -687,7 +688,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -701,6 +702,7 @@
 | — | [CircleCI 基于 Claude 构建代码验证代理 Chunk 的案例研究](../../../../articles/anthropic/undated/5404a2a01c6725f37668/README.md) | [↗](https://claude.com/customers/circleci) |
 | — | [Inscribe 借助 Claude 将欺诈审查耗时从30分钟降至90秒](../../../../articles/anthropic/undated/53c33aff6397da5c4984/README.md) | [↗](https://claude.com/customers/inscribe) |
 | — | [AES 借助 Google Cloud 上的 Claude 自动化安全审计](../../../../articles/anthropic/undated/524357cda9301d90aad8/README.md) | [↗](https://claude.com/customers/aes) |
+| — | [BMS 客户案例：用 Claude 加速新药研发](../../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
 | — | [Cyera 借助 Claude Enterprise 向一千五百名员工推广智能体](../../../../articles/anthropic/undated/4f39dc66674f7a460b31/README.md) | [↗](https://claude.com/customers/cyera) |
 | — | [Claude Sonnet 5.5 发布博客：性能、成本与安全介绍](../../../../articles/anthropic/undated/4e3ca8a95d36633072bd/README.md) | [↗](https://www.anthropic.com/claude-sonnet-5-5) |
@@ -715,15 +717,15 @@
 | — | [Brex 借助 Amazon Bedrock 中的 Claude 重构支出管理](../../../../articles/anthropic/undated/4651356deb61652d87ff/README.md) | [↗](https://claude.com/customers/brex) |
 | — | [Warp 基于 Claude 重构终端的智能体开发环境案例](../../../../articles/anthropic/undated/464bf0d59ec424c21033/README.md) | [↗](https://claude.com/customers/warp) |
 | — | [Juno 用 Claude 帮慢性病患者追踪症状模式（案例研究）](../../../../articles/anthropic/undated/45124c931e7073474cba/README.md) | [↗](https://claude.com/customers/juno) |
-| — | [金融行业 Claude 应用指南](../../../../articles/anthropic/undated/44de6e83c774a78e012a/README.md) | [↗](https://claude.com/resources/guides/claude-for-the-financial-industry) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（251–275 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（251–275 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [金融行业 Claude 应用指南](../../../../articles/anthropic/undated/44de6e83c774a78e012a/README.md) | [↗](https://claude.com/resources/guides/claude-for-the-financial-industry) |
 | — | [Classmethod借助Claude Code加快开发交付](../../../../articles/anthropic/undated/43e1e235a69e161978dc/README.md) | [↗](https://claude.com/customers/classmethod) |
 | — | [Matillion 基于 Claude 构建 AI 助手 Maia，将数据管道创建从40小时缩短至1小时](../../../../articles/anthropic/undated/41dca69d063bd530668b/README.md) | [↗](https://claude.com/customers/matillion) |
 | — | [Orange 借助 Claude 扩大漫画本地化规模](../../../../articles/anthropic/undated/416f58d7dd3c4c03b9cd/README.md) | [↗](https://claude.com/customers/orange) |
@@ -748,15 +750,15 @@
 | — | [CodeWords 借助 Claude 让非技术用户构建自动化工作流](../../../../articles/anthropic/undated/2a87d4f115219a5c9a7e/README.md) | [↗](https://claude.com/customers/codewords) |
 | — | [Jamf 工程团队用 Claude Cowork 将结构化流程变为交互式工具](../../../../articles/anthropic/undated/29e68e91144a958e3d1b/README.md) | [↗](https://claude.com/customers/jamf-qa) |
 | — | [Quillit 借助 Claude 将定性研究报告撰写时间最多减少80%](../../../../articles/anthropic/undated/295426bd0626d08e62a5/README.md) | [↗](https://claude.com/customers/quillit) |
-| — | [Factory 借助 Claude 构建软件工程 Droids](../../../../articles/anthropic/undated/294df511ddc5255f3c20/README.md) | [↗](https://claude.com/customers/factory) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（276–300 / 322）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（276–300 / 323）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Factory 借助 Claude 构建软件工程 Droids](../../../../articles/anthropic/undated/294df511ddc5255f3c20/README.md) | [↗](https://claude.com/customers/factory) |
 | — | [Canto 客户案例：用 Claude 以智能体重建运营模式](../../../../articles/anthropic/undated/26cd359095c1f06a6421/README.md) | [↗](https://claude.com/customers/canto) |
 | — | [AIG 与 Anthropic 合作重构商业承保流程案例](../../../../articles/anthropic/undated/268fa2e07753ba50f743/README.md) | [↗](https://claude.com/customers/aig-case-study) |
 | — | [MVB Bank 用 Claude 构建“数字员工”，年节省 87,000 小时](../../../../articles/anthropic/undated/253d220df4f045c1e372/README.md) | [↗](https://claude.com/customers/mvb-bank) |
@@ -781,15 +783,15 @@
 | — | [Tribe AI 如何用 Claude 扩张企业 AI 咨询业务访谈](../../../../articles/anthropic/undated/1741a709e35770e70101/README.md) | [↗](https://claude.com/customers/tribe-ai) |
 | — | [Cox Communications 分享在 15000 名员工中规模化部署 Claude 的经验](../../../../articles/anthropic/undated/167593b03d49d5542e33/README.md) | [↗](https://claude.com/customers/cox-communications-qa) |
 | — | [Brand.ai 用 Claude 将静态品牌规范转为动态管理系统](../../../../articles/anthropic/undated/13c3a75b34ad3bd6b8af/README.md) | [↗](https://claude.com/customers/brand-ai) |
-| — | [Emergent 使用 Claude 构建自主编程代理](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) | [↗](https://claude.com/customers/emergent) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（301–322 / 322）</strong> · 22 篇</summary>
+<summary><strong>未标注日期（301–323 / 323）</strong> · 23 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Emergent 使用 Claude 构建自主编程代理](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) | [↗](https://claude.com/customers/emergent) |
 | — | [Gumroad 客服团队借助 Claude 修复问题并交付功能](../../../../articles/anthropic/undated/12a96acba05c5b8176f7/README.md) | [↗](https://claude.com/customers/gumroad) |
 | — | [Augment 借助 Google Cloud 上的 Claude 理解复杂代码库](../../../../articles/anthropic/undated/12a29ebfe078deb74392/README.md) | [↗](https://claude.com/customers/augment-code) |
 | — | [Assembled 借助 Claude 协调人工与 AI 客服](../../../../articles/anthropic/undated/11763e097b3e0f83f46b/README.md) | [↗](https://claude.com/customers/assembled) |
@@ -824,7 +826,7 @@
 ## 🧬 生物医药与生命科学
 
 <details>
-<summary><strong>未标注日期</strong> · 24 篇</summary>
+<summary><strong>未标注日期（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -841,6 +843,8 @@
 | — | [癫痫基金会如何在组织工作中使用 Claude](../../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) |
 | — | [对话 IRC：将布基纳法索一线健康数据转化为行动](../../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) | [↗](https://claude.com/customers/irc-qa) |
 | — | [Elation Health 借助 Claude 加快病历信息获取](../../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) | [↗](https://claude.com/customers/elation-health) |
+| — | [Claude Opus 5.6 与 Sonnet 5.6 发布：模型能力、基准与安全防护说明](../../../../articles/anthropic/undated/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
+| — | [BMS 客户案例：用 Claude 加速新药研发](../../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [神经网络回路研究进展：2024 年 9 月](../../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
 | — | [癫痫基金会借助 Claude 将多年专家内容转化为个性化助手](../../../../articles/anthropic/undated/462b77b0bcbc2ab50c3d/README.md) | [↗](https://claude.com/customers/epilepsy-foundation) |
@@ -851,6 +855,14 @@
 | — | [生命科学企业 AI 转型指南](../../../../articles/anthropic/undated/10bd603906e8e1286cde/README.md) | [↗](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences) |
 | — | [Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%](../../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) | [↗](https://claude.com/customers/carta-healthcare) |
 | — | [Qualified Health 与得克萨斯大学系统用 Claude 识别潜在救命治疗的适用患者](../../../../articles/anthropic/undated/0e7381a83084546478f2/README.md) | [↗](https://claude.com/customers/qualified-health) |
+
+</details>
+
+<details>
+<summary><strong>未标注日期（26–26 / 26）</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | — | [神经回路研究动态：2025 年 7 月](../../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) |
 
 </details>
@@ -864,7 +876,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 10 篇</summary>
+<summary><strong>未标注日期</strong> · 9 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -874,7 +886,6 @@
 | — | [Physical AI 索引页与 Model Hardware Standard 研究预览简介](../../../../articles/anthropic/undated/9669cb99f8e518f5f0d8/README.md) | [↗](https://www.anthropic.com/news/physical-ai) |
 | — | [Anthropic 专题报道索引](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.md) | [↗](https://www.anthropic.com/news/features) |
 | — | [Anthropic 公告索引页：公司公告列表](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.md) | [↗](https://www.anthropic.com/news/announcements) |
-| — | [BMS 客户案例：用 Claude 加速新药研发](../../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [Anthropic 政策文章索引](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.md) | [↗](https://www.anthropic.com/news/policy) |
 | — | [Anthropic 关于 AI 指数级进展的政策提案：高级 AI 框架](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.md) | [↗](https://www.anthropic.com/policy-on-the-ai-exponential) |
 | — | [Claude 客户案例页面简介](../../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers) |

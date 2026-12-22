@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It's also better at understanding charts, diagrams, and 3D designs."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:06+00:00",
   "content_updated_at": "2026-12-22T04:01:06+00:00",
-  "path": "articles/anthropic/2026/e3869e569cd2ffab9deb"
+  "path": "articles/anthropic/2026/e3869e569cd2ffab9deb",
+  "classification_input_hash": "6e970eafe25b58737ee08565d389107123ecd3e609a97c874798fa7635568772"
 }

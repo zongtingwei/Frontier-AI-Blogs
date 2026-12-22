@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:04:44+00:00",
+  "generated_at": "2026-12-22T06:08:58+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-22T03:59:35+00:00",
@@ -15,6 +15,381 @@
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "ffed4729e9a09a61da39",
+      "source": "claude",
+      "title": "Admin API now returns Claude Academy enrollments",
+      "description": "Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "canonical_url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+      "content_hash": "a2a7acd936b8eb3a6e3deb4654245e4a69e4ead53363d7deb66f7a3d1d1476bf",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ffed4729e9a09a61da39",
+      "word_count": 111,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ffed4729e9a09a61da39/README.md",
+      "summary_en_path": "articles/anthropic/2026/ffed4729e9a09a61da39/README.en.md"
+    },
+    {
+      "id": "e3869e569cd2ffab9deb",
+      "source": "claude",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:06+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "content_hash": "fefcd44238a4ac127cff73b5c5aeb148c0dce5e3d9835dfd469db0191c34b8b6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/e3869e569cd2ffab9deb",
+      "word_count": 246,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e3869e569cd2ffab9deb/README.md",
+      "summary_en_path": "articles/anthropic/2026/e3869e569cd2ffab9deb/README.en.md"
+    },
+    {
+      "id": "e2d79a2f442ebfbebedb",
+      "source": "claude",
+      "title": "Introducing Claude 3D Builds, now in beta",
+      "description": "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:07+00:00",
+      "canonical_url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "content_hash": "d0c7897b9a97c31998e19a45a6c2826686f0576627ac40e709847fd70370f652",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e2d79a2f442ebfbebedb",
+      "word_count": 162,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e2d79a2f442ebfbebedb/README.md",
+      "summary_en_path": "articles/anthropic/2026/e2d79a2f442ebfbebedb/README.en.md"
+    },
+    {
+      "id": "dddb47cfb9befdde0670",
+      "source": "anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "description": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:03+00:00",
+      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "content_hash": "27c1369258d0d9f208dd635d79c9a8eca307fe56d20bbd9b7b846a52d6cb5bf9",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/dddb47cfb9befdde0670",
+      "word_count": 2357,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/dddb47cfb9befdde0670/README.md",
+      "summary_en_path": "articles/anthropic/2026/dddb47cfb9befdde0670/README.en.md"
+    },
+    {
+      "id": "cec664ed8f1521a9f95b",
+      "source": "claude",
+      "title": "Thinking is always on in Claude Sonnet 5.6",
+      "description": "Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:07+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "content_hash": "53218b5373b39f4137caac14d4330b60f63b534e5c62fd4cc405e9747352759b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/cec664ed8f1521a9f95b",
+      "word_count": 87,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/cec664ed8f1521a9f95b/README.md",
+      "summary_en_path": "articles/anthropic/2026/cec664ed8f1521a9f95b/README.en.md"
+    },
+    {
+      "id": "cdbe1e428de9183a46f5",
+      "source": "claude",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "description": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:08+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-3d-builds",
+      "content_hash": "7e637d7728cdafe9b07040dc9a85b6d77b18b1b010ceb5b50258f00d7c46f29c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/cdbe1e428de9183a46f5",
+      "word_count": 625,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/cdbe1e428de9183a46f5/README.md",
+      "summary_en_path": "articles/anthropic/2026/cdbe1e428de9183a46f5/README.en.md"
+    },
+    {
+      "id": "c9e015605be1a0a905e3",
+      "source": "anthropic",
+      "title": "Sharing our current approach to aligning Claude",
+      "description": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:03+00:00",
+      "content_updated_at": "2026-12-22T04:01:06+00:00",
+      "canonical_url": "https://www.anthropic.com/research/aligning-claude",
+      "content_hash": "e83b7e71c121c6ce1bbd45239c64583b09454b745f7a643094d346f21ec3ff1f",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/c9e015605be1a0a905e3",
+      "word_count": 378,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/c9e015605be1a0a905e3/README.md",
+      "summary_en_path": "articles/anthropic/2026/c9e015605be1a0a905e3/README.en.md"
+    },
+    {
+      "id": "9f45172e79a0ef89571d",
+      "source": "claude",
+      "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:08+00:00",
+      "canonical_url": "https://claude.com/changelog/better-time-estimates",
+      "content_hash": "326a940ff6f23552ebd595b69891fb9214b7d502b6481e06109b6e07061e130b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/9f45172e79a0ef89571d",
+      "word_count": 54,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9f45172e79a0ef89571d/README.md",
+      "summary_en_path": "articles/anthropic/2026/9f45172e79a0ef89571d/README.en.md"
+    },
+    {
+      "id": "9eb53f07b39bb8fc0a4d",
+      "source": "claude-developers",
+      "title": "Getting the most out of Opus 5.6",
+      "description": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:06+00:00",
+      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "canonical_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+      "content_hash": "4233dc1dd649f00a7c8918519f23fa8de2eae10b8e127be5c5fd43f4b7d86c8c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d",
+      "word_count": 5372,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md",
+      "summary_en_path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.en.md"
+    },
+    {
+      "id": "962be7f3f9979746fba2",
+      "source": "claude",
+      "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:09+00:00",
+      "canonical_url": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "content_hash": "fe67d3dfcbaf991dbff7eb9adb529f74398d6da57684e9e59cc4b235c185a5e3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/962be7f3f9979746fba2",
+      "word_count": 51,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/962be7f3f9979746fba2/README.md",
+      "summary_en_path": "articles/anthropic/2026/962be7f3f9979746fba2/README.en.md"
+    },
+    {
+      "id": "679a6df9f788a238df09",
+      "source": "claude",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "description": "If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:09+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "content_hash": "f5e47f9cd7a7e7157fe7c3583340c03ab84079d839cc3e5c13c20e7842491436",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/679a6df9f788a238df09",
+      "word_count": 49,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
+      "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
+    },
+    {
+      "id": "324818f1b837d9e5ce3c",
+      "source": "anthropic",
+      "title": "Updating Claude’s constitution",
+      "description": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:03+00:00",
+      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "content_hash": "f25208261dda60e76a606408ed9706ea0fe24aef5762861384d94575c9dee0e8",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/324818f1b837d9e5ce3c",
+      "word_count": 1376,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/324818f1b837d9e5ce3c/README.md",
+      "summary_en_path": "articles/anthropic/2026/324818f1b837d9e5ce3c/README.en.md"
+    },
+    {
+      "id": "3048c3697ae6e6f27c44",
+      "source": "claude",
+      "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:05+00:00",
+      "content_updated_at": "2026-12-22T04:01:09+00:00",
+      "canonical_url": "https://claude.com/changelog/structured-outputs-v2",
+      "content_hash": "514fc826232d62aa800ac7a68cd374996624e696864e3e491921d2fbe0b416e6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/3048c3697ae6e6f27c44",
+      "word_count": 69,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3048c3697ae6e6f27c44/README.md",
+      "summary_en_path": "articles/anthropic/2026/3048c3697ae6e6f27c44/README.en.md"
+    },
+    {
+      "id": "2c3b122ae57e3cebf848",
+      "source": "anthropic",
+      "title": "How AI is changing AI research",
+      "description": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:03+00:00",
+      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "canonical_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "content_hash": "811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/2c3b122ae57e3cebf848",
+      "word_count": 7411,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2c3b122ae57e3cebf848/README.md",
+      "summary_en_path": "articles/anthropic/2026/2c3b122ae57e3cebf848/README.en.md"
+    },
     {
       "id": "0c8cda120d5678536a4a",
       "source": "claude",
@@ -708,380 +1083,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a68c2200641f13586619/README.md",
       "summary_en_path": "articles/anthropic/2026/a68c2200641f13586619/README.en.md"
-    },
-    {
-      "id": "9cf48390637806f7ae5f",
-      "source": "claude",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "description": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:36+00:00",
-      "canonical_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-      "content_hash": "24cbad6ecfa70806788f89bb2fba1208d8d67da9886f64e39d639659a32c9739",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/9cf48390637806f7ae5f",
-      "word_count": 1124,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9cf48390637806f7ae5f/README.md",
-      "summary_en_path": "articles/anthropic/2026/9cf48390637806f7ae5f/README.en.md"
-    },
-    {
-      "id": "8e839587748c356de25e",
-      "source": "claude",
-      "title": "Dictate with quick write",
-      "description": "Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:36+00:00",
-      "canonical_url": "https://claude.com/changelog/dictate-with-quick-write",
-      "content_hash": "1e3ebb5101f6ad9c23073c2d4729611152e2a929a072398c6ddebd911bdcda84",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/8e839587748c356de25e",
-      "word_count": 155,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8e839587748c356de25e/README.md",
-      "summary_en_path": "articles/anthropic/2026/8e839587748c356de25e/README.en.md"
-    },
-    {
-      "id": "7473cbb83c89fd0a0db9",
-      "source": "claude",
-      "title": "Smart Reports MCP is now available in beta",
-      "description": "Smart Reports MCP lets Claude Enterprise admins ask Claude in a chat how their organization uses Claude.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:36+00:00",
-      "canonical_url": "https://claude.com/changelog/smart-reports-mcp",
-      "content_hash": "018a749b807980804c48bc3c9587920b2c6786c88457e37256f6f1699160980a",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/7473cbb83c89fd0a0db9",
-      "word_count": 108,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/7473cbb83c89fd0a0db9/README.md",
-      "summary_en_path": "articles/anthropic/2026/7473cbb83c89fd0a0db9/README.en.md"
-    },
-    {
-      "id": "4e13588ce150b46c1989",
-      "source": "claude",
-      "title": "Claude Whiteboards is now generally available",
-      "description": "Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:37+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
-      "content_hash": "90e704d9ad80e7b16a5a84678091c6b2acb55e340a7a91489bbfc4625cdc1a33",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/4e13588ce150b46c1989",
-      "word_count": 108,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4e13588ce150b46c1989/README.md",
-      "summary_en_path": "articles/anthropic/2026/4e13588ce150b46c1989/README.en.md"
-    },
-    {
-      "id": "34736dd4fa459ccd4ef4",
-      "source": "claude",
-      "title": "Claude Data certified queries and live sharing now generally available",
-      "description": "Certified queries and live sharing in Claude Data are now out of beta.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:38+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
-      "content_hash": "bb49896b80612919e53de61e3728d0183c26805353fe29a5952b3b580a2e736a",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/34736dd4fa459ccd4ef4",
-      "word_count": 188,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/34736dd4fa459ccd4ef4/README.md",
-      "summary_en_path": "articles/anthropic/2026/34736dd4fa459ccd4ef4/README.en.md"
-    },
-    {
-      "id": "2fc4686162fc2a23d10d",
-      "source": "claude",
-      "title": "Talk instead of type with Claude in more apps and languages",
-      "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:38+00:00",
-      "canonical_url": "https://claude.com/resources/articles/talk-instead-of-type",
-      "content_hash": "c5f911e00ee77c05335c15ff5bc82fa15301f7a5fbd112efb586c95a206be463",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/2fc4686162fc2a23d10d",
-      "word_count": 756,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2fc4686162fc2a23d10d/README.md",
-      "summary_en_path": "articles/anthropic/2026/2fc4686162fc2a23d10d/README.en.md"
-    },
-    {
-      "id": "2a02f058de2508065992",
-      "source": "claude",
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "description": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:39+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "content_hash": "49bdc9699d7a136396bd87a020dda0ad92c76fe59650f7ea106651787ce7645e",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/2a02f058de2508065992",
-      "word_count": 1199,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2a02f058de2508065992/README.md",
-      "summary_en_path": "articles/anthropic/2026/2a02f058de2508065992/README.en.md"
-    },
-    {
-      "id": "329d2b046e0b85f79ce8",
-      "source": "claude-developers",
-      "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
-      "description": "How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:19+00:00",
-      "content_updated_at": "2026-12-16T03:40:54+00:00",
-      "canonical_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
-      "content_hash": "c864207c37cc85a5f320276fba571a05b43509e44d00188d7c20bf977caf158c",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/329d2b046e0b85f79ce8",
-      "word_count": 2950,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/329d2b046e0b85f79ce8/README.md",
-      "summary_en_path": "articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md"
-    },
-    {
-      "id": "0c77ff5e2b269a81b0d4",
-      "source": "anthropic",
-      "title": "Testing Claude on real-world electronics design",
-      "description": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-12-16T03:40:54+00:00",
-      "canonical_url": "https://www.anthropic.com/research/claude-electronics-design",
-      "content_hash": "532d99a87b3b3f3638517f9afe8618edab0134ffc6661018c980160ca291adad",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4",
-      "word_count": 2137,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md",
-      "summary_en_path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md"
-    },
-    {
-      "id": "edc139bf73dc797804fd",
-      "source": "claude",
-      "title": "Claude for Word now lists its redlines in one place",
-      "description": "Claude for Word now lists its edits to a counterparty's markup as tracked changes in one place, so you can accept or reject each one.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:31+00:00",
-      "content_updated_at": "2026-12-17T03:21:34+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-for-word-redlining",
-      "content_hash": "86abeeeefa790c2fabdbae8b7bbaf82d825b3405c634d230295f5dd4d466a27a",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/edc139bf73dc797804fd",
-      "word_count": 68,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/edc139bf73dc797804fd/README.md",
-      "summary_en_path": "articles/anthropic/2026/edc139bf73dc797804fd/README.en.md"
-    },
-    {
-      "id": "cf141fdc12f8c7b19cbc",
-      "source": "anthropic",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "description": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:30+00:00",
-      "content_updated_at": "2026-12-17T03:21:34+00:00",
-      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "content_hash": "cf3c1e8b3a58619c6c781b63d4470db93a14dcfe46515f364432721eb6ffd479",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/cf141fdc12f8c7b19cbc",
-      "word_count": 467,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md",
-      "summary_en_path": "articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.en.md"
-    },
-    {
-      "id": "c68acb6ca4804df2925c",
-      "source": "claude",
-      "title": "Connect multiple Google accounts",
-      "description": "You can now connect more than one Gmail, Google Calendar, or Google Drive account, so you can search all your inboxes or find a time that works across your calendars in a single chat.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:34+00:00",
-      "canonical_url": "https://claude.com/changelog/connect-multiple-google-accounts",
-      "content_hash": "5b8daa9390eea87cdec8d770bb4e07e7e079640cb9c4f114f7bf445db320a9d7",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/c68acb6ca4804df2925c",
-      "word_count": 42,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c68acb6ca4804df2925c/README.md",
-      "summary_en_path": "articles/anthropic/2026/c68acb6ca4804df2925c/README.en.md"
-    },
-    {
-      "id": "baf5e9e877884a39e958",
-      "source": "claude",
-      "title": "Advancing Claude for Microsoft 365",
-      "description": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. ",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:31+00:00",
-      "content_updated_at": "2026-12-17T03:21:35+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "content_hash": "b017f5daa59868504794356bf2d0ca796dffe8c1f8d785a35d94c39ab118c917",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/baf5e9e877884a39e958",
-      "word_count": 488,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/baf5e9e877884a39e958/README.md",
-      "summary_en_path": "articles/anthropic/2026/baf5e9e877884a39e958/README.en.md"
-    },
-    {
-      "id": "a7700370014aade4c01c",
-      "source": "claude",
-      "title": "How the Claude Code team uses Artifacts",
-      "description": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
-      "published_at": "2026-12-16",
-      "first_seen_at": "2026-12-17T03:20:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:41+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-      "content_hash": "7ff1d6313e41f1a2a3b5ef8488edec87bda51863bc636ca0e800a967ee5b83b2",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a7700370014aade4c01c",
-      "word_count": 1672,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a7700370014aade4c01c/README.md",
-      "summary_en_path": "articles/anthropic/2026/a7700370014aade4c01c/README.en.md"
     }
   ],
   "report_candidates": [
@@ -1112,6 +1113,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.md",
       "summary_en_path": "articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.en.md"
+    },
+    {
+      "id": "cdeb7af44506f2328bcd",
+      "source": "model-reports",
+      "title": "AI R&D Risk Update: December 2026",
+      "description": null,
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-22T04:03:23+00:00",
+      "content_updated_at": "2026-12-22T05:56:07+00:00",
+      "canonical_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "content_hash": "7161470b55f42173b1205cd45a9a55305899ab1b27014e1c88810a4546af02cd",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/cdeb7af44506f2328bcd",
+      "word_count": 16314,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/research/ai-changing-ai-research"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/cdeb7af44506f2328bcd/README.md",
+      "summary_en_path": "articles/anthropic/2026/cdeb7af44506f2328bcd/README.en.md"
     },
     {
       "id": "4d622cb154adb8e25203",
@@ -2142,33 +2170,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.md",
       "summary_en_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.en.md"
-    },
-    {
-      "id": "1bb97aee252c50ba930e",
-      "source": "model-reports",
-      "title": "System Card: Claude Opus 4.8",
-      "description": null,
-      "published_at": "2026-05-28",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:59:17+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
-      "content_hash": "edf5801dc6bf740119448bdfe2947edcf60bbf43aa98c472e4ea06d3c120681a",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/1bb97aee252c50ba930e",
-      "word_count": 62534,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.md",
-      "summary_en_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.en.md"
     }
   ]
 }

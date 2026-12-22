@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,729 篇中文摘要。
+共 4,731 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 733 |
+| [2026](#2026) | 735 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,14 @@
 ## 2026
 
 <details>
-<summary>查看 733 篇博客</summary>
+<summary>查看 735 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 63）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 65）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;21 | [Google 官方 2026 年 Gemini 与 AI 产品 70 条实用技巧汇总](../../../articles/google/2026/f4ae65540302e79dac62/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 扩展 MCP、CLI 与代理审批控制](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 2026 年 12 月 18 日周报](../../../articles/google/2026/be0e759b12d307704334/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) |
 | 2026&#8209;12&#8209;18 | [Gemini Helium 发布：面向高吞吐与代理任务的模型](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
@@ -57,22 +58,23 @@
 | 2026&#8209;12&#8209;16 | [Gemini 代理与管理控制纳入 Workspace Business 方案](../../../articles/google/2026/592d887a7025613daac6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) |
 | 2026&#8209;12&#8209;16 | [Google Chat AI 代理支持消息流与会话](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) |
 | 2026&#8209;12&#8209;15 | [ATLAS 2.0：6000万次 AI 交互揭示采用差异](../../../articles/google/2026/b0ddd4a0b8bbb833b466/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026) |
+| 2026&#8209;12&#8209;15 | [Gemini 4 在 Google Antigravity 中加速科学研究的官方案例](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
 | 2026&#8209;12&#8209;15 | [新调查揭示科学家使用 AI 的方式与瓶颈](../../../articles/google/2026/8ab900543df3dcc01ff4/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026) |
 | 2026&#8209;12&#8209;15 | [Workspace 账号接入 Antigravity 并新增 AI discovery hub](../../../articles/google/2026/4e3b3cc6d206aed2616f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html) |
 | 2026&#8209;12&#8209;15 | [Gmail iOS 版支持 Google Meet 一对一通话](../../../articles/google/2026/347d354c39c8f707d739/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html) |
 | 2026&#8209;12&#8209;14 | [Google Meet 网页版主页新增深色模式与会议操作](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) |
 | 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
-| 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
-| 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 63）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 65）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
+| 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [Google Workspace 2026年12月11日当周更新汇总](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) |
 | 2026&#8209;12&#8209;11 | [Google Calendar 网页版新增会议室楼层与设施筛选](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 | 2026&#8209;12&#8209;10 | [Chrome中的Gemini技能新增三项能力](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) |
@@ -96,16 +98,16 @@
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;07 | [Pomelli 新增三项视频功能：照片和视频片段可生成宣传短片](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) |
-| 2026&#8209;12&#8209;07 | [Google Classroom 分析功能支持查看 SIS 作业成绩](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) |
-| 2026&#8209;12&#8209;07 | [Sheets canvas 新增支持28种语言](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–63 / 63）</strong> · 13 篇</summary>
+<summary><strong>2026-12（51–65 / 65）</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;07 | [Google Classroom 分析功能支持查看 SIS 作业成绩](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) |
+| 2026&#8209;12&#8209;07 | [Sheets canvas 新增支持28种语言](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) |
 | 2026&#8209;12&#8209;04 | [Google Slides  beta 支持直接编辑客户端加密的 Microsoft PowerPoint 文件](../../../articles/google/2026/281cc853e3533138816d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) |
 | 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 | 2026&#8209;12&#8209;04 | [Google Forms 文件上传题支持存储在共享云端硬盘的表单](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) |

@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**254 reports** · PDFs, original text and bilingual summaries
+**255 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -17,8 +17,8 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12-21 | [Addendum to GPT-6.3 Astra System Card: GPT-Ada](../../../articles/openai/2026/9b8db670bd3ef0297961/original.md) | Other | [PDF](../../../articles/openai/2026/9b8db670bd3ef0297961/files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf?raw=1) |
-| 2026-12-21 | [GPT-6.2 Cyber System Card](../../../articles/openai/2026/0ab9d5e35735983cae7d/original.md) | Other | [PDF](../../../articles/openai/2026/0ab9d5e35735983cae7d/files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf?raw=1) |
+| 2026-12-21 | [Addendum to GPT-6.3 Astra System Card: GPT-Ada](../../../articles/openai/2026/9b8db670bd3ef0297961/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/9b8db670bd3ef0297961/files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf?raw=1) |
+| 2026-12-21 | [GPT-6.2 Cyber System Card](../../../articles/openai/2026/0ab9d5e35735983cae7d/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/0ab9d5e35735983cae7d/files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf?raw=1) |
 | 2026-12-18 | [GPT-Live-1.2 System Card: Safety Evaluations and Preparedness Assessment for Full-Duplex Voice-Video Models](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
 | 2026-12-11 | [GPT-6.3 Astra System Card](../../../articles/openai/2026/9ce313f63a874a90af20/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card: Safety Evaluation of the Dots Agent Rollout](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
@@ -138,10 +138,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 23 reports</summary>
+<summary><strong>2026</strong> · 24 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-18 | [A Frontier de Sitter model in M theory](../../../articles/openai/2026/fb4821ae36c49b7f621c/README.en.md) | Productivity | [PDF](../../../articles/openai/2026/fb4821ae36c49b7f621c/files/83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164.pdf?raw=1) |
 | 2026-12-10 | [CryoAnalysisBench Technical Report: GPT-6.2 Astra Autonomously Completes Cryo-EM Data Analysis Benchmark](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf?raw=1) |
 | 2026-12-09 | [Inference Water and Energy Use](../../../articles/openai/2026/669c97b490d40c186243/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models](../../../articles/openai/2026/5e213a573c9a59af412f/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |

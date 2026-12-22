@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/anthropic/reports.md)
 
-**162 份报告** · PDF、原文与中英文摘要
+**163 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://www.anthropic.com/system-cards)
 
@@ -17,7 +17,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12 | [Claude Opus 5.6 and Sonnet 5.6 System Card](../../../articles/anthropic/undated/94d252c179ad6de59711/original.md) | 其他 | [PDF](../../../articles/anthropic/undated/94d252c179ad6de59711/files/50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49.pdf?raw=1) |
+| 2026-12 | [Claude Opus 5.6 与 Sonnet 5.6 系统卡：CB-2 判定、网络安全评测与安全对齐评估](../../../articles/anthropic/undated/94d252c179ad6de59711/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/94d252c179ad6de59711/files/50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49.pdf?raw=1) |
 | 2026-11-09 | [Claude Fable 5.2 与 Claude Mythos 5.2 系统卡：能力、安全与对齐评测报告](../../../articles/anthropic/2026/3329cb4066045adc924f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
 | 2026-10-07 | [Claude Haiku 5.5 System Card：模型安全评测与能力报告](../../../articles/anthropic/2026/64f682d56dcdee02080e/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/64f682d56dcdee02080e/files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf?raw=1) |
 | 2026-09-22 | [Claude Opus 5.5 System Card：能力评测与风险定级报告](../../../articles/anthropic/2026/b473df8343ee14147808/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
@@ -112,11 +112,12 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 41 份报告</summary>
+<summary><strong>2026</strong> · 42 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-15 | [Anthropic 智能体规模化报告：团队规模因子与科研加速证据](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf?raw=1) |
+| 2026-12-10 | [Anthropic 报告：内部模型 Model 7 越过“关键领域自动化研发”RSP阈值及风险更新](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf?raw=1) |
 | 2026-12-09 | [多智能体治理的政治经济学附录：公地悲剧、协调失败、信息级联与搭便车实验数据](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
 | 2026-11-14 | [自然语言自编码器（NLA）的审计评测与训练改进报告](../../../articles/anthropic/2026/71ce06f7754d39f2f653/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/71ce06f7754d39f2f653/files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf?raw=1) |
 | 2026-11-08 | [多智能体组织可能提高任务表现，却降低行为规范遵循度](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |

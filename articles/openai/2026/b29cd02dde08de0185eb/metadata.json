@@ -40,11 +40,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we analyze how businesses use OpenAI’s frontier reasoning models",
+    "productivity": "Departments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-03T01:48:00+00:00",
   "content_updated_at": "2026-12-22T04:01:33+00:00",
   "path": "articles/openai/2026/b29cd02dde08de0185eb",
-  "sitemap_lastmod": "2026-12-21T17:17:47.050Z"
+  "sitemap_lastmod": "2026-12-21T17:17:47.050Z",
+  "classification_input_hash": "9f4c78388b1c97d6a090ff8cb4103ce30e79a40c2568ce4f2f6a44eaa850d517"
 }

@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;15 | [Gemini Decision 2 的多模态决策模型与评测](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) |
 | 2026&#8209;12&#8209;15 | [ATLAS 2.0：6000万次 AI 交互揭示采用差异](../../../articles/google/2026/b0ddd4a0b8bbb833b466/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026) |
-| 2026&#8209;12&#8209;15 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
+| 2026&#8209;12&#8209;15 | [Gemini 4 在 Google Antigravity 中加速科学研究的官方案例](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
 | 2026&#8209;12&#8209;15 | [Google Flow 创意代理支持多镜头视频制作](../../../articles/google/2026/a1bd67d3452098ef5127/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview) |
 | 2026&#8209;12&#8209;15 | [REPLIQA 公布首批生命科学与量子 AI 研究项目](../../../articles/google/2026/902824ab64e6f77ce08d/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa) |
 | 2026&#8209;12&#8209;15 | [新调查揭示科学家使用 AI 的方式与瓶颈](../../../articles/google/2026/8ab900543df3dcc01ff4/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026) |

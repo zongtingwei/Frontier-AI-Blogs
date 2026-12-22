@@ -51,10 +51,17 @@
   "last_error": null,
   "etag": "W/\"6941bc17f213bd96bb1b37fcf77e912d\"",
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Auto mode is a permission mode that runs a separate **classifier** (really just a second model)",
+    "productivity": "It checks your CLAUDE.md and skills against the model you're running it on, to see what that model no longer needs."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
   "content_updated_at": "2026-12-22T04:01:23+00:00",
-  "path": "articles/anthropic/2026/8a87dc44398f8e832463"
+  "path": "articles/anthropic/2026/8a87dc44398f8e832463",
+  "classification_input_hash": "7786f87be29ee2b8c1a8eb68729a634797a63e4f8520ab0256bbc6938b9c0292"
 }

@@ -104,7 +104,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;12&#8209;08 | [The state of enterprise AI](../../../../articles/openai/2025/48e9458551fc40d272a0/original.md) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) | — |
+| 2025&#8209;12&#8209;08 | [The State of Enterprise AI](../../../../articles/openai/2025/48e9458551fc40d272a0/README.en.md) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) | [Chinese](../../../../articles/openai/2025/48e9458551fc40d272a0/README.md) |
 
 </details>
 
@@ -113,6 +113,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;09&#8209;15 | [How people are using ChatGPT](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/original.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) | — |
+| 2025&#8209;09&#8209;15 | [How people are using ChatGPT](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.en.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) | [Chinese](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) |
 
 </details>

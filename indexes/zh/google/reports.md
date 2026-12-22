@@ -37,7 +37,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-18 | [Gemini Helium Model Card：面向高吞吐任务的 Gemini Hydrogen 衍生模型报告](../../../articles/google/2026/8eb9663ddef08f2654e5/README.md) | 其他 | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276.pdf?raw=1) |
+| 2026-12-18 | [Gemini Helium 模型卡：架构、评测与前沿安全评估](../../../articles/google/2026/8eb9663ddef08f2654e5/README.md) | 大模型 | [PDF](../../../articles/google/2026/8eb9663ddef08f2654e5/files/d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live Duplex 1 模型卡](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/README.md) | 大模型 | [PDF](../../../articles/google/2026/9d4a7b03c9b0f4c71eb2/files/5f77f60cdd0a969df4c20e822e14d1f53eda280765241913680bc7e143076561.pdf?raw=1) |
 | 2026-12-16 | [Gemini Live 1 模型卡：实时语音与交互音频能力说明](../../../articles/google/2026/37db39016347584da83a/README.md) | 大模型 | [PDF](../../../articles/google/2026/37db39016347584da83a/files/b3572d6fe4bbb0207913cb7312cbe8264d8f1fdb945dc93541616bba7a509da7.pdf?raw=1) |
 | 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |

@@ -55,10 +55,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Built on the [Gemma 4 E4B](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) architecture, it doesn't require expensive cloud computing clusters",
+    "life-sciences": "Trained on more than 564 million cell states, CellGemma predicts how cells react across four major types of biological interventions"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T01:33:11+00:00",
   "content_updated_at": "2026-12-22T04:01:33+00:00",
-  "path": "articles/google/2026/aefb1c9234289f7ff7c5"
+  "path": "articles/google/2026/aefb1c9234289f7ff7c5",
+  "classification_input_hash": "3327db60311b4f633ec64cb517725b99e56a5146e5a86888b7c122578f91582a"
 }

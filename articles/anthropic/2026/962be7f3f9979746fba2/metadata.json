@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Thinking summaries are no longer streamed on Claude Opus 5.6 and Claude Sonnet 5.6."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:09+00:00",
   "content_updated_at": "2026-12-22T04:01:09+00:00",
-  "path": "articles/anthropic/2026/962be7f3f9979746fba2"
+  "path": "articles/anthropic/2026/962be7f3f9979746fba2",
+  "classification_input_hash": "ab9b0c35bbbc3bc399e2362c1894e8e230172e67b32d5a83e85f5384f482699d"
 }

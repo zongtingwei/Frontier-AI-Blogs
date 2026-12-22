@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/google/README.md)
 
-**6,933 blog posts** · **6,930 English summaries**
+**6,933 blog posts** · **6,933 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,9 +12,9 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 966 |
-| [💼 Work & productivity](productivity.md) | 4,729 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 325 |
+| [🧠 LLM research & capabilities](llm.md) | 968 |
+| [💼 Work & productivity](productivity.md) | 4,731 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 327 |
 
 ## Browse by year
 
@@ -24,7 +24,7 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;21 | [70 of our most helpful tips and prompts of 2026](../../../articles/google/2026/f4ae65540302e79dac62/original.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | — |
+| 2026&#8209;12&#8209;21 | [Google&#x27;s official roundup of 70 Gemini and AI product tips from 2026](../../../articles/google/2026/f4ae65540302e79dac62/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | [Chinese](../../../articles/google/2026/f4ae65540302e79dac62/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Expands MCP, CLI, and Agent Approval Controls](../../../articles/google/2026/c015e9c10deadd1abfd1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) | [Chinese](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Weekly Recap for December 18, 2026](../../../articles/google/2026/be0e759b12d307704334/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) | [Chinese](../../../articles/google/2026/be0e759b12d307704334/README.md) |
 | 2026&#8209;12&#8209;18 | [Gemini Helium Introduced for High-Volume and Agentic Workloads](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |

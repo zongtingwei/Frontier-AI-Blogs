@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;21 | [70 of our most helpful tips and prompts of 2026](../../../../articles/google/2026/f4ae65540302e79dac62/original.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | — |
+| 2026&#8209;12&#8209;21 | [Google&#x27;s official roundup of 70 Gemini and AI product tips from 2026](../../../../articles/google/2026/f4ae65540302e79dac62/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | [Chinese](../../../../articles/google/2026/f4ae65540302e79dac62/README.md) |
 
 </details>
 
@@ -22,7 +22,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;15 | [How Gemini 4 is helping scientists accelerate their research](../../../../articles/google/2026/a97f5886210b87424268/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | — |
-| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../../articles/google/2026/aefb1c9234289f7ff7c5/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | — |
+| 2026&#8209;12&#8209;15 | [How Gemini 4 Is Helping Scientists Accelerate Their Research](../../../../articles/google/2026/a97f5886210b87424268/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [Chinese](../../../../articles/google/2026/a97f5886210b87424268/README.md) |
+| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 
 </details>

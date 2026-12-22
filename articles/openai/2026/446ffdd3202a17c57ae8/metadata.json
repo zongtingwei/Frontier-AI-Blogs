@@ -66,10 +66,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:06+00:00",
   "content_updated_at": "2026-12-22T04:01:06+00:00",
-  "path": "articles/openai/2026/446ffdd3202a17c57ae8"
+  "path": "articles/openai/2026/446ffdd3202a17c57ae8",
+  "classification_input_hash": "d49cc14a85cb1bcdccf0d381f02e1e82e54aed459f4c618884a6547e0ff9b36d"
 }

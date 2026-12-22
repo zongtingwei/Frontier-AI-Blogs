@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "60a20ad922e3feacaaf9a4a4ea5aef5e817c3d153f89cffa0f79b22f419b034c",
   "word_count": 411,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "your agents automatically execute complex steps with “working context” that carries forward memory/history, tool and workflow state"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
   "last_checked_at": "2026-12-22T04:02:00+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-02-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dae1f79300f390d7d7097393cb918627d757a07f7dbdf7ff585197677b09ef36"
 }

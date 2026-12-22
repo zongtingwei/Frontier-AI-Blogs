@@ -104,10 +104,19 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we ran an autonomous swarm of Gemini agents on challenging CASP17 targets",
+    "productivity": "we used Gemini models in Antigravity to speed up 9 of the 10 most-cited open-source simulation engines",
+    "life-sciences": "Gemini lifted average 3D accuracy (TM-score) when using AlphaFold 3 from 0.66 to 0.84"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-16T03:40:23+00:00",
   "content_updated_at": "2026-12-22T04:01:29+00:00",
-  "path": "articles/google/2026/a97f5886210b87424268"
+  "path": "articles/google/2026/a97f5886210b87424268",
+  "classification_input_hash": "ca5743b252eb4bd8c00c741bd6ad006f6b731b3641ad2ebd686a1a636c45fb0e"
 }

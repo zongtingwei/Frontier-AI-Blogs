@@ -1,30 +1,29 @@
 ---
 article_id: 3b4e959bd5949ae25fdc
-source_content_hash: d191d15699f93ebaab09b5de902e088ca1070ee76ea1cf57e25b054124d71651
-source_summary_hash: fac367416596d708c50fe1d683da676b1fe031aff3452110b9b866aa8708bf30
-generated_at: '2026-11-13T10:48:40+00:00'
+source_content_hash: 60a20ad922e3feacaaf9a4a4ea5aef5e817c3d153f89cffa0f79b22f419b034c
+source_summary_hash: 64ac666979e935f662bf910cc44acfcefb943969f0a916e469a54b890a37415f
+generated_at: '2026-12-22T05:58:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Stateful Runtime Environment is jointly designed to reduce that
-  load.
+source_anchor: Stateful Runtime Environment that runs natively in Amazon Bedrock
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:50+00:00'
-  input_hash: 5edd61b0b0d67d1bede7a0bd8271a316af59f323f8dcb7c9c93c189478e2c3f4
+  checked_at: '2026-12-22T05:59:45+00:00'
+  input_hash: 7d943d1183e25d87e7ebb368d4c534f5ff2ad96b9fe3bb0f38ce7b1c2f951dd8
 ---
 
 # Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock
 
-The article introduces a stateful runtime environment jointly designed by OpenAI and Amazon, planned to run within customers' AWS environments and support multi-step, cross-tool agent workflows using OpenAI models. Its design carries memory and history, tool and process state, environment usage, and identity/permission boundaries across steps, reducing the burden of teams building orchestration and state management themselves; the article cites customer support, sales, internal IT, and finance workflows with approval and audit trails. The product was not yet available at the time.
+OpenAI and Amazon jointly introduce the Stateful Runtime Environment running in Amazon Bedrock, powered by OpenAI models and optimized for AWS infrastructure. It addresses the problem that stateless APIs struggle to support multi-step production workflows, automatically carrying work context including memory and history, tool and workflow state, environment usage, and identity and permission boundaries. Use cases include multi-system customer service, sales operations, internal IT automation, and financial processes with approval and audit trails, and it runs within the customer's AWS environment to fit existing security and governance rules.
 
 ## Practical use
 
-Serves as an architecture reference for planning long-running agents, clarifying needs for state persistence, cross-tool orchestration, and permission boundaries, and the infrastructure role the runtime is intended to play.
+Helps AWS customers understand how the runtime reduces the burden of building agent orchestration layers themselves: state storage, tool calls, error handling, and long-running task recovery are handled by the runtime so teams can focus on business logic; useful for evaluating whether multi-step agent workflows requiring approval and audit should migrate to this environment.
 
 ## Evidence and limitations
 
-This is a product design and use-case introduction without implementation details, reliability testing, performance metrics, or customer deployment results. Security and governance fit are design goals, not verified compliance guarantees.
+The blog states the runtime is 'coming soon' in Amazon Bedrock and was not yet live at publication; the content is a product introduction with no pricing, performance benchmarks, or customer case data.
 
 [Source](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock)

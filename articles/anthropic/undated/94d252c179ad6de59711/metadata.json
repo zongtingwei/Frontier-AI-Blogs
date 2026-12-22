@@ -57,8 +57,13 @@
     "checked_at": "2026-12-22T04:03:36+00:00"
   },
   "content_updated_at": "2026-12-22T04:03:36+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-22T04:03:36+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This system card describes Claude Opus 5.6 and Claude Sonnet 5.6, the latest Opus- and Sonnet-class large language models from Anthropic."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-22T04:03:36+00:00",
+  "classification_input_hash": "2b32fed382e6939d407fc38703c585193f5a85eddae0700975c55327d8bb4cfd"
 }

@@ -741,7 +741,7 @@
 | 2026&#8209;02&#8209;27 | [OpenAI 与 Amazon 宣布战略合作](../../../articles/openai/2026/ced2f6d2cab8772ae7cc/README.md) | [↗](https://openai.com/index/amazon-partnership) |
 | 2026&#8209;02&#8209;27 | [OpenAI 心理健康相关工作进展：安全功能与诉讼协调更新](../../../articles/openai/2026/807caffbde0e14794541/README.md) | [↗](https://openai.com/index/update-on-mental-health-related-work) |
 | 2026&#8209;02&#8209;27 | [OpenAI与微软联合声明](../../../articles/openai/2026/62d5030d2dd442c959d4/README.md) | [↗](https://openai.com/index/continuing-microsoft-partnership) |
-| 2026&#8209;02&#8209;27 | [Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock) | [↗](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock) |
+| 2026&#8209;02&#8209;27 | [OpenAI 与 Amazon 合作推出 Amazon Bedrock 中的有状态代理运行时环境](../../../articles/openai/2026/3b4e959bd5949ae25fdc/README.md) | [↗](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock) |
 | 2026&#8209;02&#8209;27 | [扩大AI规模，让更多人受益](../../../articles/openai/2026/2b542b2a14cf6887c840/README.md) | [↗](https://openai.com/index/scaling-ai-for-everyone) |
 | 2026&#8209;02&#8209;26 | [太平洋西北国家实验室与 OpenAI 合作探索加速联邦许可文书起草](../../../articles/openai/2026/b50e3d195c6e850f753f/README.md) | [↗](https://openai.com/index/pacific-northwest-national-laboratory) |
 | 2026&#8209;02&#8209;26 | [使用 Codex 与 Figma 构建并迭代前端界面](../../../articles/openai/2026/769a7338a0018a03d2cd/README.md) | [↗](https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma) |
@@ -902,7 +902,7 @@
 | 2025&#8209;12&#8209;09 | [OpenAI 任命 Denise Dresser 为首席营收官](../../../articles/openai/2025/239b19875b6de52eddc4/README.md) | [↗](https://openai.com/index/openai-appoints-denise-dresser) |
 | 2025&#8209;12&#8209;09 | [推出首批 OpenAI 认证课程](../../../articles/openai/2025/1c98972dd7538ae21e56/README.md) | [↗](https://openai.com/index/openai-certificate-courses) |
 | 2025&#8209;12&#8209;09 | [Scout24 如何用 AI 构建下一代房产搜索](../../../articles/openai/2025/083ba9e3ddeadaa08308/README.md) | [↗](https://openai.com/index/scout24) |
-| 2025&#8209;12&#8209;08 | [The state of enterprise AI](https://openai.com/index/the-state-of-enterprise-ai-2025-report) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) |
+| 2025&#8209;12&#8209;08 | [OpenAI 发布《The State of Enterprise AI》2025 企业 AI 采用报告](../../../articles/openai/2025/48e9458551fc40d272a0/README.md) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) |
 | 2025&#8209;12&#8209;08 | [维珍航空如何用 AI 改善旅行各环节](../../../articles/openai/2025/279ad923876ae125157f/README.md) | [↗](https://openai.com/index/virgin-atlantic-oliver-byers) |
 | 2025&#8209;12&#8209;08 | [Instacart 与 OpenAI 合作推出 AI 购物体验](../../../articles/openai/2025/007b2c119143a8d76ea1/README.md) | [↗](https://openai.com/index/instacart-partnership) |
 | 2025&#8209;12&#8209;04 | [推出 OpenAI 澳大利亚计划](../../../articles/openai/2025/241f77b203d9900c34d1/README.md) | [↗](https://openai.com/global-affairs/openai-for-australia) |
@@ -1076,7 +1076,7 @@
 | :--- | :--- | :---: |
 | 2025&#8209;09&#8209;16 | [OpenAI介绍面向青少年的ChatGPT年龄预测与家长控制计划](../../../articles/openai/2025/d63866e4506b41f8fd70/README.md) | [↗](https://openai.com/index/building-towards-age-prediction) |
 | 2025&#8209;09&#8209;16 | [Stargate UK：面向英国的主权 AI 算力合作计划](../../../articles/openai/2025/72a8c49bfa9b83f2deef/README.md) | [↗](https://openai.com/index/introducing-stargate-uk) |
-| 2025&#8209;09&#8209;15 | [How people are using ChatGPT](https://openai.com/index/how-people-are-using-chatgpt) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
+| 2025&#8209;09&#8209;15 | [OpenAI 发布 ChatGPT 消费者使用研究：用途分布与用户结构变化](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
 | 2025&#8209;09&#8209;15 | [OpenAI 发布 GPT‑5‑Codex 与 Codex 升级](../../../articles/openai/2025/6deeebce1719b9f21b32/README.md) | [↗](https://openai.com/index/introducing-upgrades-to-codex) |
 | 2025&#8209;09&#8209;15 | [GPT-5 系统卡补充说明：GPT-5-Codex](../../../articles/openai/2025/2d6622764daac4f384b5/README.md) | [↗](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex) |
 | 2025&#8209;09&#8209;12 | [与美国 CAISI、英国 AISI 合作构建更安全的 AI 系统](../../../articles/openai/2025/9992c02f629066bcde2f/README.md) | [↗](https://openai.com/index/us-caisi-uk-aisi-ai-update) |

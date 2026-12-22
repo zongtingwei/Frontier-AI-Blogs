@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "1d8e8180f0b7688818b53dcd5f959ea83a01684103a1050c8686261f34912b7a",
   "word_count": 815,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ChatGPT helps improve judgment and productivity, especially in knowledge-intensive jobs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-people-are-using-chatgpt",
   "last_checked_at": "2026-12-22T04:02:06+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   ],
   "page_published_at": "2025-09-15",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "669d607a07621da51226b958e9388bb15a5718bd94822a6dc764e9412135383a"
 }

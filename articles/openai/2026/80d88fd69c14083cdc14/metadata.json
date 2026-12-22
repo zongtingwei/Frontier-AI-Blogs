@@ -37,10 +37,17 @@
   "last_error": null,
   "etag": "W/\"6c827dc8667a9488493eddf8eecd117b\"",
   "http_last_modified": "Tue, 22 Dec 2026 02:45:39 GMT",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The proposed WebMCP browser API lets a site offer tools to compatible assistants.",
+    "productivity": "how a dot and a site’s agent use WebMCP to book an appointment over two visits"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:07+00:00",
   "content_updated_at": "2026-12-22T04:01:07+00:00",
-  "path": "articles/openai/2026/80d88fd69c14083cdc14"
+  "path": "articles/openai/2026/80d88fd69c14083cdc14",
+  "classification_input_hash": "13da1ff019519735c46defd8f11a626c675f6ba0d69c54051fe78744822dbd09"
 }

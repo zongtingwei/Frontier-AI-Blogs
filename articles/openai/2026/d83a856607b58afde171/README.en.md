@@ -4,14 +4,14 @@
 
 Published: 2026-12-18
 
-The blog introduces the ChatGPT for Marketing plugin, which connects ChatGPT to a team's existing marketing tools and uses customer research, brand guidelines, and past campaign materials to plan, create, and measure campaigns. Setup involves installing the plugin, connecting tools, building a brand identity in a Marketing Space, telling ChatGPT where brand guidelines, templates, and past campaigns live, then reviewing and saving selected content. OpenAI states it covers brand asset management, customer and market research, campaign planning and briefs, visual and landing page design, video and audio ad production, and channel management with performance measurement.
+OpenAI's blog introduces the ChatGPT for Marketing plugin, which connects user-specified context (brand guidelines, templates, customer research, past campaigns) into ChatGPT for planning, creating, and measuring marketing campaigns. Partner integrations allow access to external tools including Dropbox, Notion, Ahrefs, Asana, Figma, Canva, and HubSpot. Setup involves installing the plugin in ChatGPT, connecting tools, creating a brand identity in a Marketing Space, specifying where brand guidelines and past campaign materials are located, and reviewing which content to save.
 
 ## Practical use
 
-Marketing teams can follow the official steps to install the plugin and connect partner tools like Asana, Ahrefs, Canva, and HubSpot, letting ChatGPT pull brand context automatically across workflows and produce on-brand content with sample prompts (e.g., comparing discrepancies between customer interviews and public reviews with traceable sources).
+Helps marketing teams understand how the plugin brings existing tools and internal materials into ChatGPT to keep outputs brand-consistent, and lets them assess whether it fits their marketing workflows.
 
 ## Evidence and limitations
 
-Official documentation notes availability varies by subscription plan, region, and workspace settings, and app access depends on user configuration and permissions. The examples are illustrative, and the blog is a product page with no real-world performance data.
+Some blog examples are fictional demo scenarios, and app access depends on the user's settings and permissions. Availability varies by plan, region, and workspace settings.
 
 [Source](https://openai.com/index/market-beyond-your-means)

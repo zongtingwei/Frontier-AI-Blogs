@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;18 | [Market beyond your means](../../../../articles/openai/2026/d83a856607b58afde171/original.md) | [↗](https://openai.com/index/market-beyond-your-means) | — |
+| 2026&#8209;12&#8209;18 | [Market beyond your means](../../../../articles/openai/2026/d83a856607b58afde171/README.en.md) | [↗](https://openai.com/index/market-beyond-your-means) | [Chinese](../../../../articles/openai/2026/d83a856607b58afde171/README.md) |
 | 2026&#8209;12&#8209;18 | [Qodo Customer Story: Accelerating Code Reviews with GPT-5.6 and GPT-6](../../../../articles/openai/2026/cafa28babd98a68fd2cb/README.en.md) | [↗](https://openai.com/business/customer-stories/qodo) | [Chinese](../../../../articles/openai/2026/cafa28babd98a68fd2cb/README.md) |
 | 2026&#8209;12&#8209;18 | [Staying in the loop: Measuring human oversight of agent-mediated AI research](../../../../articles/openai/2026/88f5bfc0a828ea1a25fb/README.en.md) | [↗](https://openai.com/index/human-oversight-of-ai-research) | [Chinese](../../../../articles/openai/2026/88f5bfc0a828ea1a25fb/README.md) |
 | 2026&#8209;12&#8209;18 | [How We Built Intelligent UI in ChatGPT](../../../../articles/openai/2026/88243b2551bd3a7bd598/README.en.md) | [↗](https://openai.com/index/how-we-built-intelligent-ui) | [Chinese](../../../../articles/openai/2026/88243b2551bd3a7bd598/README.md) |

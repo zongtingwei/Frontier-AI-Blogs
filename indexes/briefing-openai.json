@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:04:44+00:00",
+  "generated_at": "2026-12-22T06:08:58+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-22T03:59:35+00:00",
@@ -15,6 +15,229 @@
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "9b8db670bd3ef0297961",
+      "source": "model-reports",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+      "description": null,
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:03:22+00:00",
+      "content_updated_at": "2026-12-22T04:03:36+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+      "content_hash": "926eeb7a11889e2f0fee68e15178aeb370bf0d57118edec78272aed5c99c4fe9",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9b8db670bd3ef0297961",
+      "word_count": 27982,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9b8db670bd3ef0297961/README.md",
+      "summary_en_path": "articles/openai/2026/9b8db670bd3ef0297961/README.en.md"
+    },
+    {
+      "id": "9935b53850acd7226995",
+      "source": "openai",
+      "title": "Introducing OpenAI Voyager",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T03:59:58+00:00",
+      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "canonical_url": "https://openai.com/index/voyager",
+      "content_hash": "c6f3f064845b96fa7035d264cbb0f11ed5e808686a2f32a82026c9c836e4cd5f",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9935b53850acd7226995",
+      "word_count": 4100,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9935b53850acd7226995/README.md",
+      "summary_en_path": "articles/openai/2026/9935b53850acd7226995/README.en.md"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac77",
+      "source": "openai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT‑6.3",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T03:59:58+00:00",
+      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "content_hash": "32e7cda51ca73ad9b247764b45a9971795c9fc3b990c3a70f7d24acc54d124ec",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/8d12fe1fc95325c9ac77",
+      "word_count": 408,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/8d12fe1fc95325c9ac77/README.md",
+      "summary_en_path": "articles/openai/2026/8d12fe1fc95325c9ac77/README.en.md"
+    },
+    {
+      "id": "80d88fd69c14083cdc14",
+      "source": "openai-developers",
+      "title": "Web-based agent collaboration with dots",
+      "description": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:00:00+00:00",
+      "content_updated_at": "2026-12-22T04:01:07+00:00",
+      "canonical_url": "https://developers.openai.com/blog/webmcp-with-dots",
+      "content_hash": "1c4789f2ed8beff555c9e0c0ce67c2767ac21ff555ed083b8196cdaa85bf815c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/80d88fd69c14083cdc14",
+      "word_count": 1060,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/80d88fd69c14083cdc14/README.md",
+      "summary_en_path": "articles/openai/2026/80d88fd69c14083cdc14/README.en.md"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "source": "openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T03:59:58+00:00",
+      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "content_hash": "55739a74b00fad7e1a757cbab38a4953e112ec385625ff79058981b66c8cc1f7",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7bcfd617ed679f324479",
+      "word_count": 2080,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/",
+        "https://openai.com/sitemap.xml/safety/",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7bcfd617ed679f324479/README.md",
+      "summary_en_path": "articles/openai/2026/7bcfd617ed679f324479/README.en.md"
+    },
+    {
+      "id": "7686e777aa8296aa1571",
+      "source": "openai",
+      "title": "The next generation of game development",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T03:59:58+00:00",
+      "content_updated_at": "2026-12-22T04:01:06+00:00",
+      "canonical_url": "https://openai.com/index/next-generation-game-development",
+      "content_hash": "521d9095d7f490dc92f9a1839b09e029d949cf45ac7b12e90c5a5db8933e935e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7686e777aa8296aa1571",
+      "word_count": 1819,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7686e777aa8296aa1571/README.md",
+      "summary_en_path": "articles/openai/2026/7686e777aa8296aa1571/README.en.md"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8",
+      "source": "openai",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T03:59:58+00:00",
+      "content_updated_at": "2026-12-22T04:01:06+00:00",
+      "canonical_url": "https://openai.com/index/gpt-ada-physics",
+      "content_hash": "35eb854a737be7e928654184992d4b690aba5485bda9f39f04a5d9009d84d8dd",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/446ffdd3202a17c57ae8",
+      "word_count": 980,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/446ffdd3202a17c57ae8/README.md",
+      "summary_en_path": "articles/openai/2026/446ffdd3202a17c57ae8/README.en.md"
+    },
+    {
+      "id": "0ab9d5e35735983cae7d",
+      "source": "model-reports",
+      "title": "GPT-6.2 Cyber System Card",
+      "description": null,
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:03:22+00:00",
+      "content_updated_at": "2026-12-22T04:03:34+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+      "content_hash": "08c78c03a9e90533f39165806736b558b16be6562e6549e9814b877ffa74c604",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/0ab9d5e35735983cae7d",
+      "word_count": 5041,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.md",
+      "summary_en_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.en.md"
+    },
     {
       "id": "32165ee6af8945a5bd83",
       "source": "openai",
@@ -98,6 +321,60 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
       "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
+    },
+    {
+      "id": "fb4821ae36c49b7f621c",
+      "source": "model-reports",
+      "title": "A Frontier de Sitter model in M theory",
+      "description": null,
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-22T04:03:23+00:00",
+      "content_updated_at": "2026-12-22T05:56:00+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2612.30255",
+      "content_hash": "0d219790c1bc4ea81fa41a9ba4b4f86d18b876b36dfe04cc038cc35cce227829",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/fb4821ae36c49b7f621c",
+      "word_count": 64226,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/gpt-ada-physics"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/fb4821ae36c49b7f621c/README.md",
+      "summary_en_path": "articles/openai/2026/fb4821ae36c49b7f621c/README.en.md"
+    },
+    {
+      "id": "d83a856607b58afde171",
+      "source": "openai",
+      "title": "Market beyond your means",
+      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-19T02:18:08+00:00",
+      "content_updated_at": "2026-12-22T04:01:08+00:00",
+      "canonical_url": "https://openai.com/index/market-beyond-your-means",
+      "content_hash": "6733818fb1e0085da0da4e38642022fb16605d154a4acaae54dcfc448eb3a9b5",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/d83a856607b58afde171",
+      "word_count": 700,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d83a856607b58afde171/README.md",
+      "summary_en_path": "articles/openai/2026/d83a856607b58afde171/README.en.md"
     },
     {
       "id": "cafa28babd98a68fd2cb",
@@ -849,290 +1126,89 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
       "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
-    },
+    }
+  ],
+  "report_candidates": [
     {
-      "id": "e81222d1930030d56abf",
-      "source": "openai",
-      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:33+00:00",
-      "content_updated_at": "2026-12-17T03:21:47+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "content_hash": "9c89c57da117d9c013b0b1db45d8cca0b015aa587422c140e76d53fd81536ff5",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/e81222d1930030d56abf",
-      "word_count": 827,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e81222d1930030d56abf/README.md",
-      "summary_en_path": "articles/openai/2026/e81222d1930030d56abf/README.en.md"
-    },
-    {
-      "id": "c530ccf1893932c2fbed",
-      "source": "openai",
-      "title": "GPT-6.3 Astra",
-      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:33+00:00",
-      "content_updated_at": "2026-12-17T03:21:47+00:00",
-      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "content_hash": "0a11fc93d68733a2899f6bcd83ecfaecc12ea191b61906e905aa9b02ae007f48",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/c530ccf1893932c2fbed",
-      "word_count": 1907,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/",
-        "https://openai.com/sitemap.xml/release/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/c530ccf1893932c2fbed/README.md",
-      "summary_en_path": "articles/openai/2026/c530ccf1893932c2fbed/README.en.md"
-    },
-    {
-      "id": "9ce313f63a874a90af20",
+      "id": "9b8db670bd3ef0297961",
       "source": "model-reports",
-      "title": "GPT-6.3 Astra System Card",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
       "description": null,
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:53:01+00:00",
-      "content_updated_at": "2026-12-12T02:53:57+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
-      "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:03:22+00:00",
+      "content_updated_at": "2026-12-22T04:03:36+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+      "content_hash": "926eeb7a11889e2f0fee68e15178aeb370bf0d57118edec78272aed5c99c4fe9",
       "tags": [
         "llm"
       ],
-      "path": "articles/openai/2026/9ce313f63a874a90af20",
-      "word_count": 28683,
+      "path": "articles/openai/2026/9b8db670bd3ef0297961",
+      "word_count": 27982,
       "kind": "model_report",
       "report_kind": "system_card",
-      "file_path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+      "file_path": "files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://deploymentsafety.openai.com/",
         "https://deploymentsafety.openai.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9ce313f63a874a90af20/README.md",
-      "summary_en_path": "articles/openai/2026/9ce313f63a874a90af20/README.en.md"
+      "summary_zh_path": "articles/openai/2026/9b8db670bd3ef0297961/README.md",
+      "summary_en_path": "articles/openai/2026/9b8db670bd3ef0297961/README.en.md"
     },
     {
-      "id": "4e6348debdc5c0112f79",
-      "source": "openai-developers",
-      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
-      "description": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:37+00:00",
-      "content_updated_at": "2026-12-12T02:39:05+00:00",
-      "canonical_url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
-      "content_hash": "0d008e7cb662a4d1a28992d1de41de9dfb2debc34f5e47321ed77052e61dccf5",
+      "id": "0ab9d5e35735983cae7d",
+      "source": "model-reports",
+      "title": "GPT-6.2 Cyber System Card",
+      "description": null,
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T04:03:22+00:00",
+      "content_updated_at": "2026-12-22T04:03:34+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+      "content_hash": "08c78c03a9e90533f39165806736b558b16be6562e6549e9814b877ffa74c604",
       "tags": [
         "llm"
       ],
-      "path": "articles/openai/2026/4e6348debdc5c0112f79",
-      "word_count": 1899,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
+      "path": "articles/openai/2026/0ab9d5e35735983cae7d",
+      "word_count": 5041,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf",
       "publication_label": null,
       "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4e6348debdc5c0112f79/README.md",
-      "summary_en_path": "articles/openai/2026/4e6348debdc5c0112f79/README.en.md"
+      "summary_zh_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.md",
+      "summary_en_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.en.md"
     },
     {
-      "id": "cf030aa2cfc262793e89",
-      "source": "openai",
-      "title": "Honoring human rights defenders",
-      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:56:48+00:00",
-      "content_updated_at": "2026-12-17T03:21:50+00:00",
-      "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "content_hash": "c03ec66eb71616d548233c84c0c1a0e86a13acc9defd66c88c46408e86801e9b",
+      "id": "fb4821ae36c49b7f621c",
+      "source": "model-reports",
+      "title": "A Frontier de Sitter model in M theory",
+      "description": null,
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-22T04:03:23+00:00",
+      "content_updated_at": "2026-12-22T05:56:00+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2612.30255",
+      "content_hash": "0d219790c1bc4ea81fa41a9ba4b4f86d18b876b36dfe04cc038cc35cce227829",
       "tags": [
         "productivity"
       ],
-      "path": "articles/openai/2026/cf030aa2cfc262793e89",
-      "word_count": 995,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/cf030aa2cfc262793e89/README.md",
-      "summary_en_path": "articles/openai/2026/cf030aa2cfc262793e89/README.en.md"
-    },
-    {
-      "id": "4f1e76d04dfc68cdcb7b",
-      "source": "model-reports",
-      "title": "CryoAnalysisBench",
-      "description": null,
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T12:09:06+00:00",
-      "content_updated_at": "2026-12-15T06:20:51+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
-      "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
-      "word_count": 15959,
+      "path": "articles/openai/2026/fb4821ae36c49b7f621c",
+      "word_count": 64226,
       "kind": "model_report",
       "report_kind": "technical_report",
-      "file_path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
+      "file_path": "files/83f6742cf4aef68ac63431adcd73976d569bea1dfd206e77ef86a6284a504164.pdf",
       "publication_label": null,
       "related_blogs": [
-        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        "https://openai.com/index/gpt-ada-physics"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md",
-      "summary_en_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md"
+      "summary_zh_path": "articles/openai/2026/fb4821ae36c49b7f621c/README.md",
+      "summary_en_path": "articles/openai/2026/fb4821ae36c49b7f621c/README.en.md"
     },
-    {
-      "id": "4009cd96dd7293702503",
-      "source": "openai",
-      "title": "Reconstructing molecular structures with AI",
-      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T02:56:48+00:00",
-      "content_updated_at": "2026-12-17T03:21:52+00:00",
-      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "content_hash": "2d2155cc442932e01cac69eca377611734da28728bde40396876c2275c4703f0",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/4009cd96dd7293702503",
-      "word_count": 1804,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/publication/",
-        "https://openai.com/sitemap.xml/research/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4009cd96dd7293702503/README.md",
-      "summary_en_path": "articles/openai/2026/4009cd96dd7293702503/README.en.md"
-    },
-    {
-      "id": "d07834eb3d561c9210d3",
-      "source": "openai",
-      "title": "How much water and electricity does AI use?",
-      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-16T03:40:41+00:00",
-      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/d07834eb3d561c9210d3",
-      "word_count": 1470,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
-      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
-    },
-    {
-      "id": "9aaa3714ce73d7126d38",
-      "source": "openai",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-17T03:21:53+00:00",
-      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "content_hash": "be5661ec4f70ba3aa5bf596b005c01d8f3211b4b3dfc540903d6f427bf574c4c",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9aaa3714ce73d7126d38",
-      "word_count": 1249,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.md",
-      "summary_en_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.en.md"
-    },
-    {
-      "id": "8e6b1c07d0ac437b5810",
-      "source": "openai",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-16T03:40:41+00:00",
-      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "content_hash": "6ccf638f6b40f80bed963b43db2ef0438a94d7ff76b6fcfda70081540a11afb1",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/8e6b1c07d0ac437b5810",
-      "word_count": 1736,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/ai-adoption/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.md",
-      "summary_en_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md"
-    }
-  ],
-  "report_candidates": [
     {
       "id": "b3f11f5f5e1c2f7ef019",
       "source": "model-reports",
@@ -2122,91 +2198,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0473ec8258ca80a9c907/README.md",
       "summary_en_path": "articles/openai/2026/0473ec8258ca80a9c907/README.en.md"
-    },
-    {
-      "id": "af5e2061c747318e8d42",
-      "source": "model-reports",
-      "title": "GPT-Rosalind-5.5 System Card",
-      "description": null,
-      "published_at": "2026-06-03",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:52+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-rosalind-5-5/gpt-rosalind-5-5.pdf",
-      "content_hash": "5df3b37b57e446f95d5a0c879f67d70ee1418abfa5a30d082a47b98d46fb7ded",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/af5e2061c747318e8d42",
-      "word_count": 3534,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/af5e2061c747318e8d42/README.md",
-      "summary_en_path": "articles/openai/2026/af5e2061c747318e8d42/README.en.md"
-    },
-    {
-      "id": "633ccf913f39ffb32b0f",
-      "source": "model-reports",
-      "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
-      "description": null,
-      "published_at": "2026-05-11",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2605.11086",
-      "content_hash": "190b71200c4dca921fb851871aafb6969093da97f1ae057f891beb61463ce8a6",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/633ccf913f39ffb32b0f",
-      "word_count": 10428,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/hugging-face-model-evaluation-security-incident",
-        "https://openai.com/index/previewing-gpt-5-6-sol",
-        "https://www.anthropic.com/news/glasswing-initial-update",
-        "https://www.anthropic.com/research/exploit-evals"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/633ccf913f39ffb32b0f/README.md",
-      "summary_en_path": "articles/openai/2026/633ccf913f39ffb32b0f/README.en.md"
-    },
-    {
-      "id": "d9436abebb3166dd113e",
-      "source": "model-reports",
-      "title": "GPT-5.5 Instant System Card",
-      "description": null,
-      "published_at": "2026-05-05",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:55+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5-instant/gpt-5-5-instant.pdf",
-      "content_hash": "817f60ea00a8b9427d06e120479ca0ea3b4f12866aa5296ef3c9c88c1e59e370",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/d9436abebb3166dd113e",
-      "word_count": 6521,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d9436abebb3166dd113e/README.md",
-      "summary_en_path": "articles/openai/2026/d9436abebb3166dd113e/README.en.md"
     }
   ]
 }

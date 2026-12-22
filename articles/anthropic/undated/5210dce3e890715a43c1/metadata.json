@@ -29,10 +29,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "BMS first rolled out Claude Code to its global developers and data scientists, now more than 3,000 strong",
+    "life-sciences": "cutting the time to generate an answer to a real-world data question from up to two months to five minutes or less"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
   "content_updated_at": "2026-11-21T03:14:15+00:00",
-  "path": "articles/anthropic/undated/5210dce3e890715a43c1"
+  "path": "articles/anthropic/undated/5210dce3e890715a43c1",
+  "classification_input_hash": "1631957570c14cb98e6eeb1e4d12cc62f7952939e9f16a7d42359f92f13374a3"
 }

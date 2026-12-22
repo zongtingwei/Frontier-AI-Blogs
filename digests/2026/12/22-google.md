@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;21 | [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) |
+| 2026&#8209;12&#8209;21 | [Google 官方 2026 年 Gemini 与 AI 产品 70 条实用技巧汇总](../../../articles/google/2026/f4ae65540302e79dac62/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) |
 
 </details>
 
@@ -26,8 +26,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;15 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
-| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
+| 2026&#8209;12&#8209;15 | [Gemini 4 在 Google Antigravity 中加速科学研究的官方案例](../../../articles/google/2026/a97f5886210b87424268/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) |
+| 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗反应的开源基础模型](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
 
 </details>
 

@@ -34,10 +34,17 @@
   "last_error": null,
   "etag": "W/\"bd9a4d716906c770a8f4afe974ef2196\"",
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It built a basic engine in minutes, then played it against itself and trained a small neural network on those games that judged positions better than its own hand-written rules.",
+    "productivity": "We'll also share what we've learned about prompting Opus 5.6, like why you should plan on sending a follow-up prompt and how to stop it from testing too much."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:04+00:00",
   "content_updated_at": "2026-12-22T04:01:04+00:00",
-  "path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d"
+  "path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d",
+  "classification_input_hash": "83bb7b85594df74b4d6bf34d57fcf79d091b104dfbcb533bb67ded42871ad0cd"
 }

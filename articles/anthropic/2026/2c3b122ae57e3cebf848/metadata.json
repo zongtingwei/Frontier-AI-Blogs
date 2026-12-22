@@ -43,10 +43,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude can also build reinforcement learning environments from only a short brief.",
+    "productivity": "In much of our AI research and development (R&D), a human now gives high-level direction and supervises while AI carries out most of the work"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:04+00:00",
   "content_updated_at": "2026-12-22T04:01:04+00:00",
-  "path": "articles/anthropic/2026/2c3b122ae57e3cebf848"
+  "path": "articles/anthropic/2026/2c3b122ae57e3cebf848",
+  "classification_input_hash": "350d56f4d2abc1ac2d9c46879f726f541bf4d0561b7c5591452ea5224e396c4e"
 }
