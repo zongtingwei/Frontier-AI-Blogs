@@ -1,119 +1,14 @@
 {
-  "checked_at": "2026-12-22T06:28:02+00:00",
+  "checked_at": "2026-12-22T06:55:40+00:00",
   "scope": "blogs",
   "total": 10472,
   "reviewed": 10472,
   "pending": 0,
-  "changed": 13,
+  "changed": 0,
   "topics": {
     "llm": 3052,
     "productivity": 6460,
     "life-sciences": 480
   },
-  "changes": [
-    {
-      "article_id": "486eae78d3210b80dd6c",
-      "title": "Creating video from text",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "874ceff9219dec464665",
-      "title": "Monitoring computer use via hierarchical summarization",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b784dd228ba921428899",
-      "title": "Introducing Anthropic’s Safeguards Research Team",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "8f47c4fd8bf1f2b676ad",
-      "title": "Training on documents about reward hacking induces reward hacking",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "22cb7c0fddcdda64c8bd",
-      "title": "Recommendations for technical AI safety research directions",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f7e9fdb4c58a7d356c33",
-      "title": "How to replicate and extend our alignment faking demo",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "8d77a563c4d235f29652",
-      "title": "A toy evaluation of inference code tampering",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "ba2ec453542166fb2cab",
-      "title": "Introducing the Anthropic Fellows Program for AI safety research",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "1145ed0da5cffd568f9f",
-      "title": "Three sketches of ASL-4 safety case components",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "1023f7aa9938a68fe6a7",
-      "title": "Active concealment of information",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "128d9fec8fc1d2ad61bb",
-      "title": "Anthropic’s alignment training interventions",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9e3afbaf59379f1c72df",
-      "title": "Anthropic’s alignment evaluations",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "3b62ea3bd715c578ca2b",
-      "title": "An update on inoculation prompting",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
