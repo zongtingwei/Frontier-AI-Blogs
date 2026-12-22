@@ -38,6 +38,8 @@ sources:
   - https://www.anthropic.com/research
   - https://www.anthropic.com/engineering
   - https://www.anthropic.com/institute
+  recheck_undated_paths:
+  - ^/claude-[^/]+/?$
   non_blog_urls:
     https://www.anthropic.com/path-to-hope: Official campaign landing page that links to published work.
   paths:

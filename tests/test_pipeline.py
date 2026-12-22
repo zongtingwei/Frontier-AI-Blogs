@@ -359,3 +359,13 @@ def test_alignment_sections_merge_overlaps_and_detect_empty_listing():
     pages[base+'reports/'] = '<a href="/">Articles</a>'
     _, errors = discover(source, client)
     assert [e['url'] for e in errors] == [base+'reports/']
+
+
+def test_claude_launch_uses_published_label_not_an_unrelated_date():
+    url = 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'
+    html = '''<main><h1>Model launch</h1><dl>
+    <div><dt>Updated</dt><dd><time datetime="2026-12-22">December 22</time></dd></div>
+    <div><dt>Published</dt><dd><time datetime="2026-12-21">December 21</time></dd></div>
+    </dl></main>'''
+    assert extract(html, url)['published_at'] == '2026-12-21'
+    assert not extract(html.replace('Published', 'Related'), url)['published_at']

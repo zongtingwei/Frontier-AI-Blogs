@@ -315,6 +315,17 @@ def extract(html, url):
         published = date_value(el.get('datetime') if el else None)
         if published:
             date_source = 'time_element'
+    if not published and urlsplit(url).hostname == 'www.anthropic.com':
+        # Launch pages label the publication date in a definition list.
+        for label in soup.select('main dt'):
+            if label.get_text(' ', strip=True).casefold() != 'published':
+                continue
+            value = label.find_next_sibling()
+            stamp = value.select_one('time[datetime]') if value and value.name == 'dd' else None
+            published = date_value(stamp['datetime']) if stamp else None
+            if published:
+                date_source = 'visible_article_header'
+                break
     if not published:
         scope = soup.select_one('[class*=__postKicker]' if changelog else '.section-authors')
         if urlsplit(url).netloc in ('openai.com', 'developers.openai.com', 'deepmind.google', 'seed.bytedance.com'):
@@ -696,6 +707,9 @@ def main():
             if item.get('sitemap_lastmod') != rec.get('sitemap_lastmod') and item.get('sitemap_lastmod'):
                 rec['needs_recheck'] = True
                 rec['sitemap_lastmod'] = item['sitemap_lastmod']
+            if not rec.get('published_at') and any(
+                    re.match(pattern, urlsplit(url).path) for pattern in source.get('recheck_undated_paths', [])):
+                rec['date_needs_recheck'] = True
             if item.get('published_at'):
                 rec.update(published_at=item['published_at'], feed_published_at=item['published_at'], date_source='official_feed')
                 rec.pop('date_needs_recheck', None)
