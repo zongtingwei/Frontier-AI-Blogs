@@ -993,5 +993,23 @@
     "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
     "reason": "Verified alternate PDF edition of the same report. Its original file and publication provenance are retained under canonical record 4725b012f8bbb8e55340.",
     "evidence": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought"
+  },
+  "https://assets.anthropic.com/m/24a47b00f10301cd/original/Anthropic-Responsible-Scaling-Policy-2024-10-15.pdf": {
+    "fetch_url": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+    "file_hash": "cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f",
+    "include": false,
+    "kind": null,
+    "title": "Anthropic Responsible Scaling Policy, Version 2.0",
+    "reason": "Anthropic lists this as the October 15, 2024 revision of its governance policy. The linked document defines organizational commitments and thresholds, separate from its model evaluation reports.",
+    "evidence": [
+      {
+        "quote": "Effective October 15, 2024",
+        "source": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf"
+      },
+      {
+        "quote": "Version 2.0",
+        "source": "https://www.anthropic.com/responsible-scaling-policy"
+      }
+    ]
   }
 }
