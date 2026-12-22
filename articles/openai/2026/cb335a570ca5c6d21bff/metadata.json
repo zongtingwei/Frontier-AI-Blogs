@@ -1,0 +1,58 @@
+{
+  "id": "cb335a570ca5c6d21bff",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T03:59:58+00:00",
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-12-21T20:31:15.003Z",
+  "title": "Firmware Vulnerability Research With Codex",
+  "published_at": "2026-12-10",
+  "aliases": [],
+  "feed_published_at": "2026-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-22T04:01:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "description": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://openaiassets.blob.core.windows.net/$web/pdf/bfab624f-21b0-45fe-b5cb-408adaaa896a/firmware-vulnerability-research-with-codex.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://openaiassets.blob.core.windows.net/$web/pdf/bfab624f-21b0-45fe-b5cb-408adaaa896a/firmware-vulnerability-research-with-codex.pdf",
+      "label": "Read the guide (opens in a new window)"
+    },
+    {
+      "url": "https://openaiassets.blob.core.windows.net/$web/pdf/bfab624f-21b0-45fe-b5cb-408adaaa896a/firmware-vulnerability-research-with-codex.pdf",
+      "label": "Read the full guide (PDF). ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-10",
+  "content_hash": "60d6251516cf431d80ad0822444c1d1ec97a3690d25e9d4be34f11ec27ac31f9",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "last_checked_at": "2026-12-22T04:01:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:06+00:00",
+  "content_updated_at": "2026-12-22T04:01:06+00:00",
+  "path": "articles/openai/2026/cb335a570ca5c6d21bff"
+}

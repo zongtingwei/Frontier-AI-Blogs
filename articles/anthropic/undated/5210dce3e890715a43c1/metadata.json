@@ -9,13 +9,13 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "last_attempt_at": "2026-12-22T04:02:14+00:00",
   "title": "Speeding up new medicine discovery",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://claude.com/customers/bristol-myers-squibb",
-  "description": "Read how Bristol Myers Squib (BMS) is Speeding up new medicine discovery",
+  "description": "Read how Bristol Myers Squibb (BMS) is Speeding up new medicine discovery",
   "author": null,
   "resources": [],
   "resource_links": [],
@@ -25,23 +25,14 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/customers/bristol-myers-squibb",
-  "last_checked_at": "2026-11-21T03:14:15+00:00",
+  "last_checked_at": "2026-12-22T04:02:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "selecting Anthropic’s models for their large context windows and high-quality reasoning",
-    "productivity": "BMS first rolled out Claude Code to its global developers and data scientists",
-    "life-sciences": "Scientists connect lab notebooks and past studies to find drug discovery opportunities and pursue investigations faster"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
   "content_updated_at": "2026-11-21T03:14:15+00:00",
-  "path": "articles/anthropic/undated/5210dce3e890715a43c1",
-  "classification_input_hash": "be9ed451b24cec4bbe8137676475f520f9fc3dd869a51a05246cb27073594c86"
+  "path": "articles/anthropic/undated/5210dce3e890715a43c1"
 }

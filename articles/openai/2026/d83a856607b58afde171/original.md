@@ -28,19 +28,19 @@ Illustrative examples. App access depends on your setup and permissions.
 
 Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch.
 
-**Gather brand guidelines and assets.** Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack.
+**Gather brand guidelines and assets.** Find the approved product photos in Dropbox, Brandfolder, or SharePoint via WorkIQ, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack.
 
-**Research customers and markets.** Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions.
+**Research customers and markets.** Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or TinyFish to see how competitors answer the same questions.
 
 **Plan campaigns and write briefs.** Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai.
 
 **Design visuals and landing pages.** Explore ad concepts in Adobe Creative Cloud, Canva, or Figma. With Replit or Lovable you can mock up the page people see when they click.
 
-**Create videos, audio, and ads.** Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno.
+**Create videos, audio, and ads.** Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, Descript, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno.
 
 **Manage channels and measure results.** Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back.
 
-![Gather brand guidelines and assets. Airtable, Brandfolder, Dropbox, Notion, Slack. Research customers and markets. Ahrefs, Brandwatch, Exa AI, Meltwater, Profound, Semrush, SurveyMonkey, TinyFish, vidIQ. Plan projects and write briefs. Adobe CX Enterprise Coworker, Asana, Beautiful.ai, Gamma, Hightouch, monday.com, Smartsheet. Design visuals and landing pages. Adobe Creative Cloud, Canva, Figma, Framer, Lovable, MagicPath, Magnific, Replit. Create videos, audio, and ads. Adobe Express, CapCut, Creative Claw, Descript, HeyGen, Higgsfield, Kling AI, Remotion, Runway, Suno. Manage channels and measure results. ActiveCampaign, Adspirer, HubSpot, Mailchimp, Adobe CJA, Postiz, Salesforce Marketing Cloud, Shopify, Supermetrics. OpenAI tools. Data, Images, Marketing, Meetings, Pages, Sheets, Sites, Slides, Space, Web search.](https://images.ctfassets.net/kftzwdyauwt9/4w2ztt9me8WhaLP7QXGM7v/8bc2e55d276163a576b47ff415a4abd4/marketing-apps-desktop-light.webp?w=3840&q=90&fm=webp)
+![Gather brand guidelines and assets. Airtable, Brandfolder, Dropbox, Notion, SharePoint via WorkIQ, Slack. Research customers and markets. Ahrefs, Brandwatch, Exa, Meltwater, Profound, Semrush, SurveyMonkey, TinyFish, vidIQ. Plan projects and write briefs. Adobe CX Enterprise Coworker, Asana, Beautiful.ai, Gamma, Hightouch, monday.com, Smartsheet. Design visuals and landing pages. Adobe Creative Cloud, Canva, Figma, Framer, Lovable, MagicPath, Replit. Create videos, audio, and ads. Adobe Express, CapCut, Creative Claw, Descript, HeyGen, Higgsfield, Kling AI, Magnific, Remotion, Runway, Suno. Manage channels and measure results. ActiveCampaign, Adspirer, HubSpot, Mailchimp, Adobe CJA, Postiz, Salesforce Marketing Cloud, Shopify, Supermetrics. OpenAI tools. Data, Images, Marketing, Meetings, Pages, Sheets, Sites, Slides, Space, Web search.](https://images.ctfassets.net/kftzwdyauwt9/4oTpJabpelwG7qV8FyuzCf/5f2d9ac4b9c767ab6f1218ab970a5be1/marketing-apps-desktop-light.webp?w=3840&q=90&fm=webp)
 
 ## How marketing teams are using ChatGPT
 

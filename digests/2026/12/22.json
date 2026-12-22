@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "new": [
+    "dddb47cfb9befdde0670",
+    "f4ae65540302e79dac62",
+    "9eb53f07b39bb8fc0a4d",
+    "9935b53850acd7226995",
+    "2c3b122ae57e3cebf848",
+    "8d12fe1fc95325c9ac77",
+    "5685e97eef09b169923c",
+    "7bcfd617ed679f324479",
+    "324818f1b837d9e5ce3c",
+    "ffed4729e9a09a61da39",
+    "7686e777aa8296aa1571",
+    "c9e015605be1a0a905e3",
+    "e3869e569cd2ffab9deb",
+    "446ffdd3202a17c57ae8",
+    "cb335a570ca5c6d21bff",
+    "e2d79a2f442ebfbebedb",
+    "d44f6fc84e6274bbe3da",
+    "80d88fd69c14083cdc14",
+    "cec664ed8f1521a9f95b",
+    "cdbe1e428de9183a46f5",
+    "9f45172e79a0ef89571d",
+    "962be7f3f9979746fba2",
+    "679a6df9f788a238df09",
+    "3048c3697ae6e6f27c44"
+  ],
+  "updated": [
+    "d83a856607b58afde171",
+    "8a87dc44398f8e832463",
+    "a97f5886210b87424268",
+    "b29cd02dde08de0185eb",
+    "aefb1c9234289f7ff7c5",
+    "f6a301346a05e615cdbc",
+    "3b4e959bd5949ae25fdc",
+    "48e9458551fc40d272a0",
+    "bc32444a81aa8a8c9a85"
+  ],
+  "runs": [
+    {
+      "started_at": "2026-12-22T03:59:35+00:00",
+      "finished_at": "2026-12-22T04:02:31+00:00",
+      "mode": "daily",
+      "status": "partial",
+      "discovered": 11286,
+      "archived": 11286,
+      "pending": 0,
+      "new": 24,
+      "updated": 9,
+      "failures": 0
+    }
+  ]
+}

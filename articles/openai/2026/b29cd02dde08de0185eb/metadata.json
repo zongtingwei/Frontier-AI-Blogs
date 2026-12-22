@@ -7,14 +7,15 @@
   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
   "discovered_via": [
     "https://openai.com/news/",
-    "https://openai.com/news/rss.xml"
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/research/"
   ],
   "title": "The demand for frontier intelligence",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-09T00:45:01+00:00",
+  "last_attempt_at": "2026-12-22T04:01:32+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
   "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -30,26 +31,20 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-02",
-  "content_hash": "f60d50ffb76a957b7d1f0c1b6be1a955899e51edb4a2b40ab918731f66aac23c",
-  "word_count": 653,
+  "content_hash": "8e7af4d28c24a00256b75d3c88d05554118ebb9347d2ed13eacb0062596c77c2",
+  "word_count": 720,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "last_checked_at": "2026-12-09T00:45:03+00:00",
+  "last_checked_at": "2026-12-22T04:01:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We used the GDPval benchmark to analyze the task categories that improved the most on GPT‑5.6",
-    "productivity": "Business users now send three times as many requests to large reasoning models as they did seven months ago."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-03T01:48:00+00:00",
-  "content_updated_at": "2026-12-03T01:48:00+00:00",
+  "content_updated_at": "2026-12-22T04:01:33+00:00",
   "path": "articles/openai/2026/b29cd02dde08de0185eb",
-  "classification_input_hash": "999dfc1c2b151a10a633d60f70e5e100938d571f017bf05112def2ecd499ec85"
+  "sitemap_lastmod": "2026-12-21T17:17:47.050Z"
 }

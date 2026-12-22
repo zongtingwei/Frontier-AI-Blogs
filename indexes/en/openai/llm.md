@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**857 blog posts** · English summaries and archived originals
+**855 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 392 |
+| [2026](#2026) | 390 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,10 +24,10 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 392 blog posts</summary>
+<summary>View 390 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 28)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 27)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -60,11 +60,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-12 (26–28 / 28)</strong> · 3 blog posts</summary>
+<summary><strong>2026-12 (26–27 / 27)</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;02 | [The Demand for Frontier Intelligence](../../../articles/openai/2026/b29cd02dde08de0185eb/README.en.md) | [↗](https://openai.com/index/the-demand-for-frontier-intelligence) | [Chinese](../../../articles/openai/2026/b29cd02dde08de0185eb/README.md) |
 | 2026&#8209;12&#8209;02 | [Momentic builds software tests that adapt as products change](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.en.md) | [↗](https://openai.com/business/customer-stories/momentic) | [Chinese](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.md) |
 | 2026&#8209;12&#8209;02 | [How GoDaddy brings OpenAI Daybreak into everyday security work](../../../articles/openai/2026/29451cfad35c65c6713a/README.en.md) | [↗](https://openai.com/business/customer-stories/godaddy) | [Chinese](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) |
 
@@ -522,14 +521,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02 (1–25 / 36)</strong> · 25 blog posts</summary>
+<summary><strong>2026-02 (1–25 / 35)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;02&#8209;28 | [Our agreement with the Department of War](../../../articles/openai/2026/2a0618695f6143caa102/README.en.md) | [↗](https://openai.com/index/our-agreement-with-the-department-of-war) | [Chinese](../../../articles/openai/2026/2a0618695f6143caa102/README.md) |
 | 2026&#8209;02&#8209;27 | [OpenAI and Amazon announce strategic partnership](../../../articles/openai/2026/ced2f6d2cab8772ae7cc/README.en.md) | [↗](https://openai.com/index/amazon-partnership) | [Chinese](../../../articles/openai/2026/ced2f6d2cab8772ae7cc/README.md) |
 | 2026&#8209;02&#8209;27 | [An update on our mental health-related work](../../../articles/openai/2026/807caffbde0e14794541/README.en.md) | [↗](https://openai.com/index/update-on-mental-health-related-work) | [Chinese](../../../articles/openai/2026/807caffbde0e14794541/README.md) |
-| 2026&#8209;02&#8209;27 | [Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock](../../../articles/openai/2026/3b4e959bd5949ae25fdc/README.en.md) | [↗](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock) | [Chinese](../../../articles/openai/2026/3b4e959bd5949ae25fdc/README.md) |
 | 2026&#8209;02&#8209;26 | [Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting](../../../articles/openai/2026/b50e3d195c6e850f753f/README.en.md) | [↗](https://openai.com/index/pacific-northwest-national-laboratory) | [Chinese](../../../articles/openai/2026/b50e3d195c6e850f753f/README.md) |
 | 2026&#8209;02&#8209;26 | [Building frontend UIs with Codex and Figma](../../../articles/openai/2026/769a7338a0018a03d2cd/README.en.md) | [↗](https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma) | [Chinese](../../../articles/openai/2026/769a7338a0018a03d2cd/README.md) |
 | 2026&#8209;02&#8209;26 | [OpenAI Codex and Figma launch seamless code-to-design experience](../../../articles/openai/2026/4b51d8cada0e95386b12/README.en.md) | [↗](https://openai.com/index/figma-partnership) | [Chinese](../../../articles/openai/2026/4b51d8cada0e95386b12/README.md) |
@@ -551,15 +549,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;02&#8209;05 | [GPT‑5 lowers the cost of cell-free protein synthesis](../../../articles/openai/2026/aec434a838fad6164b10/README.en.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) | [Chinese](../../../articles/openai/2026/aec434a838fad6164b10/README.md) |
 | 2026&#8209;02&#8209;05 | [Introducing GPT-5.3-Codex](../../../articles/openai/2026/9aba7995b6a5f362ca76/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-3-codex) | [Chinese](../../../articles/openai/2026/9aba7995b6a5f362ca76/README.md) |
 | 2026&#8209;02&#8209;05 | [Introducing OpenAI Frontier](../../../articles/openai/2026/1ae41af387a9ae9436bf/README.en.md) | [↗](https://openai.com/index/introducing-openai-frontier) | [Chinese](../../../articles/openai/2026/1ae41af387a9ae9436bf/README.md) |
+| 2026&#8209;02&#8209;04 | [Unlocking the Codex harness: how we built the App Server](../../../articles/openai/2026/e205ffac9d9f156d0028/README.en.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) | [Chinese](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-02 (26–36 / 36)</strong> · 11 blog posts</summary>
+<summary><strong>2026-02 (26–35 / 35)</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;02&#8209;04 | [Unlocking the Codex harness: how we built the App Server](../../../articles/openai/2026/e205ffac9d9f156d0028/README.en.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) | [Chinese](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) |
 | 2026&#8209;02&#8209;04 | [15 Lessons Learned Building ChatGPT Apps](../../../articles/openai/2026/82fac8160534e1469a8a/README.en.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) | [Chinese](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) |
 | 2026&#8209;02&#8209;02 | [Introducing the Codex app](../../../articles/openai/2026/15823ae5556ea01d28f4/README.en.md) | [↗](https://openai.com/index/introducing-the-codex-app) | [Chinese](../../../articles/openai/2026/15823ae5556ea01d28f4/README.md) |
 | 2026&#8209;02&#8209;01 | [Operation &quot;Date Bait&quot;: AI-enabled scam targeting loveseekers](../../../articles/openai/2026/e89556d6b86ea98f6841/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait) | [Chinese](../../../articles/openai/2026/e89556d6b86ea98f6841/README.md) |

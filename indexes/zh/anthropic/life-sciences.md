@@ -2,7 +2,7 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 70 篇中文摘要。
+共 69 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -11,7 +11,7 @@
 | [2026](#2026) | 36 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
-| [未标注日期](#未标注日期) | 25 |
+| [未标注日期](#未标注日期) | 24 |
 
 ## 2026
 
@@ -234,10 +234,10 @@
 ## 未标注日期
 
 <details>
-<summary>查看 25 篇博客</summary>
+<summary>查看 24 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期</strong> · 25 篇</summary>
+<summary><strong>未标注日期</strong> · 24 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -254,7 +254,6 @@
 | — | [癫痫基金会如何在组织工作中使用 Claude](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) |
 | — | [对话 IRC：将布基纳法索一线健康数据转化为行动](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) | [↗](https://claude.com/customers/irc-qa) |
 | — | [Elation Health 借助 Claude 加快病历信息获取](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) | [↗](https://claude.com/customers/elation-health) |
-| — | [BMS 客户案例：用 Claude 加速新药研发](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [神经网络回路研究进展：2024 年 9 月](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
 | — | [癫痫基金会借助 Claude 将多年专家内容转化为个性化助手](../../../articles/anthropic/undated/462b77b0bcbc2ab50c3d/README.md) | [↗](https://claude.com/customers/epilepsy-foundation) |

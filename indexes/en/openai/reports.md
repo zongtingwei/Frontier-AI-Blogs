@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**252 reports** · PDFs, original text and bilingual summaries
+**254 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -13,10 +13,12 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 26 reports</summary>
+<summary><strong>2026</strong> · 28 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-21 | [Addendum to GPT-6.3 Astra System Card: GPT-Ada](../../../articles/openai/2026/9b8db670bd3ef0297961/original.md) | Other | [PDF](../../../articles/openai/2026/9b8db670bd3ef0297961/files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf?raw=1) |
+| 2026-12-21 | [GPT-6.2 Cyber System Card](../../../articles/openai/2026/0ab9d5e35735983cae7d/original.md) | Other | [PDF](../../../articles/openai/2026/0ab9d5e35735983cae7d/files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf?raw=1) |
 | 2026-12-18 | [GPT-Live-1.2 System Card: Safety Evaluations and Preparedness Assessment for Full-Duplex Voice-Video Models](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
 | 2026-12-11 | [GPT-6.3 Astra System Card](../../../articles/openai/2026/9ce313f63a874a90af20/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card: Safety Evaluation of the Dots Agent Rollout](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |

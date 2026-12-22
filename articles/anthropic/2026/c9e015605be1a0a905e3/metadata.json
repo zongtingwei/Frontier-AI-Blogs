@@ -1,0 +1,86 @@
+{
+  "id": "c9e015605be1a0a905e3",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:03+00:00",
+  "url": "https://www.anthropic.com/research/aligning-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-21T17:47:59.405Z",
+  "title": "Sharing our current approach to aligning Claude",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-21",
+  "canonical_url": "https://www.anthropic.com/research/aligning-claude",
+  "description": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://alignment.anthropic.com/2025/inoculation-prompting/",
+    "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "https://alignment.anthropic.com/training/",
+    "https://alignment.anthropic.com/training/evaluations/",
+    "https://alignment.anthropic.com/training/interventions/",
+    "https://alignment.anthropic.com/training/removing-inoculation-prompting/",
+    "https://arxiv.org/abs/2510.04340"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/training/interventions/",
+      "label": "Our first report"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "label": "filter examples of AI misalignment"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/inoculation-prompting/",
+      "label": "inoculation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "prompting"
+    },
+    {
+      "url": "https://alignment.anthropic.com/training/removing-inoculation-prompting/",
+      "label": "scaled the practice back"
+    },
+    {
+      "url": "https://alignment.anthropic.com/training/evaluations/",
+      "label": "Our second report"
+    },
+    {
+      "url": "https://alignment.anthropic.com/training/",
+      "label": "technical updates"
+    },
+    {
+      "url": "https://alignment.anthropic.com/training/",
+      "label": "Alignment Blog"
+    }
+  ],
+  "language": "en",
+  "content_hash": "e83b7e71c121c6ce1bbd45239c64583b09454b745f7a643094d346f21ec3ff1f",
+  "word_count": 378,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/aligning-claude",
+  "last_checked_at": "2026-12-22T04:01:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:06+00:00",
+  "content_updated_at": "2026-12-22T04:01:06+00:00",
+  "path": "articles/anthropic/2026/c9e015605be1a0a905e3"
+}

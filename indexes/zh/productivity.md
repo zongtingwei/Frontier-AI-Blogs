@@ -4,8 +4,8 @@
 
 | 公司 | 中文摘要 |
 |---|---:|
-| [OpenAI](openai/productivity.md) | 708 篇 |
-| [Anthropic](anthropic/productivity.md) | 967 篇 |
+| [OpenAI](openai/productivity.md) | 704 篇 |
+| [Anthropic](anthropic/productivity.md) | 964 篇 |
 | [Google](google/productivity.md) | 4,729 篇 |
 | [阿里 Qwen](qwen/productivity.md) | 19 篇 |
 | [腾讯混元](tencent/productivity.md) | 20 篇 |

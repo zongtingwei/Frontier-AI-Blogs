@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**708 blog posts** · English summaries and archived originals
+**704 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 424 |
-| [2025](#2025) | 161 |
+| [2026](#2026) | 422 |
+| [2025](#2025) | 159 |
 | [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
 | [2022](#2022) | 5 |
@@ -22,14 +22,13 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 424 blog posts</summary>
+<summary>View 422 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 34)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 32)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;18 | [Market beyond your means](../../../articles/openai/2026/d83a856607b58afde171/README.en.md) | [↗](https://openai.com/index/market-beyond-your-means) | [Chinese](../../../articles/openai/2026/d83a856607b58afde171/README.md) |
 | 2026&#8209;12&#8209;18 | [Qodo Customer Story: Accelerating Code Reviews with GPT-5.6 and GPT-6](../../../articles/openai/2026/cafa28babd98a68fd2cb/README.en.md) | [↗](https://openai.com/business/customer-stories/qodo) | [Chinese](../../../articles/openai/2026/cafa28babd98a68fd2cb/README.md) |
 | 2026&#8209;12&#8209;18 | [How a small wealth firm puts ChatGPT, Codex, and dots to work](../../../articles/openai/2026/5bd559d3620895a8d14f/README.en.md) | [↗](https://openai.com/business/customer-stories/abundance-wealth-counselors) | [Chinese](../../../articles/openai/2026/5bd559d3620895a8d14f/README.md) |
 | 2026&#8209;12&#8209;18 | [How loveholidays grew bookings with ChatGPT Ads](../../../articles/openai/2026/0d3905231b473f228e17/README.en.md) | [↗](https://openai.com/ads/customers/loveholidays) | [Chinese](../../../articles/openai/2026/0d3905231b473f228e17/README.md) |
@@ -54,17 +53,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;04 | [Leadtech scales a new acquisition channel with ChatGPT Ads](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md) | [↗](https://openai.com/ads/customers/leadtech) | [Chinese](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) |
 | 2026&#8209;12&#8209;03 | [Omnilux sees early signs of new-customer lift with ChatGPT Ads](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md) | [↗](https://openai.com/ads/customers/omnilux) | [Chinese](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) |
 | 2026&#8209;12&#8209;03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md) | [↗](https://openai.com/business/customer-stories/intuit) | [Chinese](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) |
+| 2026&#8209;12&#8209;03 | [Pillsbury law firm uses ChatGPT Enterprise to unlock in-house legal knowledge](../../../articles/openai/2026/3e66faa090f5761e701a/README.en.md) | [↗](https://openai.com/business/customer-stories/pillsbury) | [Chinese](../../../articles/openai/2026/3e66faa090f5761e701a/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–34 / 34)</strong> · 9 blog posts</summary>
+<summary><strong>2026-12 (26–32 / 32)</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;03 | [Pillsbury law firm uses ChatGPT Enterprise to unlock in-house legal knowledge](../../../articles/openai/2026/3e66faa090f5761e701a/README.en.md) | [↗](https://openai.com/business/customer-stories/pillsbury) | [Chinese](../../../articles/openai/2026/3e66faa090f5761e701a/README.md) |
 | 2026&#8209;12&#8209;02 | [Leave a Nest uses OpenAI dots and Codex to manage Slack messaging and usage limits](../../../articles/openai/2026/cb268dfcb2ffdabc133d/README.en.md) | [↗](https://openai.com/business/customer-stories/leave-a-nest) | [Chinese](../../../articles/openai/2026/cb268dfcb2ffdabc133d/README.md) |
-| 2026&#8209;12&#8209;02 | [The Demand for Frontier Intelligence](../../../articles/openai/2026/b29cd02dde08de0185eb/README.en.md) | [↗](https://openai.com/index/the-demand-for-frontier-intelligence) | [Chinese](../../../articles/openai/2026/b29cd02dde08de0185eb/README.md) |
 | 2026&#8209;12&#8209;02 | [Momentic builds software tests that adapt as products change](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.en.md) | [↗](https://openai.com/business/customer-stories/momentic) | [Chinese](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.md) |
 | 2026&#8209;12&#8209;02 | [OpenAI and Internet Sans Crainte Publish a Family Guide to Teen AI Use](../../../articles/openai/2026/7ea5836a532571bd4db4/README.en.md) | [↗](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) | [Chinese](../../../articles/openai/2026/7ea5836a532571bd4db4/README.md) |
 | 2026&#8209;12&#8209;02 | [How GoDaddy brings OpenAI Daybreak into everyday security work](../../../articles/openai/2026/29451cfad35c65c6713a/README.en.md) | [↗](https://openai.com/business/customer-stories/godaddy) | [Chinese](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) |
@@ -630,10 +628,10 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 161 blog posts</summary>
+<summary>View 159 blog posts</summary>
 
 <details>
-<summary><strong>2025-12</strong> · 21 blog posts</summary>
+<summary><strong>2025-12</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -652,7 +650,6 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;12&#8209;09 | [Commonwealth Bank of Australia builds AI fluency at scale](../../../articles/openai/2025/d2a0da8324dcb2e58fb8/README.en.md) | [↗](https://openai.com/index/commonwealth-bank-of-australia) | [Chinese](../../../articles/openai/2025/d2a0da8324dcb2e58fb8/README.md) |
 | 2025&#8209;12&#8209;09 | [Launching our first OpenAI Certifications courses](../../../articles/openai/2025/1c98972dd7538ae21e56/README.en.md) | [↗](https://openai.com/index/openai-certificate-courses) | [Chinese](../../../articles/openai/2025/1c98972dd7538ae21e56/README.md) |
 | 2025&#8209;12&#8209;09 | [How Scout24 is building the next generation of real-estate search with AI](../../../articles/openai/2025/083ba9e3ddeadaa08308/README.en.md) | [↗](https://openai.com/index/scout24) | [Chinese](../../../articles/openai/2025/083ba9e3ddeadaa08308/README.md) |
-| 2025&#8209;12&#8209;08 | [The State of Enterprise AI (OpenAI, December 2025)](../../../articles/openai/2025/48e9458551fc40d272a0/README.en.md) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) | [Chinese](../../../articles/openai/2025/48e9458551fc40d272a0/README.md) |
 | 2025&#8209;12&#8209;08 | [How Virgin Atlantic uses AI to enhance every step of travel](../../../articles/openai/2025/279ad923876ae125157f/README.en.md) | [↗](https://openai.com/index/virgin-atlantic-oliver-byers) | [Chinese](../../../articles/openai/2025/279ad923876ae125157f/README.md) |
 | 2025&#8209;12&#8209;08 | [Instacart and OpenAI partner on AI shopping experiences](../../../articles/openai/2025/007b2c119143a8d76ea1/README.en.md) | [↗](https://openai.com/index/instacart-partnership) | [Chinese](../../../articles/openai/2025/007b2c119143a8d76ea1/README.md) |
 | 2025&#8209;12&#8209;04 | [Introducing OpenAI for Australia](../../../articles/openai/2025/241f77b203d9900c34d1/README.en.md) | [↗](https://openai.com/global-affairs/openai-for-australia) | [Chinese](../../../articles/openai/2025/241f77b203d9900c34d1/README.md) |
@@ -721,7 +718,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 19 blog posts</summary>
+<summary><strong>2025-09</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -739,7 +736,6 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;09&#8209;24 | [ENEOS Materials brings ChatGPT Enterprise to manufacturing](../../../articles/openai/2025/c78dd96d03513680330c/README.en.md) | [↗](https://openai.com/index/eneos-materials) | [Chinese](../../../articles/openai/2025/c78dd96d03513680330c/README.md) |
 | 2025&#8209;09&#8209;22 | [SchoolAI builds an AI platform that empowers teachers](../../../articles/openai/2025/a7ffce3117a3e7901110/README.en.md) | [↗](https://openai.com/index/schoolai) | [Chinese](../../../articles/openai/2025/a7ffce3117a3e7901110/README.md) |
 | 2025&#8209;09&#8209;22 | [CNA Editor-in-Chief on the Newsroom&#x27;s AI Transformation](../../../articles/openai/2025/8a2842940024a2f765fd/README.en.md) | [↗](https://openai.com/index/cna-walter-fernandez) | [Chinese](../../../articles/openai/2025/8a2842940024a2f765fd/README.md) |
-| 2025&#8209;09&#8209;15 | [How people are using ChatGPT](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.en.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) | [Chinese](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) |
 | 2025&#8209;09&#8209;15 | [Introducing upgrades to Codex](../../../articles/openai/2025/6deeebce1719b9f21b32/README.en.md) | [↗](https://openai.com/index/introducing-upgrades-to-codex) | [Chinese](../../../articles/openai/2025/6deeebce1719b9f21b32/README.md) |
 | 2025&#8209;09&#8209;09 | [SafetyKit scales risk agents with OpenAI&#x27;s most capable models](../../../articles/openai/2025/687d02cff737b9059cad/README.en.md) | [↗](https://openai.com/index/safetykit) | [Chinese](../../../articles/openai/2025/687d02cff737b9059cad/README.md) |
 | 2025&#8209;09&#8209;05 | [OpenAI and Greek Government launch &#x27;OpenAI for Greece&#x27;](../../../articles/openai/2025/c6dde7320bdf607b3f1b/README.en.md) | [↗](https://openai.com/global-affairs/openai-for-greece) | [Chinese](../../../articles/openai/2025/c6dde7320bdf607b3f1b/README.md) |

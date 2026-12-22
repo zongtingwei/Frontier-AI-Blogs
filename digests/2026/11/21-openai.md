@@ -108,7 +108,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;12&#8209;08 | [OpenAI 企业 AI 现状 2025 报告介绍](../../../articles/openai/2025/48e9458551fc40d272a0/README.md) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) |
+| 2025&#8209;12&#8209;08 | [The state of enterprise AI](https://openai.com/index/the-state-of-enterprise-ai-2025-report) | [↗](https://openai.com/index/the-state-of-enterprise-ai-2025-report) |
 
 </details>
 
@@ -117,7 +117,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;09&#8209;15 | [OpenAI 发布 ChatGPT 消费者使用大规模研究](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
+| 2025&#8209;09&#8209;15 | [How people are using ChatGPT](https://openai.com/index/how-people-are-using-chatgpt) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
 
 </details>
 

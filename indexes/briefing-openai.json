@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T02:42:17+00:00",
+  "generated_at": "2026-12-22T04:04:44+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-21T02:24:38+00:00",
-    "finished_at": "2026-12-21T02:27:44+00:00",
+    "started_at": "2026-12-22T03:59:35+00:00",
+    "finished_at": "2026-12-22T04:02:31+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 11262,
-    "archived": 11262,
+    "status": "partial",
+    "discovered": 11286,
+    "archived": 11286,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 24,
+    "updated": 9,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -98,34 +98,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
       "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
-    },
-    {
-      "id": "d83a856607b58afde171",
-      "source": "openai",
-      "title": "Market beyond your means",
-      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "published_at": "2026-12-18",
-      "first_seen_at": "2026-12-19T02:18:08+00:00",
-      "content_updated_at": "2026-12-19T02:19:10+00:00",
-      "canonical_url": "https://openai.com/index/market-beyond-your-means",
-      "content_hash": "a1463cfa320e61ea4336a6e31269d97c16a7d0fa118a3d7f2358dae8b1526ac5",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/d83a856607b58afde171",
-      "word_count": 694,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d83a856607b58afde171/README.md",
-      "summary_en_path": "articles/openai/2026/d83a856607b58afde171/README.en.md"
     },
     {
       "id": "cafa28babd98a68fd2cb",
@@ -683,32 +655,6 @@
       "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
     },
     {
-      "id": "4e15380ee7ce05b52ce0",
-      "source": "openai",
-      "title": "The judgement bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:38:11+00:00",
-      "content_updated_at": "2026-12-18T01:49:47+00:00",
-      "canonical_url": "https://openai.com/index/the-judgement-bubble",
-      "content_hash": "02bc7080fcdd40c5f4ef982a855ad7d3d6f8e8335468007f3964fc38c2cd45ed",
-      "tags": [],
-      "path": "articles/openai/2026/4e15380ee7ce05b52ce0",
-      "word_count": 2753,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.md",
-      "summary_en_path": "articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md"
-    },
-    {
       "id": "db0dc8bb8f4891559202",
       "source": "openai",
       "title": "Meet Skydive",
@@ -1127,6 +1073,63 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
       "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "source": "openai",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-17T03:21:53+00:00",
+      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "content_hash": "be5661ec4f70ba3aa5bf596b005c01d8f3211b4b3dfc540903d6f427bf574c4c",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9aaa3714ce73d7126d38",
+      "word_count": 1249,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.md",
+      "summary_en_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.en.md"
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "source": "openai",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-16T03:40:41+00:00",
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "content_hash": "6ccf638f6b40f80bed963b43db2ef0438a94d7ff76b6fcfda70081540a11afb1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/8e6b1c07d0ac437b5810",
+      "word_count": 1736,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/ai-adoption/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.md",
+      "summary_en_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md"
     }
   ],
   "report_candidates": [

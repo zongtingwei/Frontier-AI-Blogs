@@ -19,6 +19,8 @@ This analysis draws on two novel sources of data:
 
 *All data points were deidentified and aggregated to preserve privacy.*
 
+## Adoption is accelerating *and* deepening
+
 The picture that emerges is clear: enterprise AI adoption is accelerating not just in breadth, but in depth. It is reshaping how people work, how teams collaborate, and how organizations build and deliver products.
 
 - Over the past year weekly messages in ChatGPT Enterprise increased roughly 8×, and the average worker is sending 30% more messages.
@@ -26,6 +28,8 @@ The picture that emerges is clear: enterprise AI adoption is accelerating not ju
 - Average reasoning token consumption per organization has increased by approximately 320× in the past 12 months, suggesting that more intelligent models are being systematically integrated into expanding products and services.
 
 People aren’t just using AI more often. They are using it for increasingly sophisticated tasks. Enterprises are expanding both the *extensive margin*—more workers adopting AI—and the *intensive margin*—existing users going deeper.
+
+## Growth is rapid across industries and geographies
 
 AI is gaining traction across every sector, but we’re seeing especially strong momentum in:
 
@@ -35,6 +39,8 @@ AI is gaining traction across every sector, but we’re seeing especially strong
 Globally, the fastest‑growing business customer bases include Australia, Brazil, the Netherlands, and France, each exceeding 140% year‑over‑year growth.
 
 International API customer growth has exceeded 70% over the last six months, with Japan having the largest number of corporate API customers outside of the U.S.
+
+## Workers report measurable value from using AI
 
 Across surveyed enterprises, 75% of workers report that using AI at work has improved either the speed or quality of their output. Workers report saving 40-60 minutes per day, with heavy users reporting more than 10 hours per week. Workers report AI is contributing to value across departments:
 
@@ -50,6 +56,8 @@ Crucially, AI is not just helping people do the same work faster—it is enablin
 
 AI reduces the gap between intent and execution. Individuals can translate ideas into concrete outputs, regardless of their specialization or technical expertise.
 
+## Frontier users and organizations are pulling ahead
+
 Our data shows a widening gap between “frontier” workers and firms, and the median.
 
 - Frontier workers (95th percentile) send 6× more messages than the median employee and engage more intensively across advanced capabilities.
@@ -57,6 +65,8 @@ Our data shows a widening gap between “frontier” workers and firms, and the 
 - These patterns are particularly meaningful given the finding that time savings increase as users consume more intelligence and engage across more distinct tasks.
 
 The AI landscape is evolving rapidly; OpenAI releases a new feature or capability roughly every three days. The primary constraints for organizations are no longer model performance or tooling, but rather organizational readiness and implementation.
+
+## Looking ahead: AI reshaping the modern enterprise
 
 [The state of enterprise AI report(opens in a new window)](https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf) is designed to do more than describe how AI adoption is changing, it’s meant to help organizations plan how to deploy more effectively. Based on real-world usage data, the report benchmarks how leading enterprises are deploying AI today, where they’re realizing value, and how deeper integration compounds impact over time.
 

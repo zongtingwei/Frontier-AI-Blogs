@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-12-16",
   "title": "Rethinking Claude Code best practices",
   "aliases": [],
-  "last_attempt_at": "2026-12-21T01:45:58+00:00",
+  "last_attempt_at": "2026-12-22T04:01:23+00:00",
   "published_at": "2026-12-16",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -42,26 +42,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "7c5f649c40d1aba870f86a46575b989a0387bb30daa10a8712cd390a76e40f34",
+  "content_hash": "818c35bedcfc44997239c36de5bab097da2e864021eea813ab4c0408ab85a60e",
   "word_count": 11625,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-  "last_checked_at": "2026-12-21T01:45:59+00:00",
+  "last_checked_at": "2026-12-22T04:01:23+00:00",
   "last_error": null,
-  "etag": "W/\"5adcb6bad2cb3a6740932ce80fce8ba4\"",
+  "etag": "W/\"6941bc17f213bd96bb1b37fcf77e912d\"",
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way",
-    "productivity": "So just by using today's defaults, the model took over most of the steering and auto mode took over most of the approving."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-17T03:21:34+00:00",
-  "content_updated_at": "2026-12-17T03:21:34+00:00",
-  "path": "articles/anthropic/2026/8a87dc44398f8e832463",
-  "classification_input_hash": "8540372bfec61848595b38314d99d0dc474e445f0e1b0a14e7ee93a8aa7edbac"
+  "content_updated_at": "2026-12-22T04:01:23+00:00",
+  "path": "articles/anthropic/2026/8a87dc44398f8e832463"
 }

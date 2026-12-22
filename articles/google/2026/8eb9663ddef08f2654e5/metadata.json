@@ -19,9 +19,9 @@
   "publication_label": "Updated 18 December 2026",
   "date_source": "official_report",
   "path": "articles/google/2026/8eb9663ddef08f2654e5",
-  "content_hash": "ef3d09cafaeb26515901249a47161272f890fb5f9378a70fbfa2c1d71dffcdc0",
-  "file_hash": "a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350",
-  "file_path": "files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf",
+  "content_hash": "15062ee3191adcd18139a79df7ce53cc86526468e7d29703bf413347f70868e2",
+  "file_hash": "d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276",
+  "file_path": "files/d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276.pdf",
   "pages": 10,
   "extraction_quality": {
     "pages": 10,
@@ -35,37 +35,38 @@
       "content_hash": "ef3d09cafaeb26515901249a47161272f890fb5f9378a70fbfa2c1d71dffcdc0",
       "path": "files/a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350.pdf",
       "archived_at": "2026-12-19T02:23:24+00:00"
+    },
+    {
+      "file_hash": "d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276",
+      "content_hash": "15062ee3191adcd18139a79df7ce53cc86526468e7d29703bf413347f70868e2",
+      "path": "files/d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276.pdf",
+      "archived_at": "2026-12-22T04:03:33+00:00"
     }
   ],
-  "word_count": 1448,
+  "word_count": 1442,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-19T02:23:13+00:00",
   "first_archived_at": "2026-12-19T02:23:24+00:00",
-  "last_checked_at": "2026-12-20T23:49:25+00:00",
+  "last_checked_at": "2026-12-22T04:03:33+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350",
+    "file_hash": "d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-19T02:23:24+00:00"
+    "checked_at": "2026-12-22T04:03:33+00:00"
   },
-  "content_updated_at": "2026-12-19T02:23:24+00:00",
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Gemini Helium brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
-  },
-  "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-19T02:23:24+00:00",
-  "classification_input_hash": "e0da7c324fb25b8601ba97164b8f865c1d67fa227eca1072cf7ee6dcdc72aced"
+  "content_updated_at": "2026-12-22T04:03:33+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-22T04:03:33+00:00"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "324818f1b837d9e5ce3c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:03+00:00",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-21T18:40:56.003Z",
+  "title": "Updating Claude’s constitution",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-21",
+  "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "description": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://alignment.anthropic.com/2025/inoculation-prompting/",
+    "https://alignment.anthropic.com/training/interventions/",
+    "https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/training/interventions/",
+      "label": "our recent post on alignment training"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md",
+      "label": "the GitHub changelog"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/inoculation-prompting/",
+      "label": "inoculation prompting"
+    }
+  ],
+  "language": "en",
+  "content_hash": "f25208261dda60e76a606408ed9706ea0fe24aef5762861384d94575c9dee0e8",
+  "word_count": 1376,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "last_checked_at": "2026-12-22T04:01:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:05+00:00",
+  "content_updated_at": "2026-12-22T04:01:05+00:00",
+  "path": "articles/anthropic/2026/324818f1b837d9e5ce3c"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "7686e777aa8296aa1571",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T03:59:58+00:00",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-12-22T02:50:10.825Z",
+  "title": "The next generation of game development",
+  "published_at": "2026-12-21",
+  "aliases": [],
+  "feed_published_at": "2026-12-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/next-generation-game-development",
+  "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-21",
+  "content_hash": "521d9095d7f490dc92f9a1839b09e029d949cf45ac7b12e90c5a5db8933e935e",
+  "word_count": 1819,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/next-generation-game-development",
+  "last_checked_at": "2026-12-22T04:01:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:06+00:00",
+  "content_updated_at": "2026-12-22T04:01:06+00:00",
+  "path": "articles/openai/2026/7686e777aa8296aa1571"
+}

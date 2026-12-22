@@ -1,0 +1,65 @@
+{
+  "id": "9b8db670bd3ef0297961",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-ada",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-ada",
+    "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf"
+  ],
+  "published_at": "2026-12-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/9b8db670bd3ef0297961",
+  "content_hash": "926eeb7a11889e2f0fee68e15178aeb370bf0d57118edec78272aed5c99c4fe9",
+  "file_hash": "639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f",
+  "file_path": "files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf",
+  "pages": 102,
+  "extraction_quality": {
+    "pages": 102,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f",
+      "content_hash": "926eeb7a11889e2f0fee68e15178aeb370bf0d57118edec78272aed5c99c4fe9",
+      "path": "files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf",
+      "archived_at": "2026-12-22T04:03:36+00:00"
+    }
+  ],
+  "word_count": 27982,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-22T04:03:22+00:00",
+  "first_archived_at": "2026-12-22T04:03:36+00:00",
+  "last_checked_at": "2026-12-22T04:03:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-22T04:03:36+00:00"
+  },
+  "content_updated_at": "2026-12-22T04:03:36+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-22T04:03:36+00:00"
+}

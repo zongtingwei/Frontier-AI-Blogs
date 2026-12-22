@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**968 blog posts** · English summaries and archived originals
+**966 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 363 |
+| [2026](#2026) | 361 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,10 +28,10 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 363 blog posts</summary>
+<summary>View 361 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 38)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -44,7 +44,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;16 | [Gemini Titanium Targets Governed Cyber Defense](../../../articles/google/2026/624afa75f327c5f9ad8d/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) | [Chinese](../../../articles/google/2026/624afa75f327c5f9ad8d/README.md) |
 | 2026&#8209;12&#8209;16 | [Google Chat AI Agents Add Message Streaming and Sessions](../../../articles/google/2026/54821588c30fdc9d0d64/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) | [Chinese](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) |
 | 2026&#8209;12&#8209;15 | [Gemini Decision 2: Multimodal Decision Modeling and Evaluation](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | [Chinese](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) |
-| 2026&#8209;12&#8209;15 | [Case Studies and Evidence for Gemini 4 in Agentic Scientific Workflows](../../../articles/google/2026/a97f5886210b87424268/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [Chinese](../../../articles/google/2026/a97f5886210b87424268/README.md) |
 | 2026&#8209;12&#8209;15 | [Google Flow&#x27;s Creative Agent Supports Multi-Shot Video Production](../../../articles/google/2026/a1bd67d3452098ef5127/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview) | [Chinese](../../../articles/google/2026/a1bd67d3452098ef5127/README.md) |
 | 2026&#8209;12&#8209;15 | [Google Flow Music Introduces Lyria 4 for Music Generation and Editing](../../../articles/google/2026/7a6dc645d37c2de9317c/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4) | [Chinese](../../../articles/google/2026/7a6dc645d37c2de9317c/README.md) |
 | 2026&#8209;12&#8209;15 | [Lyria 4 Advances Collaborative Music Generation with Song Plans and Editable Stems](../../../articles/google/2026/4301242bde4fbe093399/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4) | [Chinese](../../../articles/google/2026/4301242bde4fbe093399/README.md) |
@@ -60,15 +59,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;09 | [Raising the bar on quality in Gemini Notebook](../../../articles/google/2026/08814ecb4c0014b7279a/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) | [Chinese](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
+| 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–38 / 38)</strong> · 13 blog posts</summary>
+<summary><strong>2026-12 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
 | 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 | 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
 | 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
@@ -79,7 +78,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;03 | [Introducing MedGemma 2: our most advanced open model for healthcare](../../../articles/google/2026/2ea956b89775aa4a05c9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) | [Chinese](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) |
 | 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
 | 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
-| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 | 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |
 
 </details>

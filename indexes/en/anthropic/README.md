@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,707 blog posts** · **1,707 English summaries**
+**1,723 blog posts** · **1,705 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,27 +12,27 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 1,026 |
-| [💼 Work & productivity](productivity.md) | 967 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 70 |
+| [🧠 LLM research & capabilities](llm.md) | 1,023 |
+| [💼 Work & productivity](productivity.md) | 964 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 69 |
 
 ## Browse by year
 
-[2026 (931)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (421)](by-year/undated.md)
+[2026 (946)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (422)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;19 | [Also shipped this week: December 14–18](../../../articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.en.md) | [↗](https://claude.com/changelog/also-shipped-december-14-2026) | [Chinese](../../../articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.md) |
-| 2026&#8209;12&#8209;18 | [Claude Can See Images Returned Through the MCP Connector](../../../articles/anthropic/2026/e2fa4eb774320f43c4ca/README.en.md) | [↗](https://claude.com/changelog/mcp-tool-images-on-the-messages-api) | [Chinese](../../../articles/anthropic/2026/e2fa4eb774320f43c4ca/README.md) |
-| 2026&#8209;12&#8209;18 | [Expanding our safeguards on AI research](../../../articles/anthropic/2026/d6aa18c5f02ff355fee8/README.en.md) | [↗](https://www.anthropic.com/news/expanding-safeguards-ai-research) | [Chinese](../../../articles/anthropic/2026/d6aa18c5f02ff355fee8/README.md) |
-| 2026&#8209;12&#8209;18 | [Auto Mode to Require Server-Side Safety Checks on February 16, 2027](../../../articles/anthropic/2026/d4e674cb4bd7749600a6/README.en.md) | [↗](https://claude.com/changelog/auto-mode-changes-february-16) | [Chinese](../../../articles/anthropic/2026/d4e674cb4bd7749600a6/README.md) |
-| 2026&#8209;12&#8209;18 | [Saved Logins for Claude Browser Tasks](../../../articles/anthropic/2026/cbbaf548e4bd040f860c/README.en.md) | [↗](https://claude.com/changelog/saved-logins-for-browser-tasks) | [Chinese](../../../articles/anthropic/2026/cbbaf548e4bd040f860c/README.md) |
-| 2026&#8209;12&#8209;18 | [Secure Forms for PINs and API Keys in Claude Browsers](../../../articles/anthropic/2026/aeb1b614027bf440b64c/README.en.md) | [↗](https://claude.com/changelog/secure-form-pins-and-api-keys) | [Chinese](../../../articles/anthropic/2026/aeb1b614027bf440b64c/README.md) |
-| 2026&#8209;12&#8209;18 | [Salesforce&#x27;s Meir Amiel on why safeguards belong in architecture](../../../articles/anthropic/2026/a7c2e8371b3c255d6a29/README.en.md) | [↗](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) | [Chinese](../../../articles/anthropic/2026/a7c2e8371b3c255d6a29/README.md) |
-| 2026&#8209;12&#8209;18 | [Self-Hosted Agent Proxy for Claude Code Available in Beta](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.en.md) | [↗](https://claude.com/changelog/proxy-for-self-hosted-claude-code) | [Chinese](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.md) |
-| 2026&#8209;12&#8209;18 | [Seven security projects for defenders to start now](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.en.md) | [↗](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) | [Chinese](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.md) |
-| 2026&#8209;12&#8209;18 | [Personal Finance adds a privacy mode that hides balances](../../../articles/anthropic/2026/8b5d561d7e007ebea78a/README.en.md) | [↗](https://claude.com/changelog/personal-finance-privacy-mode) | [Chinese](../../../articles/anthropic/2026/8b5d561d7e007ebea78a/README.md) |
-| 2026&#8209;12&#8209;18 | [Skills from MCP servers are now generally available](../../../articles/anthropic/2026/6df9cdc6cd2ffe8bb0f2/README.en.md) | [↗](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available) | [Chinese](../../../articles/anthropic/2026/6df9cdc6cd2ffe8bb0f2/README.md) |
-| 2026&#8209;12&#8209;18 | [Project tags become generally available for Claude Enterprise](../../../articles/anthropic/2026/386a8c74561f8f539075/README.en.md) | [↗](https://claude.com/changelog/project-tags-is-now-generally-available) | [Chinese](../../../articles/anthropic/2026/386a8c74561f8f539075/README.md) |
+| 2026&#8209;12&#8209;21 | [Admin API now returns Claude Academy enrollments](../../../articles/anthropic/2026/ffed4729e9a09a61da39/original.md) | [↗](https://claude.com/changelog/academy-enrollments-in-the-admin-api) | — |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 and Claude Sonnet 5.6](../../../articles/anthropic/2026/e3869e569cd2ffab9deb/original.md) | [↗](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) | — |
+| 2026&#8209;12&#8209;21 | [Introducing Claude 3D Builds, now in beta](../../../articles/anthropic/2026/e2d79a2f442ebfbebedb/original.md) | [↗](https://claude.com/changelog/design-3d-parts-in-claude) | — |
+| 2026&#8209;12&#8209;21 | [Piloting a speed limit on AI self-improvement](../../../articles/anthropic/2026/dddb47cfb9befdde0670/original.md) | [↗](https://www.anthropic.com/news/piloting-a-speed-limit) | — |
+| 2026&#8209;12&#8209;21 | [You can now choose a model and effort level in Claude Duet](../../../articles/anthropic/2026/d44f6fc84e6274bbe3da/original.md) | [↗](https://claude.com/changelog/choose-claude-duet-model-on-more-plans) | — |
+| 2026&#8209;12&#8209;21 | [Thinking is always on in Claude Sonnet 5.6](../../../articles/anthropic/2026/cec664ed8f1521a9f95b/original.md) | [↗](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on) | — |
+| 2026&#8209;12&#8209;21 | [Turn ideas into physical objects with Claude 3D Builds](../../../articles/anthropic/2026/cdbe1e428de9183a46f5/original.md) | [↗](https://claude.com/resources/articles/claude-3d-builds) | — |
+| 2026&#8209;12&#8209;21 | [Sharing our current approach to aligning Claude](../../../articles/anthropic/2026/c9e015605be1a0a905e3/original.md) | [↗](https://www.anthropic.com/research/aligning-claude) | — |
+| 2026&#8209;12&#8209;21 | [Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6](../../../articles/anthropic/2026/9f45172e79a0ef89571d/original.md) | [↗](https://claude.com/changelog/better-time-estimates) | — |
+| 2026&#8209;12&#8209;21 | [Getting the most out of Opus 5.6](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/original.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) | — |
+| 2026&#8209;12&#8209;21 | [Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6](../../../articles/anthropic/2026/962be7f3f9979746fba2/original.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) | — |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 requires data retention by default](../../../articles/anthropic/2026/679a6df9f788a238df09/original.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) | — |

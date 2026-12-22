@@ -1,0 +1,46 @@
+{
+  "id": "80d88fd69c14083cdc14",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:00+00:00",
+  "url": "https://developers.openai.com/blog/webmcp-with-dots",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Web-based agent collaboration with dots",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:07+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/webmcp-with-dots",
+  "description": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1c4789f2ed8beff555c9e0c0ce67c2767ac21ff555ed083b8196cdaa85bf815c",
+  "word_count": 1060,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/webmcp-with-dots",
+  "last_checked_at": "2026-12-22T04:01:07+00:00",
+  "last_error": null,
+  "etag": "W/\"6c827dc8667a9488493eddf8eecd117b\"",
+  "http_last_modified": "Tue, 22 Dec 2026 02:45:39 GMT",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:07+00:00",
+  "content_updated_at": "2026-12-22T04:01:07+00:00",
+  "path": "articles/openai/2026/80d88fd69c14083cdc14"
+}

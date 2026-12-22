@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-01",
+  "sitemap_lastmod": "2026-12-21",
   "aliases": [],
-  "last_attempt_at": "2026-12-08T00:38:52+00:00",
+  "last_attempt_at": "2026-12-22T04:01:32+00:00",
   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
   "published_at": "2026-12-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-01",
+  "modified_at": "2026-12-21",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
   "description": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
   "author": {
@@ -24,7 +24,8 @@
   "resources": [
     "https://huggingface.co/google/cellgemma-e4b",
     "https://huggingface.co/spaces/google/cellgemma",
-    "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+    "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1"
   ],
   "resource_links": [
     {
@@ -32,7 +33,7 @@
       "label": "CellGemma,"
     },
     {
-      "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1",
       "label": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma"
     },
     {
@@ -45,26 +46,19 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "5d3481a21ad9a13266bc98fd6bf3bc7167245e711bc7200441a4c66397791b1e",
-  "word_count": 1248,
+  "content_hash": "85b8faef92818dc35dbad0e9fd326f1d2b368408510a196337616366987369f1",
+  "word_count": 1126,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
-  "last_checked_at": "2026-12-08T00:38:56+00:00",
+  "last_checked_at": "2026-12-22T04:01:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": "CellGemma predicts how cells react across four major types of biological interventions",
-    "llm": "Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-02T01:33:11+00:00",
-  "content_updated_at": "2026-12-02T01:33:11+00:00",
-  "path": "articles/google/2026/aefb1c9234289f7ff7c5",
-  "classification_input_hash": "b9bf39c8aa003cd81992b4cd4569a91c12144cfce16c42e40bbdd85c84728f53"
+  "content_updated_at": "2026-12-22T04:01:33+00:00",
+  "path": "articles/google/2026/aefb1c9234289f7ff7c5"
 }

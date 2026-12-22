@@ -1,0 +1,67 @@
+{
+  "id": "0ab9d5e35735983cae7d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-6.2 Cyber System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+    "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf"
+  ],
+  "published_at": "2026-12-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0ab9d5e35735983cae7d",
+  "content_hash": "08c78c03a9e90533f39165806736b558b16be6562e6549e9814b877ffa74c604",
+  "file_hash": "c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8",
+  "file_path": "files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": [
+      22
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8",
+      "content_hash": "08c78c03a9e90533f39165806736b558b16be6562e6549e9814b877ffa74c604",
+      "path": "files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf",
+      "archived_at": "2026-12-22T04:03:34+00:00"
+    }
+  ],
+  "word_count": 5041,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-22T04:03:22+00:00",
+  "first_archived_at": "2026-12-22T04:03:34+00:00",
+  "last_checked_at": "2026-12-22T04:03:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-22T04:03:34+00:00"
+  },
+  "content_updated_at": "2026-12-22T04:03:34+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-22T04:03:34+00:00"
+}

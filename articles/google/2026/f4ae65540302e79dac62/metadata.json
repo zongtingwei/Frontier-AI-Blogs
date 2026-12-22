@@ -1,0 +1,42 @@
+{
+  "id": "f4ae65540302e79dac62",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:12+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-21",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+  "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bdffc78ba6e1b1df8fe51d3616f88a5e22bffbd39e33fed20fb85110247555e2",
+  "word_count": 4878,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+  "last_checked_at": "2026-12-22T04:01:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:04+00:00",
+  "content_updated_at": "2026-12-22T04:01:04+00:00",
+  "path": "articles/google/2026/f4ae65540302e79dac62"
+}

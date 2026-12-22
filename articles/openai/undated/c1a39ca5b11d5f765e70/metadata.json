@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/chatgpt/"
   ],
   "sitemap_lastmod": "2026-11-21T01:39:35.700Z",
-  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "last_attempt_at": "2026-12-22T04:01:32+00:00",
   "title": "Using ChatGPT to accelerate a charity’s growth",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "45777911c06ae299d2b29ca6ba075a025c8b10bffaa622aafad57cc25a104466",
-  "word_count": 417,
+  "word_count": 292,
   "tags": [
     "productivity"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bloomsbury-football-foundation",
-  "last_checked_at": "2026-11-21T03:14:16+00:00",
+  "last_checked_at": "2026-12-22T04:01:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-21T00:55:37.504Z",
+  "sitemap_lastmod": "2026-12-22T03:16:58.159Z",
   "title": "Market beyond your means",
   "published_at": "2026-12-18",
   "aliases": [],
   "feed_published_at": "2026-12-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-21T01:45:46+00:00",
+  "last_attempt_at": "2026-12-22T04:01:08+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/market-beyond-your-means",
   "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
@@ -32,24 +32,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-18",
-  "content_hash": "a1463cfa320e61ea4336a6e31269d97c16a7d0fa118a3d7f2358dae8b1526ac5",
-  "word_count": 694,
+  "content_hash": "6733818fb1e0085da0da4e38642022fb16605d154a4acaae54dcfc448eb3a9b5",
+  "word_count": 700,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/market-beyond-your-means",
-  "last_checked_at": "2026-12-21T01:45:47+00:00",
+  "last_checked_at": "2026-12-22T04:01:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "helps you turn a single idea into an entire campaign"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
-  "content_updated_at": "2026-12-19T02:19:10+00:00",
-  "path": "articles/openai/2026/d83a856607b58afde171",
-  "classification_input_hash": "b5d397c41c662ad104d4632962746d4cd8111ef22c4b33b67d837f417a0bb08f"
+  "content_updated_at": "2026-12-22T04:01:08+00:00",
+  "path": "articles/openai/2026/d83a856607b58afde171"
 }

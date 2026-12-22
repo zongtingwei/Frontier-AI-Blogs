@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-21T01:46:03+00:00",
+  "last_attempt_at": "2026-12-22T04:01:27+00:00",
   "title": "MCP events are now in beta in Claude Code",
   "published_at": "2026-12-15",
   "date_source": "visible_article_header",
@@ -32,7 +32,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
-  "last_checked_at": "2026-12-21T01:46:07+00:00",
+  "last_checked_at": "2026-12-22T04:01:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

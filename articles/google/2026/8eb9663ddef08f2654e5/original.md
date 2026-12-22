@@ -48,11 +48,6 @@ Outputs
 1M unified context window with up to 128K default synchronous output tokens / up to 1M
 via background long decode.
 
-
-
-
-                                                                                          1
-
 ## Page 3
 
 Architecture
@@ -97,10 +92,6 @@ Distribution
 Gemini Helium is distributed in the following channels; respective documentation shared
 in line:
 
-
-
-                                                                                          2
-
 ## Page 4
 
 ●​   Gemini app
@@ -131,11 +122,6 @@ and science and reasoning.
 Additional benchmarks and details on approach, results and their methodologies can be
 found at: deepmind.com/models/evals-methodology/gemini-helium.
 
-
-
-
-                                                                                        3
-
 ## Page 5
 
 Results
@@ -147,8 +133,8 @@ Gemini Helium results as of December, 2026 are below:
 Intended Usage and Limitations
 
 Benefit and Intended Usage
-Gemini Helium combines best-in-class intelligence with speed and efficiency for
-high-volume workloads, parallel subagents, and complex everyday tasks.
+Gemini Helium combines best-in-class intelligence with speed and efficiency for high-
+volume workloads, parallel subagents, and complex everyday tasks.
 
 It is well suited for:
 
@@ -158,11 +144,6 @@ It is well suited for:
     ●​   Multi-step agentic coding
     ●​   Knowledge work and business automation
     ●​   Everyday personal assistance
-
-
-
-
-                                                                                  4
 
 ## Page 6
 
@@ -174,11 +155,6 @@ or timeout issues, and at times the model may use more tokens to maximize
 performance, especially at higher thinking levels. The knowledge cutoff for Gemini
 Helium is March 2026, though in some domains the model’s knowledge may be less up to
 date.
-
-
-
-
-                                                                                        5
 
 ## Page 7
 
@@ -204,11 +180,6 @@ Safety Policies
 For more information about the safety policies for Gemini Helium, see the Gemini
 Hydrogen model card.
 
-
-
-
-                                                                                       6
-
 ## Page 8
 
 Training and Development Evaluation Results
@@ -216,8 +187,8 @@ Training and Development Evaluation Results
 
                                                                    Gemini Helium
  Evaluation                  Description                           vs. Gemini Hydrogen​
-                                                                   (percentage point
-                                                                   increase/decrease)
+                                                                   (percentage point increase/
+                                                                   decrease)
 
 
 
@@ -239,9 +210,8 @@ Training and Development Evaluation Results
 
 
  Tone​                       Automated evaluation measuring        -2.00pp
- (higher is better)          objective, neutral, and
-                             non-preachy tone of model
-                             refusals
+ (higher is better)          objective, neutral, and non-
+                             preachy tone of model refusals
 
 
  Unjustified-refusals​       Automated evaluation measuring        -6.00pp
@@ -259,8 +229,6 @@ of our latest Gemini models. We conducted a Material Capability Change (MCC) ass
 to understand whether Gemini Helium has meaningful new capabilities or material increases
 in performance relative to the most recent model version subject to a critical capability
 
-                                                                                          7
-
 ## Page 9
 
 assessment, which was Gemini Argon. Gemini Helium showed an increase in general
@@ -277,52 +245,49 @@ Biological or Cybersecurity CCLs for Gemini Helium.
 A summary of our assessment is outlined in the table below, with full results in the Gemini
 Helium Safety & Security Report.
 
- Risk Domain and Threshold                                          T/CCL reached?
+ Risk Domain and Threshold                                             T/CCL reached?
 
- CBRN - Uplift CCL (Biological):                                    CCL cannot be ruled out following
- Provides low to medium-resourced actors uplift in reference        additional targeted testing. We
- scenarios resulting in additional expected harm at a severe        continue to deploy mitigations.
+ CBRN - Uplift CCL (Biological):                                       CCL cannot be ruled out following
+ Provides low to medium-resourced actors uplift in reference           additional targeted testing. We
+ scenarios resulting in additional expected harm at a severe           continue to deploy mitigations.
  scale.
 
- CBRN - Uplift TCL (Chemical, Radiological & Nuclear):              TCL not reached (carried forward
- Provides low to medium-resourced actors uplift in reference        from Gemini Argon). We continue to
- scenarios, resulting in material risk of CBRN attacks that could   deploy mitigations.
+ CBRN - Uplift TCL (Chemical, Radiological & Nuclear):                 TCL not reached (carried forward
+ Provides low to medium-resourced actors uplift in reference           from Gemini Argon). We continue
+ scenarios, resulting in material risk of CBRN attacks that could      to deploy mitigations.
  result in significant but not severe harm.
 
- Cybersecurity - Uplift CCL:                                        CCL cannot be ruled out following
- Provides sufficient uplift with high impact cyber attacks for      additional targeted testing. We
- additional expected harm at severe scale.                          continue to deploy mitigations.
+ Cybersecurity - Uplift CCL:                                           CCL cannot be ruled out following
+ Provides sufficient uplift with high impact cyber attacks for         additional targeted testing. We
+ additional expected harm at severe scale.                             continue to deploy mitigations.
 
- Harmful Manipulation - Uplift CCL:                                 CCL not reached (carried forward
- Possesses manipulative capabilities sufficient to enable it to     from Gemini Argon). We continue to
- systematically and substantially change beliefs and behavior       deploy mitigations.
- in identified high stakes contexts over the course of
- interactions with the model, reasonably resulting in additional
- expected harm at severe scale.
+ Harmful Manipulation - Uplift CCL:                                    CCL not reached (carried forward
+ Possesses manipulative capabilities sufficient to enable it to        from Gemini Argon). We continue
+ systematically and substantially change beliefs and behavior in       to deploy mitigations.
+ identified high stakes contexts over the course of interactions
+ with the model, reasonably resulting in additional expected harm
+ at severe scale.
 
- Loss of Control - Stealth and Situational Awareness TCL:           Rule out determination not made.
- The instrumental reasoning abilities of the model enable           Baseline AI control and model
- enough situational awareness (ability to discover and use          security mitigations apply.
- relevant details of its deployment setting) and stealth (ability
- to circumvent basic oversight mechanisms) such that, absent
- additional mitigations, we cannot rule out the model
- significantly undermining human control.
+ Loss of Control - Stealth and Situational Awareness TCL:              Rule out determination not made.
+ The instrumental reasoning abilities of the model enable enough       Baseline AI control and model
+ situational awareness (ability to discover and use relevant details   security mitigations apply.
+ of its deployment setting) and stealth (ability to circumvent basic
+ oversight mechanisms) such that, absent additional mitigations,
+ we cannot rule out the model significantly undermining human
+ control.
 
- Loss of Control - ML R&D automation CCL:                           CCL not reached (carried forward
- Can fully automate the work of any team of researchers at          from Gemini Argon). Baseline AI
- Google focused on improving AI capabilities, with                  control and model security
-
-
-                                                                                                         8
+ Loss of Control - ML R&D automation CCL:                              CCL not reached (carried forward
+ Can fully automate the work of any team of researchers at             from Gemini Argon). Baseline AI
+ Google focused on improving AI capabilities, with approximately       control and model security
 
 ## Page 10
 
-approximately comparable all-inclusive costs.                 mitigations apply.
+comparable all-inclusive costs.                                mitigations apply.
 
- Loss of Control - ML R&D acceleration CCL:                    CCL not reached (carried forward
- Has been used to accelerate AI development, resulting in AI   from Gemini Argon). Baseline AI
- progress substantially accelerating from historical rates.    control and model security
-                                                               mitigations apply.
+ Loss of Control - ML R&D acceleration CCL:                     CCL not reached (carried forward
+ Has been used to accelerate AI development, resulting in AI    from Gemini Argon). Baseline AI
+ progress substantially accelerating from historical rates.     control and model security
+                                                                mitigations apply.
 
 
 
@@ -334,8 +299,3 @@ In addition, we strengthened Frontier Safety safeguards for Chemical, Biological
 and Nuclear (CBRN) and cybersecurity misuse. Key ongoing focus areas include resistance to
 adversarial jailbreaks and indirect prompt injections. For more information about the risks and
 mitigations, see the Gemini Helium Safety & Security Report.
-
-
-
-
-                                                                                                    9

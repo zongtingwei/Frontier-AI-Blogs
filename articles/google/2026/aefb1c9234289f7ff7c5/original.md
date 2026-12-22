@@ -55,7 +55,7 @@ Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence micr
 
 By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community. Whether you are an academic researcher or a computational biologist at a pharmaceutical company, you can run virtual screens locally to help uncover candidate combinations to tackle treatment resistance, explore known compounds in new cell contexts, and prioritize the most promising targets for the lab bench, in oncology and beyond:
 
-- **Read the full scientific preprint:** "[Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)"
+- **Read the full scientific print:** "[Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1)"
 - **Try CellGemma:** Available on [Hugging Face](https://huggingface.co/spaces/google/cellgemma), [Google Colab](https://gemma.ai/models/cellgemma/inference/), and [Google AI Studio](https://aistudio.google.com/apps/bundled/cellgemma-studio).
 - **Download the model:** Get the CellGemma model weights on [Hugging Face](https://huggingface.co/google/cellgemma-e4b).
 - **Express interest in collaboration:** We are looking to partner with a select number of research teams — you can share your proposed use case via [this form](https://forms.gle/6LCpRxyXA31hSYmy5).

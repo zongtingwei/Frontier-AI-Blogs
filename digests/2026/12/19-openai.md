@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;18 | [ChatGPT for Marketing 介绍：连接营销工具生成完整活动方案](../../../articles/openai/2026/d83a856607b58afde171/README.md) | [↗](https://openai.com/index/market-beyond-your-means) |
+| 2026&#8209;12&#8209;18 | [Market beyond your means](https://openai.com/index/market-beyond-your-means) | [↗](https://openai.com/index/market-beyond-your-means) |
 | 2026&#8209;12&#8209;18 | [Qodo 客户案例：用 GPT-5.6 与 GPT-6 加速代码审查](../../../articles/openai/2026/cafa28babd98a68fd2cb/README.md) | [↗](https://openai.com/business/customer-stories/qodo) |
 | 2026&#8209;12&#8209;18 | [OpenAI 测量研究者对 AI 代理研究决策的监督与理解程度](../../../articles/openai/2026/88f5bfc0a828ea1a25fb/README.md) | [↗](https://openai.com/index/human-oversight-of-ai-research) |
 | 2026&#8209;12&#8209;18 | [OpenAI介绍ChatGPT Intelligent UI的构建方法](../../../articles/openai/2026/88243b2551bd3a7bd598/README.md) | [↗](https://openai.com/index/how-we-built-intelligent-ui) |

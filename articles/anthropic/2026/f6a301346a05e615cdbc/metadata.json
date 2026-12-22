@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-20T18:45:25.849Z",
   "title": "LLMs are making formal software verification feasible at a much larger scale",
-  "last_attempt_at": "2026-11-21T03:14:27+00:00",
+  "last_attempt_at": "2026-12-22T04:01:36+00:00",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-20",
@@ -34,24 +34,18 @@
     "https://www.astree.ens.fr/papers/astree_airbus_sas2007.pdf"
   ],
   "language": "en",
-  "content_hash": "4fcd83346b16123cba7c3f87cce11eec98c4cb2dc27045928f55e4dd5a6e554a",
-  "word_count": 4294,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously.",
-    "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "636ff350641cd03ffb155912cf333564a6417c9082dc57e4dfc92c15af8ecc5b",
+  "word_count": 3994,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/formal-verification",
-  "last_checked_at": "2026-11-21T03:14:28+00:00",
+  "last_checked_at": "2026-12-22T04:01:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
-  "content_updated_at": "2026-11-21T03:14:28+00:00",
+  "content_updated_at": "2026-12-22T04:01:36+00:00",
   "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
   "resource_links": [
     {
@@ -101,6 +95,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "4bccc90e30b25767939051b777917cb95133300d71ff45f42588149993e60353"
+  "aliases": []
 }

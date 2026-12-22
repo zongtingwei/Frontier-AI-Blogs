@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 857 篇中文摘要。
+共 855 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 392 |
+| [2026](#2026) | 390 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,10 +24,10 @@
 ## 2026
 
 <details>
-<summary>查看 392 篇博客</summary>
+<summary>查看 390 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 28）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 27）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -60,11 +60,10 @@
 </details>
 
 <details>
-<summary><strong>2026-12（26–28 / 28）</strong> · 3 篇</summary>
+<summary><strong>2026-12（26–27 / 27）</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;02 | [企业对前沿推理模型的需求增长及其与能力提升的关系](../../../articles/openai/2026/b29cd02dde08de0185eb/README.md) | [↗](https://openai.com/index/the-demand-for-frontier-intelligence) |
 | 2026&#8209;12&#8209;02 | [Momentic 客户案例：用 OpenAI 模型构建自维护软件测试与 AI QA 工程师](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.md) | [↗](https://openai.com/business/customer-stories/momentic) |
 | 2026&#8209;12&#8209;02 | [GoDaddy 如何将 OpenAI Daybreak 用于日常安全工作](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) | [↗](https://openai.com/business/customer-stories/godaddy) |
 
@@ -522,14 +521,13 @@
 </details>
 
 <details>
-<summary><strong>2026-02（1–25 / 36）</strong> · 25 篇</summary>
+<summary><strong>2026-02（1–25 / 35）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;28 | [OpenAI 与美国战争部协议的部署安排及安全边界](../../../articles/openai/2026/2a0618695f6143caa102/README.md) | [↗](https://openai.com/index/our-agreement-with-the-department-of-war) |
 | 2026&#8209;02&#8209;27 | [OpenAI 与 Amazon 宣布战略合作](../../../articles/openai/2026/ced2f6d2cab8772ae7cc/README.md) | [↗](https://openai.com/index/amazon-partnership) |
 | 2026&#8209;02&#8209;27 | [OpenAI 心理健康相关工作进展：安全功能与诉讼协调更新](../../../articles/openai/2026/807caffbde0e14794541/README.md) | [↗](https://openai.com/index/update-on-mental-health-related-work) |
-| 2026&#8209;02&#8209;27 | [介绍 Amazon Bedrock 中面向智能体的有状态运行环境](../../../articles/openai/2026/3b4e959bd5949ae25fdc/README.md) | [↗](https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock) |
 | 2026&#8209;02&#8209;26 | [太平洋西北国家实验室与 OpenAI 合作探索加速联邦许可文书起草](../../../articles/openai/2026/b50e3d195c6e850f753f/README.md) | [↗](https://openai.com/index/pacific-northwest-national-laboratory) |
 | 2026&#8209;02&#8209;26 | [使用 Codex 与 Figma 构建并迭代前端界面](../../../articles/openai/2026/769a7338a0018a03d2cd/README.md) | [↗](https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma) |
 | 2026&#8209;02&#8209;26 | [OpenAI Codex 与 Figma 推出代码与设计双向转换体验](../../../articles/openai/2026/4b51d8cada0e95386b12/README.md) | [↗](https://openai.com/index/figma-partnership) |
@@ -551,15 +549,15 @@
 | 2026&#8209;02&#8209;05 | [GPT‑5 降低无细胞蛋白质合成成本](../../../articles/openai/2026/aec434a838fad6164b10/README.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) |
 | 2026&#8209;02&#8209;05 | [GPT‑5.3‑Codex 发布介绍](../../../articles/openai/2026/9aba7995b6a5f362ca76/README.md) | [↗](https://openai.com/index/introducing-gpt-5-3-codex) |
 | 2026&#8209;02&#8209;05 | [OpenAI Frontier 企业级 AI Agent 平台发布介绍](../../../articles/openai/2026/1ae41af387a9ae9436bf/README.md) | [↗](https://openai.com/index/introducing-openai-frontier) |
+| 2026&#8209;02&#8209;04 | [OpenAI 博客介绍 Codex App Server：如何用 JSON-RPC 协议向各客户端暴露 Codex harness](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) |
 
 </details>
 
 <details>
-<summary><strong>2026-02（26–36 / 36）</strong> · 11 篇</summary>
+<summary><strong>2026-02（26–35 / 35）</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;02&#8209;04 | [OpenAI 博客介绍 Codex App Server：如何用 JSON-RPC 协议向各客户端暴露 Codex harness](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) |
 | 2026&#8209;02&#8209;04 | [构建 ChatGPT Apps 的 15 条经验教训](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) |
 | 2026&#8209;02&#8209;02 | [OpenAI 介绍 macOS 版 Codex 桌面应用](../../../articles/openai/2026/15823ae5556ea01d28f4/README.md) | [↗](https://openai.com/index/introducing-the-codex-app) |
 | 2026&#8209;02&#8209;01 | [“Date Bait”行动：利用 AI 针对求偶者实施诈骗](../../../articles/openai/2026/e89556d6b86ea98f6841/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait) |

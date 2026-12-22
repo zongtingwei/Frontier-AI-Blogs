@@ -1,0 +1,43 @@
+{
+  "id": "9eb53f07b39bb8fc0a4d",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:06+00:00",
+  "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-21",
+  "title": "Getting the most out of Opus 5.6",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+  "description": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4233dc1dd649f00a7c8918519f23fa8de2eae10b8e127be5c5fd43f4b7d86c8c",
+  "word_count": 5372,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+  "last_checked_at": "2026-12-22T04:01:04+00:00",
+  "last_error": null,
+  "etag": "W/\"bd9a4d716906c770a8f4afe974ef2196\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:04+00:00",
+  "content_updated_at": "2026-12-22T04:01:04+00:00",
+  "path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d"
+}

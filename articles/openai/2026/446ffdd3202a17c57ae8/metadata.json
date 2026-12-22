@@ -1,0 +1,75 @@
+{
+  "id": "446ffdd3202a17c57ae8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T03:59:58+00:00",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/science/"
+  ],
+  "sitemap_lastmod": "2026-12-21T22:18:26.025Z",
+  "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+  "published_at": "2026-12-21",
+  "aliases": [],
+  "feed_published_at": "2026-12-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-22T04:01:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-ada-physics",
+  "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2104.13380",
+    "https://arxiv.org/abs/hep-th/9603142",
+    "https://arxiv.org/pdf/2612.30255",
+    "https://arxiv.org/pdf/hep-th/0105097",
+    "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2612.30255",
+      "label": "new preprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.13380",
+      "label": "earlier work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0105097",
+      "label": "Giddings, Kachru, and Polchinski ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-th/9603142",
+      "label": "Horava and Witten ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+      "label": "new preprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-21",
+  "content_hash": "35eb854a737be7e928654184992d4b690aba5485bda9f39f04a5d9009d84d8dd",
+  "word_count": 980,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/gpt-ada-physics",
+  "last_checked_at": "2026-12-22T04:01:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:06+00:00",
+  "content_updated_at": "2026-12-22T04:01:06+00:00",
+  "path": "articles/openai/2026/446ffdd3202a17c57ae8"
+}

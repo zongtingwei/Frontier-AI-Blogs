@@ -1,0 +1,52 @@
+{
+  "id": "2c3b122ae57e3cebf848",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T04:00:03+00:00",
+  "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22T00:27:11.122Z",
+  "title": "How AI is changing AI research",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+  "description": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "label": "recent decision"
+    }
+  ],
+  "language": "en",
+  "content_hash": "811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951",
+  "word_count": 7411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+  "last_checked_at": "2026-12-22T04:01:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-22T04:01:04+00:00",
+  "content_updated_at": "2026-12-22T04:01:04+00:00",
+  "path": "articles/anthropic/2026/2c3b122ae57e3cebf848"
+}
