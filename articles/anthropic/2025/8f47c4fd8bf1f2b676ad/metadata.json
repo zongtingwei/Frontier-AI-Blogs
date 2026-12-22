@@ -1,0 +1,144 @@
+{
+  "id": "8f47c4fd8bf1f2b676ad",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2025/reward-hacking-ooc",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Training on documents about reward hacking induces reward hacking",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2025-01-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/reward-hacking-ooc",
+  "description": "Does training on documents which discuss (but do not demonstrate) reward hacks affect a model’s propensity to reward hack?",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1606.06565",
+    "https://arxiv.org/abs/1909.01066",
+    "https://arxiv.org/abs/2002.08910",
+    "https://arxiv.org/abs/2206.14858",
+    "https://arxiv.org/abs/2309.00667",
+    "https://arxiv.org/abs/2309.12288",
+    "https://arxiv.org/abs/2309.14316",
+    "https://arxiv.org/abs/2309.14402",
+    "https://arxiv.org/abs/2310.15047",
+    "https://arxiv.org/abs/2312.07779",
+    "https://arxiv.org/abs/2406.10162",
+    "https://arxiv.org/abs/2406.14546",
+    "https://arxiv.org/abs/2412.14093",
+    "https://arxiv.org/pdf/2108.07732",
+    "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1909.01066",
+      "label": "Petroni et al., 2019"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.08910",
+      "label": "Roberts et al., 2020"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.14858",
+      "label": "Lewkowycz et al., 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.14316",
+      "label": "Allen-Zhu & Li, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.00667",
+      "label": "Berglund et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Amodei et al., 2016"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.10162",
+      "label": "Denison et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2108.07732",
+      "label": "Austin et al., 2021"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.14402",
+      "label": "Allen-Zhu & Li, 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.12288",
+      "label": "Berglund et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.00667",
+      "label": "2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.12288",
+      "label": "2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.15047",
+      "label": "Krasheninnikov et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.14546",
+      "label": "Treutlein et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.07779",
+      "label": "Meinke and Evans (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Amodei et al., 2016)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.10162",
+      "label": "Denison et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.15047",
+      "label": "prior work"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf",
+      "label": "alignment faking"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al., 2024"
+    }
+  ],
+  "language": "en",
+  "content_hash": "5f5dbeb575d4d375c74b1c00d968a9b37934164c131ff8eb276949a883c0c5fb",
+  "word_count": 4319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2025/reward-hacking-ooc",
+  "last_checked_at": "2026-12-22T06:19:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "training on documents which discuss (but don't demonstrate) Claude's tendency to reward hack can lead to an increase or decrease in reward hacking behavior."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:53+00:00",
+  "content_updated_at": "2026-12-22T06:19:53+00:00",
+  "path": "articles/anthropic/2025/8f47c4fd8bf1f2b676ad",
+  "classification_input_hash": "7583d6f2a1512722c734551bd69a3d640ad35710d1360dc8ffd6b41274dd749e"
+}

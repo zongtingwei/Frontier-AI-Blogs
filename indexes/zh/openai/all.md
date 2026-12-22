@@ -2962,7 +2962,7 @@
 | — | [OpenAI公益影响报告2026：首个PBC架构下年度影响报告介绍](../../../articles/openai/undated/4e266bd1c52bc5147027/README.md) | [↗](https://openai.com/index/pbc-impact-report-2026) |
 | — | [下载董事会网络安全与 AI 指南](../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [DALL·E 2：从自然语言生成图像](../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
-| — | [Sora：从文本生成视频](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
+| — | [Sora 文生视频模型介绍](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [Codex 编程与工作流学习入口](../../../articles/openai/undated/4660833db3faf95d225b/README.md) | [↗](https://openai.com/academy/codex) |
 | — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [借助 ChatGPT 推动小型巡演企业成长](../../../articles/openai/undated/434207c710f1d9d0e583/README.md) | [↗](https://openai.com/index/growing-atv-big-air-tour) |

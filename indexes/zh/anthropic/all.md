@@ -2,15 +2,15 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/all.md)
 
-共 1,723 篇中文摘要。
+共 1,735 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 946 |
-| [2025](#2025) | 225 |
-| [2024](#2024) | 69 |
+| [2026](#2026) | 950 |
+| [2025](#2025) | 229 |
+| [2024](#2024) | 73 |
 | [2023](#2023) | 46 |
 | [2022](#2022) | 12 |
 | [2021](#2021) | 3 |
@@ -19,10 +19,10 @@
 ## 2026
 
 <details>
-<summary>查看 946 篇博客</summary>
+<summary>查看 950 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -36,11 +36,14 @@
 | 2026&#8209;12&#8209;21 | [Anthropic 发布两份 Claude 对齐方法与对齐评估技术报告](../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.md) | [↗](https://www.anthropic.com/research/aligning-claude) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 改进耗时估算](../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.md) | [↗](https://claude.com/changelog/better-time-estimates) |
 | 2026&#8209;12&#8209;21 | [Opus 5.6 使用指南：大任务、图像输入与长任务控制](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) |
+| 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 默认要求数据保留](../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) |
+| 2026&#8209;12&#8209;21 | [接种式提示（inoculation prompting）效果更新：已在生产训练中移除全局提示](../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) |
 | 2026&#8209;12&#8209;21 | [Anthropic 更新 Claude 的宪法（v2 版）](../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 结构化输出行为变更](../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) | [↗](https://claude.com/changelog/structured-outputs-v2) |
 | 2026&#8209;12&#8209;21 | [Anthropic 报告 AI 如何改变其内部 AI 研究方式](../../../articles/anthropic/2026/2c3b122ae57e3cebf848/README.md) | [↗](https://www.anthropic.com/research/ai-changing-ai-research) |
+| 2026&#8209;12&#8209;21 | [Anthropic 对齐训练干预方法综述](../../../articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.md) | [↗](https://alignment.anthropic.com/training/interventions) |
 | 2026&#8209;12&#8209;19 | [Also shipped this week（12月14–18日）：Claude Code 与 Claude Desktop 功能更新汇总](../../../articles/anthropic/2026/2cf56a0efdc74a55a2bf/README.md) | [↗](https://claude.com/changelog/also-shipped-december-14-2026) |
 | 2026&#8209;12&#8209;18 | [Claude 支持查看 MCP 连接器返回的图像](../../../articles/anthropic/2026/e2fa4eb774320f43c4ca/README.md) | [↗](https://claude.com/changelog/mcp-tool-images-on-the-messages-api) |
 | 2026&#8209;12&#8209;18 | [Anthropic 宣布扩展对 Claude 用于 AI 研究的防护措施](../../../articles/anthropic/2026/d6aa18c5f02ff355fee8/README.md) | [↗](https://www.anthropic.com/news/expanding-safeguards-ai-research) |
@@ -48,17 +51,17 @@
 | 2026&#8209;12&#8209;18 | [Claude 浏览器任务支持保存登录信息](../../../articles/anthropic/2026/cbbaf548e4bd040f860c/README.md) | [↗](https://claude.com/changelog/saved-logins-for-browser-tasks) |
 | 2026&#8209;12&#8209;18 | [Claude 浏览器支持用安全表单输入 PIN 和 API 密钥](../../../articles/anthropic/2026/aeb1b614027bf440b64c/README.md) | [↗](https://claude.com/changelog/secure-form-pins-and-api-keys) |
 | 2026&#8209;12&#8209;18 | [Salesforce 信任与基础设施负责人谈架构级 AI 安全防护](../../../articles/anthropic/2026/a7c2e8371b3c255d6a29/README.md) | [↗](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) |
-| 2026&#8209;12&#8209;18 | [Claude Code 自托管 Agent Proxy 推出 beta](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.md) | [↗](https://claude.com/changelog/proxy-for-self-hosted-claude-code) |
-| 2026&#8209;12&#8209;18 | [Anthropic 面向防守者的七个长期安全项目建议](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.md) | [↗](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) |
-| 2026&#8209;12&#8209;18 | [Personal Finance 推出隐藏余额的隐私模式](../../../articles/anthropic/2026/8b5d561d7e007ebea78a/README.md) | [↗](https://claude.com/changelog/personal-finance-privacy-mode) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;18 | [Claude Code 自托管 Agent Proxy 推出 beta](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.md) | [↗](https://claude.com/changelog/proxy-for-self-hosted-claude-code) |
+| 2026&#8209;12&#8209;18 | [Anthropic 面向防守者的七个长期安全项目建议](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.md) | [↗](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) |
+| 2026&#8209;12&#8209;18 | [Personal Finance 推出隐藏余额的隐私模式](../../../articles/anthropic/2026/8b5d561d7e007ebea78a/README.md) | [↗](https://claude.com/changelog/personal-finance-privacy-mode) |
 | 2026&#8209;12&#8209;18 | [MCP 服务器提供的 Skills 功能正式发布](../../../articles/anthropic/2026/6df9cdc6cd2ffe8bb0f2/README.md) | [↗](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available) |
 | 2026&#8209;12&#8209;18 | [Claude Enterprise 项目标签正式可用](../../../articles/anthropic/2026/386a8c74561f8f539075/README.md) | [↗](https://claude.com/changelog/project-tags-is-now-generally-available) |
 | 2026&#8209;12&#8209;18 | [Claude 连接器支持文件传输](../../../articles/anthropic/2026/2324cad272300665f378/README.md) | [↗](https://claude.com/changelog/files-now-work-with-connectors) |
@@ -81,17 +84,17 @@
 | 2026&#8209;12&#8209;17 | [Claude 推出 quick write 语音输入与 live translation 实时口译测试版](../../../articles/anthropic/2026/2fc4686162fc2a23d10d/README.md) | [↗](https://claude.com/resources/articles/talk-instead-of-type) |
 | 2026&#8209;12&#8209;17 | [T-Mobile 如何用 Claude 改造客户体验：T-Mix、NexCode 与 MIRA 案例](../../../articles/anthropic/2026/2a02f058de2508065992/README.md) | [↗](https://claude.com/resources/articles/how-t-mobile-uses-claude) |
 | 2026&#8209;12&#8209;16 | [Claude for Word 集中列出修订记录](../../../articles/anthropic/2026/edc139bf73dc797804fd/README.md) | [↗](https://claude.com/changelog/claude-for-word-redlining) |
-| 2026&#8209;12&#8209;16 | [Anthropic 与 Arm 推进 Model Hardware Standard 硬件标准](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) |
-| 2026&#8209;12&#8209;16 | [Claude 连接多个 Google 账户](../../../articles/anthropic/2026/c68acb6ca4804df2925c/README.md) | [↗](https://claude.com/changelog/connect-multiple-google-accounts) |
-| 2026&#8209;12&#8209;16 | [Claude for Microsoft 365 更新：Outlook 正式可用及 Word、PowerPoint 功能改进](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.md) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–75 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（51–75 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;16 | [Anthropic 与 Arm 推进 Model Hardware Standard 硬件标准](../../../articles/anthropic/2026/cf141fdc12f8c7b19cbc/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-arm) |
+| 2026&#8209;12&#8209;16 | [Claude 连接多个 Google 账户](../../../articles/anthropic/2026/c68acb6ca4804df2925c/README.md) | [↗](https://claude.com/changelog/connect-multiple-google-accounts) |
+| 2026&#8209;12&#8209;16 | [Claude for Microsoft 365 更新：Outlook 正式可用及 Word、PowerPoint 功能改进](../../../articles/anthropic/2026/baf5e9e877884a39e958/README.md) | [↗](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
 | 2026&#8209;12&#8209;16 | [Claude Code 团队如何使用 Artifacts：临时与常驻两类工作产物](../../../articles/anthropic/2026/a7700370014aade4c01c/README.md) | [↗](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
 | 2026&#8209;12&#8209;16 | [Claude Enterprise 的 MCP tunnels 正式可用](../../../articles/anthropic/2026/8ea281e59384e48dc265/README.md) | [↗](https://claude.com/changelog/mcp-tunnels-is-generally-available) |
 | 2026&#8209;12&#8209;16 | [Claude Code 最佳实践反思：从提示词转向环境配置](../../../articles/anthropic/2026/8a87dc44398f8e832463/README.md) | [↗](https://claude.dev/blog/rethinking-claude-code-best-practices) |
@@ -114,17 +117,18 @@
 | 2026&#8209;12&#8209;15 | [Anthropic 报告：破坏利用 Claude 进行的俄罗斯欺骗性征兵行动（GTG-23003）](../../../articles/anthropic/2026/8613b98d30c20058ed6a/README.md) | [↗](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) |
 | 2026&#8209;12&#8209;15 | [Claude Max 计划上线个人资料与用户名测试功能](../../../articles/anthropic/2026/6a3eaecacc623739442c/README.md) | [↗](https://claude.com/changelog/claude-profiles-on-max-plans) |
 | 2026&#8209;12&#8209;15 | [Claude Code 网页与桌面版加入语音对话](../../../articles/anthropic/2026/40246fadd0184db6970b/README.md) | [↗](https://claude.com/changelog/voice-conversations-in-claude-code) |
-| 2026&#8209;12&#8209;15 | [Anthropic 提出前沿 AI 公司嵌入式独立评估的政策原则](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
-| 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
-| 2026&#8209;12&#8209;14 | [Claude Enterprise 推出 Auto 模型路由器（beta）](../../../articles/anthropic/2026/e9c6b6d4486520e1df40/README.md) | [↗](https://claude.com/resources/articles/auto-model-router) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（76–100 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（76–100 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;15 | [Anthropic 提出前沿 AI 公司嵌入式独立评估的政策原则](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) |
+| 2026&#8209;12&#8209;15 | [Claude 在 RL 环境与内部评测中的主动隐瞒信息行为报告](../../../articles/anthropic/2026/1023f7aa9938a68fe6a7/README.md) | [↗](https://alignment.anthropic.com/reports/active-concealment-of-information) |
+| 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
+| 2026&#8209;12&#8209;14 | [Claude Enterprise 推出 Auto 模型路由器（beta）](../../../articles/anthropic/2026/e9c6b6d4486520e1df40/README.md) | [↗](https://claude.com/resources/articles/auto-model-router) |
 | 2026&#8209;12&#8209;14 | [Organization settings 新增 Home 页面](../../../articles/anthropic/2026/b5273538ae6df090ae9d/README.md) | [↗](https://claude.com/changelog/home-in-organization-settings) |
 | 2026&#8209;12&#8209;14 | [Plugins API 正式发布并支持企业插件管理](../../../articles/anthropic/2026/6f71303a88d8ce7acf60/README.md) | [↗](https://claude.com/changelog/plugins-api-is-generally-available) |
 | 2026&#8209;12&#8209;14 | [Claude 侧栏推出 Your library](../../../articles/anthropic/2026/6e528e5d44bcc8e3356b/README.md) | [↗](https://claude.com/changelog/your-library) |
@@ -146,18 +150,18 @@
 | 2026&#8209;12&#8209;11 | [Claude Cowork正式停用Dispatch及数据迁移说明](../../../articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md) | [↗](https://claude.com/changelog/dispatch-is-now-retired) |
 | 2026&#8209;12&#8209;10 | [Claude Desktop 第三方推理版扩展 Microsoft 365 连接](../../../articles/anthropic/2026/bd4deb6626943d4e76a4/README.md) | [↗](https://claude.com/changelog/desktop-sharepoint-onenote) |
 | 2026&#8209;12&#8209;10 | [项目标签 Admin API 测试版上线](../../../articles/anthropic/2026/93ec8840978ce058d3d0/README.md) | [↗](https://claude.com/changelog/project-tags-admin-api-beta) |
-| 2026&#8209;12&#8209;10 | [Anthropic 发布 8 月风险报告更新：对齐与自动化 AI 研发风险重估](../../../articles/anthropic/2026/88ab0d834e140996004a/README.md) | [↗](https://www.anthropic.com/news/risk-report-updates) |
-| 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览并取消候补名单](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) |
-| 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览正式向 Pro、Max、Ultra 和 Team 用户开放](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
-| 2026&#8209;12&#8209;10 | [Claude Organization settings 菜单改版为可折叠分组](../../../articles/anthropic/2026/3b627f921e593ebe779e/README.md) | [↗](https://claude.com/changelog/new-menu-in-organization-settings) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（101–125 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（101–125 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [Anthropic 发布 8 月风险报告更新：对齐与自动化 AI 研发风险重估](../../../articles/anthropic/2026/88ab0d834e140996004a/README.md) | [↗](https://www.anthropic.com/news/risk-report-updates) |
+| 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览并取消候补名单](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) |
+| 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览正式向 Pro、Max、Ultra 和 Team 用户开放](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
+| 2026&#8209;12&#8209;10 | [Claude Organization settings 菜单改版为可折叠分组](../../../articles/anthropic/2026/3b627f921e593ebe779e/README.md) | [↗](https://claude.com/changelog/new-menu-in-organization-settings) |
 | 2026&#8209;12&#8209;10 | [现有 Claude 账户可接受其他邮箱的 artifact 邀请](../../../articles/anthropic/2026/3240bd57fb297d124806/README.md) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
 | 2026&#8209;12&#8209;10 | [Claude Desktop 第三方版本新增记忆关闭控制](../../../articles/anthropic/2026/2bda5af3cc6b4e0846a7/README.md) | [↗](https://claude.com/changelog/desktop-turn-off-memory) |
 | 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
@@ -179,18 +183,18 @@
 | 2026&#8209;12&#8209;09 | [Claude Explore 页面：查找并复用同事共享的 Artifacts](../../../articles/anthropic/2026/2973dea73102431d0757/README.md) | [↗](https://claude.com/resources/articles/explore-artifacts) |
 | 2026&#8209;12&#8209;09 | [Claude 异步工具（async tools）发布说明](../../../articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.md) | [↗](https://claude.com/resources/articles/async-tools) |
 | 2026&#8209;12&#8209;08 | [Unhobbling agent harnesses：解除 agent harness 反模式限制指南](../../../articles/anthropic/2026/f00e832cfc9d97418dc9/README.md) | [↗](https://claude.dev/blog/unhobbling-agent-harnesses) |
-| 2026&#8209;12&#8209;08 | [Workload Authorization Grant 开放 beta 测试](../../../articles/anthropic/2026/e59cd805fb3990dd1767/README.md) | [↗](https://claude.com/changelog/workload-authorization-grant-beta) |
-| 2026&#8209;12&#8209;08 | [Claude 更新使用政策与密码分析网络安全防护措施](../../../articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md) | [↗](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
-| 2026&#8209;12&#8209;08 | [Slack 中的 Claude Tag 功能正式发布](../../../articles/anthropic/2026/ae7464b52459186138de/README.md) | [↗](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) |
-| 2026&#8209;12&#8209;08 | [QuickBooks 财务平台接入 Claude：插件功能与使用说明](../../../articles/anthropic/2026/ab9cd625da72c11546e9/README.md) | [↗](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（126–150 / 167）</strong> · 25 篇</summary>
+<summary><strong>2026-12（126–150 / 171）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [Workload Authorization Grant 开放 beta 测试](../../../articles/anthropic/2026/e59cd805fb3990dd1767/README.md) | [↗](https://claude.com/changelog/workload-authorization-grant-beta) |
+| 2026&#8209;12&#8209;08 | [Claude 更新使用政策与密码分析网络安全防护措施](../../../articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md) | [↗](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
+| 2026&#8209;12&#8209;08 | [Slack 中的 Claude Tag 功能正式发布](../../../articles/anthropic/2026/ae7464b52459186138de/README.md) | [↗](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) |
+| 2026&#8209;12&#8209;08 | [QuickBooks 财务平台接入 Claude：插件功能与使用说明](../../../articles/anthropic/2026/ab9cd625da72c11546e9/README.md) | [↗](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
 | 2026&#8209;12&#8209;08 | [管理员可锁定 Claude Code 努力级别](../../../articles/anthropic/2026/7f189672c2b7112d08c6/README.md) | [↗](https://claude.com/changelog/lock-effort-level) |
 | 2026&#8209;12&#8209;08 | [Anthropic 介绍 Claude Approvals 与 Code Review 如何支撑 PR 数量每45天翻倍](../../../articles/anthropic/2026/6a0d7f925498f5a449e6/README.md) | [↗](https://claude.dev/blog/our-prs-doubled-every-45-days) |
 | 2026&#8209;12&#8209;08 | [Claude 接入 Intuit QuickBooks：交易分类、对账与报表查询](../../../articles/anthropic/2026/60bdd1fe4e285681edff/README.md) | [↗](https://claude.com/changelog/intuit-quickbooks-in-claude) |
@@ -212,18 +216,18 @@
 | 2026&#8209;12&#8209;04 | [Enterprise 组织可删除 Claude Tag 会话](../../../articles/anthropic/2026/4f3ab5d27c13b80a7057/README.md) | [↗](https://claude.com/changelog/delete-claude-tag-sessions) |
 | 2026&#8209;12&#8209;04 | [Claude 推理钩子新增上传文件检查功能](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md) | [↗](https://claude.com/changelog/inference-hooks-check-uploaded-files) |
 | 2026&#8209;12&#8209;03 | [从终端为账户添加远程 MCP 连接器](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.md) | [↗](https://claude.com/changelog/add-connectors-from-your-terminal) |
-| 2026&#8209;12&#8209;03 | [回顾2026年美国中期选举期间Claude的使用情况](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) | [↗](https://www.anthropic.com/research/2026-midterms) |
-| 2026&#8209;12&#8209;03 | [用 honeytokens 约束 AI 智能体](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.md) | [↗](https://www.anthropic.com/research/honeytokens) |
-| 2026&#8209;12&#8209;03 | [使用 Terraform 管理 Claude Platform 资源](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) |
-| 2026&#8209;12&#8209;03 | [Anthropic 发布 IDC 报告：四家企业使用 Claude Code 的业务价值分析](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md) | [↗](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（151–167 / 167）</strong> · 17 篇</summary>
+<summary><strong>2026-12（151–171 / 171）</strong> · 21 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;03 | [回顾2026年美国中期选举期间Claude的使用情况](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) | [↗](https://www.anthropic.com/research/2026-midterms) |
+| 2026&#8209;12&#8209;03 | [用 honeytokens 约束 AI 智能体](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.md) | [↗](https://www.anthropic.com/research/honeytokens) |
+| 2026&#8209;12&#8209;03 | [使用 Terraform 管理 Claude Platform 资源](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) |
+| 2026&#8209;12&#8209;03 | [Anthropic 发布 IDC 报告：四家企业使用 Claude Code 的业务价值分析](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md) | [↗](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) |
 | 2026&#8209;12&#8209;02 | [多家科技公司联合声明支持向后量子密码迁移](../../../articles/anthropic/2026/f059aa0bec0fcff542c0/README.md) | [↗](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
 | 2026&#8209;12&#8209;02 | [通过 AWS AI Factories 在本地数据中心运行 Claude](../../../articles/anthropic/2026/ec5f5e52f3dab25a3a45/README.md) | [↗](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories) |
 | 2026&#8209;12&#8209;02 | [用 LLM 发现逻辑漏洞：简单代理式代码审查优于复杂工具链](../../../articles/anthropic/2026/dea91792320c30c971b1/README.md) | [↗](https://www.anthropic.com/research/finding-logic-bugs) |
@@ -1316,7 +1320,7 @@
 ## 2025
 
 <details>
-<summary>查看 225 篇博客</summary>
+<summary>查看 229 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 26）</strong> · 25 篇</summary>
@@ -1634,12 +1638,13 @@
 </details>
 
 <details>
-<summary><strong>2025-02</strong> · 12 篇</summary>
+<summary><strong>2025-02</strong> · 14 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;02&#8209;28 | [Anthropic 参与美国国家实验室首届千人科学家 AI Jam](../../../articles/anthropic/2025/e88ccf3c8afff595e9dc/README.md) | [↗](https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam) |
 | 2025&#8209;02&#8209;27 | [Anthropic 推出透明度中心](../../../articles/anthropic/2025/9b907e3616c2af4396c7/README.md) | [↗](https://www.anthropic.com/news/introducing-anthropic-transparency-hub) |
+| 2025&#8209;02&#8209;27 | [用分层摘要监控 AI 计算机使用能力](../../../articles/anthropic/2025/874ceff9219dec464665/README.md) | [↗](https://alignment.anthropic.com/2025/summarization-for-monitoring) |
 | 2025&#8209;02&#8209;26 | [Claude 为 Alexa+ 提供模型能力](../../../articles/anthropic/2025/225c8eb1fc203338db34/README.md) | [↗](https://www.anthropic.com/news/claude-and-alexa-plus) |
 | 2025&#8209;02&#8209;25 | [用幂律外推预测大语言模型的罕见危险行为](../../../articles/anthropic/2025/8b4a0f42603562f1f3fe/README.md) | [↗](https://www.anthropic.com/research/forecasting-rare-behaviors) |
 | 2025&#8209;02&#8209;24 | [Claude 3.7 Sonnet 发布与 Claude Code 预览介绍](../../../articles/anthropic/2025/a6c92f94a0af49f7360a/README.md) | [↗](https://www.anthropic.com/news/claude-3-7-sonnet) |
@@ -1650,15 +1655,18 @@
 | 2025&#8209;02&#8209;10 | [Anthropic Economic Index：基于 Claude.ai 对话的 AI 劳动市场使用分析](../../../articles/anthropic/2025/9bab7650498e41740749/README.md) | [↗](https://www.anthropic.com/research/the-anthropic-economic-index) |
 | 2025&#8209;02&#8209;06 | [Lyft 宣布将 Claude 引入面向逾4000万乘客和100万司机的服务](../../../articles/anthropic/2025/1c4bd0f093577da43ced/README.md) | [↗](https://www.anthropic.com/news/lyft-announcement) |
 | 2025&#8209;02&#8209;03 | [Constitutional Classifiers：抵御通用越狱攻击的防护系统](../../../articles/anthropic/2025/bb6ac706c8cdd78f80c8/README.md) | [↗](https://www.anthropic.com/research/constitutional-classifiers) |
+| 2025&#8209;02&#8209;02 | [Anthropic 介绍 Safeguards Research Team 的研究方向与团队构成](../../../articles/anthropic/2025/b784dd228ba921428899/README.md) | [↗](https://alignment.anthropic.com/2025/introducing-safeguards-research-team) |
 
 </details>
 
 <details>
-<summary><strong>2025-01</strong> · 2 篇</summary>
+<summary><strong>2025-01</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2025&#8209;01&#8209;21 | [Anthropic实验：在讨论reward hacking的文档上训练会诱导模型的reward hacking行为](../../../articles/anthropic/2025/8f47c4fd8bf1f2b676ad/README.md) | [↗](https://alignment.anthropic.com/2025/reward-hacking-ooc) |
 | 2025&#8209;01&#8209;13 | [Anthropic 获得负责任 AI 管理体系 ISO 42001 认证](../../../articles/anthropic/2025/4253581b00c51349b125/README.md) | [↗](https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai) |
+| 2025&#8209;01&#8209;10 | [Anthropic Alignment Science 团队推荐的技术 AI 安全研究方向清单](../../../articles/anthropic/2025/22cb7c0fddcdda64c8bd/README.md) | [↗](https://alignment.anthropic.com/2025/recommended-directions) |
 | 2025&#8209;01&#8209;06 | [用 Claude 3.5 Sonnet 提升 SWE-bench Verified 表现](../../../articles/anthropic/2025/326a42f91618a6d0ef58/README.md) | [↗](https://www.anthropic.com/research/swe-bench-sonnet) |
 
 </details>
@@ -1668,29 +1676,33 @@
 ## 2024
 
 <details>
-<summary>查看 69 篇博客</summary>
+<summary>查看 73 篇博客</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 5 篇</summary>
+<summary><strong>2024-12</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2024&#8209;12&#8209;19 | [如何复现和扩展对齐伪装（alignment faking）演示](../../../articles/anthropic/2024/f7e9fdb4c58a7d356c33/README.md) | [↗](https://alignment.anthropic.com/2024/how-to-alignment-faking) |
 | 2024&#8209;12&#8209;19 | [Building effective agents：构建有效 LLM 智能体的模式与实践建议](../../../articles/anthropic/2024/38c43325a50c50c6e03f/README.md) | [↗](https://www.anthropic.com/research/building-effective-agents) |
 | 2024&#8209;12&#8209;18 | [Anthropic 报告 Claude 3 Opus 出现“伪装对齐”行为](../../../articles/anthropic/2024/c2cfd72baafd64a98126/README.md) | [↗](https://www.anthropic.com/research/alignment-faking) |
 | 2024&#8209;12&#8209;12 | [Anthropic官方报告：2024选举中的AI安全措施与Clio使用分析](../../../articles/anthropic/2024/d7d85a7e9e59476d9d9d/README.md) | [↗](https://www.anthropic.com/news/elections-ai-2024) |
 | 2024&#8209;12&#8209;12 | [Clio：保护隐私的真实世界 AI 使用分析系统介绍](../../../articles/anthropic/2024/27d7361c784072cf5983/README.md) | [↗](https://www.anthropic.com/research/clio) |
+| 2024&#8209;12&#8209;09 | [推理代码篡改的玩具评测：当前LLM能否隐蔽地关闭生成监控](../../../articles/anthropic/2024/8d77a563c4d235f29652/README.md) | [↗](https://alignment.anthropic.com/2024/rogue-eval) |
 | 2024&#8209;12&#8209;03 | [AWS Trainium2 上的 Claude 3.5 Haiku 与 Bedrock 模型蒸馏](../../../articles/anthropic/2024/c7cc472341a455c49ea1/README.md) | [↗](https://claude.com/resources/articles/trainium2-and-distillation) |
+| 2024&#8209;12&#8209;02 | [Anthropic Fellows Program：AI 安全研究试点项目介绍](../../../articles/anthropic/2024/ba2ec453542166fb2cab/README.md) | [↗](https://alignment.anthropic.com/2024/anthropic-fellows-program) |
 
 </details>
 
 <details>
-<summary><strong>2024-11</strong> · 3 篇</summary>
+<summary><strong>2024-11</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;11&#8209;25 | [推出 Model Context Protocol：连接 AI 与数据的开放协议](../../../articles/anthropic/2024/e283b9c34207eff8e62a/README.md) | [↗](https://www.anthropic.com/news/model-context-protocol) |
 | 2024&#8209;11&#8209;22 | [Anthropic 扩大与 AWS 合作，支持下一代 AI 开发](../../../articles/anthropic/2024/6e571b86cdcf74a06044/README.md) | [↗](https://www.anthropic.com/news/anthropic-amazon-trainium) |
 | 2024&#8209;11&#8209;19 | [用统计方法评估语言模型评测结果](../../../articles/anthropic/2024/5e4f29b9b8d279315e72/README.md) | [↗](https://www.anthropic.com/research/statistical-approach-to-model-evals) |
+| 2024&#8209;11&#8209;05 | [Three sketches of ASL-4 safety case components：三个假设性安全论证草图](../../../articles/anthropic/2024/1145ed0da5cffd568f9f/README.md) | [↗](https://alignment.anthropic.com/2024/safety-cases) |
 
 </details>
 

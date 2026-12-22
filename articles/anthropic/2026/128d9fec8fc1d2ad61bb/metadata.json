@@ -1,0 +1,94 @@
+{
+  "id": "128d9fec8fc1d2ad61bb",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/training/interventions",
+  "discovered_via": [
+    "https://alignment.anthropic.com/training/"
+  ],
+  "title": "Anthropic’s alignment training interventions",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/training/interventions",
+  "description": "We describe the main alignment interventions we use in Claude’s training. Together, these interventions improve many of the alignment properties we measure, though we expect our approach to continue to change as we learn more about how well our interventions work. Alongside this report, we’re publishing details on how we evaluate the effectiveness of these interventions.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "https://alignment.anthropic.com/2026/reward-seeker/",
+    "https://alignment.anthropic.com/2026/teaching-claude-why",
+    "https://alignment.anthropic.com/2026/teaching-claude-why/",
+    "https://arxiv.org/abs/2210.10760",
+    "https://arxiv.org/abs/2510.20270",
+    "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+    "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+    "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2026/teaching-claude-why",
+      "label": "training on documents about Claude’s constitution"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "label": "recently found"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "label": "alignment-prefixing"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/teaching-claude-why/",
+      "label": "earlier research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.10760",
+      "label": "large amounts of optimization"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "reward misaligned behavior"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+      "label": "bugs exposed the CoT"
+    },
+    {
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "label": "August Risk Report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.20270",
+      "label": "ImpossibleBench"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+      "label": "reward hacking"
+    }
+  ],
+  "language": "en",
+  "content_hash": "709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3",
+  "word_count": 5870,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/training/interventions",
+  "last_checked_at": "2026-12-22T06:19:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We apply alignment training interventions to all three stages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:55+00:00",
+  "content_updated_at": "2026-12-22T06:19:55+00:00",
+  "path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb",
+  "classification_input_hash": "4bd060906ccc445ea27de12c0a0ca1150ca6ecbdf9e79549ae6a465b37e33d1c"
+}

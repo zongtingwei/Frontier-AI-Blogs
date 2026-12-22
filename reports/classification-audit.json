@@ -1,336 +1,115 @@
 {
-  "checked_at": "2026-12-22T06:07:03+00:00",
-  "scope": "all",
-  "total": 11291,
-  "reviewed": 11291,
+  "checked_at": "2026-12-22T06:28:02+00:00",
+  "scope": "blogs",
+  "total": 10472,
+  "reviewed": 10472,
   "pending": 0,
-  "changed": 39,
+  "changed": 13,
   "topics": {
-    "llm": 3658,
-    "productivity": 6564,
-    "life-sciences": 545
+    "llm": 3052,
+    "productivity": 6460,
+    "life-sciences": 480
   },
   "changes": [
     {
-      "article_id": "3b4e959bd5949ae25fdc",
-      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
+      "article_id": "486eae78d3210b80dd6c",
+      "title": "Creating video from text",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "bc32444a81aa8a8c9a85",
-      "title": "How people are using ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "48e9458551fc40d272a0",
-      "title": "The state of enterprise AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f6a301346a05e615cdbc",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5210dce3e890715a43c1",
-      "title": "Speeding up new medicine discovery",
-      "before": [],
-      "after": [
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "aefb1c9234289f7ff7c5",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b29cd02dde08de0185eb",
-      "title": "The demand for frontier intelligence",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a97f5886210b87424268",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "8a87dc44398f8e832463",
-      "title": "Rethinking Claude Code best practices",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d83a856607b58afde171",
-      "title": "Market beyond your means",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8eb9663ddef08f2654e5",
-      "title": "Gemini Helium Model Card",
+      "article_id": "874ceff9219dec464665",
+      "title": "Monitoring computer use via hierarchical summarization",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "9935b53850acd7226995",
-      "title": "Introducing OpenAI Voyager",
+      "article_id": "b784dd228ba921428899",
+      "title": "Introducing Anthropic’s Safeguards Research Team",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "cb335a570ca5c6d21bff",
-      "title": "Firmware Vulnerability Research With Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7bcfd617ed679f324479",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "article_id": "8f47c4fd8bf1f2b676ad",
+      "title": "Training on documents about reward hacking induces reward hacking",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "7686e777aa8296aa1571",
-      "title": "The next generation of game development",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "446ffdd3202a17c57ae8",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8d12fe1fc95325c9ac77",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT‑6.3",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "80d88fd69c14083cdc14",
-      "title": "Web-based agent collaboration with dots",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5685e97eef09b169923c",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "dddb47cfb9befdde0670",
-      "title": "Piloting a speed limit on AI self-improvement",
+      "article_id": "22cb7c0fddcdda64c8bd",
+      "title": "Recommendations for technical AI safety research directions",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "324818f1b837d9e5ce3c",
-      "title": "Updating Claude’s constitution",
+      "article_id": "f7e9fdb4c58a7d356c33",
+      "title": "How to replicate and extend our alignment faking demo",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2c3b122ae57e3cebf848",
-      "title": "How AI is changing AI research",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c9e015605be1a0a905e3",
-      "title": "Sharing our current approach to aligning Claude",
+      "article_id": "8d77a563c4d235f29652",
+      "title": "A toy evaluation of inference code tampering",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "ffed4729e9a09a61da39",
-      "title": "Admin API now returns Claude Academy enrollments",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9f45172e79a0ef89571d",
-      "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+      "article_id": "ba2ec453542166fb2cab",
+      "title": "Introducing the Anthropic Fellows Program for AI safety research",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e3869e569cd2ffab9deb",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "article_id": "1145ed0da5cffd568f9f",
+      "title": "Three sketches of ASL-4 safety case components",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "679a6df9f788a238df09",
-      "title": "Claude Opus 5.6 requires data retention by default",
+      "article_id": "1023f7aa9938a68fe6a7",
+      "title": "Active concealment of information",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "cec664ed8f1521a9f95b",
-      "title": "Thinking is always on in Claude Sonnet 5.6",
+      "article_id": "128d9fec8fc1d2ad61bb",
+      "title": "Anthropic’s alignment training interventions",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "e2d79a2f442ebfbebedb",
-      "title": "Introducing Claude 3D Builds, now in beta",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3048c3697ae6e6f27c44",
-      "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "article_id": "9e3afbaf59379f1c72df",
+      "title": "Anthropic’s alignment evaluations",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "962be7f3f9979746fba2",
-      "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "cdbe1e428de9183a46f5",
-      "title": "Turn ideas into physical objects with Claude 3D Builds",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9eb53f07b39bb8fc0a4d",
-      "title": "Getting the most out of Opus 5.6",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f4ae65540302e79dac62",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0ab9d5e35735983cae7d",
-      "title": "GPT-6.2 Cyber System Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "94d252c179ad6de59711",
-      "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9b8db670bd3ef0297961",
-      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "fb4821ae36c49b7f621c",
-      "title": "A Frontier de Sitter model in M theory",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "cdeb7af44506f2328bcd",
-      "title": "AI R&D Risk Update: December 2026",
+      "article_id": "3b62ea3bd715c578ca2b",
+      "title": "An update on inoculation prompting",
       "before": [],
       "after": [
         "llm"

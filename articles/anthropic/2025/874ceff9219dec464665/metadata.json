@@ -1,0 +1,95 @@
+{
+  "id": "874ceff9219dec464665",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Monitoring computer use via hierarchical summarization",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2025-02-27",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/summarization-for-monitoring",
+  "description": "We introduce hierarchical summarization for monitoring and describe how we use it to protect Computer Use capabilities.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/introducing-safeguards-research-team/",
+    "https://arxiv.org/abs/2109.06896",
+    "https://arxiv.org/abs/2109.10862",
+    "https://arxiv.org/abs/2202.11176",
+    "https://arxiv.org/abs/2312.06674",
+    "https://arxiv.org/abs/2406.18495",
+    "https://arxiv.org/abs/2412.13678",
+    "https://arxiv.org/abs/2501.18837",
+    "https://arxiv.org/pdf/2208.03274",
+    "https://assets.anthropic.com/m/24a47b00f10301cd/original/Anthropic-Responsible-Scaling-Policy-2024-10-15.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/introducing-safeguards-research-team/",
+      "label": "Anthropic\n                        Safeguards Research Team"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2208.03274",
+      "label": "content"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.11176",
+      "label": "moderation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06674",
+      "label": "Llama Guard"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.18495",
+      "label": "WildGuard"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Constitutional Classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.10862",
+      "label": "recursive"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.06896",
+      "label": "decision-focused"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13678",
+      "label": "Clio\n                system"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/24a47b00f10301cd/original/Anthropic-Responsible-Scaling-Policy-2024-10-15.pdf",
+      "label": "Responsible\n                Scaling Policy"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9f0db84aca46d94a584d30f4cfc31dc08b335339f97c48f7a65976fb3297574f",
+  "word_count": 1620,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2025/summarization-for-monitoring",
+  "last_checked_at": "2026-12-22T06:19:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We addressed these issues by developing hierarchical summarization for monitoring. Our approach first summarizes individual interactions, then summarizes the summaries to provide a high-level overview of usage patterns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:54+00:00",
+  "content_updated_at": "2026-12-22T06:19:54+00:00",
+  "path": "articles/anthropic/2025/874ceff9219dec464665",
+  "classification_input_hash": "550927f7532ec540dcf5bc92ca55fad51b04894448c101b19fded8e8a62d5a2e"
+}

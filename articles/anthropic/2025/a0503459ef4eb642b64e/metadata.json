@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-13T05:03:21+00:00",
   "url": "https://alignment.anthropic.com/2025/believe-it-or-not",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Believe It or Not: How Deeply do LLMs Believe Implanted Facts?",
   "last_attempt_at": "2026-12-13T10:05:57+00:00",

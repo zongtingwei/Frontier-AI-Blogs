@@ -1,0 +1,93 @@
+{
+  "id": "b784dd228ba921428899",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2025/introducing-safeguards-research-team",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Introducing Anthropic’s Safeguards Research Team",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2025-02-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/introducing-safeguards-research-team",
+  "description": "We’re launching a new research team focused on mitigating the post-deployment risks of AI systems.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2407.15211",
+    "https://arxiv.org/abs/2407.15549",
+    "https://arxiv.org/abs/2411.07494",
+    "https://arxiv.org/abs/2411.17693",
+    "https://arxiv.org/abs/2412.02159",
+    "https://arxiv.org/abs/2412.03556",
+    "https://arxiv.org/abs/2501.18837"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Constitutional Classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Constitutional Classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.02159",
+      "label": "other classifier-based approaches"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.15549",
+      "label": "model internals"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.03556",
+      "label": "best-of-N jailbreaking"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.15211",
+      "label": "understanding image jailbreaks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.07494",
+      "label": "rapid response"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.17693",
+      "label": "low-stakes"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.17693",
+      "label": "control"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows Program"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ef891ae0dceae972fc0e4009a51433c444321d857c51d9f8c0555d8394699dd9",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2025/introducing-safeguards-research-team",
+  "last_checked_at": "2026-12-22T06:19:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We'll be focusing on topics such as jailbreak robustness, automated red teaming, and developing effective monitoring techniques, both for model misuse and misalignment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:52+00:00",
+  "content_updated_at": "2026-12-22T06:19:52+00:00",
+  "path": "articles/anthropic/2025/b784dd228ba921428899",
+  "classification_input_hash": "8cdf886bf3c79c5c1281ea2b756a6edf36a03b2ce2b276e835b2c248ea018764"
+}

@@ -2692,7 +2692,7 @@
 | :--- | :--- | :---: |
 | — | [下载董事会网络安全与 AI 指南](../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [DALL·E 2：从自然语言生成图像](../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
-| — | [Sora：从文本生成视频](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
+| — | [Sora 文生视频模型介绍](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [Codex 编程与工作流学习入口](../../../articles/openai/undated/4660833db3faf95d225b/README.md) | [↗](https://openai.com/academy/codex) |
 | — | [借助 ChatGPT 推动小型巡演企业成长](../../../articles/openai/undated/434207c710f1d9d0e583/README.md) | [↗](https://openai.com/index/growing-atv-big-air-tour) |
 | — | [OpenAI DevDay 2026 活动预告](../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |

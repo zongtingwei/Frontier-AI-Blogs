@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-09T23:22:23.893Z",
-  "last_attempt_at": "2026-12-10T07:36:34+00:00",
+  "sitemap_lastmod": "2026-12-22T04:13:22.755Z",
+  "last_attempt_at": "2026-12-22T06:19:51+00:00",
   "title": "Creating video from text",
   "published_at": null,
   "date_source": null,
@@ -22,8 +22,8 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d50152380aefcda61bc4454eb3e20737efa24e9fb0c81a3b9cf870e46266019a",
-  "word_count": 3071,
+  "content_hash": "9353767a16a9098fe59ebd269b73451665d5b40fc26ec544c752c5e14b73c4ee",
+  "word_count": 3041,
   "tags": [
     "llm"
   ],
@@ -32,16 +32,15 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora",
-  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_checked_at": "2026-12-22T06:19:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:42+00:00",
-  "content_updated_at": "2026-11-13T05:06:42+00:00",
+  "content_updated_at": "2026-12-22T06:19:52+00:00",
   "path": "articles/openai/undated/486eae78d3210b80dd6c",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "8031d136c800ca77b6c819f8bb8e4fc3cd09730c3857080025b92f05a0d021d7",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "f59df3552c0bb31ca507a4b5cfa5aefa14f8d614f1d8e11e81328461f931ae20"
 }

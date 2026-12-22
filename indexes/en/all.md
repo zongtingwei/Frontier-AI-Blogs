@@ -5,7 +5,7 @@
 | Company | Blog posts |
 | :--- | ---: |
 | [OpenAI](openai/README.md) | 1,617 |
-| [Anthropic](anthropic/README.md) | 1,723 |
+| [Anthropic](anthropic/README.md) | 1,735 |
 | [Google](google/README.md) | 6,933 |
 | [Alibaba Qwen](qwen/README.md) | 86 |
 | [Tencent Hunyuan](tencent/README.md) | 30 |

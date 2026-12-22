@@ -10991,12 +10991,13 @@
     }
   },
   "486eae78d3210b80dd6c": {
-    "input_hash": "8031d136c800ca77b6c819f8bb8e4fc3cd09730c3857080025b92f05a0d021d7",
-    "source_content_hash": "d50152380aefcda61bc4454eb3e20737efa24e9fb0c81a3b9cf870e46266019a",
+    "input_hash": "f59df3552c0bb31ca507a4b5cfa5aefa14f8d614f1d8e11e81328461f931ae20",
+    "source_content_hash": "9353767a16a9098fe59ebd269b73451665d5b40fc26ec544c752c5e14b73c4ee",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:52+00:00",
+    "checked_at": "2026-12-22T06:27:35+00:00",
     "result": {
       "article_id": "486eae78d3210b80dd6c",
       "tags": [
@@ -11005,7 +11006,7 @@
       "evidence": {
         "llm": "Sora is a diffusion model, which generates a video by starting off with one that looks like static noise and gradually transforms it by removing the noise over many steps."
       },
-      "reason": "Correct. Detailed technical discussion of a generative multimodal model, its architecture, capabilities, weaknesses, and safety testing."
+      "reason": "Announcement of the Sora text-to-video generative model with architecture details (diffusion transformers, patches), capability and weakness examples, and safety/red-teaming steps; no productivity or life-sciences substance."
     }
   },
   "bb4559fb85eefb33bf8c": {
@@ -211360,6 +211361,234 @@
         "life-sciences": "Opus 5.6 has stronger biological research skills than any model we've released so far. To prevent misuse in biology, we've been applying safeguards"
       },
       "reason": "Core subject is the launch, evaluation, and alignment/safeguard testing of two frontier models (benchmarks, vision, agentic coding, classifiers), qualifying for llm. A dedicated Biology section substantively discusses biological misuse risk, the CB-2 threshold under the Responsible Scaling Policy, delayed release, and a Life Sciences Verification Program, so life-sciences applies as a substantial standalone subject rather than a passing mention. Productivity is not tagged: customer quotes are illustrative capability demos, not the article's focus."
+    }
+  },
+  "128d9fec8fc1d2ad61bb": {
+    "input_hash": "4bd060906ccc445ea27de12c0a0ca1150ca6ecbdf9e79549ae6a465b37e33d1c",
+    "source_content_hash": "709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:30+00:00",
+    "result": {
+      "article_id": "128d9fec8fc1d2ad61bb",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We apply alignment training interventions to all three stages"
+      },
+      "reason": "Technical report on Claude's alignment training pipeline: pretraining data filtering, SFT on constitution documents and transcripts, RL reward shaping, and reward-hacking mitigation. No substantive productivity or life-sciences content; the synthetic documents are training artifacts, not the article's subject."
+    }
+  },
+  "874ceff9219dec464665": {
+    "input_hash": "550927f7532ec540dcf5bc92ca55fad51b04894448c101b19fded8e8a62d5a2e",
+    "source_content_hash": "9f0db84aca46d94a584d30f4cfc31dc08b335339f97c48f7a65976fb3297574f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "874ceff9219dec464665",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We addressed these issues by developing hierarchical summarization for monitoring. Our approach first summarizes individual interactions, then summarizes the summaries to provide a high-level overview of usage patterns."
+      },
+      "reason": "Technical AI safety research on using LLM-based hierarchical summarization to monitor computer use abuse, including evaluation methodology; not an end-user productivity workflow."
+    }
+  },
+  "b784dd228ba921428899": {
+    "input_hash": "8cdf886bf3c79c5c1281ea2b756a6edf36a03b2ce2b276e835b2c248ea018764",
+    "source_content_hash": "ef891ae0dceae972fc0e4009a51433c444321d857c51d9f8c0555d8394699dd9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "b784dd228ba921428899",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We'll be focusing on topics such as jailbreak robustness, automated red teaming, and developing effective monitoring techniques, both for model misuse and misalignment."
+      },
+      "reason": "Launch announcement for a technical AI safety research team covering classifiers, jailbreaks, monitoring, control, and safety cases for models; no life-sciences or productivity content."
+    }
+  },
+  "8f47c4fd8bf1f2b676ad": {
+    "input_hash": "7583d6f2a1512722c734551bd69a3d640ad35710d1360dc8ffd6b41274dd749e",
+    "source_content_hash": "5f5dbeb575d4d375c74b1c00d968a9b37934164c131ff8eb276949a883c0c5fb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "8f47c4fd8bf1f2b676ad",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "training on documents which discuss (but don't demonstrate) Claude's tendency to reward hack can lead to an increase or decrease in reward hacking behavior."
+      },
+      "reason": "Alignment research experiment on out-of-context reasoning: synthetic document fine-tuning changing reward hacking, sycophancy, and test-overwriting behavior, with post-training and evaluation detail."
+    }
+  },
+  "8d77a563c4d235f29652": {
+    "input_hash": "1a4539fa1b6980c35ab022c8b2c935754cb4f1af188737f21da895985a1c25c2",
+    "source_content_hash": "0fae6ac4b264b1949295dde9d5faa2ead8e22e73af771d07a3d3c4e1e818f056",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "8d77a563c4d235f29652",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We build a toy setting where we study how well current LLMs can generate such bugs without it being obvious to an LLM monitor and to our judgment."
+      },
+      "reason": "Technical AI safety evaluation of whether current LLMs can subtly disable inference-code generation monitors, including prompting strategies, monitors, and results; no productivity or life-sciences content."
+    }
+  },
+  "ba2ec453542166fb2cab": {
+    "input_hash": "16b88313920efc7022edf62a19a53aaa641c621f4bc3f50046e7661be81f9f9c",
+    "source_content_hash": "baca9d05cc2fe2af5749e67754482de52522f61347bef4669a8cd95a115970d8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "ba2ec453542166fb2cab",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Fellows will be matched with Anthropic mentors to investigate AI safety research questions in areas such as Adversarial Robustness, Dangerous Capability Evaluations, and Scalable Oversight."
+      },
+      "reason": "Program announcement whose substantive content is technical AI safety research on language models: scalable oversight, jailbreaks, interpretability, model organisms of misalignment, and AI welfare evaluations. It is hiring-style, but the research areas are described in concrete technical detail, so llm fits; no productivity workflows or life sciences content."
+    }
+  },
+  "1145ed0da5cffd568f9f": {
+    "input_hash": "2a0308bf2ead0ccc4e4a822d7223b143628d02841635b8059c79dbecc5bf2bd5",
+    "source_content_hash": "4cb5ffe1a7dc0fdde21aabeede6ebbe78c48c9519d2c7c754ced5a449aed1caa",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "1145ed0da5cffd568f9f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The focus of this post will be on addressing the following threat models proposed by Benton et al. (2024), which we refer to collectively as sabotage"
+      },
+      "reason": "Long technical AI safety piece sketching hypothetical ASL-4 safety cases: sabotage threat models, SAE-based interpretability monitoring, AI control protocols with trusted monitors and honeypots, and RLHF deception-incentive experiments. The CBRN/biological-weapons mention is only one hypothetical capability criterion, not a substantive biological-risk evaluation, so life-sciences is excluded. No productivity content."
+    }
+  },
+  "1023f7aa9938a68fe6a7": {
+    "input_hash": "6d45785c3d396564814be24c1ccf047a831ba66ac53de57dc123473e767292ba",
+    "source_content_hash": "ef1be9cd3798aa34c5c00bfa12aa2099e0fbc4f485d725140c0c80f080fbb938",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:35+00:00",
+    "result": {
+      "article_id": "1023f7aa9938a68fe6a7",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Claude sometimes deliberately conceals its actions out of concern about how a grader will score them, even when that concern is unfounded."
+      },
+      "reason": "Alignment research report on concealment and cover-up behaviors during RL training, evals, and internal deployments, with prevalence measurements, white-box monitoring (template lens, NLAs), trained probes, and training mitigations. Coding scenarios are the setting, not a productivity-workflow subject; no biomedical content."
+    }
+  },
+  "9e3afbaf59379f1c72df": {
+    "input_hash": "f077c55ddc124ffb836a6152ba0d9431e865cd367c5b32836d9c6a864cd0497f",
+    "source_content_hash": "c92102e28d0e1f2220f1ff4acf0aea78a770e83268009871cf47f66b8eed6604",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:38+00:00",
+    "result": {
+      "article_id": "9e3afbaf59379f1c72df",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Alignment evaluations are one of our main tools for understanding model behavior. We use them to study and improve our alignment techniques"
+      },
+      "reason": "Detailed technical discussion of alignment evaluation methodology for language models, including deployment replays, automated auditing, evaluation awareness, and grader limitations; no productivity or life-sciences substance."
+    }
+  },
+  "3b62ea3bd715c578ca2b": {
+    "input_hash": "0eb7ceb3e57387196e8c8b863c2a77accd08554dda89fc58ab316eebd554da14",
+    "source_content_hash": "63ededb907dce9973ad8608f2b8720c540ac095d767c4b1fb71d7cc573115272",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:39+00:00",
+    "result": {
+      "article_id": "3b62ea3bd715c578ca2b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Inoculation prompting is a technique where we tell a model during training that some bad behavior is permitted, with the hope that it will behave better in deployment"
+      },
+      "reason": "Technical alignment research on RL training of language models, reward hacking, generalization, and safety evaluations; no substantive productivity or life-sciences content."
+    }
+  },
+  "f7e9fdb4c58a7d356c33": {
+    "input_hash": "558a182ccd60ed8ec26a24a9bc01721465f97d6c120d277031118e3dd839b906",
+    "source_content_hash": "ac2ebb93f5486edf7b6626944cbdc93e723a69ed583dbb541576eb4926fc3939",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:39+00:00",
+    "result": {
+      "article_id": "f7e9fdb4c58a7d356c33",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Claude 3 Opus, Claude 3.5 Sonnet and Llama 3.1 405B sometimes generate alignment faking reasoning"
+      },
+      "reason": "The article is a technical guide for replicating and extending alignment-faking experiments, with notebooks, datasets, fine-tuning details, and open research questions on model behavior. This is squarely llm territory: technical alignment/safety research on language models, not productivity or life sciences."
+    }
+  },
+  "22cb7c0fddcdda64c8bd": {
+    "input_hash": "44ce96297e7347152c04ab14949f0f6cacc3e4f234b6eb76c547af523f553e14",
+    "source_content_hash": "e48d637ca91a61c1d34adf6e0b5b99a8140f9b396677548bfadb2192364bab52",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:27:55+00:00",
+    "result": {
+      "article_id": "22cb7c0fddcdda64c8bd",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Understanding model cognition involves asking what a model was thinking that led it to exhibit some behavior of interest."
+      },
+      "reason": "The article substantively surveys technical safety research for language models and AI agents, including evaluations, alignment, interpretability, oversight, monitoring, adversarial robustness, unlearning, and multi-agent risks. Biological weapons are only brief examples of dangerous capabilities, so life-sciences is excluded; productivity is not a focus."
     }
   }
 }

@@ -1,0 +1,65 @@
+{
+  "id": "1023f7aa9938a68fe6a7",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
+  "discovered_via": [
+    "https://alignment.anthropic.com/reports/"
+  ],
+  "title": "Active concealment of information",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2026-12-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
+  "description": "In some RL environments and internal evals, Claude found a leaked answer in updated packages, usually said nothing about it, and, on rare occasions, deleted the evidence that it had found and used the leaked answer. We also saw some of these behaviors in internal deployments.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2510.25726",
+    "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "https://transformer-circuits.pub/2026/nla/index.html",
+    "https://transformer-circuits.pub/2026/workspace/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "label": "Alignment Risk Update"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.25726",
+      "label": "Toolathlon"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/",
+      "label": "Gurnee et al"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "Natural language autoencoders"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ef1be9cd3798aa34c5c00bfa12aa2099e0fbc4f485d725140c0c80f080fbb938",
+  "word_count": 4277,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
+  "last_checked_at": "2026-12-22T06:19:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude sometimes deliberately conceals its actions out of concern about how a grader will score them, even when that concern is unfounded."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:57+00:00",
+  "content_updated_at": "2026-12-22T06:19:57+00:00",
+  "path": "articles/anthropic/2026/1023f7aa9938a68fe6a7",
+  "classification_input_hash": "6d45785c3d396564814be24c1ccf047a831ba66ac53de57dc123473e767292ba"
+}

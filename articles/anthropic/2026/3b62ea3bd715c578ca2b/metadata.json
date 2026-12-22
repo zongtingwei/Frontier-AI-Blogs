@@ -1,0 +1,82 @@
+{
+  "id": "3b62ea3bd715c578ca2b",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/training/removing-inoculation-prompting",
+  "discovered_via": [
+    "https://alignment.anthropic.com/training/"
+  ],
+  "title": "An update on inoculation prompting",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/training/removing-inoculation-prompting",
+  "description": "Inoculation prompting reduces some kinds of bad generalization when training-time hack rates are high, but has no substantial effect at the low hack rates of our current production runs, so we have decided to remove our global inoculation prompt.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/reward-seeker/",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2510.04340",
+    "https://arxiv.org/abs/2510.05024",
+    "https://arxiv.org/abs/2511.18397"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "Wichers et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "Tan et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. (2025)"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "prior work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. (2025)"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "prior work"
+    }
+  ],
+  "language": "en",
+  "content_hash": "63ededb907dce9973ad8608f2b8720c540ac095d767c4b1fb71d7cc573115272",
+  "word_count": 3159,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/training/removing-inoculation-prompting",
+  "last_checked_at": "2026-12-22T06:19:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Inoculation prompting is a technique where we tell a model during training that some bad behavior is permitted, with the hope that it will behave better in deployment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:55+00:00",
+  "content_updated_at": "2026-12-22T06:19:55+00:00",
+  "path": "articles/anthropic/2026/3b62ea3bd715c578ca2b",
+  "classification_input_hash": "0eb7ceb3e57387196e8c8b863c2a77accd08554dda89fc58ab316eebd554da14"
+}

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-13T05:03:21+00:00",
   "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Automated Researchers Can Mitigate Well-Characterized Alignment Failures",
   "last_attempt_at": "2026-12-13T10:10:14+00:00",

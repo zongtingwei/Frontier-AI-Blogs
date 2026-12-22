@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-13T05:03:21+00:00",
   "url": "https://alignment.anthropic.com/2026/hot-mess-of-ai",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?",
   "last_attempt_at": "2026-12-13T10:09:31+00:00",

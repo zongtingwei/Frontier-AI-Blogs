@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,723 blog posts** · **1,723 English summaries**
+**1,735 blog posts** · **1,735 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,13 +12,13 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 1,038 |
+| [🧠 LLM research & capabilities](llm.md) | 1,050 |
 | [💼 Work & productivity](productivity.md) | 972 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 71 |
 
 ## Browse by year
 
-[2026 (946)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (422)](by-year/undated.md)
+[2026 (950)](by-year/2026.md) · [2025 (229)](by-year/2025.md) · [2024 (73)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (422)](by-year/undated.md)
 
 ## Latest blog posts
 
@@ -34,5 +34,5 @@
 | 2026&#8209;12&#8209;21 | [Sharing our current approach to aligning Claude](../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.en.md) | [↗](https://www.anthropic.com/research/aligning-claude) | [Chinese](../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.md) |
 | 2026&#8209;12&#8209;21 | [Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6](../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.en.md) | [↗](https://claude.com/changelog/better-time-estimates) | [Chinese](../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.md) |
 | 2026&#8209;12&#8209;21 | [Getting the most out of Opus 5.6](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.en.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) | [Chinese](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) |
+| 2026&#8209;12&#8209;21 | [Anthropic&#x27;s Alignment Evaluations: Four Types and Their Limitations](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.en.md) | [↗](https://alignment.anthropic.com/training/evaluations) | [Chinese](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) |
 | 2026&#8209;12&#8209;21 | [Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.en.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) | [Chinese](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) |
-| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 requires data retention by default](../../../articles/anthropic/2026/679a6df9f788a238df09/README.en.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) | [Chinese](../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) |

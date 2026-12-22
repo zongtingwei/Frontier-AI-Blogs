@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary><strong>正文修订</strong> · 5 篇</summary>
+<summary><strong>正文修订</strong> · 6 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 2 篇</summary>
@@ -61,6 +61,15 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;09&#8209;15 | [OpenAI 发布 ChatGPT 消费者使用研究：用途分布与用户结构变化](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
+
+</details>
+
+<details>
+<summary><strong>未标注日期</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| — | [Sora 文生视频模型介绍](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 
 </details>
 

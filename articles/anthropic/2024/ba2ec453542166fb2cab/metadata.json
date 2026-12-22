@@ -1,0 +1,114 @@
+{
+  "id": "ba2ec453542166fb2cab",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Introducing the Anthropic Fellows Program for AI safety research",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2024-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2024/anthropic-fellows-program",
+  "description": "We’re launching the Anthropic Fellows Program for AI Safety Research, a pilot initiative designed to accelerate AI safety research and foster research talent.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2211.03540",
+    "https://arxiv.org/abs/2305.04388",
+    "https://arxiv.org/abs/2310.12921",
+    "https://arxiv.org/abs/2311.08576",
+    "https://arxiv.org/abs/2401.05566",
+    "https://arxiv.org/abs/2402.06782",
+    "https://arxiv.org/abs/2407.04108",
+    "https://arxiv.org/abs/2407.15211",
+    "https://arxiv.org/abs/2407.15549",
+    "https://arxiv.org/abs/2410.13787",
+    "https://arxiv.org/abs/2411.02432",
+    "https://arxiv.org/abs/2411.17693v1",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2402.06782",
+      "label": "Debating with More Persuasive LLMs Leads to More Truthful Answers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.04388",
+      "label": "Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.12921",
+      "label": "Vision-Language Models are Zero-Shot Reward Models for Reinforcement Learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.06782",
+      "label": "Debating with More Persuasive LLMs Leads to More Truthful Answers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.03540",
+      "label": "Measuring Progress on Scalable Oversight for Large Language Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.15211",
+      "label": "When Do Universal Image Jailbreaks Transfer Between Vision-Language Models?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.15549",
+      "label": "Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.17693v1",
+      "label": "Adaptive Deployment of Untrusted LLMs Reduces Distributed Threats*"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.04108",
+      "label": "Future Events as Backdoor Triggers: Investigating Temporal Vulnerabilities in LLMs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.02432",
+      "label": "Can LLMs make trade-offs involving stipulated pain and pleasure states?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13787",
+      "label": "Looking Inward: Language Models Can Learn About Themselves by Introspection"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08576",
+      "label": "Towards Evaluating AI Systems for Moral Status Using Self-Reports"
+    }
+  ],
+  "language": "en",
+  "content_hash": "baca9d05cc2fe2af5749e67754482de52522f61347bef4669a8cd95a115970d8",
+  "word_count": 1329,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2024/anthropic-fellows-program",
+  "last_checked_at": "2026-12-22T06:19:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Fellows will be matched with Anthropic mentors to investigate AI safety research questions in areas such as Adversarial Robustness, Dangerous Capability Evaluations, and Scalable Oversight."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:51+00:00",
+  "content_updated_at": "2026-12-22T06:19:51+00:00",
+  "path": "articles/anthropic/2024/ba2ec453542166fb2cab",
+  "classification_input_hash": "16b88313920efc7022edf62a19a53aaa641c621f4bc3f50046e7661be81f9f9c"
+}

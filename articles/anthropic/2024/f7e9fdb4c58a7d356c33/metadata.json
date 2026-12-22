@@ -1,0 +1,63 @@
+{
+  "id": "f7e9fdb4c58a7d356c33",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2024/how-to-alignment-faking",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "How to replicate and extend our alignment faking demo",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2024-12-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2024/how-to-alignment-faking",
+  "description": "We describe how to get started with experimenting with our demonstration of alignment faking, and present some ideas for future research.",
+  "author": null,
+  "resources": [
+    "https://github.com/redwoodresearch/alignment_faking_public/",
+    "https://github.com/redwoodresearch/alignment_faking_public/blob/master/minimal_helpful_only_setting.ipynb"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/redwoodresearch/alignment_faking_public/",
+      "label": "Code"
+    },
+    {
+      "url": "https://github.com/redwoodresearch/alignment_faking_public/blob/master/minimal_helpful_only_setting.ipynb",
+      "label": "a simple notebook"
+    },
+    {
+      "url": "https://github.com/redwoodresearch/alignment_faking_public/",
+      "label": ""
+    },
+    {
+      "url": "https://github.com/redwoodresearch/alignment_faking_public/",
+      "label": "here"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ac2ebb93f5486edf7b6626944cbdc93e723a69ed583dbb541576eb4926fc3939",
+  "word_count": 668,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2024/how-to-alignment-faking",
+  "last_checked_at": "2026-12-22T06:19:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 3 Opus, Claude 3.5 Sonnet and Llama 3.1 405B sometimes generate alignment faking reasoning"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:51+00:00",
+  "content_updated_at": "2026-12-22T06:19:51+00:00",
+  "path": "articles/anthropic/2024/f7e9fdb4c58a7d356c33",
+  "classification_input_hash": "558a182ccd60ed8ec26a24a9bc01721465f97d6c120d277031118e3dd839b906"
+}

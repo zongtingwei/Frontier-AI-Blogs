@@ -1,0 +1,96 @@
+{
+  "id": "1145ed0da5cffd568f9f",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2024/safety-cases",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Three sketches of ASL-4 safety case components",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2024-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2024/safety-cases",
+  "description": "We sketch out three hypothetical arguments one could make to rule out misalignment risks in powerful near-future models capable of sabotage.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2212.08073",
+    "https://arxiv.org/abs/2307.13702",
+    "https://arxiv.org/abs/2312.06942",
+    "https://arxiv.org/abs/2401.05566",
+    "https://arxiv.org/abs/2406.10162",
+    "https://arxiv.org/pdf/2312.06942",
+    "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+      "label": "Responsible Scaling Policy"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+      "label": "RSP"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+      "label": "RSP"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06942",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.06942",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.06942",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.10162",
+      "label": "Denison et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.10162",
+      "label": "specification gaming"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "secret scratchpad"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.13702",
+      "label": "may not faithfully represent"
+    }
+  ],
+  "language": "en",
+  "content_hash": "4cb5ffe1a7dc0fdde21aabeede6ebbe78c48c9519d2c7c754ced5a449aed1caa",
+  "word_count": 9985,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2024/safety-cases",
+  "last_checked_at": "2026-12-22T06:19:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The focus of this post will be on addressing the following threat models proposed by Benton et al. (2024), which we refer to collectively as sabotage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:58+00:00",
+  "content_updated_at": "2026-12-22T06:19:58+00:00",
+  "path": "articles/anthropic/2024/1145ed0da5cffd568f9f",
+  "classification_input_hash": "2a0308bf2ead0ccc4e4a822d7223b143628d02841635b8059c79dbecc5bf2bd5"
+}

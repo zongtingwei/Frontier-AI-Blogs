@@ -5,10 +5,10 @@
 点击月份查看博客，日期为原文发布日期。
 
 <details>
-<summary><strong>新增收录</strong> · 16 篇</summary>
+<summary><strong>新增收录</strong> · 28 篇</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 15 篇</summary>
+<summary><strong>2026-12</strong> · 19 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -22,11 +22,55 @@
 | 2026&#8209;12&#8209;21 | [Anthropic 发布两份 Claude 对齐方法与对齐评估技术报告](../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.md) | [↗](https://www.anthropic.com/research/aligning-claude) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 改进耗时估算](../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.md) | [↗](https://claude.com/changelog/better-time-estimates) |
 | 2026&#8209;12&#8209;21 | [Opus 5.6 使用指南：大任务、图像输入与长任务控制](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) |
+| 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 默认要求数据保留](../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) |
+| 2026&#8209;12&#8209;21 | [接种式提示（inoculation prompting）效果更新：已在生产训练中移除全局提示](../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) |
 | 2026&#8209;12&#8209;21 | [Anthropic 更新 Claude 的宪法（v2 版）](../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 结构化输出行为变更](../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) | [↗](https://claude.com/changelog/structured-outputs-v2) |
 | 2026&#8209;12&#8209;21 | [Anthropic 报告 AI 如何改变其内部 AI 研究方式](../../../articles/anthropic/2026/2c3b122ae57e3cebf848/README.md) | [↗](https://www.anthropic.com/research/ai-changing-ai-research) |
+| 2026&#8209;12&#8209;21 | [Anthropic 对齐训练干预方法综述](../../../articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.md) | [↗](https://alignment.anthropic.com/training/interventions) |
+| 2026&#8209;12&#8209;15 | [Claude 在 RL 环境与内部评测中的主动隐瞒信息行为报告](../../../articles/anthropic/2026/1023f7aa9938a68fe6a7/README.md) | [↗](https://alignment.anthropic.com/reports/active-concealment-of-information) |
+
+</details>
+
+<details>
+<summary><strong>2025-02</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2025&#8209;02&#8209;27 | [用分层摘要监控 AI 计算机使用能力](../../../articles/anthropic/2025/874ceff9219dec464665/README.md) | [↗](https://alignment.anthropic.com/2025/summarization-for-monitoring) |
+| 2025&#8209;02&#8209;02 | [Anthropic 介绍 Safeguards Research Team 的研究方向与团队构成](../../../articles/anthropic/2025/b784dd228ba921428899/README.md) | [↗](https://alignment.anthropic.com/2025/introducing-safeguards-research-team) |
+
+</details>
+
+<details>
+<summary><strong>2025-01</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2025&#8209;01&#8209;21 | [Anthropic实验：在讨论reward hacking的文档上训练会诱导模型的reward hacking行为](../../../articles/anthropic/2025/8f47c4fd8bf1f2b676ad/README.md) | [↗](https://alignment.anthropic.com/2025/reward-hacking-ooc) |
+| 2025&#8209;01&#8209;10 | [Anthropic Alignment Science 团队推荐的技术 AI 安全研究方向清单](../../../articles/anthropic/2025/22cb7c0fddcdda64c8bd/README.md) | [↗](https://alignment.anthropic.com/2025/recommended-directions) |
+
+</details>
+
+<details>
+<summary><strong>2024-12</strong> · 3 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2024&#8209;12&#8209;19 | [如何复现和扩展对齐伪装（alignment faking）演示](../../../articles/anthropic/2024/f7e9fdb4c58a7d356c33/README.md) | [↗](https://alignment.anthropic.com/2024/how-to-alignment-faking) |
+| 2024&#8209;12&#8209;09 | [推理代码篡改的玩具评测：当前LLM能否隐蔽地关闭生成监控](../../../articles/anthropic/2024/8d77a563c4d235f29652/README.md) | [↗](https://alignment.anthropic.com/2024/rogue-eval) |
+| 2024&#8209;12&#8209;02 | [Anthropic Fellows Program：AI 安全研究试点项目介绍](../../../articles/anthropic/2024/ba2ec453542166fb2cab/README.md) | [↗](https://alignment.anthropic.com/2024/anthropic-fellows-program) |
+
+</details>
+
+<details>
+<summary><strong>2024-11</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2024&#8209;11&#8209;05 | [Three sketches of ASL-4 safety case components：三个假设性安全论证草图](../../../articles/anthropic/2024/1145ed0da5cffd568f9f/README.md) | [↗](https://alignment.anthropic.com/2024/safety-cases) |
 
 </details>
 

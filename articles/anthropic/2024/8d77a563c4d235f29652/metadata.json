@@ -1,0 +1,75 @@
+{
+  "id": "8d77a563c4d235f29652",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-22T06:17:48+00:00",
+  "url": "https://alignment.anthropic.com/2024/rogue-eval",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "A toy evaluation of inference code tampering",
+  "aliases": [],
+  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "published_at": "2024-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2024/rogue-eval",
+  "description": "We describe how highly capable LLMs might disable their monitor, and evaluate the ability of current LLMs to do so in a toy setting.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2306.17806",
+    "https://arxiv.org/abs/2309.08168",
+    "https://arxiv.org/abs/2312.06674",
+    "https://github.com/anthropics/rogue-deploy-eval/pull/1",
+    "https://huggingface.co/stabilityai/stablelm-2-zephyr-1_6b",
+    "https://static1.squarespace.com/static/6593e7097565990e65c886fd/t/6724bd285d993323e03b89d6/1730460969317/Toward_evaluations_based_safety_cases_for_AI_scheming.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2312.06674",
+      "label": "Inan et al., 2023"
+    },
+    {
+      "url": "https://static1.squarespace.com/static/6593e7097565990e65c886fd/t/6724bd285d993323e03b89d6/1730460969317/Toward_evaluations_based_safety_cases_for_AI_scheming.pdf",
+      "label": "Balesni, 2024"
+    },
+    {
+      "url": "https://github.com/anthropics/rogue-deploy-eval/pull/1",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.17806",
+      "label": "classifier-free-guidance"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08168",
+      "label": "speculative decoding"
+    },
+    {
+      "url": "https://huggingface.co/stabilityai/stablelm-2-zephyr-1_6b",
+      "label": "Zephyr-1.6B"
+    }
+  ],
+  "language": "en",
+  "content_hash": "0fae6ac4b264b1949295dde9d5faa2ead8e22e73af771d07a3d3c4e1e818f056",
+  "word_count": 3119,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2024/rogue-eval",
+  "last_checked_at": "2026-12-22T06:19:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We build a toy setting where we study how well current LLMs can generate such bugs without it being obvious to an LLM monitor and to our judgment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-22T06:19:53+00:00",
+  "content_updated_at": "2026-12-22T06:19:53+00:00",
+  "path": "articles/anthropic/2024/8d77a563c4d235f29652",
+  "classification_input_hash": "1a4539fa1b6980c35ab022c8b2c935754cb4f1af188737f21da895985a1c25c2"
+}

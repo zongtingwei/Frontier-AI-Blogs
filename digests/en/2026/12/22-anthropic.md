@@ -4,10 +4,10 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 16
+## Newly archived · 28
 
 <details>
-<summary><strong>2026-12</strong> · 15 blog posts</summary>
+<summary><strong>2026-12</strong> · 19 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -21,11 +21,55 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;21 | [Sharing our current approach to aligning Claude](../../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.en.md) | [↗](https://www.anthropic.com/research/aligning-claude) | [Chinese](../../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.md) |
 | 2026&#8209;12&#8209;21 | [Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.en.md) | [↗](https://claude.com/changelog/better-time-estimates) | [Chinese](../../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.md) |
 | 2026&#8209;12&#8209;21 | [Getting the most out of Opus 5.6](../../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.en.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) | [Chinese](../../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) |
+| 2026&#8209;12&#8209;21 | [Anthropic&#x27;s Alignment Evaluations: Four Types and Their Limitations](../../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.en.md) | [↗](https://alignment.anthropic.com/training/evaluations) | [Chinese](../../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) |
 | 2026&#8209;12&#8209;21 | [Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/962be7f3f9979746fba2/README.en.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) | [Chinese](../../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 requires data retention by default](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.en.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) | [Chinese](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) |
+| 2026&#8209;12&#8209;21 | [An update on inoculation prompting](../../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.en.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) | [Chinese](../../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) |
 | 2026&#8209;12&#8209;21 | [Updating Claude&#x27;s constitution](../../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.en.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) | [Chinese](../../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) |
 | 2026&#8209;12&#8209;21 | [Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.en.md) | [↗](https://claude.com/changelog/structured-outputs-v2) | [Chinese](../../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) |
 | 2026&#8209;12&#8209;21 | [How AI is changing AI research](../../../../articles/anthropic/2026/2c3b122ae57e3cebf848/README.en.md) | [↗](https://www.anthropic.com/research/ai-changing-ai-research) | [Chinese](../../../../articles/anthropic/2026/2c3b122ae57e3cebf848/README.md) |
+| 2026&#8209;12&#8209;21 | [Anthropic&#x27;s alignment training interventions](../../../../articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.en.md) | [↗](https://alignment.anthropic.com/training/interventions) | [Chinese](../../../../articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.md) |
+| 2026&#8209;12&#8209;15 | [Active Concealment of Information](../../../../articles/anthropic/2026/1023f7aa9938a68fe6a7/README.en.md) | [↗](https://alignment.anthropic.com/reports/active-concealment-of-information) | [Chinese](../../../../articles/anthropic/2026/1023f7aa9938a68fe6a7/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2025-02</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2025&#8209;02&#8209;27 | [Monitoring computer use via hierarchical summarization](../../../../articles/anthropic/2025/874ceff9219dec464665/README.en.md) | [↗](https://alignment.anthropic.com/2025/summarization-for-monitoring) | [Chinese](../../../../articles/anthropic/2025/874ceff9219dec464665/README.md) |
+| 2025&#8209;02&#8209;02 | [Introducing Anthropic&#x27;s Safeguards Research Team](../../../../articles/anthropic/2025/b784dd228ba921428899/README.en.md) | [↗](https://alignment.anthropic.com/2025/introducing-safeguards-research-team) | [Chinese](../../../../articles/anthropic/2025/b784dd228ba921428899/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2025-01</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2025&#8209;01&#8209;21 | [Training on documents about reward hacking induces reward hacking](../../../../articles/anthropic/2025/8f47c4fd8bf1f2b676ad/README.en.md) | [↗](https://alignment.anthropic.com/2025/reward-hacking-ooc) | [Chinese](../../../../articles/anthropic/2025/8f47c4fd8bf1f2b676ad/README.md) |
+| 2025&#8209;01&#8209;10 | [Recommended technical AI safety research directions](../../../../articles/anthropic/2025/22cb7c0fddcdda64c8bd/README.en.md) | [↗](https://alignment.anthropic.com/2025/recommended-directions) | [Chinese](../../../../articles/anthropic/2025/22cb7c0fddcdda64c8bd/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2024-12</strong> · 3 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2024&#8209;12&#8209;19 | [How to replicate and extend our alignment faking demo](../../../../articles/anthropic/2024/f7e9fdb4c58a7d356c33/README.en.md) | [↗](https://alignment.anthropic.com/2024/how-to-alignment-faking) | [Chinese](../../../../articles/anthropic/2024/f7e9fdb4c58a7d356c33/README.md) |
+| 2024&#8209;12&#8209;09 | [A toy evaluation of inference code tampering](../../../../articles/anthropic/2024/8d77a563c4d235f29652/README.en.md) | [↗](https://alignment.anthropic.com/2024/rogue-eval) | [Chinese](../../../../articles/anthropic/2024/8d77a563c4d235f29652/README.md) |
+| 2024&#8209;12&#8209;02 | [Introducing the Anthropic Fellows Program for AI safety research](../../../../articles/anthropic/2024/ba2ec453542166fb2cab/README.en.md) | [↗](https://alignment.anthropic.com/2024/anthropic-fellows-program) | [Chinese](../../../../articles/anthropic/2024/ba2ec453542166fb2cab/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2024-11</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2024&#8209;11&#8209;05 | [Three sketches of ASL-4 safety case components](../../../../articles/anthropic/2024/1145ed0da5cffd568f9f/README.en.md) | [↗](https://alignment.anthropic.com/2024/safety-cases) | [Chinese](../../../../articles/anthropic/2024/1145ed0da5cffd568f9f/README.md) |
 
 </details>
 

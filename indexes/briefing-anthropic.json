@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T06:08:58+00:00",
+  "generated_at": "2026-12-22T06:29:52+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-22T03:59:35+00:00",
-    "finished_at": "2026-12-22T04:02:31+00:00",
+    "started_at": "2026-12-22T06:16:15+00:00",
+    "finished_at": "2026-12-22T06:20:12+00:00",
     "mode": "daily",
-    "status": "partial",
-    "discovered": 11286,
-    "archived": 11286,
+    "status": "success",
+    "discovered": 11303,
+    "archived": 11303,
     "pending": 0,
-    "new": 24,
-    "updated": 9,
+    "new": 12,
+    "updated": 1,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -257,6 +257,32 @@
       "summary_en_path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.en.md"
     },
     {
+      "id": "9e3afbaf59379f1c72df",
+      "source": "alignment",
+      "title": "Anthropic’s alignment evaluations",
+      "description": "A description of the main ways we measure model behavior and the limitations of these methods.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T06:17:48+00:00",
+      "content_updated_at": "2026-12-22T06:19:53+00:00",
+      "canonical_url": "https://alignment.anthropic.com/training/evaluations",
+      "content_hash": "c92102e28d0e1f2220f1ff4acf0aea78a770e83268009871cf47f66b8eed6604",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/9e3afbaf59379f1c72df",
+      "word_count": 4061,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/training/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9e3afbaf59379f1c72df/README.md",
+      "summary_en_path": "articles/anthropic/2026/9e3afbaf59379f1c72df/README.en.md"
+    },
+    {
       "id": "962be7f3f9979746fba2",
       "source": "claude",
       "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -307,6 +333,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
       "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
+    },
+    {
+      "id": "3b62ea3bd715c578ca2b",
+      "source": "alignment",
+      "title": "An update on inoculation prompting",
+      "description": "Inoculation prompting reduces some kinds of bad generalization when training-time hack rates are high, but has no substantial effect at the low hack rates of our current production runs, so we have decided to remove our global inoculation prompt.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T06:17:48+00:00",
+      "content_updated_at": "2026-12-22T06:19:55+00:00",
+      "canonical_url": "https://alignment.anthropic.com/training/removing-inoculation-prompting",
+      "content_hash": "63ededb907dce9973ad8608f2b8720c540ac095d767c4b1fb71d7cc573115272",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/3b62ea3bd715c578ca2b",
+      "word_count": 3159,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/training/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md",
+      "summary_en_path": "articles/anthropic/2026/3b62ea3bd715c578ca2b/README.en.md"
     },
     {
       "id": "324818f1b837d9e5ce3c",
@@ -389,6 +441,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/2c3b122ae57e3cebf848/README.md",
       "summary_en_path": "articles/anthropic/2026/2c3b122ae57e3cebf848/README.en.md"
+    },
+    {
+      "id": "128d9fec8fc1d2ad61bb",
+      "source": "alignment",
+      "title": "Anthropic’s alignment training interventions",
+      "description": "We describe the main alignment interventions we use in Claude’s training. Together, these interventions improve many of the alignment properties we measure, though we expect our approach to continue to change as we learn more about how well our interventions work. Alongside this report, we’re publishing details on how we evaluate the effectiveness of these interventions.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-22T06:17:48+00:00",
+      "content_updated_at": "2026-12-22T06:19:55+00:00",
+      "canonical_url": "https://alignment.anthropic.com/training/interventions",
+      "content_hash": "709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb",
+      "word_count": 5870,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/training/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.md",
+      "summary_en_path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.en.md"
     },
     {
       "id": "0c8cda120d5678536a4a",
@@ -1003,86 +1081,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/c869d974daff0290c539/README.md",
       "summary_en_path": "articles/anthropic/2026/c869d974daff0290c539/README.en.md"
-    },
-    {
-      "id": "ac1855c3cea396860a1f",
-      "source": "claude",
-      "title": "Claude Sheets is now generally available",
-      "description": "Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:34+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
-      "content_hash": "23ef7f7c843cd265e5b575ce682bdc6a00df3540ac9ded2a91ca469bfc585f6b",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ac1855c3cea396860a1f",
-      "word_count": 165,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ac1855c3cea396860a1f/README.md",
-      "summary_en_path": "articles/anthropic/2026/ac1855c3cea396860a1f/README.en.md"
-    },
-    {
-      "id": "a9e59278c1ca19181706",
-      "source": "claude",
-      "title": "Usage and estimated spend views are now available in Claude for Government",
-      "description": "Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-19T02:18:15+00:00",
-      "content_updated_at": "2026-12-19T02:19:14+00:00",
-      "canonical_url": "https://claude.com/changelog/government-usage-and-spend-views",
-      "content_hash": "77ca47d39b2705b7e23f1f031a219201feafc64ee32017cf14a99fc0a3762831",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a9e59278c1ca19181706",
-      "word_count": 131,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a9e59278c1ca19181706/README.md",
-      "summary_en_path": "articles/anthropic/2026/a9e59278c1ca19181706/README.en.md"
-    },
-    {
-      "id": "a68c2200641f13586619",
-      "source": "claude",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "description": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-19T02:19:21+00:00",
-      "canonical_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "content_hash": "5310dbd2086028c269771e742e8efe7da19563571ca67bc488710f22540405da",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a68c2200641f13586619",
-      "word_count": 3896,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a68c2200641f13586619/README.md",
-      "summary_en_path": "articles/anthropic/2026/a68c2200641f13586619/README.en.md"
     }
   ],
   "report_candidates": [

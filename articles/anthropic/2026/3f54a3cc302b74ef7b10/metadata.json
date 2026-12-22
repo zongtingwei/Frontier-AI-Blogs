@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-24T05:59:06+00:00",
   "url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
   "aliases": [],

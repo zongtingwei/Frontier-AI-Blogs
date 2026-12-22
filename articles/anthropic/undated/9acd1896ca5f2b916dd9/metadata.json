@@ -6,7 +6,8 @@
   "first_seen_at": "2026-12-05T00:35:56+00:00",
   "url": "https://alignment.anthropic.com/2026/hhh-robots",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Helpful, Honest, and Harmless Robots",
   "aliases": [],

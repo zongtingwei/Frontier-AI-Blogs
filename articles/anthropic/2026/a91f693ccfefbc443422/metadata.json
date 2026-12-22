@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-13T05:03:21+00:00",
   "url": "https://alignment.anthropic.com/2026/homeopathic-learning",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Diluting poisoned fine-tuning data can strengthen its effect",
   "last_attempt_at": "2026-12-17T06:06:02+00:00",

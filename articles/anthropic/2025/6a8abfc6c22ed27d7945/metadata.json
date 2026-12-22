@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-13T05:03:21+00:00",
   "url": "https://alignment.anthropic.com/2025/bloom-auto-evals",
   "discovered_via": [
-    "https://alignment.anthropic.com/"
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/fellows/"
   ],
   "title": "Bloom: an open source tool for automated behavioral evaluations",
   "last_attempt_at": "2026-12-13T10:05:35+00:00",

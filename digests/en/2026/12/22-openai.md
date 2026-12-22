@@ -21,7 +21,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 5
+## Revised blog posts · 6
 
 <details>
 <summary><strong>2026-12</strong> · 2 blog posts</summary>
@@ -57,5 +57,14 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;09&#8209;15 | [How people are using ChatGPT](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.en.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) | [Chinese](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) |
+
+</details>
+
+<details>
+<summary><strong>Undated</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| — | [Creating video from text](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.en.md) | [↗](https://openai.com/index/sora) | [Chinese](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) |
 
 </details>

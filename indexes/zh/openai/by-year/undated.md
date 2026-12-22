@@ -33,7 +33,7 @@
 | — | [OpenAI 打击 AI 恶意使用专题页：案例研究与报告索引](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [OpenAI公益影响报告2026：首个PBC架构下年度影响报告介绍](../../../../articles/openai/undated/4e266bd1c52bc5147027/README.md) | [↗](https://openai.com/index/pbc-impact-report-2026) |
 | — | [DALL·E 2：从自然语言生成图像](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
-| — | [Sora：从文本生成视频](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
+| — | [Sora 文生视频模型介绍](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |
 | — | [OpenAI o1 系统卡外部测试者致谢](../../../../articles/openai/undated/08dfc80ca8207b95c813/README.md) | [↗](https://openai.com/index/openai-o1-system-card/external-testers-acknowledgements) |
 | — | [PHP2Shell：当前须知与后续准备](../../../../articles/openai/undated/08a57cad4d3f8a3ed61a/README.md) | [↗](https://openai.com/business/learn/php2shell-webinar) |
