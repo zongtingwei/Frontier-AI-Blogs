@@ -47,9 +47,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:31+00:00",
-  "last_checked_at": "2026-12-20T23:48:43+00:00",
+  "last_checked_at": "2026-12-22T07:01:07+00:00",
   "resources": [],
   "discovered_via": [
+    "https://alignment.anthropic.com/training/evaluations",
     "https://www.anthropic.com/research/natural-language-autoencoders",
     "https://www.anthropic.com/system-cards"
   ],
@@ -75,6 +76,6 @@
     ],
     "evidence": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-22T06:35:32+00:00"
   }
 }

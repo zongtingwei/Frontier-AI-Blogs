@@ -165945,9 +165945,10 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:31+00:00",
-    "last_checked_at": "2026-12-20T23:48:43+00:00",
+    "last_checked_at": "2026-12-22T07:01:07+00:00",
     "resources": [],
     "discovered_via": [
+      "https://alignment.anthropic.com/training/evaluations",
       "https://www.anthropic.com/research/natural-language-autoencoders",
       "https://www.anthropic.com/system-cards"
     ],
@@ -165973,7 +165974,7 @@
       ],
       "evidence": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-22T06:35:32+00:00"
     }
   },
   "b473df8343ee14147808": {
@@ -171279,6 +171280,7 @@
     "final_url": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
     "aliases": [
       "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+      "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
       "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf"
     ],
     "published_at": "2026-04-07",
@@ -171306,9 +171308,10 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:49+00:00",
-    "last_checked_at": "2026-12-20T23:48:27+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "resources": [],
     "discovered_via": [
+      "https://alignment.anthropic.com/training/interventions",
       "https://www.anthropic.com/news/improving-alignment-security-efforts"
     ],
     "content_updated_at": "2026-11-13T14:58:49+00:00",
@@ -171329,9 +171332,9 @@
       "authors": [
         "anthropic"
       ],
-      "evidence": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+      "evidence": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-22T06:35:20+00:00"
     }
   },
   "1b2bfa31a560671d4b8e": {
@@ -602619,5 +602622,74 @@
     "content_updated_at": "2026-12-22T06:19:55+00:00",
     "path": "articles/anthropic/2026/3b62ea3bd715c578ca2b",
     "classification_input_hash": "0eb7ceb3e57387196e8c8b863c2a77accd08554dda89fc58ab316eebd554da14"
+  },
+  "bb58cd94e8ee78351d40": {
+    "id": "bb58cd94e8ee78351d40",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Alignment Risk Update: December 2026",
+    "description": null,
+    "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "canonical_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "final_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "aliases": [
+      "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+    ],
+    "published_at": "2026-12-10",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/bb58cd94e8ee78351d40",
+    "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+    "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+    "file_path": "files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf",
+    "pages": 81,
+    "extraction_quality": {
+      "pages": 81,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+        "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+        "path": "files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf",
+        "archived_at": "2026-12-22T07:01:07+00:00"
+      }
+    ],
+    "word_count": 24988,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "first_archived_at": "2026-12-22T07:01:07+00:00",
+    "last_checked_at": "2026-12-22T07:01:07+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/reports/active-concealment-of-information",
+      "https://alignment.anthropic.com/training/evaluations"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-22T06:35:31+00:00"
+    },
+    "content_updated_at": "2026-12-22T07:01:07+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "the model is substantially more capable than Claude Fable 5.2 and the models covered by our August Risk Report, including in no-chain-of-thought and covert capabilities"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-22T07:01:07+00:00",
+    "classification_input_hash": "a548b2837dd581fdadd82d38e3cd909b07dbd435d32bc847f8b3a8460ff38ac4"
   }
 }

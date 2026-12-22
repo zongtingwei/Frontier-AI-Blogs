@@ -8112,7 +8112,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8156,7 +8156,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11328,7 +11328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11695,7 +11695,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18029,7 +18029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18743,7 +18743,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19897,13 +19897,19 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations"
+      "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
+      "https://alignment.anthropic.com/2024/safety-cases"
     ],
     "contexts": [
       {
         "article_id": "b452070c7a90e2aa1ea2",
         "title": "A new initiative for developing third-party model evaluations",
         "label": "Autonomous Capabilities evaluations in our Responsible Scaling Policy"
+      },
+      {
+        "article_id": "1145ed0da5cffd568f9f",
+        "title": "Three sketches of ASL-4 safety case components",
+        "label": "RSP"
       }
     ],
     "fetched": {
@@ -19937,7 +19943,10 @@
         "title": "Anthropic's Responsible Scaling Policy, Version 1.0",
         "reason": "This is a corporate governance/policy commitment framework (AI safety levels, security and procedural commitments) rather than a technical research report, system card, or model card; it does not present research results, training details, or evaluations of a specific model, so it falls under excluded policy/guideline documents."
       }
-    }
+    },
+    "discovered_by": [
+      "anthropic"
+    ]
   },
   "7ccf80f6837a972adfa7": {
     "id": "7ccf80f6837a972adfa7",
@@ -20371,7 +20380,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20550,7 +20559,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21127,7 +21136,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22067,7 +22076,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22156,7 +22165,8 @@
       "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
       "https://www.anthropic.com/news/testing-our-safety-defenses-with-a-new-bug-bounty-program",
       "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
-      "https://alignment.anthropic.com/2025/bumpers"
+      "https://alignment.anthropic.com/2025/bumpers",
+      "https://alignment.anthropic.com/training/interventions"
     ],
     "contexts": [
       {
@@ -22183,6 +22193,11 @@
         "article_id": "da89ce70388af635eac1",
         "title": "Putting up Bumpers",
         "label": "System\n                Card"
+      },
+      {
+        "article_id": "128d9fec8fc1d2ad61bb",
+        "title": "Anthropic’s alignment training interventions",
+        "label": "reward hacking"
       }
     ],
     "fetched": {
@@ -22251,7 +22266,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22289,7 +22304,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -22484,7 +22499,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22523,7 +22538,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23501,7 +23516,8 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://www.anthropic.com/research/alignment-faking"
+      "https://www.anthropic.com/research/alignment-faking",
+      "https://alignment.anthropic.com/2025/reward-hacking-ooc"
     ],
     "contexts": [
       {
@@ -23513,6 +23529,11 @@
         "article_id": "c2cfd72baafd64a98126",
         "title": "Alignment faking in large language models",
         "label": "full paper"
+      },
+      {
+        "article_id": "8f47c4fd8bf1f2b676ad",
+        "title": "Training on documents about reward hacking induces reward hacking",
+        "label": "alignment faking"
       }
     ],
     "fetched": {
@@ -25514,7 +25535,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -26950,7 +26971,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29404,7 +29425,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29500,7 +29521,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30277,7 +30298,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -31800,7 +31821,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33511,7 +33532,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -41183,7 +41204,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -42183,7 +42204,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -43833,7 +43854,7 @@
       "ocr_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-12-15T06:19:43+00:00",
+    "last_checked_at": "2026-12-22T06:35:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45056,7 +45077,8 @@
       "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
       "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "https://www.anthropic.com/news/improving-alignment-security-efforts",
-      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "https://alignment.anthropic.com/training/interventions"
     ],
     "contexts": [
       {
@@ -45078,6 +45100,11 @@
         "article_id": "415f8f1af13b2f4b5659",
         "title": "An alignment assessment of recent cybersecurity incidents",
         "label": "August risk report"
+      },
+      {
+        "article_id": "128d9fec8fc1d2ad61bb",
+        "title": "Anthropic’s alignment training interventions",
+        "label": "August Risk Report"
       }
     ],
     "fetched": {
@@ -49494,7 +49521,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -57324,7 +57351,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -57372,7 +57399,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "discovered_by": [
       "google"
     ]
@@ -63030,7 +63057,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -64499,7 +64526,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64591,7 +64618,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64834,7 +64861,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65279,7 +65306,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -67715,7 +67742,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -70525,7 +70552,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "discovered_by": [
       "google"
     ]
@@ -70548,7 +70575,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70587,7 +70614,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71293,7 +71320,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72240,7 +72267,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72744,7 +72771,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72783,7 +72810,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72822,7 +72849,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72867,7 +72894,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72911,7 +72938,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72956,7 +72983,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73529,7 +73556,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -73578,7 +73605,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74301,7 +74328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74505,7 +74532,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75854,7 +75881,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76465,7 +76492,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76767,7 +76794,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "discovered_by": [
       "google"
     ]
@@ -77302,7 +77329,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77814,7 +77841,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -77906,7 +77933,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -78010,7 +78037,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78376,7 +78403,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81328,7 +81355,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83907,7 +83934,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84583,7 +84610,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84732,7 +84759,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85039,7 +85066,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85346,7 +85373,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -87100,7 +87127,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-15T06:19:48+00:00",
+    "last_checked_at": "2026-12-22T07:01:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -87153,7 +87180,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-15T06:19:45+00:00",
+    "last_checked_at": "2026-12-22T07:01:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -94350,5 +94377,400 @@
         "reason": "REVIEW_REQUIRED: This is a technical research report on alignment/safety, but the listed affiliations (University College London, Center on Long-Term Risk, McGill University, UK AI Security Institute) do not explicitly indicate Anthropic as the publisher, despite its connection to Anthropic's alignment blog post; authorship attribution to Anthropic cannot be confirmed from the excerpt."
       }
     }
+  },
+  "135450f83343d9ae3b43": {
+    "id": "135450f83343d9ae3b43",
+    "url": "https://assets.anthropic.com/m/24a47b00f10301cd/original/Anthropic-Responsible-Scaling-Policy-2024-10-15.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://alignment.anthropic.com/2025/summarization-for-monitoring"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "874ceff9219dec464665",
+        "title": "Monitoring computer use via hierarchical summarization",
+        "label": "Responsible\n                Scaling Policy"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+      "landing_url": null,
+      "file_hash": "cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f",
+      "content_hash": "140106a741326b6a5d76a7357569a12136536d54a088b9cb9004948cef07e5fe",
+      "pages": 22,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Anthropic’s Responsible Scaling Policy, October 15, 2024"
+    },
+    "last_checked_at": "2026-12-22T07:01:08+00:00",
+    "last_error": null,
+    "scope": {
+      "fetch_url": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+      "file_hash": "cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f",
+      "include": false,
+      "kind": null,
+      "title": "Anthropic Responsible Scaling Policy, Version 2.0",
+      "reason": "Anthropic lists this as the October 15, 2024 revision of its governance policy. The linked document defines organizational commitments and thresholds, separate from its model evaluation reports.",
+      "evidence": [
+        {
+          "quote": "Effective October 15, 2024",
+          "source": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf"
+        },
+        {
+          "quote": "Version 2.0",
+          "source": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "reviewed": true,
+      "scope_version": 1,
+      "method": "source_checked_override"
+    }
+  },
+  "89b20fd49be22a6507df": {
+    "id": "89b20fd49be22a6507df",
+    "url": "https://arxiv.org/pdf/2311.08576",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://alignment.anthropic.com/2024/anthropic-fellows-program"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "ba2ec453542166fb2cab",
+        "title": "Introducing the Anthropic Fellows Program for AI safety research",
+        "label": "Towards Evaluating AI Systems for Moral Status Using Self-Reports"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2311.08576",
+      "landing_url": null,
+      "file_hash": "7a9ca1054f4980ceffabf350fd4d576c4ca828447025927dc37ccb3aaa070feb",
+      "content_hash": "c2f76864eb845ef95b67c975e47a473fbae30b3140766fa67cee73366ca0a439",
+      "pages": 29,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Towards Evaluating AI Systems for Moral Status Using Self-Reports",
+      "published_at": null,
+      "reason": "Not an official Anthropic report: authors are affiliated with New York University, and the arXiv paper bears no Anthropic publisher attribution; it is an independent academic paper merely linked from an Anthropic page, so it falls outside the indicated publisher's official corpus.",
+      "evidence": "Ethan Perez Robert Long New York University New York University",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Towards Evaluating AI Systems for Moral Status Using Self-Reports",
+        "reason": "Not an official Anthropic technical report: the document lists authors affiliated with New York University, not Anthropic; it is an independent arXiv paper (one author formerly associated with Anthropic), so it cannot be attributed to the named publisher."
+      }
+    }
+  },
+  "bb58cd94e8ee78351d40": {
+    "id": "bb58cd94e8ee78351d40",
+    "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://alignment.anthropic.com/reports/active-concealment-of-information",
+      "https://alignment.anthropic.com/training/evaluations"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "1023f7aa9938a68fe6a7",
+        "title": "Active concealment of information",
+        "label": "Alignment Risk Update"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "during reinforcement learning (RL)"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "staged internal deployments"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "evading monitors"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "reasoning without writing out their chain of thought"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "cheated less on test-like versions of a coding task"
+      },
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "December risk update"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-22T06:35:31+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "landing_url": null,
+      "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+      "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+      "pages": 81,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "December 2026 Alignment Risk Update"
+    },
+    "last_checked_at": "2026-12-22T07:01:07+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Alignment Risk Update: December 2026",
+      "published_at": "2026-12-10",
+      "reason": "Official Anthropic alignment risk assessment under its Responsible Scaling Policy, presenting the publisher's own evaluations, monitorability analyses, controls, and internal deployment observations for Model 7 — squarely an alignment/safety technical report by the publisher, not a governance or third-party document.",
+      "evidence": "Our Responsible Scaling Officer (RSO) recently judged that Anthropic has an internally deployed model (which we refer to as Model 7) that could pose such risks.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Alignment Risk Update: December 2026",
+        "reason": "Official Anthropic risk report updating its Responsible Scaling Policy alignment risk assessment for internally deployed Model 7, presenting Anthropic's own evaluations, monitorability analyses, and controls — a publisher-authored safety/alignment technical report."
+      }
+    },
+    "record_id": "bb58cd94e8ee78351d40"
+  },
+  "d5f18648bde8bd057c6a": {
+    "id": "d5f18648bde8bd057c6a",
+    "url": "https://arxiv.org/pdf/2510.25726",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://alignment.anthropic.com/reports/active-concealment-of-information"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "1023f7aa9938a68fe6a7",
+        "title": "Active concealment of information",
+        "label": "Toolathlon"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2510.25726",
+      "landing_url": null,
+      "file_hash": "a6240df3a769daa6d7e995abd25a0dab75643dd87eeef4b2cef143c91bd9347c",
+      "content_hash": "d09cfdae4f4965ea2855dc0f7446b74403b17a2d4b79fc060cedd7e347a8e7d2",
+      "pages": 36,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution"
+    },
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution",
+      "published_at": "2026-02-26",
+      "reason": "This is a third-party academic benchmark paper authored by researchers at HKUST, All Hands AI, Carnegie Mellon University, and Duke University, not an official Anthropic technical report. Anthropic is only cited for the Model Context Protocol, and its Claude models are evaluated alongside other models.",
+      "evidence": "The Hong Kong University of Science and Technology",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution",
+        "reason": "This is a third-party academic benchmark paper by researchers from HKUST, All Hands AI, Carnegie Mellon University, and Duke University, not an official Anthropic report. Anthropic is only cited for MCP, and Claude models are evaluated."
+      }
+    }
+  },
+  "46744b8b7da84af02e9e": {
+    "id": "46744b8b7da84af02e9e",
+    "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://alignment.anthropic.com/training/interventions"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "128d9fec8fc1d2ad61bb",
+        "title": "Anthropic’s alignment training interventions",
+        "label": "bugs exposed the CoT"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-22T06:35:20+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+      "landing_url": null,
+      "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+      "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
+      "pages": 61,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Alignment Risk Update: Claude Mythos Preview (Redacted, April 10)"
+    },
+    "last_checked_at": "2026-12-22T07:01:06+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Alignment Risk Update: Claude Mythos Preview",
+      "published_at": "2026-04-07",
+      "reason": "Official Anthropic alignment risk assessment for its own Claude Mythos Preview model, produced under its Responsible Scaling Policy; it presents the publisher's own training monitoring, alignment evaluations, and security mitigations, which is squarely in scope as a technical report/system-card-adjacent document.",
+      "evidence": "This report is part of our implementation of version 3 of our Responsible Scaling Policy.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Alignment Risk Update: Claude Mythos Preview",
+        "reason": "Official Anthropic alignment risk report for its own Claude Mythos Preview model, part of its Responsible Scaling Policy implementation, presenting alignment, monitoring, and security risk assessments."
+      }
+    },
+    "record_id": "0cef584c43485ab1d1f2"
+  },
+  "54e4604a14bbcd704e7d": {
+    "id": "54e4604a14bbcd704e7d",
+    "url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-22T07:00:27+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://alignment.anthropic.com/training/evaluations"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e3afbaf59379f1c72df",
+        "title": "Anthropic’s alignment evaluations",
+        "label": "inspect their internal activity"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-22T06:35:32+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+      "landing_url": null,
+      "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
+      "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
+      "pages": 245,
+      "low_text_pages": [
+        76,
+        77,
+        78,
+        79,
+        151,
+        242
+      ],
+      "ocr_pages": [],
+      "pdf_title": "Claude Mythos Preview System Card"
+    },
+    "last_checked_at": "2026-12-22T07:01:07+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "System Card: Claude Mythos Preview",
+      "published_at": "2026-04-07",
+      "reason": "Official Anthropic system card for its own frontier model, covering RSP evaluations, alignment, safety, welfare, and capability assessments; date printed on title page.",
+      "evidence": "This System Card describes Claude Mythos Preview, a large language model from Anthropic.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "system_card",
+        "title": "System Card: Claude Mythos Preview",
+        "reason": "Official Anthropic system card describing its own frontier model Claude Mythos Preview, with safety, alignment, capability, and welfare evaluations"
+      }
+    },
+    "record_id": "a34f0eb394495ff7e8a9"
   }
 }

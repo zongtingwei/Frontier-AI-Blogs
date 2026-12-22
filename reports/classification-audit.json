@@ -1,14 +1,23 @@
 {
-  "checked_at": "2026-12-22T06:55:40+00:00",
-  "scope": "blogs",
-  "total": 10472,
-  "reviewed": 10472,
+  "checked_at": "2026-12-22T07:03:55+00:00",
+  "scope": "all",
+  "total": 11304,
+  "reviewed": 11304,
   "pending": 0,
-  "changed": 0,
+  "changed": 1,
   "topics": {
-    "llm": 3052,
-    "productivity": 6460,
-    "life-sciences": 480
+    "llm": 3671,
+    "productivity": 6564,
+    "life-sciences": 545
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "bb58cd94e8ee78351d40",
+      "title": "Alignment Risk Update: December 2026",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

@@ -12,6 +12,7 @@
   "final_url": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
   "aliases": [
     "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+    "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
     "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf"
   ],
   "published_at": "2026-04-07",
@@ -39,9 +40,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:49+00:00",
-  "last_checked_at": "2026-12-20T23:48:27+00:00",
+  "last_checked_at": "2026-12-22T07:01:06+00:00",
   "resources": [],
   "discovered_via": [
+    "https://alignment.anthropic.com/training/interventions",
     "https://www.anthropic.com/news/improving-alignment-security-efforts"
   ],
   "content_updated_at": "2026-11-13T14:58:49+00:00",
@@ -62,8 +64,8 @@
     "authors": [
       "anthropic"
     ],
-    "evidence": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+    "evidence": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-22T06:35:20+00:00"
   }
 }

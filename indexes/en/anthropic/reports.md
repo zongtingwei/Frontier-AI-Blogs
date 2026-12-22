@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/anthropic/reports.md)
 
-**163 reports** · PDFs, original text and bilingual summaries
+**164 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://www.anthropic.com/system-cards)
 
@@ -112,12 +112,13 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 42 reports</summary>
+<summary><strong>2026</strong> · 43 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/anthropic/2026/ccb1dd7c618fa94c55c7/files/30ed5f8a2457f4fdbbf52b45ae0c93336acbd25393e40c0ceb0501dd582afd88.pdf?raw=1) |
 | 2026-12-10 | [AI R&D Risk Update: December 2026](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/cdeb7af44506f2328bcd/files/12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14.pdf?raw=1) |
+| 2026-12-10 | [Alignment Risk Update: December 2026](../../../articles/anthropic/2026/bb58cd94e8ee78351d40/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/bb58cd94e8ee78351d40/files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf?raw=1) |
 | 2026-12-09 | [Appendix: The political economy of multi-agent governance](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
 | 2026-11-14 | [Evaluating and Improving Natural Language Autoencoders](../../../articles/anthropic/2026/71ce06f7754d39f2f653/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/71ce06f7754d39f2f653/files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf?raw=1) |
 | 2026-11-08 | [Multi-agent organizations may improve task performance while reducing adherence to behavioral standards](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |

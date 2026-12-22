@@ -211590,5 +211590,24 @@
       },
       "reason": "The article substantively surveys technical safety research for language models and AI agents, including evaluations, alignment, interpretability, oversight, monitoring, adversarial robustness, unlearning, and multi-agent risks. Biological weapons are only brief examples of dangerous capabilities, so life-sciences is excluded; productivity is not a focus."
     }
+  },
+  "bb58cd94e8ee78351d40": {
+    "input_hash": "a548b2837dd581fdadd82d38e3cd909b07dbd435d32bc847f8b3a8460ff38ac4",
+    "source_content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-22T06:41:45+00:00",
+    "result": {
+      "article_id": "bb58cd94e8ee78351d40",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "the model is substantially more capable than Claude Fable 5.2 and the models covered by our August Risk Report, including in no-chain-of-thought and covert capabilities"
+      },
+      "reason": "A detailed Anthropic alignment risk assessment of an internal frontier model, covering alignment evaluations, metagaming, covert capabilities, monitorability, reward hacking, sandbox escapes, controls, and staged deployment. Entirely technical AI safety; no substantive productivity workflows or life-sciences content."
+    }
   }
 }

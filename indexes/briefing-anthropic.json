@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:57:27+00:00",
+  "generated_at": "2026-12-22T07:05:42+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-22T06:48:33+00:00",
@@ -1140,6 +1140,33 @@
       "summary_en_path": "articles/anthropic/2026/cdeb7af44506f2328bcd/README.en.md"
     },
     {
+      "id": "bb58cd94e8ee78351d40",
+      "source": "model-reports",
+      "title": "Alignment Risk Update: December 2026",
+      "description": null,
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-22T07:00:27+00:00",
+      "content_updated_at": "2026-12-22T07:01:07+00:00",
+      "canonical_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/bb58cd94e8ee78351d40",
+      "word_count": 24988,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/reports/active-concealment-of-information",
+        "https://alignment.anthropic.com/training/evaluations"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bb58cd94e8ee78351d40/README.md",
+      "summary_en_path": "articles/anthropic/2026/bb58cd94e8ee78351d40/README.en.md"
+    },
+    {
       "id": "4d622cb154adb8e25203",
       "source": "model-reports",
       "title": "Appendix: The political economy of multi-agent governance",
@@ -2140,34 +2167,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/7f8a94baa973c1298aab/README.md",
       "summary_en_path": "articles/anthropic/2026/7f8a94baa973c1298aab/README.en.md"
-    },
-    {
-      "id": "e3783fada3f61ec4a987",
-      "source": "model-reports",
-      "title": "Claude Opus 4.8 System Card",
-      "description": null,
-      "published_at": "2026-05-28",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:55:08+00:00",
-      "canonical_url": "https://assets.claude.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61.pdf",
-      "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/e3783fada3f61ec4a987",
-      "word_count": 62690,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
-      "publication_label": "May 2026",
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/reward-seeker",
-        "https://www.anthropic.com/system-cards"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.md",
-      "summary_en_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.en.md"
     }
   ]
 }

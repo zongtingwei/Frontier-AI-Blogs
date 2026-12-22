@@ -1,0 +1,69 @@
+{
+  "id": "bb58cd94e8ee78351d40",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Alignment Risk Update: December 2026",
+  "description": null,
+  "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+  "canonical_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+  "final_url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+  "aliases": [
+    "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+  ],
+  "published_at": "2026-12-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/bb58cd94e8ee78351d40",
+  "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+  "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+  "file_path": "files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf",
+  "pages": 81,
+  "extraction_quality": {
+    "pages": 81,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+      "content_hash": "b578799b21023939ddcb1b38504243e3ba1bb93a8e7fd61ce781415514269bec",
+      "path": "files/3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974.pdf",
+      "archived_at": "2026-12-22T07:01:07+00:00"
+    }
+  ],
+  "word_count": 24988,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-22T07:00:27+00:00",
+  "first_archived_at": "2026-12-22T07:01:07+00:00",
+  "last_checked_at": "2026-12-22T07:01:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/reports/active-concealment-of-information",
+    "https://alignment.anthropic.com/training/evaluations"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-22T06:35:31+00:00"
+  },
+  "content_updated_at": "2026-12-22T07:01:07+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the model is substantially more capable than Claude Fable 5.2 and the models covered by our August Risk Report, including in no-chain-of-thought and covert capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-22T07:01:07+00:00",
+  "classification_input_hash": "a548b2837dd581fdadd82d38e3cd909b07dbd435d32bc847f8b3a8460ff38ac4"
+}
