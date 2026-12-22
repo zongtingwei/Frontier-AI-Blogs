@@ -335,3 +335,27 @@ def test_claude_feed_is_not_an_article():
     assert not accepted('https://claude.com/resources/articles/rss.xml', source)
     assert accepted('https://claude.com/resources/articles/using-rss', source)
     assert accepted('https://claude.com/changelog/claude-comes-to-apple-watch', source)
+
+
+def test_alignment_sections_merge_overlaps_and_detect_empty_listing():
+    from archive.pipeline import discover
+    source = next(s for s in yaml.safe_load(Path('config/sources.yaml').read_text())['sources']
+                  if s['id'] == 'alignment')
+    base = 'https://alignment.anthropic.com/'
+    pages = {
+        base: '<a href="2024/older/index.html">Older</a><a href="/fellows/">Fellows</a>',
+        base+'fellows/': '<a href="../2024/older/">Older</a><a href="../2026/new/">New</a>',
+        base+'reports/': '<a href="a-report/">Report</a>',
+        base+'training/': '<a href="evaluations/">Evaluations</a>',
+    }
+    client = Mock()
+    client.get.side_effect = lambda url: Mock(content=pages[url].encode())
+    found, errors = discover(source, client)
+    assert not errors
+    assert set(found) == {base+slug for slug in ('2024/older','2026/new','reports/a-report','training/evaluations')}
+    assert found[base+'2024/older']['discovered_via'] == [base, base+'fellows/']
+    assert article_id(base+'2024/older/index.html') == article_id(base+'2024/older/')
+    assert canonical('https://example.org/2024/older/index.html').endswith('/index.html')
+    pages[base+'reports/'] = '<a href="/">Articles</a>'
+    _, errors = discover(source, client)
+    assert [e['url'] for e in errors] == [base+'reports/']

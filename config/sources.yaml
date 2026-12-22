@@ -73,8 +73,11 @@ sources:
   host: alignment.anthropic.com
   listings:
   - https://alignment.anthropic.com/
+  - https://alignment.anthropic.com/fellows/
+  - https://alignment.anthropic.com/reports/
+  - https://alignment.anthropic.com/training/
   paths:
-  - ^/20[0-9]{2}/[^/]+/?$
+  - ^/(?:20[0-9]{2}|reports|training)/[^/]+/?$
 - id: transformer-circuits
   publisher: anthropic
   host: transformer-circuits.pub

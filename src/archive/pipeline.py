@@ -41,7 +41,10 @@ def canonical(url):
     if host == 'anthropic.com':
         host = 'www.anthropic.com'
     query = urlencode({'id':parse_qs(p.query)['id'][0]}) if host == 'qwen.ai' and p.path.rstrip('/') == '/blog' and parse_qs(p.query).get('id') else ''
-    return urlunsplit(('https', host, p.path.rstrip('/') or '/', query, ''))
+    path = p.path.rstrip('/') or '/'
+    if host == 'alignment.anthropic.com' and path.endswith('/index.html'):
+        path = path.removesuffix('/index.html') or '/'
+    return urlunsplit(('https', host, path, query, ''))
 
 
 def article_id(url):
@@ -253,6 +256,9 @@ def discover(source, client):
             soup = BeautifulSoup(r.content, 'lxml')
             for a in soup.select('a[href]'):
                 add(a['href'], url, a.get_text(' ', strip=True) or None)
+            if source.get('id') == 'alignment' and not any(
+                    url in item['discovered_via'] for item in found.values()):
+                errors.append({'url': url, 'error': 'Empty Alignment section'})
         except Exception as exc:
             errors.append({'url': url, 'error': str(exc)[:300]})
     if source.get('leaf_only'):
