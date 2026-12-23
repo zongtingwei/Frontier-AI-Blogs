@@ -19,9 +19,9 @@
   "publication_label": "Updated 15 December 2026",
   "date_source": "official_report",
   "path": "articles/google/2026/d5ff3d78551fd5fa3447",
-  "content_hash": "eaa7a214388a9fe5c8878089c877d446bd36484b6fd9009d5eb70304a999eb0f",
-  "file_hash": "f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8",
-  "file_path": "files/f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8.pdf",
+  "content_hash": "35445a32f1e6751a14e4e7399ef487c3758f56f746b71a8de6866281f6a89dbb",
+  "file_hash": "9a6acb95521daa69604a6d7f44fb7a34921e8bd3b6e237de001677f5a9e768c6",
+  "file_path": "files/9a6acb95521daa69604a6d7f44fb7a34921e8bd3b6e237de001677f5a9e768c6.pdf",
   "pages": 6,
   "extraction_quality": {
     "pages": 6,
@@ -33,37 +33,43 @@
       "content_hash": "eaa7a214388a9fe5c8878089c877d446bd36484b6fd9009d5eb70304a999eb0f",
       "path": "files/f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8.pdf",
       "archived_at": "2026-12-16T04:39:37+00:00"
+    },
+    {
+      "file_hash": "9a6acb95521daa69604a6d7f44fb7a34921e8bd3b6e237de001677f5a9e768c6",
+      "content_hash": "35445a32f1e6751a14e4e7399ef487c3758f56f746b71a8de6866281f6a89dbb",
+      "path": "files/9a6acb95521daa69604a6d7f44fb7a34921e8bd3b6e237de001677f5a9e768c6.pdf",
+      "archived_at": "2026-12-23T05:16:22+00:00"
     }
   ],
-  "word_count": 1136,
+  "word_count": 1138,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-16T04:35:36+00:00",
   "first_archived_at": "2026-12-16T04:39:37+00:00",
-  "last_checked_at": "2026-12-16T04:39:37+00:00",
+  "last_checked_at": "2026-12-23T05:16:22+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "f95af713c5c90d0eb6de470e3bb53c5f92b119c8a223897d4cde94e80a36b5e8",
+    "file_hash": "9a6acb95521daa69604a6d7f44fb7a34921e8bd3b6e237de001677f5a9e768c6",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-4-Model-Card.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-16T04:04:49+00:00"
+    "checked_at": "2026-12-23T05:16:22+00:00"
   },
-  "content_updated_at": "2026-12-16T04:39:37+00:00",
+  "content_updated_at": "2026-12-23T05:16:22+00:00",
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Lyria 4 utilizes latent diffusion, applied to temporal audio latents."
+    "llm": "Lyria 4 is a music generation system capable of synthesizing and editing high-quality audio from text and audio prompts."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-16T04:39:37+00:00",
-  "classification_input_hash": "621cab5c92d204dec72ccfee825c0392c6a78bf255e2b940bdcdffd5df8c272d"
+  "file_updated_at": "2026-12-23T05:16:22+00:00",
+  "classification_input_hash": "edc67eb2ec52f51568aa0cfd4f1775eeb2799568be17ed66e29885bc6f013b8a"
 }

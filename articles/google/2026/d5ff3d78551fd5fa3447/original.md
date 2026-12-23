@@ -111,6 +111,8 @@ Lyria 4 is distributed in the following channels; respective documentation share
 
 ●​ Gemini for business (Private Preview)
 
+   ●​ YouTube
+
 
 
 Our models are available to downstream providers via an application program interface
@@ -148,7 +150,6 @@ Intended Usage and Limitations
 Benefit and Intended Usage
 Lyria 4 is Google’s latest music generation model. Lyria 4 can be used to generate and
 edit high-quality music in a wide range of genres and styles from text and audio inputs.
-
 
 
 

@@ -1,14 +1,23 @@
 {
-  "checked_at": "2026-12-23T05:09:49+00:00",
-  "scope": "blogs",
-  "total": 10487,
-  "reviewed": 10487,
+  "checked_at": "2026-12-23T05:19:19+00:00",
+  "scope": "all",
+  "total": 11322,
+  "reviewed": 11322,
   "pending": 0,
-  "changed": 0,
+  "changed": 1,
   "topics": {
-    "llm": 3058,
-    "productivity": 6465,
-    "life-sciences": 480
+    "llm": 3680,
+    "productivity": 6569,
+    "life-sciences": 545
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "d5ff3d78551fd5fa3447",
+      "title": "Lyria 4 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

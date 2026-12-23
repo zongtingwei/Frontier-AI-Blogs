@@ -208665,22 +208665,22 @@
     }
   },
   "d5ff3d78551fd5fa3447": {
-    "input_hash": "621cab5c92d204dec72ccfee825c0392c6a78bf255e2b940bdcdffd5df8c272d",
-    "source_content_hash": "eaa7a214388a9fe5c8878089c877d446bd36484b6fd9009d5eb70304a999eb0f",
+    "input_hash": "edc67eb2ec52f51568aa0cfd4f1775eeb2799568be17ed66e29885bc6f013b8a",
+    "source_content_hash": "35445a32f1e6751a14e4e7399ef487c3758f56f746b71a8de6866281f6a89dbb",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-16T04:13:44+00:00",
+    "checked_at": "2026-12-23T04:58:07+00:00",
     "result": {
       "article_id": "d5ff3d78551fd5fa3447",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Lyria 4 utilizes latent diffusion, applied to temporal audio latents."
+        "llm": "Lyria 4 is a music generation system capable of synthesizing and editing high-quality audio from text and audio prompts."
       },
-      "reason": "Model card for a generative audio model covering architecture, training data, evaluation benchmarks, and safety mitigations; music generation is not productivity or life-sciences."
+      "reason": "Model card for a generative text/audio-to-audio music model, with substantive coverage of architecture (latent diffusion), training data, evaluations, and safety mitigations. It is a generative multimodal system, so llm applies; no productivity or life-sciences substance."
     }
   },
   "f7f2780be8836389c165": {
