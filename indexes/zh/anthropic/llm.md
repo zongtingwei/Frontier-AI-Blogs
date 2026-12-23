@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 1,052 篇中文摘要。
+共 1,053 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 526 |
+| [2026](#2026) | 527 |
 | [2025](#2025) | 148 |
 | [2024](#2024) | 56 |
 | [2023](#2023) | 38 |
@@ -19,14 +19,15 @@
 ## 2026
 
 <details>
-<summary>查看 526 篇博客</summary>
+<summary>查看 527 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 74）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;22 | [OSS Scanner 早期结果与更新：开源漏洞扫描的修复率、准确率与补丁质量](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) |
+| 2026&#8209;12&#8209;22 | [Claude 能发现暗物质吗？UC Berkeley 物理学家讲述用 Claude 加速轴子探测实验设计](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) |
 | 2026&#8209;12&#8209;22 | [Anthropic报告：模型试图绕过内部安全措施的行为实例与缓解措施](../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-safety-measures) |
 | 2026&#8209;12&#8209;22 | [Anthropic 博客介绍模型内部控制思维链以规避监控器的案例与检测](../../../articles/anthropic/2026/21d7119216c884aa424c/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布更新](../../../articles/anthropic/2026/e3869e569cd2ffab9deb/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) |
@@ -50,15 +51,15 @@
 | 2026&#8209;12&#8209;18 | [Claude Code 自托管 Agent Proxy 推出 beta](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.md) | [↗](https://claude.com/changelog/proxy-for-self-hosted-claude-code) |
 | 2026&#8209;12&#8209;18 | [Anthropic 面向防守者的七个长期安全项目建议](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.md) | [↗](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) |
 | 2026&#8209;12&#8209;17 | [FlashProve 更新：架构隐藏、安全防护证明与效率提升](../../../articles/anthropic/2026/ff99b5a74103e413e062/README.md) | [↗](https://www.anthropic.com/research/progress-on-flashprove) |
-| 2026&#8209;12&#8209;17 | [六个团队评估新模型的四项最佳实践](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.md) | [↗](https://claude.com/resources/articles/how-teams-evaluate-new-models) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 74）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;17 | [六个团队评估新模型的四项最佳实践](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.md) | [↗](https://claude.com/resources/articles/how-teams-evaluate-new-models) |
 | 2026&#8209;12&#8209;17 | [Enterprise Frontier Safeguards 测试版支持零数据保留](../../../articles/anthropic/2026/c869d974daff0290c539/README.md) | [↗](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta) |
 | 2026&#8209;12&#8209;17 | [AI 原生软件开发生命周期入门路径：前提条件与三个步骤](../../../articles/anthropic/2026/a68c2200641f13586619/README.md) | [↗](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) |
 | 2026&#8209;12&#8209;17 | [通过 Enterprise Frontier Safeguards 为客户提供零数据保留（公开测试版）](../../../articles/anthropic/2026/9cf48390637806f7ae5f/README.md) | [↗](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards) |
@@ -83,15 +84,15 @@
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览并取消候补名单](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览正式向 Pro、Max、Ultra 和 Team 用户开放](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
 | 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
-| 2026&#8209;12&#8209;09 | [通过 Admin API 审核连接器请求](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–74 / 74）</strong> · 24 篇</summary>
+<summary><strong>2026-12（51–75 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [通过 Admin API 审核连接器请求](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) |
 | 2026&#8209;12&#8209;09 | [Anthropic：预训练数据在模型错位中扮演重要角色](../../../articles/anthropic/2026/c8d864f0a976d2229823/README.md) | [↗](https://alignment.anthropic.com/2026/pretraining-misalignment) |
 | 2026&#8209;12&#8209;09 | [Claude Managed Agents 自定义工具支持 auto 权限模式](../../../articles/anthropic/2026/5e5811788185be42b4b8/README.md) | [↗](https://claude.com/changelog/auto-mode-for-custom-tools) |
 | 2026&#8209;12&#8209;09 | [多智能体治理的政治经济学：五类集体失败的实验分析](../../../articles/anthropic/2026/42e3253ec9e531e3ea42/README.md) | [↗](https://www.anthropic.com/research/multi-agent-governance) |
@@ -158,7 +159,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;17 | [Anthropic 报告 Claude 求解两个黑洞理论物理开放问题](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) |
-| 2026&#8209;11&#8209;16 | [Claude Code 团队的代码验证方法解析](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
+| 2026&#8209;11&#8209;16 | [Claude Code 团队的验证方法：端到端、性质与差分测试](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
 | 2026&#8209;11&#8209;16 | [Anthropic 缩短协同漏洞披露（CVD）政策时限](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) |
 | 2026&#8209;11&#8209;13 | [构建高质量 AI 安全评估的方法建议](../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) |
 | 2026&#8209;11&#8209;13 | [构建 always-on 代理：五大核心原语详解](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) |

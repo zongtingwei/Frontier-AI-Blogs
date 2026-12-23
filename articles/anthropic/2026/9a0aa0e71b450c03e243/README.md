@@ -1,17 +1,17 @@
-# Claude Code 团队的代码验证方法解析
+# Claude Code 团队的验证方法：端到端、性质与差分测试
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-16
 
-博客介绍 Claude Code 团队约 90% 代码由 Claude 编写和审查的背景下，如何用验证循环让代理以证据自检。文章详述三类测试的取舍：端到端测试（配合 CDP、模拟器等真实运行系统）、属性测试（用 fast-check、Hypothesis 等库生成边界输入）、差分测试（迁移场景下对比新旧系统输出）。还介绍团队的实践：verify 技能、39 项可靠性清单、REVIEW.md、commit 验证标记与门控，以及用回退率和事故重放评估审查系统。
+博客介绍 Claude Code 团队约 90% 代码由 Claude 编写和审查，验证循环让并行运行大量 agent 成为可能。文章详述三类值得投入的测试：端到端测试（难被欺骗、有明确的完成标准）、性质测试（用 fast-check、Hypothesis、proptest 等库生成数千输入检验不变量、幂等性和往返编码等性质）和差分测试（对迁移场景用随机输入或生产流量样本对比新旧系统输出）。团队实践包括：创建 verify skill 放在仓库 .claude/skills/ 文件夹让 Claude 提交前运行应用，用 39 项可靠性清单按 diff 触发器匹配 3 至 10 项检查，REVIEW.md 只从默认分支读取以防被修改，commit gate 分 off、observe、enforce 三种模式，以及用 revert 率、维护者拒绝数等指标定期审查审查者本身。
 
 ### 用途
 
-可直接借鉴其测试类型选择原则和流水线配置方法，如把验证规则放在不可被改动修改的分支、先跑廉价检查、用失败轮次决定何时引入人工，适合搭建多代理并行开发工作流。
+可直接借鉴三类测试的选用标准与落地细节：迁移用差分测试并规范化空白等无关因素；性质测试适用于规格与生产行为漂移的重写场景；失败三轮后引入人工，将重复失败转为 hook 或 CLAUDE.md 规则。适合搭建 agent 验证流水线的工程团队按文中的清单、REVIEW.md 和 commit gate 模式操作。
 
 ### 证据与限制
 
-内部数据（如 90% 代码由 Claude 审查、10 分成功率提升）为官方自报，未附独立评测；经验来自 Claude Code 团队自身仓库与工作流，迁移到其他团队需自行适配。
+数据来自 Claude Code 团队内部实践与内部测试（如结构化文件生成中独立评分器最多提升 10 个任务成功点），为团队自报经验，非公开基准结果；文中链接的其他博客内容未在本文展开，具体工具配置需参考对应官方文档。
 
 [原文](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification)

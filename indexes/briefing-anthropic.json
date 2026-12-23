@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T03:27:21+00:00",
+  "generated_at": "2026-12-23T04:44:18+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-23T03:24:23+00:00",
-    "finished_at": "2026-12-23T03:25:59+00:00",
+    "started_at": "2026-12-23T04:32:51+00:00",
+    "finished_at": "2026-12-23T04:36:07+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11322,
     "archived": 11322,
     "pending": 0,
     "new": 0,
-    "updated": 1,
+    "updated": 3,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -71,6 +71,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md",
       "summary_en_path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.en.md"
+    },
+    {
+      "id": "6502fab165bc9cf8bf62",
+      "source": "anthropic",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:07+00:00",
+      "content_updated_at": "2026-12-23T03:25:43+00:00",
+      "canonical_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "content_hash": "ad44eab223cb6b8a30c4ba00ecd9b950ae68463472c1a5178458c2ef4073949b",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6502fab165bc9cf8bf62",
+      "word_count": 5483,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6502fab165bc9cf8bf62/README.md",
+      "summary_en_path": "articles/anthropic/2026/6502fab165bc9cf8bf62/README.en.md"
     },
     {
       "id": "5629f81b1d0e78fb276d",
@@ -1055,33 +1083,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.md",
       "summary_en_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.en.md"
-    },
-    {
-      "id": "001cd33c965241bc7333",
-      "source": "claude",
-      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-      "description": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-12-17T06:06:05+00:00",
-      "canonical_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-      "content_hash": "06bc3ae6c86d2cdb4542cb1fbf5e159fe9ab202dee39d7f3bd1c6739af49a4e1",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/001cd33c965241bc7333",
-      "word_count": 825,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/001cd33c965241bc7333/README.md",
-      "summary_en_path": "articles/anthropic/2026/001cd33c965241bc7333/README.en.md"
     }
   ],
   "report_candidates": [

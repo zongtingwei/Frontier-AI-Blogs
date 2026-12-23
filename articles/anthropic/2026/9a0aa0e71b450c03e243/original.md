@@ -18,7 +18,7 @@ What was once expensive to verify (tests, benchmarks, specs, real end-to-end run
 
 You can also close the verification loop by using the results to improve the agent’s performance on that task. For example, if an agent repeatedly fails a test that checks logs for user data, you can create a hook or a more explicit rule in your CLAUDE.md to avoid future issues. This (mostly) stops issues from happening again.
 
-So if verification is critical to producing quality code at a high velocity, what types of tests should you use and how should you apply them across your pipeline? This article answers those questions and also shares the process used by the Claude Code team.
+So if verification is critical to producing quality code at a high velocity, what types of tests should you use and how should you apply them across your pipeline? This article answers those questions and also shares the process used by the [Claude Code](https://claude.com/product/claude-code) team.
 
 No matter which test type you choose, there are a few failure modes to avoid.
 
@@ -57,15 +57,15 @@ We have previously written about [how code review works at Anthropic](https://cl
 
 Running the app end to end matters more than tests. You wouldn't ship an iOS change without trying it in a simulator, and the same goes for Claude.
 
-Claude can test the whole app the way a human or QA engineer would. Ask it to use the Claude Chrome extension for web changes, an iOS or Android MCP for mobile, computer use for desktop, or to run the service locally for backend work.
+Claude can test the whole app the way a human or QA engineer would. Ask it to use the [Claude Chrome extension](https://claude.com/claude-in-chrome) for web changes, an iOS or Android MCP for mobile, computer use for desktop, or to run the service locally for backend work.
 
-To codify how to start the simulator or run your app, create a skill called verify. Put it in a .claude/skills/ folder in your repo, as close to the relevant code as you can, and add as many as you need. Claude knows to use the verify skill before committing changes.
+To codify how to start the simulator or run your app, [create a skill called verify](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/). Put it in a .claude/skills/ folder in your repo, as close to the relevant code as you can, and add as many as you need. Claude knows to use the verify skill before committing changes.
 
 Then invest in making your verify skill fast and reliable. Ask Claude to iterate on it and stress test it. It's your smoke test harness, so you want it rock solid.
 
 When you give Claude a way to smoke test its changes end to end, you get much better results. You'll see it iterate and catch real mistakes faster, the way a human would. This is how we test nearly all changes at Anthropic.
 
-Nobody can read every change, so we use failures as one way to decide what needs a person. Claude runs the checks and tries to fix anything that fails. If a check is still failing after three rounds, Claude stops and brings in a human.
+Nobody can read every change, so we use failures as one way to decide what needs a person. Claude runs the checks and [tries to fix anything that fails](https://claude.dev/blog/the-work-after-you-open-a-pr/). If a check is still failing after three rounds, Claude stops and brings in a human.
 
 The people who own the code write the checks for it, and refine them until they flag what the owner would flag. When a check pulls in a reviewer, it should say why, so they don't have to work it out from the diff.
 
@@ -77,7 +77,7 @@ We don't try to improve reviews by stacking on more reviewers. Adding a second, 
 
 We also think review and verification rounds should build on each other. We point each pass at context from earlier rounds and past failures rather than re-checking everything from scratch. It’s cheaper and finds more.
 
-If a change can modify the check that judges it, the check is broken. Code Review reads the REVIEW.md file from the base or default branch, [never from the pull request's changes](https://code.claude.com/docs/en/code-review-customize). The Claude Code team ensures the rules that gate changes are on a branch that the change can't modify.
+If a change can modify the check that judges it, the check is broken. Code Review reads the REVIEW.md file from the base or default branch, [never from the pull request's changes](https://code.claude.com/docs/en/code-review-customize). The Claude Code team ensures [the rules that gate changes](https://claude.dev/blog/rethinking-claude-code-best-practices/#protect-your-checks) are on a branch that the change can't modify.
 
 The Claude Code team also reserves reviews for commits. If someone's pushing while the review is happening, then the review result is no longer useful. A passing review on an out-of-date commit means nothing.
 

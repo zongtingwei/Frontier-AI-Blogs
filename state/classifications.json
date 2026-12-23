@@ -182532,22 +182532,22 @@
     }
   },
   "7aff43f6462563ef8693": {
-    "input_hash": "c4a44284cba3d9e072016551aacbe61479326cb0524f2c854a0a2b3b5e5ae3ba",
-    "source_content_hash": "70b6cd942594eb40133b60f8b6c89c3c6cd5a45c1a3e8435566a34c4f2d056be",
+    "input_hash": "1ec997e5cdec8afd11cd87c5e89ee67fd6968ca64281da27881dd2e788472206",
+    "source_content_hash": "a8366b41b6d014762a09f80a6dc0114acb1b1d4a9858e1d99a32b00fbbbb00c8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T12:40:49+00:00",
+    "checked_at": "2026-12-23T04:42:20+00:00",
     "result": {
       "article_id": "7aff43f6462563ef8693",
       "tags": [
         "life-sciences"
       ],
       "evidence": {
-        "life-sciences": "AI 辅助蛋白质结构预测与设计，帮助研究疾病成因、寻找更有效的治疗方案"
+        "life-sciences": "“分子逆合成” 是规划合成路线的关键环节，AI 能帮助研究者更快地设计路线，缩短从分子设计到实验验证的距离。"
       },
-      "reason": "Competition on AI-assisted molecular retrosynthesis with wet-lab validation; molecular/pharmaceutical synthesis science is central. It is a contest announcement, not a productivity workflow guide."
+      "reason": "A molecular retrosynthesis competition is the central subject: participants design synthesis routes for real molecules, with CRO wet-lab validation, and the framing cites pharmaceutical applications of protein/molecule design. Chemistry/molecular science content is substantive, not incidental."
     }
   },
   "dee9439f64a024c1940b": {
@@ -192846,13 +192846,13 @@
     }
   },
   "d98b84b5cf400fde2448": {
-    "input_hash": "d945333e486cf2c5a6ea2f459b0b0612d05b1f43fd9e6bd01f57d9f1f1f46215",
-    "source_content_hash": "57d5821c51d0239958f5a23467be54158e4a7b53fd9ca343a64d7834957c3227",
+    "input_hash": "9ed358081336a825f36ac147fee770e084617bb3269e70600005e3e09958e0a2",
+    "source_content_hash": "3b438b46030434ab930d96713e2870f0ab5229fc45550337b26a1133c86150e8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T03:16:09+00:00",
+    "checked_at": "2026-12-23T04:42:20+00:00",
     "result": {
       "article_id": "d98b84b5cf400fde2448",
       "tags": [
@@ -192861,7 +192861,7 @@
       "evidence": {
         "productivity": "you can configure default event durations and meeting buffers per calendar, and choose whether new meetings on that calendar automatically start 5 minutes later or end 5 minutes earlier"
       },
-      "reason": "A concrete workplace scheduling/administrative feature in Google Calendar with detailed configuration guidance; no AI or biomedical content."
+      "reason": "A Google Workspace feature announcement about meeting scheduling and buffers, useful for workplace calendar management and delegates. No AI/model content and no science content."
     }
   },
   "9434292048106a1c3b9a": {
@@ -193099,13 +193099,13 @@
     }
   },
   "9a0aa0e71b450c03e243": {
-    "input_hash": "94c8bf286f942f07ad27d3ee8d4b75bead01c71b1b2b0c42b9ac3964a36456d3",
-    "source_content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
+    "input_hash": "115c379b55fcc98764721182d27f8ee8337f826b4d8e7552d0e585a0e517ca60",
+    "source_content_hash": "7bbc3be8766f1af2530e7e4c42e14255768c2abf35b49a0516f86486ea69f7a5",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T03:16:12+00:00",
+    "checked_at": "2026-12-23T04:42:20+00:00",
     "result": {
       "article_id": "9a0aa0e71b450c03e243",
       "tags": [
@@ -193113,10 +193113,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "how we equip our agents to verify their work with evidence becomes extremely important",
-        "productivity": "here are the three types of tests I think are most worth investing in"
+        "llm": "having a separate grader check Claude’s work against a rubric improved task success by up to 10 points over a standard prompting loop",
+        "productivity": "Verification loops are the building block that lets you delegate more work to Claude. Without them, you can really only run one or two Claudes at a time"
       },
-      "reason": "Substantive discussion of coding-agent verification technology (verification loops, graders improving task success, agent behavior rules) plus detailed software development workflow practices (E2E/property/differential testing, code review, CI gates)."
+      "reason": "Detailed technical discussion of coding-agent verification: E2E/property/differential testing, verification skills, review gates, and evaluation methodology for Claude agents (llm), plus concrete software-development workflow guidance (productivity). No biomedical content."
     }
   },
   "830da74434e8505c737e": {
@@ -211726,13 +211726,13 @@
     }
   },
   "6502fab165bc9cf8bf62": {
-    "input_hash": "751313fb32e3dbc7cf6fcb58a36d0e8626d5010bc17c760c52af47b0bcc2dbcf",
-    "source_content_hash": "8878e4dd34962241aa301f1cd6398f8deebb3ddf3cc02ada091dd29e95dfef1a",
+    "input_hash": "46caed61880c6eb042cb0ded8d10fd9ae635dd1ce5c17461543c15bf1ff52d6f",
+    "source_content_hash": "ad44eab223cb6b8a30c4ba00ecd9b950ae68463472c1a5178458c2ef4073949b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-23T01:46:01+00:00",
+    "checked_at": "2026-12-23T04:42:20+00:00",
     "result": {
       "article_id": "6502fab165bc9cf8bf62",
       "tags": [
@@ -211740,10 +211740,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built *by* agents but also be built *for* agents",
+        "llm": "Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality.",
         "productivity": "It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors."
       },
-      "reason": "Substantive account of agentic coding workflows: building and adversarially verifying a large simulation codebase with Claude Code, agent failure modes, and using agents to design a physics experiment. Subject is particle physics, not life sciences."
+      "reason": "Central subject is concrete agentic use of Claude Code (Opus 5.5, MCP, adversarial review harnesses, prompt and verification engineering) to build and optimize a physics simulation codebase — substantive model/agent engineering (llm) and a detailed scientific coding workflow with concrete cost and tooling outcomes (productivity). Axion/dark matter physics is not biomedical, so life-sciences is excluded."
     }
   },
   "68813f6a65a1f9ab4926": {

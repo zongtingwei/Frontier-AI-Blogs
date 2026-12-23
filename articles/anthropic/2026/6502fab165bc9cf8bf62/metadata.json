@@ -80,10 +80,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality.",
+    "productivity": "It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-23T01:36:20+00:00",
   "content_updated_at": "2026-12-23T03:25:43+00:00",
-  "path": "articles/anthropic/2026/6502fab165bc9cf8bf62"
+  "path": "articles/anthropic/2026/6502fab165bc9cf8bf62",
+  "classification_input_hash": "46caed61880c6eb042cb0ded8d10fd9ae635dd1ce5c17461543c15bf1ff52d6f"
 }

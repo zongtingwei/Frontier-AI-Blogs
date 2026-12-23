@@ -18,7 +18,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 2
+## Revised blog posts · 3
 
 <details>
 <summary><strong>2026-12</strong> · 2 blog posts</summary>
@@ -27,5 +27,14 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;18 | [Introducing Gemini Helium](../../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |
 | 2026&#8209;12&#8209;14 | [The biggest upgrade to Gemini Live yet](../../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [Schedule meetings with a default 5-minute buffer in Google Calendar](../../../../articles/google/2026/d98b84b5cf400fde2448/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) | [Chinese](../../../../articles/google/2026/d98b84b5cf400fde2448/README.md) |
 
 </details>

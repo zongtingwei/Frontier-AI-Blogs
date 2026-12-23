@@ -1,38 +1,48 @@
 {
-  "checked_at": "2026-12-23T02:00:04+00:00",
-  "scope": "all",
-  "total": 11322,
-  "reviewed": 11322,
+  "checked_at": "2026-12-23T04:42:30+00:00",
+  "scope": "blogs",
+  "total": 10487,
+  "reviewed": 10487,
   "pending": 0,
-  "changed": 3,
+  "changed": 4,
   "topics": {
-    "llm": 3680,
-    "productivity": 6569,
-    "life-sciences": 545
+    "llm": 3058,
+    "productivity": 6465,
+    "life-sciences": 480
   },
   "changes": [
     {
-      "article_id": "7b4439c3523c73605cdd",
-      "title": "Internal Model 2 Reinforcement Learning Safety Case (Redacted version)",
+      "article_id": "7aff43f6462563ef8693",
+      "title": "Seed STEM 计划｜分子逆合成挑战赛启动",
       "before": [],
       "after": [
-        "llm"
+        "life-sciences"
       ]
     },
     {
-      "article_id": "050f18e81b2be1792bad",
-      "title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
+      "article_id": "9a0aa0e71b450c03e243",
+      "title": "How the Claude Code team thinks about verification",
       "before": [],
       "after": [
-        "llm"
+        "llm",
+        "productivity"
       ]
     },
     {
-      "article_id": "99f382f9d8619db6f216",
-      "title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+      "article_id": "d98b84b5cf400fde2448",
+      "title": "Schedule meetings with a default 5-minute buffer in Google Calendar",
       "before": [],
       "after": [
-        "llm"
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6502fab165bc9cf8bf62",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
       ]
     }
   ]

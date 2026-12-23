@@ -1,17 +1,17 @@
-# Google Calendar Adds Default Five-Minute Meeting Buffers per Calendar
+# Schedule meetings with a default 5-minute buffer in Google Calendar
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-16
 
-The blog describes expanding the account-level Speedy meetings setting into per-calendar Event duration & buffer controls. New events can start five minutes later, end five minutes earlier, or use no buffer; for example, a 30-minute event at 9:00 can run from 9:05 to 9:30 or from 9:00 to 9:25. Existing Speedy meetings users were automatically migrated to ending five minutes earlier, while administrators could set domain or OU defaults and authorized users could override them per calendar.
+Google Calendar is expanding its account-level Speedy meetings setting into per-calendar "Event duration & buffer" settings. New meetings can automatically start 5 minutes late (a 30-minute 9:00 slot becomes 9:05–9:30), end 5 minutes early (9:00–9:25), or have no buffer; admins can set organization-wide defaults in the Admin console by domain or organizational unit, users can override defaults for each calendar they own or manage, and users with Speedy meetings enabled are migrated to the "end 5 minutes early" option. Users configure this under Settings > Settings for my calendars > [calendar name] > Event duration & buffer.
 
 ## Practical use
 
-Helps executive assistants, delegates, and multi-calendar users tailor meeting duration and breaks. Users configure Event duration & buffer in individual calendar settings, while administrators use Default event buffer under Calendar Interop management.
+Admins can set a uniform default buffer for their organization, while assistants, delegates, and users managing multiple calendars can customize meeting durations per calendar to avoid back-to-back scheduling without breaks.
 
 ## Evidence and limitations
 
-The rollout announced at the time began November 16, 2026 for end-user settings in Rapid Release domains and December 11 for Scheduled Release domains; admin settings began December 11 for both. Visibility could take up to 15 days. Availability covered Google Workspace customers, Workspace Individual subscribers, and personal Google accounts.
+At launch the feature was available to all Google Workspace customers, Workspace Individual subscribers, and personal Google accounts; per-calendar configuration requires "Make changes and manage sharing" permission on that calendar. It is only configurable in Google Calendar on the web, and rollout was gradual on both the user and admin sides.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html)
