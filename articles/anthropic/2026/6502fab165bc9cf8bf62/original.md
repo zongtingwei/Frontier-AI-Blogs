@@ -147,3 +147,7 @@ Experiments often entail costs that AI can trim but can’t completely remove. C
 Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.
 
 Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
+
+Updated December 22, 2026: 
+
+We added a disclosure that the author, Ben Safdi, will begin working with Anthropic as a contractor in January 2027.

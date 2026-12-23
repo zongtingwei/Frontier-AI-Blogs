@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;22 | [OSS Scanner: Early results and updates](../../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.en.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) | [Chinese](../../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) |
-| 2026&#8209;12&#8209;22 | [Will Claude discover dark matter? No, but it can help (a lot)](../../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.en.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) | [Chinese](../../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.md) |
+| 2026&#8209;12&#8209;22 | [Will Claude discover dark matter? No, but it can help (a lot)](../../../../articles/anthropic/2026/6502fab165bc9cf8bf62/original.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) | — |
 | 2026&#8209;12&#8209;22 | [Projects can now message each other](../../../../articles/anthropic/2026/5dbf80efab1a07384d10/README.en.md) | [↗](https://claude.com/changelog/projects-can-message-each-other) | [Chinese](../../../../articles/anthropic/2026/5dbf80efab1a07384d10/README.md) |
 | 2026&#8209;12&#8209;22 | [Anthropic Report: Instances of Models Trying to Work Around Internal Safety Measures and Mitigations](../../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.en.md) | [↗](https://alignment.anthropic.com/reports/working-around-safety-measures) | [Chinese](../../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.md) |
 | 2026&#8209;12&#8209;22 | [Working around monitors with CoT control](../../../../articles/anthropic/2026/21d7119216c884aa424c/README.en.md) | [↗](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control) | [Chinese](../../../../articles/anthropic/2026/21d7119216c884aa424c/README.md) |
@@ -22,13 +22,14 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 6
+## Revised blog posts · 7
 
 <details>
-<summary><strong>2026-12</strong> · 6 blog posts</summary>
+<summary><strong>2026-12</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;22 | [Will Claude discover dark matter? No, but it can help (a lot)](../../../../articles/anthropic/2026/6502fab165bc9cf8bf62/original.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) | — |
 | 2026&#8209;12&#8209;21 | [Getting the most out of Opus 5.6](../../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.en.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) | [Chinese](../../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 and data retention](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.en.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) | [Chinese](../../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 and Claude Sonnet 5.6](../../../../articles/anthropic/2026/5685e97eef09b169923c/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Chinese](../../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) |

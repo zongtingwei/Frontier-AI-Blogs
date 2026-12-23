@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,743 blog posts** · **1,743 English summaries**
+**1,743 blog posts** · **1,742 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,8 +12,8 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 1,053 |
-| [💼 Work & productivity](productivity.md) | 977 |
+| [🧠 LLM research & capabilities](llm.md) | 1,052 |
+| [💼 Work & productivity](productivity.md) | 976 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 71 |
 
 ## Browse by year
@@ -25,7 +25,7 @@
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;22 | [OSS Scanner: Early results and updates](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.en.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) | [Chinese](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) |
-| 2026&#8209;12&#8209;22 | [Will Claude discover dark matter? No, but it can help (a lot)](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.en.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) | [Chinese](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.md) |
+| 2026&#8209;12&#8209;22 | [Will Claude discover dark matter? No, but it can help (a lot)](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/original.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) | — |
 | 2026&#8209;12&#8209;22 | [Projects can now message each other](../../../articles/anthropic/2026/5dbf80efab1a07384d10/README.en.md) | [↗](https://claude.com/changelog/projects-can-message-each-other) | [Chinese](../../../articles/anthropic/2026/5dbf80efab1a07384d10/README.md) |
 | 2026&#8209;12&#8209;22 | [Anthropic Report: Instances of Models Trying to Work Around Internal Safety Measures and Mitigations](../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.en.md) | [↗](https://alignment.anthropic.com/reports/working-around-safety-measures) | [Chinese](../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.md) |
 | 2026&#8209;12&#8209;22 | [Working around monitors with CoT control](../../../articles/anthropic/2026/21d7119216c884aa424c/README.en.md) | [↗](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control) | [Chinese](../../../articles/anthropic/2026/21d7119216c884aa424c/README.md) |

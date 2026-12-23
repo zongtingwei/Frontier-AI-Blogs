@@ -9,13 +9,13 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-22T18:04:55.418Z",
+  "sitemap_lastmod": "2026-12-23T01:42:36.440Z",
   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
   "aliases": [],
-  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "last_attempt_at": "2026-12-23T03:25:43+00:00",
   "published_at": "2026-12-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-22",
+  "modified_at": "2026-12-23",
   "canonical_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
   "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
   "author": {
@@ -71,26 +71,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "8878e4dd34962241aa301f1cd6398f8deebb3ddf3cc02ada091dd29e95dfef1a",
-  "word_count": 5459,
+  "content_hash": "ad44eab223cb6b8a30c4ba00ecd9b950ae68463472c1a5178458c2ef4073949b",
+  "word_count": 5483,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_checked_at": "2026-12-23T03:25:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built *by* agents but also be built *for* agents",
-    "productivity": "It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-23T01:36:20+00:00",
-  "content_updated_at": "2026-12-23T01:36:20+00:00",
-  "path": "articles/anthropic/2026/6502fab165bc9cf8bf62",
-  "classification_input_hash": "751313fb32e3dbc7cf6fcb58a36d0e8626d5010bc17c760c52af47b0bcc2dbcf"
+  "content_updated_at": "2026-12-23T03:25:43+00:00",
+  "path": "articles/anthropic/2026/6502fab165bc9cf8bf62"
 }
