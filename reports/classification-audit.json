@@ -1,49 +1,14 @@
 {
-  "checked_at": "2026-12-23T04:42:30+00:00",
+  "checked_at": "2026-12-23T05:09:49+00:00",
   "scope": "blogs",
   "total": 10487,
   "reviewed": 10487,
   "pending": 0,
-  "changed": 4,
+  "changed": 0,
   "topics": {
     "llm": 3058,
     "productivity": 6465,
     "life-sciences": 480
   },
-  "changes": [
-    {
-      "article_id": "7aff43f6462563ef8693",
-      "title": "Seed STEM 计划｜分子逆合成挑战赛启动",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "9a0aa0e71b450c03e243",
-      "title": "How the Claude Code team thinks about verification",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d98b84b5cf400fde2448",
-      "title": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6502fab165bc9cf8bf62",
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    }
-  ]
+  "changes": []
 }
