@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**326 份报告** · PDF、原文与中英文摘要
+**328 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -137,12 +137,13 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 32 份报告</summary>
+<summary><strong>2026</strong> · 34 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-16 | [WeatherNext 3 技术报告：利用原始观测数据提升全球天气预报的分辨率与性能](../../../articles/google/2026/52447a2c498a8f79bc11/README.md) | 其他 | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/7479547d24ff3f804165eaa1411c4540309da69698b445b1dc452090c59fb4c3.pdf?raw=1) |
 | 2026-12-16 | [LiveAV-Bench 技术报告：实时音视频全双工助手评测基准](../../../articles/google/2026/4b83f523298cff150687/README.md) | 大模型 | [PDF](../../../articles/google/2026/4b83f523298cff150687/files/eb695496f3e6446b6c8638ad5c755dbba97206386c54d9bfcb93dc201890de95.pdf?raw=1) |
+| 2026-12-16 | [Google DeepMind 报告：面向自主编码代理的有状态神经符号安全监督代理（Security Oversight Agent）](../../../articles/google/2026/050f18e81b2be1792bad/README.md) | 大模型 | [PDF](../../../articles/google/2026/050f18e81b2be1792bad/files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf?raw=1) |
 | 2026-12-14 | [打破stellarator对称性的解析三维MHD平衡解技术报告](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/README.md) | 其他 | [PDF](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf?raw=1) |
 | 2026-12-01 | [Gemini科学数据集自动整理技术报告：dataset-curator技能与跨学科基准评测](../../../articles/google/2026/e9a4516e037d30eae17e/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
 | 2026-12-01 | [CellGemma技术报告：用自回归语言模型预测细胞对多样扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
@@ -154,6 +155,7 @@
 | 2026-11-10 | [AlphaProof Code 技术报告：在机器码层面形式化验证 Signal 协议安全性](../../../articles/google/2026/42f70febe1cfe6f7f45f/README.md) | 大模型 | [PDF](../../../articles/google/2026/42f70febe1cfe6f7f45f/files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf?raw=1) |
 | 2026-11-10 | [MKA 基准：评测多模态知识代理在端到端专业任务上的表现（Google DeepMind 技术报告）](../../../articles/google/2026/0defc3437ed86f220fab/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/0defc3437ed86f220fab/files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf?raw=1) |
 | 2026-11-09 | [EmbeddingGemma 2 技术报告：统一高效的多模态嵌入模型](../../../articles/google/2026/d58f6be6010bd430a8ba/README.md) | 大模型 | [PDF](../../../articles/google/2026/d58f6be6010bd430a8ba/files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf?raw=1) |
+| 2026-11-09 | [Google DeepMind技术报告：用Agent Swarm扩展自适应提示注入攻击评测](../../../articles/google/2026/99f382f9d8619db6f216/README.md) | 大模型 | [PDF](../../../articles/google/2026/99f382f9d8619db6f216/files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf?raw=1) |
 | 2026-10-20 | [报告：行星尺度地理空间基础模型 PDFM 用于全球公共卫生监测的五项案例评估](../../../articles/google/2026/398173dd9112703c6703/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/398173dd9112703c6703/files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf?raw=1) |
 | 2026-10-16 | [ERA：基于LLM树搜索的自主多病原体疾病预测技术报告](../../../articles/google/2026/527d12684a34af5d5cf4/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/527d12684a34af5d5cf4/files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf?raw=1) |
 | 2026-10-15 | [CANOS-PST：用图神经网络快速优化移相变压器档位缓解电网拥塞](../../../articles/google/2026/f77cad6a746f54dd9578/README.md) | 其他 | [PDF](../../../articles/google/2026/f77cad6a746f54dd9578/files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf?raw=1) |

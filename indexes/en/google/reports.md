@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**326 reports** · PDFs, original text and bilingual summaries
+**328 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deepmind.google/models/model-cards/)
 
@@ -137,12 +137,13 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 32 reports</summary>
+<summary><strong>2026</strong> · 34 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-16 | [WeatherNext 3: Increasing resolution and performance of global weather models with raw observations](../../../articles/google/2026/52447a2c498a8f79bc11/README.en.md) | Other | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/7479547d24ff3f804165eaa1411c4540309da69698b445b1dc452090c59fb4c3.pdf?raw=1) |
 | 2026-12-16 | [LiveAV-Bench: Evaluating Real-Time Audio-Visual Full-Duplex Assistants](../../../articles/google/2026/4b83f523298cff150687/README.en.md) | LLMs | [PDF](../../../articles/google/2026/4b83f523298cff150687/files/eb695496f3e6446b6c8638ad5c755dbba97206386c54d9bfcb93dc201890de95.pdf?raw=1) |
+| 2026-12-16 | [Google DeepMind: A Stateful Neuro-Symbolic Security Oversight Agent for Autonomous Coding Agents](../../../articles/google/2026/050f18e81b2be1792bad/README.en.md) | LLMs | [PDF](../../../articles/google/2026/050f18e81b2be1792bad/files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf?raw=1) |
 | 2026-12-14 | [Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/README.en.md) | Other | [PDF](../../../articles/google/2026/1b922ddf9e0b46f3ae3a/files/8d07b62507f91dc7ec3120eec7baf3f21cc32030c52def9ae85682a1b8ca6a63.pdf?raw=1) |
 | 2026-12-01 | [Accurate Scientific Dataset Curation with Gemini](../../../articles/google/2026/e9a4516e037d30eae17e/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
 | 2026-12-01 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](../../../articles/google/2026/62505e48c8fee93544ca/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
@@ -154,6 +155,7 @@
 | 2026-11-10 | [AlphaProof Code Technical Report: Formally Verifying Signal's Security at the Machine-Code Level](../../../articles/google/2026/42f70febe1cfe6f7f45f/README.en.md) | LLMs | [PDF](../../../articles/google/2026/42f70febe1cfe6f7f45f/files/4a6394f5cd30b02f2027fd6e7d32cca36329ac650113eaad8a897e472a13517e.pdf?raw=1) |
 | 2026-11-10 | [MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks (Google DeepMind technical report)](../../../articles/google/2026/0defc3437ed86f220fab/README.en.md) | LLMs · Productivity | [PDF](../../../articles/google/2026/0defc3437ed86f220fab/files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf?raw=1) |
 | 2026-11-09 | [EmbeddingGemma 2: Unified and Efficient Multimodal Representations](../../../articles/google/2026/d58f6be6010bd430a8ba/README.en.md) | LLMs | [PDF](../../../articles/google/2026/d58f6be6010bd430a8ba/files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf?raw=1) |
+| 2026-11-09 | [Google DeepMind Technical Report: Scaling Adaptive Prompt Injection Attack Evaluation with Agent Swarms](../../../articles/google/2026/99f382f9d8619db6f216/README.en.md) | LLMs | [PDF](../../../articles/google/2026/99f382f9d8619db6f216/files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf?raw=1) |
 | 2026-10-20 | [Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health](../../../articles/google/2026/398173dd9112703c6703/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/398173dd9112703c6703/files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf?raw=1) |
 | 2026-10-16 | [ERA: Autonomous multi-pathogen disease forecasting using LLM-guided tree search — technical report](../../../articles/google/2026/527d12684a34af5d5cf4/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/527d12684a34af5d5cf4/files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf?raw=1) |
 | 2026-10-15 | [Fast, Data-driven Congestion Management using Phase-shifting Transformers](../../../articles/google/2026/f77cad6a746f54dd9578/README.en.md) | Other | [PDF](../../../articles/google/2026/f77cad6a746f54dd9578/files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf?raw=1) |

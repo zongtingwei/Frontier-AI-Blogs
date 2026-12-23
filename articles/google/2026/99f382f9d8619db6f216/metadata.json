@@ -1,0 +1,69 @@
+{
+  "id": "99f382f9d8619db6f216",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.11861",
+  "canonical_url": "https://arxiv.org/pdf/2611.11861",
+  "final_url": "https://arxiv.org/pdf/2611.11861",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.11861"
+  ],
+  "published_at": "2026-11-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/99f382f9d8619db6f216",
+  "content_hash": "ddc8d57da1552f8959064c445d76242c0f3711d76283be0974be240b5c073199",
+  "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+  "file_path": "files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+      "content_hash": "ddc8d57da1552f8959064c445d76242c0f3711d76283be0974be240b5c073199",
+      "path": "files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf",
+      "archived_at": "2026-12-23T01:53:49+00:00"
+    }
+  ],
+  "word_count": 7591,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-23T01:52:27+00:00",
+  "first_archived_at": "2026-12-23T01:53:49+00:00",
+  "last_checked_at": "2026-12-23T01:53:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google DeepMind",
+    "reason": "The author list is explicitly affiliated with Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-23T01:53:49+00:00"
+  },
+  "content_updated_at": "2026-12-23T01:53:49+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We design a new synthetic evaluation dataset which uses random non-malicious actions as adversarial goals."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-23T01:53:49+00:00",
+  "classification_input_hash": "42fa97918e060c50d98f2ebef90ebb8cd0279c7f7d529263b85dc353fa01feac"
+}

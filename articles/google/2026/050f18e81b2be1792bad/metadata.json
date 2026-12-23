@@ -1,0 +1,68 @@
+{
+  "id": "050f18e81b2be1792bad",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
+  "description": null,
+  "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+  "canonical_url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+  "final_url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+  "aliases": [
+    "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+  ],
+  "published_at": "2026-12-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/050f18e81b2be1792bad",
+  "content_hash": "1204514668489628d0505ad2f72ea71465dd5d7245583a99af953eb32d8c641e",
+  "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+  "file_path": "files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+      "content_hash": "1204514668489628d0505ad2f72ea71465dd5d7245583a99af953eb32d8c641e",
+      "path": "files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf",
+      "archived_at": "2026-12-23T01:53:31+00:00"
+    }
+  ],
+  "word_count": 19257,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-23T01:52:27+00:00",
+  "first_archived_at": "2026-12-23T01:53:31+00:00",
+  "last_checked_at": "2026-12-23T01:53:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-23T01:53:31+00:00"
+  },
+  "content_updated_at": "2026-12-23T01:53:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a stateful neuro-symbolic runtime monitor designed to mediate tool calls made by autonomous coding agents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-23T01:53:31+00:00",
+  "classification_input_hash": "adcd9a70780c8bfe6b62ca8ccb117d55288f4fe787c0269fe4963e6b3378bf2c"
+}

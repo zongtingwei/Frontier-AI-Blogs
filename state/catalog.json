@@ -547734,7 +547734,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:37:20+00:00",
-    "last_checked_at": "2026-12-22T04:03:27+00:00",
+    "last_checked_at": "2026-12-23T01:53:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3"
@@ -558052,7 +558052,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-22T04:03:28+00:00",
+    "last_checked_at": "2026-12-23T01:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -559567,7 +559567,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-22T04:03:27+00:00",
+    "last_checked_at": "2026-12-23T01:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -560783,7 +560783,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-22T04:03:30+00:00",
+    "last_checked_at": "2026-12-23T01:53:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -560853,7 +560853,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-22T04:03:27+00:00",
+    "last_checked_at": "2026-12-23T01:53:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -560923,7 +560923,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-22T04:03:27+00:00",
+    "last_checked_at": "2026-12-23T01:53:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -561669,7 +561669,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-22T04:03:28+00:00",
+    "last_checked_at": "2026-12-23T01:53:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -561739,7 +561739,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-22T04:03:29+00:00",
+    "last_checked_at": "2026-12-23T01:53:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -576731,7 +576731,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-12-05T01:14:07+00:00",
-    "last_checked_at": "2026-12-22T04:03:33+00:00",
+    "last_checked_at": "2026-12-23T01:53:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
@@ -578516,7 +578516,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-09T01:00:56+00:00",
     "first_archived_at": "2026-12-09T01:05:21+00:00",
-    "last_checked_at": "2026-12-22T04:03:29+00:00",
+    "last_checked_at": "2026-12-23T01:53:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -580356,7 +580356,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:51:51+00:00",
-    "last_checked_at": "2026-12-22T04:03:28+00:00",
+    "last_checked_at": "2026-12-23T01:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
@@ -580424,7 +580424,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:52:01+00:00",
-    "last_checked_at": "2026-12-22T04:03:28+00:00",
+    "last_checked_at": "2026-12-23T01:53:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/multi-agent-governance"
@@ -582504,7 +582504,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:05+00:00",
     "first_archived_at": "2026-12-11T12:09:15+00:00",
-    "last_checked_at": "2026-12-22T04:03:30+00:00",
+    "last_checked_at": "2026-12-23T01:53:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -583943,7 +583943,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:41+00:00",
-    "last_checked_at": "2026-12-22T04:03:45+00:00",
+    "last_checked_at": "2026-12-23T01:53:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/reconstructing-molecular-structures-with-ai"
@@ -585314,7 +585314,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:42+00:00",
-    "last_checked_at": "2026-12-22T04:03:30+00:00",
+    "last_checked_at": "2026-12-23T01:53:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
@@ -585751,7 +585751,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-12T02:53:01+00:00",
     "first_archived_at": "2026-12-12T02:53:57+00:00",
-    "last_checked_at": "2026-12-22T04:03:32+00:00",
+    "last_checked_at": "2026-12-23T01:53:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -592346,7 +592346,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-12-16T04:38:58+00:00",
-    "last_checked_at": "2026-12-22T04:03:26+00:00",
+    "last_checked_at": "2026-12-23T01:53:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
@@ -593504,7 +593504,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-15T16:56:00+00:00",
     "first_archived_at": "2026-12-16T04:39:37+00:00",
-    "last_checked_at": "2026-12-22T04:03:30+00:00",
+    "last_checked_at": "2026-12-23T01:53:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/institute/scaling-agents"
@@ -594969,7 +594969,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:19+00:00",
     "first_archived_at": "2026-12-17T03:37:29+00:00",
-    "last_checked_at": "2026-12-22T04:03:31+00:00",
+    "last_checked_at": "2026-12-23T01:53:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -595038,7 +595038,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:19+00:00",
     "first_archived_at": "2026-12-17T03:37:30+00:00",
-    "last_checked_at": "2026-12-22T04:03:31+00:00",
+    "last_checked_at": "2026-12-23T01:53:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -595447,7 +595447,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:20+00:00",
     "first_archived_at": "2026-12-17T05:49:45+00:00",
-    "last_checked_at": "2026-12-22T04:03:31+00:00",
+    "last_checked_at": "2026-12-23T01:53:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
@@ -599154,7 +599154,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-19T02:23:13+00:00",
     "first_archived_at": "2026-12-19T02:23:23+00:00",
-    "last_checked_at": "2026-12-22T04:03:31+00:00",
+    "last_checked_at": "2026-12-23T01:53:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -599232,7 +599232,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-19T02:23:13+00:00",
     "first_archived_at": "2026-12-19T02:23:24+00:00",
-    "last_checked_at": "2026-12-22T04:03:33+00:00",
+    "last_checked_at": "2026-12-23T01:53:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -600907,7 +600907,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:34+00:00",
-    "last_checked_at": "2026-12-22T04:03:34+00:00",
+    "last_checked_at": "2026-12-23T01:53:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -600977,7 +600977,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:36+00:00",
-    "last_checked_at": "2026-12-22T04:03:36+00:00",
+    "last_checked_at": "2026-12-23T01:53:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -601046,7 +601046,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:36+00:00",
-    "last_checked_at": "2026-12-22T04:03:36+00:00",
+    "last_checked_at": "2026-12-23T01:53:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -603486,5 +603486,210 @@
     "content_updated_at": "2026-12-23T01:36:20+00:00",
     "path": "articles/google/2026/c05100c725de54f9b182",
     "classification_input_hash": "b3e5ea51a1adc6b9b6d55fc1c29ededf8a8513a14b10a948392c17572d011b6f"
+  },
+  "7b4439c3523c73605cdd": {
+    "id": "7b4439c3523c73605cdd",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Internal Model 2 Reinforcement Learning Safety Case (Redacted version)",
+    "description": null,
+    "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "canonical_url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "final_url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "aliases": [
+      "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/openai/undated/7b4439c3523c73605cdd",
+    "content_hash": "65b220f35c7b9ce2cba8d3eb3f0164e53a32ba0ba0be0d8961f23af62bbcf50d",
+    "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+    "file_path": "files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf",
+    "pages": 11,
+    "extraction_quality": {
+      "pages": 11,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+        "content_hash": "65b220f35c7b9ce2cba8d3eb3f0164e53a32ba0ba0be0d8961f23af62bbcf50d",
+        "path": "files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf",
+        "archived_at": "2026-12-23T01:53:24+00:00"
+      }
+    ],
+    "word_count": 4578,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-23T01:52:27+00:00",
+    "first_archived_at": "2026-12-23T01:53:24+00:00",
+    "last_checked_at": "2026-12-23T01:53:24+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/openai-safety-cases-update"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-23T01:53:24+00:00"
+    },
+    "content_updated_at": "2026-12-23T01:53:24+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "This safety case covers the main RL runs for this model."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-23T01:53:24+00:00",
+    "classification_input_hash": "64f9070e006eeca00851acb0f2fcabdf9e5fac45dba6a7548136f368961554be"
+  },
+  "050f18e81b2be1792bad": {
+    "id": "050f18e81b2be1792bad",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
+    "description": null,
+    "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "canonical_url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "final_url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "aliases": [
+      "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+    ],
+    "published_at": "2026-12-16",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/050f18e81b2be1792bad",
+    "content_hash": "1204514668489628d0505ad2f72ea71465dd5d7245583a99af953eb32d8c641e",
+    "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+    "file_path": "files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf",
+    "pages": 37,
+    "extraction_quality": {
+      "pages": 37,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+        "content_hash": "1204514668489628d0505ad2f72ea71465dd5d7245583a99af953eb32d8c641e",
+        "path": "files/5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a.pdf",
+        "archived_at": "2026-12-23T01:53:31+00:00"
+      }
+    ],
+    "word_count": 19257,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-23T01:52:27+00:00",
+    "first_archived_at": "2026-12-23T01:53:31+00:00",
+    "last_checked_at": "2026-12-23T01:53:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-23T01:53:31+00:00"
+    },
+    "content_updated_at": "2026-12-23T01:53:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "a stateful neuro-symbolic runtime monitor designed to mediate tool calls made by autonomous coding agents"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-23T01:53:31+00:00",
+    "classification_input_hash": "adcd9a70780c8bfe6b62ca8ccb117d55288f4fe787c0269fe4963e6b3378bf2c"
+  },
+  "99f382f9d8619db6f216": {
+    "id": "99f382f9d8619db6f216",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2611.11861",
+    "canonical_url": "https://arxiv.org/pdf/2611.11861",
+    "final_url": "https://arxiv.org/pdf/2611.11861",
+    "aliases": [
+      "https://arxiv.org/pdf/2611.11861"
+    ],
+    "published_at": "2026-11-09",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/99f382f9d8619db6f216",
+    "content_hash": "ddc8d57da1552f8959064c445d76242c0f3711d76283be0974be240b5c073199",
+    "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+    "file_path": "files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf",
+    "pages": 15,
+    "extraction_quality": {
+      "pages": 15,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+        "content_hash": "ddc8d57da1552f8959064c445d76242c0f3711d76283be0974be240b5c073199",
+        "path": "files/a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7.pdf",
+        "archived_at": "2026-12-23T01:53:49+00:00"
+      }
+    ],
+    "word_count": 7591,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-23T01:52:27+00:00",
+    "first_archived_at": "2026-12-23T01:53:49+00:00",
+    "last_checked_at": "2026-12-23T01:53:49+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "a70db27ea0e55013c623cb323f7c90aae1799c19a328fc7981de7e26441affb7",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "Google DeepMind",
+      "reason": "The author list is explicitly affiliated with Google DeepMind.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-23T01:53:49+00:00"
+    },
+    "content_updated_at": "2026-12-23T01:53:49+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We design a new synthetic evaluation dataset which uses random non-malicious actions as adversarial goals."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-23T01:53:49+00:00",
+    "classification_input_hash": "42fa97918e060c50d98f2ebef90ebb8cd0279c7f7d529263b85dc353fa01feac"
   }
 }

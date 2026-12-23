@@ -1,0 +1,68 @@
+{
+  "id": "7b4439c3523c73605cdd",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Internal Model 2 Reinforcement Learning Safety Case (Redacted version)",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+  "final_url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/7b4439c3523c73605cdd",
+  "content_hash": "65b220f35c7b9ce2cba8d3eb3f0164e53a32ba0ba0be0d8961f23af62bbcf50d",
+  "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+  "file_path": "files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+      "content_hash": "65b220f35c7b9ce2cba8d3eb3f0164e53a32ba0ba0be0d8961f23af62bbcf50d",
+      "path": "files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf",
+      "archived_at": "2026-12-23T01:53:24+00:00"
+    }
+  ],
+  "word_count": 4578,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-23T01:52:27+00:00",
+  "first_archived_at": "2026-12-23T01:53:24+00:00",
+  "last_checked_at": "2026-12-23T01:53:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/openai-safety-cases-update"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-23T01:53:24+00:00"
+  },
+  "content_updated_at": "2026-12-23T01:53:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This safety case covers the main RL runs for this model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-23T01:53:24+00:00",
+  "classification_input_hash": "64f9070e006eeca00851acb0f2fcabdf9e5fac45dba6a7548136f368961554be"
+}

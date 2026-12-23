@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**255 reports** · PDFs, original text and bilingual summaries
+**256 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -368,7 +368,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 54 reports</summary>
+<summary><strong>Undated</strong> · 55 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -395,6 +395,7 @@
 | Undated | [OpenAI Report: Monitoring Reward Hacking Through Chain of Thought and the Risk of Encouraging Obfuscation](../../../articles/openai/undated/8b00be44385b0bc24319/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/8b00be44385b0bc24319/files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) |
 | Undated | [First-Order Meta-Learning: Reptile's Method, Theory, and Few-Shot Evaluation](../../../articles/openai/undated/7f84fa715e690339a4bf/README.en.md) | Other | [PDF](../../../articles/openai/undated/7f84fa715e690339a4bf/files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf?raw=1) |
 | Undated | [FrontierScience: Two Tracks for Evaluating Expert-Level Scientific Reasoning](../../../articles/openai/undated/7bb0924e59cc780cc3b7/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/7bb0924e59cc780cc3b7/files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf?raw=1) |
+| Undated | [Internal Model 2 (IM2) Reinforcement Learning Safety Case (Redacted Version)](../../../articles/openai/undated/7b4439c3523c73605cdd/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/7b4439c3523c73605cdd/files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf?raw=1) |
 | Undated | [Fine-Tuning Language Models from Human Preferences: OpenAI's Reward Learning Technical Report](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf?raw=1) |
 | Undated | [Whisper: Robust Speech Recognition Through Large-Scale Weak Supervision](../../../articles/openai/undated/6c6daf70e2163515b32f/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/6c6daf70e2163515b32f/files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf?raw=1) |
 | Undated | [HealthBench Professional: A Technical Report on Evaluating Large Language Models Using Real Clinician Chats](../../../articles/openai/undated/69e6b4258c214d48d798/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/undated/69e6b4258c214d48d798/files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) |

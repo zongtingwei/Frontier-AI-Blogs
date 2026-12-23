@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**255 份报告** · PDF、原文与中英文摘要
+**256 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -368,7 +368,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 54 份报告</summary>
+<summary><strong>未标注日期</strong> · 55 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -395,6 +395,7 @@
 | 未标注日期 | [OpenAI报告：用思维链监控推理模型的奖励作弊及其导致隐蔽化的风险](../../../articles/openai/undated/8b00be44385b0bc24319/README.md) | 大模型 | [PDF](../../../articles/openai/undated/8b00be44385b0bc24319/files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) |
 | 未标注日期 | [一阶元学习算法报告：Reptile的方法、理论与少样本评估](../../../articles/openai/undated/7f84fa715e690339a4bf/README.md) | 其他 | [PDF](../../../articles/openai/undated/7f84fa715e690339a4bf/files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf?raw=1) |
 | 未标注日期 | [FrontierScience报告：专家级科学推理的双轨评测](../../../articles/openai/undated/7bb0924e59cc780cc3b7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/7bb0924e59cc780cc3b7/files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf?raw=1) |
+| 未标注日期 | [Internal Model 2（IM2）强化学习安全案例报告（删减版）](../../../articles/openai/undated/7b4439c3523c73605cdd/README.md) | 大模型 | [PDF](../../../articles/openai/undated/7b4439c3523c73605cdd/files/d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd.pdf?raw=1) |
 | 未标注日期 | [从人类偏好微调语言模型：OpenAI 奖励学习技术报告](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/README.md) | 大模型 | [PDF](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf?raw=1) |
 | 未标注日期 | [Whisper：通过大规模弱监督实现稳健语音识别](../../../articles/openai/undated/6c6daf70e2163515b32f/README.md) | 大模型 | [PDF](../../../articles/openai/undated/6c6daf70e2163515b32f/files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf?raw=1) |
 | 未标注日期 | [HealthBench Professional：基于真实临床医生对话的大语言模型评测基准技术报告](../../../articles/openai/undated/69e6b4258c214d48d798/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/69e6b4258c214d48d798/files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) |

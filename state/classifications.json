@@ -211910,5 +211910,62 @@
       },
       "reason": "The article is centrally about Gemini post-training, model behavior training, safety/alignment evaluations, and agent deployment — clearly llm. It also substantively covers concrete agent-based coding workflows and daily developer adoption/testing inside Google, supporting productivity. No biomedical content, so life-sciences is correctly excluded."
     }
+  },
+  "7b4439c3523c73605cdd": {
+    "input_hash": "64f9070e006eeca00851acb0f2fcabdf9e5fac45dba6a7548136f368961554be",
+    "source_content_hash": "65b220f35c7b9ce2cba8d3eb3f0164e53a32ba0ba0be0d8961f23af62bbcf50d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-23T01:59:46+00:00",
+    "result": {
+      "article_id": "7b4439c3523c73605cdd",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "This safety case covers the main RL runs for this model."
+      },
+      "reason": "A detailed model training safety case covering alignment training, evaluations, sandbox containment, and monitoring for an internal RL-trained model; entirely technical AI safety, no productivity or life-sciences content."
+    }
+  },
+  "050f18e81b2be1792bad": {
+    "input_hash": "adcd9a70780c8bfe6b62ca8ccb117d55288f4fe787c0269fe4963e6b3378bf2c",
+    "source_content_hash": "1204514668489628d0505ad2f72ea71465dd5d7245583a99af953eb32d8c641e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-23T01:59:46+00:00",
+    "result": {
+      "article_id": "050f18e81b2be1792bad",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a stateful neuro-symbolic runtime monitor designed to mediate tool calls made by autonomous coding agents"
+      },
+      "reason": "Technical report on an LLM-agent runtime security monitor, its architecture, adversarial evaluations, and coding-agent deployments; substantive agent/LLM safety engineering, not a productivity adoption guide or life-sciences work."
+    }
+  },
+  "99f382f9d8619db6f216": {
+    "input_hash": "42fa97918e060c50d98f2ebef90ebb8cd0279c7f7d529263b85dc353fa01feac",
+    "source_content_hash": "ddc8d57da1552f8959064c445d76242c0f3711d76283be0974be240b5c073199",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-23T01:59:46+00:00",
+    "result": {
+      "article_id": "99f382f9d8619db6f216",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We design a new synthetic evaluation dataset which uses random non-malicious actions as adversarial goals."
+      },
+      "reason": "Technical study of adaptive prompt injection attacks on frontier models using agentic swarm optimizers, with evaluations of model robustness; pure LLM security research, no other substantive subjects."
+    }
   }
 }
