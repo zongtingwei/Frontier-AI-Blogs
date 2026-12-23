@@ -10,7 +10,7 @@
   ],
   "title": "Anthropic’s alignment training interventions",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T06:19:50+00:00",
+  "last_attempt_at": "2026-12-23T01:36:24+00:00",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -71,12 +71,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3",
-  "word_count": 5870,
+  "content_hash": "a77f57fb853afd3163cfa2710852c542b38476fc8ff89959287092fb34f91b6f",
+  "word_count": 5952,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://alignment.anthropic.com/training/interventions",
-  "last_checked_at": "2026-12-22T06:19:55+00:00",
+  "last_checked_at": "2026-12-23T01:36:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -84,11 +84,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "We apply alignment training interventions to all three stages"
+    "llm": "We train our models in three main stages. First, we pretrain a model on a large corpus of data. Then, we steer the model’s behavior by conducting supervised fine-tuning"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T06:19:55+00:00",
-  "content_updated_at": "2026-12-22T06:19:55+00:00",
+  "content_updated_at": "2026-12-23T01:36:26+00:00",
   "path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb",
-  "classification_input_hash": "4bd060906ccc445ea27de12c0a0ca1150ca6ecbdf9e79549ae6a465b37e33d1c"
+  "classification_input_hash": "00c1c926666cd68ae6300afb0efa118abce0b1767b0b6255e38f5acff4dd440e"
 }

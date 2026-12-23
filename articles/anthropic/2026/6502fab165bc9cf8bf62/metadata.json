@@ -1,0 +1,96 @@
+{
+  "id": "6502fab165bc9cf8bf62",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:07+00:00",
+  "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22T18:04:55.418Z",
+  "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "published_at": "2026-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+  "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2605.04142",
+    "https://arxiv.org/abs/2607.01317",
+    "https://arxiv.org/abs/2611.23374",
+    "https://arxiv.org/abs/hep-th/0605206",
+    "https://doi.org/10.1103/PhysRevLett.112.131301",
+    "https://doi.org/10.1103/PhysRevLett.117.141801",
+    "https://github.com/bsafdi/axionMultiPhysics"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/bsafdi/axionMultiPhysics",
+      "label": "the code public"
+    },
+    {
+      "url": "https://doi.org/10.1103/PhysRevLett.112.131301",
+      "label": "previous work"
+    },
+    {
+      "url": "https://doi.org/10.1103/PhysRevLett.117.141801",
+      "label": "proposed"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-th/0605206",
+      "label": "axions from string theory"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.04142",
+      "label": "most robust prediction"
+    },
+    {
+      "url": "https://github.com/bsafdi/axionMultiPhysics",
+      "label": "axionMultiPhysics"
+    },
+    {
+      "url": "https://github.com/bsafdi/axionMultiPhysics",
+      "label": "sharing the code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.23374",
+      "label": "theory paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.01317",
+      "label": "this paper"
+    }
+  ],
+  "language": "en",
+  "content_hash": "8878e4dd34962241aa301f1cd6398f8deebb3ddf3cc02ada091dd29e95dfef1a",
+  "word_count": 5459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built *by* agents but also be built *for* agents",
+    "productivity": "It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/anthropic/2026/6502fab165bc9cf8bf62",
+  "classification_input_hash": "751313fb32e3dbc7cf6fcb58a36d0e8626d5010bc17c760c52af47b0bcc2dbcf"
+}

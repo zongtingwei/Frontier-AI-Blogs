@@ -1,0 +1,43 @@
+{
+  "id": "68813f6a65a1f9ab4926",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:12+00:00",
+  "url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "title": "Console API keys can now only view and test telemetry destinations",
+  "published_at": "2026-12-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+  "description": "To add, change, or delete a telemetry destination, you now use the Console, an admin sign-in to the ant CLI, or a service account's admin token instead of a Console API key.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ad3065550c7460dac027fee88ce5905c324cdbc27701e7cdcc17c0e7a525381e",
+  "word_count": 49,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To add, change or delete one, use OpenTelemetry settings in the Console, run ant auth login --admin --profile otel-setup as an admin, or use a service account’s org:admin token."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/anthropic/2026/68813f6a65a1f9ab4926",
+  "classification_input_hash": "d293a2d3a41af815bd727647fccbef74b2826def234f66770e097e4f745b1df2"
+}

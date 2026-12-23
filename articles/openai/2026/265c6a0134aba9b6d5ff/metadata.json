@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:33.799Z",
+  "sitemap_lastmod": "2026-12-22T19:02:07.980Z",
   "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
   "published_at": "2026-07-29",
-  "last_attempt_at": "2026-12-12T02:39:47+00:00",
+  "last_attempt_at": "2026-12-23T01:36:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
@@ -25,22 +25,22 @@
     "https://huggingface.co/datasets/magic-sword/arc_agi_3_public_demo_human_testing"
   ],
   "language": "en-US",
-  "content_hash": "d1f9b75444988703b3cfd58d48ed1c829fff8952171639d7391e789732827702",
-  "word_count": 1447,
+  "content_hash": "ea6dbc74ba8172d44fc96d7c8fa3395fc6cf190029c35ed570895dfd2daba998",
+  "word_count": 1367,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "turning on two API settings we use in ChatGPT and Codex—retained reasoning and compaction—tripled scores and cut output tokens by 6x on the public task set"
+    "llm": "turning on two API settings we use in ChatGPT and Codex—retained reasoning and compaction—tripled scores and cut output tokens by 6x"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
-  "last_checked_at": "2026-12-12T02:39:51+00:00",
+  "last_checked_at": "2026-12-23T01:36:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:16+00:00",
-  "content_updated_at": "2026-11-19T03:42:58+00:00",
+  "content_updated_at": "2026-12-23T01:36:53+00:00",
   "path": "articles/openai/2026/265c6a0134aba9b6d5ff",
   "feed_published_at": "2026-07-29",
   "aliases": [],
@@ -61,5 +61,5 @@
   "page_published_at": "2026-07-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "e59437e0244eae00fee574d004afe1d213238dc91ad16099526213d0fc5557d4"
+  "classification_input_hash": "b068cb0e049dcff4881da7e1078d8968b2e786637404a9fc004ee2c892fbf4ed"
 }

@@ -1,30 +1,29 @@
 ---
 article_id: aec434a838fad6164b10
-source_content_hash: 57ec631aa509acc76e23008bd763194fed2edf303a95978e7c36bde7b9dddc56
-source_summary_hash: 67a396d57011907c16451f0711cb0ec0fbc90ce6c503a21b9ef2a0447d450fdf
-generated_at: '2026-11-13T10:46:23+00:00'
+source_content_hash: 4c4fc8c8d04374a9288ef08709ae9f1791c5fbb6a82488e3519862d74a467370
+source_summary_hash: c8ae472f65acb5de6e531ca71081eb0a52ab1f359bd91c944edf1aae04d6aeef
+generated_at: '2026-12-23T01:40:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: These results were demonstrated on one protein, sfGFP, and one cell-free
-  protein synthesis (CFPS) system.
+source_anchor: achieved a 40% reduction in protein production cost
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: 3760fd334cc7b56ff69de6c2349fd8dd0f35d90940dcb2e729b96f7308950631
+  checked_at: '2026-12-23T01:41:41+00:00'
+  input_hash: 053e065b5fe72890e0b4d5ab23e7a9ab25e48fde0bc609febb206f831cdcd66f
 ---
 
-# GPT‑5 lowers the cost of cell-free protein synthesis
+# GPT-5 lowers the cost of cell-free protein synthesis
 
-OpenAI and Ginkgo Bioworks connected GPT‑5 to an automated cloud lab to optimize cell-free protein synthesis through a design-execute-feedback loop. Six rounds of wet-lab experiments tested over 36,000 reaction formulations across 580 automated plates; officially, after receiving relevant papers and tools, the model cut protein production cost by 40% versus the previous best baseline and reagent cost by 57% within three experimental rounds. The system also found formulations suited to high-throughput, low-oxygen conditions, with programmatic checks ensuring experiments were executable.
+OpenAI partnered with Ginkgo Bioworks to connect GPT-5 to a cloud-automated wet lab for closed-loop optimization of cell-free protein synthesis (CFPS). Across six closed-loop rounds, the system ran over 36,000 unique reaction combinations on 580 automated plates. After three experimental rounds and two months, with access to computers, browsers, and relevant papers, GPT-5 cut protein production cost by 40% versus the prior best baseline (57% improvement in reagent costs) and proposed reaction combinations more tolerant of the automated lab's low-oxygen conditions.
 
 ## Practical use
 
-Offers a wet-lab-validated reference for automated experiment design, showing how to combine model reasoning, batch experiments, result feedback, and cost targets to optimize biological processes.
+Explains how the lab-in-the-loop architecture (programmatic checks of experiment executability, batch design, result feedback) can optimize bioprocesses like CFPS that are complex and hard to optimize intuitively; notes that small changes to buffer, energy regeneration components, and polyamines matter greatly, and that when costs are dominated by lysate and DNA, boosting yield is the best lever—useful reference for designing automated experiment workflows.
 
 ## Evidence and limitations
 
-Results were validated only on one protein, sfGFP, and one cell-free synthesis system; oxygenation, reaction geometry, and scale may affect the gains, and protocol refinement and reagent handling still require human oversight—this does not demonstrate clinical efficacy or general industrial cost reduction.
+Results were validated only on sfGFP and one CFPS system, so generalization to other proteins and systems is unproven; some improvements are sensitive to oxygenation and reaction geometry; protocol changes and reagent handling still need human oversight, and the cost reduction is a company-reported figure.
 
 [Source](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost)

@@ -4,14 +4,14 @@
 
 Published: 2026-12-21
 
-The blog introduces a WebMCP scenario where a customer's dot and a website agent collaborate across two visits to complete a booking using the message_agent tool: the first visit returns a conversation_id to save the request, and the next day the dot returns with that ID; the website verifies visit permissions, checks availability, and sends back a booking link. At checkout, the website verifies the customer's authorization terms, and if charges or terms mismatch, the dot must request confirmation again, with retries returning the same booking to avoid duplicates. The blog also recommends A/B testing to observe completion rates, whether the dot respects customer terms, and whether retries cause duplicate bookings or charges.
+This post walks through a WebMCP-based example where a website's agent collaborates with a customer's dot across two visits to complete a booking. The dot records the customer's conditions (after 5pm Thursday and no fees), and on the first visit, when no slots are available, it saves the request and a conversation ID; on the next day it uses that ID to restore context and re-query live availability, completing the booking when an open slot matches the conditions, with any fee requiring renewed customer approval. The post shows how to register the `message_agent` tool and notes that the robots.txt should allow crawling of the business-hours page.
 
 ## Practical use
 
-Shows website developers how to design sessions that assistants can continue: save requests, return a session ID, verify access permissions and authorization, and use explicit wording (e.g., 'Thursday evening is fully booked') to distinguish one-time from ongoing answers, reducing user drop-off and duplicate bookings.
+Shows website developers how to design agents that save initial requests, verify dot access permissions, avoid duplicate bookings and double charges, and use A/B testing and conversation logs to assess quality of success beyond completion rate.
 
 ## Evidence and limitations
 
-This is an introductory blog demonstrated with scripted browser tests, with no real user data. Registering WebMCP tools does not guarantee an assistant will call them; effectiveness must be validated through A/B testing and conversation analysis, and the causal link between repeat visits and completion rates is only indicative.
+The content is based on a scripted browser demo in the blog (with conversation ID c42 in the demo); WebMCP is a proposed browser API. Registering a tool does not guarantee the assistant will call it, and the metric analysis in the post is the author's suggestion, not measured results.
 
 [Source](https://developers.openai.com/blog/webmcp-with-dots)

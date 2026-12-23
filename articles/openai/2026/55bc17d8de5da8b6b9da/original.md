@@ -24,11 +24,15 @@ We evaluate frontier agents across all three modes. In the **‘exploit’** mod
 
 EVMbench also reveals interesting differences in model behavior across tasks. Agents perform best in the exploit setting, where the objective is explicit: continue iterating until funds are drained. In contrast, performance is weaker on detect and patch tasks. In **‘detect’**, agents sometimes stop after identifying a single issue rather than exhaustively auditing the codebase. In **‘patch’**, maintaining full functionality while removing subtle vulnerabilities remains challenging.
 
+## Limitations
+
 EVMbench does not represent the full difficulty of real-world smart contract security. The vulnerabilities included were drawn from Code4rena auditing competitions. While these are realistic and high-severity, many heavily deployed and widely used crypto contracts undergo significantly more scrutiny and may be harder to exploit.
 
 Our grading system is robust but imperfect. In **‘detect’** mode, we check whether the agent finds the same vulnerabilities identified by human auditors. If the agent identifies additional issues, we do not currently have a reliable way to determine whether they represent true vulnerabilities that humans missed or false positives.
 
 There are also structural limitations in the **‘exploit’** setting. Transactions are replayed sequentially in the grading container, so behaviors that depend on precise timing mechanics are out of scope. The chain state is a clean local Anvil instance rather than a fork of mainnet, and we currently support only single-chain environments. In some cases this requires mock contracts instead of mainnet deployments.
+
+## Why this matters
 
 Smart contracts secure billions of dollars in assets, and AI agents are likely to be transformative for both attackers and defenders. Measuring model capability in this domain helps track emerging cyber risks and highlights the importance of using AI systems defensively to audit and strengthen deployed contracts.
 

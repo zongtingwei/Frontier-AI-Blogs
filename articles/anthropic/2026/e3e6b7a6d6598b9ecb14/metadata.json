@@ -1,0 +1,58 @@
+{
+  "id": "e3e6b7a6d6598b9ecb14",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:07+00:00",
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22T20:55:46.036Z",
+  "title": "OSS Scanner: Early results and updates",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "published_at": "2026-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "description": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/oss-scanner"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/oss-scanner",
+      "label": "our public repository"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ddc197b1b2edc5224845b9f4299f4b080709f7cdfcb05262d24643934b560f7a",
+  "word_count": 3360,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too.",
+    "productivity": "OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14",
+  "classification_input_hash": "a42648038d26cb13e49126d22926c697a21ad60f1c0aab8cd5ec65bd78f59e5d"
+}

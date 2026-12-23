@@ -4,14 +4,14 @@
 
 Published: 2025-12-18
 
-The article introduces 13 chain-of-thought monitorability evaluations spanning 24 environments, grouped into intervention, process, and outcome properties, examining both monitor and monitored models. In the reported experiments, reading the chain of thought was generally more effective than observing only actions and answers; longer reasoning and post-hoc probing also tended to help, and two frontier RL training runs showed no clear monitorability decline. Near the tested capability levels, smaller models could trade added reasoning for better monitorability, at the cost of more inference compute or slightly reduced capability.
+OpenAI proposes a framework for evaluating chain-of-thought monitorability, consisting of 13 evaluations with 24 environments, grouped into three archetypes: intervention, process, and outcome properties. The study finds that most mainstream frontier reasoning models are fairly monitorable, and that monitoring chains of thought is clearly better than monitoring only behavior and final outputs in nearly all scenarios; monitorability increases the longer a model thinks, and current frontier-scale RL training did not noticeably reduce monitorability. When deploying at low reasoning effort, a smaller model at higher reasoning effort can be used to gain monitorability at the cost of extra inference compute, which the authors call the "monitorability tax."
 
 ## Practical use
 
-Provides an actionable taxonomy for evaluating agent oversight schemes and a research reference for weighing model scale, reasoning budget, and monitoring signals.
+Shows how the three types of monitorability evaluations are designed and their main findings, useful for building an evaluation system for reasoning-model chain-of-thought monitoring; the "monitorability tax" and follow-up-questioning practices offer references for trading off capability against monitoring when deploying.
 
 ## Evidence and limitations
 
-The RL conclusions come from only two training runs, and scale experiments trained each model once with in-distribution-biased capability evaluation. Benchmark realism, evaluation awareness, and uncovered behaviors limit extrapolation; chain-of-thought monitoring is not a complete or reliable safety guarantee.
+RL results come from only two training runs and are indicative only; monitorability loss at larger RL scale cannot be ruled out, pretraining-scale experiments trained each model once without accounting for training variance, and capability evaluation is limited to in-distribution tasks like math, science, and coding. The evaluations are controlled benchmarks that may suffer from insufficient realism or evaluation awareness, so results may not generalize to detecting real-world misbehavior; follow-up questioning was a preliminary experiment exploring only a few question formats.
 
 [Source](https://openai.com/index/evaluating-chain-of-thought-monitorability)

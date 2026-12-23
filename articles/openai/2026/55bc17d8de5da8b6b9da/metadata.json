@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:52.949Z",
+  "sitemap_lastmod": "2026-12-22T19:02:04.160Z",
   "title": "Introducing EVMbench",
   "published_at": "2026-02-18",
-  "last_attempt_at": "2026-12-13T10:05:20+00:00",
+  "last_attempt_at": "2026-12-23T01:36:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-evmbench",
@@ -24,25 +24,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "96f218b99ef246e4e7bbcb37c161ad3091fad85784da30cf556ee5affcc8949d",
-  "word_count": 1015,
+  "content_hash": "f0fd6c1a1c67f2c0ff8b0fc3a4042b78d1c1022f40de39c5b1d90715f86a7c42",
+  "word_count": 980,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "EVMbench evaluates three capability modes:"
+    "llm": "GPT‑5.3‑Codex running via Codex CLI achieves a score of 71.0%"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-evmbench",
-  "last_checked_at": "2026-12-13T10:05:23+00:00",
+  "last_checked_at": "2026-12-23T01:37:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:11+00:00",
-  "content_updated_at": "2026-11-13T05:07:11+00:00",
+  "content_updated_at": "2026-12-23T01:37:00+00:00",
   "path": "articles/openai/2026/55bc17d8de5da8b6b9da",
   "feed_published_at": "2026-02-18",
-  "classification_input_hash": "5237a3ac5630e1b48a915d0a3b87dc6e92cc65a2571374a3a575653c4b253532",
   "aliases": [],
   "resource_links": [
     {
@@ -56,5 +55,6 @@
   ],
   "page_published_at": "2026-02-18",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "90359f35f1b749ff0f4fb313ee538865ccf96cd61b47a3cb4d5b098bd9194dc3"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:18.752Z",
+  "sitemap_lastmod": "2026-12-22T19:01:58.400Z",
   "title": "Advancing computer use with Ironclad",
   "published_at": "2026-10-06",
-  "last_attempt_at": "2026-12-15T16:54:39+00:00",
+  "last_attempt_at": "2026-12-23T01:36:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7",
-  "word_count": 1108,
+  "word_count": 1067,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-  "last_checked_at": "2026-12-15T16:54:42+00:00",
+  "last_checked_at": "2026-12-23T01:36:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

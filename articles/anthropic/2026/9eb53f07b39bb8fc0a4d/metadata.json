@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-12-21",
   "title": "Getting the most out of Opus 5.6",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "last_attempt_at": "2026-12-23T01:36:21+00:00",
   "published_at": "2026-12-21",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -25,26 +25,26 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "4233dc1dd649f00a7c8918519f23fa8de2eae10b8e127be5c5fd43f4b7d86c8c",
+  "content_hash": "0bcd565f6319f0ca6dd53552923a58400871abc86e6362298356f3f9b8a18d1f",
   "word_count": 5372,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
-  "last_checked_at": "2026-12-22T04:01:04+00:00",
+  "last_checked_at": "2026-12-23T01:36:23+00:00",
   "last_error": null,
-  "etag": "W/\"bd9a4d716906c770a8f4afe974ef2196\"",
+  "etag": "W/\"17e04a6752c5d6e062665f64670408e0\"",
   "http_last_modified": null,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "It built a basic engine in minutes, then played it against itself and trained a small neural network on those games that judged positions better than its own hand-written rules.",
-    "productivity": "We'll also share what we've learned about prompting Opus 5.6, like why you should plan on sending a follow-up prompt and how to stop it from testing too much."
+    "llm": "It built a basic engine in minutes, then played it against itself and trained a small neural network on those games",
+    "productivity": "Here's an example of what you could put in your CLAUDE.md"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:04+00:00",
-  "content_updated_at": "2026-12-22T04:01:04+00:00",
+  "content_updated_at": "2026-12-23T01:36:23+00:00",
   "path": "articles/anthropic/2026/9eb53f07b39bb8fc0a4d",
-  "classification_input_hash": "83bb7b85594df74b4d6bf34d57fcf79d091b104dfbcb533bb67ded42871ad0cd"
+  "classification_input_hash": "98510b85b4f6dfa1d71aef36b0f0714fd7749b59ca71d7175a9aab5ae5246b49"
 }

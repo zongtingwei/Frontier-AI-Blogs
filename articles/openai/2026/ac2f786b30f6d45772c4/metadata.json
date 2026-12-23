@@ -11,13 +11,13 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:33.588Z",
+  "sitemap_lastmod": "2026-12-22T19:02:02.909Z",
   "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
   "published_at": "2026-11-24",
   "aliases": [],
   "feed_published_at": "2026-11-24",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T16:54:23+00:00",
+  "last_attempt_at": "2026-12-23T01:36:42+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
   "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -63,12 +63,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-24",
-  "content_hash": "35d556011d82733a3f90d7d92093b0753c80b749a539e3633512417120b46b23",
-  "word_count": 4662,
+  "content_hash": "5da5b4fc7a7a13320414d3b31ac5fddd79196d86879238a2fad6de293bdd9da9",
+  "word_count": 4476,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-  "last_checked_at": "2026-12-15T16:54:26+00:00",
+  "last_checked_at": "2026-12-23T01:36:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -77,12 +77,12 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools",
+    "llm": "our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models",
     "life-sciences": "We tested 322 minibinders against 5 targets in the lab. Of those, 35 (10.9%) tested positive for binding to their intended target."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:42:47+00:00",
-  "content_updated_at": "2026-12-15T16:54:26+00:00",
+  "content_updated_at": "2026-12-23T01:36:44+00:00",
   "path": "articles/openai/2026/ac2f786b30f6d45772c4",
-  "classification_input_hash": "9ac90ad299704e5c6ee771cafc5276848dd8169f30e7f3e7995d62d9c24b1e21"
+  "classification_input_hash": "9fed3fc2398b135d568f3b62490132f00b796bfbe7ccf94c62dade75fed5ad42"
 }

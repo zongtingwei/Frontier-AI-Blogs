@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-12-14T21:45:36.431Z",
+  "sitemap_lastmod": "2026-12-22T18:27:52.101Z",
   "title": "A practical guide to building with GPT‑5",
   "published_at": "2026-01-15",
   "feed_published_at": "2026-01-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-15T06:05:24+00:00",
+  "last_attempt_at": "2026-12-23T01:36:57+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
   "description": "A practical guide for startups on migrating to the Responses API, designing agents, tuning prompts, steering GPT-5 models, and building reliable AI workflows.",
@@ -26,7 +26,7 @@
   "language": "en-US",
   "page_published_at": "2026-01-15",
   "content_hash": "9144eeca427559c25da4c66ebd2796aa607552609a9cf5e82965dff075d8f30d",
-  "word_count": 1449,
+  "word_count": 1369,
   "tags": [
     "llm",
     "productivity"
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
-  "last_checked_at": "2026-12-15T06:05:28+00:00",
+  "last_checked_at": "2026-12-23T01:37:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

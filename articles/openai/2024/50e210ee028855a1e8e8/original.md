@@ -37,9 +37,11 @@ People around the world are embracing generative AI to create and edit images, v
 
 At OpenAI, we’re addressing this challenge in two ways: first, by joining with others to adopt, develop and promote an open standard that can help people verify the tools used for creating or editing many kinds of digital content, and second, by creating new technology that specifically helps people identify content created by our own tools.
 
+## Contributing to authenticity standards
+
 The world needs common ways of sharing information about how digital content was created. Standards can help clarify how content was made and provide other information about its origins in a way that’s easy to recognize across many situations — whether that content is the raw output from a camera, or an artistic creation from a tool like DALL·E 3.
 
-Today, OpenAI is joining the Steering Committee of C2PA – the Coalition for Content Provenance and Authenticity. C2PA is a widely used standard for digital content certification, developed and adopted by a wide range of actors including software companies, camera manufacturers, and online platforms. C2PA can be used to prove the content comes a particular source. <sup>We look forward to contributing to the development of the standard, and we regard it as an important aspect of our approach.</sup>
+Today, OpenAI is joining the Steering Committee of C2PA – the Coalition for Content Provenance and Authenticity. C2PA is a widely used standard for digital content certification, developed and adopted by a wide range of actors including software companies, camera manufacturers, and online platforms. C2PA can be used to prove the content comes a particular source.<sup>[1](https://openai.com#citation-bottom-1)</sup> We look forward to contributing to the development of the standard, and we regard it as an important aspect of our approach.
 
 Earlier this year we began adding C2PA metadata to all images created and edited by DALL·E 3, our latest image model, in ChatGPT and the OpenAI API. We will be integrating C2PA metadata for Sora, our video generation model, when the model is launched broadly as well.
 
@@ -48,6 +50,8 @@ Earlier this year we began adding C2PA metadata to all images created and edited
 People can still create deceptive content without this information (or can remove it), but they cannot easily fake or alter this information, making it an important resource to build trust. As adoption of the standard increases, this information can accompany content through its lifecycle of sharing, modification, and reuse. Over time, we believe this kind of metadata will be something people come to expect, filling a crucial gap in digital content authenticity practices.
 
 To drive adoption and understanding of provenance standards - including C2PA - we are joining Microsoft in [launching a societal resilience fund(opens in a new window)](https://blogs.microsoft.com/on-the-issues/?p=66183). This $2 million fund will support AI education and understanding, including through organizations like [Older Adults Technology Services from AARP(opens in a new window)](https://oats.org/), [International IDEA(opens in a new window)](https://www.idea.int/), and [Partnership on AI(opens in a new window)](https://partnershiponai.org/).
+
+## What we are building: new tools to identify content created by our services
 
 In addition to our investments in C2PA, OpenAI is also developing new provenance methods to enhance the integrity of digital content. This includes implementing tamper-resistant watermarking – marking digital content like audio with an invisible signal that aims to be hard to remove – as well as detection classifiers – tools that use artificial intelligence to assess the likelihood that content originated from generative models. These tools aim to be more resistant to attempts at removing signals about the origin of content.
 
@@ -58,6 +62,8 @@ Understanding when and where a classifier may underperform is critical for those
 ![An image demonstrating the augmentations in what happens well and not so well with the technology.](https://images.ctfassets.net/kftzwdyauwt9/6v43aNfwj7nQHVmPWuxz7J/0de172e33be7e354792a29fc97b8ab2d/light.png?w=3840&q=90&fm=webp)
 
 In addition, we’ve also incorporated audio watermarking into Voice Engine, our custom voice model, which is currently in a limited research preview. We are committed to continuing our research in these areas to ensure that our advancements in audio technologies are equally transparent and secure.
+
+## What’s next for content authentication
 
 While technical solutions like the above give us active tools for our defenses, effectively enabling content authenticity in practice will require collective action. For example, platforms, content creators, and intermediate handlers need to facilitate retaining metadata in order to enable transparency for the ultimate content consumer about the source of the content.
 

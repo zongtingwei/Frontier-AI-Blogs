@@ -16,6 +16,8 @@ Benchmarks rarely measure AI models in isolation. They also measure less visible
 
 *With the official harness, GPT‑5.6 Sol scored 13.3% on the ARC-AGI-3 public set. With retained reasoning and compaction, it scored 38.3%. Scores measure Relative Human Action Efficiency (RHAE*(opens in a new window)*)*—*a metric comparing model performance to a human baseline. Based on official gameplay logs*(opens in a new window)*, we estimate the average human tester scored 48%. Models are not told how they will be scored, and cannot see their score throughout*—*actions only return a text representation of each frame and what level they are on.*
 
+## ARC-AGI-3
+
 ARC-AGI-3 is a benchmark designed to measure how well AI agents learn and reason. Agents explore unfamiliar 2D games and infer how they work without explicit instructions. You can play 25 demo games at [arcprize.org/tasks(opens in a new window)](https://arcprize.org/tasks).
 
 ARC-AGI-3 uses an intentionally generic harness, without tools or special features. ARC’s reasoning was that a simple harness makes model shortcomings more visible and makes model comparisons more fair. Commercial developers, by contrast, optimize harnesses for each model’s features and quirks.
@@ -36,6 +38,8 @@ Second, we saw that the harness used a rolling truncation window, causing older 
 
 Together, these two features of the harness—discarding reasoning and rolling truncation—helped explain why GPT‑5.6 Sol was struggling to learn over time.
 
+## Agents do best when they remember what they’ve done
+
 Our models are trained to think with private reasoning messages before they output replies or tool calls. These private thinking messages are retained as part of the conversation history. If a conversation grows too long, we summarize it and continue.
 
 This is how our models are trained, and also how they are deployed in ChatGPT and Codex. To better match our production setup, we implemented the ARC-AGI-3 harness with our [Responses API(opens in a new window)](https://developers.openai.com/blog/responses-api). Our API makes it easy to manage context: for GPT‑5.6, passing the previous response ID automatically retains reasoning across tool calls and turns.
@@ -55,6 +59,8 @@ To illustrate the effect of retaining reasoning and enabling compaction, here’
 *The two central columns depict how the model context window is used differently by each harness. With better memory of its past, GPT‑5.6 Sol thinks less per action and proceeds much faster. Note: our implementation uses a limit of 175,000 tokens instead of characters, but this ends up being quite similar, as the vast majority of text is action grids which are tokenized at a 1:1 ratio by our tokenizer.*
 
 Together, retaining reasoning and compaction allow GPT‑5.6 Sol (max) to achieve roughly 3x the score with 6x fewer output tokens.
+
+## Conclusion and recommendations
 
 We hope these experiments serve as a reminder that evals rarely measure models in isolation—they also measure a bundle of less visible choices about API settings, harness design, and prompting. This isn’t the first time we’ve been surprised by low scores on a public benchmark and then discovered that the eval runner was using a generic harness that dropped reasoning messages.
 

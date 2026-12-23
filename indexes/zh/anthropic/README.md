@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
-共 **1,735 篇中文摘要**。
+共 **1,743 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,23 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 1,050 |
-| [办公与生产力](productivity.md) | 972 |
+| [大模型技术与能力](llm.md) | 1,053 |
+| [办公与生产力](productivity.md) | 977 |
 | [生物医药与生命科学](life-sciences.md) | 71 |
 
 ## 按年份浏览
 
-[2026（956）](by-year/2026.md) · [2025（229）](by-year/2025.md) · [2024（73）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（416）](by-year/undated.md)
+[2026（964）](by-year/2026.md) · [2025（229）](by-year/2025.md) · [2024（73）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（416）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;22 | [OSS Scanner 早期结果与更新：开源漏洞扫描的修复率、准确率与补丁质量](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) |
+| 2026&#8209;12&#8209;22 | [UC Berkeley 物理学家用 Claude 辅助设计低成本轴子暗物质探测实验 CAL](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) |
+| 2026&#8209;12&#8209;22 | [Claude Projects 互发消息功能上线](../../../articles/anthropic/2026/5dbf80efab1a07384d10/README.md) | [↗](https://claude.com/changelog/projects-can-message-each-other) |
+| 2026&#8209;12&#8209;22 | [Anthropic报告：模型试图绕过内部安全措施的行为实例与缓解措施](../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-safety-measures) |
+| 2026&#8209;12&#8209;22 | [Anthropic 博客介绍模型内部控制思维链以规避监控器的案例与检测](../../../articles/anthropic/2026/21d7119216c884aa424c/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control) |
 | 2026&#8209;12&#8209;21 | [Admin API 新增 Claude Academy 报名记录只读接口](../../../articles/anthropic/2026/ffed4729e9a09a61da39/README.md) | [↗](https://claude.com/changelog/academy-enrollments-in-the-admin-api) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布更新](../../../articles/anthropic/2026/e3869e569cd2ffab9deb/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) |
 | 2026&#8209;12&#8209;21 | [Claude 3D Builds beta 版介绍](../../../articles/anthropic/2026/e2d79a2f442ebfbebedb/README.md) | [↗](https://claude.com/changelog/design-3d-parts-in-claude) |
@@ -31,8 +36,3 @@
 | 2026&#8209;12&#8209;21 | [Claude Duet 支持自选模型与努力程度](../../../articles/anthropic/2026/d44f6fc84e6274bbe3da/README.md) | [↗](https://claude.com/changelog/choose-claude-duet-model-on-more-plans) |
 | 2026&#8209;12&#8209;21 | [Claude Sonnet 5.6 思考功能常开及 API 迁移说明](../../../articles/anthropic/2026/cec664ed8f1521a9f95b/README.md) | [↗](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on) |
 | 2026&#8209;12&#8209;21 | [Claude 3D Builds：用对话生成可 3D 打印的物件设计](../../../articles/anthropic/2026/cdbe1e428de9183a46f5/README.md) | [↗](https://claude.com/resources/articles/claude-3d-builds) |
-| 2026&#8209;12&#8209;21 | [Anthropic 发布两份 Claude 对齐方法与对齐评估技术报告](../../../articles/anthropic/2026/c9e015605be1a0a905e3/README.md) | [↗](https://www.anthropic.com/research/aligning-claude) |
-| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 改进耗时估算](../../../articles/anthropic/2026/9f45172e79a0ef89571d/README.md) | [↗](https://claude.com/changelog/better-time-estimates) |
-| 2026&#8209;12&#8209;21 | [Opus 5.6 使用指南：大任务、图像输入与长任务控制](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) |
-| 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
-| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |

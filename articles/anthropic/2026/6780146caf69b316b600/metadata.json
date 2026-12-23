@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:24+00:00",
+  "last_attempt_at": "2026-12-23T01:36:39+00:00",
   "title": "Rust SDK for the Claude API is now available",
   "published_at": "2026-12-16",
   "date_source": "visible_article_header",
@@ -25,7 +25,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/rust-sdk-for-claude-api",
-  "last_checked_at": "2026-12-22T04:01:26+00:00",
+  "last_checked_at": "2026-12-23T01:36:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -1,22 +1,28 @@
 ---
 article_id: dcb04574301fb527601c
-source_content_hash: 0b4ef7745957371dedf3a6930dd212398775b84085f5e759f6b755d64d94f176
-generated_at: '2026-11-13T07:38:19+00:00'
+source_content_hash: 2c2d8f3af434130013eb0e6c906bfaf3132e5e0382b145c49642acafb6250f61
+generated_at: '2026-12-23T01:39:58+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 31896840c801d0
-source_anchor: In our experiments, RBR-trained models demonstrated safety performance
-  comparable to those trained with human feedback.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2c2d8f3af434130013eb
+source_anchor: Rule-Based Rewards (RBRs) that aligns models to behave safely without
+  extensive human data collection
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-23T01:39:57+00:00'
+  source_content_hash: 2c2d8f3af434130013eb0e6c906bfaf3132e5e0382b145c49642acafb6250f61
+  reading_scope: full_text
 ---
 
-# 用基于规则的奖励改善模型安全行为
+# 基于规则的奖励（RBR）改进模型安全行为
 
-文章介绍基于规则的奖励 RBR：把期望行为拆成可评分的命题，由固定语言模型评分，再用少量样本拟合线性奖励，与有用性奖励共同参与强化学习。官方实验报告，该方法达到与人类反馈训练相近的安全表现，减少对安全请求的误拒，且未损害常见能力基准指标。文章强调规则便于随政策更新，但主观质量判断仍可结合人类反馈。
+OpenAI介绍Rule-Based Rewards（RBR）方法：先定义关于模型回答的简单命题（如是否含道歉、是否评判用户、是否照做请求），由规则组合成评分标准，再由固定语言模型按规则打分，拟合线性模型后与仅帮助性奖励模型结合，作为PPO训练中的附加信号。实验显示RBR训练的模型安全表现与人工反馈训练相当，减少对安全请求的误拒（overrefuse），且不影响常见能力基准，大幅降低人工数据需求；安全策略变化时可通过增改规则快速更新。博客介绍GPT-4发布以来安全体系已包含RBR，并设计了硬拒绝、软拒绝、正常配合三类响应行为。
 
-**阅读价值：**为将明确的安全规范转化为训练信号、同时评估安全拒绝与正常响应的权衡提供方法参考。
+**阅读价值：**可用于了解如何在RLHF流程中用规则化奖励替代重复人工标注来训练安全行为；其中的三类响应类型设计和命题—规则映射示例，可作为设计对话安全策略与奖励规则的参考模板；也说明了RBR适合规则明确的任务、可与人反馈结合覆盖主观维度。
 
-**证据与限制：**结果来自文中实验，不能保证所有场景安全；评分模型可能传递偏差，主观任务较难规则化，文中还计划开展更广泛消融与人类评估。
+**证据与限制：**安全表现对比来自OpenAI自己的实验与评测框架（helpfulness-harmfulness权衡曲线），属企业自报结果；RBR不适用于写作质量等主观任务，需与人反馈结合。博客指出将安全检查由人转为AI可能减少人工监督、若用有偏模型提供奖励可能放大偏差，需谨慎设计规则以保证公平准确。作者补充提到后续还需更多消融实验、合成数据规则开发与人类评估验证。
 
 [原文](https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards)

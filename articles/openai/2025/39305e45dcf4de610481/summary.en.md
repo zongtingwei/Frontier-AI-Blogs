@@ -1,30 +1,30 @@
 ---
 article_id: 39305e45dcf4de610481
-source_content_hash: eb563570b60f0423a252f4781d3fa0520d5c0ae0af3f01e4666cb9a38bdc5578
-source_summary_hash: d5d74cbda0941a5ca8784e488ff2983f6817a20b56d75529f24f3aff14e54b06
-generated_at: '2026-11-13T10:49:39+00:00'
+source_content_hash: 3b2db1ad1777a84ff5fc3b77cddec3eec3c3556021ace8c768143ff435094ac6
+source_summary_hash: 65633cc70cbca4837e81ad14dc007562b29e02d90d5e1f48712bc47c0689260a
+generated_at: '2026-12-23T01:40:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: standard training and evaluation procedures reward guessing over acknowledging
-  uncertainty.
+source_anchor: language models hallucinate because standard training and evaluation
+  procedures reward guessing over acknowledging uncertainty
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: f6902b8e2ce40efd4a4dee80b63c304c9d2c1e5807d86b677a8586d0df4b3c18
+  checked_at: '2026-12-23T01:41:46+00:00'
+  input_hash: 1a4924cfc955eee2d6f26d033bb86d45a520a443dd6960fc9521442432bb8719
 ---
 
 # Why language models hallucinate
 
-The article explains hallucinations through statistical learning and evaluation incentives: pretraining struggles to infer low-frequency arbitrary facts from language patterns alone, while accuracy-only scoring rewards guessing under uncertainty. Using SimpleQA, it shows higher accuracy can come with more errors, and argues evaluations should separately credit correct answers, penalize confident errors, and reward appropriately expressed uncertainty, calling for changes to mainstream benchmark rules.
+An OpenAI research paper argues that language models hallucinate because standard training and evaluation procedures reward guessing over acknowledging uncertainty. Benchmarks scored only on accuracy encourage guessing: in SimpleQA, OpenAI o4-mini scored 24% accuracy with a 75% error rate, while gpt-5-thinking-mini scored 22% accuracy with a 52% abstention rate and only a 26% error rate. The paper also traces hallucinations to next-token pretraining: regular patterns like spelling fade with scale, but arbitrary low-frequency facts such as pet birthdays cannot be predicted from patterns.
 
 ## Practical use
 
-Provides a reference for designing factuality evaluations: track error and abstention rates alongside accuracy, so score gains from more guessing are not mistaken for improved reliability.
+Helps readers understand the statistical mechanisms and evaluation-incentive problems behind hallucinations, and can inform benchmark scoring that penalizes confident errors and gives partial credit for appropriate expressions of uncertainty. It also clarifies common misconceptions, such as the ideas that hallucinations are inevitable or that raising accuracy alone would eliminate them.
 
 ## Evidence and limitations
 
-This is a blog interpretation of related research without full proofs or experimental details. The SimpleQA comparison is a specific benchmark that may not generalize; changing scoring incentives is a proposal, not a validated way to eliminate hallucinations.
+The main claims come from OpenAI's research paper and official analysis, offering mechanistic explanation and evaluation-design suggestions whose effects depend on whether mainstream benchmark scoring is actually reformed. The SimpleQA figures are officially reported model comparisons and do not represent performance across all benchmarks or real-world usage.
 
 [Source](https://openai.com/index/why-language-models-hallucinate)

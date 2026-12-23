@@ -1,30 +1,30 @@
 ---
 article_id: f484173e297645d80805
-source_content_hash: 41600ef544df2699f5283f50f24d5c13f16326cba574631de59b01ad5130d694
-source_summary_hash: bf9ad79a61578f5462129fcf536d804b8b7dc567d9be3f1b41c7a12f67c0e6cc
-generated_at: '2026-11-13T10:45:50+00:00'
+source_content_hash: 4de0972587f1cb1e690c24ab82824e35cee4ef6518f4b4b4be6a6e833fac95b3
+source_summary_hash: 4a9f95261e48f7a12809fd60cd205f0bd96445e5a463c04fab19ca897e565a3f
+generated_at: '2026-12-23T01:40:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: These case studies are curated illustrations of where GPT‑5 has been
-  useful
+source_anchor: These case studies are curated illustrations of where GPT-5 has been
+  useful; they are not a systematic sample
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: 8d62199584c4e2d9bfd7e6b28c1479b79176cc537b57bfdd5491b8252fe5b09f
+  checked_at: '2026-12-23T01:41:44+00:00'
+  input_hash: 59c4e80cec40def67158a04b167e8b73c5c2d6d5059952236f8fed4392581a0b
 ---
 
 # Early experiments in accelerating science with GPT-5
 
-The article presents early case studies from collaborations with universities and national laboratories showing GPT-5 assisting with literature review, computation, mathematical proofs, and experiment design. Reported examples include proposing a mechanism for immune cell changes later validated by experiments, helping complete mathematical proofs, and finding counterexamples to algorithms. It stresses that scientists lead topic selection, critique, and validation, with the model mainly broadening exploration and shortening some research steps rather than autonomously completing research projects.
+OpenAI published a paper co-authored with Vanderbilt, UC Berkeley, Oxford, and Lawrence Livermore National Laboratory compiling early cases of GPT-5 in math, physics, biology, computer science, astronomy, and materials science. Examples include Derya Unutmaz's team using GPT-5 to identify a possible mechanism behind human immune cell changes from an unpublished figure in minutes and suggest validation experiments; Mehtaab Sawhney and Mark Sellke getting help from GPT-5 with a new idea about odd-case-breaking patterns to finish a proof of a decades-old problem posed by Paul Erdős; and in Bubeck and Coester's work, GPT-5 finding a new counterexample showing common decision methods used in robotics and routing fail, and improving a classic optimization result. The report notes GPT-5 can shorten experts' research workflows but cannot run projects autonomously or solve scientific problems independently.
 
 ## Practical use
 
-Offers a reference for researchers designing human-AI collaboration workflows, e.g., having the model propose candidate mechanisms, find cross-disciplinary links, or explore proof ideas, then verifying each item with experts and experiments.
+Shows GPT-5's actual performance and boundaries under expert guidance in literature search, proof outlining, mechanism proposal, and experiment design, useful for assessing feasible AI-assisted research uses such as conceptual literature search, cross-domain analogy, and iterative conversational problem solving.
 
 ## Evidence and limitations
 
-Cases are curated, not a systematic sample, so average research acceleration cannot be estimated; models may still fabricate citations, mechanisms, or proofs. The biology case is a mechanism-and-experiment report and does not constitute evidence of treatment efficacy or clinical benefit.
+The cases are curated examples, not a systematic sample, and do not cover all failure modes. GPT-5 may hallucinate plausible citations, mechanisms, or proofs, is sensitive to scaffolding and warm-up questions, may miss domain nuances or persist along invalid reasoning without correction; expert supervision remains necessary, and wet-lab results in biology are only hypothesis-testing suggestions, not efficacy or causal conclusions.
 
 [Source](https://openai.com/index/accelerating-science-gpt-5)

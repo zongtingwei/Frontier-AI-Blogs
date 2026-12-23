@@ -10,6 +10,8 @@ One of our hopes for strong AI is that it will accelerate scientific research fo
 
 Over the past year, we’ve been working closely with scientists across math, physics, biology, and computer science to understand where AI can help—and where it still falls short. Last month, we [<u>published a paper</u>](https://openai.com/index/accelerating-science-gpt-5/) that compiles early case studies across math, physics, biology, computer science, astronomy, and materials science in which GPT‑5 helped researchers showing how GPT‑5 has already begun contributing to real scientific work. With [GPT‑5.2](https://openai.com/index/introducing-gpt-5-2/), we’re starting to see those gains become more consistent and more reliable.
 
+## Stronger performance where precision matters
+
 GPT‑5.2 Pro and GPT‑5.2 Thinking are our strongest models yet for scientific and mathematical work.
 
 Strong mathematical reasoning is a foundation for reliability in scientific and technical work. It enables models to follow multi-step logic, keep quantities consistent, and avoid subtle errors that can compound in real analyses—from simulations and statistics to forecasting and modeling. Improvements on benchmarks like FrontierMath reflect not a narrow skill, but stronger general reasoning and abstraction, capabilities that carry directly into scientific workflows such as coding, data analysis, and experimental design.
@@ -25,6 +27,8 @@ On **FrontierMath (Tier 1–3),** an evaluation of expert-level mathematics, GPT
 In [FrontierMath(opens in a new window)](https://epoch.ai/frontiermath), models solve expert-level mathematics problems. A Python tool was enabled and reasoning effort was set to maximum.
 
 ## Case study
+
+## Looking ahead
 
 This result suggests a useful direction for how AI systems can support scientific research, particularly in domains with axiomatic theoretical foundations such as mathematics and theoretical computer science. In settings like these, frontier models can help explore proofs, test hypotheses, and identify connections that might otherwise take substantial human effort to uncover.
 

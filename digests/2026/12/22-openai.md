@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;21 | [OpenAI Voyager 计划介绍及 GPT-Ada 能力展示](../../../articles/openai/2026/9935b53850acd7226995/README.md) | [↗](https://openai.com/index/voyager) |
 | 2026&#8209;12&#8209;21 | [Hebbia 使用 GPT‑6.3 Astra 将财务分析步骤减少约40%](../../../articles/openai/2026/8d12fe1fc95325c9ac77/README.md) | [↗](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) |
-| 2026&#8209;12&#8209;21 | [WebMCP 介绍页：dot 与网站 agent 跨两次访问协作预约](../../../articles/openai/2026/80d88fd69c14083cdc14/README.md) | [↗](https://developers.openai.com/blog/webmcp-with-dots) |
+| 2026&#8209;12&#8209;21 | [基于 WebMCP 的网站代理与 dot 协作预约示例](../../../articles/openai/2026/80d88fd69c14083cdc14/README.md) | [↗](https://developers.openai.com/blog/webmcp-with-dots) |
 | 2026&#8209;12&#8209;21 | [GPT‑6.2 Cyber 发布：自主漏洞利用、二进制修补与 Daybreak 访问扩展](../../../articles/openai/2026/7bcfd617ed679f324479/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-cyber) |
 | 2026&#8209;12&#8209;21 | [GPT‑Ada 辅助游戏开发：OpenAI 两周构建两款游戏的原型演示](../../../articles/openai/2026/7686e777aa8296aa1571/README.md) | [↗](https://openai.com/index/next-generation-game-development) |
 | 2026&#8209;12&#8209;21 | [GPT-Ada 助力物理学进展：M理论加速宇宙简化模型与手征格点规范理论](../../../articles/openai/2026/446ffdd3202a17c57ae8/README.md) | [↗](https://openai.com/index/gpt-ada-physics) |

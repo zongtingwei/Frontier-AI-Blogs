@@ -10,10 +10,10 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-22T00:27:11.122Z",
+  "sitemap_lastmod": "2026-12-22T16:46:53.780Z",
   "title": "How AI is changing AI research",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:04+00:00",
+  "last_attempt_at": "2026-12-23T01:36:24+00:00",
   "published_at": "2026-12-21",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-22",
@@ -34,12 +34,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951",
+  "content_hash": "0b8d23b3b0527c053175438cdd48333baa527c818a9998a9cc5f4c6564c5c643",
   "word_count": 7411,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/ai-changing-ai-research",
-  "last_checked_at": "2026-12-22T04:01:04+00:00",
+  "last_checked_at": "2026-12-23T01:36:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,12 +48,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Claude can also build reinforcement learning environments from only a short brief.",
-    "productivity": "In much of our AI research and development (R&D), a human now gives high-level direction and supervises while AI carries out most of the work"
+    "llm": "By late November, the share of AI R&D work at AL4 had risen to about half, up from under 1% in February and 26% in August",
+    "productivity": "Today, most of our code is written by our internal agents, with humans acting more like managers, often directing several agents at once."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:04+00:00",
-  "content_updated_at": "2026-12-22T04:01:04+00:00",
+  "content_updated_at": "2026-12-23T01:36:26+00:00",
   "path": "articles/anthropic/2026/2c3b122ae57e3cebf848",
-  "classification_input_hash": "350d56f4d2abc1ac2d9c46879f726f541bf4d0561b7c5591452ea5224e396c4e"
+  "classification_input_hash": "d3be00ed8e0e85d90901fbd1de4011e4bdd9618e20c4c48de22a72d6d239f528"
 }

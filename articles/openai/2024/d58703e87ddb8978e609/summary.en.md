@@ -1,29 +1,29 @@
 ---
 article_id: d58703e87ddb8978e609
-source_content_hash: 6e13aa8354b0f27b2375fc1df477ba1f73ef938f61bfca9a66934e07c62a2b08
-source_summary_hash: cb44e6105d891b721621cf6ed1608405eaaeb4be6e715dd35000b010256e26cb
-generated_at: '2026-11-13T10:50:10+00:00'
+source_content_hash: eaf11e78aa2e3fc84e466dcc4be60d0592d4892fce0648e974b83a47fbe3ea3b
+source_summary_hash: 6899ac9dbb2a7175fa7e9feec26d5ada0dd0ca1673aa5b66f72a5f119bc51cf4
+generated_at: '2026-12-23T01:40:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We also introduce several new metrics for evaluating feature quality.
+source_anchor: we use them to find 16 million features in GPT‑4
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: fb5b4f4c3b31ffd770075fbc02ae15f0a87a711e249f44fae56f0badf0d340b9
+  checked_at: '2026-12-23T01:41:46+00:00'
+  input_hash: 449f1d74d2e981e21649e2f3b17d3ea81bcc8fefa36da582d1b88723c461365a
 ---
 
-# Extracting Concepts from GPT-4
+# Extracting concepts from GPT-4
 
-OpenAI describes a more scalable sparse autoencoder approach that decomposes a language model's dense, mixed internal activations into sparse features, and trained autoencoders with 16 million features on GPT-4. The company reports smoother, more predictable scaling and introduces new metrics for evaluating feature quality. It also released the paper, code, a GPT-2 small autoencoder, and feature visualizations for researchers to inspect what concepts these features may correspond to.
+OpenAI improved sparse autoencoder methods that decompose a language model's dense neural activations into sparse "features," training autoencoders of various sizes on GPT-2 small and GPT-4, with 16 million features extracted from GPT-4. Some features can be manually interpreted by examining the documents where they activate. The team reports the new method scales smoothly and predictably and outperforms prior techniques, and they released a paper, code, and a feature visualization tool.
 
 ## Practical use
 
-Provides methods and resources for studying large-model internal representations, training large-scale sparse autoencoders, and examining feature activation samples.
+Readers can access the official paper, open-source code, and feature visualization pages to learn the training recipe for large-scale sparse autoencoders, feature quality evaluation metrics, and browse real examples of GPT-2 and GPT-4 features.
 
 ## Evidence and limitations
 
-Many features remain hard to interpret and there is no reliable validation of explanation correctness; model performance is notably degraded after autoencoder reconstruction, and single-feature decomposition cannot yet explain the full computation or demonstrate improved safety.
+Many features remain hard to interpret, with some showing no clear pattern or spurious activations, and there is no method to validate interpretations; after autoencoder reconstruction, GPT-4 performs roughly like a model trained with 10x less compute, and not all behavior is covered. The team says fully covering frontier model concepts may require scaling to billions or trillions of features, and features are only one step toward explaining models—their downstream use mechanisms still need research.
 
 [Source](https://openai.com/index/extracting-concepts-from-gpt-4)

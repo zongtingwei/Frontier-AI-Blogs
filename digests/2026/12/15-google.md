@@ -15,7 +15,7 @@
 | 2026&#8209;12&#8209;14 | [Google Meet 网页版主页新增深色模式与会议操作](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) |
 | 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
-| 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
+| 2026&#8209;12&#8209;14 | [Gemini Live 升级为可执行任务、支持并行与挂断后台工作的语音代理](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
 | 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 
 </details>

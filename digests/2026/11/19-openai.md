@@ -50,7 +50,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;29 | [两项设置使 OpenAI 模型在 ARC-AGI-3 基准上得分提升约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
+| 2026&#8209;07&#8209;29 | [启用保留推理与压缩两项设置后 GPT-5.6 Sol 在 ARC-AGI-3 得分提升三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
 
 </details>
 

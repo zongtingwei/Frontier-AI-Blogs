@@ -1,22 +1,28 @@
 ---
 article_id: 575cb0a6069ca3a88e32
-source_content_hash: ac291345f6d448ca374d881f9012b8fc3a6af18857f1be319573235d300d2b72
-generated_at: '2026-11-13T07:38:19+00:00'
+source_content_hash: ecc1073d683bb7193525e0db8864d922ae96f4745d27a0c52704962dbdc7f3b5
+generated_at: '2026-12-23T01:39:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 31896840c801d0
-source_anchor: We asked AI trainers to manually insert these mistakes into code written
-  by ChatGPT
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ecc1073d683bb7193525
+source_anchor: when people get help from CriticGPT to review ChatGPT code they outperform
+  those without help 60% of the time
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-23T01:39:57+00:00'
+  source_content_hash: ecc1073d683bb7193525e0db8864d922ae96f4745d27a0c52704962dbdc7f3b5
+  reading_scope: full_text
 ---
 
-# 用 GPT‑4 找出 GPT‑4 的错误
+# CriticGPT：用基于GPT-4的批评模型辅助发现ChatGPT代码错误
 
-文章介绍基于 GPT‑4 训练的 CriticGPT，通过批评代码回答来帮助人类发现错误，训练材料包含人工植入缺陷及对应反馈。官方实验中，人机合作产生的批评在超过 60% 的比较中胜过纯人工批评；针对自然出现的缺陷，CriticGPT 的批评有 63% 获得优于 ChatGPT 的偏好评价。研究还利用推理时搜索调节问题检出与幻觉之间的权衡。
+博客介绍基于GPT-4训练的CriticGPT，用于对ChatGPT的代码输出写批评意见，帮助RLHF人类训练员发现错误。训练方法是让训练员向ChatGPT代码中手动插入错误并撰写示范批评，再用RLHF训练模型。实验中人类+CriticGPT的批评在超过60%的情况下被第二名训练员更偏好；在自然出现的错误上，CriticGPT的批评在63%的案例中优于ChatGPT的批评。
 
-**阅读价值：**为 RLHF 标注和代码审查设计辅助批评工具提供参考，尤其适合比较纯人工、纯模型与人机协作的质量差异。
+**阅读价值：**了解如何用批评模型辅助人类审查AI输出，可参考其训练数据构造方式（人工插入错误并撰写示范批评）以及用测试时搜索在幻觉与检出错误数量之间调节精度-召回权衡的做法，对设计RLHF标注辅助工具有参考价值。
 
-**证据与限制：**偏好比例不是缺陷检出准确率；实验主要处理短回答和可局部定位的错误，模型仍会幻觉并误导标注者，复杂任务的可靠监督尚未解决。
+**证据与限制：**模型当时仅在ChatGPT的较短回答上训练，尚未覆盖长且复杂的任务；CriticGPT仍会幻觉出错误，训练员也可能因此误标注；研究聚焦可单点指出的错误，未处理分散在多处的错误；极复杂任务即使专家借助模型也未必能正确评估。
 
 [原文](https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4)

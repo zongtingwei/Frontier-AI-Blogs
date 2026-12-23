@@ -1,30 +1,29 @@
 ---
 article_id: 128d9fec8fc1d2ad61bb
-source_content_hash: 709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3
-source_summary_hash: 7e379a713737896389124e18665f60418cc85e3016168c5f4178a833fb55ca21
-generated_at: '2026-12-22T06:22:30+00:00'
+source_content_hash: a77f57fb853afd3163cfa2710852c542b38476fc8ff89959287092fb34f91b6f
+source_summary_hash: 89bc6f1b966bcc339380cb3f6988456736b4f1028522dda16d766f3120a325c6
+generated_at: '2026-12-23T01:40:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We train our models in three main stages. First, we pretrain a model
-  on a large corpus of data.
+source_anchor: We describe the main alignment interventions we use in Claude's training.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-22T06:23:21+00:00'
-  input_hash: 714a44b2961c91ee6966a071d7f14e045070458e612ca5f76c1ca7a2adfe8ff6
+  checked_at: '2026-12-23T01:41:48+00:00'
+  input_hash: c01f8125da48a6d88bfbb629e628eeec079a673ec740eb3a4fb602bf9b9a7be0
 ---
 
 # Anthropic's alignment training interventions
 
-The blog describes Anthropic's three main alignment interventions when training Claude: filtering data during pretraining that could cause misalignment or backdoors; using constitution-related synthetic documents, alignment demonstration transcripts, and rewritten transcripts from prior models' RL during supervised fine-tuning; and a two-phase reinforcement learning process where Phase 1 focuses on capability and Phase 2 adds targeted alignment environments with behavioral rewards from LLM graders and preference models. Anthropic reports that these interventions collectively improved multiple measured alignment metrics, while acknowledging imperfect measurement methods and that approaches changed across model generations; in April 2026, production was frozen for about a month to improve review processes.
+The blog describes Anthropic's interventions for aligning Claude across training stages: filtering pretraining data that could induce misaligned behavior; in SFT, using constitution-related synthetic documents, alignment demonstration transcripts, and filtered transcripts; and a two-stage RL setup where Phase 1 targets capabilities and Phase 2 targets behavior and alignment, supported by LLM graders, preference models, and behavioral rewards. Anthropic reports improvements on several alignment evaluations, while acknowledging the evaluation methods are imperfect.
 
 ## Practical use
 
-Helps readers understand the concrete pipeline of frontier model alignment training, the interventions at each stage, and their historical evolution; useful as a reference when researching alignment training methods or designing similar training environments.
+Offers a complete view of frontier-model alignment training design, including data filtering categories, SFT data composition, RL environment quality monitoring, and reward design—useful as a reference architecture for alignment training.
 
 ## Evidence and limitations
 
-The report is only a snapshot of methods at the time, not a normative guide; intervention effects rely on Anthropic's self-reported evaluations whose methodology has limitations. Models mentioned (such as the Claude Mythos series and Claude Opus 5.5) and the timeline reflect the blog's content at that time, and some details, such as inoculation prompts, were removed from production training after October 2026.
+Anthropic states this is a snapshot of current methods, not a normative guide, and interventions change across model generations; the metrics are imperfect and filtering reduces but does not eliminate misaligned behavior. Known flaws such as CoT leakage exist in training history, and effectiveness evidence comes from Anthropic's internal evaluations.
 
 [Source](https://alignment.anthropic.com/training/interventions)

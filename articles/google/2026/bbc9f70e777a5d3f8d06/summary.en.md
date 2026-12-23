@@ -1,30 +1,30 @@
 ---
 article_id: bbc9f70e777a5d3f8d06
-source_content_hash: 7231b2bf2a4100eb6b0b6b3082ced9a0491a0cdf25e0c4dc9b097ebdbefff74e
-source_summary_hash: 06095a4925f15c2f4af47d2a9a7315aa1370b88dcd7b82216651e986370837ce
-generated_at: '2026-12-19T06:29:42+00:00'
+source_content_hash: e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31
+source_summary_hash: 9fa294db2ea554843302cc2f0c9446d1d3a5b12e7a0e8878cd491e3dbabf56b5
+generated_at: '2026-12-23T01:40:29+00:00'
 language: en
 method: faithful_translation
-model: k3.1-pro-highspeed
-source_anchor: Compared to Gemini Hydrogen, Helium delivers stronger performance with
-  lower latency and cost.
+model: glm-5.3-flash
+source_anchor: matches Hydrogen’s top intelligence score while using over 40% fewer
+  output tokens
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-19T06:29:42+00:00'
-  input_hash: 1932be442a48437d386a88b58ebac613fa2e55778a13237f3db68067b75997d4
+  checked_at: '2026-12-23T01:41:48+00:00'
+  input_hash: d7ea4556bd5400e52daa1bc3dc951918dfe49958a42edf5777943319a536e449
 ---
 
-# Gemini Helium Introduced for High-Volume and Agentic Workloads
+# Introducing Gemini Helium
 
-The blog introduces Gemini Helium for high-volume workloads, parallel subagents, and complex everyday tasks, with a one-million-token context window and pricing of $1.50 per million input tokens and $7.50 per million output tokens. Google says its default thinking setting matches Hydrogen's top intelligence score using over 40% fewer output tokens, while internal live coding tests estimated 20%–30% lower costs at medium thinking. It scores 52.0% on AutomationBench v1.5, 55 at xhigh on Artificial Analysis Intelligence Index v5.1, and 9.1% and 18.9% on SWE-sweep under different harnesses. At launch it was rolling out through the Gemini API, AI Studio, Antigravity, and enterprise and consumer surfaces. Google also reports roughly threefold fewer successful biological red-teaming attacks and a 1.3% attack success rate over 15 prompt-injection attempts.
+Google introduces Gemini Helium, a model positioned for high-throughput tasks, parallel subagents, and complex everyday work. The company claims it matches Gemini Hydrogen's intelligence score in the default thinking tier while using over 40% fewer output tokens, cuts costs by 20–30% in live internal coding tests at the medium tier, delivers up to 2x faster coding turns at the xhigh tier, and reduces developer edit cancellations or rollbacks by 40%. Pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window, rolling out the same day via the Gemini API, AI Studio, Antigravity, and the Gemini app.
 
 ## Practical use
 
-It supplies model-selection evidence across thinking levels, including public benchmarks, internal coding cost and speed measurements, long-context and agentic-task results, pricing, launch channels, and information on misuse safeguards, prompt injection, and runtime monitoring.
+Helps developers and enterprises evaluate Helium's pricing, context length, per-tier performance and cost data, and benchmark results for coding, agent execution, and multi-step workflows (e.g., AutomationBench 52.0%, Artificial Analysis Intelligence Index v5.1 score of 55) for selection and deployment decisions.
 
 ## Evidence and limitations
 
-Many performance, cost, demonstration, and safety claims come from Google's internal tests, official examples, or partner-reported evaluations rather than independent production validation. Results depend on thinking level, harness, task, and comparison model and may not transfer to other workloads. Availability and subscription eligibility reflect the announcement at launch.
+Performance figures come mainly from Google's internal testing and third-party benchmarks, with some cost data estimated; certain Workspace features are limited to eligible subscribers; safety data relies on internal evaluations plus tests commissioned from Gray Swan.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)

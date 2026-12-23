@@ -4,14 +4,14 @@
 
 Published: 2025-12-11
 
-The article reports science and math benchmark results for GPT-5.2 Pro and Thinking: 93.2% and 92.4% respectively on tool-free GPQA Diamond, and Thinking solved 40.3% of FrontierMath tiers 1–3 with Python enabled. It discusses potential uses in proof exploration, hypothesis testing, and early-stage theoretical research, stressing expert judgment, transparent verification, and human responsibility for correctness.
+The blog describes GPT-5.2 Pro and GPT-5.2 Thinking as OpenAI's strongest science and math models at the time. On GPQA Diamond, GPT-5.2 Pro scored 93.2% and Thinking 92.4%; on FrontierMath (Tiers 1–3), GPT-5.2 Thinking solved 40.3%, a then state-of-the-art record. OpenAI says the models can help explore proofs and test hypotheses but stresses they are not independent researchers, and expert judgment and verification remain essential.
 
 ## Practical use
 
-A reference for evaluating AI-assisted theoretical research, emphasizing using models to generate and organize arguments before researchers test hypotheses, derivations, and conclusions.
+Readers learn the specific scores on two math and science benchmarks, the evaluation conditions (tool use, reasoning effort settings), and OpenAI's positioning of appropriate use cases (axiomatic fields like math and theoretical computer science) and the role of human verification.
 
 ## Evidence and limitations
 
-Benchmark scores do not directly demonstrate improved real research output, let alone wet-lab or clinical evidence. The examples in the provided body lack specific problems, proof processes, or verification data.
+The scores are OpenAI's self-reported benchmark results, with GPQA Diamond run without tools and FrontierMath with Python tools at maximum reasoning effort; the case studies lack full detail. The post is a product announcement and does not demonstrate real-world research output.
 
 [Source](https://openai.com/index/gpt-5-2-for-science-and-math)

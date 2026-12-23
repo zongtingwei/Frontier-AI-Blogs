@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-15T14:20:20.719Z",
+  "sitemap_lastmod": "2026-12-22T19:02:04.418Z",
   "title": "Ten advances in mathematics and theoretical computer science",
   "published_at": "2026-08-01",
-  "last_attempt_at": "2026-12-15T16:54:48+00:00",
+  "last_attempt_at": "2026-12-23T01:36:47+00:00",
   "last_error": null,
   "path": "articles/openai/2026/e299630b866e2d7ebb7f",
   "feed_published_at": "2026-08-01",
@@ -35,7 +35,7 @@
   "language": "en-US",
   "page_published_at": "2026-08-01",
   "content_hash": "476b3c9e352af815fe22c213b51b275849fefe50e94ea15c05aaad2e4a9593d5",
-  "word_count": 849,
+  "word_count": 769,
   "tags": [
     "llm"
   ],
@@ -46,7 +46,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ten-advances-in-mathematics",
-  "last_checked_at": "2026-12-15T16:54:51+00:00",
+  "last_checked_at": "2026-12-23T01:36:53+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:10+00:00",

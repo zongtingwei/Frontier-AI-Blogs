@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:56:53.752Z",
+  "sitemap_lastmod": "2026-12-22T19:02:06.150Z",
   "title": "GPT‑5.2 derives a new result in theoretical physics",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-12-13T10:05:22+00:00",
+  "last_attempt_at": "2026-12-23T01:36:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/new-result-theoretical-physics",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "3bb22a84289f3fb174f8c382c62d37ee24509586fc5513e2ff1dbd030784d446",
-  "word_count": 986,
+  "word_count": 976,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-result-theoretical-physics",
-  "last_checked_at": "2026-12-13T10:05:23+00:00",
+  "last_checked_at": "2026-12-23T01:37:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

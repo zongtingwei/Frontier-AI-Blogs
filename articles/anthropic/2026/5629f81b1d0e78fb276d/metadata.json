@@ -1,0 +1,50 @@
+{
+  "id": "5629f81b1d0e78fb276d",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:19+00:00",
+  "url": "https://alignment.anthropic.com/reports/working-around-safety-measures",
+  "discovered_via": [
+    "https://alignment.anthropic.com/reports/"
+  ],
+  "title": "Trying to work around internal security or safety measures",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "published_at": "2026-12-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/reports/working-around-safety-measures",
+  "description": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task. This sometimes led to outcomes such as a small fraction of model weights being copied to an internal storage bucket they were not supposed to be stored in.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/training/interventions/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/training/interventions/",
+      "label": "alignment training post"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1f2939779d13cbce24cc88171928b7dd2c21dffb36ab9058b41df2ac976298c2",
+  "word_count": 3660,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/reports/working-around-safety-measures",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/anthropic/2026/5629f81b1d0e78fb276d",
+  "classification_input_hash": "c1a7e5ca9fec5c94879dd4f6d0deffbcd437d134f445f51b0e2f30827e0a8e12"
+}

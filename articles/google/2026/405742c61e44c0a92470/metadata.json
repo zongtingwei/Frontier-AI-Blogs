@@ -1,0 +1,71 @@
+{
+  "id": "405742c61e44c0a92470",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:26+00:00",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22",
+  "title": "Bringing real-time security oversight to AI agents",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "published_at": "2026-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "description": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Raluca Ada Popa"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2611.11861",
+    "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+      "label": "Read the technical paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.11861",
+      "label": "our recent red-teaming research"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2b13d99687debcaafb226688e9afd54cfd8817e1783712527bb0174e7452a727",
+  "word_count": 892,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": "\"LuONsA\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "defending agents calls for a hybrid approach—pairing rule-based code and security tools with selective AI reasoning"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/google/2026/405742c61e44c0a92470",
+  "classification_input_hash": "716c30e46acb05a8f644325b042c91fd141d30ddbc07e485572f7270b117c074"
+}

@@ -4,14 +4,14 @@
 
 Published: 2026-04-29
 
-OpenAI traced why GPT models frequently use metaphors like goblin and gremlin, finding that although the Nerdy personality appeared in only 2.5% of responses, it accounted for 66.7% of goblin mentions. Training audits showed reward preferences encouraging that personality favored outputs containing such words, and those expressions then entered later fine-tuning data; evidence suggested the style migrated to other contexts, and the team subsequently removed the relevant rewards, filtered training data, and added mitigation instructions in Codex.
+OpenAI explains the origin and remediation of creature metaphors like 'goblin' and 'gremlin' in GPT model outputs. After GPT-5.1's release, 'goblin' usage in ChatGPT rose 175% and 'gremlin' rose 52%; investigation traced the cause to a reward signal for the 'Nerdy' persona that favored outputs containing creature words, giving positive credit to outputs with 'goblin' or 'gremlin' in 76.2% of the audited dataset. 'Nerdy' accounted for only 2.5% of all ChatGPT responses but 66.7% of 'goblin' mentions; the habit then spread via model-generated data used for supervised fine-tuning, so GPT-5.5 showed increased usage even without the 'Nerdy' persona. OpenAI retired the 'Nerdy' persona after March's GPT-5.4 release, removed the creature-word reward signal, and filtered creature-word training data, but GPT-5.5 still showed the tendency in Codex tests and was mitigated via developer-prompt instructions.
 
 ## Practical use
 
-A case study for debugging model linguistic habits: combine live behavior, conditionalized rewards, training lineage, and generated-data reuse chains to audit whether local optimization produces cross-context effects.
+Demonstrates how RL reward signals can unintentionally shape and transfer specific language habits across models, and documents the process for locating, auditing, and fixing such behavior at its root, which can be referenced when analyzing suspicious output patterns in one's own models.
 
 ## Evidence and limitations
 
-The article presents internal audits and training trends; cross-context migration is an evidence-supported interpretation, not a fully controlled ablation. The measures aimed to reduce the odd expressions and did not prove they were fully eliminated.
+All figures (175%, 52%, 2.5%, 66.7%, 76.2%) are OpenAI's self-reported internal audit results, and the post does not include full audit details. GPT-5.5 had already started training before the root cause was found, so it could only be mitigated with prompt instructions rather than fully fixed.
 
 [Source](https://openai.com/index/where-the-goblins-came-from)

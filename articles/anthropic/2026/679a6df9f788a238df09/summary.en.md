@@ -1,29 +1,30 @@
 ---
 article_id: 679a6df9f788a238df09
-source_content_hash: f5e47f9cd7a7e7157fe7c3583340c03ab84079d839cc3e5c13c20e7842491436
-source_summary_hash: e2af57cb86d16886782c7b9b2b1a407f6dd700bbaa404f92a1f424be482c911c
-generated_at: '2026-12-22T05:58:28+00:00'
+source_content_hash: a30bb0e206185e3edd919bc1922bb273e9ee4d74f40700e803c4d3cbc6d19ff4
+source_summary_hash: 855c9bee6e6ff0bc03fbbb7813163956526834542a441323a94b389a67d1c4ff
+generated_at: '2026-12-23T01:40:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: if you have ZDR and aren't eligible to use it with Opus 5.6
+source_anchor: Neither Anthropic personnel nor your cloud provider's personnel can
+  access your inputs and outputs.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-22T05:59:48+00:00'
-  input_hash: cedaa581617e4a67d1907e18398c4e912994ff1f933a3261df7c0131f3b20064
+  checked_at: '2026-12-23T01:41:48+00:00'
+  input_hash: ec8f73fd7e085b272f24ca1cdf9558079089862df8a8cec94adf2c55e6c78d24
 ---
 
-# Claude Opus 5.6 requires data retention by default
+# Claude Opus 5.6 and data retention
 
-This changelog announces that Claude Opus 5.6 requires data retention by default, whether used directly through Anthropic or via a cloud provider. If a user has enabled Zero Data Retention (ZDR) on the Claude API but is not eligible to use it with Opus 5.6, requests will return errors until data retention is enabled.
+The official announcement states that data retention policies are unchanged for Claude Free, Pro, Max, and Ultra plans and Claude Code. Enterprise customers using Opus 5.6 on the Claude Platform or related cloud platforms can enable Zero Data Retention (ZDR): customers encrypt and store data themselves, Anthropic's automated systems monitor for abuse, and neither Anthropic nor cloud provider personnel can access inputs or outputs. Self-serve platform customers' data is retained by default for 30 days by Anthropic or the cloud provider before deletion, with limited exceptions; companies without accounts can apply for ZDR via the Verification Portal.
 
 ## Practical use
 
-Helps API users with ZDR understand they need to adjust their data retention settings before calling Claude Opus 5.6, avoiding failed requests.
+Helps enterprise customers understand Opus 5.6 data storage options and compliance paths: they can confirm their plan's policy is unchanged, understand EFS's encryption and monitoring mechanisms, and learn the ZDR application channel and the 30-day default retention period.
 
 ## Evidence and limitations
 
-It is only a brief changelog entry, with no details on retention periods, eligibility conditions, or effects on other models.
+EFS is recommended but not required for Opus 5.6; the 30-day retention has limited exceptions whose details require checking the linked support documentation. The announcement was updated December 22 and reflects the official wording at that time.
 
 [Source](https://claude.com/changelog/claude-opus-5-6-data-retention)

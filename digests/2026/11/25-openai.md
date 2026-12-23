@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;24 | [GPT‑6 系列模型展示内在蛋白质设计能力](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
+| 2026&#8209;11&#8209;24 | [GPT‑6 系列模型的内在蛋白质设计能力评测与湿实验验证](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
 | 2026&#8209;11&#8209;24 | [Clay 客户案例：用 Codex 与 ChatGPT 插件辅助销售团队研究商机](../../../articles/openai/2026/a3c9028eefd69cfd15ff/README.md) | [↗](https://openai.com/business/customer-stories/clay-plugins-openai) |
 | 2026&#8209;11&#8209;24 | [用 Codex 做生产环境监控与告警排查](../../../articles/openai/2026/a285414248d17b0c6822/README.md) | [↗](https://developers.openai.com/blog/production-monitoring-with-codex) |
 | 2026&#8209;11&#8209;24 | [iFood 用 Remote Agents Platform 在 15,000 个仓库规模化运行编码代理](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.md) | [↗](https://openai.com/business/customer-stories/ifood) |

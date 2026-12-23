@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-05T21:51:00.490Z",
+  "sitemap_lastmod": "2026-12-22T19:02:11.681Z",
   "title": "Accelerating engineering for the physical world",
   "published_at": "2026-11-03",
-  "last_attempt_at": "2026-12-06T00:32:51+00:00",
+  "last_attempt_at": "2026-12-23T01:36:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
@@ -23,27 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "321cdb0239ab8f6c6ee289588552b1f1120c16a58a3398261fe5fb490a01916e",
-  "word_count": 992,
+  "content_hash": "f529be2fd1e39ea4a5a9de526a5a274b8d3d2f8f5e0f9276d590b72358b66f66",
+  "word_count": 963,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "BenchCAD 2.0 tests whether models can reconstruct 3D parts and assemblies and identify connections in circuit boards.",
-    "productivity": "use Codex and ChatGPT to create and revise computer-aided design (CAD) models, prepare manufacturing drawings, set up simulations, and review designs"
+    "llm": "BenchCAD 2.0 tests whether models can reconstruct 3D parts and assemblies and identify connections in circuit boards. A newer internal model achieved an average score of 0.875, compared with 0.594 for GPT‑6 Astra",
+    "productivity": "OpenAI’s hardware and infrastructure teams use Codex and ChatGPT to create and revise computer-aided design (CAD) models, prepare manufacturing drawings, set up simulations, and review designs"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-  "last_checked_at": "2026-12-06T00:32:52+00:00",
+  "last_checked_at": "2026-12-23T01:36:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:13+00:00",
-  "content_updated_at": "2026-11-13T05:05:13+00:00",
+  "content_updated_at": "2026-12-23T01:36:46+00:00",
   "path": "articles/openai/2026/25493a43cba550c7fe81",
   "feed_published_at": "2026-11-03",
-  "classification_input_hash": "bcc457e4d8ea890b69e13a9c436e3a5f6057affc5b36bd3ebf7783554cff47a9",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -53,5 +52,6 @@
   "page_published_at": "2026-11-03",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "593589e7447e06662653378eeacdc335191d574e00bdf54f21a0bea420624ee0"
 }

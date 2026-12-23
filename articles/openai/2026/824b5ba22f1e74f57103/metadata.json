@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-24T05:42:41.336Z",
+  "sitemap_lastmod": "2026-12-22T19:02:04.047Z",
   "title": "Scientific computing in the age of agentic AI",
   "published_at": "2026-07-28",
-  "last_attempt_at": "2026-11-24T06:01:56+00:00",
+  "last_attempt_at": "2026-12-23T01:36:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scientific-computing-agentic-ai",
@@ -26,27 +26,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "d52612ab0ad773fc427100b58a3d64fbd1b3ff31a2988bbf0d92f51ca16d70c3",
-  "word_count": 990,
+  "content_hash": "225c81dea89fbaff7b03e937f0db55dfe446fecc3cfdbaffdabf73cfa67a09c7",
+  "word_count": 979,
   "tags": [
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "life-sciences": "eight agent-assisted scientific computing projects primarily in the life sciences",
-    "productivity": "agents significantly accelerated software development and maintenance"
+    "productivity": "agents significantly accelerated software development and maintenance, in some cases helping small teams take on work",
+    "life-sciences": "field report of eight agent-assisted scientific computing projects primarily in the life sciences"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scientific-computing-agentic-ai",
-  "last_checked_at": "2026-11-24T06:02:01+00:00",
+  "last_checked_at": "2026-12-23T01:36:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:00+00:00",
-  "content_updated_at": "2026-11-13T05:09:00+00:00",
+  "content_updated_at": "2026-12-23T01:36:53+00:00",
   "path": "articles/openai/2026/824b5ba22f1e74f57103",
   "feed_published_at": "2026-07-28",
-  "classification_input_hash": "2decb3196b1c8af638fd7fad31619401cf5af536dc94f847c5c26a3ff34905da",
   "aliases": [],
   "resource_links": [
     {
@@ -68,5 +67,6 @@
   ],
   "page_published_at": "2026-07-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bfbdf17ca3c67ac6d82ca094e3184fc18ae9df78a6c424d6e6fca47f81151acb"
 }

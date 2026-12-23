@@ -1,22 +1,27 @@
 ---
 article_id: 25493a43cba550c7fe81
-source_content_hash: 321cdb0239ab8f6c6ee289588552b1f1120c16a58a3398261fe5fb490a01916e
-generated_at: '2026-11-13T06:15:59+00:00'
+source_content_hash: f529be2fd1e39ea4a5a9de526a5a274b8d3d2f8f5e0f9276d590b72358b66f66
+generated_at: '2026-12-23T01:39:21+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a0bb827ef9d01f
-source_anchor: Getting the device ready for manufacturing still required several rounds
-  of review and iteration.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f529be2fd1e39ea4a5a9
+source_anchor: Two team members designed this test device with Astra in under a week
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-23T01:39:21+00:00'
+  source_content_hash: f529be2fd1e39ea4a5a9de526a5a274b8d3d2f8f5e0f9276d590b72358b66f66
+  reading_scope: full_text
 ---
 
-# 加速面向物理世界的工程研发
+# OpenAI 模型加速实体工程设计与制造
 
-文章介绍 OpenAI 模型在机械、电气及系统设计中的探索：两名成员借助 Astra，在不到一周的业余项目中完成可与 Codex 对话的设备设计，随后由制造商制作小批原型。内部团队还将模型用于 CAD、制造图纸和仿真，较新的内部模型在 BenchCAD 2.0 上取得更高分数。与 Chip Ganassi Racing、Mazda 的合作分别探索扫描件转设计文件及车辆空气动力学、碰撞安全设计，仍需工程师审查。
+博客介绍 OpenAI 模型在机械与电气工程中的应用：GPT-6 Astra 在几乎无人工修改的情况下完成了可与 Codex 对话的设备设计，涵盖外观、外壳、PCB 与固件；两名成员用不到一周完成设计，代工厂在不到一个月内做出小批量原型。OpenAI 硬件团队自二月以来模型用量（按 tokens 计）增长 23 倍，并与 Chip Ganassi Racing、Mazda 等合作测试 CAD 重建和空气动力学等工作流。
 
-**阅读价值：**为工程团队评估 CAD 重建、跨专业设计协作和仿真辅助提供具体场景，也展示了将制造商反馈纳入模型迭代的必要性。
+**阅读价值：**了解 AI 模型在端到端硬件设计（需求定义、外壳、PCB、软件）中的当前能力、耗时数据和 BenchCAD 2.0 基准表现，可判断哪些工程任务适合用 AI 辅助迭代。
 
-**证据与限制：**设备制造前仍经历多轮审查，模型未稳定处理生产限制、公差及装配细节；内部评测与早期合作不足以证明完整工程流程的可靠性或普遍提速。
+**证据与限制：**设备进入制造阶段仍需多轮人工审查与迭代，Astra 未稳定考虑生产限制、公差和装配细节；工程流程中设计之外的其他环节未覆盖。效率数据来自 OpenAI 内部团队自报，行业效果仅为早期证据；Mazda 与 CGR 合作结果尚在探索阶段，未给出验证结论。
 
 [原文](https://openai.com/index/accelerating-engineering-for-the-physical-world)

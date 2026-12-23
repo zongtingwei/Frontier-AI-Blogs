@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:48.447Z",
+  "sitemap_lastmod": "2026-12-22T19:02:02.720Z",
   "title": "Why SWE-bench Verified no longer measures frontier coding capabilities",
   "published_at": "2026-02-23",
-  "last_attempt_at": "2026-12-13T10:05:20+00:00",
+  "last_attempt_at": "2026-12-23T01:36:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
@@ -33,25 +33,24 @@
     "https://github.com/sympy/sympy/pull/18199"
   ],
   "language": "en-US",
-  "content_hash": "a199629ffa6a32af39a904720561d6afbf08459a4b11e57c373d75f7f6943393",
-  "word_count": 2037,
+  "content_hash": "4220b1dd96e35c784dcdf6ed7be788043e03036d1827ab175793d63fad1ae5e2",
+  "word_count": 1953,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions"
+    "llm": "benchmarks sourced from publicly available material carry contamination risk, where training-data exposure can silently inflate scores"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
-  "last_checked_at": "2026-12-13T10:05:21+00:00",
+  "last_checked_at": "2026-12-23T01:37:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:51+00:00",
-  "content_updated_at": "2026-11-13T05:05:51+00:00",
+  "content_updated_at": "2026-12-23T01:37:00+00:00",
   "path": "articles/openai/2026/33e5e5bcd68981ac4e0e",
   "feed_published_at": "2026-02-23",
-  "classification_input_hash": "a67eb917d473dd423bbcfddd0751f37172f5c97ba7333fc9e94d15ef457d29c9",
   "aliases": [],
   "resource_links": [
     {
@@ -109,5 +108,6 @@
   ],
   "page_published_at": "2026-02-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "287f0872433685814dab54c7ed5f7823ba625aa757b57774ba64f82c2fd6297e"
 }

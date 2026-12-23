@@ -4,14 +4,14 @@
 
 Published: 2026-06-30
 
-The article introduces GeneBench-Pro, a benchmark of 129 synthetic data problems across 10 domains that evaluates whether agents can diagnose flawed data, revise hypotheses, and choose analysis paths in computational biology. Problems are deterministically scored against known data-generating processes; 82 were sent for external expert review and 10 are public. The authors report that GPT-5.6 Sol passed 28.7% of problems at the highest reasoning tier and 31.5% in Pro mode, indicating that despite progress, models still struggle to reliably carry the full pipeline from exploration to final inference.
+OpenAI introduces GeneBench-Pro, a research-grade benchmark testing AI models' ability to handle ambiguity and make higher-order judgments in computational biology, covering genomics, quantitative biology, and translational medicine. It has 129 questions across 10 domains and 21 subfields; questions are synthetically constructed so the organizers know the full causal structure and directly simulate the data-generating process, enabling deterministic scoring of correctness. The strongest model, GPT-5.6 Sol, achieved a 28.7% pass rate at the highest reasoning level (31.5% in Pro mode), far above the sub-5% of earlier GPT-5; reviewers estimated each question would take a human expert roughly 20-40 hours.
 
 ## Practical use
 
-Useful as a reference for its synthetic data construction, error-analysis ablations, and expert-review design when building evaluations that separate code-execution ability from scientific judgment, and for locating weaknesses in data-quality diagnosis.
+Useful for understanding how to evaluate models' research taste (analysis-path choice, hypothesis revision, when results justify decisions) and how to build synthetic benchmarks that avoid common failure modes in multi-step biology tasks; the 10 open representative questions and case studies illustrate question format and failures, e.g., experts noting that most agents are insufficiently cautious about data anomalies like ancestor sample swaps.
 
 ## Evidence and limitations
 
-Performance on synthetic problems cannot be directly extrapolated to real research, wet-lab work, or clinical decisions. Human time figures come from expert estimates rather than measured efficiency trials, the possibility of year-end saturation is a prediction, and current pass rates do not support replacing experts.
+Model results are as officially reported at blog publication, not current; the benchmark was developed and hardened using GPT models, and the blog itself notes possible bias against the GPT family, creating self-evaluation bias risk. The blog says the benchmark may saturate within a year at current progress and that AI agents remain far too unreliable to replace human experts; pass rates and comparisons to expert time and inference cost are self-reported, with no wet-lab or clinical validation involved.
 
 [Source](https://openai.com/index/introducing-genebench-pro)

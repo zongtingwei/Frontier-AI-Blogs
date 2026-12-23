@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:50.013Z",
+  "sitemap_lastmod": "2026-12-22T19:02:07.608Z",
   "title": "Where the goblins came from",
   "published_at": "2026-04-29",
-  "last_attempt_at": "2026-12-13T10:04:51+00:00",
+  "last_attempt_at": "2026-12-23T01:36:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/where-the-goblins-came-from",
@@ -23,25 +23,24 @@
     "https://github.com/openai/codex/blob/main/codex-rs/models-manager/models.json#L55"
   ],
   "language": "en-US",
-  "content_hash": "a620abccd187da5c148d79d451efa13b5d3e2d095e4757bcf853a5264489a603",
-  "word_count": 1241,
+  "content_hash": "ff858f7681a6e9a42ab672585a34de89b715ec65c62fd2f6b4ddf4028c119d54",
+  "word_count": 1132,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "the Nerdy personality reward showed a clear tendency to score outputs to the same problem with “goblin” or “gremlin” higher than outputs without"
+    "llm": "one of those incentives came from training the model for the personality customization feature"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/where-the-goblins-came-from",
-  "last_checked_at": "2026-12-13T10:04:53+00:00",
+  "last_checked_at": "2026-12-23T01:36:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:25+00:00",
-  "content_updated_at": "2026-11-13T05:09:25+00:00",
+  "content_updated_at": "2026-12-23T01:36:56+00:00",
   "path": "articles/openai/2026/8b7276cd935e31848cb5",
   "feed_published_at": "2026-04-29",
-  "classification_input_hash": "ff995069739035716951a4dbc1e9e13aa1566713b7fd180fefd13f2d2d9112cf",
   "aliases": [],
   "resource_links": [
     {
@@ -55,5 +54,6 @@
   ],
   "page_published_at": "2026-04-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ab5eed10b44661e94a2989b8e5e9a270d5609c84206e6b5ebb7a0758563bd4d1"
 }

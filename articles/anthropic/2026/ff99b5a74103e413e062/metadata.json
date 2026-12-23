@@ -9,13 +9,13 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-18T16:08:01.450Z",
+  "sitemap_lastmod": "2026-12-22T19:49:57.422Z",
   "title": "Progress on FlashProve: New features and improved efficiency",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:14+00:00",
+  "last_attempt_at": "2026-12-23T01:36:30+00:00",
   "published_at": "2026-12-17",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-18",
+  "modified_at": "2026-12-22",
   "canonical_url": "https://www.anthropic.com/research/progress-on-flashprove",
   "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
   "author": {
@@ -45,6 +45,7 @@
     "https://eprint.iacr.org/2026/1838.pdf",
     "https://eprint.iacr.org/2026/391.pdf",
     "https://github.com/AeneasVerif/aeneas",
+    "https://github.com/JamesPetrie/VerInf/blob/main/paper.pdf\\",
     "https://github.com/anthropics/FlashProve",
     "https://github.com/anthropics/FlashProve/blob/main/readable/spec/STATEMENTS.html",
     "https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf",
@@ -85,6 +86,10 @@
     {
       "url": "https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf",
       "label": "zkGPT"
+    },
+    {
+      "url": "https://github.com/JamesPetrie/VerInf/blob/main/paper.pdf\\",
+      "label": "VerInf handles it"
     },
     {
       "url": "https://arxiv.org/abs/2506.09501",
@@ -204,12 +209,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "cb213af31afcd9ea91b983dbe2c7a4ff53c3edd3b8687d405fdcd0905fab754a",
-  "word_count": 8301,
+  "content_hash": "97c82535a6894508ded8b46cd68634fab05284b40f92aa72f33d8d41a049d932",
+  "word_count": 8375,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/progress-on-flashprove",
-  "last_checked_at": "2026-12-22T04:01:14+00:00",
+  "last_checked_at": "2026-12-23T01:36:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -217,11 +222,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "attach a cryptographic proof that its replies are consistent with the model it committed to"
+    "llm": "FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
-  "content_updated_at": "2026-12-19T02:19:10+00:00",
+  "content_updated_at": "2026-12-23T01:36:31+00:00",
   "path": "articles/anthropic/2026/ff99b5a74103e413e062",
-  "classification_input_hash": "f5dfb7734ab95a453689948401d9da3926018e2c03640f74eed42514354e7682"
+  "classification_input_hash": "6a2c5b5ca5d2407a7f288a1c4ba3343a88548eba958ee5e17dc55d653cbb1e32"
 }

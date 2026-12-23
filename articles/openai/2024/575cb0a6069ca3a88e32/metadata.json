@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-02T20:04:00.530Z",
+  "sitemap_lastmod": "2026-12-22T19:02:16.569Z",
   "title": "Finding GPT‑4’s mistakes with GPT‑4",
   "published_at": "2024-06-27",
-  "last_attempt_at": "2026-12-03T01:50:01+00:00",
+  "last_attempt_at": "2026-12-23T01:37:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ac291345f6d448ca374d881f9012b8fc3a6af18857f1be319573235d300d2b72",
-  "word_count": 841,
+  "content_hash": "ecc1073d683bb7193525e0db8864d922ae96f4745d27a0c52704962dbdc7f3b5",
+  "word_count": 838,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "CriticGPT, a model based on GPT‑4, writes critiques of ChatGPT responses to help human trainers spot mistakes during RLHF"
+    "llm": "We’ve trained a model, based on GPT‑4, called CriticGPT to catch errors in ChatGPT's code output"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
-  "last_checked_at": "2026-12-03T01:50:07+00:00",
+  "last_checked_at": "2026-12-23T01:37:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:19+00:00",
-  "content_updated_at": "2026-11-13T05:07:19+00:00",
+  "content_updated_at": "2026-12-23T01:37:14+00:00",
   "path": "articles/openai/2024/575cb0a6069ca3a88e32",
   "feed_published_at": "2024-06-27",
-  "classification_input_hash": "95500ef94c4d2e24afe144e2cc93a0542929274a476d79af612353bd6a23a524",
   "aliases": [],
   "resource_links": [
     {
@@ -55,5 +54,6 @@
   ],
   "page_published_at": "2024-06-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "132e9e9e82457c9601372b177d384c35247b9f9c1e8e16bafe74c31b3b7c0742"
 }

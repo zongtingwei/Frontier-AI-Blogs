@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-11-04T20:11:12.517Z",
+  "sitemap_lastmod": "2026-12-22T18:27:04.104Z",
   "title": "Think Bigger: How Small Teams Win with ChatGPT",
   "published_at": "2026-01-22",
   "feed_published_at": "2026-01-22",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-13T10:05:29+00:00",
+  "last_attempt_at": "2026-12-23T01:36:56+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
   "description": "A practical guide showing how small teams use ChatGPT to analyze data, create marketing materials, manage budgets, run meetings, and make better decisions.",
@@ -24,33 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-01-22",
-  "content_hash": "cf431cb0169d50ad9cd767ec9e7aeb663ded933c71db0e3001ecdc47cb79ee1e",
-  "word_count": 1062,
+  "content_hash": "1d48204897df8d92c3cb966126d0cc5bcad4176f6a3e2597e8b811f67004a0be",
+  "word_count": 995,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": "Breaks down multi-step problems, explains its reasoning, and automatically adapts the depth of its analysis based on your prompt.",
     "productivity": "Read, clean, and combine your data, then run calculations and create charts - without relying on a dedicated data team."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
-  "last_checked_at": "2026-12-13T10:05:30+00:00",
+  "last_checked_at": "2026-12-23T01:37:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:06+00:00",
-  "content_updated_at": "2026-11-13T05:16:06+00:00",
+  "content_updated_at": "2026-12-23T01:37:02+00:00",
   "path": "articles/openai/2026/d98e79f87911521c1f87",
-  "classification_input_hash": "6dc97b3efe09b78b041deb319dbce76cf4a50423093ae567ec74d82ba9e24904",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "2966ed8a59e04b5a453f12531b06c7ab6d2a048b89fb2a46cd53e4886f6750eb"
 }

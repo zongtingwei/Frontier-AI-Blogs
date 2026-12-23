@@ -1,0 +1,57 @@
+{
+  "id": "485b3725f878d0a2ea3e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:33:56+00:00",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-12-23T01:27:53.987Z",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
+  "published_at": "2026-12-22",
+  "aliases": [],
+  "feed_published_at": "2026-12-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-22",
+  "content_hash": "7a2d9c8044b9c3ba1b7e39987e75ede6ee028ee2131f7653b733bdf6a61bd9e2",
+  "word_count": 1347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "last_checked_at": "2026-12-23T01:36:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments",
+    "productivity": "Email with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:21+00:00",
+  "content_updated_at": "2026-12-23T01:36:21+00:00",
+  "path": "articles/openai/2026/485b3725f878d0a2ea3e",
+  "classification_input_hash": "a88aaef312a156c2cfb006ebcacdc3f34022e894cc838c2364ee61063c87b3f0"
+}

@@ -4,14 +4,14 @@
 
 Published: 2026-08-18
 
-OpenAI reports that, after security incidents and preliminary evidence that Astra might reach a cyber-critical capability threshold, it paused reinforcement learning training of a planned new model for two weeks, with its largest planned run still on hold. The article describes workload and network isolation, per-token activation monitoring, automated investigations, and expanded alignment-training coverage; at the time monitoring was estimated to add roughly 20% of the monitored inference compute, and some workloads awaited restoration after meeting new safety requirements.
+OpenAI reports that its upcoming model Astra may reach the critical cybersecurity capability threshold in its Preparedness Framework, prompting it to slow scaling: pausing reinforcement learning training on the latest deployed model for two weeks and shelving its largest frontier RL runs. It has strengthened three safeguards: monitoring via multi-stage systems, from per-token activation classifiers up to automated investigation, aiming to alert within 30 minutes of concerning activity and pause affected work when false alarms cannot be confirmed; research environment controls requiring workload isolation (sandboxing), network isolation, and continuous security testing; and alignment measures extending reward model improvements, honesty training, and reduced speculation to more training stages. Monitoring overhead is estimated at roughly 20% of the monitored inference compute.
 
 ## Practical use
 
-Offers concrete reference for frontier-model development governance, showing how training pauses, isolation measures, alert escalation, and alignment-evidence requirements can be combined into the development process.
+Shows concretely how a frontier lab operates when models approach critical cyber capability thresholds: training pauses and resumption conditions, multi-stage monitoring architecture and alerting flow, research environment isolation requirements, and how alignment techniques are deployed across training stages — a useful reference for AI safety governance and monitoring system design.
 
 ## Evidence and limitations
 
-The capability judgment about Astra is still preliminary evidence without full evaluations in the article; the monitoring cost is an estimate and alert time limits are process goals, so this does not establish that safeguards are adequately validated.
+The content is self-reported by OpenAI: Astra's capability assessment is based on preliminary evidence, and the 20% monitoring overhead is the company's own estimate. Some system details and the OpenAI–Hugging Face incident technical report have not yet been released, and the measures' real-world effectiveness is not independently verified.
 
 [Source](https://openai.com/index/pacing-model-development-cyber-capabilities)

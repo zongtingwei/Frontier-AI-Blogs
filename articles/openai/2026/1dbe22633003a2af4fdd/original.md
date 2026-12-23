@@ -18,6 +18,8 @@ On our COBOL migration evaluation, GPT‑6.1 Sol achieves 86.6% accuracy at low 
 
 Together, these results show that our models are becoming significantly better at working with a wide range of programming languages, while also becoming more cost-efficient.
 
+## 1. Building SQLite from scratch (MultiLangBench)
+
 MultiLangBench asks a model to build a SQLite-compatible database engine in a specified programming language. The model must organize a codebase, manage state, handle errors, and add new features while preserving existing functionality.
 
 To compare implementations across languages, we use database files as a shared interface. The candidate program receives an initial database and a SQL query, then produces a modified database. We use the reference SQLite implementation to check whether the resulting database has the expected contents. This lets us apply the same tests regardless of the language used to build the engine.
@@ -30,6 +32,8 @@ GPT‑6 Luna offers a lower-cost option that also improves on GPT‑5.6 Sol in e
 
 We are releasing the MultiLangBench evaluation setup and test suite on [GitHub(opens in a new window)](https://github.com/openai/MultiLangBench), along with results for each language. Developers can inspect what the evaluation tests, review performance in the languages they use, and identify gaps that matter for their own work.
 
+## 2. Migrating a COBOL codebase
+
 Our second evaluation asks models to migrate COBOL programs to C++, Java, Kotlin, Python, or Rust while preserving what each program does.
 
 Successful migration requires understanding both the program’s business logic and COBOL’s specific language behavior. COBOL programs often process financial transactions and business records, where details such as rounding rules and missing-record handling reflect business requirements. For example, COBOL’s fixed-point arithmetic discards excess decimal digits unless rounding is explicitly requested. A rewrite that rounds those values instead can run without errors while producing different financial results.
@@ -37,6 +41,8 @@ Successful migration requires understanding both the program’s business logic 
 To test whether these behaviors are preserved, we evaluate our models on hidden tests that require byte-for-byte parity on observable outputs. A migration is considered successful only if all tests pass. Behavior-preserving capabilities like these are useful for teams maintaining and modernizing older systems, though applying it to production software still requires expert review and testing against the system’s business rules and dependencies.
 
 On this evaluation, GPT‑6.1 Sol achieves 86.6% accuracy at low reasoning effort, compared with GPT‑5.6 Sol’s 5.4% at the same setting at just 61% of the API cost. At higher reasoning effort, accuracy reaches 97.9%, bringing the evaluation close to saturation. These evaluation results demonstrate progress toward more accurate, affordable code migration for teams modernizing the software their businesses depend on.
+
+## Advancing capabilities for enterprise software
 
 These evaluations, alongside direct feedback from developers and enterprise customers, help us see where our models are improving and where they still fall short.
 

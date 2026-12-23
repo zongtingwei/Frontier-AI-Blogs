@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-04T21:03:21.134Z",
+  "sitemap_lastmod": "2026-12-22T19:02:03.536Z",
   "title": "Using thousands of AI agents to uncover new leads in biological data",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-12-05T00:39:21+00:00",
+  "last_attempt_at": "2026-12-23T01:36:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
@@ -27,27 +27,26 @@
     "https://www.biorxiv.org/content/10.64898/2026.10.15.759436v1"
   ],
   "language": "en-US",
-  "content_hash": "73721cc390f1a6f09755e19c0fa6594377d0e30f584b3108271124505bfff084",
-  "word_count": 1239,
+  "content_hash": "9396bf2be8bf64faa6c0e1c088f3f02b247797e3f0842adef5b38b799edfdde7",
+  "word_count": 1197,
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
     "llm": "The team divided the analysis among thousands of AI agents powered by GPT‑Rosalind, an approach we call distributed biological reasoning.",
-    "life-sciences": "a potential connection between cholesterol regulation and neurodegeneration"
+    "life-sciences": "The agents identified unexpected differences in how two disease-linked genes affect brain cells differently, as well as a potential connection between cholesterol regulation and neurodegeneration."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-  "last_checked_at": "2026-12-05T00:39:26+00:00",
+  "last_checked_at": "2026-12-23T01:36:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:52+00:00",
-  "content_updated_at": "2026-11-13T05:07:52+00:00",
+  "content_updated_at": "2026-12-23T01:36:48+00:00",
   "path": "articles/openai/2026/64ddfb139fec8a1cb459",
   "feed_published_at": "2026-10-21",
-  "classification_input_hash": "09c3b1014276d9c6247dddf769c8eb1a3145bbc849c5892e949bb5594485a911",
   "aliases": [],
   "resource_links": [
     {
@@ -77,5 +76,6 @@
   ],
   "page_published_at": "2026-10-21",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b5ca0a8055a71d619347021013754ab89e8e98ac66b0c19615b1d7fb8c84bb99"
 }

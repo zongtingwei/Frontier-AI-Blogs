@@ -1,0 +1,56 @@
+{
+  "id": "c05100c725de54f9b182",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:30+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "title": "How we got Gemini back to the frontier",
+  "published_at": "2026-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "description": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
+      "label": "published safety report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "54473e01184d6ae2653a1fd094f967de842b4c61e92580d3c928e07792d03620",
+  "word_count": 1319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up",
+    "productivity": "More than 100,000 Google engineers moved onto an agent-first workflow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/google/2026/c05100c725de54f9b182",
+  "classification_input_hash": "b3e5ea51a1adc6b9b6d55fc1c29ededf8a8513a14b10a948392c17572d011b6f"
+}

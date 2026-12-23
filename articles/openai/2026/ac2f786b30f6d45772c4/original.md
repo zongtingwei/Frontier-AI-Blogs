@@ -171,8 +171,6 @@ As we work to accelerate scientific progress safely and responsibly, we also see
 
 While lab testing remains a critical part of protein design, our goal is to provide powerful models that can shorten each round of design by giving scientists more control and flexibility, and reduce the total number of design-test cycles needed to find a functional protein. Ultimately, we envision enabling scientists to design proteins and molecules simply by prompting our models in natural language, massively accelerating the development of new biotechnologies and new medicines.
 
-- 2026
-
 ## Author
 
 ## Keep reading

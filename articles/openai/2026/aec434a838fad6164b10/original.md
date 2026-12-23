@@ -14,17 +14,23 @@ In earlier work, we showed that GPT‑5 could [improve wet-lab protocols](https:
 
 We partnered with [Ginkgo Bioworks(opens in a new window)](https://www.ginkgo.bio) to connect GPT‑5 to a cloud laboratory—an automated wet lab run remotely through software, where robots execute experiments and return data—and used that lab-in-the-loop setup to optimize a widely used biological process: cell-free protein synthesis (CFPS). Over six rounds of closed-loop experimentation, the system tested more than 36,000 unique CFPS reaction compositions across 580 automated plates. After being provided access to a computer, a web browser, and access to relevant papers, GPT‑5 took three rounds of experimentation to establish a new state of the art in low-cost CFPS, achieving a 40% reduction in protein production cost (and a 57% improvement in the cost of reagents), including novel reaction compositions that are more robust to reaction conditions common in autonomous labs.
 
+## Why cell-free protein synthesis matters
+
 Cell-free protein synthesis (CFPS) is a way to make proteins without growing living cells. Instead of putting DNA into cells and waiting for them to produce a protein, CFPS runs the protein-making machinery in a controlled mixture. That makes it a practical tool for rapid prototyping and testing as scientists can run many experiments quickly and measure results the same day.
 
 Proteins are a big part of what modern biology delivers. Many important medicines are based on proteins. Many diagnostics and research assays depend on proteins. In industrial settings, proteins act as enzymes that make chemical processes cleaner and more efficient. Proteins are even found in your laundry detergent. When protein production becomes faster and cheaper, scientists can usually test more ideas sooner, and reduce the cost of turning early research into something that people can benefit from everyday.
 
 CFPS is already useful for that kind of iteration. The bottleneck is that it is tricky to optimize and gets expensive at scale.
 
+## Cell-free protein synthesis is difficult to optimize and costly
+
 Cell-free protein synthesis requires complex, interacting ingredients: the DNA template encoding the protein to be made, the cell lysate (the soup of cellular machinery from inside cells), and a large number of biochemical components ranging from energy sources to salts. It is incredibly difficult to reason about the system as a whole, and [many(opens in a new window)](https://pubmed.ncbi.nlm.nih.gov/21520017/) [previous(opens in a new window)](https://www.nature.com/articles/s41467-020-15798-5?utm_source=chatgpt.com) [studies(opens in a new window)](https://www.nature.com/articles/s41467-025-58139-0?utm_source=chatgpt.com) have applied different types of machine learning to reduce protein production cost.
 
 Standard cell-free protein synthesis (CFPS) formulations and commercial kits are often priced for human-paced work. Autonomous labs can run thousands of reactions in the time a human team might run dozens. At that scale, the cost of reagents becomes the limiting factor.
 
 CFPS is also difficult to optimize by intuition alone. It’s a mixture of many interacting components. Small changes can matter, but the direction of the effect isn’t always obvious, and the best combinations can be hard to find without running a lot of experiments. Prior approaches have reduced costs, but progress tends to be incremental because exploring the space thoroughly is labor-intensive.
+
+## Connecting GPT‑5 to a robotic lab
 
 We paired GPT‑5 with Ginkgo Bioworks’ cloud laboratory to form a closed-loop autonomous system for cell-free protein synthesis (CFPS) optimization.
 
@@ -40,6 +46,8 @@ Across the full run, the system executed more than 36,000 CFPS reactions across 
 
 *Ginkgo Bioworks’ reconfigurable automation carts. Credit: Ginkgo Bioworks*
 
+## What we learned
+
 We found that the improvements came from identifying combinations that work well together and that hold up in the realities of high-throughput automation.
 
 We found that GPT‑5 identified low-cost reaction compositions that humans had not previously tested in this configuration. Cell-free protein synthesis (CFPS) has been studied for years, but the space of possible mixtures is still large. When you can propose and execute thousands of combinations quickly, you can find workable regions that are easy to miss with a manual workflow.
@@ -50,13 +58,19 @@ In addition, we found that small changes in buffering, energy regeneration compo
 
 Finally, the cost structure itself shaped what mattered. In CFPS, costs are now dominated by lysate and DNA. That means yield is the highest-leverage strategy. If you can boost protein output per unit of expensive input, you make meaningful progress on cost even before you chase marginal savings elsewhere.
 
+### Autonomous lab iteration cuts cost while raising protein yield
+
 *Across six rounds of autonomous experimentation, the system steadily improved cell-free protein synthesis, driving costs down while increasing protein yield. Results are shown as reaction cost versus protein titer for each round, with the best tradeoffs forming a frontier. Larger points mark the lowest cost-per-gram achieved in each round, and the star/dotted reference indicates the prior state-of-the-art benchmark in 384-well plates (Olsen et al., 2025). A closer look at the later rounds highlights the final gains, and a round-by-round summary shows the best cost-per-gram decreasing over time.*
+
+## Limitations
 
 These results were demonstrated on one protein, sfGFP, and one cell-free protein synthesis (CFPS) system. Generalization to other proteins and other CFPS systems still needs to be shown.
 
 Oxygenation and reaction geometry can strongly affect yields, and these factors can vary across scales. Some improvements may be sensitive to these conditions, and understanding those sensitivities is part of what comes next.
 
 Human oversight was required for protocol improvements and reagent handling. The system can design and interpret experiments, but laboratory work still involves practical details that need experienced operators.
+
+## What’s next
 
 We plan to apply lab-in-the-loop optimization to other biological workflows where faster iteration can unlock progress. We see autonomous labs as complementary to models. Models can generate designs, but ultimately biology still requires testing and iteration. Closing the loop between generation and experimentation is how you turn promising ideas into working results.
 

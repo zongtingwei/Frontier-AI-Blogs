@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/productivity.md)
 
-**4,731 blog posts** · English summaries and archived originals
+**4,732 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 735 |
+| [2026](#2026) | 736 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,17 +33,18 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 735 blog posts</summary>
+<summary>View 736 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 65)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 66)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;22 | [How we got Gemini back to the frontier](../../../articles/google/2026/c05100c725de54f9b182/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) | [Chinese](../../../articles/google/2026/c05100c725de54f9b182/README.md) |
 | 2026&#8209;12&#8209;21 | [Google&#x27;s official roundup of 70 Gemini and AI product tips from 2026](../../../articles/google/2026/f4ae65540302e79dac62/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | [Chinese](../../../articles/google/2026/f4ae65540302e79dac62/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Expands MCP, CLI, and Agent Approval Controls](../../../articles/google/2026/c015e9c10deadd1abfd1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) | [Chinese](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Weekly Recap for December 18, 2026](../../../articles/google/2026/be0e759b12d307704334/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) | [Chinese](../../../articles/google/2026/be0e759b12d307704334/README.md) |
-| 2026&#8209;12&#8209;18 | [Gemini Helium Introduced for High-Volume and Agentic Workloads](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |
+| 2026&#8209;12&#8209;18 | [Introducing Gemini Helium](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |
 | 2026&#8209;12&#8209;18 | [Connected Sheets improves refreshes for complex BigQuery queries](../../../articles/google/2026/64d0c57254ee2bbfec47/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html) | [Chinese](../../../articles/google/2026/64d0c57254ee2bbfec47/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Chat adds an Agents section for organizing AI agents](../../../articles/google/2026/47d5d48f87177fbd2718/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html) | [Chinese](../../../articles/google/2026/47d5d48f87177fbd2718/README.md) |
 | 2026&#8209;12&#8209;18 | [Gemini Notebook adds Immersive Audio Overviews and comics](../../../articles/google/2026/4539ac769bc7316dd1e7/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html) | [Chinese](../../../articles/google/2026/4539ac769bc7316dd1e7/README.md) |
@@ -64,16 +65,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;15 | [Gmail for iOS Adds One-to-One Google Meet Calls](../../../articles/google/2026/347d354c39c8f707d739/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html) | [Chinese](../../../articles/google/2026/347d354c39c8f707d739/README.md) |
 | 2026&#8209;12&#8209;14 | [Google Meet web homepage adds dark mode and meeting actions](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) | [Chinese](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) |
 | 2026&#8209;12&#8209;14 | [Google Calendar adds temporary display time zones](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) | [Chinese](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) |
-| 2026&#8209;12&#8209;14 | [Workspace Studio adds per-step approvals, Gmail label triggers, and webhook headers](../../../articles/google/2026/ad5d31ec7383508e6735/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) | [Chinese](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–50 / 65)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (26–50 / 66)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;14 | [Gemini Live expands into a voice agent for parallel tasks](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
+| 2026&#8209;12&#8209;14 | [Workspace Studio adds per-step approvals, Gmail label triggers, and webhook headers](../../../articles/google/2026/ad5d31ec7383508e6735/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) | [Chinese](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) |
+| 2026&#8209;12&#8209;14 | [The biggest upgrade to Gemini Live yet](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
 | 2026&#8209;12&#8209;14 | [New Gemini agent: Continuous conversations, proactive alerts, and cross-app task handling](../../../articles/google/2026/016b890a6914cff8a663/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | [Chinese](../../../articles/google/2026/016b890a6914cff8a663/README.md) |
 | 2026&#8209;12&#8209;11 | [Google Workspace Weekly Updates for December 11, 2026](../../../articles/google/2026/8e757d93d6fa967ab171/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) | [Chinese](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) |
 | 2026&#8209;12&#8209;11 | [Google Calendar on the web adds floor and feature filters for meeting rooms](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) | [Chinese](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) |
@@ -97,15 +98,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; and meeting transcripts expand to 25 languages](../../../articles/google/2026/15df94166faf339a26b1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) | [Chinese](../../../articles/google/2026/15df94166faf339a26b1/README.md) |
 | 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
-| 2026&#8209;12&#8209;07 | [Pomelli can now turn your photos and video clips into short promo videos.](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) | [Chinese](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (51–65 / 65)</strong> · 15 blog posts</summary>
+<summary><strong>2026-12 (51–66 / 66)</strong> · 16 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;07 | [Pomelli can now turn your photos and video clips into short promo videos.](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) | [Chinese](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) |
 | 2026&#8209;12&#8209;07 | [View Student Information System assignment grades in Google Classroom analytics](../../../articles/google/2026/3fadcd434b2a6df26a42/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) | [Chinese](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) |
 | 2026&#8209;12&#8209;07 | [Sheets canvas is now available in 28 additional languages](../../../articles/google/2026/1c3f73673a567d1ddee9/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) | [Chinese](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) |
 | 2026&#8209;12&#8209;04 | [Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides](../../../articles/google/2026/281cc853e3533138816d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) | [Chinese](../../../articles/google/2026/281cc853e3533138816d/README.md) |

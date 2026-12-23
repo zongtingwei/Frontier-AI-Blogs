@@ -1,30 +1,30 @@
 ---
 article_id: 2c3b122ae57e3cebf848
-source_content_hash: 811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951
-source_summary_hash: 3454d388611b7a5291b11f078a26b2946a952d0353238f3830e777731d6667d9
-generated_at: '2026-12-22T05:58:31+00:00'
+source_content_hash: 0b8d23b3b0527c053175438cdd48333baa527c818a9998a9cc5f4c6564c5c643
+source_summary_hash: ec6cc355b03d1e56544e21e6994843fe6c8ca45004f946cb943b0556f73e5c25
+generated_at: '2026-12-23T01:40:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The median Anthropic researcher now spends about 100 times more on
-  AI agents
+source_anchor: a human now gives high-level direction and supervises while AI carries
+  out most of the work
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-22T05:59:46+00:00'
-  input_hash: 8da2c224c8e78de00037526b0ae44c1744db48e6214323d400a82b7db3848e0e
+  checked_at: '2026-12-23T01:41:49+00:00'
+  input_hash: 3eac2d8169d4b35c70ca4a68189f3d2fd35a75d09b2393382bdf17f001e9de04
 ---
 
 # How AI is changing AI research
 
-Anthropic reports updated data on automation of its internal AI research: median researcher spending on AI agents grew roughly 100x since January. Using an AL0–AL5 automation scale, about 51% of research work was at AL4 (human-supervised, agents doing most of the work) in November, but no workflow reached fully autonomous AL5. In October, roughly 78% of analysis and build tasks were AL4 or above while only 14% of decision-making tasks were; from January to October, staff time on risk mitigation (safety, security, agent monitoring, etc.) grew 191% and model development grew 37%.
+Anthropic's official report presents internal measurements of AI R&D automation: researchers' median spending on AI agents grew roughly 100x in 2026, and by November about half of AI R&D work reached AL4 (a human gives high-level direction and supervises while AI carries out most of the work), though no workflow reached fully autonomous AL5. Analysis tasks were the most automated (78% at AL4) while decision-making was only 14%; risk mitigation work (safety, security, abuse prevention) was automated less than model development, with human time invested in it growing 191% over the same period, far exceeding model development's 37%.
 
 ## Practical use
 
-Shows how a frontier lab measures AI's automation of its own R&D using internal data, including the classification method across 542 workflows, six autonomy-factor analysis, and concrete measurement of changing human roles under a clear-versus-fuzzy work division.
+Shows how a frontier lab quantifies internal AI usage and automation levels (automation index, six-factor framework, work trajectory methods), useful for designing AI R&D progress measurement or assessing how automation differs between work with clear versus ambiguous goals.
 
 ## Evidence and limitations
 
-Data is self-reported by Anthropic, analysis stops at October, and covers only about 2,200 AI R&D workflows, excluding sales, policy, legal and other teams; labels were not human-calibrated and estimates should be treated as approximate. Spending is converted at API pricing and depends on assumptions (growth could plausibly range from ~60x to ~350x), and more code and output does not directly imply faster AI capability gains.
+Data covers only some internal Anthropic work, excluding sales, policy, legal and other teams plus many private channels; labels were not human-verified and figures are approximate; output growth does not equal accelerated capability gains. As company self-reported data, the authors themselves note it is not a recommended reporting standard—oversight requires shared methods and independent verification.
 
 [Source](https://www.anthropic.com/research/ai-changing-ai-research)

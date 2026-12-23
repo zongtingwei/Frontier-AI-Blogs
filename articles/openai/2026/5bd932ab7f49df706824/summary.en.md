@@ -1,30 +1,30 @@
 ---
 article_id: 5bd932ab7f49df706824
-source_content_hash: abc2a99a97c1ea079cb1be2d100a0fc53ed36d72a215232cff50dbc0662a3b7d
-source_summary_hash: fe1f6ce3a6e88380c452a524d6058f6fc0ec15573291b0f7dff4ce4845af5dda
-generated_at: '2026-11-13T10:48:40+00:00'
+source_content_hash: 41019e45f22168ec919961f0a3e379bebaaa7c102dda8886ef19542dd20d2026
+source_summary_hash: 63bf291c3757b0abbfbeb06b03bc1119844716c22bf1e5119284b95eeeee66df
+generated_at: '2026-12-23T01:40:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The final formulas were verified analytically and checked for consistency
-  with known physical limits.
+source_anchor: When particle momenta satisfy a special alignment known as the half-collinear
+  regime
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: eb6f55e7753e93c7ddbba2e3d7ee794822f09f88043d0a4ef1b72a90ef672140
+  checked_at: '2026-12-23T01:41:44+00:00'
+  input_hash: 44f2a4be1e252a023fedfdf675de2f775a58bd9cd579ec7b7b81d5628ae6dc3c
 ---
 
 # Extending single-minus amplitudes to gravitons
 
-The article describes a quantum gravity preprint: under special half-collinear momentum conditions, the tree-level amplitude for a single negative-helicity graviton is nonzero as a mathematical distribution restricted to a specific momentum region. The researchers provided prior gluon results to GPT-5.2 Pro, which the authors report used the directed matrix-tree theorem to construct the corresponding amplitudes and generate a draft. The final formulas were verified analytically and checked against known physical limits, with discussion of connections to infinite-dimensional symmetries.
+The blog covers a preprint extending single-minus amplitude results from gluons to gravity. When momenta satisfy the special half-collinear alignment, graviton tree-level amplitudes that textbooks say should vanish are actually nonzero, supported as distributions on constrained regions of momentum space; the authors give explicit formulas derived from recursion relations and symmetry constraints, verified as realizing Penrose's infinite-dimensional w_(1+∞) symmetry. Methodologically, the authors gave the gluon paper to GPT-5.2 Pro, which used the directed matrix tree theorem to construct the graviton amplitudes and write an initial draft, with results subsequently verified analytically by human authors.
 
 ## Practical use
 
-Demonstrates a research path using adjacent theoretical results as context, model-assisted derivation, and analytic verification, with reference value for theoretical research workflows.
+Helps theoretical physics researchers quickly learn the applicability conditions (half-collinear regime), derivation tools, and verification of this new single-minus graviton tree-level amplitude result; the AI-assisted research case is a useful reference, with the blog including model interaction logs and a preprint link.
 
 ## Evidence and limitations
 
-This is a theoretical preprint result under special kinematic conditions, with no experimental observations, and does not mean quantum gravity problems are solved. Descriptions of the model's contribution and time savings come from the official project narrative.
+The result is only a tree-level approximation (no quantum loop effects) and limited to a special kinematic regime; the analytic verification was done by human authors, and the blog's account of GPT-5.2 Pro's specific contribution is OpenAI's own statement. This is theoretical physics research, not experimental or clinical results, and further extensions remain under study.
 
 [Source](https://openai.com/index/extending-single-minus-amplitudes-to-gravitons)

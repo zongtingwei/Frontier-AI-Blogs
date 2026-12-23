@@ -1,30 +1,30 @@
 ---
 article_id: 263c2043f1c3113e3ab2
-source_content_hash: 3cc70cf002396429f0515a6eeb30581303ab74c2b68b11e663d9cf2530d30b02
-source_summary_hash: ea78cc67230449507843206521af2cd9c00f9607a8cb228fab747c28b1713f33
-generated_at: '2026-11-13T10:48:31+00:00'
+source_content_hash: 3a9b762ae3e421958c3670c5cfbbf2917cfac2dd0b7989666661f36f04fb5beb
+source_summary_hash: 681ba7da6160afecab24886cd67160c05d05c25b1a5a56089d13f7b3b1ac376b
+generated_at: '2026-12-23T01:40:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Model Spec is not a claim that our models already behave this way
-  perfectly today.
+source_anchor: we use it to make intended behavior clearer, so we can train toward
+  it
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: c381f18af7bf35589b0176d26fd81042f16399867905469e4e0d354551eedea1
+  checked_at: '2026-12-23T01:41:45+00:00'
+  input_hash: d061613b768f5a2eaccb74a9063b4b535f61de28008124d5c5147d958484577c
 ---
 
 # Inside our approach to the Model Spec
 
-The article explains the structure and purpose of OpenAI's Model Spec as a public framework for model behavior: instruction hierarchy resolves conflicts, with non-overridable safety rules and adjustable defaults balancing safety, user freedom, and developer control. It serves training, evaluation, internal collaboration, and public oversight, using concrete examples and judgment criteria for ambiguous situations. It also describes supporting situational evaluations and a feedback-based revision mechanism, emphasizing that the Spec describes intended behavior and actual models have not fully reached it.
+OpenAI explains the design and structure of its Model Spec, including high-level goals (iterative deployment, preventing serious harm, maintaining its license to operate), the Chain of Command instruction-priority mechanism, non-overridable hard rules versus overridable defaults, and explanation tools such as decision rubrics and positive/negative examples. The Spec is positioned as a public interface describing intended behavior rather than implementation details, with targets set roughly 0–3 months ahead of current behavior. It is openly published and iterated through feedback mechanisms and the Model Spec Evals evaluation suite.
 
 ## Practical use
 
-Helps developers distinguish hard boundaries from overridable defaults, and gives researchers a framework for designing behavioral evaluations, analyzing anomalous outputs, and providing policy feedback.
+Helps users, developers, and researchers understand how OpenAI defines and prioritizes model instructions, and how to critique and give feedback on model behavior based on a public specification; Model Spec Evals can test whether model behavior matches the Spec.
 
 ## Evidence and limitations
 
-This is a statement of behavioral goals and governance process, not a complete training implementation or product-wide safety specification; training lag, coverage gaps, and generalization errors can cause divergence between actual behavior and the spec.
+The blog states production models do not yet fully comply with the Model Spec: training may lag or introduce inconsistent behavior, long-tail scenarios cannot be fully covered, and generalization may not match expectations. The Spec describes intended rather than achieved behavior, and does not cover aspects beyond the model such as product features or usage policies.
 
 [Source](https://openai.com/index/our-approach-to-the-model-spec)

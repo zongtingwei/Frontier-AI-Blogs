@@ -11,7 +11,7 @@
   ],
   "title": "Web-based agent collaboration with dots",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:07+00:00",
+  "last_attempt_at": "2026-12-23T01:36:22+00:00",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -28,26 +28,24 @@
     }
   ],
   "language": "en",
-  "content_hash": "1c4789f2ed8beff555c9e0c0ce67c2767ac21ff555ed083b8196cdaa85bf815c",
-  "word_count": 1060,
+  "content_hash": "643590255fecf42cbd3ca2e149b010c0f1a68c7b267c3e9cddeabd2c0ba9fccf",
+  "word_count": 1189,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/webmcp-with-dots",
-  "last_checked_at": "2026-12-22T04:01:07+00:00",
+  "last_checked_at": "2026-12-23T01:36:24+00:00",
   "last_error": null,
-  "etag": "W/\"6c827dc8667a9488493eddf8eecd117b\"",
-  "http_last_modified": "Tue, 22 Dec 2026 02:45:39 GMT",
+  "etag": "W/\"9295c84eea00e2039a5a07102b3d3811\"",
+  "http_last_modified": "Wed, 23 Dec 2026 01:28:20 GMT",
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": "The proposed WebMCP browser API lets a site offer tools to compatible assistants.",
-    "productivity": "how a dot and a site’s agent use WebMCP to book an appointment over two visits"
+    "llm": "The proposed WebMCP browser API lets a site offer tools to compatible assistants."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:07+00:00",
-  "content_updated_at": "2026-12-22T04:01:07+00:00",
+  "content_updated_at": "2026-12-23T01:36:24+00:00",
   "path": "articles/openai/2026/80d88fd69c14083cdc14",
-  "classification_input_hash": "13da1ff019519735c46defd8f11a626c675f6ba0d69c54051fe78744822dbd09"
+  "classification_input_hash": "e438e745184c800a13067111335a70a861c832d9889451231f29dfbfcaa5833f"
 }

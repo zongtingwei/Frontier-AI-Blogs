@@ -1,30 +1,29 @@
 ---
 article_id: 1dbe22633003a2af4fdd
-source_content_hash: 7555cb08cce3750003f9dd0da63519a2a7f442986f3fbc57c56b365e70ae5cde
-source_summary_hash: a7f960a6d298813da91a8ba7cfcce2f627fb78acbbeb42f5418e4bba1e1a04f4
-generated_at: '2026-11-13T10:45:47+00:00'
+source_content_hash: 85c73390ae27975b25a1ee84b46573ffe40ee61d6e0325829381b526a5fbed57
+source_summary_hash: f1554562909cf390ac55888f68da8024817fed565058c7827d5e21e09f70fd25
+generated_at: '2026-12-23T01:40:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our COBOL migration evaluation tests whether a model can migrate existing
-  programs
+source_anchor: tests that require byte-for-byte parity on observable outputs
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: e77d5ad7569ad3330bf1497eaec081a127ffc08c2d58882aa087c3009e425bd6
+  checked_at: '2026-12-23T01:41:47+00:00'
+  input_hash: 2d0774ccacdfdb5a5fcff40114d0f617c7d691fa79f9c9b227caeb5551e242bd
 ---
 
-# Advancing coding in low-resource programming languages
+# Advancing coding in low-resource programming languages (COBOL, OCaml, Fortran, Visual Basic)
 
-The article introduces two benchmarks measuring multilingual software construction and behavior-preserving migration: MultiLangBench asks models to build SQLite-compatible database engines in 20 languages, and another evaluates migrating COBOL programs to other languages. Officially reported, GPT-6 Astra achieved an 87.4% average multilingual test pass rate, while GPT-6.1 Sol's COBOL migration accuracy was 86.6% at low reasoning effort and 97.9% at higher effort, with cost reductions reported for some configurations.
+The blog describes OpenAI's improvements on low-resource languages like COBOL, Fortran, and Visual Basic. A new benchmark, MultiLangBench, requires models to build a SQLite-compatible database engine from scratch across 20 languages: GPT-6 Astra averages 87.4% test pass rate, and GPT-6 Luna 40.3% (estimated at roughly 78% lower API cost). A separate COBOL migration evaluation asks for behavior-preserving migration to C++, Java, Kotlin, Python, or Rust, where GPT-6.1 Sol scores 86.6% at low reasoning effort and 97.9% at high.
 
 ## Practical use
 
-Offers an evaluation approach for legacy system maintenance: compare implementations across languages via a shared interface, and use hidden tests to check whether migrated programs' observable outputs are byte-for-byte identical.
+MultiLangBench's setup and test suites are on GitHub, letting developers check per-language scores and gaps for their languages; teams maintaining legacy systems can reference the COBOL migration evaluation's specific behavior-preservation designs (e.g., fixed-point arithmetic without rounding).
 
 ## Evidence and limitations
 
-These are results from specific official benchmarks; pass rates and costs do not directly generalize to production systems. Real migrations still require expert review and verification of business rules, dependencies, and uncovered behavior.
+All results come from OpenAI's own evaluations; migration success means only byte-for-byte parity of observable outputs on hidden tests, and the blog itself notes production software still requires expert review against business rules and dependencies. The figures are officially reported, not third-party verified.
 
 [Source](https://openai.com/index/low-resource-programming-languages)

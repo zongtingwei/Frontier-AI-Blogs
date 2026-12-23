@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:42:09.821Z",
+  "sitemap_lastmod": "2026-12-22T19:02:04.741Z",
   "title": "GPT‑5 lowers the cost of cell-free protein synthesis",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-12-13T10:05:24+00:00",
+  "last_attempt_at": "2026-12-23T01:36:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
@@ -25,27 +25,26 @@
     "https://www.biorxiv.org/content/10.1101/2025.08.01.668204v1.article-info"
   ],
   "language": "en-US",
-  "content_hash": "57ec631aa509acc76e23008bd763194fed2edf303a95978e7c36bde7b9dddc56",
-  "word_count": 1716,
+  "content_hash": "4c4fc8c8d04374a9288ef08709ae9f1791c5fbb6a82488e3519862d74a467370",
+  "word_count": 1654,
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
     "llm": "GPT‑5 designed batches of experiments. The lab executed them. The results were fed back to the model.",
-    "life-sciences": "used that lab-in-the-loop setup to optimize a widely used biological process: cell-free protein synthesis (CFPS)."
+    "life-sciences": "optimize a widely used biological process: cell-free protein synthesis (CFPS)"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
-  "last_checked_at": "2026-12-13T10:05:25+00:00",
+  "last_checked_at": "2026-12-23T01:37:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
-  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-12-23T01:37:02+00:00",
   "path": "articles/openai/2026/aec434a838fad6164b10",
   "feed_published_at": "2026-02-05",
-  "classification_input_hash": "867b1823771f7cd2f3bf9233598086e6d238cd7bc749d459160096fc0b7ce4e7",
   "aliases": [],
   "resource_links": [
     {
@@ -63,5 +62,6 @@
   ],
   "page_published_at": "2026-02-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f886193ccb6928e03b39e5a2b49bd840874c92f22e8bc732cd7d84c8a477c92b"
 }

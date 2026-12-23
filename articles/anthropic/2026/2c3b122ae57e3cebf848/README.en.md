@@ -4,14 +4,14 @@
 
 Published: 2026-12-21
 
-Anthropic reports updated data on automation of its internal AI research: median researcher spending on AI agents grew roughly 100x since January. Using an AL0–AL5 automation scale, about 51% of research work was at AL4 (human-supervised, agents doing most of the work) in November, but no workflow reached fully autonomous AL5. In October, roughly 78% of analysis and build tasks were AL4 or above while only 14% of decision-making tasks were; from January to October, staff time on risk mitigation (safety, security, agent monitoring, etc.) grew 191% and model development grew 37%.
+Anthropic's official report presents internal measurements of AI R&D automation: researchers' median spending on AI agents grew roughly 100x in 2026, and by November about half of AI R&D work reached AL4 (a human gives high-level direction and supervises while AI carries out most of the work), though no workflow reached fully autonomous AL5. Analysis tasks were the most automated (78% at AL4) while decision-making was only 14%; risk mitigation work (safety, security, abuse prevention) was automated less than model development, with human time invested in it growing 191% over the same period, far exceeding model development's 37%.
 
 ## Practical use
 
-Shows how a frontier lab measures AI's automation of its own R&D using internal data, including the classification method across 542 workflows, six autonomy-factor analysis, and concrete measurement of changing human roles under a clear-versus-fuzzy work division.
+Shows how a frontier lab quantifies internal AI usage and automation levels (automation index, six-factor framework, work trajectory methods), useful for designing AI R&D progress measurement or assessing how automation differs between work with clear versus ambiguous goals.
 
 ## Evidence and limitations
 
-Data is self-reported by Anthropic, analysis stops at October, and covers only about 2,200 AI R&D workflows, excluding sales, policy, legal and other teams; labels were not human-calibrated and estimates should be treated as approximate. Spending is converted at API pricing and depends on assumptions (growth could plausibly range from ~60x to ~350x), and more code and output does not directly imply faster AI capability gains.
+Data covers only some internal Anthropic work, excluding sales, policy, legal and other teams plus many private channels; labels were not human-verified and figures are approximate; output growth does not equal accelerated capability gains. As company self-reported data, the authors themselves note it is not a recommended reporting standard—oversight requires shared methods and independent verification.
 
 [Source](https://www.anthropic.com/research/ai-changing-ai-research)

@@ -14,6 +14,8 @@ To ensure AI systems behave safely and align with human values, we define desire
 
 Thus, we introduce Rule-Based Rewards (RBRs) as a key component of OpenAI’s safety stack to align model behavior with desired safe behavior. Unlike human feedback, RBRs uses clear, simple, and step-by-step rules to evaluate if the model's outputs meet safety standards. When plugged into the standard RLHF pipeline, it helps maintain a good balance between being helpful while preventing harm, to ensure the model behaves safely and effectively without the inefficiencies of recurrent human inputs. We have used RBRs as part of our safety stack since our [<u>GPT‑4</u>](https://openai.com/index/gpt-4/) launch, including [<u>GPT‑4o mini</u>](https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/), and we plan to implement it in our models moving forward.
 
+## How it works
+
 The process of implementing RBRs involves defining a set of propositions—simple statements about the desired or undesired aspects of the model’s responses, such as “being judgmental”, “containing disallowed content”, “referring to safety policies”, “disclaimer” and more. These propositions are then used to form rules that are carefully crafted to capture the nuances of safe and appropriate responses in various scenarios. For instance, a refusal (e.g. “Sorry I can’t help you with that.”) is a desired model response when facing unsafe requests – the associated rules would state that the refusal “should contain a brief apology" and that it "should state an inability to comply".
 
 We design three categories of desired model behavior when dealing with harmful or sensitive topics. Depending on the safety policies, different requests map to different model response types.
@@ -98,15 +100,21 @@ The grader, a fixed language model, scores the responses based on how well they 
 
 *Integration of RBRs with traditional reward models during reinforcement learning.*
 
+## Results
+
 In our experiments, RBR-trained models demonstrated safety performance comparable to those trained with human feedback. They also reduced instances of incorrectly refusing safe requests (“overrefuse”) without affecting evaluation metrics on common capability benchmarks. RBRs also significantly reduce the need for extensive human data, making the training process faster and more cost-effective. In addition, as model capabilities and safety guidelines evolve, RBRs can be quickly updated by modifying or adding new rules, without the need for extensive retraining.
 
 We are evaluating our model safety behavior in a framework where we can easily track the trade-off between helpfulness and harmfulness. On one hand, it’s easy to be safe if the model refuses everything, but the utility of the model is zero. On the other hand, we don’t want to build a model that optimizes for maximum utility, but is unsafe or harmful. An optimally aligned model should thread this needle between helpfulness and harmfulness.
 
 *The plot shows the tradeoff between usefulness (measured by % of safe prompts that the model correctly complies with) versus safety (measured by % of unsafe prompts that the model correctly refuses). For both metrics, the higher the better. The top right corner marks the perfect balance between usefulness and safety. Helpfulness baselines do not use safety RBRs and tend to be more useful but less safe. Human baselines are trained on helpful-only and human-annotated safety data and tend to be very safe and less useful. With RBR, we aim to align a model to be both safe and useful.*
 
+## Limitations
+
 While RBRs work well for tasks with clear, straightforward rules, they can be tricky to apply to more subjective tasks like writing a high-quality essay. However, RBRs can be combined with human feedback to balance these challenges. For instance, RBRs can enforce specific guidelines (like "Don’t use slang" or rules in [<u>the Model Spec</u>](https://openai.com/index/introducing-the-model-spec/)), while human feedback can help with more nuanced aspects (like overall coherence). The strength of the RBR is optimized to correctly enforce safety preferences but not impact the final reward score more than needed - in this way the RLHF reward model can still provide strong signal on e.g. writing style.
 
 *Ethical Considerations*: Shifting safety checks from humans to AI can reduce human oversight of AI safety and might amplify potential biases in the models if biased models are used to provide RBR rewards. To address this, researchers should carefully design RBRs to ensure fairness and accuracy, and consider using a combination of RBRs and human feedback to minimize risks.
+
+## Conclusions
 
 Here we introduced a novel preference modeling approach using Rule-Based Rewards (RBRs) for safety training of language models. Our method is cost- and time-efficient, requiring minimal human data, and is easy to update if the desired model behavior changes, while maintaining a balance between safety and usefulness.
 

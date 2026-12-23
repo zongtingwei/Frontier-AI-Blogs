@@ -1,30 +1,30 @@
 ---
 article_id: 85466cb5fb9f1a028b48
-source_content_hash: f31a6635085fbd31862ab269522b6531d8777553f76241c2f27587d8ec2b4ae3
-source_summary_hash: 10adc58e858fd39009ba0ea0420c5cb4fe23afa3228dad5fe0ad3fa76f566d87
-generated_at: '2026-12-15T03:52:28+00:00'
+source_content_hash: 00bb159fc6265608689d5f07497c8661d0923fe878e85afaf25022be403a4335
+source_summary_hash: f7e6cf474b98b8026ccb2104adb889df59c3b4eff475e8702faa4ed005f967e0
+generated_at: '2026-12-23T01:40:30+00:00'
 language: en
 method: faithful_translation
-model: k3.1-pro-highspeed
-source_anchor: Gemini Live works while you talk, handling multiple requests in parallel
-  and chiming in with timely updates.
+model: glm-5.3-flash
+source_anchor: Once you give Gemini a job, you can hang up, lock your phone, or jump
+  into something else
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-15T03:52:28+00:00'
-  input_hash: 6b17b605eaeea9c124949e6e92c040f4b4689ed48ce6eda95a7d3e5a4dc38b67
+  checked_at: '2026-12-23T01:41:47+00:00'
+  input_hash: 654f6431067531f48bd62e92c3059d81b76ee5f9b7fdf775536796a1f979e5ff
 ---
 
-# Gemini Live expands into a voice agent for parallel tasks
+# The biggest upgrade to Gemini Live yet
 
-The official blog described Gemini Live expanding from a question-answering assistant into an agent that could handle requests in parallel while users kept talking, provide timely updates, and use camera or screen sharing to organize items in Sheets or comparison results in Docs. Users could hang up, lock their phones, or switch apps while work continued across connected Google apps and the web, followed by a notification; with Memory enabled, a resumed conversation could retain progress and proactively mention completed tasks and open loops.
+Gemini Live is upgraded from a Q&A assistant to a task-executing voice agent: it can handle multiple requests in parallel while the user keeps talking (e.g., finding restaurants, replying to emails, adding calendar reminders), supports interruptions and branching tasks, and adds camera and screen sharing so it can organize what it sees into Google Sheets or Docs. After the user hangs up or locks the screen, tasks continue across Gmail, Calendar, Drive, Docs, Sheets, and the web, with a notification on completion; an activity manager shows execution steps in real time, and actions like sending email or editing shared documents request permission first. The blog reports daily Gemini Live usage has doubled over the past six months and voice response speed has improved by over 30%.
 
 ## Practical use
 
-It supported hands-free, multi-step delegation while commuting or cooking, with real-time step-by-step progress in the activity manager and direct access to generated Docs, Sheets, or links.
+Readers can learn the concrete feature boundaries and usage of this Gemini Live release: it supports 70+ languages and dialects, is free on Android and iOS, and users who want multitasking voice assistance, see-and-organize capabilities, or tasks that continue after hang-up can follow the blog's instructions by tapping the Live button in the app.
 
 ## Evidence and limitations
 
-Google's claims that daily usage had doubled over six months and voice responses were more than 30 percent faster were company-reported figures. Gemini was designed to ask permission before sending email, editing shared documents, or updating calendar invitations. Transcript review required History to be on, and users could manage connected apps and privacy settings. The capabilities were rolling out free on Android and iOS in more than 70 languages and dialects.
+Feature descriptions come from the official blog, so they are company claims without third-party verification; permission requests for actions like sending email or editing documents are design principles rather than absolute guarantees. Memory must be enabled to retain context and History settings must be on for history, and availability may vary by region and account settings.
 
 [Source](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent)

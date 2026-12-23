@@ -1,17 +1,17 @@
-# Improving instruction hierarchy in frontier LLMs
+# OpenAI Releases IH-Challenge: Reinforcement Learning to Improve Instruction Hierarchy in Frontier LLMs
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-03-10
 
-The article introduces IH-Challenge, a reinforcement-learning training set of simple, programmatically scoreable conflict tasks that are hard to game by blanket refusal, training models to handle instructions by trust hierarchy. OpenAI reports the resulting internal model, GPT-5 Mini-R, beats baselines on multiple instruction-hierarchy tests, safety rule adherence, and prompt injection via tool outputs, generalizing to held-out attacks. Not all general-capability metrics improved; chat win rate and preference scores in the tables declined.
+OpenAI introduced IH-Challenge, a reinforcement learning training dataset for teaching models to resolve instruction conflicts according to the trust hierarchy System > developer > user > tool. Tasks follow three principles: instructions are simple, gradable objectively with a simple Python script, and offer no cross-task shortcuts. OpenAI reports that its internal model GPT-5 Mini-R, trained on the dataset, improved on multiple instruction-hierarchy benchmarks — e.g., TensorTrust (dev-user) rose from 0.76 to 0.91 — with no regression on capability evals like GPQA Diamond, greater responsiveness to system-prompt safety rules, and more robustness to prompt-injection attacks in tool outputs.
 
 ## Practical use
 
-Offers a reference for constructing instruction-conflict training tasks, especially for separating task difficulty, scoring error, and over-refusal, and checking whether training gains transfer to prompt-injection defense.
+Shows how objectively gradable RL task design avoids training pitfalls such as LLM-judge misjudgments and over-refusal; researchers can directly use the public IH-Challenge dataset to reproduce instruction-hierarchy training experiments.
 
 ## Evidence and limitations
 
-Results come from an internal model and the listed evaluations, with some metrics flat or worse, so no overall claim of no capability regression is warranted; improvements on static attack tests do not mean all prompt injections are resisted in deployment.
+Results come from OpenAI's self-reported internal model GPT-5 Mini-R, with benchmark scores as reported in the blog; Chat WinRate and Preference Score slightly declined (-0.05 and -0.06), and the prompt-injection robustness gains are based on static evals, with no claim of full defense against real attacks.
 
 [Source](https://openai.com/index/instruction-hierarchy-challenge)

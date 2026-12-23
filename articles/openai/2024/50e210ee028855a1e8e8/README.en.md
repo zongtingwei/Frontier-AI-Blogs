@@ -4,14 +4,14 @@
 
 Published: 2024-05-07
 
-The article describes OpenAI's 2024 content provenance work, including joining the C2PA steering committee, adding provenance metadata to generated images, researching audio watermarking, and opening image detector access to researchers via application. Official internal testing put the early detector at roughly 98% identification of DALL·E 3 images with false positives on non-AI images below about 0.5%. An August update added image editing history and research on text watermarking and metadata, and discussed watermark circumvention and population-level effects.
+OpenAI announced two content provenance initiatives: joining the C2PA (Coalition for Content Provenance and Authenticity) steering committee, and opening applications for researchers to test its DALL·E 3 image detection classifier. Since 2024, images generated and edited via DALL·E 3 in ChatGPT and the API carry C2PA metadata, with credentials updated to reflect edits. Internal testing showed the classifier correctly identified about 98% of DALL·E 3 images, with roughly 0.5% of non-AI images mislabeled; common modifications like compression and cropping had little effect, but performance was lower on images from other AI models, mislabeling about 5–10%. The blog also noted text watermarks are easily bypassed by global alterations like translation or paraphrasing and may stigmatize non-native English speakers, that metadata with cryptographic signatures is more promising due to no false positives, that Voice Engine includes audio watermarking, and that OpenAI and Microsoft set up a $2 million societal resilience fund.
 
 ## Practical use
 
-Helps distinguish the roles of provenance credentials, watermarks, and probabilistic detectors, offering media and research teams a reference for designing verification workflows, preserving edit histories, and assessing false-positive risk.
+Provides concrete accuracy figures and limitations for an AI image detection classifier, useful for assessing the real-world effectiveness of AI-generated content detection tools; the C2PA metadata edit-tracking mechanism serves as a reference approach for verifying digital content provenance.
 
 ## Evidence and limitations
 
-Detection figures come from early internal data; some edits degrade performance and other AI images can be mislabeled, metadata can be stripped, provenance proof is not content truth, and the text solution was still under research at the time.
+The accuracy figures come from OpenAI's internal testing of an early version and are not independently verified; the classifier performs poorly on images from other AI models. Watermarking and metadata remain research-stage approaches—users can strip information or create misleading content without provenance, and Voice Engine with its audio watermark was at that time only in limited research preview.
 
 [Source](https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online)

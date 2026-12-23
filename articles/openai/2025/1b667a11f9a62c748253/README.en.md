@@ -4,14 +4,14 @@
 
 Published: 2025-08-05
 
-This research brief describes using malicious fine-tuning (MFT) to assess potential risks of releasing gpt-oss: researchers separately enhanced its biology and cybersecurity capabilities, then compared it against open- and closed-weight models. OpenAI reports that the fine-tuned gpt-oss underperformed OpenAI o3 on the relevant frontier-risk evaluations; its biological capability may have slightly improved versus open-weight models, but did not significantly advance the capability frontier. These results informed the release decision.
+OpenAI's paper introduces malicious fine-tuning (MFT), attempting to elicit maximum capabilities from the open-weight gpt-oss model in two domains: biological risk (RL environments with web browsing trained on threat-creation-related tasks) and cybersecurity (agentic coding environments trained on CTF challenges), then comparing frontier risk evaluations against open and closed models. Results show MFT gpt-oss is weaker than OpenAI o3, which itself falls below the Preparedness High capability level in both bio and cyber; compared with open-source models, gpt-oss may marginally improve biological capabilities but does not meaningfully advance the frontier.
 
 ## Practical use
 
-Provides a methodological reference for pre-release risk assessment of open-weight models: proactively strengthen potential misuse capabilities, then test whether they cross predefined risk thresholds.
+Shows how the MFT evaluation framework is built (RL environments, CTF training), serving as a reference approach for assessing potential harms of future open-weight models; the findings supported OpenAI's decision to release the model at the time.
 
 ## Evidence and limitations
 
-The source is only a research brief, without evaluation details, numerical results, or error ranges. Results are limited to the tested fine-tuning methods and two domains, do not prove all worst cases were covered, and are not wet-lab hazard validation.
+Results depend on the paper's evaluation setup and the model versions at the time. The "may marginally improve bio capabilities" claim is the authors' wording, and conclusions cover only bio and cyber domains, not other risk types.
 
 [Source](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms)

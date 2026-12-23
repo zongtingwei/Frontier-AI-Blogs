@@ -1,30 +1,30 @@
 ---
 article_id: 0b8dc2473cab870ca249
-source_content_hash: 3c04110594a2b4b3ab977a5ab5d08671e67b408e5be7141443d00dc7bde2f5e6
-source_summary_hash: fa90318110a0c3cc909e034bef276249527c68050866abcfff72fbca5765c434
-generated_at: '2026-11-13T10:42:43+00:00'
+source_content_hash: 4b42b9c473ca6b657cae1188247c712bd3d8529c6effb9b4fef3466f3db37e1b
+source_summary_hash: c77127161e6b10e095a6c0489bfbb3d6540cd7fbd219cc391e6085ac3cc2d55c
+generated_at: '2026-12-23T01:40:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'each GeneBench-Pro problem is built synthetically: we know the full
-  causal structure'
+source_anchor: GPT‑5.6 Sol, attains a pass rate of 28.7% at the highest reasoning
+  level
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: 12e8cab091ed1f1ce4c25492abef407e762e750be89ee268a7163ef08c91ffaa
+  checked_at: '2026-12-23T01:41:45+00:00'
+  input_hash: 13af8b2be9245122c483d7d497ee6b73c378967f65628e7effe3699383c97d4d
 ---
 
 # Introducing GeneBench-Pro
 
-The article introduces GeneBench-Pro, a benchmark of 129 synthetic data problems across 10 domains that evaluates whether agents can diagnose flawed data, revise hypotheses, and choose analysis paths in computational biology. Problems are deterministically scored against known data-generating processes; 82 were sent for external expert review and 10 are public. The authors report that GPT-5.6 Sol passed 28.7% of problems at the highest reasoning tier and 31.5% in Pro mode, indicating that despite progress, models still struggle to reliably carry the full pipeline from exploration to final inference.
+OpenAI introduces GeneBench-Pro, a research-grade benchmark testing AI models' ability to handle ambiguity and make higher-order judgments in computational biology, covering genomics, quantitative biology, and translational medicine. It has 129 questions across 10 domains and 21 subfields; questions are synthetically constructed so the organizers know the full causal structure and directly simulate the data-generating process, enabling deterministic scoring of correctness. The strongest model, GPT-5.6 Sol, achieved a 28.7% pass rate at the highest reasoning level (31.5% in Pro mode), far above the sub-5% of earlier GPT-5; reviewers estimated each question would take a human expert roughly 20-40 hours.
 
 ## Practical use
 
-Useful as a reference for its synthetic data construction, error-analysis ablations, and expert-review design when building evaluations that separate code-execution ability from scientific judgment, and for locating weaknesses in data-quality diagnosis.
+Useful for understanding how to evaluate models' research taste (analysis-path choice, hypothesis revision, when results justify decisions) and how to build synthetic benchmarks that avoid common failure modes in multi-step biology tasks; the 10 open representative questions and case studies illustrate question format and failures, e.g., experts noting that most agents are insufficiently cautious about data anomalies like ancestor sample swaps.
 
 ## Evidence and limitations
 
-Performance on synthetic problems cannot be directly extrapolated to real research, wet-lab work, or clinical decisions. Human time figures come from expert estimates rather than measured efficiency trials, the possibility of year-end saturation is a prediction, and current pass rates do not support replacing experts.
+Model results are as officially reported at blog publication, not current; the benchmark was developed and hardened using GPT models, and the blog itself notes possible bias against the GPT family, creating self-evaluation bias risk. The blog says the benchmark may saturate within a year at current progress and that AI agents remain far too unreliable to replace human experts; pass rates and comparisons to expert time and inference cost are self-reported, with no wet-lab or clinical validation involved.
 
 [Source](https://openai.com/index/introducing-genebench-pro)

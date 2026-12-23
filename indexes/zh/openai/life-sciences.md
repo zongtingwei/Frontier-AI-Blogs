@@ -33,7 +33,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;24 | [GPT‑6 系列模型展示内在蛋白质设计能力](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
+| 2026&#8209;11&#8209;24 | [GPT‑6 系列模型的内在蛋白质设计能力评测与湿实验验证](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
 | 2026&#8209;11&#8209;20 | [MedChemBench：测试 AI 在药物化学推理上的基准介绍](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
 | 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新功能：计算机使用代理、医疗模型配置与插件生态](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 面向医疗团队的 computer-use agent：评测结果与伙伴应用](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
@@ -49,7 +49,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;23 | [Anima 借助 GPT‑6 与 GPT‑Live 帮助诊所将电话等待时间缩短至少 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) | [↗](https://openai.com/index/anima) |
-| 2026&#8209;10&#8209;21 | [用并行智能体解释单细胞扰动数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
+| 2026&#8209;10&#8209;21 | [OpenAI、PerturbAI 与 Scripps 用数千个 AI 代理并行分析小鼠全脑 CRISPR 数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
 | 2026&#8209;10&#8209;20 | [OpenAI 收购 Orchestra Bio：面向生物医药的药物开发协调平台](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.md) | [↗](https://openai.com/index/openai-to-acquire-orchestra-bio) |
 | 2026&#8209;10&#8209;15 | [Rosalind Academic Plan：面向学术实验室的 GPT-Rosalind 使用计划介绍](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) |
 
@@ -82,7 +82,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：向学术研究者免费开放前沿模型](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
-| 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
+| 2026&#8209;07&#8209;28 | [OpenAI 智能体时代科学计算实地报告：八个案例的经验与局限](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;23 | [ChatGPT Health 上线：连接 Apple Health 与医疗记录辅助理解健康信息](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物风险通用越狱悬赏计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 
@@ -94,7 +94,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [深入了解 GeneBench-Pro：十个代表性案例](../../../articles/openai/2026/617f45738c65d6baaf10/README.md) | [↗](https://openai.com/index/genebench-pro/case-studies) |
-| 2026&#8209;06&#8209;30 | [GeneBench-Pro：评估计算生物学研究判断能力](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) | [↗](https://openai.com/index/introducing-genebench-pro) |
+| 2026&#8209;06&#8209;30 | [OpenAI 发布 GeneBench-Pro：评测 AI 在计算生物学中的科学判断力](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) | [↗](https://openai.com/index/introducing-genebench-pro) |
 | 2026&#8209;06&#8209;23 | [GPT‑5 如何帮助免疫学家 Derya Unutmaz 重新理解困扰三年的实验谜题](../../../articles/openai/2026/072c0c3973379946c848/README.md) | [↗](https://openai.com/index/gpt-5-immunology-mystery) |
 | 2026&#8209;06&#8209;18 | [OpenAI o3 Deep Research 辅助重分析376例未解儿童罕见遗传病案例](../../../articles/openai/2026/edcdc2401b35c3702c68/README.md) | [↗](https://openai.com/index/diagnose-rare-childhood-diseases) |
 | 2026&#8209;06&#8209;18 | [提升 ChatGPT 的健康问答能力](../../../articles/openai/2026/9f4dbdd37bfa3bd34250/README.md) | [↗](https://openai.com/index/improving-health-intelligence-in-chatgpt) |
@@ -143,7 +143,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;27 | [OpenAI 心理健康相关工作进展：安全功能与诉讼协调更新](../../../articles/openai/2026/807caffbde0e14794541/README.md) | [↗](https://openai.com/index/update-on-mental-health-related-work) |
-| 2026&#8209;02&#8209;05 | [GPT‑5 降低无细胞蛋白质合成成本](../../../articles/openai/2026/aec434a838fad6164b10/README.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) |
+| 2026&#8209;02&#8209;05 | [GPT‑5 连接 Ginkgo Bioworks 云实验室，降低无细胞蛋白质合成成本](../../../articles/openai/2026/aec434a838fad6164b10/README.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) |
 
 </details>
 
@@ -171,7 +171,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;12&#8209;17 | [2025 年企业 AI 现状报告](../../../articles/openai/2025/2b76a01192ab39abb15a/README.md) | [↗](https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report) |
-| 2025&#8209;12&#8209;16 | [衡量 AI 加速湿实验生物研究的能力](../../../articles/openai/2025/3f703ff65ec620e53df7/README.md) | [↗](https://openai.com/index/accelerating-biological-research-in-the-wet-lab) |
+| 2025&#8209;12&#8209;16 | [GPT-5 在湿实验室优化分子克隆协议，效率提升79倍](../../../articles/openai/2025/3f703ff65ec620e53df7/README.md) | [↗](https://openai.com/index/accelerating-biological-research-in-the-wet-lab) |
 | 2025&#8209;12&#8209;01 | [资助 AI 与心理健康领域的新研究](../../../articles/openai/2025/cd2c685fc846718ed0d5/README.md) | [↗](https://openai.com/index/ai-mental-health-research-grants) |
 
 </details>
@@ -195,7 +195,7 @@
 | 2025&#8209;08&#8209;22 | [利用蛋白质设计模型加速生命科学研究](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) |
 | 2025&#8209;08&#8209;07 | [GPT‑5：医学研究主题介绍](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) | [↗](https://openai.com/index/gpt-5-medical-research) |
 | 2025&#8209;08&#8209;07 | [OpenAI 发布 GPT-5：统一系统介绍博客](../../../articles/openai/2025/05738f6c55b714788050/README.md) | [↗](https://openai.com/index/introducing-gpt-5) |
-| 2025&#8209;08&#8209;05 | [估计开放权重大语言模型的最坏情形前沿风险](../../../articles/openai/2025/1b667a11f9a62c748253/README.md) | [↗](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms) |
+| 2025&#8209;08&#8209;05 | [OpenAI 评估发布 gpt-oss 开源权重模型的最坏情况前沿风险](../../../articles/openai/2025/1b667a11f9a62c748253/README.md) | [↗](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms) |
 | 2025&#8209;08&#8209;05 | [OpenAI 发布 gpt-oss-120b 与 gpt-oss-20b 开放权重推理模型](../../../articles/openai/2025/12865e8612c71cb912fc/README.md) | [↗](https://openai.com/index/introducing-gpt-oss) |
 
 </details>
@@ -224,7 +224,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;05&#8209;12 | [介绍 HealthBench 健康领域评测基准](../../../articles/openai/2025/eba97d45c48b70ff9be9/README.md) | [↗](https://openai.com/index/healthbench) |
+| 2025&#8209;05&#8209;12 | [OpenAI 发布 HealthBench：医疗健康领域 AI 基准测试](../../../articles/openai/2025/eba97d45c48b70ff9be9/README.md) | [↗](https://openai.com/index/healthbench) |
 
 </details>
 

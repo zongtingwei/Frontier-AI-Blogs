@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,933 blog posts** · English summaries and archived originals
+**6,937 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 1,057 |
+| [2026](#2026) | 1,061 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,17 +33,21 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 1,057 blog posts</summary>
+<summary>View 1,061 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 102)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 106)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;22 | [How we got Gemini back to the frontier](../../../articles/google/2026/c05100c725de54f9b182/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) | [Chinese](../../../articles/google/2026/c05100c725de54f9b182/README.md) |
+| 2026&#8209;12&#8209;22 | [GM is building its new in-car OnStar assistant with Google Cloud and Gemini](../../../articles/google/2026/7c1cf0ecc2bfc6454c2c/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq) | [Chinese](../../../articles/google/2026/7c1cf0ecc2bfc6454c2c/README.md) |
+| 2026&#8209;12&#8209;22 | [Bringing real-time security oversight to AI agents](../../../articles/google/2026/570a1880712614bb46bf/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents) | [Chinese](../../../articles/google/2026/570a1880712614bb46bf/README.md) |
 | 2026&#8209;12&#8209;21 | [Google&#x27;s official roundup of 70 Gemini and AI product tips from 2026](../../../articles/google/2026/f4ae65540302e79dac62/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) | [Chinese](../../../articles/google/2026/f4ae65540302e79dac62/README.md) |
+| 2026&#8209;12&#8209;21 | [Bringing real-time security oversight to AI agents](../../../articles/google/2026/405742c61e44c0a92470/README.en.md) | [↗](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents) | [Chinese](../../../articles/google/2026/405742c61e44c0a92470/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Expands MCP, CLI, and Agent Approval Controls](../../../articles/google/2026/c015e9c10deadd1abfd1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) | [Chinese](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Workspace Weekly Recap for December 18, 2026](../../../articles/google/2026/be0e759b12d307704334/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) | [Chinese](../../../articles/google/2026/be0e759b12d307704334/README.md) |
-| 2026&#8209;12&#8209;18 | [Gemini Helium Introduced for High-Volume and Agentic Workloads](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |
+| 2026&#8209;12&#8209;18 | [Introducing Gemini Helium](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) | [Chinese](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) |
 | 2026&#8209;12&#8209;18 | [Connected Sheets improves refreshes for complex BigQuery queries](../../../articles/google/2026/64d0c57254ee2bbfec47/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html) | [Chinese](../../../articles/google/2026/64d0c57254ee2bbfec47/README.md) |
 | 2026&#8209;12&#8209;18 | [Google’s 2026 review of research and AI applications](../../../articles/google/2026/4f3661a5955767928c8c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) | [Chinese](../../../articles/google/2026/4f3661a5955767928c8c/README.md) |
 | 2026&#8209;12&#8209;18 | [Google Chat adds an Agents section for organizing AI agents](../../../articles/google/2026/47d5d48f87177fbd2718/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html) | [Chinese](../../../articles/google/2026/47d5d48f87177fbd2718/README.md) |
@@ -61,18 +65,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;16 | [Gemini Notebook Introduces Immersive Audio Overviews in Beta](../../../articles/google/2026/fed14bfe299e1d191b50/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook) | [Chinese](../../../articles/google/2026/fed14bfe299e1d191b50/README.md) |
 | 2026&#8209;12&#8209;16 | [Gemini Live 1 and Gemini Live Duplex 1 Real-Time Audio-Visual Conversation Models](../../../articles/google/2026/aca19848d698d837b3fd/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1) | [Chinese](../../../articles/google/2026/aca19848d698d837b3fd/README.md) |
 | 2026&#8209;12&#8209;16 | [Gemini Titanium Targets Governed Cyber Defense](../../../articles/google/2026/624afa75f327c5f9ad8d/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) | [Chinese](../../../articles/google/2026/624afa75f327c5f9ad8d/README.md) |
-| 2026&#8209;12&#8209;16 | [Gemini agent and admin controls added to Workspace Business plans](../../../articles/google/2026/592d887a7025613daac6/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) | [Chinese](../../../articles/google/2026/592d887a7025613daac6/README.md) |
-| 2026&#8209;12&#8209;16 | [Google Chat AI Agents Add Message Streaming and Sessions](../../../articles/google/2026/54821588c30fdc9d0d64/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) | [Chinese](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) |
-| 2026&#8209;12&#8209;16 | [Google Earth AI Adds Predictive Support for Outbreak Resilience](../../../articles/google/2026/11371d5175f359ec60c7/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience) | [Chinese](../../../articles/google/2026/11371d5175f359ec60c7/README.md) |
-| 2026&#8209;12&#8209;15 | [Gemini Decision 2: Multimodal Decision Modeling and Evaluation](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | [Chinese](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–50 / 102)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (26–50 / 106)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;16 | [Gemini agent and admin controls added to Workspace Business plans](../../../articles/google/2026/592d887a7025613daac6/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) | [Chinese](../../../articles/google/2026/592d887a7025613daac6/README.md) |
+| 2026&#8209;12&#8209;16 | [Google Chat AI Agents Add Message Streaming and Sessions](../../../articles/google/2026/54821588c30fdc9d0d64/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) | [Chinese](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) |
+| 2026&#8209;12&#8209;16 | [Google Earth AI Adds Predictive Support for Outbreak Resilience](../../../articles/google/2026/11371d5175f359ec60c7/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience) | [Chinese](../../../articles/google/2026/11371d5175f359ec60c7/README.md) |
+| 2026&#8209;12&#8209;15 | [Gemini Decision 2: Multimodal Decision Modeling and Evaluation](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | [Chinese](../../../articles/google/2026/c876e3b0ceac1fe4b518/README.md) |
 | 2026&#8209;12&#8209;15 | [ATLAS 2.0: Adoption Gaps Revealed by 60 Million AI Interactions](../../../articles/google/2026/b0ddd4a0b8bbb833b466/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026) | [Chinese](../../../articles/google/2026/b0ddd4a0b8bbb833b466/README.md) |
 | 2026&#8209;12&#8209;15 | [How Gemini 4 Is Helping Scientists Accelerate Their Research](../../../articles/google/2026/a97f5886210b87424268/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science) | [Chinese](../../../articles/google/2026/a97f5886210b87424268/README.md) |
 | 2026&#8209;12&#8209;15 | [Google Flow&#x27;s Creative Agent Supports Multi-Shot Video Production](../../../articles/google/2026/a1bd67d3452098ef5127/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview) | [Chinese](../../../articles/google/2026/a1bd67d3452098ef5127/README.md) |
@@ -86,7 +90,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;14 | [Google Meet web homepage adds dark mode and meeting actions](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) | [Chinese](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) |
 | 2026&#8209;12&#8209;14 | [Google Calendar adds temporary display time zones](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) | [Chinese](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio adds per-step approvals, Gmail label triggers, and webhook headers](../../../articles/google/2026/ad5d31ec7383508e6735/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) | [Chinese](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) |
-| 2026&#8209;12&#8209;14 | [Gemini Live expands into a voice agent for parallel tasks](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
+| 2026&#8209;12&#8209;14 | [The biggest upgrade to Gemini Live yet](../../../articles/google/2026/85466cb5fb9f1a028b48/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) | [Chinese](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) |
 | 2026&#8209;12&#8209;14 | [New Gemini agent: Continuous conversations, proactive alerts, and cross-app task handling](../../../articles/google/2026/016b890a6914cff8a663/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) | [Chinese](../../../articles/google/2026/016b890a6914cff8a663/README.md) |
 | 2026&#8209;12&#8209;11 | [Google Workspace Weekly Updates for December 11, 2026](../../../articles/google/2026/8e757d93d6fa967ab171/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) | [Chinese](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) |
 | 2026&#8209;12&#8209;11 | [Fourteen Popular Nano Banana Image-Creation Trends of 2026](../../../articles/google/2026/81712396f7219f4ef0e2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) | [Chinese](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) |
@@ -94,18 +98,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;11 | [Google Reviews a Decade of Public Evidence in Health and AI Research](../../../articles/google/2026/5543a982f0de6d2a70ce/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) | [Chinese](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) |
 | 2026&#8209;12&#8209;11 | [Google Calendar on the web adds floor and feature filters for meeting rooms](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) | [Chinese](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) |
 | 2026&#8209;12&#8209;10 | [AlphaFold Kinome predicts kinase signaling networks](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.en.md) | [↗](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) | [Chinese](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.md) |
-| 2026&#8209;12&#8209;10 | [Playground expands to more countries and languages](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/playground-expansion) | [Chinese](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.md) |
-| 2026&#8209;12&#8209;10 | [Google Drive shared drives support up to one million items](../../../articles/google/2026/db5169c9e2d348b969ac/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html) | [Chinese](../../../articles/google/2026/db5169c9e2d348b969ac/README.md) |
-| 2026&#8209;12&#8209;10 | [Search Live adds real-time visual responses to voice conversations](../../../articles/google/2026/d84a02b6fe9592f353c2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) | [Chinese](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) |
-| 2026&#8209;12&#8209;10 | [Google fraud and scams advisory identifies five risk categories](../../../articles/google/2026/d1e6244b4f7c3326be1c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026) | [Chinese](../../../articles/google/2026/d1e6244b4f7c3326be1c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (51–75 / 102)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (51–75 / 106)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Playground expands to more countries and languages](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/playground-expansion) | [Chinese](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.md) |
+| 2026&#8209;12&#8209;10 | [Google Drive shared drives support up to one million items](../../../articles/google/2026/db5169c9e2d348b969ac/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html) | [Chinese](../../../articles/google/2026/db5169c9e2d348b969ac/README.md) |
+| 2026&#8209;12&#8209;10 | [Search Live adds real-time visual responses to voice conversations](../../../articles/google/2026/d84a02b6fe9592f353c2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) | [Chinese](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) |
+| 2026&#8209;12&#8209;10 | [Google fraud and scams advisory identifies five risk categories](../../../articles/google/2026/d1e6244b4f7c3326be1c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026) | [Chinese](../../../articles/google/2026/d1e6244b4f7c3326be1c/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini skills in Chrome gain three new capabilities](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.en.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) | [Chinese](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini Adds Connected Apps for Everyday Tasks](../../../articles/google/2026/c003f20a5c0256ef1f9d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps) | [Chinese](../../../articles/google/2026/c003f20a5c0256ef1f9d/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini agent expands for enterprises with minis and built-in governance](../../../articles/google/2026/8e377ce8d6598d3f3084/README.en.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) | [Chinese](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) |
@@ -127,18 +131,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;09 | [Google DeepMind and CRUK launch a data-science postdoctoral fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) | [Chinese](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) |
 | 2026&#8209;12&#8209;09 | [Raising the bar on quality in Gemini Notebook](../../../articles/google/2026/08814ecb4c0014b7279a/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) | [Chinese](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) |
 | 2026&#8209;12&#8209;08 | [Create comics with Gemini Notebook](../../../articles/google/2026/d2d066f73267555cf048/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) | [Chinese](../../../articles/google/2026/d2d066f73267555cf048/README.md) |
-| 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
-| 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
-| 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (76–100 / 102)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (76–100 / 106)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
+| 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
+| 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; and meeting transcripts expand to 25 languages](../../../articles/google/2026/15df94166faf339a26b1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) | [Chinese](../../../articles/google/2026/15df94166faf339a26b1/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech](../../../articles/google/2026/03b7bed98a123224bcfb/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html) | [Chinese](../../../articles/google/2026/03b7bed98a123224bcfb/README.md) |
 | 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
@@ -160,18 +164,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;03 | [Google and Others Support U.S. Government Guidance on Post-Quantum Cryptography Migration](../../../articles/google/2026/29abd12de52c35a882b2/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) | [Chinese](../../../articles/google/2026/29abd12de52c35a882b2/README.md) |
 | 2026&#8209;12&#8209;02 | [Google Announces New Energy, Infrastructure, and Community Investments in Columbia County, Georgia](../../../articles/google/2026/e97a78d5cce1946162fa/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) | [Chinese](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) |
 | 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
-| 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
-| 2026&#8209;12&#8209;02 | [Create and import scatter charts with straight and smooth lines in Google Sheets](../../../articles/google/2026/4fb77ff40f5807d880ff/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) | [Chinese](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) |
-| 2026&#8209;12&#8209;02 | [Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet](../../../articles/google/2026/25f4cda964e0c8988b32/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) |
-| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (101–102 / 102)</strong> · 2 blog posts</summary>
+<summary><strong>2026-12 (101–106 / 106)</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
+| 2026&#8209;12&#8209;02 | [Create and import scatter charts with straight and smooth lines in Google Sheets](../../../articles/google/2026/4fb77ff40f5807d880ff/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) | [Chinese](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) |
+| 2026&#8209;12&#8209;02 | [Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet](../../../articles/google/2026/25f4cda964e0c8988b32/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) |
+| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 | 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |
 | 2026&#8209;12&#8209;01 | [Ask Family Link makes managing parental controls easier](../../../articles/google/2026/78c71abb22e8c65f823c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls) | [Chinese](../../../articles/google/2026/78c71abb22e8c65f823c/README.md) |
 

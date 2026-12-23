@@ -51,7 +51,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;24 | [GPT-6 models demonstrate intrinsic protein-design capabilities](../../../../articles/openai/2026/ac2f786b30f6d45772c4/README.en.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) | [Chinese](../../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) |
+| 2026&#8209;11&#8209;24 | [GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities](../../../../articles/openai/2026/ac2f786b30f6d45772c4/README.en.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) | [Chinese](../../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) |
 | 2026&#8209;11&#8209;24 | [Searching for Distant Planets with Astra](../../../../articles/openai/2026/7758c04a629331bf9638/README.en.md) | [↗](https://openai.com/index/searching-for-distant-planets-with-astra) | [Chinese](../../../../articles/openai/2026/7758c04a629331bf9638/README.md) |
 | 2026&#8209;11&#8209;23 | [OpenAI and Cisco introduce Shirudo](../../../../articles/openai/2026/b0689cf87ab570a441c8/README.en.md) | [↗](https://openai.com/index/introducing-shirudo) | [Chinese](../../../../articles/openai/2026/b0689cf87ab570a441c8/README.md) |
 | 2026&#8209;11&#8209;20 | [Introducing MedChemBench: a benchmark testing AI on medicinal chemistry reasoning](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |

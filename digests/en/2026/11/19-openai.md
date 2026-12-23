@@ -46,7 +46,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [How enabling two settings tripled our scores on the ARC-AGI-3 benchmark](../../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.en.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) | [Chinese](../../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) |
+| 2026&#8209;07&#8209;29 | [How Enabling Two Settings Tripled Our Scores on the ARC-AGI-3 Benchmark](../../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.en.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) | [Chinese](../../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) |
 
 </details>
 

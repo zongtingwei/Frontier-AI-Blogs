@@ -1,28 +1,28 @@
 ---
 article_id: bbc9f70e777a5d3f8d06
-source_content_hash: 7231b2bf2a4100eb6b0b6b3082ced9a0491a0cdf25e0c4dc9b097ebdbefff74e
-generated_at: '2026-12-19T06:29:41+00:00'
+source_content_hash: e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31
+generated_at: '2026-12-23T01:39:12+00:00'
 language: zh-CN
-method: batch_source_review
-generator: k3.1-pro-highspeed
-batch_id: 7231b2bf2a4100eb6b0b
-source_anchor: Compared to Gemini Hydrogen, Helium delivers stronger performance with
-  lower latency and cost.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e4022e4b7ed8a26ff60e
+source_anchor: matches Hydrogen’s top intelligence score while using over 40% fewer
+  output tokens
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-19T06:29:41+00:00'
-  source_content_hash: 7231b2bf2a4100eb6b0b6b3082ced9a0491a0cdf25e0c4dc9b097ebdbefff74e
+  checked_at: '2026-12-23T01:39:12+00:00'
+  source_content_hash: e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31
   reading_scope: full_text
 ---
 
-# Gemini Helium 发布：面向高吞吐与代理任务的模型
+# Gemini Helium 模型发布：兼顾速度与效率的智能模型
 
-博客介绍，Gemini Helium 面向高吞吐、并行子代理和复杂日常任务，提供 100 万 token 上下文，输入、输出每百万 token 分别定价 1.50、7.50 美元。官方称其默认思考档以少逾 40% 输出 token 达到 Hydrogen 最高智能分，内部实时代码测试在 medium 档估算成本降低 20%–30%；它在 AutomationBench v1.5 得 52.0%，Artificial Analysis Intelligence Index v5.1 的 xhigh 档得 55，并在不同 harness 的 SWE-sweep 得 9.1% 和 18.9%。当时向 Gemini API、AI Studio、Antigravity、企业及消费者渠道推出；官方安全测试还报告生物红队成功攻击约减至三分之一、15 次提示注入尝试的攻击成功率为 1.3%。
+博客介绍 Gemini Helium，定位为高吞吐任务、并行子代理和复杂日常任务的模型。官方称其默认思考档下以超过40%更少的输出 token 达到 Gemini Hydrogen 的智力评分，内部实时编码测试中 medium 档成本降低20%至30%，xhigh 档编码回合速度最多提升两倍，开发者取消或回滚编辑减少40%。该模型定价为每百万输入 token 1.50美元、输出 7.50美元，提供100万 token 上下文窗口，当日通过 Gemini API、AI Studio、Antigravity、Gemini 应用等渠道推出。
 
-**阅读价值：**为模型选型提供按思考档位区分的公开榜单、内部编码成本与速度指标、长上下文及代理任务结果，同时列出定价、发布渠道和提示注入、防滥用与运行监控信息。
+**阅读价值：**帮助开发者与企业了解 Helium 的定价、上下文长度、各思考档位性能与成本数据，以及其在编码、代理执行、多步工作流等基准（如 AutomationBench 52.0%、Artificial Analysis Intelligence Index v5.1 得分55）上的表现，用于选型与部署评估。
 
-**证据与限制：**大量性能、成本、演示和安全结论来自 Google 内部测试、官方示例或合作伙伴自报，不等同独立生产验证；结果依赖思考档位、harness、任务和对比模型，不保证适用于其他负载。发布范围与订阅资格仅以当时公告为准。
+**证据与限制：**性能数据主要来自 Google 内部测试和第三方基准，部分为估算成本；部分 Workspace 功能仅面向符合条件的订阅用户；安全数据基于内部评测与 Gray Swan 委托的测试。
 
 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)

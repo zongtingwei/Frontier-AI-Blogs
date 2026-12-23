@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:32.655Z",
+  "sitemap_lastmod": "2026-12-22T19:02:17.815Z",
   "title": "Evaluating AI’s ability to perform scientific research tasks",
   "published_at": "2025-12-16",
-  "last_attempt_at": "2026-12-13T10:05:37+00:00",
+  "last_attempt_at": "2026-12-23T01:37:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/frontierscience",
@@ -25,25 +25,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c9d1711a217d7eeb4bd1f4783889794bbd6a65c95ee211dbc760481e686863ac",
-  "word_count": 2717,
+  "content_hash": "d3652b01b2194c4f1693e8a73667fae77ab14c9973c3bd55620bff9db61ad902",
+  "word_count": 2680,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "FrontierScience is written and verified by experts across physics, chemistry, and biology, and consists of hundreds of questions designed to be difficult, original, and meaningful."
+    "llm": "FrontierScience, a new benchmark that evaluates AI capabilities for expert-level scientific reasoning across physics, chemistry, and biology"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontierscience",
-  "last_checked_at": "2026-12-13T10:05:40+00:00",
+  "last_checked_at": "2026-12-23T01:37:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:47+00:00",
-  "content_updated_at": "2026-11-13T05:04:47+00:00",
+  "content_updated_at": "2026-12-23T01:37:04+00:00",
   "path": "articles/openai/2025/1b288e83884e793fa601",
   "feed_published_at": "2025-12-16",
-  "classification_input_hash": "be9fb985a24de5360a43d470f52756bf6f6447a9dc7f75a9071a340f571c9410",
   "aliases": [],
   "resource_links": [
     {
@@ -61,5 +60,6 @@
   ],
   "page_published_at": "2025-12-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d13fe6ce3ebc535defcefe323eccef7b77a12b72aafea6fd7d84164cd17ba64d"
 }

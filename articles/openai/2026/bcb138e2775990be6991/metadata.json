@@ -1,0 +1,68 @@
+{
+  "id": "bcb138e2775990be6991",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:33:56+00:00",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-12-22T23:44:57.569Z",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "published_at": "2026-12-22",
+  "aliases": [],
+  "feed_published_at": "2026-12-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+  "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "label": "Read the redacted safety case"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "label": "redacted safety case ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "label": "redacted safety case ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-22",
+  "content_hash": "b819449b3c255a842636561724c4b57a44b34e8a52fa4aea7e540da813a39cd8",
+  "word_count": 2073,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/openai-safety-cases-update",
+  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "each safety case now answers three questions: 1. How aligned are the model checkpoints used in the workload? 2. Are we protecting the perimeter"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "path": "articles/openai/2026/bcb138e2775990be6991",
+  "classification_input_hash": "efb8d87cd1c530d5c802f2afd93324d40bca1a16cfcb5f40bdec63c536dcdec0"
+}

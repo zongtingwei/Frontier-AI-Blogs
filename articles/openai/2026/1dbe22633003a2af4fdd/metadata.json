@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-24T05:42:41.151Z",
+  "sitemap_lastmod": "2026-12-22T19:02:01.280Z",
   "title": "[ COBOL ] [ OCaml] [ Fortran] [ Visual Basic ] Advancing coding in low‑resource programming languages",
   "published_at": "2026-10-19",
-  "last_attempt_at": "2026-11-24T06:01:47+00:00",
+  "last_attempt_at": "2026-12-23T01:36:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/low-resource-programming-languages",
@@ -24,27 +24,26 @@
     "https://github.com/openai/MultiLangBench"
   ],
   "language": "en-US",
-  "content_hash": "7555cb08cce3750003f9dd0da63519a2a7f442986f3fbc57c56b365e70ae5cde",
-  "word_count": 1112,
+  "content_hash": "85c73390ae27975b25a1ee84b46573ffe40ee61d6e0325829381b526a5fbed57",
+  "word_count": 1094,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "On MultiLangBench, GPT‑6 Astra achieves an average test pass rate of 87.4% across 20 programming languages",
-    "productivity": "Behavior-preserving capabilities like these are useful for teams maintaining and modernizing older systems"
+    "llm": "GPT‑6 Astra achieves an average test pass rate of 87.4% across 20 programming languages, up from 26.8% for GPT‑5.6 Sol",
+    "productivity": "models to migrate COBOL programs to C++, Java, Kotlin, Python, or Rust while preserving what each program does"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/low-resource-programming-languages",
-  "last_checked_at": "2026-11-24T06:01:52+00:00",
+  "last_checked_at": "2026-12-23T01:36:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:54+00:00",
-  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-12-23T01:36:49+00:00",
   "path": "articles/openai/2026/1dbe22633003a2af4fdd",
   "feed_published_at": "2026-10-19",
-  "classification_input_hash": "f6788d9f1e7aaad9f5d5dfe12390133e948783bb7bcb1c50492e05b020f9be20",
   "aliases": [],
   "resource_links": [
     {
@@ -58,5 +57,6 @@
   ],
   "page_published_at": "2026-10-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "474bc58ee82ecd35c7a471671cee53c8217a266e4f47454a39b03baec396f562"
 }

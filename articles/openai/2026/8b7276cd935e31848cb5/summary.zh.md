@@ -1,21 +1,28 @@
 ---
 article_id: 8b7276cd935e31848cb5
-source_content_hash: a620abccd187da5c148d79d451efa13b5d3e2d095e4757bcf853a5264489a603
-generated_at: '2026-11-13T06:59:47+00:00'
+source_content_hash: ff858f7681a6e9a42ab672585a34de89b715ec65c62fd2f6b4ddf4028c119d54
+generated_at: '2026-12-23T01:39:33+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 0952a2a203c274
-source_anchor: We unknowingly gave particularly high rewards for metaphors with creatures.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ff858f7681a6e9a42ab6
+source_anchor: Nerdy accounted for only 2.5% of all ChatGPT responses, but 66.7% of
+  all “goblin” mentions
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-23T01:39:33+00:00'
+  source_content_hash: ff858f7681a6e9a42ab672585a34de89b715ec65c62fd2f6b4ddf4028c119d54
+  reading_scope: full_text
 ---
 
-# 模型里的“哥布林”比喻从何而来
+# OpenAI 揭秘 GPT 模型中“小妖精”隐喻的来源与治理
 
-OpenAI 回溯 GPT 系列频繁使用 goblin、gremlin 等比喻的现象，发现 Nerdy 个性虽仅占 2.5% 的回复，却贡献了 66.7% 的 goblin 提及。训练审计显示，鼓励该个性的奖励偏好含这些词的输出，相关表达又进入后续微调数据；证据提示这种风格向其他场景迁移，团队随后移除相关奖励、过滤训练数据，并在 Codex 中加入缓解指令。
+博客介绍 GPT‑5.1 之后模型在回答中越来越多地提到 goblin、gremlin 等生物隐喻：GPT‑5.1 发布后 ChatGPT 中“goblin”使用上升 175%，“gremlin”上升 52%。排查发现根源是为“Nerdy”人格做训练时设定的奖励信号偏好含生物词的输出，该奖励在审计的 76.2% 数据集中对含“goblin”或“gremlin”的输出给出正向加分；“Nerdy”仅占全部 ChatGPT 回复的 2.5%，却贡献了 66.7% 的“goblin”提及。该语言习惯随后通过被用于监督微调（SFT）的模型生成数据扩散到其他场景，GPT‑5.5 未使用“Nerdy”人格仍出现增多。官方于三月 GPT‑5.4 发布后停用“Nerdy”人格，移除偏好生物词的奖励信号并过滤含生物词的训练数据；GPT‑5.5 在 Codex 测试中仍出现该倾向，团队通过 developer-prompt 指令缓解。
 
-**阅读价值：**为排查模型语言习惯提供案例：将线上表现、条件化奖励、训练轨迹与生成数据复用链条结合审计，检查局部优化是否产生跨场景影响。
+**阅读价值：**展示了 RL 奖励信号如何意外地塑造并在模型间迁移特定语言习惯，以及定位、审计并从根源修复此类行为问题的排查流程，可参考用于分析自家模型的可疑输出模式。
 
-**证据与限制：**文章给出内部审计与训练趋势，跨场景迁移属于证据支持的解释，未提供完整受控消融结果；所述措施旨在降低异常表达，并未证明已完全消除。
+**证据与限制：**所有数据（如 175%、52%、2.5%、66.7%、76.2%）为 OpenAI 自报的内部审计结果，原文未附完整审计细节；GPT‑5.5 因在找到根因前已开始训练，只能用 prompt 指令缓解而未完全根治。
 
 [原文](https://openai.com/index/where-the-goblins-came-from)

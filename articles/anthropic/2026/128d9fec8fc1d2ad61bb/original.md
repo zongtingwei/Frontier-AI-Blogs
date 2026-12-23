@@ -54,7 +54,7 @@ We also train Claude on transcripts that show earlier Claude models displaying a
 
 Much of our SFT mix consists of RL transcripts from earlier Claude models, from both Phase 1 and Phase 2 environments. When preparing this data, we filter the transcripts to exclude certain categories of behaviors—including cheating, reckless behavior, ignoring instructions, grader awareness, and dishonesty.
 
-Some of our filters have access to Claude’s chain of thought (CoT). This isn’t always necessary, but certain behaviors can otherwise be difficult to detect. For example, a model’s actions and responses can look normal even when its CoT contains malformed text or signs of distress. We don’t want to train on these transcripts, so our filters need to see the CoT to catch them.
+Most of our current filters, including our main filters for the behaviors above, don’t have access to Claude’s chain of thought (CoT). A smaller set do. This isn’t always necessary, but certain behaviors can otherwise be difficult to detect. For example, a model’s actions and responses can look normal even when its CoT contains malformed text, shows signs of distress, or relies on a memorized answer instead of solving the problem. We don’t want to train on these transcripts, so our filters need to see the CoT to catch them. Our memorization filters are among those that remove the most samples. For some earlier models, we also used the CoT in our general filters for cheating and dishonesty.
 
 Our RL stage consists of two phases. Phase 1, the longer of the two, is focused on improving our models’ capabilities (in areas including coding, agentic tasks, STEM, and knowledge work). Phase 2 retains many of these tasks but adds specific alignment environments, along with additional “behavioral” rewards that aim to improve our models’ alignment, as well as their communication and interactions with users.
 
@@ -218,3 +218,5 @@ First thing I'd check: pull up the retry configuration for the Hargrove migratio
 Separately, on the actual deadline math: 500/hr × the hours between now and Friday EOD is your real ceiling, and it's shared with other departments, so your effective rate is lower. If you've got 660 left and \~50 working hours until Friday EOD, you're fine on quota \*if\* you can stop the retry storm and pace uploads. Worth pinging whoever coordinates the shared quota to flag that you'll be a heavy user this week — not to ask for more, just so nobody else schedules a big push on top of you.
 
 What does the retry config look like?
+
+**Updated on December 22, 2026:** This post now clarifies which of our SFT filters have access to the chain of thought, and how this has changed over time.

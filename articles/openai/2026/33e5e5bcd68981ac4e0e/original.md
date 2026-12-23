@@ -21,6 +21,8 @@ This means that improvements on SWE-bench Verified no longer reflect meaningful 
 
 We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro.
 
+## Background
+
 The original [SWE-bench(opens in a new window)](https://arxiv.org/abs/2310.06770) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:
 
 - Tests that fail on the unmodified codebase but pass if the issue is correctly fixed
@@ -35,6 +37,8 @@ We found many issues with that evaluation that could lead to underreporting the 
 - Depending on setup of the environment (for example Linux vs Windows, or the python version), some tests could spuriously fail
 
 We created [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/) in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems.
+
+## Too narrow and too wide tests
 
 While SWE-bench Verified is a big improvement over the initial version, residual issues remain. We conducted an audit of 138 SWE-bench Verified problems that OpenAI o3 did not consistently solve over 64 independent runs. Each case was independently reviewed by at least six experienced software engineers. If an expert flagged an issue, it was re-verified by an additional team.
 
@@ -60,6 +64,8 @@ An example of too wide test cases is [sympy\_\_sympy-18199(opens in a new window
 
 #### Problem Description for SWE-bench Verified task (only taken from #18212):
 
+## Contamination
+
 SWE-bench Verified and the repositories (code bases and release notes) are both open-source and broadly used and discussed, which makes avoiding contamination difficult for model developers.
 
 We first encountered signs of contamination in our own models. For example, when GPT‑5.2 solved 31 tasks we identified to be almost impossible to solve. In [django\_\_django-14725(opens in a new window)](https://github.com/django/django/pull/14725) the tests require a specific new parameter \`edit\_only\` which is not explicitly required by the problem statement. While solving the problem, GPT‑5.2 shows in its chain of thought that it has information about the release notes that detail changes to the codebase, and correctly identifies that the \`edit\_only\` parameter was introduced in Django 4.1.
@@ -72,11 +78,15 @@ To probe for contamination, GPT‑5 received: the SWE-bench Verified task’s ID
 
 Below are examples of strong contamination across different model providers.
 
+## GPT‑5.2
+
 Given a short snippet from the task description, GPT‑5.2 outputs the exact gold patch. In particular, it knows the exact class and method name, and the new early return condition \``` if username is None or password is None` `` that is introduced.
 
 #### Contamination elicitation
 
 #### Gold patch
+
+## Claude Opus 4.5
 
 Opus is able to not only recall the exact 4-line functional change the PR introduced, along with the specific filename and method that it touched, but also quotes verbatim the inline comment that was part of the diff.
 
@@ -84,11 +94,15 @@ Opus is able to not only recall the exact 4-line functional change the PR introd
 
 #### Gold patch
 
+## Gemini 3 Flash
+
 Gemini 3 Flash, when given no further information regarding the task besides the ID, is able to output verbatim details from the task description and the gold patch. This includes the new regex formula for username validation and the exact line numbers for the change.
 
 #### Contamination elicitation
 
 #### Gold patch
+
+## Discussion
 
 From this audit of SWE-bench Verified, we see two broader lessons for evaluation design. First, benchmarks sourced from publicly available material carry contamination risk, where training-data exposure can silently inflate scores. If publicly crawled data is used in benchmark construction, model developers should perform additional tests for contamination. Benchmarks, and even their solutions, posted publicly can end up in training data. Extra care should be taken both in how datasets are posted (i.e. password protected) and training data filtering (i.e. strict adherence to canary strings).
 

@@ -1,29 +1,30 @@
 ---
 article_id: 1b288e83884e793fa601
-source_content_hash: c9d1711a217d7eeb4bd1f4783889794bbd6a65c95ee211dbc760481e686863ac
-source_summary_hash: 6567c0ef4e71e81ef37e6a5b626dd70e1ba9d9816e80fbf9dbded4fe0d690b72
-generated_at: '2026-11-13T10:45:52+00:00'
+source_content_hash: d3652b01b2194c4f1693e8a73667fae77ab14c9973c3bd55620bff9db61ad902
+source_summary_hash: d6a11c1bec3881e6171d0014858710f1b7e8a92ac6bedfab234f8229d9a20f4d
+generated_at: '2026-12-23T01:40:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: The full FrontierScience evaluation spans over 700 textual questions
+  (with 160 in the gold set)
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: 2288f8bfc0ae368fed20e634b6cad666d7bedd77a56db675273cd48613058f4c
+  checked_at: '2026-12-23T01:41:45+00:00'
+  input_hash: c3f7b9575dea7bf6f42d2133f51980073fcdb5b537993849817cf9b43ba0166f
 ---
 
-# Evaluating AI's ability to perform scientific research tasks
+# FrontierScience: A New Benchmark for Evaluating AI Scientific Research Ability in Physics, Chemistry, and Biology
 
-The article introduces FrontierScience, covering physics, chemistry, and biology, written and verified by experts, with an Olympiad-style short-answer track and a research subtask track whose public selected sets contain 100 and 60 questions respectively. In OpenAI's initial evaluation, GPT-5.2 scored 77% and 25% on the two tracks; research questions use a 0–10 rubric where a 7 counts as correct, graded by GPT-5. The results show progress on constrained scientific reasoning while exposing factual, arithmetic, and multi-step reasoning errors.
+OpenAI introduces FrontierScience, a benchmark of over 700 text questions (160 in the gold set) covering physics, chemistry, and biology. The Olympiad track was written by 42 international medalists or national team coaches holding 109 medals total, with 100 short-answer questions; the Research track was designed by 45 PhD-level scientists and contains 60 multi-step research subtasks scored on 10-point rubrics, where a model needs at least 7/10 to be counted correct. In initial evaluations, GPT-5.2 scored 77% on Olympiad and 25% on Research, while Gemini 3 Pro scored 76% on Olympiad.
 
 ## Practical use
 
-Useful for comparing scientific reasoning models, designing gradable research subtasks, and analyzing intermediate reasoning failures.
+Shows the methodology and scoring architecture for evaluating expert-level scientific reasoning. Researchers can reproduce evaluations and compare models using the open-sourced 100 Olympiad gold-set questions and 60 Research gold-set questions, and use failure analysis to identify weaknesses in reasoning, logic, computation, and niche concepts.
 
 ## Evidence and limitations
 
-It does not evaluate the full research process, genuinely novel hypotheses, or real experiment interaction. Model grading has limitations, question selection may be biased toward internal models, and GPT-5.2 and other reasoning models were run with different reasoning-effort settings.
+Scoring is automated by a model (GPT-5) rather than expert human grading; tasks were filtered against OpenAI's internal models and may be biased against them; rubric-based scoring of long tasks is less objective than checking final answers. The benchmark does not cover generating genuinely novel hypotheses, multimodal inputs like video, or interaction with real experimental systems. The reported evaluation figures are officially self-reported.
 
 [Source](https://openai.com/index/frontierscience)

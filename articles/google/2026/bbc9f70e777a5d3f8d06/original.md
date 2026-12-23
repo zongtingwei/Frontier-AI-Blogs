@@ -44,6 +44,8 @@ Built with Gemini Neon, Parking Bench pits Gemini Helium against Gemini Hydrogen
 
 ![In blind eval across 1,400+ real-world software verification and code review cases, Helium at low thinking beat Hydrogen in both accuracy and speed (0.975 ROC-AUC on disputed review adjudication, 1.5 s per call.) We're quite happy to put Helium in prod for our go-to fast semantic verifier.  David Petrou, CEO & Founder, Continua AI](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__testimonial__cont.height-605.format-webp.webp) 
 
+![a quote card reading: Gemini Helium spends far less time thinking and still gets the job done. On our internal benchmarks, it solved as many tasks as the previous Gemini model or more at medium effort, with 32–39% fewer tokens, and saved up to 55% at high effort with almost the same results. For Junie and JetBrains AI users, it’s the same quality at a lower cost. - Nick Frolov, CPO JetBrains Air Platform](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__testimonial__jetb.height-605.format-webp.webp) 
+
 ## Sharper knowledge work and more reliable workflow automation
 
 Outside of coding, Helium delivers strong results across enterprise work, turning complex material into clearer deliverables and following through on multi-step workflows:

@@ -1,0 +1,43 @@
+{
+  "id": "4e439d39ec23df15f1ef",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:12+00:00",
+  "url": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:20+00:00",
+  "title": "Tune code review with /eval-builder",
+  "published_at": "2026-12-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+  "description": "/eval-builder, now in beta in Claude Code, shows which of your past bugs /code-review would have caught, so you can tune its rules.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5e0ada333a2c6b71f62ef74d313f2c864f3a40ebac425bd444b104e710bd9d7f",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+  "last_checked_at": "2026-12-23T01:36:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "/eval-builder helps you build a test set from old pull requests that introduced bugs you later fixed, then runs /code-review on each pull request"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:21+00:00",
+  "content_updated_at": "2026-12-23T01:36:21+00:00",
+  "path": "articles/anthropic/2026/4e439d39ec23df15f1ef",
+  "classification_input_hash": "0746f9da08d4a2034c62ec8f69680db7e3a8576d3593f5698987fdfed10b3328"
+}

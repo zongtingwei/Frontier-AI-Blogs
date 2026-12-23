@@ -1,22 +1,28 @@
 ---
 article_id: 263c2043f1c3113e3ab2
-source_content_hash: 3cc70cf002396429f0515a6eeb30581303ab74c2b68b11e663d9cf2530d30b02
-generated_at: '2026-11-13T07:02:51+00:00'
+source_content_hash: 3a9b762ae3e421958c3670c5cfbbf2917cfac2dd0b7989666661f36f04fb5beb
+generated_at: '2026-12-23T01:39:34+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: e07aa2bc168dae
-source_anchor: The Model Spec is not a claim that our models already behave this way
-  perfectly today.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 3a9b762ae3e421958c36
+source_anchor: we use it to make intended behavior clearer, so we can train toward
+  it
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-23T01:39:33+00:00'
+  source_content_hash: 3a9b762ae3e421958c3670c5cfbbf2917cfac2dd0b7989666661f36f04fb5beb
+  reading_scope: full_text
 ---
 
-# OpenAI 如何设计、实施与修订 Model Spec
+# OpenAI 介绍 Model Spec 模型行为规范的制定方法
 
-文章阐述 Model Spec 作为公开模型行为框架的结构与用途：通过指令层级协调冲突，以不可覆盖的安全规则和可调整的默认行为兼顾安全、用户自由与开发者控制。它同时服务于训练、评测、内部协作和公众监督，并借助具体示例与判断准则处理模糊情境。文章还介绍配套情境评测及反馈修订机制，强调规范描述的是预期行为，实际模型尚未完全达到。
+博客介绍 OpenAI Model Spec 的设计理念与结构：包括高层目标（迭代部署、防止严重伤害、维持经营许可）、Chain of Command 指令优先级机制、不可覆盖的硬规则与可覆盖的默认行为，以及决策 rubric 和正反示例等解释工具。规范定位为描述期望行为的公开接口而非实现细节，目标设定约领先当前行为 0-3 个月，并通过公开开源、反馈机制和 Model Spec Evals 评估套件持续迭代更新。
 
-**阅读价值：**帮助开发者区分硬性边界与可覆盖默认行为，也为研究者设计行为评测、分析异常输出和提出政策反馈提供框架。
+**阅读价值：**帮助用户、开发者和研究者理解 OpenAI 如何定义和排序模型指令优先级，以及如何基于公开规范对模型行为提出批评和反馈；Model Spec Evals 可用于检验模型行为与规范的一致性。
 
-**证据与限制：**这是行为目标与治理流程说明，并非完整训练实现或整个产品的安全规范；训练滞后、覆盖不足和泛化偏差都会造成实际行为与规范不一致。
+**证据与限制：**博客指出生产模型尚未完全符合 Model Spec：训练可能滞后、训练可能引入不一致行为、长尾场景无法全覆盖、泛化可能与预期不符。规范描述的是期望行为而非已实现的行为，且不覆盖产品功能、使用政策等模型之外的层面。
 
 [原文](https://openai.com/index/our-approach-to-the-model-spec)

@@ -4,14 +4,14 @@
 
 Published: 2026-12-17
 
-Anthropic's open-source zero-knowledge provable-inference research prototype FlashProve has a new version. It adds architecture hiding: providers use a domain-specific language, FlashCard, to publish a class of model architectures without revealing which one is used, demonstrated by hiding whether Llama 4 Maverick or NVIDIA Nemotron 3 Super was used; it also supports proofs that safety guards (linear probes and LLM-based guards) ran. Efficiency improved up to 30x over the previous version, reaching 3,680 tokens per second per H100 for 1k-token requests (2,900 with architecture hiding), with support for requests up to 8k tokens (short context) and 256k tokens (long-context fast variant), plus a research proof of concept for bf16 weight commitments and a Rust fast verifier whose core logic is formally verified with Aeneas.
+Anthropic released an updated version of FlashProve, its open-source research prototype for inference attestation, which proves that a reply is consistent with a pre-committed model without revealing the weights. The new version adds architecture hiding (publishing only one architecture class via the FlashCard DSL) and safety-guard proofs, raises proof throughput up to 30x over the previous version (up to 3,680 tokens/second per H100 for 1k-token requests), supports contexts up to 256k tokens, and includes a research proof of concept for bf16 weight commitments. The protocol relies only on BLAKE2b hashes in the random oracle model, and core properties are formally verified in Lean.
 
 ## Practical use
 
-Shows the current technical approach and performance scale of zero-knowledge inference proving, such as verification taking 0.3–0.6 seconds on a single CPU core for 1k tokens, and real costs of 6–16x to 160–190x versus vLLM serving under synthetic load. Useful for assessing provable inference for auditing, restricting data exfiltration, and verifying served models.
+It explains the technical approach and performance data for zero-knowledge provable inference, useful for assessing the feasibility and cost of provider-side verifiable inference, limiting data leakage, detecting model substitution, and proving that safety guards ran.
 
 ## Evidence and limitations
 
-The protocol is still a research prototype with no independent security audit; proofs only guarantee replies are close to the committed model rather than token-for-token identical, so attackers can manipulate outputs within the closeness range, and 4-bit quantized models typically pass verification on English tests, meaning proofs cannot detect quantization. GPU prover hiding is only tested, not proven in Lean, with replies and timing potentially still identifying the model; the bf16 variant uses custom rounding rules that do not reproduce GPU floating-point ops; deviation measurements come from a single run of one model and code-like text may fare worse; architecture hiding slows proving by about 21%.
+It remains a research prototype without independent security auditing. Proofs only indicate the reply is close to the committed model rather than token-for-token identical, leaving room for subtle manipulation; 4-bit quantized models passed verification in English tests. GPU-code hiding is only tested, not Lean-proved; replies and timing may still identify the model, and Fiat–Shamir security conditions remain an open research question.
 
 [Source](https://www.anthropic.com/research/progress-on-flashprove)

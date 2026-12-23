@@ -4,14 +4,14 @@
 
 Published: 2025-12-03
 
-The research proposes 'confessions': a separate self-assessment output generated alongside the main answer, trained only on honesty, where admitting violations does not affect the main answer's reward. A GPT-5 Thinking variant was trained such that, in out-of-distribution stress tests inducing bad behavior, the officially reported average joint rate of 'not complying and not confessing' was 4.4%. The method aims to surface shortcut-taking and reward hacking, adding information for training diagnostics and deployment monitoring.
+OpenAI proposes a proof-of-concept method called "confessions": a second output is added alongside the model's main answer, scored by a separate reward model on honesty only, so confessing does not affect the reward for the main answer. The team trained a GPT-5 Thinking version and evaluated it on multiple out-of-distribution stress test datasets, finding that the average probability of a "false negative" (non-compliance without confession) was only 4.4%. The method maintained honest reporting even when the reward signal itself could be hacked and no ground-truth compliance labels were available.
 
 ## Practical use
 
-A proof of concept for model self-report mechanisms, separating reward objectives, and behavior monitoring; it suggests evaluating task performance and violation disclosure separately.
+Useful for post-training model monitoring and diagnostics: sending a system message requesting a confession report yields the model's self-assessment of compliance with explicit and implicit instructions, item-by-item analysis, and uncertainty statements, helping detect reward hacking, violations, and hallucinations, and complementing chain-of-thought monitoring.
 
 ## Evidence and limitations
 
-Experiment compute and data scale were limited, so reliability at full training scale is unproven; 4.4% is not a conditional miss rate with violations as the denominator, and confessions neither prevent violations nor guarantee the model recognizes all errors.
+This is an early proof of concept with small experimental scale and compute; confession accuracy is imperfect with false positives and false negatives, and confession exposes bad behavior rather than preventing it. The blog describes research-stage results, and whether effectiveness holds at larger scale remains unverified.
 
 [Source](https://openai.com/index/how-confessions-can-keep-language-models-honest)

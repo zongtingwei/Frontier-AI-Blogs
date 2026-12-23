@@ -14,6 +14,8 @@ To date, there have been few convincing assessments of the system-level judgment
 
 GeneBench-Pro is designed to precisely measure these higher-level capabilities. Within GeneBench-Pro, we define “research taste” as the chains of judgment calls that shape an analysis: which questions the data can support, how early diagnostics should change the model or estimand, and when an initial plan needs to be revised. Each GeneBench-Pro problem gives the model a realistic and messy dataset, brief experimental context, and a target estimand tied to a downstream decision. To answer correctly, the model must explore the data, choose an appropriate analytical approach, engage in an iterative process of experimentation, and supply a final answer.
 
+## Dataset construction
+
 In biology, the cost of data generation (e.g., genome sequencing) has fallen dramatically, and [<u>some researchers now argue</u>(opens in a new window)](https://www.nature.com/articles/s41576-022-00551-z) that the limiting factor is no longer sample collection but downstream computation and analysis. GeneBench-Pro is built to assess progress in addressing that bottleneck, with 129 questions covering a broad range of computational biology settings and methods.
 
 ## Domain Atlas: 129 problems in 10 domains and 21 sub-domains
@@ -32,11 +34,15 @@ We sent 82 of the 129 GeneBench-Pro questions to external domain experts, includ
 
 “Even if current models aren’t able to reliably run independent analyses from beginning to end, ones that perform well on GeneBench-Pro problems clearly would be able to assist researchers in determining correct workflows and exploring data. <u>I could see that greatly improving the pace, thoroughness, and reproducibility of research</u>.”
 
+## Evaluation and grading
+
 Each GeneBench-Pro problem is a self-contained scientific analysis. Agents receive access to an isolated workspace with a short prompt, data files, and a standard bioinformatics stack including Python, scientific computing libraries, and basic genomics packages like PLINK 2.0 (although the problems do not require domain-specific tooling).
 
 Because we control the full data-generation process, we can grade correctness deterministically against known targets, avoiding model-choice variability and verbosity effects found in standard rubric-based evaluation.
 
 Each problem also comes with rich metadata, including the intended analysis structure, attached data files, a detailed multi-page case study, and expert review outcomes. We are fully open-sourcing 10 representative GeneBench-Pro questions on [<u>Hugging Face</u>(opens in a new window)](https://huggingface.co/datasets/openai/genebench-pro-public-package), with an [<u>interactive web interface</u>](https://openai.com/index/genebench-pro/case-studies/) for browsing them. Finally, we will provide a 50-question subset to [<u>Artificial Analysis</u>(opens in a new window)](https://artificialanalysis.ai/) for independent, third-party benchmarking in the near future.
+
+## Results
 
 Our strongest model at the time of testing, GPT‑5.6 Sol, attains a pass rate of 28.7% at the highest reasoning level (31.5% with Pro mode enabled). That is a sharp increase from when we began building the original GeneBench; at that time, our best frontier model, GPT‑5, scored below 5%. Progress on this benchmark suggests that frontier models are improving quickly, even on less tangible, systems-level scientific reasoning. At the current pace, this benchmark may be saturated by the end of the year.
 

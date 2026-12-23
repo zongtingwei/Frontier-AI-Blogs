@@ -1,0 +1,44 @@
+{
+  "id": "570a1880712614bb46bf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:30+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-22",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "title": "Bringing real-time security oversight to AI agents",
+  "published_at": "2026-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+  "description": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "324184c71412abca5d4bd01ffe6679ca9051cc848b9f3299c84c8cef8567d750",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+  "last_checked_at": "2026-12-23T01:36:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "it cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:21+00:00",
+  "content_updated_at": "2026-12-23T01:36:21+00:00",
+  "path": "articles/google/2026/570a1880712614bb46bf",
+  "classification_input_hash": "9aa4dfdac4ab053198ccf4a95fd0b3c2dcf08b042a0d575ebaeae95e98798a10"
+}

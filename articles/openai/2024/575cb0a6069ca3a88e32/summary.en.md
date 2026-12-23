@@ -1,30 +1,30 @@
 ---
 article_id: 575cb0a6069ca3a88e32
-source_content_hash: ac291345f6d448ca374d881f9012b8fc3a6af18857f1be319573235d300d2b72
-source_summary_hash: fcc9156e51540e829601a5473699e72aa9143588cde191fd23264601940d1cc4
-generated_at: '2026-11-13T10:56:07+00:00'
+source_content_hash: ecc1073d683bb7193525e0db8864d922ae96f4745d27a0c52704962dbdc7f3b5
+source_summary_hash: bf234939b18aae2b05efb8232a7a079303df198b849c1f4b319ce6055687c03d
+generated_at: '2026-12-23T01:40:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We asked AI trainers to manually insert these mistakes into code written
-  by ChatGPT
+source_anchor: when people get help from CriticGPT to review ChatGPT code they outperform
+  those without help 60% of the time
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: 4815aad73fefb31d357de2b03fd1785c8b025e9abca6168deb62c4103c24da7f
+  checked_at: '2026-12-23T01:41:46+00:00'
+  input_hash: e9f30045aa7e7886e958b588e0d274a8d9481f3ff5f972f8b0ca767661556b13
 ---
 
-# Finding GPT-4's Mistakes with GPT-4
+# Finding GPT-4's mistakes with GPT-4
 
-The article describes CriticGPT, a GPT-4-based model trained to critique code answers and help humans find errors, trained on data with human-inserted defects and corresponding feedback. In OpenAI's experiments, critiques from human-model collaboration were preferred over purely human critiques in over 60% of comparisons, and for naturally occurring defects, CriticGPT's critiques were preferred over ChatGPT's 63% of the time. The work also uses inference-time search to tune the trade-off between catching problems and producing hallucinations.
+The blog introduces CriticGPT, a GPT-4-based model trained to write critiques of ChatGPT's code outputs, helping RLHF human trainers spot errors. Trainers manually inserted bugs into ChatGPT code and wrote demonstration critiques, which were used to train the model with RLHF. In experiments, critiques written by humans with CriticGPT were preferred by a second trainer over 60% of the time, and on naturally occurring errors, CriticGPT's critiques beat ChatGPT's critiques in 63% of cases.
 
 ## Practical use
 
-It offers a reference for designing assistive critique tools for RLHF annotation and code review, especially for comparing the quality of purely human, purely model, and human-model collaborative critiques.
+It shows how critique models can assist humans in reviewing AI outputs, with a reusable data-construction approach (manually inserted errors plus written demonstration critiques) and test-time search to tune the precision-recall tradeoff between hallucinations and error detection, useful for designing RLHF labeling aids.
 
 ## Evidence and limitations
 
-Preference ratios are not defect-detection accuracy; experiments mainly covered short answers and locally identifiable errors, the model still hallucinates and can mislead annotators, and reliable oversight of complex tasks remains unsolved.
+The model was trained only on ChatGPT's shorter responses at the time and does not yet cover long, complex tasks; CriticGPT still hallucinates errors, which can cause trainer mislabeling. The work focuses on errors identifiable at a single point, not those spread across multiple locations, and extremely complex tasks may remain beyond correct evaluation even for model-assisted experts.
 
 [Source](https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4)

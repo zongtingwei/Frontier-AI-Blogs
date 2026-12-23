@@ -1,20 +1,135 @@
 {
-  "generated_at": "2026-12-22T07:33:02+00:00",
+  "generated_at": "2026-12-23T01:48:19+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-22T07:12:28+00:00",
-    "finished_at": "2026-12-22T07:15:55+00:00",
+    "started_at": "2026-12-23T01:33:07+00:00",
+    "finished_at": "2026-12-23T01:37:37+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11304,
-    "archived": 11304,
+    "discovered": 11319,
+    "archived": 11319,
     "pending": 0,
-    "new": 0,
-    "updated": 4,
+    "new": 15,
+    "updated": 43,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "64ddfb139fec8a1cb459",
+      "source": "openai",
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "description": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells.",
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-12-23T01:36:48+00:00",
+      "canonical_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+      "content_hash": "9396bf2be8bf64faa6c0e1c088f3f02b247797e3f0842adef5b38b799edfdde7",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/64ddfb139fec8a1cb459",
+      "word_count": 1197,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/research/"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/openai/2026/64ddfb139fec8a1cb459/README.md",
+      "summary_en_path": "articles/openai/2026/64ddfb139fec8a1cb459/README.en.md"
+    },
+    {
+      "id": "25493a43cba550c7fe81",
+      "source": "openai",
+      "title": "Accelerating engineering for the physical world",
+      "description": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
+      "published_at": "2026-11-03",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-12-23T01:36:46+00:00",
+      "canonical_url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+      "content_hash": "f529be2fd1e39ea4a5a9de526a5a274b8d3d2f8f5e0f9276d590b72358b66f66",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/25493a43cba550c7fe81",
+      "word_count": 963,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/research/"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/openai/2026/25493a43cba550c7fe81/README.md",
+      "summary_en_path": "articles/openai/2026/25493a43cba550c7fe81/README.en.md"
+    },
+    {
+      "id": "bcb138e2775990be6991",
+      "source": "openai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "content_hash": "b819449b3c255a842636561724c4b57a44b34e8a52fa4aea7e540da813a39cd8",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/bcb138e2775990be6991",
+      "word_count": 2073,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/bcb138e2775990be6991/README.md",
+      "summary_en_path": "articles/openai/2026/bcb138e2775990be6991/README.en.md"
+    },
+    {
+      "id": "485b3725f878d0a2ea3e",
+      "source": "openai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:21+00:00",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "content_hash": "7a2d9c8044b9c3ba1b7e39987e75ede6ee028ee2131f7653b733bdf6a61bd9e2",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/485b3725f878d0a2ea3e",
+      "word_count": 1347,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/485b3725f878d0a2ea3e/README.md",
+      "summary_en_path": "articles/openai/2026/485b3725f878d0a2ea3e/README.en.md"
+    },
     {
       "id": "9b8db670bd3ef0297961",
       "source": "model-reports",
@@ -104,15 +219,14 @@
       "description": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T04:00:00+00:00",
-      "content_updated_at": "2026-12-22T04:01:07+00:00",
+      "content_updated_at": "2026-12-23T01:36:24+00:00",
       "canonical_url": "https://developers.openai.com/blog/webmcp-with-dots",
-      "content_hash": "1c4789f2ed8beff555c9e0c0ce67c2767ac21ff555ed083b8196cdaa85bf815c",
+      "content_hash": "643590255fecf42cbd3ca2e149b010c0f1a68c7b267c3e9cddeabd2c0ba9fccf",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "path": "articles/openai/2026/80d88fd69c14083cdc14",
-      "word_count": 1060,
+      "word_count": 1189,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -710,6 +824,32 @@
       "summary_en_path": "articles/openai/2026/87588e29dd0215bb9508/README.en.md"
     },
     {
+      "id": "f0d10c2831494cc6f6ac",
+      "source": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
+      "tags": [],
+      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
+      "word_count": 489,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
+      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
+    },
+    {
       "id": "de693ba68a6cf5aa4e68",
       "source": "openai",
       "title": "How Luxury Escapes optimizes ChatGPT Ads for bookings",
@@ -987,145 +1127,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.md",
       "summary_en_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.en.md"
-    },
-    {
-      "id": "be7dd943d58146611d41",
-      "source": "openai",
-      "title": "How teams across MIXI build software with Codex",
-      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:44+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/mixi-codex",
-      "content_hash": "530509bc628af6d450a223c34725d7fc7ec0ead79853c923b5f77b862294d490",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/be7dd943d58146611d41",
-      "word_count": 1230,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/be7dd943d58146611d41/README.md",
-      "summary_en_path": "articles/openai/2026/be7dd943d58146611d41/README.en.md"
-    },
-    {
-      "id": "5410625b4f9dcddccce5",
-      "source": "openai",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:45+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "content_hash": "20f3c61a3ffca45dc9962d2da785d9b2a046e200e5188c5376ea82559b947ea5",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/5410625b4f9dcddccce5",
-      "word_count": 836,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5410625b4f9dcddccce5/README.md",
-      "summary_en_path": "articles/openai/2026/5410625b4f9dcddccce5/README.en.md"
-    },
-    {
-      "id": "07658956d3a447949aaa",
-      "source": "openai",
-      "title": "Is insurance the answer?",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-18T01:49:51+00:00",
-      "canonical_url": "https://openai.com/index/is-insurance-the-answer",
-      "content_hash": "110a1f28c881c2d589d2b1e2d9188618f7fb25c8491c6f8263b30b833b45c7ab",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/07658956d3a447949aaa",
-      "word_count": 2337,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/07658956d3a447949aaa/README.md",
-      "summary_en_path": "articles/openai/2026/07658956d3a447949aaa/README.en.md"
-    },
-    {
-      "id": "062ab09e0119b326dbd6",
-      "source": "openai",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:46+00:00",
-      "canonical_url": "https://openai.com/index/preserving-human-understanding",
-      "content_hash": "75e552e8632279126dee8da36b8bac77c44c3a759862b6026a07751729c09b70",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/062ab09e0119b326dbd6",
-      "word_count": 1500,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/062ab09e0119b326dbd6/README.md",
-      "summary_en_path": "articles/openai/2026/062ab09e0119b326dbd6/README.en.md"
-    },
-    {
-      "id": "b7baee2645b4c7251106",
-      "source": "openai-developers",
-      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
-      "description": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
-      "published_at": "2026-12-13",
-      "first_seen_at": "2026-12-15T06:02:42+00:00",
-      "content_updated_at": "2026-12-15T06:04:53+00:00",
-      "canonical_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-      "content_hash": "768d31acf167611bcb468db6848b6bab156a0d5cfd4c20f6f10bcd84369e032e",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/b7baee2645b4c7251106",
-      "word_count": 3733,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/b7baee2645b4c7251106/README.md",
-      "summary_en_path": "articles/openai/2026/b7baee2645b4c7251106/README.en.md"
     }
   ],
   "report_candidates": [

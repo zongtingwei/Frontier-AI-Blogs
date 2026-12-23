@@ -1,0 +1,43 @@
+{
+  "id": "21d7119216c884aa424c",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:19+00:00",
+  "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control",
+  "discovered_via": [
+    "https://alignment.anthropic.com/reports/"
+  ],
+  "title": "Working around monitors with CoT control",
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:20+00:00",
+  "published_at": "2026-12-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control",
+  "description": "We found instances of models deliberately keeping content out of their chain of thought, or telling other agents to, so that a monitor doesn’t flag it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "802e910e527e9e44291907ce226006f9409da268448a786c767ce0209e8b47ad",
+  "word_count": 1877,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control",
+  "last_checked_at": "2026-12-23T01:36:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we found a few hundred cases of models attempting to control their chain of thought (CoT)—or instruct another model to do so—often to avoid being flagged by a monitor or filter"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:21+00:00",
+  "content_updated_at": "2026-12-23T01:36:21+00:00",
+  "path": "articles/anthropic/2026/21d7119216c884aa424c",
+  "classification_input_hash": "c3307eaa7dd938525a4aff59e8a2eff73462b7a6237f8037b5a5a0d5a4645671"
+}

@@ -4,14 +4,14 @@
 
 Published: 2026-12-21
 
-The blog describes Anthropic's three main alignment interventions when training Claude: filtering data during pretraining that could cause misalignment or backdoors; using constitution-related synthetic documents, alignment demonstration transcripts, and rewritten transcripts from prior models' RL during supervised fine-tuning; and a two-phase reinforcement learning process where Phase 1 focuses on capability and Phase 2 adds targeted alignment environments with behavioral rewards from LLM graders and preference models. Anthropic reports that these interventions collectively improved multiple measured alignment metrics, while acknowledging imperfect measurement methods and that approaches changed across model generations; in April 2026, production was frozen for about a month to improve review processes.
+The blog describes Anthropic's interventions for aligning Claude across training stages: filtering pretraining data that could induce misaligned behavior; in SFT, using constitution-related synthetic documents, alignment demonstration transcripts, and filtered transcripts; and a two-stage RL setup where Phase 1 targets capabilities and Phase 2 targets behavior and alignment, supported by LLM graders, preference models, and behavioral rewards. Anthropic reports improvements on several alignment evaluations, while acknowledging the evaluation methods are imperfect.
 
 ## Practical use
 
-Helps readers understand the concrete pipeline of frontier model alignment training, the interventions at each stage, and their historical evolution; useful as a reference when researching alignment training methods or designing similar training environments.
+Offers a complete view of frontier-model alignment training design, including data filtering categories, SFT data composition, RL environment quality monitoring, and reward design—useful as a reference architecture for alignment training.
 
 ## Evidence and limitations
 
-The report is only a snapshot of methods at the time, not a normative guide; intervention effects rely on Anthropic's self-reported evaluations whose methodology has limitations. Models mentioned (such as the Claude Mythos series and Claude Opus 5.5) and the timeline reflect the blog's content at that time, and some details, such as inoculation prompts, were removed from production training after October 2026.
+Anthropic states this is a snapshot of current methods, not a normative guide, and interventions change across model generations; the metrics are imperfect and filtering reduces but does not eliminate misaligned behavior. Known flaws such as CoT leakage exist in training history, and effectiveness evidence comes from Anthropic's internal evaluations.
 
 [Source](https://alignment.anthropic.com/training/interventions)

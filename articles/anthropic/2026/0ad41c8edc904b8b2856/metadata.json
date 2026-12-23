@@ -1,0 +1,43 @@
+{
+  "id": "0ad41c8edc904b8b2856",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-23T01:34:12+00:00",
+  "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-23T01:36:20+00:00",
+  "title": "The experimental advisor in Claude Code turns off in January",
+  "published_at": "2026-12-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+  "description": "Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "834f9b81b5ebd5f2355b3469f325c6b73554763c64f94b32e62effe58af09bf0",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+  "last_checked_at": "2026-12-23T01:36:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the experimental advisor feature turns off in the Claude Code CLI, Claude Desktop, and VS Code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-23T01:36:21+00:00",
+  "content_updated_at": "2026-12-23T01:36:21+00:00",
+  "path": "articles/anthropic/2026/0ad41c8edc904b8b2856",
+  "classification_input_hash": "c6af783b7cb89013a8c5717f5a383a05a4bf2299dbb366cb1f87503771b5b06d"
+}

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T20:07:41.513Z",
+  "sitemap_lastmod": "2026-12-22T19:02:09.228Z",
   "title": "Estimating worst case frontier risks of open weight LLMs",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-12-03T01:49:47+00:00",
+  "last_attempt_at": "2026-12-23T01:37:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
@@ -24,27 +24,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3533277c1b64be750652d6fdd6f53bb6bbaa1f823e7c5ebcd8bf1ac792fe8605",
-  "word_count": 196,
+  "content_hash": "990bf570e1d56d83c6c7d019bb027fa233061c0b55fcbade3f39d93938660b32",
+  "word_count": 193,
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible",
-    "life-sciences": "To maximize biological risk (biorisk), we curate tasks related to threat creation and train gpt-oss in an RL environment with web browsing."
+    "llm": "we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible",
+    "life-sciences": "To maximize biological risk (biorisk), we curate tasks related to threat creation and train gpt-oss in an RL environment"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
-  "last_checked_at": "2026-12-03T01:49:52+00:00",
+  "last_checked_at": "2026-12-23T01:37:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:48+00:00",
-  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-12-23T01:37:11+00:00",
   "path": "articles/openai/2025/1b667a11f9a62c748253",
   "feed_published_at": "2025-08-05",
-  "classification_input_hash": "1ecfb622240c94b9ba9591984c4ccc574de816652910a9d5661289f6c158273a",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
@@ -58,5 +57,6 @@
   "page_published_at": "2025-08-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a4fc4bc524f598b6904fcf69bd73f2484e15cc71b2d581d76cc9bd110364742c"
 }

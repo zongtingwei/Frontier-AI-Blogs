@@ -1,29 +1,29 @@
 ---
 article_id: 1285c175b36fa001a0f1
-source_content_hash: f36174b7e57fc818514e10c9af2d22281152f9132437d54757488e1fbf90c04e
-source_summary_hash: 774f9f2cf9c3803b3803e096a984e5a6a68f94aa1bcc0d77b9d4971613f07d74
-generated_at: '2026-11-13T10:45:49+00:00'
+source_content_hash: 22942ab380d6f24d0d4a3082a537e43b9a952017869571ba12e70eaa101eca1c
+source_summary_hash: e81f832a4a38a822c1b9491fbf80cb14017caf666008f35ea88af89da233749c
+generated_at: '2026-12-23T01:40:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we force the vast majority of the model’s weights to be zeros.
+source_anchor: we force the vast majority of the model’s weights to be zeros
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: af1347e14cac807dea81d1a0c740453667437c6a0f9a3d6daf6691f8fc5402af
+  checked_at: '2026-12-23T01:41:43+00:00'
+  input_hash: 1b5a08c89dfd658f1873752fd300cff613f40ca5ae7cf8829fd42ab5929d135e
 ---
 
 # Understanding neural networks through sparse circuits
 
-The research forces most weights of a GPT-2-like language model architecture to zero during training, attempting to form more interpretable computational structures. The team extracted small circuits that still complete simple algorithmic tasks and, using quote matching, demonstrated traceable computation steps and failures after deleting key connections. Results show a capability-interpretability trade-off from sparsity at fixed scale, improved by larger model scale, while more complex behaviors currently admit only partial explanations.
+OpenAI's blog describes a new approach to training interpretable models: on a GPT-2-style language model architecture, the vast majority of weights are forced to zero so each neuron connects to only a few neurons in the next layer, making internal computation more disentangled. On a set of hand-designed simple algorithmic tasks, the team pruned models down to the minimal circuits still capable of the task and examined their complexity, finding that larger and sparser models yield simpler and more capable circuits. For example, in a task predicting the type of closing quote for Python strings, the most interpretable model contained a circuit using only 5 residual channels, 2 MLP neurons in layer 0, and a few attention channels in layer 10, with these connections both sufficient and necessary. The blog notes that sparse models train inefficiently, and suggests future work could extract sparse circuits from dense models or improve training techniques.
 
 ## Practical use
 
-Offers a train-time approach for shaping structure in mechanistic interpretability research and demonstrates how circuit pruning and connection deletion can test a local mechanism's role in a task.
+Helps readers understand how mechanistic interpretability differs from chain-of-thought interpretability, and the concrete method of introducing sparsity during training to make circuits easier to read, along with the evaluation approach (pruning circuits to a minimal sufficient set) and example circuits such as quote matching and variable binding—useful for understanding research route choices and frontier progress in interpretability.
 
 ## Evidence and limitations
 
-The experimental models are far smaller than frontier models and much computation remains unexplained; sparse training has efficiency issues, and results on simple tasks do not guarantee extension to stronger systems or full explanation of complex behavior.
+Experiments use sparse models far smaller than frontier models, and most of the models' computation remains unexplained. The blog explicitly states these findings do not guarantee the method scales to stronger systems, and circuits for complex behaviors like variable binding admit only partial, predictive explanations.
 
 [Source](https://openai.com/index/understanding-neural-networks-through-sparse-circuits)

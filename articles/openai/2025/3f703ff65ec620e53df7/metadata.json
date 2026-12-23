@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:34.402Z",
+  "sitemap_lastmod": "2026-12-22T19:02:13.849Z",
   "title": "Measuring AI’s capability to accelerate biological research in the wet lab",
   "published_at": "2025-12-16",
-  "last_attempt_at": "2026-12-13T10:05:37+00:00",
+  "last_attempt_at": "2026-12-23T01:37:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
@@ -25,27 +25,26 @@
     "https://www.biorxiv.org/content/10.1101/2020.06.14.150979v1"
   ],
   "language": "en-US",
-  "content_hash": "5ed1418b9a2501055d97e02e9d908aa8ebcd9384c277c56397e5f1a13d4c4b3e",
-  "word_count": 3603,
+  "content_hash": "d5a24afc659fa1be1feb0081825ead10b9093ac3a5ec8ece0ea29d7da141ce6b",
+  "word_count": 3248,
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "GPT‑5 autonomously reasoned about the cloning protocol, proposed modifications, and incorporated data from new experiments to suggest more improvements.",
-    "life-sciences": "Over multiple rounds of experimentation, GPT‑5 introduced a novel mechanism that improved cloning efficiency by 79x."
+    "llm": "GPT‑5 autonomously reasoned about the cloning protocol, proposed modifications, and incorporated data from new experiments",
+    "life-sciences": "had GPT‑5 optimize a molecular cloning protocol for efficiency"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
-  "last_checked_at": "2026-12-13T10:05:40+00:00",
+  "last_checked_at": "2026-12-23T01:37:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:21+00:00",
-  "content_updated_at": "2026-11-13T05:06:21+00:00",
+  "content_updated_at": "2026-12-23T01:37:04+00:00",
   "path": "articles/openai/2025/3f703ff65ec620e53df7",
   "feed_published_at": "2025-12-16",
-  "classification_input_hash": "dbdb82508ffa66404086537f19c3f7512866d61a2ab4641a572dec1efd4d4e8e",
   "aliases": [],
   "resource_links": [
     {
@@ -67,5 +66,6 @@
   ],
   "page_published_at": "2025-12-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f7d7f81a043e9bb05a176a105c648d3a2fb571d1f68928a943de0bd0dd9cd263"
 }

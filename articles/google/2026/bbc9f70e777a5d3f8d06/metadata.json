@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-19",
+  "sitemap_lastmod": "2026-12-22",
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:09+00:00",
+  "last_attempt_at": "2026-12-23T01:36:26+00:00",
   "title": "Introducing Gemini Helium",
   "published_at": "2026-12-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-19",
+  "modified_at": "2026-12-22",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
   "description": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new.",
   "author": {
@@ -31,12 +31,12 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "7231b2bf2a4100eb6b0b6b3082ced9a0491a0cdf25e0c4dc9b097ebdbefff74e",
-  "word_count": 2487,
+  "content_hash": "e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31",
+  "word_count": 2562,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-  "last_checked_at": "2026-12-22T04:01:10+00:00",
+  "last_checked_at": "2026-12-23T01:36:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,12 +45,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens",
-    "productivity": "Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end"
+    "llm": "Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model.",
+    "productivity": "Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-19T02:19:10+00:00",
-  "content_updated_at": "2026-12-19T02:19:10+00:00",
+  "content_updated_at": "2026-12-23T01:36:27+00:00",
   "path": "articles/google/2026/bbc9f70e777a5d3f8d06",
-  "classification_input_hash": "10d6e68ad5521fe864a5f48d16c687afab8d97a0baa93ea2f21d595dc9eada63"
+  "classification_input_hash": "c3b556e45debc0bce5705605be817dc326eb31302a9441b9d182e1c163ebb94c"
 }

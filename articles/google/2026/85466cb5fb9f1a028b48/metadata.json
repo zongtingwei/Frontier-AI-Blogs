@@ -18,8 +18,8 @@
   ],
   "feed_published_at": "2026-12-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-22T07:15:37+00:00",
-  "modified_at": "2026-12-16",
+  "last_attempt_at": "2026-12-23T01:36:41+00:00",
+  "modified_at": "2026-12-22",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
   "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
   "author": {
@@ -30,26 +30,24 @@
   "resource_links": [],
   "language": "en-us",
   "page_published_at": "2026-12-14",
-  "content_hash": "f31a6635085fbd31862ab269522b6531d8777553f76241c2f27587d8ec2b4ae3",
+  "content_hash": "00bb159fc6265608689d5f07497c8661d0923fe878e85afaf25022be403a4335",
   "word_count": 666,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-  "last_checked_at": "2026-12-22T07:15:38+00:00",
+  "last_checked_at": "2026-12-23T01:36:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "transforming Gemini Live from a helpful assistant that answers questions to an agent that gets things done for you",
-    "productivity": "Ask Gemini to find a dinner spot near your next appointment, reply to an email, and add a reminder to your calendar"
+    "productivity": "offload your to-dos, hands-free. Ask Gemini to find a dinner spot near your next appointment, reply to an email, and add a reminder to your calendar"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-15T06:04:51+00:00",
-  "content_updated_at": "2026-12-15T06:04:51+00:00",
+  "content_updated_at": "2026-12-23T01:36:43+00:00",
   "path": "articles/google/2026/85466cb5fb9f1a028b48",
   "language_versions": [
     {
@@ -59,5 +57,5 @@
       "file": "original.zh-78dd5e137ecb23b5df8d.md"
     }
   ],
-  "classification_input_hash": "84245a6f84e635813ee60b60cd39c88f7835b9ecc8a1f4f0b43e5d590a91bdc2"
+  "classification_input_hash": "b548e86d5aa495013e2121bf32bc4bbab88ee4fdd55901a00ed20742c3f442d7"
 }

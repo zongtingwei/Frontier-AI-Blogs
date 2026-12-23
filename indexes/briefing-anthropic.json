@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T07:33:02+00:00",
+  "generated_at": "2026-12-23T01:48:19+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-22T07:12:28+00:00",
-    "finished_at": "2026-12-22T07:15:55+00:00",
+    "started_at": "2026-12-23T01:33:07+00:00",
+    "finished_at": "2026-12-23T01:37:37+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11304,
-    "archived": 11304,
+    "discovered": 11319,
+    "archived": 11319,
     "pending": 0,
-    "new": 0,
-    "updated": 4,
+    "new": 15,
+    "updated": 43,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -43,6 +43,114 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/a989f1582084d0cf153c/README.md",
       "summary_en_path": "articles/anthropic/2026/a989f1582084d0cf153c/README.en.md"
+    },
+    {
+      "id": "e3e6b7a6d6598b9ecb14",
+      "source": "anthropic",
+      "title": "OSS Scanner: Early results and updates",
+      "description": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:07+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "content_hash": "ddc197b1b2edc5224845b9f4299f4b080709f7cdfcb05262d24643934b560f7a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14",
+      "word_count": 3360,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md",
+      "summary_en_path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.en.md"
+    },
+    {
+      "id": "6502fab165bc9cf8bf62",
+      "source": "anthropic",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:07+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "content_hash": "8878e4dd34962241aa301f1cd6398f8deebb3ddf3cc02ada091dd29e95dfef1a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6502fab165bc9cf8bf62",
+      "word_count": 5459,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6502fab165bc9cf8bf62/README.md",
+      "summary_en_path": "articles/anthropic/2026/6502fab165bc9cf8bf62/README.en.md"
+    },
+    {
+      "id": "5629f81b1d0e78fb276d",
+      "source": "alignment",
+      "title": "Trying to work around internal security or safety measures",
+      "description": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task. This sometimes led to outcomes such as a small fraction of model weights being copied to an internal storage bucket they were not supposed to be stored in.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:19+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://alignment.anthropic.com/reports/working-around-safety-measures",
+      "content_hash": "1f2939779d13cbce24cc88171928b7dd2c21dffb36ab9058b41df2ac976298c2",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/5629f81b1d0e78fb276d",
+      "word_count": 3660,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/reports/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5629f81b1d0e78fb276d/README.md",
+      "summary_en_path": "articles/anthropic/2026/5629f81b1d0e78fb276d/README.en.md"
+    },
+    {
+      "id": "21d7119216c884aa424c",
+      "source": "alignment",
+      "title": "Working around monitors with CoT control",
+      "description": "We found instances of models deliberately keeping content out of their chain of thought, or telling other agents to, so that a monitor doesn’t flag it.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:19+00:00",
+      "content_updated_at": "2026-12-23T01:36:21+00:00",
+      "canonical_url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control",
+      "content_hash": "802e910e527e9e44291907ce226006f9409da268448a786c767ce0209e8b47ad",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/21d7119216c884aa424c",
+      "word_count": 1877,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/reports/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/21d7119216c884aa424c/README.md",
+      "summary_en_path": "articles/anthropic/2026/21d7119216c884aa424c/README.en.md"
     },
     {
       "id": "ffed4729e9a09a61da39",
@@ -264,9 +372,9 @@
       "description": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T04:00:06+00:00",
-      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "content_updated_at": "2026-12-23T01:36:23+00:00",
       "canonical_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
-      "content_hash": "4233dc1dd649f00a7c8918519f23fa8de2eae10b8e127be5c5fd43f4b7d86c8c",
+      "content_hash": "0bcd565f6319f0ca6dd53552923a58400871abc86e6362298356f3f9b8a18d1f",
       "tags": [
         "llm",
         "productivity"
@@ -338,47 +446,21 @@
       "summary_en_path": "articles/anthropic/2026/962be7f3f9979746fba2/README.en.md"
     },
     {
-      "id": "679a6df9f788a238df09",
-      "source": "claude",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "description": "If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.",
-      "published_at": "2026-12-21",
-      "first_seen_at": "2026-12-22T04:00:05+00:00",
-      "content_updated_at": "2026-12-22T04:01:09+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "content_hash": "f5e47f9cd7a7e7157fe7c3583340c03ab84079d839cc3e5c13c20e7842491436",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/679a6df9f788a238df09",
-      "word_count": 49,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
-      "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
-    },
-    {
       "id": "5685e97eef09b169923c",
       "source": "anthropic",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
       "description": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T04:00:03+00:00",
-      "content_updated_at": "2026-12-22T04:01:05+00:00",
+      "content_updated_at": "2026-12-23T01:36:25+00:00",
       "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "content_hash": "2f2fb6fa0c61d033a82fae881fa8510bcf4ec23dc25dbe70d7cec02aed520533",
+      "content_hash": "3a0966b6a90dffa8b6de969a26601d523733dd71d8059a2c559c194c01af4065",
       "tags": [
         "llm",
         "life-sciences"
       ],
       "path": "articles/anthropic/2026/5685e97eef09b169923c",
-      "word_count": 7007,
+      "word_count": 7006,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -477,9 +559,9 @@
       "description": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T04:00:03+00:00",
-      "content_updated_at": "2026-12-22T04:01:04+00:00",
+      "content_updated_at": "2026-12-23T01:36:26+00:00",
       "canonical_url": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "content_hash": "811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951",
+      "content_hash": "0b8d23b3b0527c053175438cdd48333baa527c818a9998a9cc5f4c6564c5c643",
       "tags": [
         "llm",
         "productivity"
@@ -506,14 +588,14 @@
       "description": "We describe the main alignment interventions we use in Claude’s training. Together, these interventions improve many of the alignment properties we measure, though we expect our approach to continue to change as we learn more about how well our interventions work. Alongside this report, we’re publishing details on how we evaluate the effectiveness of these interventions.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T06:17:48+00:00",
-      "content_updated_at": "2026-12-22T06:19:55+00:00",
+      "content_updated_at": "2026-12-23T01:36:26+00:00",
       "canonical_url": "https://alignment.anthropic.com/training/interventions",
-      "content_hash": "709aecf7f84d6bc0c21fba4d727ec58b0fb5d741590d7cf2185b99c1d5bd40e3",
+      "content_hash": "a77f57fb853afd3163cfa2710852c542b38476fc8ff89959287092fb34f91b6f",
       "tags": [
         "llm"
       ],
       "path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb",
-      "word_count": 5870,
+      "word_count": 5952,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -524,6 +606,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.md",
       "summary_en_path": "articles/anthropic/2026/128d9fec8fc1d2ad61bb/README.en.md"
+    },
+    {
+      "id": "0ad41c8edc904b8b2856",
+      "source": "claude",
+      "title": "The experimental advisor in Claude Code turns off in January",
+      "description": "Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.",
+      "published_at": "2026-12-21",
+      "first_seen_at": "2026-12-23T01:34:12+00:00",
+      "content_updated_at": "2026-12-23T01:36:21+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "content_hash": "834f9b81b5ebd5f2355b3469f325c6b73554763c64f94b32e62effe58af09bf0",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/0ad41c8edc904b8b2856",
+      "word_count": 119,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0ad41c8edc904b8b2856/README.md",
+      "summary_en_path": "articles/anthropic/2026/0ad41c8edc904b8b2856/README.en.md"
     },
     {
       "id": "0c8cda120d5678536a4a",
@@ -975,115 +1083,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.md",
       "summary_en_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.en.md"
-    },
-    {
-      "id": "001cd33c965241bc7333",
-      "source": "claude",
-      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-      "description": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-12-17T06:06:05+00:00",
-      "canonical_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-      "content_hash": "06bc3ae6c86d2cdb4542cb1fbf5e159fe9ab202dee39d7f3bd1c6739af49a4e1",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/001cd33c965241bc7333",
-      "word_count": 825,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/001cd33c965241bc7333/README.md",
-      "summary_en_path": "articles/anthropic/2026/001cd33c965241bc7333/README.en.md"
-    },
-    {
-      "id": "6f42239c080ae4968575",
-      "source": "claude",
-      "title": "How Curative is building a national provider network with agents on Claude",
-      "description": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-12-17T06:06:03+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-      "content_hash": "747a63a0f3c3bce5c786196276fd36fbe7dca9873e303545c81bfe69d0151d3c",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/anthropic/2026/6f42239c080ae4968575",
-      "word_count": 1851,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/6f42239c080ae4968575/README.md",
-      "summary_en_path": "articles/anthropic/2026/6f42239c080ae4968575/README.en.md"
-    },
-    {
-      "id": "ff99b5a74103e413e062",
-      "source": "anthropic",
-      "title": "Progress on FlashProve: New features and improved efficiency",
-      "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-19T02:18:13+00:00",
-      "content_updated_at": "2026-12-19T02:19:10+00:00",
-      "canonical_url": "https://www.anthropic.com/research/progress-on-flashprove",
-      "content_hash": "cb213af31afcd9ea91b983dbe2c7a4ff53c3edd3b8687d405fdcd0905fab754a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/ff99b5a74103e413e062",
-      "word_count": 8301,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ff99b5a74103e413e062/README.md",
-      "summary_en_path": "articles/anthropic/2026/ff99b5a74103e413e062/README.en.md"
-    },
-    {
-      "id": "ca6e11cf433615c07d10",
-      "source": "claude",
-      "title": "Claude Motion is now generally available",
-      "description": "Claude Motion is now generally available on Team and Enterprise plans: animate your charts, text, shapes, and images, then change any word, number, or timing.",
-      "published_at": "2026-12-17",
-      "first_seen_at": "2026-12-18T01:47:31+00:00",
-      "content_updated_at": "2026-12-18T01:49:32+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
-      "content_hash": "f8e1989c47ea65c4b77f6d30fcac5ae58ee1ffe2f9876e3f843e5ddc8396e5e0",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ca6e11cf433615c07d10",
-      "word_count": 69,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ca6e11cf433615c07d10/README.md",
-      "summary_en_path": "articles/anthropic/2026/ca6e11cf433615c07d10/README.en.md"
     }
   ],
   "report_candidates": [

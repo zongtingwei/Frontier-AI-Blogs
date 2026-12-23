@@ -1,28 +1,28 @@
 ---
 article_id: 2c3b122ae57e3cebf848
-source_content_hash: 811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951
-generated_at: '2026-12-22T05:57:16+00:00'
+source_content_hash: 0b8d23b3b0527c053175438cdd48333baa527c818a9998a9cc5f4c6564c5c643
+generated_at: '2026-12-23T01:39:10+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 811855b5bec0a0984836
-source_anchor: The median Anthropic researcher now spends about 100 times more on
-  AI agents
+batch_id: 0b8d23b3b0527c053175
+source_anchor: a human now gives high-level direction and supervises while AI carries
+  out most of the work
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-22T05:57:16+00:00'
-  source_content_hash: 811855b5bec0a098483611de16fed81197f54d58100ed8a3d6f0255984cbe951
+  checked_at: '2026-12-23T01:39:10+00:00'
+  source_content_hash: 0b8d23b3b0527c053175438cdd48333baa527c818a9998a9cc5f4c6564c5c643
   reading_scope: full_text
 ---
 
-# Anthropic 报告 AI 如何改变其内部 AI 研究方式
+# Anthropic 官方报告：AI 正在改变 AI 研究方式的内部数据
 
-博客介绍 Anthropic 内部 AI 研究自动化的更新数据：中位研究员对 AI 智能体的支出较1月增长约100倍；按 AL0–AL5 自动化分级，11月约51%的研究工作处于 AL4（人类监督、智能体完成大部分工作），但没有任何工作流达到完全自主的 AL5。10月约78%的分析与构建类任务在 AL4 或以上，而决策类任务仅14%；1月至10月风险缓解（安全、安保、智能体监控等）的人员时间增长191%，模型开发增长37%。
+博客介绍 Anthropic 内部 AI 研发自动化程度的测量结果：2026 年研究者对 AI agent 的支出中位数增长约100倍；到11月约一半的 AI 研发工作达到 AL4（人做管理者、AI 完成大部分工作），但无工作流达到完全自主的 AL5。分析类任务（78%达AL4）自动化程度最高，决策类仅14%；风险缓解工作（安全、安保、滥用防护）自动化低于模型开发，同期投入该方向的人力时间增长191%，远超模型开发的37%。
 
-**阅读价值：**了解前沿实验室如何用内部数据衡量 AI 对自身研发的自动化程度，包括 542 个工作流的自动化分级方法、六项自主要素分析，以及“清晰—模糊”工作划分下人类角色变化的具体测量方式。
+**阅读价值：**了解前沿实验室如何量化内部 AI 使用与自动化水平（自动化指数、六要素框架、工作轨迹方法），可用于设计 AI 研发进度测量方案或评估自动化在清晰目标与模糊目标工作上的分布差异。
 
-**证据与限制：**数据为 Anthropic 自报，主要分析止于10月，仅覆盖约2200个 AI R&D 工作流，未含销售、政策、法务等团队；标注未经人工校准，估计值应视为近似；支出按 API 定价折算并依赖假设（增幅可能在约60至350倍之间）；更多代码与产出并不直接等同于 AI 能力提升速度加快。
+**证据与限制：**数据仅覆盖 Anthropic 内部部分工作，不含销售、政策、法务等团队及大量私有渠道；标签未经人工校验，数值为近似估计；产出增长不等于能力进步加速；该报告为当时的企业自报数据，作者本人也说明这不构成推荐的报告标准，监督需共同方法与独立验证。
 
 [原文](https://www.anthropic.com/research/ai-changing-ai-research)

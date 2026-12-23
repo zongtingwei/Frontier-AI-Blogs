@@ -9,35 +9,31 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-22T04:01:07+00:00",
-  "title": "Claude Opus 5.6 requires data retention by default",
+  "last_attempt_at": "2026-12-23T01:36:23+00:00",
+  "title": "Claude Opus 5.6 and data retention",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
   "modified_at": null,
   "canonical_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-  "description": "If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.",
+  "description": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
   "author": null,
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "f5e47f9cd7a7e7157fe7c3583340c03ab84079d839cc3e5c13c20e7842491436",
-  "word_count": 49,
+  "content_hash": "a30bb0e206185e3edd919bc1922bb273e9ee4d74f40700e803c4d3cbc6d19ff4",
+  "word_count": 251,
   "extractor_version": 2,
-  "content_quality": "short_page",
+  "content_quality": "extracted",
   "final_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-  "last_checked_at": "2026-12-22T04:01:09+00:00",
+  "last_checked_at": "2026-12-23T01:36:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "if you have ZDR and aren't eligible to use it with Opus 5.6, requests return an error"
-  },
+  "tags": [],
+  "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:09+00:00",
-  "content_updated_at": "2026-12-22T04:01:09+00:00",
+  "content_updated_at": "2026-12-23T01:36:26+00:00",
   "path": "articles/anthropic/2026/679a6df9f788a238df09",
-  "classification_input_hash": "09263344c69ec1d842c8207aedc3e8c6c3f6e36280d374e4a9969f769112dd66"
+  "classification_input_hash": "f697e66a69b485c560bba2ccc38cebc844ca355c8d7f687b52744ba654df8e7f"
 }

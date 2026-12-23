@@ -6,7 +6,7 @@ Source: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-liv
 
 More people are turning to voice to think through their day, brainstorm ideas, and tackle everyday errands hands-free. In the last six months, the number of people using Gemini Live each day has doubled, and we’ve worked to make voice responses more than 30 percent faster.
 
-Today, we’re transforming Gemini Live from a helpful assistant that answers questions to an agent that gets things done for you.
+Today, we’re [transforming Gemini Live](https://gemini.google/overview/gemini-live/) from a helpful assistant that answers questions to an agent that gets things done for you.
 [<sup>1</sup>](https://blog.google#footnote-1)
  Now, it anticipates what you need, takes care of multiple things at once, keeps going after you hang up, and speaks up with timely information.
 

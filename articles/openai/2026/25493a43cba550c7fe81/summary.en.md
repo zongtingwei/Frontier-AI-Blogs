@@ -1,30 +1,29 @@
 ---
 article_id: 25493a43cba550c7fe81
-source_content_hash: 321cdb0239ab8f6c6ee289588552b1f1120c16a58a3398261fe5fb490a01916e
-source_summary_hash: 8b55fc409342d58fab217e68d29f431bdc575a518696186edd01931a4d7f6274
-generated_at: '2026-11-13T10:41:46+00:00'
+source_content_hash: f529be2fd1e39ea4a5a9de526a5a274b8d3d2f8f5e0f9276d590b72358b66f66
+source_summary_hash: 20012b73439153f9d311b253c5f87c3595d3eef6b7f070ed267f3cabdbba9235
+generated_at: '2026-12-23T01:40:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Getting the device ready for manufacturing still required several rounds
-  of review and iteration.
+source_anchor: Two team members designed this test device with Astra in under a week
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: d34cb545934700012e5efcb2248a0e54fdb550b62535963a6a8f5bb168016bfa
+  checked_at: '2026-12-23T01:41:41+00:00'
+  input_hash: 1d87393a455608a571b81784f1ac629d378dcd610a76c9d0517a7462d58303e6
 ---
 
 # Accelerating engineering for the physical world
 
-The article describes explorations of OpenAI models in mechanical, electrical, and systems design: two members used Astra to complete a device design capable of conversing with Codex in a side project of under a week, after which a manufacturer produced a small batch of prototypes. Internal teams also applied models to CAD, manufacturing drawings, and simulation, with newer internal models scoring higher on BenchCAD 2.0. Partnerships with Chip Ganassi Racing and Mazda explore, respectively, converting scan files into design files and vehicle aerodynamics and crash safety design, all still requiring engineer review.
+The blog describes OpenAI's models in mechanical and electrical engineering: GPT-6 Astra designed a conversational device comparable to Codex with almost no human edits, covering appearance, enclosure, PCB, and firmware. Two team members completed the design in under a week, and the contract manufacturer produced small-batch prototypes in under a month. Since February, the OpenAI hardware team's model usage (measured in tokens) grew 23x, and OpenAI is partnering with Chip Ganassi Racing and Mazda to test workflows like CAD reconstruction and aerodynamics.
 
 ## Practical use
 
-Gives engineering teams concrete scenarios for evaluating CAD reconstruction, cross-discipline design collaboration, and simulation assistance, and shows why manufacturer feedback must feed into model iteration.
+Readers can gauge the current capabilities, timing data, and BenchCAD 2.0 benchmark performance of AI models in end-to-end hardware design (requirements, enclosure, PCB, software), helping decide which engineering tasks suit AI-assisted iteration.
 
 ## Evidence and limitations
 
-Devices still went through multiple rounds of review before manufacturing, and the models did not reliably handle production constraints, tolerances, or assembly details. Internal benchmarks and early partnerships are insufficient to prove reliability or across-the-board speedups for complete engineering workflows.
+Devices still require multiple rounds of human review and iteration before manufacturing; Astra does not reliably account for production constraints, tolerances, and assembly details, and engineering steps beyond design are not covered. Efficiency figures are self-reported by OpenAI's internal team, industry results are early evidence, and the Mazda and CGR collaborations remain exploratory without validated conclusions.
 
 [Source](https://openai.com/index/accelerating-engineering-for-the-physical-world)

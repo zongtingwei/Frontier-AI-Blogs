@@ -4,14 +4,14 @@
 
 Published: 2025-09-05
 
-The article explains hallucinations through statistical learning and evaluation incentives: pretraining struggles to infer low-frequency arbitrary facts from language patterns alone, while accuracy-only scoring rewards guessing under uncertainty. Using SimpleQA, it shows higher accuracy can come with more errors, and argues evaluations should separately credit correct answers, penalize confident errors, and reward appropriately expressed uncertainty, calling for changes to mainstream benchmark rules.
+An OpenAI research paper argues that language models hallucinate because standard training and evaluation procedures reward guessing over acknowledging uncertainty. Benchmarks scored only on accuracy encourage guessing: in SimpleQA, OpenAI o4-mini scored 24% accuracy with a 75% error rate, while gpt-5-thinking-mini scored 22% accuracy with a 52% abstention rate and only a 26% error rate. The paper also traces hallucinations to next-token pretraining: regular patterns like spelling fade with scale, but arbitrary low-frequency facts such as pet birthdays cannot be predicted from patterns.
 
 ## Practical use
 
-Provides a reference for designing factuality evaluations: track error and abstention rates alongside accuracy, so score gains from more guessing are not mistaken for improved reliability.
+Helps readers understand the statistical mechanisms and evaluation-incentive problems behind hallucinations, and can inform benchmark scoring that penalizes confident errors and gives partial credit for appropriate expressions of uncertainty. It also clarifies common misconceptions, such as the ideas that hallucinations are inevitable or that raising accuracy alone would eliminate them.
 
 ## Evidence and limitations
 
-This is a blog interpretation of related research without full proofs or experimental details. The SimpleQA comparison is a specific benchmark that may not generalize; changing scoring incentives is a proposal, not a validated way to eliminate hallucinations.
+The main claims come from OpenAI's research paper and official analysis, offering mechanistic explanation and evaluation-design suggestions whose effects depend on whether mainstream benchmark scoring is actually reformed. The SimpleQA figures are officially reported model comparisons and do not represent performance across all benchmarks or real-world usage.
 
 [Source](https://openai.com/index/why-language-models-hallucinate)
