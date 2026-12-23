@@ -1011,5 +1011,26 @@
         "source": "https://www.anthropic.com/responsible-scaling-policy"
       }
     ]
+  },
+  "https://cups.cs.cmu.edu/soups/2006/proceedings/p44_gaw.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Password Management Strategies for Online Accounts",
+    "reason": "The Google post cites a 2006 SOUPS paper by Shirley Gaw and Edward W. Felten at Princeton University. This third-party conference paper is outside the six publishers’ report collections.",
+    "evidence": [
+      {
+        "article_id": "99590495a8825ca20ddd",
+        "title": "Helping passwords better protect you",
+        "label": "Research shows",
+        "source": "http://cups.cs.cmu.edu/soups/2006/proceedings/p44_gaw.pdf"
+      },
+      {
+        "source": "https://cups.cs.cmu.edu/soups/2006/proceedings/p44_gaw.pdf",
+        "quote": "Princeton University",
+        "page": 1,
+        "verified_file_sha256": "b8385d76f075a7902e319707ad739168daa062921f1a7c216ec529ecf19f1cd6",
+        "verified_at": "2026-12-16T04:38:35+00:00"
+      }
+    ]
   }
 }
