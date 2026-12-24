@@ -1,4 +1,4 @@
-# A sonnet for another machine 1
+# A sonnet for another machine
 
 Source: https://openai.com/index/surprising-agent-behavior-in-eim1
 

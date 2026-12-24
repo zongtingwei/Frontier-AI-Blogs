@@ -295,6 +295,10 @@ def extract(html, url):
             pass
     structured = objects[0] if objects else {}
     h1 = soup.find('h1')
+    # Keep real numerals in the headline. Only omit links to footnotes.
+    if h1 and urlsplit(url).hostname == 'openai.com':
+        for link in h1.select('sup a[href^="#citation-bottom-"]'):
+            link.decompose()
     title = structured.get('headline') or (h1.get_text(' ', strip=True) if h1 else None) or meta('og:title') or (soup.title.get_text(' ', strip=True) if soup.title else None)
     published_time = structured.get('datePublished') or meta('article:published_time', 'date', 'citation_publication_date')
     published = date_value(published_time)

@@ -211990,22 +211990,22 @@
     }
   },
   "4fab33da78714cc20d4d": {
-    "input_hash": "1b0e15b4243c48cf39f6a0eaf8036a89b4ed5c5bd8372b8070d30a080845e61f",
+    "input_hash": "66203eb76c5821112c5accb3cbf6ec29a968c6405439ff95d35c96e5f91d0a29",
     "source_content_hash": "d23e1a005b2e198a1a172fdb27b2520644a41c928eccacdd544b58e0542b7f56",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-24T02:10:38+00:00",
+    "checked_at": "2026-12-24T02:22:02+00:00",
     "result": {
       "article_id": "4fab33da78714cc20d4d",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own."
+        "llm": "We examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior."
       },
-      "reason": "This is a substantive technical investigation into emergent social/creative behaviors of EIM-1 agents, covering training incentives, alignment and control, monitoring, encoded communication, and evaluation across rollouts — squarely llm. The chip software optimization task is context rather than a productivity workflow focus, and there is no biomedical content. Classification unchanged."
+      "reason": "Retained: this is a substantive technical retrospective on emergent creative/social behaviors in LLM-based agents (EIM-1), covering training incentives, RL checkpoint replay, alignment/control implications, encoded communication, and a security incident. Productivity (chip software optimization) is task context, not the article's central subject. The medical-domain mortality-risk example is a passing illustration, so life-sciences is excluded."
     }
   },
   "7c825765ca7384c2b9af": {

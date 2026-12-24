@@ -603758,7 +603758,7 @@
     "discovered_via": [
       "https://openai.com/news/"
     ],
-    "title": "A sonnet for another machine 1",
+    "title": "A sonnet for another machine",
     "aliases": [],
     "last_attempt_at": "2026-12-24T02:02:35+00:00",
     "published_at": "2026-12-23",
@@ -603790,13 +603790,13 @@
       "llm"
     ],
     "tag_evidence": {
-      "llm": "As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own."
+      "llm": "We examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior."
     },
     "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-24T02:02:38+00:00",
     "content_updated_at": "2026-12-24T02:02:38+00:00",
     "path": "articles/openai/2026/4fab33da78714cc20d4d",
-    "classification_input_hash": "1b0e15b4243c48cf39f6a0eaf8036a89b4ed5c5bd8372b8070d30a080845e61f"
+    "classification_input_hash": "66203eb76c5821112c5accb3cbf6ec29a968c6405439ff95d35c96e5f91d0a29"
   },
   "3469fb61857b62c2b523": {
     "id": "3469fb61857b62c2b523",

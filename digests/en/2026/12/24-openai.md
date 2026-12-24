@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;23 | [Animating worlds](../../../../articles/openai/2026/7c825765ca7384c2b9af/README.en.md) | [↗](https://openai.com/index/animating-worlds) | [Chinese](../../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) |
-| 2026&#8209;12&#8209;23 | [A sonnet for another machine 1](../../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
+| 2026&#8209;12&#8209;23 | [A sonnet for another machine](../../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
 
 </details>
 

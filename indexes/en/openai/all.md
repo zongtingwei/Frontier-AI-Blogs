@@ -33,7 +33,7 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;23 | [Animating worlds](../../../articles/openai/2026/7c825765ca7384c2b9af/README.en.md) | [↗](https://openai.com/index/animating-worlds) | [Chinese](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) |
-| 2026&#8209;12&#8209;23 | [A sonnet for another machine 1](../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
+| 2026&#8209;12&#8209;23 | [A sonnet for another machine](../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
 | 2026&#8209;12&#8209;22 | [Opening an OpenAI Office in Canada](../../../articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md) | [↗](https://openai.com/index/opening-an-openai-office-in-canada) | [Chinese](../../../articles/openai/2026/f0d10c2831494cc6f6ac/README.md) |
 | 2026&#8209;12&#8209;22 | [An update on OpenAI&#x27;s approach to safety cases](../../../articles/openai/2026/bcb138e2775990be6991/README.en.md) | [↗](https://openai.com/index/openai-safety-cases-update) | [Chinese](../../../articles/openai/2026/bcb138e2775990be6991/README.md) |
 | 2026&#8209;12&#8209;22 | [ChatGPT for Financial Services Update: GPT-6.3 Astra, New Financial Search and Datasets](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.en.md) | [↗](https://openai.com/index/chatgpt-financial-services-updates) | [Chinese](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.md) |

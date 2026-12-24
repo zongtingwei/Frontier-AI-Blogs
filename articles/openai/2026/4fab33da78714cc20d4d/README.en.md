@@ -1,4 +1,4 @@
-# A sonnet for another machine 1
+# A sonnet for another machine
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 

@@ -369,3 +369,12 @@ def test_claude_launch_uses_published_label_not_an_unrelated_date():
     </dl></main>'''
     assert extract(html, url)['published_at'] == '2026-12-21'
     assert not extract(html.replace('Published', 'Related'), url)['published_at']
+
+
+def test_openai_heading_excludes_only_citation_links():
+    page = '''<main>December 23, 2026<h1>A model 2<sup><span id="citation-top-1">
+              <a href="#citation-bottom-1">1</a></span></sup></h1></main>'''
+    article = extract(page, 'https://openai.com/index/example')
+    assert article['title'] == 'A model 2'
+    assert article['published_at'] == '2026-12-23'
+    assert extract('<h1>Model 1</h1>', 'https://openai.com/index/one')['title'] == 'Model 1'
