@@ -212026,5 +212026,24 @@
       },
       "reason": "A capability/research preview of a frontier model that writes code, runs physics simulations, and uses 3D tools to build editable animations; it is not a productivity-workflow case study and contains no life-sciences content."
     }
+  },
+  "fe4b78f4bf78a4824bf2": {
+    "input_hash": "8e34268687da24a586d8829cb89968f89546a031a4f5c722f36ea3d7de7cb6aa",
+    "source_content_hash": "cf5cef6fce58f1ffd39564768539daf7e24046854017fbce22d934a4dfe389db",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-24T02:35:21+00:00",
+    "result": {
+      "article_id": "fe4b78f4bf78a4824bf2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The model generates new audio from text and does not support editing existing audio recordings."
+      },
+      "reason": "The system card substantively describes a text-to-audio generative model, its training data, safety classifiers, policy evaluations, and audio watermarking. Creative applications are only briefly introduced rather than developed into productivity workflows, and there is no life-sciences subject."
+    }
   }
 }

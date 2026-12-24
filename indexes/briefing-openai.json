@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:13:00+00:00",
+  "generated_at": "2026-12-24T02:37:22+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-24T01:59:23+00:00",
@@ -72,6 +72,33 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/25493a43cba550c7fe81/README.md",
       "summary_en_path": "articles/openai/2026/25493a43cba550c7fe81/README.en.md"
+    },
+    {
+      "id": "fe4b78f4bf78a4824bf2",
+      "source": "model-reports",
+      "title": "Sound System Card",
+      "description": null,
+      "published_at": "2026-12-23",
+      "first_seen_at": "2026-12-24T02:27:05+00:00",
+      "content_updated_at": "2026-12-24T02:28:13+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "content_hash": "cf5cef6fce58f1ffd39564768539daf7e24046854017fbce22d934a4dfe389db",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/fe4b78f4bf78a4824bf2",
+      "word_count": 692,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/fe4b78f4bf78a4824bf2/README.md",
+      "summary_en_path": "articles/openai/2026/fe4b78f4bf78a4824bf2/README.en.md"
     },
     {
       "id": "7c825765ca7384c2b9af",
@@ -1097,37 +1124,36 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/4e8d7ac29fe69b03c9dc/README.md",
       "summary_en_path": "articles/openai/2026/4e8d7ac29fe69b03c9dc/README.en.md"
-    },
-    {
-      "id": "297804c941d40c1c012f",
-      "source": "openai",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "published_at": "2026-12-15",
-      "first_seen_at": "2026-12-15T16:53:10+00:00",
-      "content_updated_at": "2026-12-17T03:21:43+00:00",
-      "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "content_hash": "f0a72cd9a5bf98cc13df596bc3301b6adf891fa1b2bb63b9e94b814b1b11d2cb",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/297804c941d40c1c012f",
-      "word_count": 1526,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/297804c941d40c1c012f/README.md",
-      "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "fe4b78f4bf78a4824bf2",
+      "source": "model-reports",
+      "title": "Sound System Card",
+      "description": null,
+      "published_at": "2026-12-23",
+      "first_seen_at": "2026-12-24T02:27:05+00:00",
+      "content_updated_at": "2026-12-24T02:28:13+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "content_hash": "cf5cef6fce58f1ffd39564768539daf7e24046854017fbce22d934a4dfe389db",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/fe4b78f4bf78a4824bf2",
+      "word_count": 692,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/fe4b78f4bf78a4824bf2/README.md",
+      "summary_en_path": "articles/openai/2026/fe4b78f4bf78a4824bf2/README.en.md"
+    },
     {
       "id": "9b8db670bd3ef0297961",
       "source": "model-reports",
@@ -2170,33 +2196,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0476e95e2f2b73384989/README.md",
       "summary_en_path": "articles/openai/2026/0476e95e2f2b73384989/README.en.md"
-    },
-    {
-      "id": "0473ec8258ca80a9c907",
-      "source": "model-reports",
-      "title": "GeneBench-Pro Case Study: Ambient-corrected State-restricted scRNA eQTL Estimation",
-      "description": null,
-      "published_at": "2026-06-26",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:01:45+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
-      "content_hash": "539a9519d76c276eb73fd5f1f72eadbc342a1eb90f8b8ab09c30ca63eeda0466",
-      "tags": [
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/0473ec8258ca80a9c907",
-      "word_count": 4724,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/genebench-pro/case-studies"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0473ec8258ca80a9c907/README.md",
-      "summary_en_path": "articles/openai/2026/0473ec8258ca80a9c907/README.en.md"
     }
   ]
 }

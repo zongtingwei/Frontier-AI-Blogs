@@ -1,0 +1,72 @@
+{
+  "id": "fe4b78f4bf78a4824bf2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Sound System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/sound",
+  "canonical_url": "https://deploymentsafety.openai.com/sound/sound.pdf",
+  "final_url": "https://deploymentsafety.openai.com/sound/sound.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/sound",
+    "https://deploymentsafety.openai.com/sound/sound.pdf"
+  ],
+  "published_at": "2026-12-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/fe4b78f4bf78a4824bf2",
+  "content_hash": "cf5cef6fce58f1ffd39564768539daf7e24046854017fbce22d934a4dfe389db",
+  "file_hash": "83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644",
+  "file_path": "files/83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": [
+      1
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644",
+      "content_hash": "cf5cef6fce58f1ffd39564768539daf7e24046854017fbce22d934a4dfe389db",
+      "path": "files/83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644.pdf",
+      "archived_at": "2026-12-24T02:28:13+00:00"
+    }
+  ],
+  "word_count": 692,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-24T02:27:05+00:00",
+  "first_archived_at": "2026-12-24T02:28:13+00:00",
+  "last_checked_at": "2026-12-24T02:28:13+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/sound/sound.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-24T02:28:13+00:00"
+  },
+  "content_updated_at": "2026-12-24T02:28:13+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The model generates new audio from text and does not support editing existing audio recordings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-24T02:28:13+00:00",
+  "classification_input_hash": "8e34268687da24a586d8829cb89968f89546a031a4f5c722f36ea3d7de7cb6aa"
+}

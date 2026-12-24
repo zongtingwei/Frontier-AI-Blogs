@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**256 份报告** · PDF、原文与中英文摘要
+**257 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -13,10 +13,11 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 28 份报告</summary>
+<summary><strong>2026</strong> · 29 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-23 | [Sound 系统卡：ChatGPT 与 Codex 的文本生成音频模型安全报告](../../../articles/openai/2026/fe4b78f4bf78a4824bf2/README.md) | 大模型 | [PDF](../../../articles/openai/2026/fe4b78f4bf78a4824bf2/files/83295bf9014dfe5d57d9b3d07214dc339ee87fe3eeaa78f21c89d4eebbf47644.pdf?raw=1) |
 | 2026-12-21 | [GPT-Ada 系统卡附录：Preparedness 安全评估报告](../../../articles/openai/2026/9b8db670bd3ef0297961/README.md) | 大模型 | [PDF](../../../articles/openai/2026/9b8db670bd3ef0297961/files/639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f.pdf?raw=1) |
 | 2026-12-21 | [GPT-6.2 Cyber System Card：面向授权安全工作的网络攻防专用模型报告](../../../articles/openai/2026/0ab9d5e35735983cae7d/README.md) | 大模型 | [PDF](../../../articles/openai/2026/0ab9d5e35735983cae7d/files/c9c00d0103ef95960ef6d7416dabb952156718bfa42f6a15edf784d38fa279a8.pdf?raw=1) |
 | 2026-12-18 | [GPT-Live-1.2 系统卡：全双工语音视频模型的安全评测与 Preparedness 评估](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/README.md) | 大模型 | [PDF](../../../articles/openai/2026/b3f11f5f5e1c2f7ef019/files/91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84.pdf?raw=1) |
