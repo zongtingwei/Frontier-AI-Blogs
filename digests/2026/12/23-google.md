@@ -29,7 +29,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度与效率的智能模型](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
+| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度、效率与代码及代理任务能力](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
 | 2026&#8209;12&#8209;14 | [Gemini Live 升级为可执行任务、支持并行与挂断后台工作的语音代理](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
 
 </details>

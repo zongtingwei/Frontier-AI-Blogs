@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;18 | [Google Workspace 扩展 MCP、CLI 与代理审批控制](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 2026 年 12 月 18 日周报](../../../articles/google/2026/be0e759b12d307704334/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) |
-| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度与效率的智能模型](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
+| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度、效率与代码及代理任务能力](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
 | 2026&#8209;12&#8209;18 | [Connected Sheets 改进复杂 BigQuery 查询刷新](../../../articles/google/2026/64d0c57254ee2bbfec47/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html) |
 | 2026&#8209;12&#8209;18 | [Google 2026 年研究与 AI 应用年度回顾](../../../articles/google/2026/4f3661a5955767928c8c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) |
 | 2026&#8209;12&#8209;18 | [Google Chat 新增集中管理 AI 代理的 Agents 区域](../../../articles/google/2026/47d5d48f87177fbd2718/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html) |

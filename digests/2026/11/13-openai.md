@@ -346,7 +346,7 @@
 | 2026&#8209;08&#8209;10 | [建设 AI 原生财务职能带来的五点经验](../../../articles/openai/2026/5367cc95a8fd98172eb1/README.md) | [↗](https://openai.com/index/building-an-ai-native-finance-function) |
 | 2026&#8209;08&#8209;10 | [OpenAI 致得克萨斯州州长 Abbott 的负责任 AI 基础设施信函](../../../articles/openai/2026/3d196224ab27a2df369c/README.md) | [↗](https://openai.com/index/responsible-ai-infrastructure-texas) |
 | 2026&#8209;08&#8209;10 | [ChatGPT Business 推出 Premium 席位：更高用量与更灵活的席位管理](../../../articles/openai/2026/2a5c0cad5d8b2f9d8e4a/README.md) | [↗](https://openai.com/index/premium-seats-chatgpt-business) |
-| 2026&#8209;08&#8209;10 | [让更多可信伙伴使用前沿网络安全模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
+| 2026&#8209;08&#8209;10 | [OpenAI 扩展 Daybreak Cyber Partner Program，向安全合作伙伴开放前沿网络模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
 | 2026&#8209;08&#8209;10 | [Virgin Atlantic 用 ChatGPT Work 优化客户旅程分析](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) |
 | 2026&#8209;08&#8209;10 | [网络防御准备窗口收窄之际，扩展Daybreak访问计划](../../../articles/openai/2026/081601c279be28d3ef5a/README.md) | [↗](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) |
 
@@ -2664,7 +2664,7 @@
 | — | [OpenAI 数据分析团队使用 ChatGPT 的方法介绍页](../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) |
 | — | [OpenAI Academy &quot;ChatGPT for work&quot; 介绍页](../../../articles/openai/undated/cdd8a058842867703cad/README.md) | [↗](https://openai.com/academy/chatgpt-for-work) |
 | — | [视障兄弟如何借助 ChatGPT 出行并运营非营利组织](../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.md) | [↗](https://openai.com/index/two-blind-brothers) |
-| — | [利用 ChatGPT 支持足球慈善机构发展](../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
+| — | [ChatGPT 助力慈善机构 Bloomsbury Football 发展案例](../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
 | — | [OpenAI 市场团队如何使用 ChatGPT（网络研讨会介绍页）](../../../articles/openai/undated/b63aeae1011cbc1f8dad/README.md) | [↗](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) |
 | — | [DALL·E 3：图像生成与创作控制](../../../articles/openai/undated/b3d8859fa802093b0fb6/README.md) | [↗](https://openai.com/index/dall-e-3) |

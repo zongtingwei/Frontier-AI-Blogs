@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T05:21:07+00:00",
+  "generated_at": "2026-12-24T02:13:00+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-23T05:03:02+00:00",
-    "finished_at": "2026-12-23T05:06:11+00:00",
+    "started_at": "2026-12-24T01:59:23+00:00",
+    "finished_at": "2026-12-24T02:03:13+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11322,
-    "archived": 11322,
+    "discovered": 11325,
+    "archived": 11325,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 3,
+    "updated": 7,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -72,6 +72,61 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/25493a43cba550c7fe81/README.md",
       "summary_en_path": "articles/openai/2026/25493a43cba550c7fe81/README.en.md"
+    },
+    {
+      "id": "7c825765ca7384c2b9af",
+      "source": "openai",
+      "title": "Animating worlds",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published_at": "2026-12-23",
+      "first_seen_at": "2026-12-24T02:00:11+00:00",
+      "content_updated_at": "2026-12-24T02:02:37+00:00",
+      "canonical_url": "https://openai.com/index/animating-worlds",
+      "content_hash": "23b4a43a2e36c66f5741f10f380998cca5c340dbcc61989065fd83d3fb6c4def",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7c825765ca7384c2b9af",
+      "word_count": 1251,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/research/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7c825765ca7384c2b9af/README.md",
+      "summary_en_path": "articles/openai/2026/7c825765ca7384c2b9af/README.en.md"
+    },
+    {
+      "id": "4fab33da78714cc20d4d",
+      "source": "openai",
+      "title": "A sonnet for another machine 1",
+      "description": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "published_at": "2026-12-23",
+      "first_seen_at": "2026-12-24T02:00:11+00:00",
+      "content_updated_at": "2026-12-24T02:02:38+00:00",
+      "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "content_hash": "d23e1a005b2e198a1a172fdb27b2520644a41c928eccacdd544b58e0542b7f56",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/4fab33da78714cc20d4d",
+      "word_count": 20549,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4fab33da78714cc20d4d/README.md",
+      "summary_en_path": "articles/openai/2026/4fab33da78714cc20d4d/README.en.md"
     },
     {
       "id": "bcb138e2775990be6991",
@@ -770,6 +825,32 @@
       "summary_en_path": "articles/openai/2026/952d2516af2e905436ad/README.en.md"
     },
     {
+      "id": "f0d10c2831494cc6f6ac",
+      "source": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
+      "tags": [],
+      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
+      "word_count": 489,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
+      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
+    },
+    {
       "id": "a9e79e8ade0e86345d99",
       "source": "openai",
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -822,32 +903,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/87588e29dd0215bb9508/README.md",
       "summary_en_path": "articles/openai/2026/87588e29dd0215bb9508/README.en.md"
-    },
-    {
-      "id": "f0d10c2831494cc6f6ac",
-      "source": "openai",
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published_at": "2026-12-22",
-      "first_seen_at": "2026-12-23T01:33:56+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
-      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
-      "tags": [],
-      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
-      "word_count": 489,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
-      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
     },
     {
       "id": "de693ba68a6cf5aa4e68",
@@ -1070,63 +1125,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/297804c941d40c1c012f/README.md",
       "summary_en_path": "articles/openai/2026/297804c941d40c1c012f/README.en.md"
-    },
-    {
-      "id": "db0dc8bb8f4891559202",
-      "source": "openai",
-      "title": "Meet Skydive",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-19T02:19:33+00:00",
-      "canonical_url": "https://openai.com/index/meet-skydive",
-      "content_hash": "02cca3c5bec642e54e6ded4e002e38eaaa563e0069ec7e92993cd1491aa874be",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/db0dc8bb8f4891559202",
-      "word_count": 1607,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/db0dc8bb8f4891559202/README.md",
-      "summary_en_path": "articles/openai/2026/db0dc8bb8f4891559202/README.en.md"
-    },
-    {
-      "id": "cf43bdf1328935a67eb6",
-      "source": "openai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "published_at": "2026-12-14",
-      "first_seen_at": "2026-12-15T06:02:32+00:00",
-      "content_updated_at": "2026-12-17T03:21:44+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "content_hash": "579be8a7d73a0374802ab489d755861fb7238a9eab43a0afd7d52343d105e372",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/cf43bdf1328935a67eb6",
-      "word_count": 623,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.md",
-      "summary_en_path": "articles/openai/2026/cf43bdf1328935a67eb6/README.en.md"
     }
   ],
   "report_candidates": [

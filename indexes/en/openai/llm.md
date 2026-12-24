@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**862 blog posts** · English summaries and archived originals
+**864 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 397 |
+| [2026](#2026) | 399 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,13 +24,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 397 blog posts</summary>
+<summary>View 399 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 34)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;23 | [Animating worlds](../../../articles/openai/2026/7c825765ca7384c2b9af/README.en.md) | [↗](https://openai.com/index/animating-worlds) | [Chinese](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) |
+| 2026&#8209;12&#8209;23 | [A sonnet for another machine 1](../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
 | 2026&#8209;12&#8209;22 | [An update on OpenAI&#x27;s approach to safety cases](../../../articles/openai/2026/bcb138e2775990be6991/README.en.md) | [↗](https://openai.com/index/openai-safety-cases-update) | [Chinese](../../../articles/openai/2026/bcb138e2775990be6991/README.md) |
 | 2026&#8209;12&#8209;22 | [ChatGPT for Financial Services Update: GPT-6.3 Astra, New Financial Search and Datasets](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.en.md) | [↗](https://openai.com/index/chatgpt-financial-services-updates) | [Chinese](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.md) |
 | 2026&#8209;12&#8209;21 | [Introducing OpenAI Voyager](../../../articles/openai/2026/9935b53850acd7226995/README.en.md) | [↗](https://openai.com/index/voyager) | [Chinese](../../../articles/openai/2026/9935b53850acd7226995/README.md) |
@@ -54,16 +56,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](../../../articles/openai/2026/e81222d1930030d56abf/README.en.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) | [Chinese](../../../articles/openai/2026/e81222d1930030d56abf/README.md) |
 | 2026&#8209;12&#8209;11 | [GPT-6.3 Astra Release: Multimodal and Engineering Capabilities of the Flagship Model](../../../articles/openai/2026/c530ccf1893932c2fbed/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) | [Chinese](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) |
 | 2026&#8209;12&#8209;11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](../../../articles/openai/2026/4e6348debdc5c0112f79/README.en.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | [Chinese](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) |
-| 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
-| 2026&#8209;12&#8209;09 | [How much water and electricity does AI use?](../../../articles/openai/2026/d07834eb3d561c9210d3/README.en.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | [Chinese](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–34 / 34)</strong> · 9 blog posts</summary>
+<summary><strong>2026-12 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
+| 2026&#8209;12&#8209;09 | [How much water and electricity does AI use?](../../../articles/openai/2026/d07834eb3d561c9210d3/README.en.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | [Chinese](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) |
 | 2026&#8209;12&#8209;09 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.en.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) | [Chinese](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) |
 | 2026&#8209;12&#8209;09 | [How Mazda and OpenAI are rethinking automotive design with Astra](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) | [Chinese](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) |
 | 2026&#8209;12&#8209;05 | [OpenAI and Anthropic issue joint statement on cryptographic weaknesses and migration plans](../../../articles/openai/2026/4f74d0be62886077cb1d/README.en.md) | [↗](https://openai.com/index/joint-statement-recent-advances-cryptography) | [Chinese](../../../articles/openai/2026/4f74d0be62886077cb1d/README.md) |
@@ -299,7 +301,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;12 | [From assistance to execution: How enterprises put AI to work](../../../articles/openai/2026/e063daae6225e1569539/README.en.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) | [Chinese](../../../articles/openai/2026/e063daae6225e1569539/README.md) |
 | 2026&#8209;08&#8209;11 | [Daybreak models are now available on AWS](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.en.md) | [↗](https://openai.com/index/daybreak-models-are-now-available-on-aws) | [Chinese](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.md) |
 | 2026&#8209;08&#8209;10 | [Model ML completes finance work more efficiently with GPT-5.6 Sol](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.en.md) | [↗](https://openai.com/index/model-ml) | [Chinese](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) |
-| 2026&#8209;08&#8209;10 | [Putting frontier cyber models in more trusted hands](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.en.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) | [Chinese](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) |
+| 2026&#8209;08&#8209;10 | [Putting Frontier Cyber Models in More Trusted Hands](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.en.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) | [Chinese](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) |
 | 2026&#8209;08&#8209;10 | [Expanding Daybreak as the Cyber Defense Window Narrows](../../../articles/openai/2026/081601c279be28d3ef5a/README.en.md) | [↗](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) | [Chinese](../../../articles/openai/2026/081601c279be28d3ef5a/README.md) |
 | 2026&#8209;08&#8209;07 | [Responding to the next frontier of critical cyber capabilities](../../../articles/openai/2026/e66cc71d0943fe40ad64/README.en.md) | [↗](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities) | [Chinese](../../../articles/openai/2026/e66cc71d0943fe40ad64/README.md) |
 | 2026&#8209;08&#8209;06 | [Improving GPT-5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users](../../../articles/openai/2026/b1c9322e571fec76add6/README.en.md) | [↗](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | [Chinese](../../../articles/openai/2026/b1c9322e571fec76add6/README.md) |

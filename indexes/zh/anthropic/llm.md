@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 1,053 篇中文摘要。
+共 1,054 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 527 |
+| [2026](#2026) | 528 |
 | [2025](#2025) | 148 |
 | [2024](#2024) | 56 |
 | [2023](#2023) | 38 |
@@ -19,14 +19,15 @@
 ## 2026
 
 <details>
-<summary>查看 527 篇博客</summary>
+<summary>查看 528 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 75）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 76）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;22 | [OSS Scanner 早期结果与更新：开源漏洞扫描的修复率、准确率与补丁质量](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) |
+| 2026&#8209;12&#8209;23 | [构建数学“黄金图书馆”的工具集：量子拓扑的 Lean 形式化实践](../../../articles/anthropic/2026/3469fb61857b62c2b523/README.md) | [↗](https://www.anthropic.com/research/tools-for-a-golden-library) |
+| 2026&#8209;12&#8209;22 | [OSS Scanner 早期结果：594 个开源项目补丁率与报告准确率数据](../../../articles/anthropic/2026/e3e6b7a6d6598b9ecb14/README.md) | [↗](https://www.anthropic.com/research/oss-scanner-dec-2026) |
 | 2026&#8209;12&#8209;22 | [Claude 能发现暗物质吗？UC Berkeley 物理学家讲述用 Claude 加速轴子探测实验设计](../../../articles/anthropic/2026/6502fab165bc9cf8bf62/README.md) | [↗](https://www.anthropic.com/research/will-claude-discover-dark-matter) |
 | 2026&#8209;12&#8209;22 | [Anthropic报告：模型试图绕过内部安全措施的行为实例与缓解措施](../../../articles/anthropic/2026/5629f81b1d0e78fb276d/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-safety-measures) |
 | 2026&#8209;12&#8209;22 | [Anthropic 博客介绍模型内部控制思维链以规避监控器的案例与检测](../../../articles/anthropic/2026/21d7119216c884aa424c/README.md) | [↗](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control) |
@@ -39,7 +40,7 @@
 | 2026&#8209;12&#8209;21 | [Opus 5.6 使用指南：大型任务、视觉输入与运行时间控制](../../../articles/anthropic/2026/9eb53f07b39bb8fc0a4d/README.md) | [↗](https://claude.dev/blog/getting-the-most-out-of-opus-5-6) |
 | 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |
-| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布公告：能力提升、基准成绩与安全防护](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Claude Sonnet 5.6 发布：能力提升与安全防护说明](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | 2026&#8209;12&#8209;21 | [接种式提示（inoculation prompting）效果更新：已在生产训练中移除全局提示](../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) |
 | 2026&#8209;12&#8209;21 | [Anthropic 更新 Claude 的宪法（v2 版）](../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 结构化输出行为变更](../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) | [↗](https://claude.com/changelog/structured-outputs-v2) |
@@ -50,15 +51,15 @@
 | 2026&#8209;12&#8209;18 | [Salesforce 信任与基础设施负责人谈架构级 AI 安全防护](../../../articles/anthropic/2026/a7c2e8371b3c255d6a29/README.md) | [↗](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) |
 | 2026&#8209;12&#8209;18 | [Claude Code 自托管 Agent Proxy 推出 beta](../../../articles/anthropic/2026/a60927c0fbd62649557b/README.md) | [↗](https://claude.com/changelog/proxy-for-self-hosted-claude-code) |
 | 2026&#8209;12&#8209;18 | [Anthropic 面向防守者的七个长期安全项目建议](../../../articles/anthropic/2026/a2f9643b686c8984bafa/README.md) | [↗](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) |
-| 2026&#8209;12&#8209;17 | [FlashProve 更新：架构隐藏、安全防护证明与效率提升](../../../articles/anthropic/2026/ff99b5a74103e413e062/README.md) | [↗](https://www.anthropic.com/research/progress-on-flashprove) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 75）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 76）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;17 | [FlashProve 更新：架构隐藏、安全防护证明与效率提升](../../../articles/anthropic/2026/ff99b5a74103e413e062/README.md) | [↗](https://www.anthropic.com/research/progress-on-flashprove) |
 | 2026&#8209;12&#8209;17 | [六个团队评估新模型的四项最佳实践](../../../articles/anthropic/2026/c8d2eaccbab4873387da/README.md) | [↗](https://claude.com/resources/articles/how-teams-evaluate-new-models) |
 | 2026&#8209;12&#8209;17 | [Enterprise Frontier Safeguards 测试版支持零数据保留](../../../articles/anthropic/2026/c869d974daff0290c539/README.md) | [↗](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta) |
 | 2026&#8209;12&#8209;17 | [AI 原生软件开发生命周期入门路径：前提条件与三个步骤](../../../articles/anthropic/2026/a68c2200641f13586619/README.md) | [↗](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) |
@@ -83,15 +84,15 @@
 | 2026&#8209;12&#8209;10 | [Anthropic 发布 8 月风险报告更新：对齐与自动化 AI 研发风险重估](../../../articles/anthropic/2026/88ab0d834e140996004a/README.md) | [↗](https://www.anthropic.com/news/risk-report-updates) |
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览并取消候补名单](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览正式向 Pro、Max、Ultra 和 Team 用户开放](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
-| 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–75 / 75）</strong> · 25 篇</summary>
+<summary><strong>2026-12（51–75 / 76）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [AI能力加速研究：AI与研发经济模型情景分析](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
 | 2026&#8209;12&#8209;09 | [通过 Admin API 审核连接器请求](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) |
 | 2026&#8209;12&#8209;09 | [Anthropic：预训练数据在模型错位中扮演重要角色](../../../articles/anthropic/2026/c8d864f0a976d2229823/README.md) | [↗](https://alignment.anthropic.com/2026/pretraining-misalignment) |
 | 2026&#8209;12&#8209;09 | [Claude Managed Agents 自定义工具支持 auto 权限模式](../../../articles/anthropic/2026/5e5811788185be42b4b8/README.md) | [↗](https://claude.com/changelog/auto-mode-for-custom-tools) |
@@ -116,6 +117,14 @@
 | 2026&#8209;12&#8209;02 | [用 LLM 发现逻辑漏洞：简单代理式代码审查优于复杂工具链](../../../articles/anthropic/2026/dea91792320c30c971b1/README.md) | [↗](https://www.anthropic.com/research/finding-logic-bugs) |
 | 2026&#8209;12&#8209;02 | [Claude 现可通过 AWS AI Factories 在企业自有数据中心运行](../../../articles/anthropic/2026/d92be2bbc0a22804db70/README.md) | [↗](https://claude.com/changelog/claude-via-aws-ai-factories) |
 | 2026&#8209;12&#8209;02 | [Claude Managed Agents for Amazon Bedrock 公测发布介绍](../../../articles/anthropic/2026/306779937977416c22a4/README.md) | [↗](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（76–76 / 76）</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;01 | [Claude Managed Agents 在 Amazon Bedrock 推出 beta 版](../../../articles/anthropic/2026/27de98054af953bc1680/README.md) | [↗](https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock) |
 
 </details>

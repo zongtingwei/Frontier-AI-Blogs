@@ -23,7 +23,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
+| — | [用ChatGPT改训练计划后打破速度出拳世界纪录](../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [OpenAI 网络安全入门指南介绍页](../../../articles/openai/undated/32e79859d711ca1a529c/README.md) | [↗](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) |
 | — | [Nubank 银行业 AI 应用经验网络研讨会报名页](../../../articles/openai/undated/194978d529b0cab0f95c/README.md) | [↗](https://openai.com/business/learn/ai-in-banking-nubank-webinar) |
 | — | [CIO 新职责：将 AI 转化为业务价值](../../../articles/openai/undated/09e451bbd52d3f4b2111/README.md) | [↗](https://openai.com/business/learn/cio-ai-business-value) |

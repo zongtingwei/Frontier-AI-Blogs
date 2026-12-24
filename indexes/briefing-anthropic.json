@@ -1,20 +1,47 @@
 {
-  "generated_at": "2026-12-23T05:21:07+00:00",
+  "generated_at": "2026-12-24T02:13:00+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-23T05:03:02+00:00",
-    "finished_at": "2026-12-23T05:06:11+00:00",
+    "started_at": "2026-12-24T01:59:23+00:00",
+    "finished_at": "2026-12-24T02:03:13+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11322,
-    "archived": 11322,
+    "discovered": 11325,
+    "archived": 11325,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 3,
+    "updated": 7,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "3469fb61857b62c2b523",
+      "source": "anthropic",
+      "title": "Tools for building a golden library for all of mathematics",
+      "description": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "published_at": "2026-12-23",
+      "first_seen_at": "2026-12-24T02:00:22+00:00",
+      "content_updated_at": "2026-12-24T02:02:36+00:00",
+      "canonical_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "content_hash": "0d5cc97987189ab83f4de53a56e3319d794bd1b18f136e9df72a378f5f679059",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/3469fb61857b62c2b523",
+      "word_count": 5120,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3469fb61857b62c2b523/README.md",
+      "summary_en_path": "articles/anthropic/2026/3469fb61857b62c2b523/README.en.md"
+    },
     {
       "id": "a989f1582084d0cf153c",
       "source": "anthropic",
@@ -51,15 +78,15 @@
       "description": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
       "published_at": "2026-12-22",
       "first_seen_at": "2026-12-23T01:34:07+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "content_updated_at": "2026-12-24T02:02:37+00:00",
       "canonical_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "content_hash": "ddc197b1b2edc5224845b9f4299f4b080709f7cdfcb05262d24643934b560f7a",
+      "content_hash": "395f8ffe494d894204d0e3dffaccf1b50db03e480edad96ea22a1ce900988837",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14",
-      "word_count": 3360,
+      "word_count": 3352,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -452,15 +479,15 @@
       "description": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
       "published_at": "2026-12-21",
       "first_seen_at": "2026-12-22T04:00:03+00:00",
-      "content_updated_at": "2026-12-23T01:36:25+00:00",
+      "content_updated_at": "2026-12-24T02:02:41+00:00",
       "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "content_hash": "3a0966b6a90dffa8b6de969a26601d523733dd71d8059a2c559c194c01af4065",
+      "content_hash": "b3d3c011ffb152522728f3c9892e29342c385e5c2cab27f243c2f161bc2e4233",
       "tags": [
         "llm",
         "life-sciences"
       ],
       "path": "articles/anthropic/2026/5685e97eef09b169923c",
-      "word_count": 7006,
+      "word_count": 7062,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1056,33 +1083,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/09d3ebbba61fcb1493b5/README.md",
       "summary_en_path": "articles/anthropic/2026/09d3ebbba61fcb1493b5/README.en.md"
-    },
-    {
-      "id": "39358eeccb703a6614c0",
-      "source": "claude",
-      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-      "description": "Anthropic introduces Claude Sheets and Claude Whiteboards, and an upgrade to interactive connectors. ",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-12-17T06:06:05+00:00",
-      "canonical_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-      "content_hash": "61f54c6e0ad72536b9e63cb03839d3442ebe16121ddd0a5ba46d188c51ee7a29",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/39358eeccb703a6614c0",
-      "word_count": 1244,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.md",
-      "summary_en_path": "articles/anthropic/2026/39358eeccb703a6614c0/README.en.md"
     }
   ],
   "report_candidates": [

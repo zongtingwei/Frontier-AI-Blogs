@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**712 blog posts** · English summaries and archived originals
+**711 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 429 |
+| [2026](#2026) | 428 |
 | [2025](#2025) | 160 |
 | [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
@@ -22,7 +22,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 429 blog posts</summary>
+<summary>View 428 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 39)</strong> · 25 blog posts</summary>
@@ -312,7 +312,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (1–25 / 37)</strong> · 25 blog posts</summary>
+<summary><strong>2026-08 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -345,7 +345,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (26–37 / 37)</strong> · 12 blog posts</summary>
+<summary><strong>2026-08 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -355,7 +355,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;10 | [Model ML completes finance work more efficiently with GPT-5.6 Sol](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.en.md) | [↗](https://openai.com/index/model-ml) | [Chinese](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) |
 | 2026&#8209;08&#8209;10 | [How Zapier transformed core marketing processes with ChatGPT Work](../../../articles/openai/2026/6476741ad7bd8e8e5ea0/README.en.md) | [↗](https://openai.com/index/zapier) | [Chinese](../../../articles/openai/2026/6476741ad7bd8e8e5ea0/README.md) |
 | 2026&#8209;08&#8209;10 | [What building an AI-native finance function taught me](../../../articles/openai/2026/5367cc95a8fd98172eb1/README.en.md) | [↗](https://openai.com/index/building-an-ai-native-finance-function) | [Chinese](../../../articles/openai/2026/5367cc95a8fd98172eb1/README.md) |
-| 2026&#8209;08&#8209;10 | [Putting frontier cyber models in more trusted hands](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.en.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) | [Chinese](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) |
 | 2026&#8209;08&#8209;10 | [Virgin Atlantic sharpens customer journeys with ChatGPT Work](../../../articles/openai/2026/0e82d8998833621ad9c9/README.en.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) | [Chinese](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) |
 | 2026&#8209;08&#8209;07 | [How HSP GRUPPE builds AI capabilities for tax advisory](../../../articles/openai/2026/7347f06e7c916544f6e9/README.en.md) | [↗](https://openai.com/index/hsp-gruppe) | [Chinese](../../../articles/openai/2026/7347f06e7c916544f6e9/README.md) |
 | 2026&#8209;08&#8209;06 | [From asking to doing: How the world is putting ChatGPT to work](../../../articles/openai/2026/3763c3e63f841c3b3b74/README.en.md) | [↗](https://openai.com/index/how-the-world-is-putting-chatgpt-to-work) | [Chinese](../../../articles/openai/2026/3763c3e63f841c3b3b74/README.md) |

@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 712 篇中文摘要。
+共 711 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 429 |
+| [2026](#2026) | 428 |
 | [2025](#2025) | 160 |
 | [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
@@ -22,7 +22,7 @@
 ## 2026
 
 <details>
-<summary>查看 429 篇博客</summary>
+<summary>查看 428 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 39）</strong> · 25 篇</summary>
@@ -312,7 +312,7 @@
 </details>
 
 <details>
-<summary><strong>2026-08（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2026-08（1–25 / 36）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -345,7 +345,7 @@
 </details>
 
 <details>
-<summary><strong>2026-08（26–37 / 37）</strong> · 12 篇</summary>
+<summary><strong>2026-08（26–36 / 36）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -355,7 +355,6 @@
 | 2026&#8209;08&#8209;10 | [Model ML 用 GPT‑5.6 Sol 提高金融工作交付效率](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) | [↗](https://openai.com/index/model-ml) |
 | 2026&#8209;08&#8209;10 | [Zapier 如何用 ChatGPT Work 改造核心营销流程](../../../articles/openai/2026/6476741ad7bd8e8e5ea0/README.md) | [↗](https://openai.com/index/zapier) |
 | 2026&#8209;08&#8209;10 | [建设 AI 原生财务职能带来的五点经验](../../../articles/openai/2026/5367cc95a8fd98172eb1/README.md) | [↗](https://openai.com/index/building-an-ai-native-finance-function) |
-| 2026&#8209;08&#8209;10 | [让更多可信伙伴使用前沿网络安全模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
 | 2026&#8209;08&#8209;10 | [Virgin Atlantic 用 ChatGPT Work 优化客户旅程分析](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) |
 | 2026&#8209;08&#8209;07 | [HSP GRUPPE 如何建设税务咨询 AI 能力](../../../articles/openai/2026/7347f06e7c916544f6e9/README.md) | [↗](https://openai.com/index/hsp-gruppe) |
 | 2026&#8209;08&#8209;06 | [从提问到执行：全球用户如何用 ChatGPT 完成工作](../../../articles/openai/2026/3763c3e63f841c3b3b74/README.md) | [↗](https://openai.com/index/how-the-world-is-putting-chatgpt-to-work) |
@@ -1352,7 +1351,7 @@
 | — | [Long Lake 基于 Agents API 一天内上线专用智能体](../../../articles/openai/undated/d253a1250989e2b9ed4c/README.md) | [↗](https://openai.com/business/customer-stories/long-lake-agents-api) |
 | — | [OpenAI 数据分析团队使用 ChatGPT 的方法介绍页](../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) |
 | — | [视障兄弟如何借助 ChatGPT 出行并运营非营利组织](../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.md) | [↗](https://openai.com/index/two-blind-brothers) |
-| — | [利用 ChatGPT 支持足球慈善机构发展](../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
+| — | [ChatGPT 助力慈善机构 Bloomsbury Football 发展案例](../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
 | — | [OpenAI 市场团队如何使用 ChatGPT（网络研讨会介绍页）](../../../articles/openai/undated/b63aeae1011cbc1f8dad/README.md) | [↗](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) |
 | — | [ChatGPT 销售团队使用指南下载页](../../../articles/openai/undated/b298d65b5916bc33a593/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) |

@@ -42,4 +42,4 @@ Kids from Bloomsbury Football Foundation play a match during a training camp.
 
 David uses Bloomsbury’s coaching tool, powered by ChatGPT, to help make a training session more fun for the kids.
 
-“By 2030, we want to be in 5 cities across the UK, supporting 40,000 boys and girls every week.”
+“By 2030, we want to be in five cities across the UK, supporting 40,000 boys and girls every week.”

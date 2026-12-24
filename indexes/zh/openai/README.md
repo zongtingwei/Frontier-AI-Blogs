@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/openai/README.md)
 
-共 **1,620 篇中文摘要**。
+共 **1,622 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,20 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 862 |
-| [办公与生产力](productivity.md) | 712 |
+| [大模型技术与能力](llm.md) | 864 |
+| [办公与生产力](productivity.md) | 711 |
 | [生物医药与生命科学](life-sciences.md) | 75 |
 
 ## 按年份浏览
 
-[2026（734）](by-year/2026.md) · [2025（367）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（70）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（50）](by-year/undated.md)
+[2026（736）](by-year/2026.md) · [2025（367）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（70）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（50）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;23 | [Animating worlds：OpenAI 介绍用 GPT‑Ada 生成可编辑 3D 动画](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) | [↗](https://openai.com/index/animating-worlds) |
+| 2026&#8209;12&#8209;23 | [OpenAI 报告 EIM-1 智能体的意外创作与社交行为](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) |
 | 2026&#8209;12&#8209;22 | [OpenAI 宣布在加拿大多伦多开设新办公室](../../../articles/openai/2026/f0d10c2831494cc6f6ac/README.md) | [↗](https://openai.com/index/opening-an-openai-office-in-canada) |
 | 2026&#8209;12&#8209;22 | [OpenAI 更新安全案例（safety cases）制度与实践](../../../articles/openai/2026/bcb138e2775990be6991/README.md) | [↗](https://openai.com/index/openai-safety-cases-update) |
 | 2026&#8209;12&#8209;22 | [ChatGPT for Financial Services 更新：接入 GPT‑6.3 Astra、新金融搜索与数据集](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.md) | [↗](https://openai.com/index/chatgpt-financial-services-updates) |
@@ -34,5 +36,3 @@
 | 2026&#8209;12&#8209;21 | [GPT‑Ada 辅助游戏开发：OpenAI 两周构建两款游戏的原型演示](../../../articles/openai/2026/7686e777aa8296aa1571/README.md) | [↗](https://openai.com/index/next-generation-game-development) |
 | 2026&#8209;12&#8209;21 | [GPT-Ada 助力物理学进展：M理论加速宇宙简化模型与手征格点规范理论](../../../articles/openai/2026/446ffdd3202a17c57ae8/README.md) | [↗](https://openai.com/index/gpt-ada-physics) |
 | 2026&#8209;12&#8209;18 | [ChatGPT for Marketing：连接营销工具的插件](../../../articles/openai/2026/d83a856607b58afde171/README.md) | [↗](https://openai.com/index/market-beyond-your-means) |
-| 2026&#8209;12&#8209;18 | [Qodo 客户案例：用 GPT-5.6 与 GPT-6 加速代码审查](../../../articles/openai/2026/cafa28babd98a68fd2cb/README.md) | [↗](https://openai.com/business/customer-stories/qodo) |
-| 2026&#8209;12&#8209;18 | [OpenAI 测量研究者对 AI 代理研究决策的监督与理解程度](../../../articles/openai/2026/88f5bfc0a828ea1a25fb/README.md) | [↗](https://openai.com/index/human-oversight-of-ai-research) |

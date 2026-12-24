@@ -1,19 +1,87 @@
 {
-  "checked_at": "2026-12-23T05:19:19+00:00",
-  "scope": "all",
-  "total": 11322,
-  "reviewed": 11322,
+  "checked_at": "2026-12-24T02:10:59+00:00",
+  "scope": "blogs",
+  "total": 10490,
+  "reviewed": 10490,
   "pending": 0,
-  "changed": 1,
+  "changed": 9,
   "topics": {
-    "llm": 3680,
-    "productivity": 6569,
-    "life-sciences": 545
+    "llm": 3062,
+    "productivity": 6464,
+    "life-sciences": 480
   },
   "changes": [
     {
-      "article_id": "d5ff3d78551fd5fa3447",
-      "title": "Lyria 4 Model Card",
+      "article_id": "c1a39ca5b11d5f765e70",
+      "title": "Using ChatGPT to accelerate a charity’s growth",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "29b0e61ec6cd1ed38342",
+      "title": "Putting frontier cyber models in more trusted hands",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "830da74434e8505c737e",
+      "title": "Put Gemini to work for you",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "bbc9f70e777a5d3f8d06",
+      "title": "Introducing Gemini Helium",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5685e97eef09b169923c",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "e3e6b7a6d6598b9ecb14",
+      "title": "OSS Scanner: Early results and updates",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7c825765ca7384c2b9af",
+      "title": "Animating worlds",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4fab33da78714cc20d4d",
+      "title": "A sonnet for another machine 1",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3469fb61857b62c2b523",
+      "title": "Tools for building a golden library for all of mathematics",
       "before": [],
       "after": [
         "llm"

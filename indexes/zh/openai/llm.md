@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 862 篇中文摘要。
+共 864 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 397 |
+| [2026](#2026) | 399 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,13 +24,15 @@
 ## 2026
 
 <details>
-<summary>查看 397 篇博客</summary>
+<summary>查看 399 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 34）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 36）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;23 | [Animating worlds：OpenAI 介绍用 GPT‑Ada 生成可编辑 3D 动画](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) | [↗](https://openai.com/index/animating-worlds) |
+| 2026&#8209;12&#8209;23 | [OpenAI 报告 EIM-1 智能体的意外创作与社交行为](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) |
 | 2026&#8209;12&#8209;22 | [OpenAI 更新安全案例（safety cases）制度与实践](../../../articles/openai/2026/bcb138e2775990be6991/README.md) | [↗](https://openai.com/index/openai-safety-cases-update) |
 | 2026&#8209;12&#8209;22 | [ChatGPT for Financial Services 更新：接入 GPT‑6.3 Astra、新金融搜索与数据集](../../../articles/openai/2026/485b3725f878d0a2ea3e/README.md) | [↗](https://openai.com/index/chatgpt-financial-services-updates) |
 | 2026&#8209;12&#8209;21 | [OpenAI Voyager 计划介绍及 GPT-Ada 能力展示](../../../articles/openai/2026/9935b53850acd7226995/README.md) | [↗](https://openai.com/index/voyager) |
@@ -54,16 +56,16 @@
 | 2026&#8209;12&#8209;11 | [Mozilla 用 GPT‑6 Cyber 三周发现 146 个 Firefox 漏洞](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：旗舰模型的多模态与工程能力](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
 | 2026&#8209;12&#8209;11 | [用 Audio Understanding 评测与调优 GPT-Live 语音对话](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) |
-| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构并发布 CryoAnalysisBench](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
-| 2026&#8209;12&#8209;09 | [OpenAI 报告：ChatGPT 与 Codex 单次查询的用水与用电估算](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–34 / 34）</strong> · 9 篇</summary>
+<summary><strong>2026-12（26–36 / 36）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构并发布 CryoAnalysisBench](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
+| 2026&#8209;12&#8209;09 | [OpenAI 报告：ChatGPT 与 Codex 单次查询的用水与用电估算](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
 | 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 针对暴力风险的早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
 | 2026&#8209;12&#8209;09 | [Mazda 与 OpenAI 用 Astra 探索 AI 汽车工程设计](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
 | 2026&#8209;12&#8209;05 | [OpenAI 与 Anthropic 就密码学弱点发现及迁移计划发表联合声明](../../../articles/openai/2026/4f74d0be62886077cb1d/README.md) | [↗](https://openai.com/index/joint-statement-recent-advances-cryptography) |
@@ -299,7 +301,7 @@
 | 2026&#8209;08&#8209;12 | [OpenAI 发布两份企业 AI 使用报告：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 | 2026&#8209;08&#8209;11 | [Daybreak 模型当时已通过 AWS 开放](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.md) | [↗](https://openai.com/index/daybreak-models-are-now-available-on-aws) |
 | 2026&#8209;08&#8209;10 | [Model ML 用 GPT‑5.6 Sol 提高金融工作交付效率](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) | [↗](https://openai.com/index/model-ml) |
-| 2026&#8209;08&#8209;10 | [让更多可信伙伴使用前沿网络安全模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
+| 2026&#8209;08&#8209;10 | [OpenAI 扩展 Daybreak Cyber Partner Program，向安全合作伙伴开放前沿网络模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
 | 2026&#8209;08&#8209;10 | [网络防御准备窗口收窄之际，扩展Daybreak访问计划](../../../articles/openai/2026/081601c279be28d3ef5a/README.md) | [↗](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) |
 | 2026&#8209;08&#8209;07 | [应对可能达到Critical级别的前沿网络安全能力](../../../articles/openai/2026/e66cc71d0943fe40ad64/README.md) | [↗](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities) |
 | 2026&#8209;08&#8209;06 | [ChatGPT 更新 GPT‑5.6 Sol，并扩大免费用户的 GPT‑5.6 Luna 访问](../../../articles/openai/2026/b1c9322e571fec76add6/README.md) | [↗](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) |

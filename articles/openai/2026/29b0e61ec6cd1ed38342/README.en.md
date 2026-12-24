@@ -1,17 +1,17 @@
-# Putting frontier cyber models in more trusted hands
+# Putting Frontier Cyber Models in More Trusted Hands
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-10
 
-OpenAI is expanding the Daybreak Cyber Partner program so approved security providers and technology partners can integrate its cybersecurity models into products, managed services, and client engagements, supporting vulnerability discovery, validation, response, and remediation. At the time, Daybreak Blue targeted broad defensive workflows while Red targeted professional work under strict governance. Access to the underlying models stays with the approved partners, and engagements can include authentication, agreed testing scopes, logging and monitoring, and human oversight.
+OpenAI is expanding its Daybreak Cyber Partner Program, giving frontier cyber models to security service and technology partners including Accenture, IBM, CrowdStrike, and Cloudflare for vulnerability discovery and validation, red teaming, penetration testing, incident response, and remediation. Approved partners can access the models on demand through Daybreak Access, using Daybreak Blue for defensive security workflows or Daybreak Red for tightly controlled work such as red teaming and penetration testing. Model access stays with approved partners rather than being transferred directly to customers, with safeguards including authentication, defined testing scopes, logging, monitoring, and human oversight.
 
 ## Practical use
 
-Helps enterprises understand how to bring in model capabilities through existing security vendors, and how model access, engagement boundaries, and human review responsibilities are arranged.
+Helps organizations understand how to obtain Daybreak capabilities through existing security vendors without building their own dedicated cybersecurity AI programs, and shows cybersecurity companies and service providers how to join the program.
 
 ## Evidence and limitations
 
-The article gives no quantitative evaluation of vulnerability detection rates, remediation speed, or reductions in real attacks. Safeguards depend on the specific engagement, and customers do not receive direct access to the underlying models.
+This is OpenAI's official description of the partner program and provides no specific model performance data or test results. Available functionality depends on each partner's actual service arrangements, and base model access is not offered directly to end customers.
 
 [Source](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands)

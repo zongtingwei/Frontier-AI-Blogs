@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-23T01:36:24+00:00",
+  "last_attempt_at": "2026-12-24T02:02:41+00:00",
   "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
@@ -25,7 +25,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/structured-outputs-v2",
-  "last_checked_at": "2026-12-23T01:36:26+00:00",
+  "last_checked_at": "2026-12-24T02:02:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

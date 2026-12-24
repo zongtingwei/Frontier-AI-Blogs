@@ -47,7 +47,7 @@
 | 2026&#8209;12&#8209;21 | [Google DeepMind 安全监督代理：AI agent 实时安全防护的早期评估](../../../articles/google/2026/405742c61e44c0a92470/README.md) | [↗](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 扩展 MCP、CLI 与代理审批控制](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 2026 年 12 月 18 日周报](../../../articles/google/2026/be0e759b12d307704334/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html) |
-| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度与效率的智能模型](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
+| 2026&#8209;12&#8209;18 | [Gemini Helium 模型发布：兼顾速度、效率与代码及代理任务能力](../../../articles/google/2026/bbc9f70e777a5d3f8d06/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) |
 | 2026&#8209;12&#8209;18 | [Connected Sheets 改进复杂 BigQuery 查询刷新](../../../articles/google/2026/64d0c57254ee2bbfec47/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html) |
 | 2026&#8209;12&#8209;18 | [Google 2026 年研究与 AI 应用年度回顾](../../../articles/google/2026/4f3661a5955767928c8c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) |
 | 2026&#8209;12&#8209;18 | [Google Chat 新增集中管理 AI 代理的 Agents 区域](../../../articles/google/2026/47d5d48f87177fbd2718/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html) |
@@ -242,7 +242,7 @@
 | 2026&#8209;11&#8209;17 | [网页版Google Calendar增加本地化时区缩写](../../../articles/google/2026/f43531f4841d06b85d2b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-more-easily-across-time-zones-with-time-zone-abbreviations-in-Google-Calendar-on-the-web.html) |
 | 2026&#8209;11&#8209;17 | [Gemini代理的五层纵深防御机制](../../../articles/google/2026/d5573ba16dbcad801d8c/README.md) | [↗](https://blog.google/security/how-geminis-defense-in-depth-approach-works) |
 | 2026&#8209;11&#8209;17 | [EmbeddingGemma 2技术报告介绍](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report) |
-| 2026&#8209;11&#8209;17 | [Gemini任务功能扩展至预约、购物与日程处理](../../../articles/google/2026/830da74434e8505c737e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) |
+| 2026&#8209;11&#8209;17 | [Gemini 任务功能上线：可代打电话、比价购物和管理日程](../../../articles/google/2026/830da74434e8505c737e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) |
 | 2026&#8209;11&#8209;17 | [五个开发者项目展示Gemini 4 Carbon用途](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) |
 
 </details>

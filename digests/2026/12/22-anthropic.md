@@ -25,7 +25,7 @@
 | 2026&#8209;12&#8209;21 | [Anthropic 对齐评估方法介绍：四类评估及其局限](../../../articles/anthropic/2026/9e3afbaf59379f1c72df/README.md) | [↗](https://alignment.anthropic.com/training/evaluations) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 思考摘要不再流式输出](../../../articles/anthropic/2026/962be7f3f9979746fba2/README.md) | [↗](https://claude.com/changelog/thinking-summaries-no-longer-stream) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 数据保留说明与 Zero Data Retention](../../../articles/anthropic/2026/679a6df9f788a238df09/README.md) | [↗](https://claude.com/changelog/claude-opus-5-6-data-retention) |
-| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 发布公告：能力提升、基准成绩与安全防护](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
+| 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Claude Sonnet 5.6 发布：能力提升与安全防护说明](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | 2026&#8209;12&#8209;21 | [接种式提示（inoculation prompting）效果更新：已在生产训练中移除全局提示](../../../articles/anthropic/2026/3b62ea3bd715c578ca2b/README.md) | [↗](https://alignment.anthropic.com/training/removing-inoculation-prompting) |
 | 2026&#8209;12&#8209;21 | [Anthropic 更新 Claude 的宪法（v2 版）](../../../articles/anthropic/2026/324818f1b837d9e5ce3c/README.md) | [↗](https://www.anthropic.com/news/updating-claudes-constitution) |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Sonnet 5.6 结构化输出行为变更](../../../articles/anthropic/2026/3048c3697ae6e6f27c44/README.md) | [↗](https://claude.com/changelog/structured-outputs-v2) |

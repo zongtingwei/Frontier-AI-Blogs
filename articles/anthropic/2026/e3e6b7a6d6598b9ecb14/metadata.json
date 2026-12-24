@@ -9,13 +9,13 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-22T20:55:46.036Z",
+  "sitemap_lastmod": "2026-12-23T20:12:55.275Z",
   "title": "OSS Scanner: Early results and updates",
   "aliases": [],
-  "last_attempt_at": "2026-12-23T01:36:18+00:00",
+  "last_attempt_at": "2026-12-24T02:02:35+00:00",
   "published_at": "2026-12-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-22",
+  "modified_at": "2026-12-23",
   "canonical_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
   "description": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
   "author": {
@@ -33,12 +33,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "ddc197b1b2edc5224845b9f4299f4b080709f7cdfcb05262d24643934b560f7a",
-  "word_count": 3360,
+  "content_hash": "395f8ffe494d894204d0e3dffaccf1b50db03e480edad96ea22a1ce900988837",
+  "word_count": 3352,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-  "last_checked_at": "2026-12-23T01:36:20+00:00",
+  "last_checked_at": "2026-12-24T02:02:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,11 +48,11 @@
   ],
   "tag_evidence": {
     "llm": "Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too.",
-    "productivity": "OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers."
+    "productivity": "For each finding, we prompt Claude to write several fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-23T01:36:20+00:00",
-  "content_updated_at": "2026-12-23T01:36:20+00:00",
+  "content_updated_at": "2026-12-24T02:02:37+00:00",
   "path": "articles/anthropic/2026/e3e6b7a6d6598b9ecb14",
-  "classification_input_hash": "a42648038d26cb13e49126d22926c697a21ad60f1c0aab8cd5ec65bd78f59e5d"
+  "classification_input_hash": "b16da378c8417b4c8adc7d91546fd9750cdce2b212bde99a917e3918596d35e8"
 }

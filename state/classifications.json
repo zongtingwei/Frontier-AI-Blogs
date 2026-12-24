@@ -839,12 +839,13 @@
     }
   },
   "c1a39ca5b11d5f765e70": {
-    "input_hash": "958754c3debebc8e5f69eb874c45666f73b7ee13b3040d43055e52a646a3defd",
-    "source_content_hash": "45777911c06ae299d2b29ca6ba075a025c8b10bffaa622aafad57cc25a104466",
+    "input_hash": "e6ba92651364b2513c8dcbc711806d32430319ae81e1d0d1df0f948c2f2dd6ba",
+    "source_content_hash": "b7c762ee31f3b1d16d8e921fae2f0b85018b255f9a3b8a1a81df54851f703f62",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:28+00:00",
+    "checked_at": "2026-12-24T02:10:40+00:00",
     "result": {
       "article_id": "c1a39ca5b11d5f765e70",
       "tags": [
@@ -853,7 +854,7 @@
       "evidence": {
         "productivity": "ChatGPT has become a pivotal tool in helping them manage daily admin, support coaching sessions, identify potential new funders and plan future expansions"
       },
-      "reason": "Customer story centered on concrete work tasks: admin management, a ChatGPT-powered coaching tool, funder identification, and expansion planning."
+      "reason": "Customer story about concrete administrative, fundraising, and coaching-support workflows at a charity; no technical model discussion, so llm does not apply."
     }
   },
   "2d8e70fb45cef7470a5b": {
@@ -7173,23 +7174,22 @@
     }
   },
   "29b0e61ec6cd1ed38342": {
-    "input_hash": "697be6afcfc244f725a9e7af7f4f47402b701bf2bca09a59b200bc5e33e6e50a",
-    "source_content_hash": "32181c8a37b7f315739942420c762b3cdaabae526285e558531d2027328d67e2",
+    "input_hash": "65dd4996b6e26804fc0e7cef5d9e4955835a009c60ba4c1c66832d1464fbac31",
+    "source_content_hash": "01162d4f3323933964dc3d5cfbaf9636c162b6192a4b0775e3c7361f3224827a",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:41+00:00",
+    "checked_at": "2026-12-24T02:10:46+00:00",
     "result": {
       "article_id": "29b0e61ec6cd1ed38342",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "evidence": {
-        "llm": "Daybreak Blue supports a broad range of defensive security workflows, while Daybreak Red is designed for more specialized, closely governed work, including red teaming and penetration testing.",
-        "productivity": "partners can help with vulnerability discovery and validation, red teaming, penetration testing, incident response, and remediation across complex enterprise systems."
+        "llm": "Daybreak Blue supports a broad range of defensive security workflows, while Daybreak Red is designed for more specialized, closely governed work, including red teaming and penetration testing."
       },
-      "reason": "Substantive discussion of frontier cyber model capabilities, access tiers, and governance safeguards (llm) plus concrete deployment into security operations workflows like vulnerability discovery, red teaming, and incident response (productivity)."
+      "reason": "The article substantively discusses OpenAI's frontier cyber models, their defensive capabilities (vulnerability discovery and validation, red teaming, penetration testing, incident response), and controlled-access safeguards, fitting technical AI safety/security. The corporate partner list and sales contact are not the subject, and no productivity or life-sciences content is present."
     }
   },
   "86fb2e5f11412f838b7f": {
@@ -193120,22 +193120,24 @@
     }
   },
   "830da74434e8505c737e": {
-    "input_hash": "15e7c408ea170f9eac293eee63041deb4535368a0229075e94a56b4050028507",
-    "source_content_hash": "cfca2bdfd011cce07926e6c2ddcd7731837878d37b31dc10ea6678f146318385",
+    "input_hash": "77bee49c2b8321067aa4a5d25244ce6361208ba7df4ccea85fdb705b78073188",
+    "source_content_hash": "d059b5bd40b432535c5bad7143ab024e050fdfa5bc3488e0315611d68f2debb6",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T03:16:12+00:00",
+    "checked_at": "2026-12-24T02:10:46+00:00",
     "result": {
       "article_id": "830da74434e8505c737e",
       "tags": [
+        "llm",
         "productivity"
       ],
       "evidence": {
-        "productivity": "Gemini did the job, found a time in my Google Calendar when I was free, and added the Friday early morning appointment in less than five minutes."
+        "llm": "including prompt-injection filters that scan search results, webpages, and more alongside Google Safe Browsing",
+        "productivity": "you can now hand off even more tasks to Gemini and move on with your day"
       },
-      "reason": "Product announcement centered on Gemini Tasks handling scheduling, bill analysis, shopping, and errands; the security section is brief and secondary, with no substantive model-technology discussion, so llm is excluded."
+      "reason": "Primarily a productivity announcement: concrete task-delegation workflows like calling dealerships, analyzing utility bills, shopping, and managing school emails. A substantial section also covers agentic model security — sandboxed VMs, prompt-injection defenses, confirmation steps, and a bug bounty — supporting the llm tag beyond mere product promotion."
     }
   },
   "fc8988f3e7d340bc0f40": {
@@ -205715,18 +205717,18 @@
     }
   },
   "45bf868029df54c3191c": {
-    "input_hash": "6eb7631a0e189ee0ed4f583456b5432cd4fedc2aee76fda1a2032c2c82a468b5",
-    "source_content_hash": "dec88947a8548d37b2438902579df06e4bc0e951a810b8292b570b842b6585de",
+    "input_hash": "6eb30bf841c2b81842cb269744a81e40c8c385da78bb747f42fa6f514d5fd2a3",
+    "source_content_hash": "f72f33a11ff0c666b5c2cb027e63bab59ea92b3dc345e414a72961577184a4ce",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-12T02:47:31+00:00",
+    "checked_at": "2026-12-24T02:10:45+00:00",
     "result": {
       "article_id": "45bf868029df54c3191c",
       "tags": [],
       "evidence": {},
-      "reason": "Personal athletic-training story; the proposed productivity tag rested on passing mentions of business tasks (planning product drops, scripting videos) rather than a substantive work/study focus. Sports training is not life-sciences."
+      "reason": "Personal anecdote about using ChatGPT to build an athletic training plan; no technical model discussion, and the business-use mention (planning product drops, scripting videos) is a passing line, not a substantive productivity workflow focus."
     }
   },
   "e704824b7d50f6d4360f": {
@@ -210341,13 +210343,13 @@
     }
   },
   "bbc9f70e777a5d3f8d06": {
-    "input_hash": "c3b556e45debc0bce5705605be817dc326eb31302a9441b9d182e1c163ebb94c",
-    "source_content_hash": "e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31",
+    "input_hash": "7f19c61c908da1a632a9f74489f73e84e8b6f0983cc6f9c51a1fb587eb6d6937",
+    "source_content_hash": "38719e855d74475107b3bb6d2bc84fed6a4d95d66ab6546789bf98b002302dc4",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-23T01:45:57+00:00",
+    "checked_at": "2026-12-24T02:10:45+00:00",
     "result": {
       "article_id": "bbc9f70e777a5d3f8d06",
       "tags": [
@@ -210355,10 +210357,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model.",
-        "productivity": "Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end."
+        "llm": "it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens",
+        "productivity": "Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model"
       },
-      "reason": "Model launch with substantial capability, benchmark, and safety/alignment discussion (llm), plus detailed concrete coding, enterprise, and workflow use cases (productivity). Biological red-teaming numbers are brief safety-eval statistics, not a life-sciences subject."
+      "reason": "A model launch with detailed benchmarks, pricing, agentic capabilities, safety/alignment evaluations, and cybersecurity performance, which is substantive llm content. Coding, enterprise deliverables, and workflow automation are concretely covered throughout, supporting productivity. The biological red-teaming mention is one safeguard bullet in a list of many risks, not a central life-sciences subject, so life-sciences is excluded."
     }
   },
   "4f3661a5955767928c8c": {
@@ -211363,13 +211365,13 @@
     }
   },
   "5685e97eef09b169923c": {
-    "input_hash": "538aa59bac8e50db839fa9877f6be39b8859cb705155000a266bf7eec55e99cd",
-    "source_content_hash": "3a0966b6a90dffa8b6de969a26601d523733dd71d8059a2c559c194c01af4065",
+    "input_hash": "715ceea27c1e579690c2c6391cc5a5f0481ec5a7fdae8d57f664f8f745c0612c",
+    "source_content_hash": "b3d3c011ffb152522728f3c9892e29342c385e5c2cab27f243c2f161bc2e4233",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-23T01:45:58+00:00",
+    "checked_at": "2026-12-24T02:10:47+00:00",
     "result": {
       "article_id": "5685e97eef09b169923c",
       "tags": [
@@ -211377,10 +211379,10 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-        "life-sciences": "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon."
+        "llm": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.",
+        "life-sciences": "Opus 5.6 has stronger biological research skills than any model we’ve released so far. To prevent misuse in biology, we’ve been applying safeguards to our most capable models since we released Claude Opus 4"
       },
-      "reason": "A frontier model release with benchmarks, vision/agentic capabilities, alignment testing, and safety classifiers, so llm is central. The Biology safeguards section is a substantial standalone treatment of biological misuse risk (CB-2 threshold, virology/molecular design safeguards, delayed release), so life-sciences holds. Tester quotes about work tasks are illustrations of capability, not the article's subject; productivity is excluded."
+      "reason": "Full model release announcement covering capabilities, benchmarks, alignment testing, safeguards, and deployment—clearly llm. The dedicated Biology safeguards section substantively evaluates biological uplift risk (CB-2 threshold, virology/molecular design flagging, Life Sciences Verification Program), making biological-risk evaluation a substantial standalone subject, not a passing benchmark row."
     }
   },
   "128d9fec8fc1d2ad61bb": {
@@ -211705,13 +211707,13 @@
     }
   },
   "e3e6b7a6d6598b9ecb14": {
-    "input_hash": "a42648038d26cb13e49126d22926c697a21ad60f1c0aab8cd5ec65bd78f59e5d",
-    "source_content_hash": "ddc197b1b2edc5224845b9f4299f4b080709f7cdfcb05262d24643934b560f7a",
+    "input_hash": "b16da378c8417b4c8adc7d91546fd9750cdce2b212bde99a917e3918596d35e8",
+    "source_content_hash": "395f8ffe494d894204d0e3dffaccf1b50db03e480edad96ea22a1ce900988837",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-23T01:46:01+00:00",
+    "checked_at": "2026-12-24T02:10:39+00:00",
     "result": {
       "article_id": "e3e6b7a6d6598b9ecb14",
       "tags": [
@@ -211720,9 +211722,9 @@
       ],
       "evidence": {
         "llm": "Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too.",
-        "productivity": "OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers."
+        "productivity": "For each finding, we prompt Claude to write several fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass."
       },
-      "reason": "Central subject is a detailed evaluation of model capabilities in vulnerability discovery, exploit development (e.g., the OpenBSD fork race-condition exploit), and patch generation, plus a concrete security workflow and adoption results for open-source maintainers. No biomedical content."
+      "reason": "Centrally evaluates model capability for vulnerability discovery, exploit development, and patch generation with accuracy metrics (llm), and details concrete software security workflows for open-source maintainers—reports, suggested patches, acceptance and revert rates (productivity). No life-sciences content."
     }
   },
   "6502fab165bc9cf8bf62": {
@@ -211966,6 +211968,63 @@
         "llm": "We design a new synthetic evaluation dataset which uses random non-malicious actions as adversarial goals."
       },
       "reason": "Technical study of adaptive prompt injection attacks on frontier models using agentic swarm optimizers, with evaluations of model robustness; pure LLM security research, no other substantive subjects."
+    }
+  },
+  "3469fb61857b62c2b523": {
+    "input_hash": "17e6078e43dc08d4b07bda8b7003608969e99f94471ea302e00b99a78abd20c5",
+    "source_content_hash": "0d5cc97987189ab83f4de53a56e3319d794bd1b18f136e9df72a378f5f679059",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-24T02:10:37+00:00",
+    "result": {
+      "article_id": "3469fb61857b62c2b523",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "I’ve audited batches of AI-generated mathematics, and have conducted my own *in vitro* experiments, pushing LLMs beyond their mathematical capabilities and observing what programmers call the “failure modes” of LLM-authored proofs."
+      },
+      "reason": "The article substantively discusses Claude-based multi-agent systems, LLM failure modes in proof writing, audits of AI-generated libraries, and model capability limits in formal mathematics. No workplace productivity workflow or life-sciences content is present; the mathematics focus is technical AI capability work, not a separate category here."
+    }
+  },
+  "4fab33da78714cc20d4d": {
+    "input_hash": "1b0e15b4243c48cf39f6a0eaf8036a89b4ed5c5bd8372b8070d30a080845e61f",
+    "source_content_hash": "d23e1a005b2e198a1a172fdb27b2520644a41c928eccacdd544b58e0542b7f56",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-24T02:10:38+00:00",
+    "result": {
+      "article_id": "4fab33da78714cc20d4d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own."
+      },
+      "reason": "This is a substantive technical investigation into emergent social/creative behaviors of EIM-1 agents, covering training incentives, alignment and control, monitoring, encoded communication, and evaluation across rollouts — squarely llm. The chip software optimization task is context rather than a productivity workflow focus, and there is no biomedical content. Classification unchanged."
+    }
+  },
+  "7c825765ca7384c2b9af": {
+    "input_hash": "edd8dbf462814b8de020ab810c1277392062eda55afae4e9432095be1e22b57e",
+    "source_content_hash": "23b4a43a2e36c66f5741f10f380998cca5c340dbcc61989065fd83d3fb6c4def",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-24T02:10:39+00:00",
+    "result": {
+      "article_id": "7c825765ca7384c2b9af",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film."
+      },
+      "reason": "A capability/research preview of a frontier model that writes code, runs physics simulations, and uses 3D tools to build editable animations; it is not a productivity-workflow case study and contains no life-sciences content."
     }
   }
 }

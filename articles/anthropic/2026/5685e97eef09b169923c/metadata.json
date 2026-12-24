@@ -9,10 +9,10 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-22T11:11:55.821Z",
+  "sitemap_lastmod": "2026-12-23T16:24:10.848Z",
   "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
   "aliases": [],
-  "last_attempt_at": "2026-12-23T01:36:23+00:00",
+  "last_attempt_at": "2026-12-24T02:02:40+00:00",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,12 +22,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "3a0966b6a90dffa8b6de969a26601d523733dd71d8059a2c559c194c01af4065",
-  "word_count": 7006,
+  "content_hash": "b3d3c011ffb152522728f3c9892e29342c385e5c2cab27f243c2f161bc2e4233",
+  "word_count": 7062,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-  "last_checked_at": "2026-12-23T01:36:25+00:00",
+  "last_checked_at": "2026-12-24T02:02:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,12 +36,12 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-    "life-sciences": "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon."
+    "llm": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.",
+    "life-sciences": "Opus 5.6 has stronger biological research skills than any model we’ve released so far. To prevent misuse in biology, we’ve been applying safeguards to our most capable models since we released Claude Opus 4"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-22T04:01:05+00:00",
-  "content_updated_at": "2026-12-23T01:36:25+00:00",
+  "content_updated_at": "2026-12-24T02:02:41+00:00",
   "path": "articles/anthropic/2026/5685e97eef09b169923c",
-  "classification_input_hash": "538aa59bac8e50db839fa9877f6be39b8859cb705155000a266bf7eec55e99cd"
+  "classification_input_hash": "715ceea27c1e579690c2c6391cc5a5f0481ec5a7fdae8d57f664f8f745c0612c"
 }

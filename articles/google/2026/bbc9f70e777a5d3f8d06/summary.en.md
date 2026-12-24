@@ -1,30 +1,29 @@
 ---
 article_id: bbc9f70e777a5d3f8d06
-source_content_hash: e4022e4b7ed8a26ff60e4a31a059faf997cc8129d4668485db0e55a8cf334e31
-source_summary_hash: 9fa294db2ea554843302cc2f0c9446d1d3a5b12e7a0e8878cd491e3dbabf56b5
-generated_at: '2026-12-23T01:40:29+00:00'
+source_content_hash: 38719e855d74475107b3bb6d2bc84fed6a4d95d66ab6546789bf98b002302dc4
+source_summary_hash: 4642c172c5b8c2d17a0d1c39e7266ae10a85cddd59a95bcf756f4d6654cb05b9
+generated_at: '2026-12-24T02:05:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: matches Hydrogen’s top intelligence score while using over 40% fewer
-  output tokens
+source_anchor: Helium delivers stronger performance with lower latency and cost
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-23T01:41:48+00:00'
-  input_hash: d7ea4556bd5400e52daa1bc3dc951918dfe49958a42edf5777943319a536e449
+  checked_at: '2026-12-24T02:06:34+00:00'
+  input_hash: e927e5193bf6e7ede9b2eb1c806497adfe5c5c10032ae17299939841a4dedcc0
 ---
 
 # Introducing Gemini Helium
 
-Google introduces Gemini Helium, a model positioned for high-throughput tasks, parallel subagents, and complex everyday work. The company claims it matches Gemini Hydrogen's intelligence score in the default thinking tier while using over 40% fewer output tokens, cuts costs by 20–30% in live internal coding tests at the medium tier, delivers up to 2x faster coding turns at the xhigh tier, and reduces developer edit cancellations or rollbacks by 40%. Pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window, rolling out the same day via the Gemini API, AI Studio, Antigravity, and the Gemini app.
+The blog introduces Gemini Helium, positioned for high-throughput workloads, parallel subagents, and complex everyday tasks. Per official figures, its default thinking tier reaches Gemini Hydrogen's top intelligence score with over 40% fewer output tokens; in internal live coding tests, the medium tier cuts cost by 20%–30% and the xhigh tier completes coding turns up to 2x faster. Pricing is $1.50 per million input tokens and $7.50 per million output tokens with a 1M token context window, and the model spans coding, enterprise knowledge work, the Gemini app agent experience, and cybersecurity; Helium for cyber opens to approved Fairwind Program accounts on December 23, 2026.
 
 ## Practical use
 
-Helps developers and enterprises evaluate Helium's pricing, context length, per-tier performance and cost data, and benchmark results for coding, agent execution, and multi-step workflows (e.g., AutomationBench 52.0%, Artificial Analysis Intelligence Index v5.1 score of 55) for selection and deployment decisions.
+Helps developers and enterprises compare Helium vs. Hydrogen on cost, latency, coding quality, and agentic benchmarks (e.g., SWE-sweep, Agents' Last Exam, AutomationBench) when choosing a model, and understand availability and pricing across the API, AI Studio, Antigravity, the Gemini app, and the Fairwind Program.
 
 ## Evidence and limitations
 
-Performance figures come mainly from Google's internal testing and third-party benchmarks, with some cost data estimated; certain Workspace features are limited to eligible subscribers; safety data relies on internal evaluations plus tests commissioned from Gray Swan.
+Performance and safety figures come from Google internal tests, partner benchmarks, or vendor-reported results, not third-party review; cybersecurity capability is restricted to approved Fairwind Program accounts for authorized defensive work. Benchmark scores (e.g., 52.0%, 55, 64.7%) correspond to specific thinking tiers, and results vary with configuration.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)

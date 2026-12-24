@@ -4,9 +4,9 @@
 
 | 公司 | 中文摘要 |
 |---|---:|
-| [OpenAI](openai/llm.md) | 862 篇 |
-| [Anthropic](anthropic/llm.md) | 1,053 篇 |
-| [Google](google/llm.md) | 970 篇 |
+| [OpenAI](openai/llm.md) | 864 篇 |
+| [Anthropic](anthropic/llm.md) | 1,054 篇 |
+| [Google](google/llm.md) | 971 篇 |
 | [阿里 Qwen](qwen/llm.md) | 80 篇 |
 | [腾讯混元](tencent/llm.md) | 30 篇 |
 | [字节豆包](bytedance/llm.md) | 63 篇 |

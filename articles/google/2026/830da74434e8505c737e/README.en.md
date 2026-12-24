@@ -1,17 +1,17 @@
-# Gemini Tasks Expand to Appointments, Shopping and Schedule Management
+# Put Gemini to work for you
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-17
 
-The blog introduces task capabilities then powered by Gemini 4 Hydrogen, rolling out free to hundreds of millions of people in the United States, Japan, Korea, Canada, Australia and India, with advanced features beginning in the United States. The author recounts booking vehicle service, investigating a $389 electricity bill, buying a charger with an extra $10 saving, adding groceries and organizing school schedules. Purchases used AP2 with spending caps, and Gemini then connected to more than 60 apps. Safeguards included account-dedicated hardware-isolated virtual machines, injection filters, confirmation before critical steps and user intervention, while Google acknowledged that tasks could still fail or miss the mark.
+Google's blog announces the Gemini Task feature, built on the Gemini 4 Hydrogen model, offered free to users in the US, Japan, South Korea, Canada, Australia, and India. Official author use cases include calling two dealerships simultaneously to book car maintenance and adding it to Google Calendar, analyzing electricity bills to find a heat pump running during peak pricing, price-comparison shopping via Shopping Graph and Google Pay that saved $10 with a promo code, adding groceries to Instacart via RCS text, and forwarding school emails to gemini@google.com to auto-register calendar events. Security-wise, tasks run in hardware-isolated VM sandboxes on Google Cloud Agent Compute Engine with prompt-injection filtering and Safe Browsing; payments use the AP2 protocol with preset spending limits.
 
 ## Practical use
 
-The article provides concrete workflows for phone appointments, bill analysis, shopping, cross-app actions and email-to-calendar conversion, alongside controls for budgets, purchase approval, app disconnection and chat-history deletion.
+Readers learn concrete usage details (switching the home screen from Chat to Task, SMS verification steps, the email-forwarding address) and the 60+ supported apps, useful for evaluating Gemini Tasks for automating appointments, bill analysis, shopping, and calendar management.
 
 ## Evidence and limitations
 
-Time and money savings are first-person anecdotes and official claims, not independent evaluation. Features, countries, payment methods and messaging integrations had contemporary and regional limits. Website support remained incomplete, some tasks required user handoff, and Google explicitly said it had not eliminated all errors.
+Advanced features roll out first in the US; Google acknowledges not all errors are eliminated and Gemini may hand operations back to the user mid-task on some websites. During calls Gemini discloses it is an AI and businesses can opt out; the blog's use cases are the author's personal experiences and do not guarantee similar results for all users.
 
 [Source](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features)

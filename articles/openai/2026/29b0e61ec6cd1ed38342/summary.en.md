@@ -1,30 +1,30 @@
 ---
 article_id: 29b0e61ec6cd1ed38342
-source_content_hash: 32181c8a37b7f315739942420c762b3cdaabae526285e558531d2027328d67e2
-source_summary_hash: 2d30ccaaa7cbac94d1fa652bb88f6fd04c59dd0cf21c600a7ddbd0848f1bb218
-generated_at: '2026-11-13T10:43:42+00:00'
+source_content_hash: 01162d4f3323933964dc3d5cfbaf9636c162b6192a4b0775e3c7361f3224827a
+source_summary_hash: 107a71b59d2ae6b136c7496d0c945258ff0e6d20a7f0069ebe28ca718f9fb2fe
+generated_at: '2026-12-24T02:05:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Access to the underlying models remains with the approved partner and
-  is not transferred directly to the customer.
+source_anchor: Partners can access Daybreak Blue or Daybreak Red through Daybreak
+  Access, depending on their needs
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:49+00:00'
-  input_hash: d506b7dd1049647a56f8da09c18b7621a03514e3ef6f712635d831191bb0dfa5
+  checked_at: '2026-12-24T02:06:34+00:00'
+  input_hash: 5e2a6dcfa877c9b7dc908ff3fad9613d207ae94858e9750dd62085b6d1c9deb3
 ---
 
-# Putting frontier cyber models in more trusted hands
+# Putting Frontier Cyber Models in More Trusted Hands
 
-OpenAI is expanding the Daybreak Cyber Partner program so approved security providers and technology partners can integrate its cybersecurity models into products, managed services, and client engagements, supporting vulnerability discovery, validation, response, and remediation. At the time, Daybreak Blue targeted broad defensive workflows while Red targeted professional work under strict governance. Access to the underlying models stays with the approved partners, and engagements can include authentication, agreed testing scopes, logging and monitoring, and human oversight.
+OpenAI is expanding its Daybreak Cyber Partner Program, giving frontier cyber models to security service and technology partners including Accenture, IBM, CrowdStrike, and Cloudflare for vulnerability discovery and validation, red teaming, penetration testing, incident response, and remediation. Approved partners can access the models on demand through Daybreak Access, using Daybreak Blue for defensive security workflows or Daybreak Red for tightly controlled work such as red teaming and penetration testing. Model access stays with approved partners rather than being transferred directly to customers, with safeguards including authentication, defined testing scopes, logging, monitoring, and human oversight.
 
 ## Practical use
 
-Helps enterprises understand how to bring in model capabilities through existing security vendors, and how model access, engagement boundaries, and human review responsibilities are arranged.
+Helps organizations understand how to obtain Daybreak capabilities through existing security vendors without building their own dedicated cybersecurity AI programs, and shows cybersecurity companies and service providers how to join the program.
 
 ## Evidence and limitations
 
-The article gives no quantitative evaluation of vulnerability detection rates, remediation speed, or reductions in real attacks. Safeguards depend on the specific engagement, and customers do not receive direct access to the underlying models.
+This is OpenAI's official description of the partner program and provides no specific model performance data or test results. Available functionality depends on each partner's actual service arrangements, and base model access is not offered directly to end customers.
 
 [Source](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands)

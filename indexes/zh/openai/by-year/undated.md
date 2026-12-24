@@ -58,7 +58,7 @@
 | — | [Long Lake 基于 Agents API 一天内上线专用智能体](../../../../articles/openai/undated/d253a1250989e2b9ed4c/README.md) | [↗](https://openai.com/business/customer-stories/long-lake-agents-api) |
 | — | [OpenAI 数据分析团队使用 ChatGPT 的方法介绍页](../../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) |
 | — | [视障兄弟如何借助 ChatGPT 出行并运营非营利组织](../../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.md) | [↗](https://openai.com/index/two-blind-brothers) |
-| — | [利用 ChatGPT 支持足球慈善机构发展](../../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
+| — | [ChatGPT 助力慈善机构 Bloomsbury Football 发展案例](../../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
 | — | [OpenAI 市场团队如何使用 ChatGPT（网络研讨会介绍页）](../../../../articles/openai/undated/b63aeae1011cbc1f8dad/README.md) | [↗](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) |
 | — | [ChatGPT 销售团队使用指南下载页](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) |
@@ -133,7 +133,7 @@
 | — | [OpenAI 获评 2026 Gartner 企业 AI 助手魔力象限领导者](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
 | — | [OpenAI 企业级 AI 编码代理 Gartner 魔力象限下载页](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
-| — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
+| — | [用ChatGPT改训练计划后打破速度出拳世界纪录](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [OpenAI DevDay 2026 活动预告](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |
 
 </details>

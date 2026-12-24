@@ -4,14 +4,14 @@
 
 Published: 2026-12-18
 
-Google introduces Gemini Helium, a model positioned for high-throughput tasks, parallel subagents, and complex everyday work. The company claims it matches Gemini Hydrogen's intelligence score in the default thinking tier while using over 40% fewer output tokens, cuts costs by 20–30% in live internal coding tests at the medium tier, delivers up to 2x faster coding turns at the xhigh tier, and reduces developer edit cancellations or rollbacks by 40%. Pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window, rolling out the same day via the Gemini API, AI Studio, Antigravity, and the Gemini app.
+The blog introduces Gemini Helium, positioned for high-throughput workloads, parallel subagents, and complex everyday tasks. Per official figures, its default thinking tier reaches Gemini Hydrogen's top intelligence score with over 40% fewer output tokens; in internal live coding tests, the medium tier cuts cost by 20%–30% and the xhigh tier completes coding turns up to 2x faster. Pricing is $1.50 per million input tokens and $7.50 per million output tokens with a 1M token context window, and the model spans coding, enterprise knowledge work, the Gemini app agent experience, and cybersecurity; Helium for cyber opens to approved Fairwind Program accounts on December 23, 2026.
 
 ## Practical use
 
-Helps developers and enterprises evaluate Helium's pricing, context length, per-tier performance and cost data, and benchmark results for coding, agent execution, and multi-step workflows (e.g., AutomationBench 52.0%, Artificial Analysis Intelligence Index v5.1 score of 55) for selection and deployment decisions.
+Helps developers and enterprises compare Helium vs. Hydrogen on cost, latency, coding quality, and agentic benchmarks (e.g., SWE-sweep, Agents' Last Exam, AutomationBench) when choosing a model, and understand availability and pricing across the API, AI Studio, Antigravity, the Gemini app, and the Fairwind Program.
 
 ## Evidence and limitations
 
-Performance figures come mainly from Google's internal testing and third-party benchmarks, with some cost data estimated; certain Workspace features are limited to eligible subscribers; safety data relies on internal evaluations plus tests commissioned from Gray Swan.
+Performance and safety figures come from Google internal tests, partner benchmarks, or vendor-reported results, not third-party review; cybersecurity capability is restricted to approved Fairwind Program accounts for authorized defensive work. Benchmark scores (e.g., 52.0%, 55, 64.7%) correspond to specific thinking tiers, and results vary with configuration.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)

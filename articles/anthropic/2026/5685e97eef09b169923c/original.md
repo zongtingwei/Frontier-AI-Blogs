@@ -219,6 +219,9 @@ Claude Sonnet 5.6 delivers Opus-level research at Sonnet speed. On FrontierFinan
 We ran a bunch of our PCB design examples through Claude Opus 5.6, and I think it would become our default model across the board pretty easily. The capability ceiling has definitely moved up, especially on layout and routing tasks. For anything higher complexity, this is a huge win.
 
 
+Opus 5.6 just feels more finance-native in its decks. It adds company logos and director headshots, lays out pages logically and fills the slide. Opus 5.5 was already a leader in PowerPoint, but 91% of our blind evals still preferred Opus 5.6. That’s a true testament to the polish finance expects.
+
+
 ## Safety
 
 Below, we discuss the safeguards we’re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models’ behavior in our prerelease safety testing.

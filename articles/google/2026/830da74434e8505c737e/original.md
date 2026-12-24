@@ -6,7 +6,7 @@ Source: https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemin
 
 ![A user interface displaying the prompt "What can I get done for you?" above an input box containing placeholder text "Describe a task".](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.width-200.format-webp.webp) 
 
-The best assistant knows you and helps you get things done. Today, you can now hand off even more tasks to Gemini and move on with your day. We’ve built it for anyone who has tasks piling up during all the classes, meetings, and school drop-offs that fill the day. Our goal is for Gemini to save you time and money.
+The best assistant knows you and helps you get things done. Today, you can now [hand off even more tasks to Gemini](https://gemini.google/overview/productivity/) and move on with your day. We’ve built it for anyone who has tasks piling up during all the classes, meetings, and school drop-offs that fill the day. Our goal is for Gemini to save you time and money.
 
 Starting now, this update is rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India, using our new Gemini 4 Hydrogen model. We’re also rolling out a set of advanced features, starting in the U.S.
 
