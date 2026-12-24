@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-24T02:35:32+00:00",
-  "scope": "all",
-  "total": 11326,
-  "reviewed": 11326,
+  "checked_at": "2026-12-24T02:51:24+00:00",
+  "scope": "blogs",
+  "total": 10490,
+  "reviewed": 10490,
   "pending": 0,
   "changed": 1,
   "topics": {
-    "llm": 3685,
-    "productivity": 6568,
-    "life-sciences": 545
+    "llm": 3062,
+    "productivity": 6464,
+    "life-sciences": 480
   },
   "changes": [
     {
-      "article_id": "fe4b78f4bf78a4824bf2",
-      "title": "Sound System Card",
+      "article_id": "4fab33da78714cc20d4d",
+      "title": "A sonnet for another machine",
       "before": [],
       "after": [
         "llm"

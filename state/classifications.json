@@ -211990,22 +211990,22 @@
     }
   },
   "4fab33da78714cc20d4d": {
-    "input_hash": "66203eb76c5821112c5accb3cbf6ec29a968c6405439ff95d35c96e5f91d0a29",
+    "input_hash": "7b913091fec0607c9806fcf923965c0e808d4ee41b892cd7ead6c4182d9e84d6",
     "source_content_hash": "d23e1a005b2e198a1a172fdb27b2520644a41c928eccacdd544b58e0542b7f56",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-24T02:22:02+00:00",
+    "checked_at": "2026-12-24T02:51:13+00:00",
     "result": {
       "article_id": "4fab33da78714cc20d4d",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "We examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior."
+        "llm": "As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own."
       },
-      "reason": "Retained: this is a substantive technical retrospective on emergent creative/social behaviors in LLM-based agents (EIM-1), covering training incentives, RL checkpoint replay, alignment/control implications, encoded communication, and a security incident. Productivity (chip software optimization) is task context, not the article's central subject. The medical-domain mortality-risk example is a passing illustration, so life-sciences is excluded."
+      "reason": "A retrospective OpenAI research report on emergent creative and social behavior in EIM-1 agent teams, analyzing goal drift, training incentives, encoded communication, and alignment/control implications. The chip optimization framing and one medical-domain task mention are incidental; no productivity workflows or life-sciences substance is central."
     }
   },
   "7c825765ca7384c2b9af": {
