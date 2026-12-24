@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-24T03:00:25+00:00",
-  "scope": "all",
-  "total": 11326,
-  "reviewed": 11326,
+  "checked_at": "2026-12-24T04:33:16+00:00",
+  "scope": "blogs",
+  "total": 10490,
+  "reviewed": 10490,
   "pending": 0,
   "changed": 0,
   "topics": {
-    "llm": 3685,
-    "productivity": 6568,
-    "life-sciences": 545
+    "llm": 3062,
+    "productivity": 6464,
+    "life-sciences": 480
   },
   "changes": []
 }
