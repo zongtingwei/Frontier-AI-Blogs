@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T03:02:12+00:00",
+  "generated_at": "2026-12-24T03:26:13+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-24T02:44:49+00:00",
-    "finished_at": "2026-12-24T02:48:04+00:00",
+    "started_at": "2026-12-24T03:22:29+00:00",
+    "finished_at": "2026-12-24T03:24:16+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11326,
@@ -797,6 +797,32 @@
       "summary_en_path": "articles/openai/2026/0d3905231b473f228e17/README.en.md"
     },
     {
+      "id": "f0d10c2831494cc6f6ac",
+      "source": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
+      "tags": [],
+      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
+      "word_count": 489,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
+      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
+    },
+    {
       "id": "0f01adb2acab0a67ba71",
       "source": "openai",
       "title": "How we detect frontier model misalignment",
@@ -852,32 +878,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/952d2516af2e905436ad/README.md",
       "summary_en_path": "articles/openai/2026/952d2516af2e905436ad/README.en.md"
-    },
-    {
-      "id": "f0d10c2831494cc6f6ac",
-      "source": "openai",
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published_at": "2026-12-22",
-      "first_seen_at": "2026-12-23T01:33:56+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
-      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
-      "tags": [],
-      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
-      "word_count": 489,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
-      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
     },
     {
       "id": "a9e79e8ade0e86345d99",
