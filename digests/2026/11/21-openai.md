@@ -30,7 +30,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
+| 2026&#8209;11&#8209;18 | [OpenAI 研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
 | 2026&#8209;11&#8209;16 | [Science at the Frontier：1819名科学家如何使用ChatGPT的官方报告](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) | [↗](https://openai.com/index/science-at-the-frontier) |
 | 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究报告：AI对自由职业的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
 

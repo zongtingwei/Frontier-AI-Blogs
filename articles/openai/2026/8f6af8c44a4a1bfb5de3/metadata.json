@@ -16,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-24T06:01:26+00:00",
+  "last_attempt_at": "2026-12-25T01:24:51+00:00",
   "last_error": null,
   "path": "articles/openai/2026/8f6af8c44a4a1bfb5de3",
   "modified_at": null,
@@ -34,12 +34,12 @@
   ],
   "language": "en-US",
   "page_published_at": null,
-  "content_hash": "548a63fd0617d23ee1b22a335a57e293c60e2da6485c6b75a6aded1728c7a119",
-  "word_count": 2417,
+  "content_hash": "d538748cb7fd43a76825c8f6283377f9be9f26cb42218ccd91c77a74b04fb6cb",
+  "word_count": 2306,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-  "last_checked_at": "2026-11-24T06:01:29+00:00",
+  "last_checked_at": "2026-12-25T01:24:53+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -47,11 +47,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits.",
-    "productivity": "We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting."
+    "llm": "GPT‑6.2 Astra and GPT-6.2 Sol mark another significant jump in cyber capabilities.",
+    "productivity": "GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like AI"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:22:45+00:00",
-  "content_updated_at": "2026-11-18T04:22:45+00:00",
-  "classification_input_hash": "b996a8186721bccbf606c58a08fef51559ad6248310f56cd9340cdf40df3b32b"
+  "content_updated_at": "2026-12-25T01:24:53+00:00",
+  "classification_input_hash": "7194ada6a5dacf853e194af046ec43e3c789a45e9895bb199ba795e517b2e24a"
 }

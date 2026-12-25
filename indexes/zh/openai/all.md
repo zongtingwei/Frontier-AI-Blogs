@@ -162,11 +162,11 @@
 | 2026&#8209;11&#8209;18 | [OpenAI 前沿 AI 风险管理：从训练到部署的纵深防御](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) |
 | 2026&#8209;11&#8209;18 | [OpenAI 模型辅助芯片设计：Jalapeño 优化与 AMD 合作结果](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) |
 | 2026&#8209;11&#8209;18 | [Codex 沙箱机制详解：基于操作系统原生隔离的权限控制](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) |
-| 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
+| 2026&#8209;11&#8209;18 | [OpenAI 研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
 | 2026&#8209;11&#8209;18 | [住友生命推动团队采用 ChatGPT Enterprise 的实践](../../../articles/openai/2026/53d809d7420a3923e8ba/README.md) | [↗](https://openai.com/business/customer-stories/sumitomo-life) |
 | 2026&#8209;11&#8209;18 | [OpenAI 博客文章《沉默的共识》：关于人类主导权被让渡的未来思辨](../../../articles/openai/2026/184d931227f2504de1a3/README.md) | [↗](https://openai.com/index/the-silent-consensus) |
 | 2026&#8209;11&#8209;17 | [Astra for Law 法律智能评测成绩与使用场景更新](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
-| 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
+| 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 Sol 发布：面向专业工作的前沿与日常模型](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;17 | [OpenAI for Chile：与智利政府的 AI 合作计划发布](../../../articles/openai/2026/3b3be741a87f5e2153e6/README.md) | [↗](https://openai.com/index/introducing-openai-for-chile) |
 | 2026&#8209;11&#8209;17 | [ChatGPT for Sales 发布：面向销售团队的新体验与 30 多个合作插件](../../../articles/openai/2026/3047d7657748ea760feb/README.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
 | 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |

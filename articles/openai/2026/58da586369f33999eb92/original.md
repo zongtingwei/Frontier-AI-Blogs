@@ -2,6 +2,23 @@
 
 Source: https://openai.com/index/research-acceleration-jagged-frontier
 
+# Research acceleration: The jagged frontier
+
+**Update on December 23, 2026:** We are sharing an interim update to our November report.
+
+**The most significant update is to OpenAI ECI**, our aggregate measure of model capabilities, which now includes seven previously unpublished internal models alongside our latest public releases. The updated data suggest that, on this metric, the pace of capability improvements accelerated in 2026. Our scores increased by approximately 9 points in 2025 and a further 22 points in 2026.
+
+We also extended several other charts through November 2026. Some highlights:
+
+- **Researchers are running more experiments**. In late November, logged experiments per active experimenter averaged 2.83× the 2025 baseline.
+- **Token usage is increasing at lower API cost.** From Oct 18 to Nov 24, median daily usage valued at API list prices fell 44%, while median blended token usage rose 3%. These figures do not measure OpenAI’s internal costs or customer spending. More efficient models contributed to the decline in spending.
+
+It’s important to note that these metrics capture only part of how we use AI in research. As models become more efficient, they can accomplish more work with fewer tokens. Our usage metrics continue to focus on interactive usage, as in our original post; this excludes inference used for fleets in automated research projects, which was substantially lower than interactive token usage through late November, but which we expect to grow. Furthermore, in line with our [safety case principles](https://openai.com/index/openai-safety-cases-update/) and commitment to [preserving human understanding](https://openai.com/index/preserving-human-understanding/), we are choosing to be deliberate about how we deploy our newest, most powerful models in our research and expand in proportion to our confidence in their safeguards; this also moderates the growth in metrics reported here.
+
+We are sharing this interim update on a selection of metrics so that readers can follow our progress. As our understanding of research acceleration evolves, the mix and cadence of our metrics releases may vary.
+
+Unless otherwise noted, the original text remains unchanged and describes the charts originally published in November 2026. Use the toggle above each updated chart to switch between **Dec 2026 update** and **Original publication**. We also made minor revisions to some methods, so data for earlier dates may differ between versions. Select **View methods** to see what changed since November.
+
 ## Introduction
 
 Over the course of this year, AI systems have become increasingly capable, potentially increasing their ability to contribute to AI research and development themselves. Today, we’re providing an update on the state of research acceleration at OpenAI, based on internal measurements of how coding agents have accelerated and changed the AI development cycle.
@@ -34,6 +51,14 @@ AI research uses several inputs, including data, AI tools (e.g., coding agents),
 
 Since [our first report](https://openai.com/index/research-acceleration-view-inside-openai/), agentic AI usage within the research organization has continued to increase exponentially. At API list prices, the median researcher now uses around $2,400 USD per day on agentic AI tools, and the 90th percentile researcher now around $23,000 USD per day, up 62% and 105% respectively from $1,500 and $11,000 in September.<sup>[2](https://openai.com#user-content-fn-2)</sup> This trend in increased agentic usage captures a wide variety of changes including increased activity, shifts to more expensive models, and changes to model behavior and agentic harnesses.
 
+**Update on December 23, 2026:** Between the 28-day periods ending October 18 and November 24, median daily usage valued at API list prices fell 44%, while median blended token usage rose 3%.
+
+Several factors contributed to this cost decline, including (1) internal adoption of GPT-6.2 Astra, which has significantly lower Fast and Ultrafast prices than GPT-6 Astra and is more token efficient, (2) a shift toward less expensive models, and (3) changes in the composition of the research organization due to new hires and transfers. We also made several changes to the default settings for subagents during this period.
+
+To distinguish changes in usage from changes in model pricing, we added a chart of blended tokens per researcher. It uses fixed weights for output, uncached input, and cached input tokens.
+
+Growth in blended token usage slowed in November, but both percentiles remained near the highs shown in the chart. This measure is still affected by improvements in token efficiency. As models become more token efficient, they can accomplish more work with the same number of tokens.
+
 #### Agent workdays
 
 We next turn to the average number of “agent workdays” per researcher per day, where we define every eight hours of agent use as one agent workday. In contrast to agentic spend, agent workdays better capture the amount of “wall clock time” agents spend working, but do not account for changes in model capabilities or pricing.
@@ -49,8 +74,6 @@ Our [September analysis](https://openai.com/index/research-acceleration-view-ins
 We next compare monthly API-equivalent spending on agentic AI use with monthly non-equity compensation for human researchers. We track this ratio to see how the allocation between agent and human labor changes as models become more capable. Although the ratio we report excludes equity, which generally accounts for 70 to 80% of target compensation for researchers at OpenAI, we believe it still provides a partial yet informative view of this spending allocation.
 
 As of September 2026, the API-equivalent value of agentic AI use in OpenAI’s research organization was about twice its non-equity compensation, with higher ratios in pretraining and posttraining than in other parts of the research organization. Despite this, internal deployment, which combines internal Codex, ChatGPT, and API usage, accounts for only 2% of total research compute.
-
-Labor costs include salary, overtime, bonuses, benefits, and employer taxes. Equity, which generally accounts for 70 to 80% of target compensation for researchers, is excluded.
 
 ### Where researchers allocate their time
 
@@ -134,6 +157,8 @@ We first report how many lines of code are changed per active contributor over t
 
 ### Research experiments
 
+**Update on December 23, 2026:** With updated data, over the four weeks ending November 22, logged experiments per active experimenter averaged 2.83 times the 2025 baseline.
+
 As in our [September report](https://openai.com/index/research-acceleration-view-inside-openai/), we also track the number of experiments run per active experimenter over time. Over the four weeks ending October 18, logged experiments per active experimenter averaged 1.68 times the 2025 baseline.
 
 ### OpenAI ECI
@@ -144,7 +169,7 @@ We find that the OECI frontier for OpenAI models has increased by 16.4 points pe
 
 We plan to continue monitoring OpenAI ECI and other top-level capability metrics to determine whether capabilities progress is accelerating due to RSI.
 
-Vertical lines are 90% bootstrap intervals. The trendline is fit on the 9 record-setting OpenAI releases.
+**Update on December 23, 2026:** We have updated OpenAI ECI to include our latest public releases, as well as seven previously unpublished internal models. The updated data suggest that the pace of improvement in model capabilities has accelerated on this metric. After including this additional data, we find that the highest OECI score achieved by an OpenAI model increased by approximately 9 points in 2025, and that it increased by a further 22 points in 2026.
 
 ## Conclusion
 

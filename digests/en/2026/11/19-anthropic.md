@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;18 | [Anthropic Prices Initial Public Offering](../../../../articles/anthropic/2026/e308a84a77ae00d83193/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | [Chinese](../../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) |
-| 2026&#8209;11&#8209;17 | [Claude solves two open problems in the physics of black holes](../../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
+| 2026&#8209;11&#8209;17 | [Claude Solves Two Open Problems in the Physics of Black Holes](../../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
 
 </details>
 

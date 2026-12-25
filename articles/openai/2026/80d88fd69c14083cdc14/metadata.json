@@ -11,7 +11,7 @@
   ],
   "title": "Web-based agent collaboration with dots",
   "aliases": [],
-  "last_attempt_at": "2026-12-24T02:02:39+00:00",
+  "last_attempt_at": "2026-12-25T01:24:42+00:00",
   "published_at": "2026-12-21",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/webmcp-with-dots",
-  "last_checked_at": "2026-12-24T02:02:41+00:00",
+  "last_checked_at": "2026-12-25T01:24:43+00:00",
   "last_error": null,
-  "etag": "W/\"6fa654932033bbe147d9df16e368a329\"",
-  "http_last_modified": "Thu, 24 Dec 2026 02:02:40 GMT",
+  "etag": "W/\"dcf2e8f18a4aacd33114bcf1999cd818\"",
+  "http_last_modified": "Fri, 25 Dec 2026 01:05:53 GMT",
   "tags": [
     "llm"
   ],

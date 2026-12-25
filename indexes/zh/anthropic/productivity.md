@@ -188,7 +188,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;18 | [Claude 按敏感度标签阻止读取 Microsoft 365 文件与邮件](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) |
-| 2026&#8209;11&#8209;17 | [用&quot;混沌循环&quot;加固 Claude Docs 发布：20亿请求仅60次服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;17 | [用 chaos loop 加固 Claude Docs 发布：20 亿次请求仅 60 个服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 | 2026&#8209;11&#8209;17 | [Claude for Outlook 正式面向全部付费计划开放](../../../articles/anthropic/2026/9a09d128cbd9959694b2/README.md) | [↗](https://claude.com/changelog/claude-for-outlook-generally-available) |
 | 2026&#8209;11&#8209;16 | [Enterprise 组织默认启用 Unified Claude](../../../articles/anthropic/2026/fcb1d388553f826b090d/README.md) | [↗](https://claude.com/changelog/unified-claude-on-by-default-enterprise) |
 | 2026&#8209;11&#8209;16 | [Claude Code 团队的验证方法：端到端、性质与差分测试](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |

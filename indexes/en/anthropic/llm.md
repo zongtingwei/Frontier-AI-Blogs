@@ -167,7 +167,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;17 | [Claude solves two open problems in the physics of black holes](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
+| 2026&#8209;11&#8209;17 | [Claude Solves Two Open Problems in the Physics of Black Holes](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
 | 2026&#8209;11&#8209;16 | [How the Claude Code team thinks about verification](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) | [Chinese](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) |
 | 2026&#8209;11&#8209;16 | [Updating our coordinated vulnerability disclosure policy timelines](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.en.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) | [Chinese](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) |
 | 2026&#8209;11&#8209;13 | [Building strong safety evaluations](../../../articles/anthropic/2026/3007f82c38138e35a867/README.en.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | [Chinese](../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) |

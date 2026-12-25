@@ -32,7 +32,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;17 | [用&quot;混沌循环&quot;加固 Claude Docs 发布：20亿请求仅60次服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;17 | [用 chaos loop 加固 Claude Docs 发布：20 亿次请求仅 60 个服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 
 </details>
 

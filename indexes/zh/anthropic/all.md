@@ -325,7 +325,7 @@
 | 2026&#8209;11&#8209;18 | [Anthropic 宣布 IPO 定价每股 83 美元，共 9.8 亿股 A 类普通股](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) |
 | 2026&#8209;11&#8209;18 | [Claude Console 启用分组侧边栏导航](../../../articles/anthropic/2026/da303b67d765bc3c4a97/README.md) | [↗](https://claude.com/changelog/console-new-navigation) |
 | 2026&#8209;11&#8209;18 | [Claude 按敏感度标签阻止读取 Microsoft 365 文件与邮件](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) |
-| 2026&#8209;11&#8209;17 | [用&quot;混沌循环&quot;加固 Claude Docs 发布：20亿请求仅60次服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;17 | [用 chaos loop 加固 Claude Docs 发布：20 亿次请求仅 60 个服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 | 2026&#8209;11&#8209;17 | [Claude API 推出 Linked Billing 测试版](../../../articles/anthropic/2026/c99a6c258adae5f61184/README.md) | [↗](https://claude.com/changelog/linked-billing-beta) |
 | 2026&#8209;11&#8209;17 | [Claude for Outlook 正式面向全部付费计划开放](../../../articles/anthropic/2026/9a09d128cbd9959694b2/README.md) | [↗](https://claude.com/changelog/claude-for-outlook-generally-available) |
 | 2026&#8209;11&#8209;17 | [Claude Platform 推出关联计费（Linked Billing）beta 功能](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.md) | [↗](https://claude.com/resources/articles/linked-billing-on-claude-platform) |
@@ -337,7 +337,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;17 | [Anthropic 报告 Claude 求解两个黑洞理论物理开放问题](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) |
+| 2026&#8209;11&#8209;17 | [Claude 解答黑洞物理两个开放问题](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) |
 | 2026&#8209;11&#8209;17 | [Claude Desktop 新增 Latest 发布通道](../../../articles/anthropic/2026/11cfbf6e283af800328c/README.md) | [↗](https://claude.com/changelog/latest-release-channel-in-claude-desktop) |
 | 2026&#8209;11&#8209;16 | [Enterprise 组织默认启用 Unified Claude](../../../articles/anthropic/2026/fcb1d388553f826b090d/README.md) | [↗](https://claude.com/changelog/unified-claude-on-by-default-enterprise) |
 | 2026&#8209;11&#8209;16 | [Claude Code 团队的验证方法：端到端、性质与差分测试](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |

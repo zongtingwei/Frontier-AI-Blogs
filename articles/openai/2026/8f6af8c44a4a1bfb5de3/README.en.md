@@ -1,17 +1,17 @@
-# Introducing GPT-6.2 Astra and Sol: Positioning, Benchmarks, and Pricing
+# Introducing GPT-6.2 Astra and Sol
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-17
 
-OpenAI released two models: GPT-6.2 Astra for complex professional work and GPT-6.2 Sol for everyday tasks. The company reports that Astra scores 5.2 points higher than GPT-6 Astra on Agents' Last Exam at less than a third of the cost, and 9 percentage points higher on Terminal-Bench-Science 0.1, while Sol approaches Astra's performance on Cognition FrontierCode 2.0 at about a fifth of the cost. Both models reach the Critical threshold for cybersecurity capability in the Preparedness Framework, and Astra reaches the High threshold for AI self-improvement on its first external release, prompting OpenAI to strengthen monitoring and interventions.
+OpenAI introduces GPT-6.2 Astra, a frontier model for complex professional work, and GPT-6.2 Sol, an efficient everyday model. Astra scores 5.2 points higher than GPT-6 Astra on Agents' Last Exam at less than a third of the cost, gains 9 percentage points on Terminal-Bench-Science 0.1, and more than doubles Claude Fable 5.2's pass rate on the Harvey LAB-AA v1.1 legal benchmark; prices drop 20% for input/output tokens and 60% for cached input ($8 per million input tokens, $0.40 cached input, $40 output). Sol trails Astra by only 0.5 points on Cognition FrontierCode 2.0 at roughly a fifth of the cost, keeping GPT-6.1 Sol's API pricing ($2 input/$10 output per million tokens). Both models reach the Critical threshold on cybersecurity and High on biochemistry under the Preparedness Framework; Astra is the first publicly released model to reach the High threshold for AI self-improvement, prompting tightened deployment restrictions and monitoring.
 
 ## Practical use
 
-Helps developers and enterprises understand each model's intended use cases, API pricing (Astra: $8/$40 per million input/output tokens, $0.40 cached input; Sol: $2/$0.10/$10), plus usage details like cache reuse and Ultrafast subscription access.
+Readers can compare the two models' benchmark performance, API pricing, and availability (Plus, Pro, Enterprise, Edu, and API), and developers get official advice to keep prompt prefixes unchanged and append new instructions to reuse cache and preserve reasoning context. Security teams can review the stricter cybersecurity assistance restrictions and the Daybreak program notes.
 
 ## Evidence and limitations
 
-Benchmark scores, cost comparisons, and safety thresholds are all self-reported by OpenAI; some comparisons (e.g., Fable 5.2) rely on third-party reports or exclude certain tasks. Safety evaluations are based on OpenAI's internal Preparedness Framework and lack independent verification.
+Benchmark scores are OpenAI's own or OpenAI-reported third-party results, with some configurations disabling cybersecurity safeguards and classifiers; Claude Fable 5.2 results on Agents' Last Exam and Terminal-Bench-Science carry caveats about excluded tasks or reliance on a third-party harness. The models are products of a fictional scenario, and claimed quality of professional outputs and early tester feedback are official self-reports to be checked against the system card; reduced cybersecurity misuse risk also restricts some legitimate security testing workflows.
 
 [Source](https://openai.com/index/introducing-gpt-6-2-astra-sol)

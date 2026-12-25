@@ -193238,13 +193238,13 @@
     }
   },
   "ef13b517c919ea7685e4": {
-    "input_hash": "25c44085f88fa1dcdbc7ab703c8db5115c791a746ea5ee8670de5bcf8c99c952",
-    "source_content_hash": "50e412f96bf1d69334736e5aabf5cf30facc9da9dfb230be58a71c326af1d7ee",
+    "input_hash": "d0d5fe1c9aa63858272e6fc77e80b8e531aa8062ede644c918cdbbcd70880174",
+    "source_content_hash": "94897c8b41f6270bf93ae11b7733f5bb9486b52a05097115c39e64e709394344",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:46+00:00",
+    "checked_at": "2026-12-25T01:31:34+00:00",
     "result": {
       "article_id": "ef13b517c919ea7685e4",
       "tags": [
@@ -193252,20 +193252,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Our newer frontier models are built for long-running work. Claude held all of our invariants across many compactions",
+        "llm": "Older models were fine at reading telemetry through an MCP server, but ten or twenty iterations into a long loop, they'd start forgetting what we were optimizing for",
         "productivity": "The loop was a session in Claude Code that I left running: pick a scenario, run the harness, read the telemetry, propose a fix, ship it to staging, repeat."
       },
-      "reason": "Detailed account of agent-loop engineering with Claude Code (coordinator, sub-agents, telemetry, goal drift, compaction) plus a concrete software-development/hardening workflow. Both tags are well supported."
+      "reason": "Re-reviewed: classification holds. The article substantively discusses frontier model capabilities (goal drift, long-context compaction, agent coordination via sub-agents) and gives a concrete, detailed engineering workflow for scaling and hardening a service with Claude Code, MCP telemetry access, and repeatable practices. No life-sciences content exists anywhere in the piece."
     }
   },
   "8f6af8c44a4a1bfb5de3": {
-    "input_hash": "b996a8186721bccbf606c58a08fef51559ad6248310f56cd9340cdf40df3b32b",
-    "source_content_hash": "548a63fd0617d23ee1b22a335a57e293c60e2da6485c6b75a6aded1728c7a119",
+    "input_hash": "7194ada6a5dacf853e194af046ec43e3c789a45e9895bb199ba795e517b2e24a",
+    "source_content_hash": "d538748cb7fd43a76825c8f6283377f9be9f26cb42218ccd91c77a74b04fb6cb",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T04:27:36+00:00",
+    "checked_at": "2026-12-25T01:31:29+00:00",
     "result": {
       "article_id": "8f6af8c44a4a1bfb5de3",
       "tags": [
@@ -193273,10 +193273,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits.",
-        "productivity": "We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting."
+        "llm": "GPT‑6.2 Astra and GPT-6.2 Sol mark another significant jump in cyber capabilities.",
+        "productivity": "GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like AI"
       },
-      "reason": "Model release with capabilities, benchmarks, safety/alignment, and pricing (llm), plus substantial sections on professional documents, slides, coding workflows, and computer use (productivity). Scientific benchmarks and the biological-capability threshold are brief, so life-sciences is excluded."
+      "reason": "Model launch article centered on model capabilities, benchmarks, training safeguards, alignment, and pricing. Professional work, coding, and document workflows are a substantive focus, supporting productivity. Biological/chemical mentions are limited to Preparedness Framework thresholds and safety mitigations, not a substantive life-sciences subject."
     }
   },
   "b82b64ef90f76e66fb00": {
@@ -193352,22 +193352,22 @@
     }
   },
   "5fe21d2b4ecab0b0d155": {
-    "input_hash": "40694b1bed102e092b155b3eafb50c2d7522acd3c3594a7bf0597c1b81104245",
-    "source_content_hash": "df9ada9614566186bfd3c0cb508f5e46fedb7fbbda6e301a4bd9c3c1aeeda9bd",
+    "input_hash": "9d9f76d65104a3dfa97e0bb0d646cff2fe3dc3d7cd988fe097d0a5eb7490a0d4",
+    "source_content_hash": "5d08d0a86d5277afed6aff57f287cd2010b311adf1b588c841f4a16c7a0bd5c0",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:51+00:00",
+    "checked_at": "2026-12-25T01:31:33+00:00",
     "result": {
       "article_id": "5fe21d2b4ecab0b0d155",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "To solve the problem, Claude ran a small research group of agents, all copies of itself. Almost every piece of the calculation was done twice, by agents acting independently."
+        "llm": "Claude did it by running a small research group of copies of itself, in which it worked out almost every piece of the calculation independently"
       },
-      "reason": "Confirmed: central subject is Claude's capability as an autonomous research agent (multi-agent orchestration, verification, open-problem solving). Content is theoretical physics, not life sciences, so life-sciences is correctly excluded."
+      "reason": "The article's central subject is Claude's autonomous research capability: agentic setups completing a decades-old calculation and proving an optimal modular bootstrap bound. The physics content is theoretical (quantum gravity), not life sciences, and no productivity workflow is the focus, so only llm applies."
     }
   },
   "0191a8cf5007a7e305ee": {
@@ -193760,24 +193760,22 @@
     }
   },
   "58da586369f33999eb92": {
-    "input_hash": "84d8c64ce11d6a89f6b1710c64bdf401159171253309b025351176a89d56a4d6",
-    "source_content_hash": "62bc89f127b7df5a3c27fa3433ba895b1b9dc0fe48461e2a47a170ce66b5a06b",
+    "input_hash": "f934ea2e83d1e959f023b486c2136abbbd5f9cab40b92489757137f4eb916bfc",
+    "source_content_hash": "edb7efe51f8cc37c640678f04447ae575c35ac4079b2598408188d1c35a4600c",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-21T03:22:01+00:00",
+    "checked_at": "2026-12-25T01:31:35+00:00",
     "result": {
       "article_id": "58da586369f33999eb92",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "evidence": {
-        "llm": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development.",
-        "productivity": "I've tried saying, ‘Just make this task like this other task,’ and been burned too many times when it's not quite right and I need to make edits."
+        "llm": "From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work"
       },
-      "reason": "Central subject is how coding agents accelerate AI research: detailed agent capability/success-rate measurements, capability index, safety/alignment effort (llm), plus concrete researcher workflow reorganization and task delegation around agents (productivity). No life-sciences content."
+      "reason": "The article centrally measures coding-agent capabilities, task success rates, capability indices (OpenAI ECI), and recursive self-improvement—substantive model capability and evaluation content. The workflow discussion serves the RSI measurement question rather than being a productivity guide or customer story, so productivity is excluded; no life-sciences content appears."
     }
   },
   "0998a08dbbc122aacc34": {

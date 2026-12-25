@@ -18,7 +18,7 @@ English and Chinese summaries cover the same content: a summary, practical use, 
 | Topic | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
 | 🧠 LLM research & capabilities | 3,062 | 3,062 | 3,062 |
-| 💼 Work & productivity | 6,464 | 6,464 | 6,464 |
+| 💼 Work & productivity | 6,463 | 6,463 | 6,463 |
 | 🧬 Biomedicine & life sciences | 480 | 480 | 480 |
 
 A blog post may appear in more than one topic.
