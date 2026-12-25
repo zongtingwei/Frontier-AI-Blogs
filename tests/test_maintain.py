@@ -125,3 +125,38 @@ def test_failed_blog_review_cannot_be_hidden_by_report_success(tmp_path, monkeyp
     status = job.read_json(path, {})
     assert status['status'] == 'partial'
     assert status['retry_phase'] == 'blogs'
+
+
+def test_readme_recovers_from_busy_raw_cdn(monkeypatch):
+    rr = report_repositories
+    repo = dict(full_name='QwenLM/Model', default_branch='release/v1')
+    calls = []
+    monkeypatch.setattr(rr.time, 'sleep', lambda _: None)
+    def get(url, **kwargs):
+        calls.append(url)
+        return SimpleNamespace(status_code=503)
+    def api(cmd, **kwargs):
+        assert cmd[-1] == 'repos/QwenLM/Model/readme?ref=release%2Fv1'
+        return b'{"type":"file","path":"README.md","size":5,"encoding":"base64","content":"SGVsbG8="}'
+    monkeypatch.setattr(rr.requests, 'get', get)
+    monkeypatch.setattr(rr.subprocess, 'check_output', api)
+    assert rr.readme(repo) == ('https://github.com/QwenLM/Model/blob/release/v1/README.md', 'Hello')
+    assert len(calls) == 3 and len(set(calls)) == 1
+    monkeypatch.setattr(rr.subprocess, 'check_output', lambda *a, **k: b'{}')
+    with pytest.raises(rr.requests.RequestException, match='HTTP 503'):
+        rr.readme(repo)
+
+
+def test_readme_retry_and_missing_filename(monkeypatch):
+    rr = report_repositories
+    monkeypatch.setattr(rr.time, 'sleep', lambda _: None)
+    replies = iter([rr.requests.Timeout(), SimpleNamespace(status_code=404),
+                    SimpleNamespace(status_code=200, content=b'report', raise_for_status=lambda: None)])
+    def get(url, **kwargs):
+        response = next(replies)
+        if isinstance(response, Exception):
+            raise response
+        return response
+    monkeypatch.setattr(rr.requests, 'get', get)
+    assert rr.readme(dict(full_name='ByteDance-Seed/Model', default_branch='main')) == (
+        'https://github.com/ByteDance-Seed/Model/blob/main/Readme.md', 'report')
