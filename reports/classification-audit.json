@@ -1,49 +1,14 @@
 {
-  "checked_at": "2026-12-25T01:31:46+00:00",
-  "scope": "blogs",
-  "total": 10490,
-  "reviewed": 10490,
+  "checked_at": "2026-12-25T03:31:28+00:00",
+  "scope": "all",
+  "total": 11326,
+  "reviewed": 11326,
   "pending": 0,
-  "changed": 4,
+  "changed": 0,
   "topics": {
-    "llm": 3062,
-    "productivity": 6463,
-    "life-sciences": 480
+    "llm": 3685,
+    "productivity": 6567,
+    "life-sciences": 545
   },
-  "changes": [
-    {
-      "article_id": "8f6af8c44a4a1bfb5de3",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ef13b517c919ea7685e4",
-      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "58da586369f33999eb92",
-      "title": "Research acceleration: The jagged frontier",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "5fe21d2b4ecab0b0d155",
-      "title": "Claude solves two open problems in the physics of black holes",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
