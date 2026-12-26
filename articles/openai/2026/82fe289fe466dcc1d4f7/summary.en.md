@@ -1,8 +1,8 @@
 ---
 article_id: 82fe289fe466dcc1d4f7
-source_content_hash: 71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36
-source_summary_hash: d1f45429467227314c81a9637f2b23883673f4909ecdb11f3250cf2346340d5a
-generated_at: '2026-11-20T00:37:26+00:00'
+source_content_hash: e8068baa263fa9a4e97dc9331774d6f4d3a1746cdafd36830cc8fc492b8810d9
+source_summary_hash: d410d902e1c0fbf4bf4594317e5d47cac1cfb0e81ce7b0c68a76d08fc7c0268f
+generated_at: '2026-12-26T04:33:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -10,20 +10,20 @@ source_anchor: Watch a demo of the Codex Security Plugin and see the workflow in
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:38:14+00:00'
-  input_hash: 67eb40a839815f5761434a2e1ea373b788ba60e66ad9d192e94e8b01c2877be6
+  checked_at: '2026-12-26T04:34:32+00:00'
+  input_hash: edf80c6ffdbd71187aa238b4d41ab3153637482006e7cd4434f6c4f029f93a44
 ---
 
 # Explore the Codex Security Plugin
 
-This is the official product demo page for the Codex Security Plugin, featuring a demo video that shows the workflow from getting started to viewing results.
+This page is a product demo entry on OpenAI's website offering a demo video of the Codex Security Plugin. The video shows the complete workflow from getting started with the plugin through reviewing results.
 
 ## Practical use
 
-Watching the recorded demo gives a direct view of the plugin's actual operation flow and how results are presented.
+Useful for quickly understanding the plugin's actual usage flow and interface as shown at the time, particularly before trying it hands-on.
 
 ## Evidence and limitations
 
-The page is only a brief introduction to the demo video, with no feature details, technical explanations, or performance data.
+The page is only a brief introduction to the demo video, with no specific feature details, configuration instructions, or evaluation data; features may have changed since publication.
 
 [Source](https://openai.com/business/learn/codex-security-plugin-demo)

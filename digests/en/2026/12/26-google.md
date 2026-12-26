@@ -15,6 +15,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;19 | [Email meeting guests from Google Calendar with the full capabilities of Gmail](../../../../articles/google/2026/57620a6fd9354007040a/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) | — |
+| 2026&#8209;11&#8209;19 | [Email meeting guests from Google Calendar with the full capabilities of Gmail](../../../../articles/google/2026/57620a6fd9354007040a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) | [Chinese](../../../../articles/google/2026/57620a6fd9354007040a/README.md) |
 
 </details>

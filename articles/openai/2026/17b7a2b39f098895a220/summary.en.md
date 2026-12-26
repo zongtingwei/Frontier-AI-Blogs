@@ -1,8 +1,8 @@
 ---
 article_id: 17b7a2b39f098895a220
-source_content_hash: 316e55f069683ea5498325bb47c4e259bbaeb564a6963bc2a90d2c1df327a24e
-source_summary_hash: 78e9e21e4eec2e15019d8b7713dd2749a0ee92a4124d78858f70ba3f3b85a6c5
-generated_at: '2026-11-20T00:37:27+00:00'
+source_content_hash: a31f4a7e7bb18679d51ba4cc33ac9c872b8c8f8537e5352a5e4a0c90de62434f
+source_summary_hash: 875de4a9b5b5c53bd4a806a82593b6791359dbce500db5f89edac04b13dc03f0
+generated_at: '2026-12-26T04:33:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Watch a walkthrough of PR scans and see how the presenter reviews
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:38:14+00:00'
-  input_hash: a93159719f0ae8e2a9a1febf7e4a387b25b544fbdc18deee71d949327218c11a
+  checked_at: '2026-12-26T04:34:32+00:00'
+  input_hash: e7c21df0b8f4ddbc32c085befb9f09fb117dd0fcb2d496cb38b8b1d325e9d228
 ---
 
 # See PR scans in action
 
-This post introduces OpenAI's PR scans product demo page, which offers a walkthrough video showing how scan results are reviewed within the pull request workflow. The page itself is a short demo entry point with no feature details or evaluation data.
+This page is OpenAI's enterprise demo entry point for PR scans, offering a video walkthrough showing real usage scenarios and how the presenter reviews scan results within the pull request workflow. It also contains a promotional entry for GPT-6.3 Astra, without functional details.
 
 ## Practical use
 
-Useful for users who want to see visually how PR scans are used in practice within pull requests by watching the demo video.
+Useful for quickly understanding how PR scans are used in the pull request workflow by watching the demo video.
 
 ## Evidence and limitations
 
-It is only a brief demo introduction page; it does not describe the scanning features in detail, their accuracy, or applicable use cases—viewers must watch the video for specifics.
+It is only a short demo entry page with no feature specifications, pricing, or evaluation data; it promotes GPT-6.3 Astra but provides no technical details about it.
 
 [Source](https://openai.com/business/learn/pr-scans-demo)

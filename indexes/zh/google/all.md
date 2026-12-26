@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,936 篇中文摘要。
+共 6,937 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 1,060 |
+| [2026](#2026) | 1,061 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,7 +33,7 @@
 ## 2026
 
 <details>
-<summary>查看 1,060 篇博客</summary>
+<summary>查看 1,061 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 106）</strong> · 25 篇</summary>
@@ -182,7 +182,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 110）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -215,7 +215,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 110）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -226,6 +226,7 @@
 | 2026&#8209;11&#8209;19 | [Google Workspace 介绍四家美国小企业用 Gemini 提效的案例](../../../articles/google/2026/9d9675420d9516dbe7fe/README.md) | [↗](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories) |
 | 2026&#8209;11&#8209;19 | [Google Calendar 改进跨日历服务的受邀人同步](../../../articles/google/2026/906671e11908f59891dc/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html) |
 | 2026&#8209;11&#8209;19 | [Walter Isaacson 谈 AI 时代的好奇心与创造力](../../../articles/google/2026/63610b904de29506452a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson) |
+| 2026&#8209;11&#8209;19 | [Google Calendar 网页版“Email guests”功能改用原生 Gmail 撰写窗口](../../../articles/google/2026/57620a6fd9354007040a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) |
 | 2026&#8209;11&#8209;19 | [Google Flow 与 Flow Music Sessions 艺术家作品展示](../../../articles/google/2026/5021ba6085ca6193f056/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) |
 | 2026&#8209;11&#8209;19 | [Google Quantum AI 在规模化量子处理器上验证量子上下文性](../../../articles/google/2026/2f5da7a01f727a3319a2/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale) |
 | 2026&#8209;11&#8209;19 | [Workspace Studio 流程新增管理员设置控制协作步骤](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) |
@@ -243,15 +244,15 @@
 | 2026&#8209;11&#8209;17 | [EmbeddingGemma 2技术报告介绍](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report) |
 | 2026&#8209;11&#8209;17 | [Gemini 任务功能上线：可代打电话、比价购物和管理日程](../../../articles/google/2026/830da74434e8505c737e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) |
 | 2026&#8209;11&#8209;17 | [五个开发者项目展示Gemini 4 Carbon用途](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) |
-| 2026&#8209;11&#8209;17 | [Google Drive的Gemini数据分类正式可用](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–75 / 110）</strong> · 25 篇</summary>
+<summary><strong>2026-11（51–75 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [Google Drive的Gemini数据分类正式可用](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) |
 | 2026&#8209;11&#8209;16 | [Google Docs支持直接比较Word .docx文件](../../../articles/google/2026/f25395729d436f845a0e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
 | 2026&#8209;11&#8209;16 | [Google Cloud 发布 TPU 与 GPU 的 MLPerf Training v6.1 训练性能基准结果](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
 | 2026&#8209;11&#8209;16 | [以Google AI Threat Defense应对自动化网络威胁](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) |
@@ -276,15 +277,15 @@
 | 2026&#8209;11&#8209;12 | [搭载 Gemini 的智能眼镜隐私设计说明](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections) |
 | 2026&#8209;11&#8209;12 | [Google 智能眼镜系列开启预购，含 Gentle Monster、Warby Parker 与 Samsung 合作款](../../../articles/google/2026/0f04357d1e0890d108fa/README.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) |
 | 2026&#8209;11&#8209;11 | [Sheets canvas 可发布为独立只读链接](../../../articles/google/2026/d58ce595eaae05b58831/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) |
-| 2026&#8209;11&#8209;11 | [AlphaGenome 2：预测 DNA 变异如何影响特定人类细胞类型](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（76–100 / 110）</strong> · 25 篇</summary>
+<summary><strong>2026-11（76–100 / 111）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;11 | [AlphaGenome 2：预测 DNA 变异如何影响特定人类细胞类型](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) |
 | 2026&#8209;11&#8209;11 | [Gemini 接入 Apple CarPlay，支持车载语音对话与记录同步](../../../articles/google/2026/b675b12cfc53ea49f00e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay) |
 | 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect 认证](../../../articles/google/2026/72b4397871537d44e938/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) |
 | 2026&#8209;11&#8209;11 | [Google Labs 推出协作实验产品 Tabletop](../../../articles/google/2026/3d65ccc2f5cdce6978b3/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop) |
@@ -309,15 +310,15 @@
 | 2026&#8209;11&#8209;06 | [Google Workspace 2026年11月6日周更新汇总](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) |
 | 2026&#8209;11&#8209;05 | [Google Workspace 测试按策略自动应用客户端加密](../../../articles/google/2026/c56fa4766921b68d7290/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) |
 | 2026&#8209;11&#8209;05 | [Gemini为Google Forms生成可操作洞察](../../../articles/google/2026/9e323c37109d16218f2c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
-| 2026&#8209;11&#8209;05 | [Google Vids接入Gemini Omni 1.2 Flash并支持15秒视频](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（101–110 / 110）</strong> · 10 篇</summary>
+<summary><strong>2026-11（101–111 / 111）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;05 | [Google Vids接入Gemini Omni 1.2 Flash并支持15秒视频](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
 | 2026&#8209;11&#8209;05 | [用 Gemini 将手绘草图转换为应用](../../../articles/google/2026/502c395cb72e52281f58/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
 | 2026&#8209;11&#8209;05 | [Google宣布170亿美元投资怀俄明州首个数据中心](../../../articles/google/2026/0a5cae75efd808fbf19d/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center) |

@@ -1,17 +1,17 @@
-# Daybreak Blue 入门演示介绍页
+# Daybreak Blue 入门引导演示页
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-19
 
-该页面是 Daybreak Blue 的产品演示介绍，说明包含一段入门（onboarding）流程演示视频。内容涉及初始设置体验及如何开始使用，页面本身未提供具体功能细节或数据。
+该页面是 Daybreak Blue 的入门引导演示介绍，提供一段入职流程演示视频，重点展示产品的设置体验与开始使用的方法。页面内容较简短，仅包含产品入口链接和分享按钮，未包含更多功能细节或案例数据。
 
 ### 用途
 
-可作为了解 Daybreak Blue 初始设置流程的入口，帮助用户快速找到官方演示视频的观看渠道。
+适合想快速了解 Daybreak Blue 设置与上手流程的用户，可直接观看演示视频了解入门步骤。
 
 ### 证据与限制
 
-页面仅为简短介绍，无具体功能说明、参数或使用结果，实际产品情况需以演示视频和官方文档为准。
+仅为介绍页，无具体功能说明、版本信息或使用数据，实际产品能力需以官方后续文档为准。
 
 [原文](https://openai.com/business/learn/daybreak-blue-onboarding-demo)

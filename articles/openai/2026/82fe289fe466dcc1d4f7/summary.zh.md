@@ -1,27 +1,27 @@
 ---
 article_id: 82fe289fe466dcc1d4f7
-source_content_hash: 71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36
-generated_at: '2026-11-20T00:36:48+00:00'
+source_content_hash: e8068baa263fa9a4e97dc9331774d6f4d3a1746cdafd36830cc8fc492b8810d9
+generated_at: '2026-12-26T04:33:13+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 71cbcf9d8f92db568914
+batch_id: e8068baa263fa9a4e97d
 source_anchor: Watch a demo of the Codex Security Plugin and see the workflow in action
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:36:48+00:00'
-  source_content_hash: 71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36
+  checked_at: '2026-12-26T04:33:13+00:00'
+  source_content_hash: e8068baa263fa9a4e97dc9331774d6f4d3a1746cdafd36830cc8fc492b8810d9
   reading_scope: full_text
 ---
 
-# Codex Security Plugin 演示页
+# Codex 安全插件演示页介绍
 
-官方产品演示页面，介绍 Codex Security Plugin 的演示视频，展示从开始使用到查看结果的工作流程。
+该页面是 OpenAI 官网上的一个产品演示入口，提供 Codex Security Plugin 的演示视频。博客介绍观看者可在录屏中看到从插件入门到查看结果审阅的完整工作流程。
 
-**阅读价值：**通过观看录制演示，直观了解该安全插件的实际操作流程和结果展示方式。
+**阅读价值：**用于快速了解该插件当时的实际使用流程和界面展示方式，适合在动手试用前先观看演示。
 
-**证据与限制：**页面仅为演示视频的简短介绍，未包含功能细节、技术说明或效果数据。
+**证据与限制：**页面仅为演示视频的简要介绍，未包含插件的具体功能细节、配置说明或评测数据；发布后功能可能已有更新。
 
 [原文](https://openai.com/business/learn/codex-security-plugin-demo)

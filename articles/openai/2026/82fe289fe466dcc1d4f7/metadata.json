@@ -40,10 +40,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "see the workflow in action, from getting started to reviewing the results shown in the recording"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-20T00:34:40+00:00",
   "content_updated_at": "2026-12-26T03:08:23+00:00",
-  "path": "articles/openai/2026/82fe289fe466dcc1d4f7"
+  "path": "articles/openai/2026/82fe289fe466dcc1d4f7",
+  "classification_input_hash": "e9eb6079cac67a4631f76e57d46a913c32a6946489f4fcb39042b599068f2c46"
 }

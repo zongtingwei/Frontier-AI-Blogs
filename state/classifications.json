@@ -194906,22 +194906,22 @@
     }
   },
   "57620a6fd9354007040a": {
-    "input_hash": "4dd8857066e09fd8a8e5822f61e6396a05834b6ab56632b2a3593853d72f1842",
-    "source_content_hash": "37e8259e17df5d7349fbeb82177d952b2dd47f8a8d956cf2659ed7505139d2c4",
+    "input_hash": "252f8c7fb5acbecbee58a14be299a9703cba10774957afb59b14d8f3cdbf711f",
+    "source_content_hash": "058ceacdef343c3f296143fa187ddace2eeb91996fd15d9f915bae48fabdb6db",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:41:59+00:00",
+    "checked_at": "2026-12-26T04:37:55+00:00",
     "result": {
       "article_id": "57620a6fd9354007040a",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "we’re updating the **Email guests** flow in Google Calendar on the web to open a native Gmail compose window directly from Calendar."
+        "productivity": "updating the **Email guests** flow in Google Calendar on the web to open a native Gmail compose window"
       },
-      "reason": "A workspace feature update improving email/meeting workflows with rich formatting and drafting tools; office productivity focus, no model-technology depth or biomedical content."
+      "reason": "Workspace feature launch improving a concrete calendar/email workflow; AI writing tools are one minor feature, not the subject. No model technology discussion."
     }
   },
   "efdbd6c83627cffee94d": {
@@ -195061,60 +195061,60 @@
     }
   },
   "82fe289fe466dcc1d4f7": {
-    "input_hash": "46c887d675bd48390005f53b01fa8c4fafde08069acb6162105e7ef6c4cfeeb4",
-    "source_content_hash": "71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36",
+    "input_hash": "e9eb6079cac67a4631f76e57d46a913c32a6946489f4fcb39042b599068f2c46",
+    "source_content_hash": "e8068baa263fa9a4e97dc9331774d6f4d3a1746cdafd36830cc8fc492b8810d9",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:42:06+00:00",
+    "checked_at": "2026-12-26T04:37:55+00:00",
     "result": {
       "article_id": "82fe289fe466dcc1d4f7",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording"
+        "productivity": "see the workflow in action, from getting started to reviewing the results shown in the recording"
       },
-      "reason": "Thin product-demo page about a developer security-review plugin workflow; no substantive model or capability discussion."
+      "reason": "Product demo of a Codex security plugin workflow. Concrete developer/security workflow; too thin for substantive llm discussion."
     }
   },
   "17b7a2b39f098895a220": {
-    "input_hash": "5669e02d392887a890061c7ae6926ec72e82da059bcfa1924703d63fd13cddff",
-    "source_content_hash": "316e55f069683ea5498325bb47c4e259bbaeb564a6963bc2a90d2c1df327a24e",
+    "input_hash": "275265eb997ce4f47f52f7d788713500b5a7fc4be7ea666626d663373e6792c9",
+    "source_content_hash": "a31f4a7e7bb18679d51ba4cc33ac9c872b8c8f8537e5352a5e4a0c90de62434f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:42:06+00:00",
+    "checked_at": "2026-12-26T04:37:55+00:00",
     "result": {
       "article_id": "17b7a2b39f098895a220",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow"
+        "productivity": "reviews scan results in a pull request workflow"
       },
-      "reason": "Brief demo page for a pull-request scanning workflow, a concrete development task; no technical model content."
+      "reason": "Demo of PR scans in a pull request review workflow. Concrete coding workflow; no technical model content."
     }
   },
   "da30645137037f0052cd": {
-    "input_hash": "9e9d254188f35496fbe9c929f8c6f007dc127ed0a1f28d910e1f8c3ae1d55e75",
-    "source_content_hash": "c058179e8ff613bdc3061a6d860798cfdf94a2bcf298d543bac18fecce6e5e32",
+    "input_hash": "653570262006f10cf7159f9f46b5d4f5683a16314ca103179491e6bfad2e31bf",
+    "source_content_hash": "5853896c4eb8318053776b461d7d1929d3930eeb855975dff67fa36011e76984",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:42:06+00:00",
+    "checked_at": "2026-12-26T04:37:55+00:00",
     "result": {
       "article_id": "da30645137037f0052cd",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started"
+        "productivity": "a closer look at the setup experience and how to get started"
       },
-      "reason": "Short onboarding/setup demo page, i.e., practical adoption of an AI tool; nothing else substantive."
+      "reason": "Onboarding/setup walkthrough, i.e., practical adoption. No other substantive subject."
     }
   },
   "a890a236270cc5e31862": {
@@ -195137,24 +195137,22 @@
     }
   },
   "ae9f706a66d5f1b1e44c": {
-    "input_hash": "e99ec6628763f2c860bfa3316a00fcfb10144584f68b116cb1299faa0e41f17e",
-    "source_content_hash": "ebd0425a66d86a40341ba9e6c42409033b713d201ca38dec216824740af7f3b6",
+    "input_hash": "0e39d6da6dccdb0c083028dd7182eb2ccf64ba165ef126e9e4a54ae6872d26c6",
+    "source_content_hash": "037cd2865c67c1db2665fe5ddeb8ac2e5d4f385b3960be9ba8d67256ab9ea4d4",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:46+00:00",
+    "checked_at": "2026-12-26T04:37:55+00:00",
     "result": {
       "article_id": "ae9f706a66d5f1b1e44c",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "evidence": {
-        "llm": "additional considerations when building voice applications for audiences across languages and regions. Let’s look at voice selection and session instructions",
-        "productivity": "Once you’ve chosen a voice, select it when creating the GPT-Live session. For a saved generated voice, set `session.audio.output.voice.id` to the returned voice ID."
+        "llm": "there are additional considerations when building voice applications for audiences across languages and regions. Let’s look at voice selection and session instructions"
       },
-      "reason": "Detailed developer guide for multilingual voice agents: voice selection, prompt-to-voice design, session instructions, pronunciation and evaluation testing. It is a technical model/agent-engineering guide (llm) and also a concrete deployment/practical-use workflow (productivity). No life-sciences content."
+      "reason": "Detailed technical guide to prompting GPT-Live voice agents: voice design, session instructions, multilingual language-switch policy, and evaluation. Model/agent technology is central; productivity is not a distinct substantial section."
     }
   },
   "9342dbf934e428aa00c1": {

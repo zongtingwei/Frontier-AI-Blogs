@@ -4,14 +4,14 @@
 
 Published: 2026-11-19
 
-This post introduces OpenAI's PR scans product demo page, which offers a walkthrough video showing how scan results are reviewed within the pull request workflow. The page itself is a short demo entry point with no feature details or evaluation data.
+This page is OpenAI's enterprise demo entry point for PR scans, offering a video walkthrough showing real usage scenarios and how the presenter reviews scan results within the pull request workflow. It also contains a promotional entry for GPT-6.3 Astra, without functional details.
 
 ## Practical use
 
-Useful for users who want to see visually how PR scans are used in practice within pull requests by watching the demo video.
+Useful for quickly understanding how PR scans are used in the pull request workflow by watching the demo video.
 
 ## Evidence and limitations
 
-It is only a brief demo introduction page; it does not describe the scanning features in detail, their accuracy, or applicable use cases—viewers must watch the video for specifics.
+It is only a short demo entry page with no feature specifications, pricing, or evaluation data; it promotes GPT-6.3 Astra but provides no technical details about it.
 
 [Source](https://openai.com/business/learn/pr-scans-demo)

@@ -37,10 +37,15 @@
   "last_error": null,
   "etag": "W/\"aedb6b848ed05c8dcd3375ee139243cb\"",
   "http_last_modified": "Fri, 25 Dec 2026 22:45:52 GMT",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "there are additional considerations when building voice applications for audiences across languages and regions. Let’s look at voice selection and session instructions"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-20T00:34:41+00:00",
   "content_updated_at": "2026-12-26T03:08:20+00:00",
-  "path": "articles/openai/2026/ae9f706a66d5f1b1e44c"
+  "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
+  "classification_input_hash": "0e39d6da6dccdb0c083028dd7182eb2ccf64ba165ef126e9e4a54ae6872d26c6"
 }

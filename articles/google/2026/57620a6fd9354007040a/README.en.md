@@ -4,14 +4,14 @@
 
 Published: 2026-11-19
 
-Google Calendar on the web is updating the 'Email guests' flow to open a native Gmail compose window, replacing the previous plain-text dialog limited to 2,400 characters with no formatting. Users can select recipients by RSVP status, switch to sending to calendar delegates with one click (requires delegate relationships configured in Google Contacts or Workspace Directory), use drafts pre-filled with event details, and access full Gmail features including rich text, signatures, Smart Compose, and Schedule send. The feature is on by default, rolling out in batches to Rapid Release domains starting November 19, 2026, for all Workspace customers and personal accounts.
+Google Calendar on the web is updating its Email guests flow to open a native Gmail compose window directly. Users can select recipients by RSVP status (Yes, No, Maybe, Awaiting response), check 'Email calendar delegates instead' to substitute an attendee's calendar delegate for an invited leader, and clicking 'Compose in Gmail' opens a draft pre-filled with recipients, event title, and event overview, with full Gmail features such as rich text, signatures, Smart Compose, confidential mode, and scheduled send. The previous dialog supported only plain text, was capped at 2,400 characters, and lacked formatting, Drive permission checks, and AI writing tools.
 
 ## Practical use
 
-Users can send formatted agendas and follow-ups to meeting guests using Gmail's formatting and permission tools directly; admins can configure delegate relationship fields to enable the delegate-forwarding option for their organization.
+Helps Calendar web users write formatted meeting notices, agendas, and follow-up emails; admins can configure Assistant relationship fields in Workspace Directory to enable the delegate replacement option. No user action is needed, as the feature is on by default.
 
 ## Evidence and limitations
 
-AI writing tools such as 'Help me write' are limited to eligible users; 'Email calendar delegates instead' depends on pre-configured delegate information; rollout timing and batching details follow the official announcement.
+Applies to calendar.google.com on the web only; 'Help me write' is limited to eligible users, and delegate replacement requires the invited leader to have an assistant configured in Google Contacts or Workspace Directory. Rapid Release domains get it gradually from November 19, 2026, expected complete by December 11, 2026; Scheduled Release domains, per a schedule updated December 3, 2026, start January 5, 2027. There is no admin control toggle.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html)
