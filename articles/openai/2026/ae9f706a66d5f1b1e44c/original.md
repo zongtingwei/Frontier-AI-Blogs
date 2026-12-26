@@ -14,8 +14,10 @@ First, check GPT-Live’s [built-in voices](https://developers.openai.com/api/do
 |---|---|---|
 | Language / regional influence | Feminine | Masculine | 
 |---|---|---|
+| Arabic Egyptian | Yomna (natural source) | Nader (natural source) | 
 | English Australian | Pearl (natural source) Quartz (generated source) | Ripple (natural source) | 
 | English British | Halo (natural source) | Vesper (natural source) | 
+| English Indian | Aabha (natural source) | — | 
 | English Irish | Willow (natural source) | Stone (natural source) | 
 | English North American | Gleam (natural source) | Meridian (natural source) | 
 | English Filipino | — | Beacon (generated source) | 
@@ -23,11 +25,14 @@ First, check GPT-Live’s [built-in voices](https://developers.openai.com/api/do
 | Portuguese Brazilian | Bossa (natural source) | Tempo (natural source) | 
 | Spanish Argentine | Calandria (natural source) | Compás (natural source) Hornero (natural source) | 
 | Spanish Mexican | Luciérnaga (natural source) | Destello (natural source) | 
+| Spanish Spain | Senda (natural source) | Lino (natural source) | 
 | German | Nuri (natural source) Juni (natural source) | Flitz (natural source) | 
 | French | Brise (natural source) | Sillage (natural source) | 
 | Hindi | Nira (natural source) | — | 
 | Japanese | Harema (natural source) | Shida (natural source) | 
-| Korean | Noeul (natural source) | — | 
+| Korean | Noeul (natural source) | Sandeul (natural source) | 
+| Mandarin Chinese | Bailin (natural source) | Tanyang (natural source) | 
+| Turkish | Yaz (natural source) | Orkun (natural source) | 
 
 Use lowercase API names when selecting a built-in voice (for example, `nira`). The [voice options guide](https://developers.openai.com/api/docs/guides/live-conversations#voice-options) has the complete current catalog.
 

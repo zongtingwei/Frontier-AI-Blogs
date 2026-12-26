@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T00:58:57+00:00",
+  "generated_at": "2026-12-26T03:11:08+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-26T00:35:26+00:00",
-    "finished_at": "2026-12-26T00:38:57+00:00",
+    "started_at": "2026-12-26T03:06:51+00:00",
+    "finished_at": "2026-12-26T03:08:46+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11326,
     "archived": 11326,
     "pending": 0,
     "new": 0,
-    "updated": 1,
+    "updated": 5,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -715,33 +715,6 @@
       "summary_en_path": "articles/anthropic/2026/779abe288b1c01daf6b7/README.en.md"
     },
     {
-      "id": "43862ef771dfba655e31",
-      "source": "anthropic",
-      "title": "Progress on provable inference for large language models",
-      "description": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
-      "published_at": "2026-11-02",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-12-19T02:19:45+00:00",
-      "canonical_url": "https://www.anthropic.com/research/provable-inference",
-      "content_hash": "ae08aa217ff1177fbf993788db74c818bbde2a639a6bf40407f0f4f55e68a1b0",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/43862ef771dfba655e31",
-      "word_count": 4801,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/anthropic/2026/43862ef771dfba655e31/README.md",
-      "summary_en_path": "articles/anthropic/2026/43862ef771dfba655e31/README.en.md"
-    },
-    {
       "id": "5dbf80efab1a07384d10",
       "source": "claude",
       "title": "Projects can now message each other",
@@ -812,6 +785,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
       "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
+    },
+    {
+      "id": "43862ef771dfba655e31",
+      "source": "anthropic",
+      "title": "Progress on provable inference for large language models",
+      "description": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
+      "published_at": "2026-11-02",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-19T02:19:45+00:00",
+      "canonical_url": "https://www.anthropic.com/research/provable-inference",
+      "content_hash": "ae08aa217ff1177fbf993788db74c818bbde2a639a6bf40407f0f4f55e68a1b0",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/43862ef771dfba655e31",
+      "word_count": 4801,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/43862ef771dfba655e31/README.md",
+      "summary_en_path": "articles/anthropic/2026/43862ef771dfba655e31/README.en.md"
     },
     {
       "id": "2cf56a0efdc74a55a2bf",

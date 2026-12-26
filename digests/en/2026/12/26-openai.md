@@ -8,13 +8,17 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 No blog posts.
 
-## Revised blog posts · 1
+## Revised blog posts · 5
 
 <details>
-<summary><strong>2026-11</strong> · 1 blog post</summary>
+<summary><strong>2026-11</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;19 | [Get started with Daybreak Blue](../../../../articles/openai/2026/da30645137037f0052cd/original.md) | [↗](https://openai.com/business/learn/daybreak-blue-onboarding-demo) | — |
+| 2026&#8209;11&#8209;19 | [Prompting GPT-Live for languages and regional accents](../../../../articles/openai/2026/ae9f706a66d5f1b1e44c/original.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) | — |
+| 2026&#8209;11&#8209;19 | [Explore the Codex Security Plugin](../../../../articles/openai/2026/82fe289fe466dcc1d4f7/original.md) | [↗](https://openai.com/business/learn/codex-security-plugin-demo) | — |
+| 2026&#8209;11&#8209;19 | [See PR scans in action](../../../../articles/openai/2026/17b7a2b39f098895a220/original.md) | [↗](https://openai.com/business/learn/pr-scans-demo) | — |
 | 2026&#8209;11&#8209;02 | [Introducing the Grid Protectors Program](../../../../articles/openai/2026/5d33ed0c66ace544e65f/README.en.md) | [↗](https://openai.com/index/grid-protectors-program) | [Chinese](../../../../articles/openai/2026/5d33ed0c66ace544e65f/README.md) |
 
 </details>

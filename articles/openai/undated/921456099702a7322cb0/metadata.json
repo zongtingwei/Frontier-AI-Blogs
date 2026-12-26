@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-11-26T00:09:05.363Z",
-  "last_attempt_at": "2026-11-26T01:29:01+00:00",
+  "last_attempt_at": "2026-12-26T03:08:18+00:00",
   "title": "AI fundamentals",
   "published_at": null,
   "date_source": null,
@@ -22,18 +22,18 @@
   ],
   "language": "en-US",
   "content_hash": "02732e21d65aefd8090632a38620e6bdd723fd865f07cebd66050430fdfe0a0a",
-  "word_count": 158,
+  "word_count": 106,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
-  "content_quality": "extracted",
+  "content_quality": "short_page",
   "tag_evidence": {
     "productivity": "Practical skills for prompting, tools, and everyday use."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/ai-fundamentals",
-  "last_checked_at": "2026-11-26T01:29:03+00:00",
+  "last_checked_at": "2026-12-26T03:08:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

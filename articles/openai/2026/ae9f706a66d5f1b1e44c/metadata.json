@@ -11,7 +11,7 @@
   ],
   "title": "Prompting GPT-Live for languages and regional accents",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:08+00:00",
+  "last_attempt_at": "2026-12-26T03:08:20+00:00",
   "published_at": "2026-11-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -28,26 +28,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "ebd0425a66d86a40341ba9e6c42409033b713d201ca38dec216824740af7f3b6",
-  "word_count": 1909,
+  "content_hash": "037cd2865c67c1db2665fe5ddeb8ac2e5d4f385b3960be9ba8d67256ab9ea4d4",
+  "word_count": 1832,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-  "last_checked_at": "2026-11-26T01:29:10+00:00",
+  "last_checked_at": "2026-12-26T03:08:20+00:00",
   "last_error": null,
-  "etag": "W/\"6cb87f0779de483b484bbd980fd5f127\"",
-  "http_last_modified": "Thu, 26 Nov 2026 01:29:09 GMT",
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "additional considerations when building voice applications for audiences across languages and regions. Let’s look at voice selection and session instructions",
-    "productivity": "Once you’ve chosen a voice, select it when creating the GPT-Live session. For a saved generated voice, set `session.audio.output.voice.id` to the returned voice ID."
-  },
-  "classification_method": "semantic_topics_v2",
+  "etag": "W/\"aedb6b848ed05c8dcd3375ee139243cb\"",
+  "http_last_modified": "Fri, 25 Dec 2026 22:45:52 GMT",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-20T00:34:41+00:00",
-  "content_updated_at": "2026-11-24T06:01:22+00:00",
-  "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
-  "classification_input_hash": "e99ec6628763f2c860bfa3316a00fcfb10144584f68b116cb1299faa0e41f17e"
+  "content_updated_at": "2026-12-26T03:08:20+00:00",
+  "path": "articles/openai/2026/ae9f706a66d5f1b1e44c"
 }

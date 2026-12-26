@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-19",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-26T01:29:08+00:00",
+  "last_attempt_at": "2026-12-26T03:08:19+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
   "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
@@ -31,24 +31,19 @@
   ],
   "language": "en-US",
   "page_published_at": null,
-  "content_hash": "c058179e8ff613bdc3061a6d860798cfdf94a2bcf298d543bac18fecce6e5e32",
-  "word_count": 29,
+  "content_hash": "5853896c4eb8318053776b461d7d1929d3930eeb855975dff67fa36011e76984",
+  "word_count": 45,
   "extractor_version": 2,
-  "content_quality": "reference_page",
+  "content_quality": "short_page",
   "final_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-  "last_checked_at": "2026-11-26T01:29:11+00:00",
+  "last_checked_at": "2026-12-26T03:08:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-20T00:34:39+00:00",
-  "content_updated_at": "2026-11-20T00:34:39+00:00",
-  "path": "articles/openai/2026/da30645137037f0052cd",
-  "classification_input_hash": "9e9d254188f35496fbe9c929f8c6f007dc127ed0a1f28d910e1f8c3ae1d55e75"
+  "content_updated_at": "2026-12-26T03:08:21+00:00",
+  "path": "articles/openai/2026/da30645137037f0052cd"
 }

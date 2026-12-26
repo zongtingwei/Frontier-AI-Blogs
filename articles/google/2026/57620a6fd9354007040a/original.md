@@ -2,6 +2,8 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html
 
+**Update (Dec 3, 2026):** We updated this post due to a changed in the planned rollout timing to Scheduled Release domains. That rollout will now start on January 5, 2027. We previously stated it would start on December 18, 2026.
+
 To make it easier to send well-formatted meeting updates, share agendas, and verify Google Drive file access before sending, we’re updating the **Email guests** flow in Google Calendar on the web to open a native Gmail compose window directly from Calendar.
 
 This provides the feature set of Gmail, including the ability to:
@@ -23,7 +25,7 @@ Previously, clicking **Email guests** on a Calendar event on the web opened a ba
 ### Rollout pace
 
 - [Rapid Release domains:](https://support.google.com/a/answer/172177) Extended rollout (Potentially longer than 15 days for feature visibility) starting on November 19, 2026, with expected completion by December 11, 2026
-- [Scheduled Release domains:](https://support.google.com/a/answer/172177) Full rollout (1–3 days for feature visibility) starting on December 18, 2026
+- [Scheduled Release domains:](https://support.google.com/a/answer/172177) Full rollout (1–3 days for feature visibility) starting on January 5, 2027
 
 ### Availability
 

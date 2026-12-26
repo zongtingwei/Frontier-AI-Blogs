@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T00:58:57+00:00",
+  "generated_at": "2026-12-26T03:11:08+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-26T00:35:26+00:00",
-    "finished_at": "2026-12-26T00:38:57+00:00",
+    "started_at": "2026-12-26T03:06:51+00:00",
+    "finished_at": "2026-12-26T03:08:46+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11326,
     "archived": 11326,
     "pending": 0,
     "new": 0,
-    "updated": 1,
+    "updated": 5,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -437,6 +437,32 @@
       "summary_en_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.en.md"
     },
     {
+      "id": "f0d10c2831494cc6f6ac",
+      "source": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
+      "tags": [],
+      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
+      "word_count": 489,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
+      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
+    },
+    {
       "id": "32165ee6af8945a5bd83",
       "source": "openai",
       "title": "Bringing GPT‑Rosalind to academic research labs",
@@ -519,32 +545,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
       "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
-    },
-    {
-      "id": "f0d10c2831494cc6f6ac",
-      "source": "openai",
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published_at": "2026-12-22",
-      "first_seen_at": "2026-12-23T01:33:56+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
-      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
-      "tags": [],
-      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
-      "word_count": 489,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
-      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
     },
     {
       "id": "fb4821ae36c49b7f621c",

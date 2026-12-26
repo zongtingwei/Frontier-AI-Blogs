@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/productivity.md)
 
-**4,732 blog posts** · English summaries and archived originals
+**4,731 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 736 |
+| [2026](#2026) | 735 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,7 +33,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 736 blog posts</summary>
+<summary>View 735 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 66)</strong> · 25 blog posts</summary>
@@ -126,7 +126,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 62)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 61)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -147,7 +147,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;19 | [Seamlessly share presented file links with viewers in Google Meet](../../../articles/google/2026/a2da8d25362e3937e6e0/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/a2da8d25362e3937e6e0/README.md) |
 | 2026&#8209;11&#8209;19 | [Small businesses, big results: How teams scale with AI](../../../articles/google/2026/9d9675420d9516dbe7fe/README.en.md) | [↗](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories) | [Chinese](../../../articles/google/2026/9d9675420d9516dbe7fe/README.md) |
 | 2026&#8209;11&#8209;19 | [Improved syncing of guest additions across calendar services](../../../articles/google/2026/906671e11908f59891dc/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html) | [Chinese](../../../articles/google/2026/906671e11908f59891dc/README.md) |
-| 2026&#8209;11&#8209;19 | [Email meeting guests from Google Calendar with the full capabilities of Gmail](../../../articles/google/2026/57620a6fd9354007040a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) | [Chinese](../../../articles/google/2026/57620a6fd9354007040a/README.md) |
 | 2026&#8209;11&#8209;19 | [New admin setting to control collaboration steps in Workspace Studio flows](../../../articles/google/2026/07567b301e5cfaa39a5e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) | [Chinese](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) |
 | 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../articles/google/2026/056cf0b58a3dbace6833/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | [Chinese](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) |
 | 2026&#8209;11&#8209;18 | [Google Labs Introduces Stitch Loop: A Long-Running Agent for Continuous Product Improvement](../../../articles/google/2026/93cf5219423968c027a9/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) | [Chinese](../../../articles/google/2026/93cf5219423968c027a9/README.md) |
@@ -155,15 +154,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;18 | [Add inline captions, cross-references, and tables of captions in Google Docs](../../../articles/google/2026/3691cfcea0d135948c2d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html) | [Chinese](../../../articles/google/2026/3691cfcea0d135948c2d/README.md) |
 | 2026&#8209;11&#8209;18 | [The Gemini app is now available on lower-memory Android devices](../../../articles/google/2026/0191a8cf5007a7e305ee/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices) | [Chinese](../../../articles/google/2026/0191a8cf5007a7e305ee/README.md) |
 | 2026&#8209;11&#8209;17 | [Google Calendar on the Web Adds Localized Time Zone Abbreviations](../../../articles/google/2026/f43531f4841d06b85d2b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-more-easily-across-time-zones-with-time-zone-abbreviations-in-Google-Calendar-on-the-web.html) | [Chinese](../../../articles/google/2026/f43531f4841d06b85d2b/README.md) |
+| 2026&#8209;11&#8209;17 | [Put Gemini to work for you](../../../articles/google/2026/830da74434e8505c737e/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) | [Chinese](../../../articles/google/2026/830da74434e8505c737e/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 62)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 61)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;17 | [Put Gemini to work for you](../../../articles/google/2026/830da74434e8505c737e/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) | [Chinese](../../../articles/google/2026/830da74434e8505c737e/README.md) |
 | 2026&#8209;11&#8209;17 | [Five Developer Projects Demonstrating Uses of Gemini 4 Carbon](../../../articles/google/2026/73687e4d2d12cc3c627a/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) | [Chinese](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) |
 | 2026&#8209;11&#8209;17 | [Gemini-Powered Data Classification Becomes Generally Available in Google Drive](../../../articles/google/2026/4cd3ebbc71211260b70b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) | [Chinese](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) |
 | 2026&#8209;11&#8209;16 | [Google Docs Supports Direct Comparison of Word .docx Files](../../../articles/google/2026/f25395729d436f845a0e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) | [Chinese](../../../articles/google/2026/f25395729d436f845a0e/README.md) |
@@ -188,15 +187,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;10 | [Introducing the Multimodal Knowledge Agent Benchmark](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) | [Chinese](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) |
 | 2026&#8209;11&#8209;09 | [Building with Google Maps Platform Directly in AI Studio](../../../articles/google/2026/f116c1896a2161e2c2d9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio) | [Chinese](../../../articles/google/2026/f116c1896a2161e2c2d9/README.md) |
 | 2026&#8209;11&#8209;09 | [Google Workspace and Workspace Studio Introduce Team Skills](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) | [Chinese](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) |
+| 2026&#8209;11&#8209;09 | [Workspace Studio Adds a “Wait until” Step for Pausing Flows](../../../articles/google/2026/5fa4783d27351b91a513/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) | [Chinese](../../../articles/google/2026/5fa4783d27351b91a513/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (51–62 / 62)</strong> · 12 blog posts</summary>
+<summary><strong>2026-11 (51–61 / 61)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;09 | [Workspace Studio Adds a “Wait until” Step for Pausing Flows](../../../articles/google/2026/5fa4783d27351b91a513/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) | [Chinese](../../../articles/google/2026/5fa4783d27351b91a513/README.md) |
 | 2026&#8209;11&#8209;09 | [Google Drive and Editors Simplify Confirmation of Automatic Classification Labels](../../../articles/google/2026/5ed1623ec80a43c5308d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) | [Chinese](../../../articles/google/2026/5ed1623ec80a43c5308d/README.md) |
 | 2026&#8209;11&#8209;06 | [Google Workspace Weekly Recap for November 6, 2026](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) | [Chinese](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) |
 | 2026&#8209;11&#8209;05 | [Google Workspace Beta Automatically Applies Client-Side Encryption by Policy](../../../articles/google/2026/c56fa4766921b68d7290/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) | [Chinese](../../../articles/google/2026/c56fa4766921b68d7290/README.md) |
