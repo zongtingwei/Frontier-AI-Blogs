@@ -4,14 +4,14 @@
 
 Published: 2026-11-02
 
-OpenAI introduced the Grid Protectors Program, under which future compute campuses would reduce electricity use when the grid is under strain and, depending on local conditions, support supply through energy storage, generation, and power control. A planned Effingham County campus is intended as a pilot, with an agreement with Georgia Power including up to 1,000 MW of flexible demand response and the campus bearing related electricity and infrastructure costs; curtailment scale, speed, and duration at other sites remain to be negotiated.
+OpenAI announced the Grid Protectors Program, working with utilities, regulators, and policymakers to design arrangements for its future campuses to reduce electricity demand when the grid is strained. The first pilot is a planned campus in Effingham County, Georgia, where an agreement with Georgia Power includes up to 1,000 MW of flexible demand response—roughly the average usage of 700,000 households—and OpenAI commits to paying the campus's full infrastructure and power service costs. Georgia Power estimates its portfolio of large-load agreements could save customers about $950 million annually starting in 2029, with typical residential users benefiting at least $15 per month.
 
 ## Practical use
 
-Provides a demand-response case for analyzing AI infrastructure-grid coordination, highlighting curtailment-capable load, cost allocation, long-term contracts, and financial protection if projects change.
+Shows how data centers can support grid reliability through flexible demand response and self-funded infrastructure costs; useful for readers studying AI infrastructure energy policy, utility partnership models, or demand-response mechanism design.
 
 ## Evidence and limitations
 
-The pilot campus is still in development, so flexibility and cost savings are not operational track record; the $950 million annual savings figure is a projection for the utility's entire portfolio of large-load agreements, cannot be attributed to a single project, and demand response does not substitute for new generation and transmission investment.
+This is a unilateral OpenAI announcement; the Effingham campus is still under construction, and the savings figures and demand-response scale are Georgia Power estimates rather than operational results. Specific arrangements will vary by location, and other commitments remain undetermined.
 
 [Source](https://openai.com/index/grid-protectors-program)

@@ -20,6 +20,8 @@ Power lines, substations and other grid infrastructure builds are a fixed cost w
 
 America needs more electricity to support economic growth, and AI is becoming a significant part of that demand. Families and small businesses should not be asked to subsidize a compute campus’s electricity needs. We’ve always been committed to paying our own energy costs, including the electricity we use and the infrastructure needed to serve our campuses. Large computing facilities should pay their costs and help utilities manage the systems they depend on.
 
+## A model in Georgia
+
 For our planned Effingham County campus, we have committed to pay the full infrastructure and electric-service costs required to serve the project. Once the campus is operating, we can reduce the power we draw during times of need, helping preserve electricity for other customers.
 
 Our [<u>agreement with Georgia Power also includes</u>(opens in a new window)](https://www.georgiapower.com/news-hub/press-releases/georgia-power-to-serve-openai-project-in-effingham-county.html) up to 1,000 megawatts of flexible demand response, freeing up power to help keep air conditioning running in hundreds of thousands of homes during extreme heat. For scale, that is equivalent to the average electricity demand of roughly 700,000 households. That’s more households than Washington, D.C., and Boston combined.
@@ -33,6 +35,8 @@ Imagine a restaurant in a vacation town. It needs enough tables and kitchen spac
 Electricity demand also rises and falls with the seasons, with different regions facing their biggest peaks at different times. Our compute campuses need power year-round. With the right agreements, that steady demand can help spread the grid’s fixed costs across more electricity sales, while flexibility lets us reduce demand when the system is busiest. We still need to pay the costs our campuses create; the goal is for other customers to benefit, too.
 
 Our agreement also contributes to Georgia Power’s broader plan to lower costs for customers. The utility [<u>projects approximately $950 million in annual customer savings beginning in 2029</u>(opens in a new window)](https://www.georgiapower.com/news-hub/press-releases/contract-openai-approved-part-portfolio-delivering-950-million-annual-savings.html) from its portfolio of large-load agreements and expected growth, including Project Camellia. It estimates a benefit of at least $15 a month for a typical residential customer using 1,000 kilowatt-hours.
+
+## Looking forward
 
 The Georgia agreement is a starting point. At OpenAI, through our Grid Protectors program, we see an opportunity to help communities keep the lights on even in times of emergency and high demand. We will work with utilities, regulators and policymakers to develop practical arrangements for the campuses we build in the future—arrangements that reflect local grid needs, help campuses support the grid when it is under pressure, and pay the costs we create. Long-term contracts and financial assurances can protect other customers if a project is delayed, reduced or canceled.
 

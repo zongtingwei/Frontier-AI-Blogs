@@ -241,7 +241,7 @@
 | 2026&#8209;11&#8209;03 | [OpenAI 宣布任命 Jill Hazelbaker 为首席企业事务官](../../../articles/openai/2026/019edb616369c3322f4c/README.md) | [↗](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) |
 | 2026&#8209;11&#8209;02 | [OpenAI 提高安全漏洞赏金并增加报告激励](../../../articles/openai/2026/bca108e4c77bd86b238b/README.md) | [↗](https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties) |
 | 2026&#8209;11&#8209;02 | [OpenAI 任命 Dan Driscoll 为国家安全现代化高级顾问](../../../articles/openai/2026/945f879ef3a469b4aebe/README.md) | [↗](https://openai.com/index/dan-driscoll-joins-openai) |
-| 2026&#8209;11&#8209;02 | [OpenAI 推出 Grid Protectors 电网支持计划](../../../articles/openai/2026/5d33ed0c66ace544e65f/README.md) | [↗](https://openai.com/index/grid-protectors-program) |
+| 2026&#8209;11&#8209;02 | [OpenAI 发布 Grid Protectors Program：让计算园区在电网紧张时降低用电需求](../../../articles/openai/2026/5d33ed0c66ace544e65f/README.md) | [↗](https://openai.com/index/grid-protectors-program) |
 | 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
 | 2026&#8209;11&#8209;02 | [OpenAI 如何扩展 Git 以支持大规模并行开发](../../../articles/openai/2026/277870ffc8d71544c046/README.md) | [↗](https://openai.com/index/scaling-git-at-openai) |

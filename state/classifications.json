@@ -1805,17 +1805,18 @@
     }
   },
   "5d33ed0c66ace544e65f": {
-    "input_hash": "bc7e01d60cb5fbd4da8c15e0e863b6f4bd9b7790801114443d78fa01dcd05d2a",
-    "source_content_hash": "0832c8604df537a7bc95dea6e6f21d512880a2a519c82131dc812ec37cf0b613",
+    "input_hash": "bad9baf46d946c73ecb70b0c35d47e3729ece5a78c48ded9e912ec3fd2af3665",
+    "source_content_hash": "0517046a291f28345c721d70ffa279a4323ed6ed1ca45a12477d3148bd5ce0d6",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:31+00:00",
+    "checked_at": "2026-12-26T00:44:18+00:00",
     "result": {
       "article_id": "5d33ed0c66ace544e65f",
       "tags": [],
       "evidence": {},
-      "reason": "Article is about electricity demand response and grid cost arrangements for data centers; no model technology, workplace workflows, or life sciences content."
+      "reason": "Energy infrastructure and grid demand-response program for compute campuses; no substantive model technology, productivity workflows, or life-sciences content."
     }
   },
   "eda525050cea8fce4b13": {
