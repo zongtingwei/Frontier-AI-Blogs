@@ -56,6 +56,7 @@ sources:
   - https://claude.com/sitemap.xml
   listings:
   - https://claude.com/resources/articles
+  - https://claude.com/changelog
   paths:
   - ^/resources/(articles|guides)/[^/]+/?$
   - ^/customers/[^/]+/?$

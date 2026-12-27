@@ -2,7 +2,7 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 977 篇中文摘要。
+共 978 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -12,7 +12,7 @@
 | [2025](#2025) | 96 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 8 |
-| [未标注日期](#未标注日期) | 318 |
+| [未标注日期](#未标注日期) | 319 |
 
 ## 2026
 
@@ -1096,10 +1096,10 @@
 ## 未标注日期
 
 <details>
-<summary>查看 318 篇博客</summary>
+<summary>查看 319 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期（1–25 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1132,7 +1132,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1165,7 +1165,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1198,7 +1198,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1231,7 +1231,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1264,7 +1264,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1297,7 +1297,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1330,7 +1330,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1363,7 +1363,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1396,7 +1396,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1429,7 +1429,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（251–275 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（251–275 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1462,7 +1462,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（276–300 / 318）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（276–300 / 319）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1495,12 +1495,13 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（301–318 / 318）</strong> · 18 篇</summary>
+<summary><strong>未标注日期（301–319 / 319）</strong> · 19 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [Garvan 研究所如何借助 Claude 改变科研工作方式](../../../articles/anthropic/undated/110e43e794d37a5f7dd4/README.md) | [↗](https://claude.com/customers/garvan-institute-qa) |
 | — | [生命科学企业 AI 转型指南](../../../articles/anthropic/undated/10bd603906e8e1286cde/README.md) | [↗](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences) |
+| — | [诺和诺德用 Claude 与 Claude Code 加速临床文档和药物开发](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers/novo-nordisk) |
 | — | [Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) | [↗](https://claude.com/customers/carta-healthcare) |
 | — | [对话 Cursor：为专业开发者构建编程代理](../../../articles/anthropic/undated/0f15a61fc10edc12d6c6/README.md) | [↗](https://claude.com/customers/cursor-qa) |
 | — | [Pratham 借助 Claude 为印度学生提供个性化测评反馈](../../../articles/anthropic/undated/0e8517a76235bca8e929/README.md) | [↗](https://claude.com/customers/pratham-international) |

@@ -683,7 +683,7 @@
 | — | [Adalat AI 用 Claude 开发印度全国 WhatsApp 案件查询热线](../../../articles/anthropic/undated/1f702420e06e4896c150/README.md) | [↗](https://claude.com/customers/adalat-ai) |
 | — | [Twilio 产品经理谈用 Claude Code 构建自学习开发平台](../../../articles/anthropic/undated/1a32cfd24da2914ac3d0/README.md) | [↗](https://claude.com/customers/twilio-qa) |
 | — | [Cox Communications 分享在 15000 名员工中规模化部署 Claude 的经验](../../../articles/anthropic/undated/167593b03d49d5542e33/README.md) | [↗](https://claude.com/customers/cox-communications-qa) |
-| — | [Claude 客户案例页面简介](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers) |
+| — | [诺和诺德用 Claude 与 Claude Code 加速临床文档和药物开发](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers/novo-nordisk) |
 | — | [Figma 借助 Claude 将设计想法转化为可交互软件的客户案例](../../../articles/anthropic/undated/0dfc9a344099d8008c77/README.md) | [↗](https://claude.com/customers/figma) |
 | — | [Nevis 客户案例：用 Claude 提升财富管理顾问效率](../../../articles/anthropic/undated/0b432b35687d7adf8da0/README.md) | [↗](https://claude.com/customers/nevis) |
 

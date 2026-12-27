@@ -378,3 +378,39 @@ def test_openai_heading_excludes_only_citation_links():
     assert article['title'] == 'A model 2'
     assert article['published_at'] == '2026-12-23'
     assert extract('<h1>Model 1</h1>', 'https://openai.com/index/one')['title'] == 'Model 1'
+
+
+def test_changelog_pages_detect_repeats_and_keep_non_sitemap_posts():
+    from archive.pipeline import discover
+    base = 'https://claude.com/changelog'
+    source = next(s for s in yaml.safe_load(Path('config/sources.yaml').read_text())['sources']
+                  if s['id'] == 'claude')
+    assert base in source['listings']
+    pages = {
+        base: '<a href="/changelog/a">One</a><a href="/changelog/rss.xml">Feed</a><a href="?page=2">Next</a>',
+        base+'?page=2': '<a href="/changelog/b">Two</a><a href="?page=1">Previous</a>',
+        source['sitemaps'][0]: f'<urlset><url><loc>{base}/a</loc></url></urlset>',
+        'https://claude.com/resources/articles': '<html/>',
+    }
+    client = Mock()
+    client.get.side_effect = lambda url: Mock(url=url, content=pages[url].encode())
+    found, errors = discover(source, client)
+    assert not errors and set(found) == {base+'/a', base+'/b'}
+    assert found[base+'/b']['discovered_via'] == [base+'?page=2']
+    pages[base+'?page=2'] = pages[base]
+    assert 'repeated' in discover(source, client)[1][0]['error']
+    pages[base] = '<a href="/changelog/b">Two</a>'
+    assert 'missed' in discover(source, client)[1][0]['error']
+
+
+def test_customer_redirect_does_not_replace_prior_case_study():
+    url = 'https://claude.com/customers/example'
+    client = Mock()
+    client.get.return_value = Mock(status_code=200, url='https://claude.com/customers/',
+                                   headers={'Content-Type':'text/html'})
+    rec = dict(source='claude', url=url, status='archived', canonical_url=url, content_hash='previous')
+    result, body, event = fetch_article(rec, client, {})
+    assert body is None and event == 'unchanged'
+    assert result['content_hash'] == 'previous' and result['canonical_url'] == url
+    assert result['redirected_to'] == 'https://claude.com/customers'
+    assert fetch_article(dict(source='claude', url=url, status='pending'), client, {})[2] == 'failed'

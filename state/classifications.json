@@ -30952,18 +30952,26 @@
     }
   },
   "0fb8e92fcf6705afb5d7": {
-    "input_hash": "9b4b50e056fd4a5a44a03e6d03d340ea00b96da7bf0641fd9e47228842f3c47e",
-    "source_content_hash": "6a2a0518eba66da404d1908a2fdffc5c685bf1647d25245adc2b73aebeaf0356",
+    "input_hash": "4545f0402e642597d5f6e50d0c2faa23c4ab6979c6264e544898fe617027880e",
+    "source_content_hash": "68f29199d14abb47e69d32aadd276ff9f0c7c761675cf9ee84726a5c034cb5d4",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-13T12:53:56+00:00",
+    "checked_at": "2026-12-27T01:19:56+00:00",
     "result": {
       "article_id": "0fb8e92fcf6705afb5d7",
-      "tags": [],
-      "evidence": {},
-      "reason": "Navigation/landing page with company names and filter prompts only; no substantive content on models, work productivity, or life sciences."
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "The platform combines retrieval-augmented generation ([RAG](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects)) with domain expert-approved text and case-specific variables",
+        "productivity": "Claude Code lets us do experiments easily, make decisions fast, and iterate quickly to get products out.",
+        "life-sciences": "Producing a CSR was a grueling multi-month cycle of writing, reviews, rewrites, and approvals. Staff writers averaged only 2.3 CSRs per year"
+      },
+      "reason": "Central subjects: pharmaceutical clinical documentation (clinical study reports, device protocols, patient materials) automated with Claude, concrete productivity gains (90% writing time reduction, rapid prototyping with Claude Code), and substantive technical deployment detail (RAG architecture, Amazon Bedrock, secure LLM use in a regulated industry). Life sciences is central, not incidental: drug trial documentation and regulatory submissions are the article's core subject."
     }
   },
   "74a1133b943fa13ba5aa": {

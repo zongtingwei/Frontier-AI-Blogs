@@ -2,7 +2,7 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 1,054 篇中文摘要。
+共 1,055 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -14,7 +14,7 @@
 | [2023](#2023) | 38 |
 | [2022](#2022) | 12 |
 | [2021](#2021) | 3 |
-| [未标注日期](#未标注日期) | 269 |
+| [未标注日期](#未标注日期) | 270 |
 
 ## 2026
 
@@ -1438,10 +1438,10 @@
 ## 未标注日期
 
 <details>
-<summary>查看 269 篇博客</summary>
+<summary>查看 270 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期（1–25 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1474,7 +1474,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1507,7 +1507,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1540,7 +1540,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1573,7 +1573,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1606,7 +1606,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1639,7 +1639,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1672,7 +1672,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1705,7 +1705,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1738,7 +1738,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 269）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 270）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1771,10 +1771,11 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（251–269 / 269）</strong> · 19 篇</summary>
+<summary><strong>未标注日期（251–270 / 270）</strong> · 20 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [诺和诺德用 Claude 与 Claude Code 加速临床文档和药物开发](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers/novo-nordisk) |
 | — | [Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) | [↗](https://claude.com/customers/carta-healthcare) |
 | — | [对话 Cursor：为专业开发者构建编程代理](../../../articles/anthropic/undated/0f15a61fc10edc12d6c6/README.md) | [↗](https://claude.com/customers/cursor-qa) |
 | — | [Pratham 借助 Claude 为印度学生提供个性化测评反馈](../../../articles/anthropic/undated/0e8517a76235bca8e929/README.md) | [↗](https://claude.com/customers/pratham-international) |

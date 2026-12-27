@@ -194,6 +194,39 @@ class Client:
         return response
 
 
+def changelog_pages(client, base):
+    """Follow numbered official pages, with an independent guard against repeats."""
+    seen = set()
+    page = 1
+    while True:
+        url = base if page == 1 else f'{base}?page={page}'
+        response = client.get(url)
+        response.raise_for_status()
+        if canonical(response.url) != base:
+            raise ValueError('Changelog listing redirected outside the index')
+        soup = BeautifulSoup(response.content, 'lxml')
+        items = {}
+        following = set()
+        for link in soup.select('a[href]'):
+            href = urljoin(url, link['href'])
+            target = canonical(href)
+            if target == base:
+                for number in parse_qs(urlsplit(href).query).get('page', []):
+                    if number.isdecimal() and int(number) > page:
+                        following.add(int(number))
+            elif re.fullmatch(re.escape(base) + r'/[^/]+', target) and not target.endswith('.xml'):
+                items[target] = link.get_text(' ', strip=True)
+        if not items.keys() - seen:
+            raise ValueError(f'Empty or repeated Changelog page {page}')
+        seen.update(items)
+        yield url, items
+        if not following:
+            return
+        if page + 1 not in following:
+            raise ValueError(f'Missing Changelog page {page + 1}')
+        page += 1
+
+
 def discover(source, client):
     if source.get('adapter','').endswith('-history'):
         from archive.history_sources import inventory
@@ -252,6 +285,16 @@ def discover(source, client):
         xml(url)
     for url in source.get('listings', []):
         try:
+            if url == 'https://claude.com/changelog':
+                expected = {key for key in found if key.startswith(url + '/')}
+                listed = set()
+                for page, items in changelog_pages(client, url):
+                    for key, title in items.items():
+                        add(key, page, title)
+                        listed.add(key)
+                if expected - listed:
+                    errors.append({'url': url, 'error': f'Changelog listing missed {len(expected - listed)} sitemap entries'})
+                continue
             r = client.get(url); r.raise_for_status()
             soup = BeautifulSoup(r.content, 'lxml')
             for a in soup.select('a[href]'):
@@ -442,6 +485,16 @@ def fetch_article(record, client, topics):
             if rec.get('source') == 'tencent-news':
                 if urlsplit(r.url).netloc != urlsplit(fetch_url).netloc:
                     raise ValueError('Tencent newsroom article redirected outside its published source')
+            if (rec.get('source') == 'claude' and urlsplit(rec['url']).path.startswith('/customers/')
+                    and canonical(r.url) == 'https://claude.com/customers'):
+                # A retired customer URL can redirect to the generic listing.
+                # Never use the listing as an article or merge its former customers.
+                if (rec.get('content_hash') and rec.get('status') == 'archived'
+                        and rec.get('canonical_url') == canonical(rec['url'])):
+                    rec.update(last_checked_at=now(), last_error=None, redirected_to=canonical(r.url))
+                    return rec, None, 'unchanged'
+                raise ValueError('Claude customer URL points to the directory without an archived original')
+            rec.pop('redirected_to', None)
             data = extract(r.text, r.url)
             if rec.get('source') == 'tencent-news' and data['title']:
                 data['title'] = unescape(data['title'])

@@ -2,7 +2,7 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 71 篇中文摘要。
+共 72 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -11,7 +11,7 @@
 | [2026](#2026) | 39 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
-| [未标注日期](#未标注日期) | 23 |
+| [未标注日期](#未标注日期) | 24 |
 
 ## 2026
 
@@ -237,10 +237,10 @@
 ## 未标注日期
 
 <details>
-<summary>查看 23 篇博客</summary>
+<summary>查看 24 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期</strong> · 23 篇</summary>
+<summary><strong>未标注日期</strong> · 24 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -264,6 +264,7 @@
 | — | [Biomni 案例：官方报告 Claude 加速生物医学研究流程](../../../articles/anthropic/undated/19417afcf11b1fe6c549/README.md) | [↗](https://claude.com/customers/biomni) |
 | — | [Garvan 研究所如何借助 Claude 改变科研工作方式](../../../articles/anthropic/undated/110e43e794d37a5f7dd4/README.md) | [↗](https://claude.com/customers/garvan-institute-qa) |
 | — | [生命科学企业 AI 转型指南](../../../articles/anthropic/undated/10bd603906e8e1286cde/README.md) | [↗](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences) |
+| — | [诺和诺德用 Claude 与 Claude Code 加速临床文档和药物开发](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) | [↗](https://claude.com/customers/novo-nordisk) |
 | — | [Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) | [↗](https://claude.com/customers/carta-healthcare) |
 | — | [Qualified Health 与得克萨斯大学系统用 Claude 识别潜在救命治疗的适用患者](../../../articles/anthropic/undated/0e7381a83084546478f2/README.md) | [↗](https://claude.com/customers/qualified-health) |
 | — | [神经回路研究动态：2025 年 7 月](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) |
