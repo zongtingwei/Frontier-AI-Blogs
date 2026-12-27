@@ -153,6 +153,33 @@ def pdf_source_url(url):
     return url
 
 
+def request_report(url):
+    """Try the identical GitHub repository, ref and PDF via Contents on CDN failures."""
+    from archive.report_ownership import official_publisher
+    direct = pdf_source_url(url)
+    try:
+        response = request(direct)
+    except (requests.HTTPError, requests.Timeout, requests.ConnectionError) as exc:
+        if isinstance(exc, requests.HTTPError) and (exc.response is None or not 500 <= exc.response.status_code < 600):
+            raise
+        match = re.fullmatch(
+            r'https://(?:github\.com/([\w.-]+/[\w.-]+)/raw|raw\.githubusercontent\.com/([\w.-]+/[\w.-]+))'
+            r'/(main|master|[0-9a-f]{40})/([^?#]+\.pdf)', direct, re.I)
+        if not match or not official_publisher(direct):
+            raise
+        repo, raw_repo, ref, path = match.groups()
+        repo = repo or raw_repo
+        if any(part in ('', '.', '..') for part in unquote(repo + '/' + path).split('/')):
+            raise
+        response = request(f'https://api.github.com/repos/{repo}/contents/{path}?ref={ref}',
+                           headers={'Accept': 'application/vnd.github.raw+json'})
+        if not response.content.startswith(b'%PDF-'):
+            raise ValueError('GitHub Contents did not return a PDF') from exc
+        # Preserve stable public evidence, never an API URL or a temporary signed redirect.
+        return response, f'https://raw.githubusercontent.com/{repo}/{ref}/{path}'
+    return response, normalize(response.url)
+
+
 def merge_pending_aliases(inventory):
     # Older blog scans queued viewer URLs independently of the README's PDF.
     aliases = [(alias, original, False) for alias, original in ORIGINALS.items()]
@@ -362,7 +389,7 @@ def fetch(entry, root=ROOT, force=False):
     if not force and old and (cache / 'body.md').is_file():
         return old
     url = entry.get('fetch_url') or entry['url']
-    response = request(pdf_source_url(url))
+    response, final_url = request_report(url)
     landing = None
     title = entry.get('title')
     published = entry.get('published_at')
@@ -386,13 +413,13 @@ def fetch(entry, root=ROOT, force=False):
                      and pdf_url(urljoin(response.url,a['href']))]
         if downloads:
             landing = response.url
-            response = request(pdf_source_url(normalize(downloads[0])))
+            response, final_url = request_report(normalize(downloads[0]))
         else:
             body = data['body']
             if not entry.get('trusted_report') or len(body.split()) < 100:
                 raise ValueError('No report PDF or complete report HTML found')
             (cache / 'original.html').write_bytes(response.content)
-            result = dict(title=title, published_at=published, format='html', final_url=normalize(response.url),
+            result = dict(title=title, published_at=published, format='html', final_url=final_url,
                           file_hash=sha(response.content), content_hash=sha(body), pages=None)
             (cache / 'body.md').write_text(body)
             write_json(cache / 'fetch.json', result)
@@ -408,13 +435,13 @@ def fetch(entry, root=ROOT, force=False):
             if sha(body) == previous.get('content_hash') == record.get('content_hash'):
                 (cache / 'original.pdf').write_bytes(response.content)
                 (cache / 'body.md').write_text(body)
-                result = dict(previous, final_url=normalize(response.url))
+                result = dict(previous, final_url=final_url)
                 write_json(cache / 'fetch.json', result)
                 return result
     body, stats = extract_pdf(response.content)
     (cache / 'original.pdf').write_bytes(response.content)
     (cache / 'body.md').write_text(body)
-    result = dict(title=title, published_at=published, format='pdf', final_url=normalize(response.url),
+    result = dict(title=title, published_at=published, format='pdf', final_url=final_url,
                   landing_url=landing, file_hash=sha(response.content), content_hash=sha(body), **stats)
     write_json(cache / 'fetch.json', result)
     return result

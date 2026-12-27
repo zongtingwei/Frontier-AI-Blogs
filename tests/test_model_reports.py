@@ -41,6 +41,41 @@ def test_google_model_card_hub_collects_pdf_and_html_cards():
     assert rows[1]['url'] == 'https://ai.google.dev/gemma/docs/core/model_card_example'
 
 
+def test_github_pdf_cdn_fallback_preserves_public_evidence(monkeypatch, tmp_path):
+    url = 'https://github.com/QwenLM/example/blob/main/docs/card.pdf'
+    calls = []
+    def download(target, headers=None):
+        calls.append((target, headers))
+        response = m.requests.Response()
+        if headers is None:
+            response.status_code = 503
+            response.raise_for_status()
+        response._content = b'%PDF-1.7'
+        return response
+    monkeypatch.setattr(m, 'request', download)
+    monkeypatch.setattr(m, 'extract_pdf', lambda buf: ('text', {'pages': 1}))
+    result = m.fetch({'id': 'example', 'url': url}, tmp_path)
+    assert calls == [(url.replace('/blob/', '/raw/'), None),
+                     ('https://api.github.com/repos/QwenLM/example/contents/docs/card.pdf?ref=main',
+                      {'Accept': 'application/vnd.github.raw+json'})]
+    assert result['final_url'] == 'https://raw.githubusercontent.com/QwenLM/example/main/docs/card.pdf'
+    assert result['file_hash'] == m.sha(b'%PDF-1.7')
+
+
+def test_github_pdf_fallback_fails_closed(monkeypatch):
+    def download(target, headers=None):
+        if headers is None:
+            raise m.requests.Timeout()
+        response = m.requests.Response()
+        response._content = b'{"type": "file"}'
+        return response
+    monkeypatch.setattr(m, 'request', download)
+    with pytest.raises(ValueError, match='did not return a PDF'):
+        m.request_report('https://raw.githubusercontent.com/Tencent-Hunyuan/repo/main/report.pdf')
+    with pytest.raises(m.requests.Timeout):
+        m.request_report('https://github.com/other/repo/blob/main/report.pdf')
+
+
 def test_pdf_validator_rejects_html_and_image_only_documents():
     with pytest.raises(ValueError,match='not a PDF'):
         m.extract_pdf(b'<html>Access denied</html>')
