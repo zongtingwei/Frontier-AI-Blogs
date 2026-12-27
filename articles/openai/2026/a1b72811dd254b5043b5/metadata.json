@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6",
   "word_count": 1099,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "1Password has integrated Codex across the software delivery lifecycle to compress the time between planning and production"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/1password",
   "last_checked_at": "2026-12-27T02:41:24+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-09-08",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6d60acd0594c30716a579543c4f4cff92d3267049ab8e881531978e0e4b3b2be"
 }

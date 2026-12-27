@@ -149,7 +149,7 @@
 | 2026&#8209;10&#8209;09 | [Asana 用 GPT-6 Astra 优化浏览器 agent，测试中成本降低 76 倍](../../../articles/openai/2026/9bf93d58cc35db9987f8/README.md) | [↗](https://openai.com/index/asana-browser-agent) |
 | 2026&#8209;10&#8209;09 | [Sophos 借助 OpenAI Daybreak 将威胁调查时间缩短 96%](../../../articles/openai/2026/570fe3204556675e8dd9/README.md) | [↗](https://openai.com/index/sophos) |
 | 2026&#8209;10&#8209;08 | [Oracle 如何用 ChatGPT Work 与 Codex 将数天工作缩短至分钟级](../../../articles/openai/2026/db7b9e6fe248e3146f87/README.md) | [↗](https://openai.com/index/oracle) |
-| 2026&#8209;10&#8209;08 | [Disrupting AI-enabled “false front” operations](https://openai.com/index/disrupting-ai-enabled-false-front-operations) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) |
+| 2026&#8209;10&#8209;08 | [OpenAI 报告：阻断利用 AI 的“假前沿”影响力行动](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.md) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) |
 | 2026&#8209;10&#8209;08 | [Pollo AI 借 OpenAI 模型打造视频与图像创作工作流](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) | [↗](https://openai.com/index/pollo-ai) |
 | 2026&#8209;10&#8209;08 | [LegalOn 通过按任务选用 Codex 模型并管理预算将成本减半](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) |
 | 2026&#8209;10&#8209;07 | [GPT‑6 引入 Intelligent UI 交互界面并扩展至 ChatGPT 全部用户](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.md) | [↗](https://openai.com/index/gpt-6-for-everyone) |
@@ -253,7 +253,7 @@
 | 2026&#8209;09&#8209;09 | [AI 政策窗口已经打开，我们需要采取行动](../../../articles/openai/2026/a7c183de5112de4747c2/README.md) | [↗](https://openai.com/index/ai-policy-window) |
 | 2026&#8209;09&#8209;09 | [Paul Christiano加入OpenAI基金会董事会](../../../articles/openai/2026/3eb3e9557eb7038ef8ad/README.md) | [↗](https://openai.com/index/paul-christiano-joins-openai-foundation-board) |
 | 2026&#8209;09&#8209;09 | [GPT‑6 Astra 发布博客：面向企业工作的模型能力、成本与安全控制说明](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) |
-| 2026&#8209;09&#8209;08 | [1Password increases engineering productivity 21% with Codex](https://openai.com/index/1password) | [↗](https://openai.com/index/1password) |
+| 2026&#8209;09&#8209;08 | [1Password 使用 Codex 将工程生产力提升 21% 的案例](../../../articles/openai/2026/a1b72811dd254b5043b5/README.md) | [↗](https://openai.com/index/1password) |
 | 2026&#8209;09&#8209;08 | [OpenAI 官方博客：介绍 GPT-6 Astra、全栈算力战略与业务增长逻辑](../../../articles/openai/2026/a00fc889a2dd293b4204/README.md) | [↗](https://openai.com/index/the-work-now-within-reach) |
 | 2026&#8209;09&#8209;08 | [OpenAI 宣布 500 万美元资助 AI 与青少年发展研究](../../../articles/openai/2026/7948c39493cbd65ea48c/README.md) | [↗](https://openai.com/index/teen-development-research-grants) |
 | 2026&#8209;09&#8209;08 | [GPT‑5.6 Sol如何协助开展量子计算实验](../../../articles/openai/2026/503e9c2326e78f3e5469/README.md) | [↗](https://openai.com/index/codex-quantum-computing-experiments) |

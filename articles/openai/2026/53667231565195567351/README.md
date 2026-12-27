@@ -1,17 +1,17 @@
-# OpenAI Agents API 的时间感知与异步输入功能
+# 个人代理的时间感知与异步输入（Time awareness and async input for personal agents）
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-20
 
-博客介绍 Agents API 的两项功能：时间感知通过给模型定期提醒当前时间，使其能根据截止期限调整研究深度与写作节奏；异步函数工具（如 request_user_input_async）让智能体在等待用户澄清回答的同时继续检索工作。文中以会前 15 分钟准备客户简报为例，给出完整的代码流程，包括创建 agent、处理异步提问与回复、截止时返回 no_answer、以及用 Responses API 手写循环时在每次请求前附加当前时间。
+博客介绍 Agents API 新增的时间感知功能（experimental.time_awareness）与异步函数工具（async function tools），并以会前简报为例演示完整流程：15 分钟内研究客户公司、通过 request_user_input_async 工具在等待用户澄清会议目的时继续搜索，并按截止时间交付简报。文章给出创建代理、启动带截止时间的会话、监听事件流处理提问、返回 answered 或 no_answer 工具结果、检索 final_answer 等代码步骤，另提供手写 Responses API 循环的替代实现，即每次请求前追加当前时间的 developer 消息并用应用定时器强制交付。
 
 ### 用途
 
-开发者可参照文中的完整示例代码，为个人智能体实现带截止期限的任务流程：配置 experimental.time_awareness 与 web_search 工具、监听事件流处理异步提问、在用户不回复时按 cutoff 返回 no_answer 并兜底交付已有成果。
+为开发有截止时间要求的个人代理提供可直接套用的配置与代码模式：如何设置时间感知、启用 live 模式 web_search、定义异步提问工具、将“15 分钟后”等表述转换为绝对时间戳、处理无人应答时的降级交付，以及流断开后的恢复与清理。
 
 ### 证据与限制
 
-功能基于博客当时的 Agents API 与 gpt-6.2-astra 模型配置（experimental.time_awareness 等），属于实验性接口，接口形态与参数可能随版本变化；示例需将相对时间转换为绝对时间戳，且依赖应用层计时器兜底交付。
+内容基于博客发布时 Agents API 与 Responses API 的接口说明，字段（如 experimental.time_awareness）为当时实验性设置；示例使用 gpt-6.3-astra 模型并需具有 Agents API 访问权限的项目 API key；文中为示例场景演示，非产品疗效或评测结论。
 
 [原文](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents)

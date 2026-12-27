@@ -1,22 +1,27 @@
 ---
 article_id: a1b72811dd254b5043b5
-source_content_hash: 2ce086bf97b3d74c18880971b3a0ef2522385531ead623a472f08d8978822cf6
-generated_at: '2026-11-13T06:33:22+00:00'
+source_content_hash: 68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6
+generated_at: '2026-12-27T04:40:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 672d67d75ef728
-source_anchor: engineering teams recorded a 20.9% productivity improvement and a 10.9%
-  reduction in median pull request cycle time.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 68d1694f2df1e98ab3bd
+source_anchor: cut a typical three-day merge down to one day
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-27T04:40:39+00:00'
+  source_content_hash: 68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6
+  reading_scope: full_text
 ---
 
-# 1Password报告：借助Codex，工程生产力提升约21%
+# 1Password 使用 Codex 将工程生产力提升 21% 的案例
 
-文章介绍1Password将Codex用于规划、实现、审查、测试和生产故障调查，并通过密钥引用与可复用AppSec技能落实安全要求。公司报告核心使用群体的工程生产力提升20.9%、拉取请求周期中位数缩短10.9%；针对50名持续活跃开发者，按归因和产能兑现等假设估算，年度工程产能价值约78.4万美元、投资回报率553%。
+1Password 官方介绍其在软件交付全生命周期（规划、实现、PR 审查、测试、安全、生产排查）集成 Codex 的做法。核心用户群工程生产力提升约 20.9%，中位 PR 周期时间缩短 10.9%；一个跨 10 多个微服务的缺陷排查时间从约两小时降至 5–20 分钟。安全方面通过在仓库中只保留 secret 引用、在调用内部工具时才注入凭据，避免明文凭据进入模型上下文。
 
-**阅读价值：**提供将编码代理嵌入完整交付流程、避免明文凭据进入模型上下文，以及估算工程产能收益的具体案例。
+**阅读价值：**可了解将 Codex 融入完整软件交付流程的具体环节划分，以及零知识架构下防止明文凭据进入模型上下文的工程安全实践，供企业评估 AI 编码工具落地方式参考。
 
-**证据与限制：**效率指标来自企业自报，未展示对照研究；产能价值和投资回报率属于模型估算，不等于已实现现金收益，单次故障调查提速也不能代表所有任务。
+**证据与限制：**20.9% 生产力、553% ROI 和约 78.4 万美元年度产能价值均为 1Password 自报或基于假设的建模结果（50 名活跃开发者、每人 25 万美元年度成本、40% 归因、75% 兑现率），非独立审计数据；提速与生产力提升的具体因果程度未经验证。
 
 [原文](https://openai.com/index/1password)

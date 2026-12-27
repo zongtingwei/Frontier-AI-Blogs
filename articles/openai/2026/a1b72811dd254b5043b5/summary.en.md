@@ -1,30 +1,29 @@
 ---
 article_id: a1b72811dd254b5043b5
-source_content_hash: 2ce086bf97b3d74c18880971b3a0ef2522385531ead623a472f08d8978822cf6
-source_summary_hash: 0000449742925eb5982b0a5945ca6679841d2bf39e9c0968d354017d6078df1f
-generated_at: '2026-11-13T10:46:17+00:00'
+source_content_hash: 68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6
+source_summary_hash: dfe7437e7665bb99f99aa4357bf74ba2d83665b08e828030e6979ea958cee500
+generated_at: '2026-12-27T04:41:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: engineering teams recorded a 20.9% productivity improvement and a 10.9%
-  reduction in median pull request cycle time.
+source_anchor: cut a typical three-day merge down to one day
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:51:37+00:00'
-  input_hash: 092847a0f190b2aa7324bd397e9d6cb19debc4e2207a7f2ce527216e1c2f431e
+  checked_at: '2026-12-27T04:41:47+00:00'
+  input_hash: f991d3b7bd690f07eb93ce042e5edde0c0b829c6b3c23a88b08fbf23452bb8d8
 ---
 
 # 1Password increases engineering productivity 21% with Codex
 
-1Password used Codex for planning, implementation, review, testing, and production incident investigation, with security enforced via secret references and reusable AppSec skills. The company reports a 20.9% productivity gain among core users and a 10.9% reduction in median pull request cycle time. For its 50 continuously active developers, under assumptions about attribution and realized capacity, it estimates roughly $784,000 in annual engineering capacity value and a 553% ROI.
+1Password describes how it integrated Codex across the full software delivery lifecycle (planning, implementation, PR review, testing, security, and production triage). Its core-user engineering productivity rose about 20.9% and median PR cycle time fell 10.9%; debugging a defect spanning 10+ microservices dropped from roughly two hours to 5–20 minutes. On security, only secret references are kept in repositories and credentials are injected only when internal tools are called, preventing plaintext credentials from entering the model context.
 
 ## Practical use
 
-A concrete case of embedding coding agents across the full delivery pipeline, keeping plaintext credentials out of model context, and estimating engineering capacity gains.
+Shows how Codex can be woven into each stage of a complete delivery pipeline, plus a zero-knowledge-style security practice for keeping plaintext credentials out of model context—useful reference for enterprises evaluating AI coding tool rollouts.
 
 ## Evidence and limitations
 
-Efficiency metrics are company-reported with no controlled study shown. The capacity value and ROI are model estimates, not realized cash gains, and one faster incident investigation does not represent all tasks.
+The 20.9% productivity gain, 553% ROI, and ~$784K annual capacity value are 1Password self-reported or modeled from assumptions (50 active developers, $250K annual cost each, 40% attribution, 75% realization rate), not independently audited; the causal degree of the speedups and productivity gains is unverified.
 
 [Source](https://openai.com/index/1password)

@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 862 篇中文摘要。
+共 864 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 397 |
+| [2026](#2026) | 399 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,7 +24,7 @@
 ## 2026
 
 <details>
-<summary>查看 397 篇博客</summary>
+<summary>查看 399 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 36）</strong> · 25 篇</summary>
@@ -79,7 +79,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 50）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 51）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -97,6 +97,7 @@
 | 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
 | 2026&#8209;11&#8209;20 | [Hebbia 测试 GPT-6 Astra 用于金融研究与演示文稿生成](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
 | 2026&#8209;11&#8209;20 | [OpenAI 介绍对抗对抗性蒸馏的安全防护措施](../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) |
+| 2026&#8209;11&#8209;20 | [个人代理的时间感知与异步输入（Time awareness and async input for personal agents）](../../../articles/openai/2026/53667231565195567351/README.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) |
 | 2026&#8209;11&#8209;19 | [GPT-Live 多语言与地区口音语音代理的提示与语音选择指南](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) |
 | 2026&#8209;11&#8209;19 | [OpenAI 介绍用 Codex 驱动的 Performance Factory 自动排查 ChatGPT 性能回退](../../../articles/openai/2026/9342dbf934e428aa00c1/README.md) | [↗](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) |
 | 2026&#8209;11&#8209;18 | [OpenAI 前沿 AI 风险管理：从训练到部署的纵深防御](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) |
@@ -107,15 +108,15 @@
 | 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 Sol 发布：面向专业工作的前沿与日常模型](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
 | 2026&#8209;11&#8209;16 | [OpenAI 发布 CSAM 检测分类器与儿童安全新举措](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) | [↗](https://openai.com/index/strengthening-online-child-safety) |
-| 2026&#8209;11&#8209;16 | [OpenAI 宣布第一阶段嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 50）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 51）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [OpenAI 宣布第一阶段嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 | 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新功能：计算机使用代理、医疗模型配置与插件生态](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 面向医疗团队的 computer-use agent：评测结果与伙伴应用](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
 | 2026&#8209;11&#8209;15 | [OpenAI 科学博客上线介绍](../../../articles/openai/2026/33b95c2112c46efd0955/README.md) | [↗](https://openai.com/index/our-new-blog-for-science) |
@@ -140,12 +141,20 @@
 | 2026&#8209;11&#8209;03 | [OpenAI 模型加速实体工程设计与制造](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) |
 | 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（51–51 / 51）</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;02 | [筹备下一轮安全冲刺，强化 OpenAI 系统防护](../../../articles/openai/2026/0d297090385ad5a72451/README.md) | [↗](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 41）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 42）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -178,7 +187,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（26–41 / 41）</strong> · 16 篇</summary>
+<summary><strong>2026-10（26–42 / 42）</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -190,6 +199,7 @@
 | 2026&#8209;10&#8209;13 | [Higgsfield 借 GPT-6 Astra 将 AI 视频从 1 分钟扩展到 10 分钟以上](../../../articles/openai/2026/8d45898e533e591d4241/README.md) | [↗](https://openai.com/index/higgsfield-longer-videos-voice) |
 | 2026&#8209;10&#8209;09 | [Asana 用 GPT-6 Astra 优化浏览器 agent，测试中成本降低 76 倍](../../../articles/openai/2026/9bf93d58cc35db9987f8/README.md) | [↗](https://openai.com/index/asana-browser-agent) |
 | 2026&#8209;10&#8209;09 | [Sophos 借助 OpenAI Daybreak 将威胁调查时间缩短 96%](../../../articles/openai/2026/570fe3204556675e8dd9/README.md) | [↗](https://openai.com/index/sophos) |
+| 2026&#8209;10&#8209;08 | [OpenAI 报告：阻断利用 AI 的“假前沿”影响力行动](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.md) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) |
 | 2026&#8209;10&#8209;08 | [Pollo AI 借 OpenAI 模型打造视频与图像创作工作流](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) | [↗](https://openai.com/index/pollo-ai) |
 | 2026&#8209;10&#8209;08 | [LegalOn 通过按任务选用 Codex 模型并管理预算将成本减半](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) |
 | 2026&#8209;10&#8209;07 | [GPT‑6 引入 Intelligent UI 交互界面并扩展至 ChatGPT 全部用户](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.md) | [↗](https://openai.com/index/gpt-6-for-everyone) |

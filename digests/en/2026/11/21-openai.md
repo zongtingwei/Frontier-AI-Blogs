@@ -15,7 +15,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;11&#8209;20 | [How I stay in the flow with Ultrafast](../../../../articles/openai/2026/a7656926765155cf4a82/README.en.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) | [Chinese](../../../../articles/openai/2026/a7656926765155cf4a82/README.md) |
 | 2026&#8209;11&#8209;20 | [Hebbia tests GPT-6 Astra for financial research and presentation generation](../../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md) | [↗](https://openai.com/business/customer-stories/hebbia) | [Chinese](../../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) |
 | 2026&#8209;11&#8209;20 | [Combatting Adversarial Distillation](../../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) | [Chinese](../../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) |
-| 2026&#8209;11&#8209;20 | [Time awareness and async input for personal agents](../../../../articles/openai/2026/53667231565195567351/original.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) | — |
+| 2026&#8209;11&#8209;20 | [Time awareness and async input for personal agents](../../../../articles/openai/2026/53667231565195567351/README.en.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) | [Chinese](../../../../articles/openai/2026/53667231565195567351/README.md) |
 
 </details>
 

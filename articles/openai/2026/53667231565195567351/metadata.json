@@ -37,10 +37,17 @@
   "last_error": null,
   "etag": "W/\"6ac6d4c0d5d6b2ca1a1e636647eef3ff\"",
   "http_last_modified": "Sat, 26 Dec 2026 20:56:50 GMT",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Time awareness, a recent addition to the Agents API, gives the model periodic reminders of the current time so it can adjust its work to the deadline.",
+    "productivity": "ask my agent to research the company and prepare a briefing, leaving me three minutes to read it before the meeting"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-21T03:14:16+00:00",
   "content_updated_at": "2026-12-27T02:41:27+00:00",
-  "path": "articles/openai/2026/53667231565195567351"
+  "path": "articles/openai/2026/53667231565195567351",
+  "classification_input_hash": "a2183965136992c427e2c6986c215f6c5950ba255ebee8718b9bbdfe96b75164"
 }

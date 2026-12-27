@@ -8225,21 +8225,22 @@
     }
   },
   "d9e485b409fe8517ac6e": {
-    "input_hash": "230c8472e51d9579debb59ec4e544c2b019899a3ee212d3d5e26660ddf06a42e",
-    "source_content_hash": "3c33ae9c45bad722d787160685a35dcffb9bbe3c88db3cf6600d984972b7d2ea",
+    "input_hash": "454fc243c01b39bab77f31ba7f1d9d101e727cf1c6ce9778db7c7cc4b200a0c9",
+    "source_content_hash": "ff1e536ee776d5e4184f5d06079abf07d45513da137f8fa688f1c96afe0db254",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:44+00:00",
+    "checked_at": "2026-12-27T04:45:35+00:00",
     "result": {
       "article_id": "d9e485b409fe8517ac6e",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "We recently banned two IO—one from Russia and one from Iran—that used our models in combination with more traditional techniques"
+        "llm": "They used those entities to launder geopolitical, conflict-related messaging into their target audiences. The Iranian operation included a stable of seven “journalist” personas"
       },
-      "reason": "Detailed threat report on two disrupted operations' use of ChatGPT for drafting reports, translating fakes, refining articles, and refining pitches; central subject is AI misuse detection and disruption. No other tags apply."
+      "reason": "Threat intelligence report on misuse of ChatGPT by influence operations, detailing how threat actors used the models for drafting, translation, and content generation; this is technical AI safety/security analysis. No productivity workflows or biomedical content."
     }
   },
   "1ec7b442aba0b8f63f0e": {
@@ -42362,12 +42363,13 @@
     }
   },
   "a1b72811dd254b5043b5": {
-    "input_hash": "757ee9f4d561e7d2b9bab21fe838d129afefaf3c7ad8e36e3c1e6180ae75d08b",
-    "source_content_hash": "2ce086bf97b3d74c18880971b3a0ef2522385531ead623a472f08d8978822cf6",
+    "input_hash": "6d60acd0594c30716a579543c4f4cff92d3267049ab8e881531978e0e4b3b2be",
+    "source_content_hash": "68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:43+00:00",
+    "checked_at": "2026-12-27T04:45:35+00:00",
     "result": {
       "article_id": "a1b72811dd254b5043b5",
       "tags": [
@@ -42376,7 +42378,7 @@
       "evidence": {
         "productivity": "1Password has integrated Codex across the software delivery lifecycle to compress the time between planning and production"
       },
-      "reason": "Confirmed: the article centers on concrete engineering workflows—pull request cycle times, autonomous feature building, AppSec integration, and measured productivity gains from adopting Codex. No substantive model research or life-science content, so llm and life-sciences remain excluded."
+      "reason": "Customer story focused on concrete engineering workflows, coding tools, and measured productivity gains; model technology discussion stays shallow, so llm is excluded."
     }
   },
   "574161e956a980149577": {
@@ -195434,13 +195436,13 @@
     }
   },
   "53667231565195567351": {
-    "input_hash": "7d7e6e9b43f1a1593a3067e37b0f064fb9cdf4e56609e4dc1d648e4f7d71f930",
-    "source_content_hash": "dad4f5115422866ec28993fbf25c7b4cbd46714bb8fb9e9fc2aa696db2a8310c",
+    "input_hash": "a2183965136992c427e2c6986c215f6c5950ba255ebee8718b9bbdfe96b75164",
+    "source_content_hash": "c1844348a5a0c95885795ed5f5f22c58db90dd788953f79e5dc7c775bfbb85eb",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-21T03:21:53+00:00",
+    "checked_at": "2026-12-27T04:45:35+00:00",
     "result": {
       "article_id": "53667231565195567351",
       "tags": [
@@ -195449,9 +195451,9 @@
       ],
       "evidence": {
         "llm": "Time awareness, a recent addition to the Agents API, gives the model periodic reminders of the current time so it can adjust its work to the deadline.",
-        "productivity": "we’ll set up an agent to help users prepare for meetings"
+        "productivity": "ask my agent to research the company and prepare a briefing, leaving me three minutes to read it before the meeting"
       },
-      "reason": "Agent-engineering guide covering Agents API features (time awareness, async tools, session handling) plus a concrete meeting-preparation productivity workflow; substantive on both subjects."
+      "reason": "Developer guide on agent engineering (time awareness, async tool calling, session handling) built around a concrete workplace meeting-preparation workflow, substantively covering both model/agent technology and work productivity."
     }
   },
   "4d349c1fc276c5288cbb": {

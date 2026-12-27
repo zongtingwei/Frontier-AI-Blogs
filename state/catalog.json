@@ -1380,9 +1380,13 @@
     "language": "en-US",
     "content_hash": "68d1694f2df1e98ab3bd043a9c5acb9b9b5e500dee193f2a3610efd90a4512e6",
     "word_count": 1099,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "1Password has integrated Codex across the software delivery lifecycle to compress the time between planning and production"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/1password",
     "last_checked_at": "2026-12-27T02:41:24+00:00",
     "last_error": null,
@@ -1401,7 +1405,8 @@
     ],
     "page_published_at": "2026-09-08",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6d60acd0594c30716a579543c4f4cff92d3267049ab8e881531978e0e4b3b2be"
   },
   "25e141fd02c9e561491c": {
     "id": "25e141fd02c9e561491c",
@@ -31963,9 +31968,13 @@
     "language": "en-US",
     "content_hash": "ff1e536ee776d5e4184f5d06079abf07d45513da137f8fa688f1c96afe0db254",
     "word_count": 5631,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "They used those entities to launder geopolitical, conflict-related messaging into their target audiences. The Iranian operation included a stable of seven “journalist” personas"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
     "last_checked_at": "2026-12-27T02:41:24+00:00",
     "last_error": null,
@@ -31992,7 +32001,8 @@
     "page_published_at": "2026-10-08",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "454fc243c01b39bab77f31ba7f1d9d101e727cf1c6ce9778db7c7cc4b200a0c9"
   },
   "1ec7b442aba0b8f63f0e": {
     "id": "1ec7b442aba0b8f63f0e",
@@ -229508,7 +229518,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-27T02:41:27+00:00",
+    "last_attempt_at": "2026-12-27T04:39:02+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -229527,7 +229537,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-27T02:41:30+00:00",
+    "last_checked_at": "2026-12-27T04:39:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -230044,7 +230054,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-27T02:41:27+00:00",
+    "last_attempt_at": "2026-12-27T04:39:01+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -230070,7 +230080,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-27T02:41:30+00:00",
+    "last_checked_at": "2026-12-27T04:39:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -247322,7 +247332,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-27T02:41:25+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -247341,7 +247351,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-27T02:41:26+00:00",
+    "last_checked_at": "2026-12-27T04:39:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276024,7 +276034,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-27T02:41:27+00:00",
+    "last_attempt_at": "2026-12-27T04:39:01+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -276050,7 +276060,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-27T02:41:29+00:00",
+    "last_checked_at": "2026-12-27T04:39:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276089,7 +276099,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-27T02:41:27+00:00",
+    "last_attempt_at": "2026-12-27T04:39:01+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -276115,7 +276125,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-27T02:41:29+00:00",
+    "last_checked_at": "2026-12-27T04:39:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277091,7 +277101,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-27T02:41:26+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -277110,7 +277120,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-27T02:41:28+00:00",
+    "last_checked_at": "2026-12-27T04:39:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277339,7 +277349,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-27T02:41:26+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -277358,7 +277368,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-27T02:41:27+00:00",
+    "last_checked_at": "2026-12-27T04:39:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277682,7 +277692,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-27T02:41:26+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -277701,7 +277711,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-27T02:41:27+00:00",
+    "last_checked_at": "2026-12-27T04:39:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -507942,7 +507952,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-27T02:41:24+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -507961,7 +507971,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-27T02:41:26+00:00",
+    "last_checked_at": "2026-12-27T04:39:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508887,7 +508897,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-27T02:41:22+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -508913,7 +508923,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-27T02:41:25+00:00",
+    "last_checked_at": "2026-12-27T04:39:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508954,7 +508964,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-27T02:41:22+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -509020,7 +509030,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-27T02:41:24+00:00",
+    "last_checked_at": "2026-12-27T04:39:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513219,7 +513229,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-27T02:41:27+00:00",
+    "last_attempt_at": "2026-12-27T04:39:00+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -513245,7 +513255,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-27T02:41:28+00:00",
+    "last_checked_at": "2026-12-27T04:39:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513544,7 +513554,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-27T02:41:26+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -513563,7 +513573,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-27T02:41:27+00:00",
+    "last_checked_at": "2026-12-27T04:39:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -523891,7 +523901,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-27T02:41:26+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -523917,7 +523927,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-27T02:41:27+00:00",
+    "last_checked_at": "2026-12-27T04:39:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -556081,12 +556091,19 @@
     "last_error": null,
     "etag": "W/\"6ac6d4c0d5d6b2ca1a1e636647eef3ff\"",
     "http_last_modified": "Sat, 26 Dec 2026 20:56:50 GMT",
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Time awareness, a recent addition to the Agents API, gives the model periodic reminders of the current time so it can adjust its work to the deadline.",
+      "productivity": "ask my agent to research the company and prepare a briefing, leaving me three minutes to read it before the meeting"
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-21T03:14:16+00:00",
     "content_updated_at": "2026-12-27T02:41:27+00:00",
-    "path": "articles/openai/2026/53667231565195567351"
+    "path": "articles/openai/2026/53667231565195567351",
+    "classification_input_hash": "a2183965136992c427e2c6986c215f6c5950ba255ebee8718b9bbdfe96b75164"
   },
   "fd109fdc361c3cd3d582": {
     "id": "fd109fdc361c3cd3d582",
@@ -556235,7 +556252,7 @@
     ],
     "sitemap_lastmod": "2026-11-20",
     "aliases": [],
-    "last_attempt_at": "2026-11-27T02:45:34+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
     "published_at": "2026-11-20",
     "date_source": "structured_metadata",
@@ -556250,11 +556267,11 @@
     "resource_links": [],
     "language": "en-us",
     "content_hash": "45f896ed7c92645d2adad1efef927ea42bcf5c7d959e89e599047cdbddce4a3b",
-    "word_count": 678,
+    "word_count": 643,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
-    "last_checked_at": "2026-11-27T02:45:35+00:00",
+    "last_checked_at": "2026-12-27T04:39:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -589488,7 +589505,7 @@
     ],
     "feed_published_at": "2026-12-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-27T02:41:22+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "modified_at": "2026-12-22",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
     "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
@@ -589505,7 +589522,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-    "last_checked_at": "2026-12-27T02:41:23+00:00",
+    "last_checked_at": "2026-12-27T04:39:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -604147,7 +604164,7 @@
     ],
     "title": "A sonnet for another machine",
     "aliases": [],
-    "last_attempt_at": "2026-12-27T02:41:22+00:00",
+    "last_attempt_at": "2026-12-27T04:38:59+00:00",
     "published_at": "2026-12-23",
     "date_source": "official_feed",
     "modified_at": null,
@@ -604169,7 +604186,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "last_checked_at": "2026-12-27T02:41:26+00:00",
+    "last_checked_at": "2026-12-27T04:39:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -604183,7 +604200,7 @@
     "first_archived_at": "2026-12-24T02:02:38+00:00",
     "content_updated_at": "2026-12-24T02:02:38+00:00",
     "path": "articles/openai/2026/4fab33da78714cc20d4d",
-    "sitemap_lastmod": "2026-12-27T02:37:11.440Z",
+    "sitemap_lastmod": "2026-12-27T04:34:26.852Z",
     "feed_published_at": "2026-12-23",
     "page_published_at": "2026-12-23",
     "classification_input_hash": "7b913091fec0607c9806fcf923965c0e808d4ee41b892cd7ead6c4182d9e84d6"

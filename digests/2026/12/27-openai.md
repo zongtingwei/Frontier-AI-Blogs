@@ -14,7 +14,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;20 | [Time awareness and async input for personal agents](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) |
+| 2026&#8209;11&#8209;20 | [个人代理的时间感知与异步输入（Time awareness and async input for personal agents）](../../../articles/openai/2026/53667231565195567351/README.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) |
 
 </details>
 
@@ -23,7 +23,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;08 | [Disrupting AI-enabled “false front” operations](https://openai.com/index/disrupting-ai-enabled-false-front-operations) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) |
+| 2026&#8209;10&#8209;08 | [OpenAI 报告：阻断利用 AI 的“假前沿”影响力行动](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.md) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) |
 
 </details>
 
@@ -32,7 +32,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;09&#8209;08 | [1Password increases engineering productivity 21% with Codex](https://openai.com/index/1password) | [↗](https://openai.com/index/1password) |
+| 2026&#8209;09&#8209;08 | [1Password 使用 Codex 将工程生产力提升 21% 的案例](../../../articles/openai/2026/a1b72811dd254b5043b5/README.md) | [↗](https://openai.com/index/1password) |
 
 </details>
 

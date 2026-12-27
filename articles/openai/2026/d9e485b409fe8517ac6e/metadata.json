@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "ff1e536ee776d5e4184f5d06079abf07d45513da137f8fa688f1c96afe0db254",
   "word_count": 5631,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They used those entities to launder geopolitical, conflict-related messaging into their target audiences. The Iranian operation included a stable of seven “journalist” personas"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
   "last_checked_at": "2026-12-27T02:41:24+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   "page_published_at": "2026-10-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "454fc243c01b39bab77f31ba7f1d9d101e727cf1c6ce9778db7c7cc4b200a0c9"
 }
