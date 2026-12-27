@@ -1,40 +1,14 @@
 {
-  "checked_at": "2026-12-27T04:45:46+00:00",
-  "scope": "blogs",
-  "total": 10490,
-  "reviewed": 10490,
+  "checked_at": "2026-12-27T04:57:45+00:00",
+  "scope": "all",
+  "total": 11327,
+  "reviewed": 11327,
   "pending": 0,
-  "changed": 3,
+  "changed": 0,
   "topics": {
-    "llm": 3063,
-    "productivity": 6463,
-    "life-sciences": 481
+    "llm": 3687,
+    "productivity": 6567,
+    "life-sciences": 547
   },
-  "changes": [
-    {
-      "article_id": "a1b72811dd254b5043b5",
-      "title": "1Password increases engineering productivity 21% with Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d9e485b409fe8517ac6e",
-      "title": "Disrupting AI-enabled “false front” operations",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "53667231565195567351",
-      "title": "Time awareness and async input for personal agents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    }
-  ]
+  "changes": []
 }
