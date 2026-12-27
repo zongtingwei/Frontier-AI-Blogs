@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-17T03:20:31+00:00",
   "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
   "discovered_via": [
+    "https://claude.com/changelog?page=3",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

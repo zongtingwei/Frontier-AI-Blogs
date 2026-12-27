@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-22T04:00:05+00:00",
   "url": "https://claude.com/changelog/structured-outputs-v2",
   "discovered_via": [
+    "https://claude.com/changelog",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

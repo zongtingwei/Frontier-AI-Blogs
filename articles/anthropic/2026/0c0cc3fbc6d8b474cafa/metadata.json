@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-05T00:35:47+00:00",
   "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
   "discovered_via": [
+    "https://claude.com/changelog?page=5",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

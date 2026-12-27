@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T01:22:03+00:00",
+  "generated_at": "2026-12-27T01:32:21+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-27T00:30:46+00:00",
-    "finished_at": "2026-12-27T00:34:10+00:00",
+    "started_at": "2026-12-27T01:23:52+00:00",
+    "finished_at": "2026-12-27T01:27:31+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11326,
-    "archived": 11326,
+    "discovered": 11327,
+    "archived": 11327,
     "pending": 0,
     "new": 0,
     "updated": 0,
@@ -199,6 +199,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -225,6 +226,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -251,6 +253,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -304,6 +307,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -386,6 +390,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -466,6 +471,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -573,6 +579,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -654,6 +661,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -678,6 +686,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -702,6 +711,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -726,6 +736,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -833,6 +844,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -859,6 +871,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -912,6 +925,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -938,6 +952,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -964,6 +979,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -1018,6 +1034,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
@@ -1071,6 +1088,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://claude.com/changelog?page=2",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,

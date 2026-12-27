@@ -229518,7 +229518,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-27T00:33:52+00:00",
+    "last_attempt_at": "2026-12-27T01:27:14+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -229537,7 +229537,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-27T00:33:57+00:00",
+    "last_checked_at": "2026-12-27T01:27:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -230054,7 +230054,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-27T00:33:51+00:00",
+    "last_attempt_at": "2026-12-27T01:27:13+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -230080,7 +230080,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-27T00:33:57+00:00",
+    "last_checked_at": "2026-12-27T01:27:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -247332,7 +247332,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -247351,7 +247351,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-27T00:33:53+00:00",
+    "last_checked_at": "2026-12-27T01:27:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276034,7 +276034,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-27T00:33:51+00:00",
+    "last_attempt_at": "2026-12-27T01:27:13+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -276060,7 +276060,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-27T00:33:56+00:00",
+    "last_checked_at": "2026-12-27T01:27:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276099,7 +276099,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-27T00:33:51+00:00",
+    "last_attempt_at": "2026-12-27T01:27:12+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -276125,7 +276125,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-27T00:33:56+00:00",
+    "last_checked_at": "2026-12-27T01:27:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277101,7 +277101,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -277120,7 +277120,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-27T00:33:55+00:00",
+    "last_checked_at": "2026-12-27T01:27:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277349,7 +277349,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -277368,7 +277368,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-27T00:33:54+00:00",
+    "last_checked_at": "2026-12-27T01:27:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277692,7 +277692,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -277711,7 +277711,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-27T00:33:54+00:00",
+    "last_checked_at": "2026-12-27T01:27:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -507952,7 +507952,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -507971,7 +507971,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-27T00:33:52+00:00",
+    "last_checked_at": "2026-12-27T01:27:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508897,7 +508897,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-27T00:33:49+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -508923,7 +508923,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-27T00:33:52+00:00",
+    "last_checked_at": "2026-12-27T01:27:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508964,7 +508964,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-27T00:33:49+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -509030,7 +509030,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-27T00:33:51+00:00",
+    "last_checked_at": "2026-12-27T01:27:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513229,7 +513229,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -513255,7 +513255,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-27T00:33:55+00:00",
+    "last_checked_at": "2026-12-27T01:27:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513554,7 +513554,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -513573,7 +513573,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-27T00:33:54+00:00",
+    "last_checked_at": "2026-12-27T01:27:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -523901,7 +523901,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-27T00:33:50+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -523927,7 +523927,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-27T00:33:53+00:00",
+    "last_checked_at": "2026-12-27T01:27:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -564297,6 +564297,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/1password-for-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564342,6 +564343,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/access-transparency",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564385,6 +564387,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/admin-api-enterprise-user-management",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564428,6 +564431,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/admin-api-in-cli-and-sdks",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564471,6 +564475,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/agent-skills-agentic-ai-foundation",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564514,6 +564519,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/analytics-api-cost-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564557,6 +564563,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/analytics-api-session-counting",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564600,6 +564607,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/analytics-chat",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564643,6 +564651,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/ant-apply",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564686,6 +564695,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/api-key-expiration",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564729,6 +564739,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/api-rate-limits-raised",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564772,6 +564783,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/api-version-2026-10-21",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564815,6 +564827,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/artifacts-for-claude-code-zero-data-retention",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564858,6 +564871,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/artifacts-for-legal",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564901,6 +564915,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/auto-mode-setup-on-cloud-providers",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564944,6 +564959,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -564987,6 +565003,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/block-files-and-email-by-sensitivity-label",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565030,6 +565047,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/browser-use-tool",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565073,6 +565091,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cache-diagnostics-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565116,6 +565135,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cache-diagnostics-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565159,6 +565179,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565202,6 +565223,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/centralized-management",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565245,6 +565267,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/chrome-side-panel-is-cowork",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565288,6 +565311,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-academy",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565331,6 +565355,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-api-adds-ramp-limits",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565374,6 +565399,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-apps-gateway",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565419,6 +565445,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565462,6 +565489,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-certifications",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565505,6 +565533,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-agent-view",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565550,6 +565579,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-artifacts-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565595,6 +565625,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-auto-mode-default",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565638,6 +565669,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-block-outside-edits",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565681,6 +565713,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-cloud-sessions-custom-roles",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565724,6 +565757,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-cloud-sessions-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565763,6 +565797,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-code-mode",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565808,6 +565843,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-denied-models",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565851,6 +565887,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-deny-instead-of-prompting",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565896,6 +565933,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-desktop-themes",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565935,6 +565973,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-diff-panel",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -565978,6 +566017,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-dynamic-workflows",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566021,6 +566061,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-fast-mode-google-cloud",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566064,6 +566105,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-goal-command",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566109,6 +566151,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-idle-compaction",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566154,6 +566197,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-managed-mcp-servers",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566199,6 +566243,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-max-effort-level",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566242,6 +566287,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-mcp-tasks",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566287,6 +566333,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-model-picker-setting",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566330,6 +566377,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-mods",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566375,6 +566423,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-mods-read-only-check",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566418,6 +566467,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-monitor-on-cloud-providers",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566461,6 +566511,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-projects-redesigned-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566506,6 +566557,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-reads-agents-md",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566549,6 +566601,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-sandbox-user-namespaces",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566592,6 +566645,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-screen-reader-mode",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566631,6 +566685,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-self-hosted-environments",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566674,6 +566729,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-settings-by-group",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566717,6 +566773,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-skill-doctor",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566762,6 +566819,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-smaller-install",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566805,6 +566863,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-subagent-forking",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566850,6 +566909,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-syncs-skills-and-plugins",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566893,6 +566953,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-code-ultrathink",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566938,6 +566999,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -566977,6 +567039,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-dashboards-and-motion-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567020,6 +567083,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-data-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567063,6 +567127,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-design-design-systems",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567106,6 +567171,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567145,6 +567211,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-desktop-linux-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567188,6 +567255,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-desktop-on-your-cloud",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567231,6 +567299,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-directory-submission-portal",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567274,6 +567343,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-duet-research-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567317,6 +567387,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567360,6 +567431,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567403,6 +567475,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-fable-5-and-mythos-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567446,6 +567519,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567489,6 +567563,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-financial-advisors",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567532,6 +567607,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-google-workspace-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567575,6 +567651,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-government-desktop-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567618,6 +567695,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-ios-design-refresh",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567657,6 +567735,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-manufacturing",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567700,6 +567779,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-outlook-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567743,6 +567823,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-small-business",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567786,6 +567867,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-small-business-27-integrations",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567829,6 +567911,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-teachers",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567872,6 +567955,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-for-teachers-schools-and-districts",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567915,6 +567999,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-haiku-5-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -567958,6 +568043,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-in-chrome-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568001,6 +568087,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-in-microsoft-foundry-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568044,6 +568131,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568087,6 +568175,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-marketplace",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568126,6 +568215,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-meetings-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568169,6 +568259,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-models-on-google-cloud",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568212,6 +568303,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-mythos-5-in-claude-security",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568255,6 +568347,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-opus-4-1-retired",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568298,6 +568391,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-opus-4-5-is-deprecated",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568341,6 +568435,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-opus-4-8",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568384,6 +568479,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-opus-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568427,6 +568523,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-opus-5-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568470,6 +568567,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-platform-on-aws",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568513,6 +568611,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-plugin-eval",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568556,6 +568655,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568599,6 +568699,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-reads-gmail-attachments",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568642,6 +568743,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-science-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568685,6 +568787,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-science-moving-into-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568728,6 +568831,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-security-continuous-scanning",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568773,6 +568877,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-security-plugin-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568818,6 +568923,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568863,6 +568969,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-security-public-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568906,6 +569013,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sheets-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568949,6 +569057,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -568994,6 +569103,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-4-5-deprecated",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569037,6 +569147,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-4-5-retired",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569080,6 +569191,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569123,6 +569235,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569166,6 +569279,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-5-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569209,6 +569323,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-5-standard-pricing",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569248,6 +569363,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-startups-expanded",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569287,6 +569403,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-add-public-channels",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569330,6 +569447,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-api",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569373,6 +569491,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569416,6 +569535,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-personal-connectors",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569459,6 +569579,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-reads-the-channel",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569504,6 +569625,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-tag-slack-connect",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569547,6 +569669,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/claude-whiteboards-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569590,6 +569713,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/code-review-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569633,6 +569757,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/code-review-levels",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569676,6 +569801,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/commerce-agents-blueprint",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569721,6 +569847,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compaction-on-demand",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569764,6 +569891,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-100-integrations",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569807,6 +569935,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-claude-in-chrome",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569850,6 +569979,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-claude-tag",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569893,6 +570023,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-cowork-cloud-sessions",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569936,6 +570067,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-local-sessions-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -569979,6 +570111,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-microsoft-365-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570022,6 +570155,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-partner-integrations",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570065,6 +570199,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-self-serve",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570108,6 +570243,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/compliance-api-sessions-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570151,6 +570287,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/computer-use-background-mode",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570196,6 +570333,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/computer-use-beta-team-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570241,6 +570379,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/computer-use-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570284,6 +570423,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/connector-observability-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570329,6 +570469,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/console-new-navigation",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570368,6 +570509,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/console-personal-and-service-account-keys",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570407,6 +570549,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/control-claude-mobile-access",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570446,6 +570589,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cowork-and-chat-are-one-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570489,6 +570633,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cowork-artifacts-replace-live-artifacts",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570532,6 +570677,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cowork-built-in-browser",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570575,6 +570721,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cowork-edr-sensors-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570618,6 +570765,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cowork-on-web-and-mobile",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570661,6 +570809,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/creative-tool-connectors",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570704,6 +570853,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/custom-roles-admin-permissions",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570747,6 +570897,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/custom-roles-connector-permissions",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570786,6 +570937,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/custom-roles-owner-access",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570825,6 +570977,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/customer-managed-keys-claude-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570864,6 +571017,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/customer-managed-keys-claude-platform",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570903,6 +571057,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/cyber-verification-program-tiers",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570946,6 +571101,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/design-and-slides-in-claude-desktop-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -570989,6 +571145,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/designs-decks-docs-in-any-conversation",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571032,6 +571189,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/desktop-admin-controls",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571075,6 +571233,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/desktop-enterprise-admin-console-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571118,6 +571277,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/desktop-local-network",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571161,6 +571321,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/docs-slides-design-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571204,6 +571365,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/earlier-claude-security-version-retires",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571247,6 +571409,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/economic-index-connector",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571290,6 +571453,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/edit-drafts-in-place",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571333,6 +571497,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-activation-credits",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571372,6 +571537,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-admin-console-adds-products",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571415,6 +571581,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-frontier-safeguards-announced",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571454,6 +571621,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571497,6 +571665,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-managed-authorization-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571540,6 +571709,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-managed-authorization-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571585,6 +571755,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-security-center",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571628,6 +571799,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/enterprise-spend-analytics-and-alerts",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571671,6 +571843,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/everyday-connectors",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571710,6 +571883,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fallbacks-default-mode",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571753,6 +571927,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-fable-5-2",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571796,6 +571971,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-opus-4-7",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571839,6 +572015,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-opus-4-8",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571882,6 +572059,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-opus-4-8-removal",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571925,6 +572103,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-opus-5",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -571968,6 +572147,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572011,6 +572191,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/files-and-skills-apis-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572054,6 +572235,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/financial-advisors-11-connectors",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572104,6 +572286,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/financial-services-agent-templates",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572154,6 +572337,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/gsa-government-discount",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572193,6 +572377,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/haiku-4-5-selector",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572232,6 +572417,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/hipaa-claude-code-cowork-local",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572275,6 +572461,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/hipaa-self-serve",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572318,6 +572505,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/idle-compaction-vs-code-and-desktop",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572361,6 +572549,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/in-app-surveys",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572404,6 +572593,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/inference-hooks-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572447,6 +572637,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/inference-hooks-out-of-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572490,6 +572681,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/install-claude-artifacts-as-apps",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572533,6 +572725,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/interactive-connectors-full-tool",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572578,6 +572771,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/ip-allowlist-self-serve",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572621,6 +572815,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/latest-release-channel-in-claude-desktop",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572660,6 +572855,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/legal-connectors-and-plugins",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572703,6 +572899,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/life-sciences-verification-program",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572746,6 +572943,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/linked-billing-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572785,6 +572983,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-auto-permission-policy",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572828,6 +573027,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-dreaming-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572871,6 +573071,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-dynamic-workflows-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572914,6 +573115,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-memory-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -572957,6 +573159,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-multiagent-outcomes",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573000,6 +573203,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-nvidia-openshell",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573043,6 +573247,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-scheduled-deployments",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573086,6 +573291,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-security-check-in-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573129,6 +573335,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-self-hosted-sandboxes",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573172,6 +573379,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-session-spend-limits",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573215,6 +573423,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/managed-agents-web-domains",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573258,6 +573467,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/marketplace-new-partners",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573297,6 +573507,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mcp-2026-07-28",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573340,6 +573551,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mcp-elicitation",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573383,6 +573595,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573426,6 +573639,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mcp-tunnels-research-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573469,6 +573683,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/memory-across-chat-and-cowork",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573512,6 +573727,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/memory-as-entries",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573555,6 +573771,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/message-threads",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573598,6 +573815,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/messages-128mb",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573641,6 +573859,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/microsoft-365-connector-write-tools",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573686,6 +573905,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/microsoft-365-personal-accounts",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573731,6 +573951,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mid-conversation-effort-and-system-context",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573774,6 +573995,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mid-conversation-system-messages",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573817,6 +574039,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/mid-conversation-tool-changes-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573860,6 +574083,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/model-entitlements-and-defaults",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573905,6 +574129,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/model-hardware-standard-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573948,6 +574173,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/monthly-api-credits-max-team",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -573991,6 +574217,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/monthly-recap-and-break-reminders",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574030,6 +574257,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/monthly-recap-comes-to-phones",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574069,6 +574297,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/network-secrets-for-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574114,6 +574343,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/nonprofits-plugin",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574157,6 +574387,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/opentelemetry-export-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574202,6 +574433,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/oss-scanner",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574247,6 +574479,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/personal-finance-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574290,6 +574523,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/plugins-auto-connect-at-login",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574333,6 +574567,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/plugins-in-chat",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574376,6 +574611,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/plugins-page",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574419,6 +574655,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574462,6 +574699,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/pooled-budgets",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574501,6 +574739,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/project-tags",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574544,6 +574783,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/publish-to-organization-library",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574587,6 +574827,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/python-sdk-1-0",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574630,6 +574871,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/record-a-skill",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574673,6 +574915,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/refusal-stop-details",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574716,6 +574959,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/salesforce-in-claude-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574759,6 +575003,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/sdk-browser-computer-use-classes",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574802,6 +575047,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574845,6 +575091,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/share-plugins",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574888,6 +575135,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/share-projects-and-skills-with-groups",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574931,6 +575179,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/share-threads-by-link",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -574974,6 +575223,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/sign-out-everywhere",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575017,6 +575267,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/skill-and-plugin-security-scanning-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=16",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575060,6 +575311,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/smart-reports-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575103,6 +575355,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/smart-reports-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575146,6 +575399,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/sonnet-4-and-opus-4-retired",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575189,6 +575443,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/sonnet-5-5-cache-read-price-cut",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575232,6 +575487,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/spend-limits-api",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575275,6 +575531,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/tag-skills-analytics",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575318,6 +575575,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/team-plan-for-scientists",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575357,6 +575615,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/team-plan-two-seats",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575396,6 +575655,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/thinking-tokens-in-usage",
     "discovered_via": [
+      "https://claude.com/changelog?page=19",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575439,6 +575699,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/tools-in-mid-conversation-system-messages",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575482,6 +575743,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/trusted-devices-remote-control",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575525,6 +575787,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/ultra-plan",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575564,6 +575827,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/unified-claude-desktop-on-by-default",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575607,6 +575871,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/unified-claude-enterprise-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575650,6 +575915,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/unified-claude-enterprise-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575693,6 +575959,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/unified-claude-on-by-default-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575736,6 +576003,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/unified-claude-team-plans",
     "discovered_via": [
+      "https://claude.com/changelog?page=8",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575779,6 +576047,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/us-only-inference-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575818,6 +576087,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/usage-cost-analytics-api",
     "discovered_via": [
+      "https://claude.com/changelog?page=10",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575861,6 +576131,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/voice-mode-models-tools-languages",
     "discovered_via": [
+      "https://claude.com/changelog?page=17",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575906,6 +576177,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/workbench-is-now-playground",
     "discovered_via": [
+      "https://claude.com/changelog?page=15",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -575951,6 +576223,7 @@
     "first_seen_at": "2026-12-04T12:12:03+00:00",
     "url": "https://claude.com/changelog/workload-identity-federation",
     "discovered_via": [
+      "https://claude.com/changelog?page=20",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -576213,6 +576486,7 @@
     "first_seen_at": "2026-12-05T00:35:47+00:00",
     "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -576773,6 +577047,7 @@
     "first_seen_at": "2026-12-05T04:27:26+00:00",
     "url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -576939,6 +577214,7 @@
     "first_seen_at": "2026-12-06T00:30:36+00:00",
     "url": "https://claude.com/changelog/claude-in-apple-foundation-models",
     "discovered_via": [
+      "https://claude.com/changelog?page=18",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577309,6 +577585,7 @@
     "first_seen_at": "2026-12-08T08:18:00+00:00",
     "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577634,6 +577911,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/claude-tag-group-dms",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577677,6 +577955,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577720,6 +577999,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/claude-via-aws-ai-factories",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577763,6 +578043,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577806,6 +578087,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -577849,6 +578131,7 @@
     "first_seen_at": "2026-12-09T00:42:49+00:00",
     "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579200,6 +579483,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/async-tools-keep-claude-working",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579243,6 +579527,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/centralized-management-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579282,6 +579567,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/explore-is-now-in-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579325,6 +579611,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/ip-allowlist-api-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579364,6 +579651,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579403,6 +579691,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/security-center-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -579446,6 +579735,7 @@
     "first_seen_at": "2026-12-10T07:34:39+00:00",
     "url": "https://claude.com/changelog/unified-claude-works-with-cmek",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -580806,6 +581096,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/add-connectors-from-your-terminal",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -580849,6 +581140,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/admins-can-now-audit-connectors",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -580892,6 +581184,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -580935,6 +581228,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/auto-mode-for-custom-tools",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -580978,6 +581272,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581021,6 +581316,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/claude-duet-pays-with-link",
     "discovered_via": [
+      "https://claude.com/changelog?page=11",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581064,6 +581360,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/claude-for-intune",
     "discovered_via": [
+      "https://claude.com/changelog?page=12",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581103,6 +581400,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581142,6 +581440,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/code-review-follows-review-md",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581185,6 +581484,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581228,6 +581528,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/cyber-verification-program-constrained-product-applications",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581271,6 +581572,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/github-org-link-limits",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581314,6 +581616,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/local-folders-in-cloud-sessions",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581357,6 +581660,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/lock-effort-level",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581400,6 +581704,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581443,6 +581748,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/vs-code-new-look",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -581486,6 +581792,7 @@
     "first_seen_at": "2026-12-11T02:57:04+00:00",
     "url": "https://claude.com/changelog/workload-authorization-grant-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582344,6 +582651,7 @@
     "first_seen_at": "2026-12-11T12:06:58+00:00",
     "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582387,6 +582695,7 @@
     "first_seen_at": "2026-12-11T12:06:58+00:00",
     "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582430,6 +582739,7 @@
     "first_seen_at": "2026-12-11T12:06:58+00:00",
     "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582906,6 +583216,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/code-mode-on-cloud-providers",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582949,6 +583260,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/desktop-3p-built-in-browser",
     "discovered_via": [
+      "https://claude.com/changelog?page=13",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -582992,6 +583304,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/desktop-3p-session-retention",
     "discovered_via": [
+      "https://claude.com/changelog?page=14",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -583035,6 +583348,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/dispatch-is-now-retired",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -583078,6 +583392,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/docs-export-any-access",
     "discovered_via": [
+      "https://claude.com/changelog?page=6",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -583121,6 +583436,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/project-tags-admin-api-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -583164,6 +583480,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -583207,6 +583524,7 @@
     "first_seen_at": "2026-12-12T02:36:51+00:00",
     "url": "https://claude.com/changelog/status-page-uptime-from-requests",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -587606,6 +587924,7 @@
     "first_seen_at": "2026-12-14T02:52:34+00:00",
     "url": "https://claude.com/changelog/also-shipped-december-7-2026",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -587651,6 +587970,7 @@
     "first_seen_at": "2026-12-14T09:03:22+00:00",
     "url": "https://claude.com/changelog/charts-in-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=7",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -587694,6 +588014,7 @@
     "first_seen_at": "2026-12-14T09:03:22+00:00",
     "url": "https://claude.com/changelog/new-menu-in-organization-settings",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -587733,6 +588054,7 @@
     "first_seen_at": "2026-12-14T09:03:22+00:00",
     "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588299,6 +588621,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/auto-model-router-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588344,6 +588667,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/claude-design-built-into-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588387,6 +588711,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588432,6 +588757,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/delete-claude-tag-sessions",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588471,6 +588797,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/desktop-sharepoint-onenote",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588514,6 +588841,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/desktop-two-new-inference-providers",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588553,6 +588881,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/home-in-organization-settings",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588592,6 +588921,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588631,6 +588961,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588674,6 +589005,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/move-chats-into-projects",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588717,6 +589049,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/plugins-api-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588760,6 +589093,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/request-full-microsoft-365-files",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588803,6 +589137,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/suspend-session-deletion-ends-december-17",
     "discovered_via": [
+      "https://claude.com/changelog?page=9",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -588846,6 +589181,7 @@
     "first_seen_at": "2026-12-15T06:03:01+00:00",
     "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -589169,7 +589505,7 @@
     ],
     "feed_published_at": "2026-12-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-27T00:33:49+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "modified_at": "2026-12-22",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
     "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
@@ -589186,7 +589522,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-    "last_checked_at": "2026-12-27T00:33:51+00:00",
+    "last_checked_at": "2026-12-27T01:27:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -590345,6 +590681,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590384,6 +590721,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/claude-profiles-on-max-plans",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590423,6 +590761,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/desktop-turn-off-memory",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590466,6 +590805,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590516,6 +590856,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590559,6 +590900,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -590602,6 +590944,7 @@
     "first_seen_at": "2026-12-16T03:38:27+00:00",
     "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -593744,6 +594087,7 @@
     "first_seen_at": "2026-12-16T10:16:09+00:00",
     "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -593993,6 +594337,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594036,6 +594381,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594079,6 +594425,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/claude-for-word-redlining",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594122,6 +594469,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594165,6 +594513,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594208,6 +594557,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594251,6 +594601,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594294,6 +594645,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/security-center-covers-microsoft-365",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -594337,6 +594689,7 @@
     "first_seen_at": "2026-12-17T03:20:31+00:00",
     "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -595792,6 +596145,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -595835,6 +596189,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -595878,6 +596233,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -595921,6 +596277,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -595964,6 +596321,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/connect-multiple-google-accounts",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -596007,6 +596365,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/dictate-with-quick-write",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -596050,6 +596409,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -596093,6 +596453,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
     "discovered_via": [
+      "https://claude.com/changelog?page=5",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -596136,6 +596497,7 @@
     "first_seen_at": "2026-12-18T01:47:31+00:00",
     "url": "https://claude.com/changelog/smart-reports-mcp",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597762,6 +598124,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/auto-mode-changes-february-16",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597805,6 +598168,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/claude-finds-verification-codes",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597848,6 +598212,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597887,6 +598252,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/government-usage-and-spend-views",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597930,6 +598296,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -597969,6 +598336,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/project-tags-is-now-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598012,6 +598380,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598057,6 +598426,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/request-work-in-voice-mode",
     "discovered_via": [
+      "https://claude.com/changelog?page=4",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598100,6 +598470,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598143,6 +598514,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598186,6 +598558,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/web-search-on-by-default",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -598229,6 +598602,7 @@
     "first_seen_at": "2026-12-19T02:18:15+00:00",
     "url": "https://claude.com/changelog/your-library",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -599278,6 +599652,7 @@
     "first_seen_at": "2026-12-19T06:25:48+00:00",
     "url": "https://claude.com/changelog/files-now-work-with-connectors",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -599321,6 +599696,7 @@
     "first_seen_at": "2026-12-19T06:25:48+00:00",
     "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -599364,6 +599740,7 @@
     "first_seen_at": "2026-12-19T06:25:48+00:00",
     "url": "https://claude.com/changelog/personal-finance-privacy-mode",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -599545,6 +599922,7 @@
     "first_seen_at": "2026-12-20T01:16:40+00:00",
     "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
     "discovered_via": [
+      "https://claude.com/changelog?page=2",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -599584,6 +599962,7 @@
     "first_seen_at": "2026-12-20T23:44:59+00:00",
     "url": "https://claude.com/changelog/also-shipped-december-14-2026",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600366,6 +600745,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600409,6 +600789,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/better-time-estimates",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600452,6 +600833,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600491,6 +600873,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600534,6 +600917,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600573,6 +600957,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600616,6 +601001,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/design-3d-parts-in-claude",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600659,6 +601045,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/structured-outputs-v2",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -600702,6 +601089,7 @@
     "first_seen_at": "2026-12-22T04:00:05+00:00",
     "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -603040,6 +603428,7 @@
     "first_seen_at": "2026-12-23T01:34:12+00:00",
     "url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -603083,6 +603472,7 @@
     "first_seen_at": "2026-12-23T01:34:12+00:00",
     "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -603126,6 +603516,7 @@
     "first_seen_at": "2026-12-23T01:34:12+00:00",
     "url": "https://claude.com/changelog/eval-builder-for-code-review-beta",
     "discovered_via": [
+      "https://claude.com/changelog?page=3",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -603169,6 +603560,7 @@
     "first_seen_at": "2026-12-23T01:34:12+00:00",
     "url": "https://claude.com/changelog/projects-can-message-each-other",
     "discovered_via": [
+      "https://claude.com/changelog",
       "https://claude.com/sitemap.xml"
     ],
     "aliases": [],
@@ -603772,7 +604164,7 @@
     ],
     "title": "A sonnet for another machine",
     "aliases": [],
-    "last_attempt_at": "2026-12-27T00:33:43+00:00",
+    "last_attempt_at": "2026-12-27T01:27:11+00:00",
     "published_at": "2026-12-23",
     "date_source": "official_feed",
     "modified_at": null,
@@ -603794,7 +604186,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "last_checked_at": "2026-12-27T00:33:47+00:00",
+    "last_checked_at": "2026-12-27T01:27:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -603808,7 +604200,7 @@
     "first_archived_at": "2026-12-24T02:02:38+00:00",
     "content_updated_at": "2026-12-24T02:02:38+00:00",
     "path": "articles/openai/2026/4fab33da78714cc20d4d",
-    "sitemap_lastmod": "2026-12-27T00:30:23.366Z",
+    "sitemap_lastmod": "2026-12-27T01:23:02.003Z",
     "feed_published_at": "2026-12-23",
     "page_published_at": "2026-12-23",
     "classification_input_hash": "7b913091fec0607c9806fcf923965c0e808d4ee41b892cd7ead6c4182d9e84d6"

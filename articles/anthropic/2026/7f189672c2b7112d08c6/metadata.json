@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-11T02:57:04+00:00",
   "url": "https://claude.com/changelog/lock-effort-level",
   "discovered_via": [
+    "https://claude.com/changelog?page=5",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

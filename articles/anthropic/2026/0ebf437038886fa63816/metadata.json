@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-04T12:12:03+00:00",
   "url": "https://claude.com/changelog/plugins-auto-connect-at-login",
   "discovered_via": [
+    "https://claude.com/changelog?page=9",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

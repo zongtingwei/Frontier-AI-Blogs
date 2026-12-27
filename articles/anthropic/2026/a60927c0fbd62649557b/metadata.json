@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-19T02:18:15+00:00",
   "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
   "discovered_via": [
+    "https://claude.com/changelog",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],

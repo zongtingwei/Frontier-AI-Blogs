@@ -6,6 +6,7 @@
   "first_seen_at": "2026-12-09T00:42:49+00:00",
   "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
   "discovered_via": [
+    "https://claude.com/changelog?page=5",
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
