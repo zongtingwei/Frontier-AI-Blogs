@@ -162884,7 +162884,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-12-19T07:22:35+00:00",
+    "last_checked_at": "2026-12-27T01:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -163174,7 +163174,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:24+00:00",
-    "last_checked_at": "2026-12-22T04:03:27+00:00",
+    "last_checked_at": "2026-12-27T01:04:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/hhh-robots",
@@ -163202,7 +163202,7 @@
       ],
       "evidence": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-05T01:12:58+00:00"
     }
   },
   "926f8b730f7cf3f8eba6": {
@@ -553432,7 +553432,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:28:27+00:00",
-    "last_checked_at": "2026-12-12T02:53:39+00:00",
+    "last_checked_at": "2026-12-27T01:04:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/QwenLM/Qwen3Guard/blob/main/README.md",
@@ -585609,7 +585609,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:42+00:00",
-    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-27T01:04:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/README.md",
@@ -599475,9 +599475,9 @@
     "publication_label": null,
     "date_source": null,
     "path": "articles/google/undated/57ee0af1842494df2836",
-    "content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
-    "file_hash": "6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d",
-    "file_path": "files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf",
+    "content_hash": "13ee43a6a0c85fcd2875dab5d814d87f9fd3b10880781363cc8617bcce58c2ec",
+    "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
+    "file_path": "files/065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180.pdf",
     "pages": 81,
     "extraction_quality": {
       "pages": 81,
@@ -599489,39 +599489,45 @@
         "content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
         "path": "files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf",
         "archived_at": "2026-12-19T07:22:54+00:00"
+      },
+      {
+        "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
+        "content_hash": "13ee43a6a0c85fcd2875dab5d814d87f9fd3b10880781363cc8617bcce58c2ec",
+        "path": "files/065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180.pdf",
+        "archived_at": "2026-12-27T01:04:49+00:00"
       }
     ],
-    "word_count": 16839,
+    "word_count": 17534,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-12-19T02:23:14+00:00",
     "first_archived_at": "2026-12-19T07:22:54+00:00",
-    "last_checked_at": "2026-12-19T07:22:54+00:00",
+    "last_checked_at": "2026-12-27T01:04:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
     ],
     "ownership": {
       "version": 1,
-      "file_hash": "6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d",
+      "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
       "publisher": "google",
       "authors": [
         "google"
       ],
       "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-19T07:08:13+00:00"
+      "checked_at": "2026-12-27T01:04:49+00:00"
     },
-    "content_updated_at": "2026-12-19T07:22:54+00:00",
+    "content_updated_at": "2026-12-27T01:04:49+00:00",
     "tags": [
       "llm"
     ],
     "tag_evidence": {
-      "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+      "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini Helium."
     },
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-12-19T07:22:54+00:00",
-    "classification_input_hash": "2b5da417c4a5140fb0fff3e738b9cdf5da117f27416dede3a42f1b5b9204cf2a"
+    "file_updated_at": "2026-12-27T01:04:49+00:00",
+    "classification_input_hash": "bb4e3e3fb3f6c53abb45521bea0e29c8d18c3dfc2cfeee286d2ef781478894f6"
   },
   "6df9cdc6cd2ffe8bb0f2": {
     "id": "6df9cdc6cd2ffe8bb0f2",
@@ -603990,5 +603996,76 @@
     "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-12-24T02:28:13+00:00",
     "classification_input_hash": "8e34268687da24a586d8829cb89968f89546a031a4f5c722f36ea3d7de7cb6aa"
+  },
+  "9b0d9ef81020bc90fe14": {
+    "id": "9b0d9ef81020bc90fe14",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "HyDeNovo-1.0 Technical Report",
+    "description": null,
+    "url": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+    "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+    "aliases": [
+      "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf"
+    ],
+    "published_at": "2026-12-22",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2026/9b0d9ef81020bc90fe14",
+    "content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
+    "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+    "file_path": "files/64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79.pdf",
+    "pages": 90,
+    "extraction_quality": {
+      "pages": 90,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+        "content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
+        "path": "files/64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79.pdf",
+        "archived_at": "2026-12-27T01:04:42+00:00"
+      }
+    ],
+    "word_count": 46260,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-27T01:03:17+00:00",
+    "first_archived_at": "2026-12-27T01:04:42+00:00",
+    "last_checked_at": "2026-12-27T01:04:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-27T00:48:43+00:00"
+    },
+    "content_updated_at": "2026-12-27T01:04:42+00:00",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "A molecular tokenizer learns to encode residue identity and local geometry using signals from sequence and structure models. The generative ﬂow updates positions and vectors together",
+      "life-sciences": "The benchmark covers 168 target conditions with 200 attempts each. It includes 24 proteins with two inputs each (backbone and all atoms), 77 small molecules, 37 catalytic motifs and three DNA duplexes"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-27T01:04:42+00:00",
+    "classification_input_hash": "14c925cabf0ce0f0dea2f2e28424b36c1bac7b01c2e956513c5f975d489f9766"
   }
 }

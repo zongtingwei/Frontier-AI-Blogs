@@ -210777,22 +210777,22 @@
     }
   },
   "57ee0af1842494df2836": {
-    "input_hash": "2b5da417c4a5140fb0fff3e738b9cdf5da117f27416dede3a42f1b5b9204cf2a",
-    "source_content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
-    "model": "k3.1-pro-highspeed",
+    "input_hash": "bb4e3e3fb3f6c53abb45521bea0e29c8d18c3dfc2cfeee286d2ef781478894f6",
+    "source_content_hash": "13ee43a6a0c85fcd2875dab5d814d87f9fd3b10880781363cc8617bcce58c2ec",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-19T07:16:31+00:00",
+    "checked_at": "2026-12-27T00:55:45+00:00",
     "result": {
       "article_id": "57ee0af1842494df2836",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+        "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini Helium."
       },
-      "reason": "This is a detailed model safety and security report covering training, inference safeguards, alignment, agent behavior, cybersecurity capabilities, prompt injection, hallucination, and robotics evaluations. Under the report policy, its CBRN, health, and mental-health evaluations are general-model safety and capability assessments, not life-sciences research; coding benchmarks likewise do not make productivity a primary subject."
+      "reason": "General-model safety/security report: frontier capability evaluations (biological and cyber CCL testing, misuse safeguards, jailbreak robustness), CoT transparency and alignment assessments, prompt injection defenses, and cyber defense benchmarks. The HealthBench, mental health, and biosecurity sections assess the general model's capabilities/safeguards per report-specific policy, not a dedicated life-sciences topic; cyber defense capabilities are technical model work, not productivity workflows."
     }
   },
   "6df9cdc6cd2ffe8bb0f2": {
@@ -212041,6 +212041,27 @@
         "llm": "The model generates new audio from text and does not support editing existing audio recordings."
       },
       "reason": "The system card substantively describes a text-to-audio generative model, its training data, safety classifiers, policy evaluations, and audio watermarking. Creative applications are only briefly introduced rather than developed into productivity workflows, and there is no life-sciences subject."
+    }
+  },
+  "9b0d9ef81020bc90fe14": {
+    "input_hash": "14c925cabf0ce0f0dea2f2e28424b36c1bac7b01c2e956513c5f975d489f9766",
+    "source_content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-27T00:56:21+00:00",
+    "result": {
+      "article_id": "9b0d9ef81020bc90fe14",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "A molecular tokenizer learns to encode residue identity and local geometry using signals from sequence and structure models. The generative ﬂow updates positions and vectors together",
+        "life-sciences": "The benchmark covers 168 target conditions with 200 attempts each. It includes 24 proteins with two inputs each (backbone and all atoms), 77 small molecules, 37 catalytic motifs and three DNA duplexes"
+      },
+      "reason": "The report substantively covers a generative model's architecture, training, preference optimization, inference, and evaluation. Its primary research purpose is computational biomolecular design across proteins, ligands, catalytic motifs, and DNA, so both llm and life-sciences apply. Workplace productivity is not a subject."
     }
   }
 }

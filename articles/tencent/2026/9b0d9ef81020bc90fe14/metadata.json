@@ -1,0 +1,71 @@
+{
+  "id": "9b0d9ef81020bc90fe14",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "HyDeNovo-1.0 Technical Report",
+  "description": null,
+  "url": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+  "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+  "aliases": [
+    "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf"
+  ],
+  "published_at": "2026-12-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2026/9b0d9ef81020bc90fe14",
+  "content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
+  "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+  "file_path": "files/64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79.pdf",
+  "pages": 90,
+  "extraction_quality": {
+    "pages": 90,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+      "content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
+      "path": "files/64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79.pdf",
+      "archived_at": "2026-12-27T01:04:42+00:00"
+    }
+  ],
+  "word_count": 46260,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-27T01:03:17+00:00",
+  "first_archived_at": "2026-12-27T01:04:42+00:00",
+  "last_checked_at": "2026-12-27T01:04:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-27T00:48:43+00:00"
+  },
+  "content_updated_at": "2026-12-27T01:04:42+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "A molecular tokenizer learns to encode residue identity and local geometry using signals from sequence and structure models. The generative ﬂow updates positions and vectors together",
+    "life-sciences": "The benchmark covers 168 target conditions with 200 attempts each. It includes 24 proteins with two inputs each (backbone and all atoms), 77 small molecules, 37 catalytic motifs and three DNA duplexes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-27T01:04:42+00:00",
+  "classification_input_hash": "14c925cabf0ce0f0dea2f2e28424b36c1bac7b01c2e956513c5f975d489f9766"
+}

@@ -18,9 +18,9 @@
   "publication_label": null,
   "date_source": null,
   "path": "articles/google/undated/57ee0af1842494df2836",
-  "content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
-  "file_hash": "6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d",
-  "file_path": "files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf",
+  "content_hash": "13ee43a6a0c85fcd2875dab5d814d87f9fd3b10880781363cc8617bcce58c2ec",
+  "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
+  "file_path": "files/065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180.pdf",
   "pages": 81,
   "extraction_quality": {
     "pages": 81,
@@ -32,37 +32,43 @@
       "content_hash": "926bd6c670cfd5c3a569f892b6de4cffe6151a4f6124ab99240607772b9c20b3",
       "path": "files/6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d.pdf",
       "archived_at": "2026-12-19T07:22:54+00:00"
+    },
+    {
+      "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
+      "content_hash": "13ee43a6a0c85fcd2875dab5d814d87f9fd3b10880781363cc8617bcce58c2ec",
+      "path": "files/065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180.pdf",
+      "archived_at": "2026-12-27T01:04:49+00:00"
     }
   ],
-  "word_count": 16839,
+  "word_count": 17534,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-19T02:23:14+00:00",
   "first_archived_at": "2026-12-19T07:22:54+00:00",
-  "last_checked_at": "2026-12-19T07:22:54+00:00",
+  "last_checked_at": "2026-12-27T01:04:49+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d",
+    "file_hash": "065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-19T07:08:13+00:00"
+    "checked_at": "2026-12-27T01:04:49+00:00"
   },
-  "content_updated_at": "2026-12-19T07:22:54+00:00",
+  "content_updated_at": "2026-12-27T01:04:49+00:00",
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "CoT monitoring is one of our most effective mechanisms for detecting misalignment."
+    "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini Helium."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-19T07:22:54+00:00",
-  "classification_input_hash": "2b5da417c4a5140fb0fff3e738b9cdf5da117f27416dede3a42f1b5b9204cf2a"
+  "file_updated_at": "2026-12-27T01:04:49+00:00",
+  "classification_input_hash": "bb4e3e3fb3f6c53abb45521bea0e29c8d18c3dfc2cfeee286d2ef781478894f6"
 }

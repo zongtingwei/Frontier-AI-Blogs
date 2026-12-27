@@ -1,14 +1,32 @@
 {
-  "checked_at": "2026-12-27T00:37:20+00:00",
-  "scope": "blogs",
-  "total": 10490,
-  "reviewed": 10490,
+  "checked_at": "2026-12-27T01:08:27+00:00",
+  "scope": "all",
+  "total": 11327,
+  "reviewed": 11327,
   "pending": 0,
-  "changed": 0,
+  "changed": 2,
   "topics": {
-    "llm": 3062,
-    "productivity": 6462,
-    "life-sciences": 480
+    "llm": 3686,
+    "productivity": 6566,
+    "life-sciences": 546
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "57ee0af1842494df2836",
+      "title": "Gemini Helium Safety & Security Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9b0d9ef81020bc90fe14",
+      "title": "HyDeNovo-1.0 Technical Report",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    }
+  ]
 }

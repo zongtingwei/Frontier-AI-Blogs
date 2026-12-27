@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/tencent/reports.md)
 
-**16 reports** · PDFs, original text and bilingual summaries
+**17 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://hunyuan.tencent.com/)
 
@@ -32,10 +32,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 7 reports</summary>
+<summary><strong>2026</strong> · 8 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-22 | [HyDeNovo-1.0 Technical Report](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/files/64872cc6773254257441bb33fd08467c1e6bdd071bca3cbd22f93c16907b5e79.pdf?raw=1) |
 | 2026-12-08 | [Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations](../../../articles/tencent/2026/a9b0164f5709f7e7a846/README.en.md) | LLMs | [PDF](../../../articles/tencent/2026/a9b0164f5709f7e7a846/files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf?raw=1) |
 | 2026-10-15 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/README.en.md) | LLMs | [PDF](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/files/ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23.pdf?raw=1) |
 | 2026-09-01 | [Tencent Hunyuan report: When larger batches help scale LLM reinforcement learning](../../../articles/tencent/2026/16bf66f0deec3129fae3/README.en.md) | LLMs | [PDF](../../../articles/tencent/2026/16bf66f0deec3129fae3/files/4b9e1bce794a3f883c9e21115d002e557c4a0b4555fbca1fe914ec16c3f425be.pdf?raw=1) |
