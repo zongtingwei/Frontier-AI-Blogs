@@ -30,6 +30,8 @@ Based on engineering's results, 1Password's leadership team is expanding access 
 
 “What’s been really eye-opening for a lot of our engineers is shortening the lifecycle between planning and being able to see a feature in production.”
 
+## One-shotting new features with Codex
+
 1Password is using Codex to move ideas from planning to implementation faster, helping engineers turn well-defined user stories into working features.
 
 “Previously, you would go into a project, think about how to break it down into different sprints, and assign different sprints to engineering scrum teams,” explains Nancy Wang, CTO at 1Password. “With Codex, you can actually one-shot, going from an idea to a prototype to a feature that works fully in production.”
@@ -40,6 +42,8 @@ This work has resulted in numerous new features, both internal tools and custome
 
 1Password gives Codex room to work autonomously inside clearly defined engineering and security boundaries. “Codex will actually break the requested feature down into functional specs and build a near-final prototype that then we can hand to our systems engineers to build into our backend,” Wang says. This approach reduced handoff time and improved engineering productivity. Engineers are writing code faster and spending less time on the handoffs between planning, implementation, and review.
 
+## Codex across the software delivery lifecycle
+
 Codex touches every step from planning to production:
 
 - Planning and technical design: Turns requests into specs, dependency checks, and work items.
@@ -48,6 +52,8 @@ Codex touches every step from planning to production:
 - Testing and release readiness: Runs acceptance criteria and automated tests in parallel with other work.
 - Security and access: Ties into 1Password's internal AppSec harness; secret references keep plaintext credentials out of model context.
 - Production investigation: Pulls evidence across incident management, telemetry, source control, paging, and feature flags.
+
+## Results at a glance
 
 ![1Password modeled annual engineering capacity value with Codex: $783,750. Model assumptions are provided in the caption.](https://images.ctfassets.net/kftzwdyauwt9/1Yw8uIdULnssM69f1VakL3/5c50a23cd7bb8e5325c5138ec2d1595b/1password-results-requested.png?w=3840&q=90&fm=webp)
 
@@ -59,6 +65,8 @@ For a defect spanning more than 10 microservices, investigation time fell from a
 
 “If we can actually speed up that feedback loop between customer feedback and making quick changes in our UI, that’s going to really unlock a lot of things for the business.”
 
+## Maintaining security as the speed of development rises
+
 1Password is also rolling out OpenAI tools to finance, marketing, and other teams, where the chat interface has become second nature.
 
 For 1Password, its security model is a design requirement for adoption, not a control to add after usage expands. “We have a very stringent security posture in terms of how we build products,” Wang says. Any product that touches credentials or secrets, for example, needs to adhere to a zero-knowledge architecture designed so that only the customer can decrypt and access their sensitive data.
@@ -66,6 +74,8 @@ For 1Password, its security model is a design requirement for adoption, not a co
 1Password implements that principle by keeping secret references, rather than credentials, in repositories. When Codex calls an approved internal tool, 1Password resolves and injects the credential at the point of action, so the plaintext value never enters the model context.
 
 To further strengthen security, 1Password engineers have also taken the company's security policies and “baked that into reusable AppSec skills,” allowing the company's standards to travel with the development workflow, Wang explains. “That's been a game changer.”
+
+## What's next
 
 Wang and the 1Password team see software production becoming more accessible in the near future through “democratized building”: more roles can build software. If the first wave was about engineers becoming AI-assisted builders, Wang says, “We're now squarely in the second wave. Everyone in product, design, research, and development is becoming builders. PMs are starting to ship products, and designers are starting to ship front-end code.”
 

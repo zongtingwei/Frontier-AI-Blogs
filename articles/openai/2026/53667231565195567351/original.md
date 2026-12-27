@@ -38,7 +38,7 @@ Set `OPENAI_API_KEY` to a key from a project with Agents API access. Follow the 
 async def create_agent(client: AsyncOpenAI):
     return await client.beta.agents.create(
         name="Personal assistant",
-        model="gpt-6.2-astra",
+        model="gpt-6.3-astra",
         experimental={"time_awareness": True},
         instructions=(
             "You are a personal assistant. Deliver useful, well-sourced answers "
@@ -210,7 +210,7 @@ client = AsyncOpenAI(max_retries=0)
 async def create_agent(client: AsyncOpenAI):
     return await client.beta.agents.create(
         name="Personal assistant",
-        model="gpt-6.2-astra",
+        model="gpt-6.3-astra",
         experimental={"time_awareness": True},
         instructions=(
             "You are a personal assistant. Deliver useful, well-sourced answers "
@@ -509,7 +509,7 @@ async def start_response(input_items, previous_response_id, delivery_cutoff):
         raise TimeoutError
     current_time = datetime.now(UTC).isoformat(timespec="seconds")
     return await client.responses.create(
-        model="gpt-6.2-astra",
+        model="gpt-6.3-astra",
         instructions=instructions,
         tools=tools,
         previous_response_id=previous_response_id,
