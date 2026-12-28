@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-28T00:40:36+00:00",
-  "scope": "blogs",
-  "total": 10491,
-  "reviewed": 10491,
+  "checked_at": "2026-12-28T00:52:19+00:00",
+  "scope": "all",
+  "total": 11328,
+  "reviewed": 11328,
   "pending": 0,
   "changed": 1,
   "topics": {
-    "llm": 3064,
-    "productivity": 6463,
-    "life-sciences": 481
+    "llm": 3688,
+    "productivity": 6567,
+    "life-sciences": 547
   },
   "changes": [
     {
-      "article_id": "626a9cf1fa76876d35b8",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "article_id": "48080cce0db50aec8d61",
+      "title": "Model Card and Evaluations for Claude Models",
       "before": [],
       "after": [
         "llm"
