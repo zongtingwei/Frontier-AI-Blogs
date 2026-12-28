@@ -41,10 +41,15 @@
   "last_error": null,
   "etag": "\"-o7ysw\"",
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-28T00:05:54+00:00",
   "content_updated_at": "2026-12-28T00:05:54+00:00",
-  "path": "articles/google/2026/626a9cf1fa76876d35b8"
+  "path": "articles/google/2026/626a9cf1fa76876d35b8",
+  "classification_input_hash": "8a636bf8f77e89afe14b744c6a1707f4b8261df7fb965c51b9e042c6552a4e03"
 }

@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 971 篇中文摘要。
+共 972 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 366 |
+| [2026](#2026) | 367 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,14 @@
 ## 2026
 
 <details>
-<summary>查看 366 篇博客</summary>
+<summary>查看 367 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 40）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 41）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;27 | [Gemini 专用密码分析防护措施](../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
 | 2026&#8209;12&#8209;22 | [Google DeepMind 副总裁访谈：Gemini 后训练如何重回前沿](../../../articles/google/2026/c05100c725de54f9b182/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) |
 | 2026&#8209;12&#8209;22 | [Google DeepMind 为 AI agent 引入实时安全监督机制](../../../articles/google/2026/570a1880712614bb46bf/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents) |
 | 2026&#8209;12&#8209;21 | [Google DeepMind 安全监督代理：AI agent 实时安全防护的早期评估](../../../articles/google/2026/405742c61e44c0a92470/README.md) | [↗](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents) |
@@ -59,15 +60,15 @@
 | 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 系列提升实时与批量转写](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) |
 | 2026&#8209;12&#8209;09 | [Google AI Ultra 试点接入符合条件的第三方编程代理](../../../articles/google/2026/e472e806ce2378d49626/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) |
 | 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
-| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–40 / 40）</strong> · 15 篇</summary>
+<summary><strong>2026-12（26–41 / 41）</strong> · 16 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型发布：分层编辑与精准创作控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |

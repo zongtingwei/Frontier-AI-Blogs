@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](../../../../articles/google/2026/626a9cf1fa76876d35b8/original.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | — |
+| 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](../../../../articles/google/2026/626a9cf1fa76876d35b8/README.en.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | [Chinese](../../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) |
 
 </details>
 

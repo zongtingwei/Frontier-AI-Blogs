@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T00:09:54+00:00",
+  "updated_at": "2026-12-28T00:41:03+00:00",
   "catalog_total": 10491,
   "originals_available": 10491,
-  "current_summaries": 10490,
-  "pending_summaries": 1,
+  "current_summaries": 10491,
+  "pending_summaries": 0,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -17,7 +17,7 @@
     },
     "google": {
       "total": 6938,
-      "summarized": 6937
+      "summarized": 6938
     },
     "qwen": {
       "total": 86,
@@ -38,8 +38,8 @@
       "summarized": 481
     },
     "llm": {
-      "total": 3063,
-      "summarized": 3063
+      "total": 3064,
+      "summarized": 3064
     },
     "productivity": {
       "total": 6463,

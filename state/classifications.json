@@ -212073,5 +212073,24 @@
       },
       "reason": "The report substantively covers a generative model's architecture, training, preference optimization, inference, and evaluation. Its primary research purpose is computational biomolecular design across proteins, ligands, catalytic motifs, and DNA, so both llm and life-sciences apply. Workplace productivity is not a subject."
     }
+  },
+  "626a9cf1fa76876d35b8": {
+    "input_hash": "8a636bf8f77e89afe14b744c6a1707f4b8261df7fb965c51b9e042c6552a4e03",
+    "source_content_hash": "a7510168cbb2e66a97a6e3625966f4981f8e83f1e6d21fdf3089c80810df012c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-28T00:40:25+00:00",
+    "result": {
+      "article_id": "626a9cf1fa76876d35b8",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes"
+      },
+      "reason": "Article is centrally about technical AI safety/security: model-level safeguards and usage policy restricting Gemini's use for cryptanalysis, with discussion of permitted defensive uses and false-positive refinement. No productivity workflow or life-sciences content; cryptography is treated as a security topic, not a separate focus category."
+    }
   }
 }

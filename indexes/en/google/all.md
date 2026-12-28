@@ -40,7 +40,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](../../../articles/google/2026/626a9cf1fa76876d35b8/original.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | — |
+| 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](../../../articles/google/2026/626a9cf1fa76876d35b8/README.en.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | [Chinese](../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) |
 | 2026&#8209;12&#8209;22 | [How we got Gemini back to the frontier](../../../articles/google/2026/c05100c725de54f9b182/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) | [Chinese](../../../articles/google/2026/c05100c725de54f9b182/README.md) |
 | 2026&#8209;12&#8209;22 | [GM is building its new in-car OnStar assistant with Google Cloud and Gemini](../../../articles/google/2026/7c1cf0ecc2bfc6454c2c/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq) | [Chinese](../../../articles/google/2026/7c1cf0ecc2bfc6454c2c/README.md) |
 | 2026&#8209;12&#8209;22 | [Bringing real-time security oversight to AI agents](../../../articles/google/2026/570a1880712614bb46bf/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents) | [Chinese](../../../articles/google/2026/570a1880712614bb46bf/README.md) |

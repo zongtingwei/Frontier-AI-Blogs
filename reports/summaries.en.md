@@ -8,7 +8,7 @@
 | :--- | ---: | ---: | ---: |
 | [OpenAI](../indexes/en/openai/README.md) | 1,622 | 1,622 | 1,622 |
 | [Anthropic](../indexes/en/anthropic/README.md) | 1,744 | 1,744 | 1,744 |
-| [Google](../indexes/en/google/README.md) | 6,938 | 6,937 | 6,937 |
+| [Google](../indexes/en/google/README.md) | 6,938 | 6,938 | 6,938 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 86 | 86 | 86 |
 | [Tencent Hunyuan](../indexes/en/tencent/README.md) | 30 | 30 | 30 |
 | [ByteDance Seed](../indexes/en/bytedance/README.md) | 71 | 71 | 71 |
@@ -17,7 +17,7 @@ English and Chinese summaries cover the same content: a summary, practical use, 
 
 | Topic | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| 🧠 LLM research & capabilities | 3,063 | 3,063 | 3,063 |
+| 🧠 LLM research & capabilities | 3,064 | 3,064 | 3,064 |
 | 💼 Work & productivity | 6,463 | 6,463 | 6,463 |
 | 🧬 Biomedicine & life sciences | 481 | 481 | 481 |
 

@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
+| 2026&#8209;12&#8209;27 | [Gemini 专用密码分析防护措施](../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
 
 </details>
 
