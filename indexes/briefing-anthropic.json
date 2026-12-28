@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-27T04:59:37+00:00",
+  "generated_at": "2026-12-28T00:09:29+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-27T04:35:40+00:00",
-    "finished_at": "2026-12-27T04:39:20+00:00",
-    "mode": "daily",
+    "started_at": "2026-12-28T00:04:12+00:00",
+    "finished_at": "2026-12-28T00:06:09+00:00",
+    "mode": "reconcile",
     "status": "success",
-    "discovered": 11327,
-    "archived": 11327,
+    "discovered": 11328,
+    "archived": 11328,
     "pending": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
-    "failures": 0
+    "failures": 0,
+    "full_scan": false
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -178,6 +179,31 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/21d7119216c884aa424c/README.md",
       "summary_en_path": "articles/anthropic/2026/21d7119216c884aa424c/README.en.md"
+    },
+    {
+      "id": "5dbf80efab1a07384d10",
+      "source": "claude",
+      "title": "Projects can now message each other",
+      "description": "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:34:12+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://claude.com/changelog/projects-can-message-each-other",
+      "content_hash": "b4db8a7ebb01e3fb523386b093a6ad809a8244bd343fd810b889dacf36040058",
+      "tags": [],
+      "path": "articles/anthropic/2026/5dbf80efab1a07384d10",
+      "word_count": 71,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/changelog",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5dbf80efab1a07384d10/README.md",
+      "summary_en_path": "articles/anthropic/2026/5dbf80efab1a07384d10/README.en.md"
     },
     {
       "id": "ffed4729e9a09a61da39",
@@ -669,81 +695,6 @@
       "summary_en_path": "articles/anthropic/2026/0ad41c8edc904b8b2856/README.en.md"
     },
     {
-      "id": "5dbf80efab1a07384d10",
-      "source": "claude",
-      "title": "Projects can now message each other",
-      "description": "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.",
-      "published_at": "2026-12-22",
-      "first_seen_at": "2026-12-23T01:34:12+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
-      "canonical_url": "https://claude.com/changelog/projects-can-message-each-other",
-      "content_hash": "b4db8a7ebb01e3fb523386b093a6ad809a8244bd343fd810b889dacf36040058",
-      "tags": [],
-      "path": "articles/anthropic/2026/5dbf80efab1a07384d10",
-      "word_count": 71,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/changelog",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/5dbf80efab1a07384d10/README.md",
-      "summary_en_path": "articles/anthropic/2026/5dbf80efab1a07384d10/README.en.md"
-    },
-    {
-      "id": "d44f6fc84e6274bbe3da",
-      "source": "claude",
-      "title": "You can now choose a model and effort level in Claude Duet",
-      "description": "Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.",
-      "published_at": "2026-12-21",
-      "first_seen_at": "2026-12-22T04:00:05+00:00",
-      "content_updated_at": "2026-12-22T04:01:07+00:00",
-      "canonical_url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
-      "content_hash": "0b043dc5289c4e66d5a8a0c761ee543581fae431efa1477759dafc4463bb79ac",
-      "tags": [],
-      "path": "articles/anthropic/2026/d44f6fc84e6274bbe3da",
-      "word_count": 63,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/changelog",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d44f6fc84e6274bbe3da/README.md",
-      "summary_en_path": "articles/anthropic/2026/d44f6fc84e6274bbe3da/README.en.md"
-    },
-    {
-      "id": "679a6df9f788a238df09",
-      "source": "claude",
-      "title": "Claude Opus 5.6 and data retention",
-      "description": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
-      "published_at": "2026-12-21",
-      "first_seen_at": "2026-12-22T04:00:05+00:00",
-      "content_updated_at": "2026-12-23T01:36:26+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "content_hash": "a30bb0e206185e3edd919bc1922bb273e9ee4d74f40700e803c4d3cbc6d19ff4",
-      "tags": [],
-      "path": "articles/anthropic/2026/679a6df9f788a238df09",
-      "word_count": 251,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/changelog",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/679a6df9f788a238df09/README.md",
-      "summary_en_path": "articles/anthropic/2026/679a6df9f788a238df09/README.en.md"
-    },
-    {
       "id": "0c8cda120d5678536a4a",
       "source": "claude",
       "title": "The Claude Tag guide for startups",
@@ -1094,6 +1045,60 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/386a8c74561f8f539075/README.md",
       "summary_en_path": "articles/anthropic/2026/386a8c74561f8f539075/README.en.md"
+    },
+    {
+      "id": "2324cad272300665f378",
+      "source": "claude",
+      "title": "Transfer files with connectors",
+      "description": "Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.",
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-19T06:25:48+00:00",
+      "content_updated_at": "2026-12-19T06:27:45+00:00",
+      "canonical_url": "https://claude.com/changelog/files-now-work-with-connectors",
+      "content_hash": "5c1ffce3f7ccbb20c39b5622e61c820e0620734004dc04c43e79748713736252",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/2324cad272300665f378",
+      "word_count": 111,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/changelog",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2324cad272300665f378/README.md",
+      "summary_en_path": "articles/anthropic/2026/2324cad272300665f378/README.en.md"
+    },
+    {
+      "id": "177956916e8d6826bb19",
+      "source": "claude",
+      "title": "Have Claude find verification codes on Team plans",
+      "description": "On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.",
+      "published_at": "2026-12-18",
+      "first_seen_at": "2026-12-19T02:18:15+00:00",
+      "content_updated_at": "2026-12-19T02:19:18+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-finds-verification-codes",
+      "content_hash": "6c6c2ffdb086692f37acf2d25aac2d62bcb5e81d230e6e8674efa2b213019271",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/177956916e8d6826bb19",
+      "word_count": 127,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/changelog",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/177956916e8d6826bb19/README.md",
+      "summary_en_path": "articles/anthropic/2026/177956916e8d6826bb19/README.en.md"
     }
   ],
   "report_candidates": [

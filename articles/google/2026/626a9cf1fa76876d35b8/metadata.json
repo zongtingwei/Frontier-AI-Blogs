@@ -1,0 +1,50 @@
+{
+  "id": "626a9cf1fa76876d35b8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-28T00:04:56+00:00",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-27",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "aliases": [],
+  "last_attempt_at": "2026-12-28T00:05:54+00:00",
+  "published_at": "2026-12-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-27",
+  "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "description": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a7510168cbb2e66a97a6e3625966f4981f8e83f1e6d21fdf3089c80810df012c",
+  "word_count": 475,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "last_checked_at": "2026-12-28T00:05:54+00:00",
+  "last_error": null,
+  "etag": "\"-o7ysw\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-28T00:05:54+00:00",
+  "content_updated_at": "2026-12-28T00:05:54+00:00",
+  "path": "articles/google/2026/626a9cf1fa76876d35b8"
+}

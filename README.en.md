@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">6,937 blogs</strong></p>
+<p align="center"><strong data-company="google">6,938 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=google">By&nbsp;year</a></p>
 </td>
 </tr>

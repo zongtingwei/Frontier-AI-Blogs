@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-27T04:59:37+00:00",
+  "generated_at": "2026-12-28T00:09:29+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-27T04:35:40+00:00",
-    "finished_at": "2026-12-27T04:39:20+00:00",
-    "mode": "daily",
+    "started_at": "2026-12-28T00:04:12+00:00",
+    "finished_at": "2026-12-28T00:06:09+00:00",
+    "mode": "reconcile",
     "status": "success",
-    "discovered": 11327,
-    "archived": 11327,
+    "discovered": 11328,
+    "archived": 11328,
     "pending": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
-    "failures": 0
+    "failures": 0,
+    "full_scan": false
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -213,6 +214,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/485b3725f878d0a2ea3e/README.md",
       "summary_en_path": "articles/openai/2026/485b3725f878d0a2ea3e/README.en.md"
+    },
+    {
+      "id": "f0d10c2831494cc6f6ac",
+      "source": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22",
+      "first_seen_at": "2026-12-23T01:33:56+00:00",
+      "content_updated_at": "2026-12-23T01:36:20+00:00",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
+      "tags": [],
+      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
+      "word_count": 489,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
+      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
     },
     {
       "id": "9b8db670bd3ef0297961",
@@ -435,32 +462,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.md",
       "summary_en_path": "articles/openai/2026/0ab9d5e35735983cae7d/README.en.md"
-    },
-    {
-      "id": "f0d10c2831494cc6f6ac",
-      "source": "openai",
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published_at": "2026-12-22",
-      "first_seen_at": "2026-12-23T01:33:56+00:00",
-      "content_updated_at": "2026-12-23T01:36:20+00:00",
-      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "content_hash": "4b112cc788a2992b9eed713050ebf29d428f004e5edbeb9441315e4d59c39cb8",
-      "tags": [],
-      "path": "articles/openai/2026/f0d10c2831494cc6f6ac",
-      "word_count": 489,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.md",
-      "summary_en_path": "articles/openai/2026/f0d10c2831494cc6f6ac/README.en.md"
     },
     {
       "id": "32165ee6af8945a5bd83",
