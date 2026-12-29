@@ -11,34 +11,34 @@ Source: https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4S
 
                          HyDeNovo-1.0 Technical Report
 
-                                                   Hyra Team
+                                                  Hyra Team
 
-                                                    Abstract
-         HyDeNovo-1.0 is a general-purpose model for biomolecular design that jointly gener-
-         ates protein sequences and all-atom structures. It can generate a protein from its length
-         alone, build a scaffold around a catalytic motif or design interfaces with proteins, small
-         molecules and DNA. A generative ﬂow updates each Cα position together with a ﬁxed-
-         length vector encoding residue identity and local geometry. During multimodal pref-
-         erence training, the model learns across tasks with different scoring criteria by com-
-         paring pairs of designs in the same molecular context. On the RFD4-Proteina bench-
-         mark, we evaluated 33,600 designs at 200 attempts per target condition. At least one
-         design met the computational criteria in 167 of 168 conditions. The largest gains over
-         RFD4-Proteina High came in protein interface design. Across 24 targets, HyDeNovo-1.0
-         achieved higher pass rates with both backbone input (32.0% versus 19.3%) and all-atom
-         input (29.2% versus 16.9%). Binding and catalysis require experimental validation.
-            Open source      github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hydenovo
+                                                   Abstract
+        HyDeNovo-1.0 is a general-purpose model for biomolecular design that jointly gener-
+        ates protein sequences and all-atom structures. It can generate a protein from its length
+        alone, build a scaffold around a catalytic motif or design interfaces with proteins, small
+        molecules and DNA. A generative ﬂow updates each Cα position together with a ﬁxed-
+        length vector encoding residue identity and local geometry. Multimodal preference
+        training compares designs for the same molecular context across tasks with different
+        scoring criteria. We evaluated 33,600 designs using AlphaFold 3 (AF3). AF3-based com-
+        putational pass rates give the fraction of all attempts meeting each task’s geometric and,
+        where applicable, conﬁdence thresholds. At 200 attempts per condition, at least one
+        design passed in 167 of 168 conditions. HyDeNovo-1.0 covered all 24 protein targets
+        with either backbone or all-atom input, with pass rates of 32.0% and 29.2%, respectively.
+        Binding and catalysis require experimental validation.
+            Open source     github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hydenovo
 
-a Supplied backbone          b HyDeNovo-1.0 design             c AlphaFold 3 prediction   d Chain interface
-
-
+a Supplied backbone         b HyDeNovo-1.0 design             c AF3 prediction         d Chain interface
 
 
-    A 128 aa   B 87 aa        Sequences and 3D structure            Cα RMSD 0.88 Å          51 interface residues
+
+
+    A 128 aa   B 87 aa       Sequences and 3D structure            Cα RMSD 0.88 Å         51 interface residues
 
 A protein complex in the shape of Hy. a, We used Hy4 (a language model) to generate draft backbone coordinates
 for the helices and connecting loops. b, Given this two-chain backbone in mmCIF format, HyDeNovo-1.0 designed
-both sequences and reﬁned the all-atom structure. c, AlphaFold 3 predicted the complex from the sequences alone.
-We aligned both chains to the design in a single ﬁt. d, Dashes mark possible polar contacts. The count includes all
+both sequences and reﬁned the all-atom structure. c, AF3 predicted the complex from the sequences alone. We
+aligned both chains to the design in a single ﬁt. d, Dashes mark possible polar contacts. The count includes all
 residues with a heavy atom within 4.2 Å of the other chain.
 
 
@@ -62,152 +62,151 @@ sequence and atomic coordinates (Fig. 1b,c).
 
 
 
-                                                           1
+                                                          1
 
 ## Page 2
 
-HyDeNovo-1.0 Technical Report                                                                          Hyra Team
+HyDeNovo-1.0 Technical Report                                                                             Hyra Team
 
 
 
-A design that recovers the intended fold can still place an interface incorrectly. To accommodate different
-measures of success across 126 tasks, multimodal preference training compares designs within the same
-molecular context (Section 2.4).
-We assessed how closely AlphaFold 3 predictions recovered the designed structures. At 200 attempts
-per target, HyDeNovo-1.0 produced more passing designs than RFD4-Proteina High on 19 of 24 protein
-targets for each input type (Fig. 3a,b). At least one design passed the strict test for each of 77 small
-molecules. Clustering designs separately for each ligand yielded 2,215 structural clusters containing a
-pass (Fig. 1d and Table A2).
-We tested whether the model could locate sites after partner removal and whether functional prompts
-yielded designs resembling proteins with the requested annotation.
+A design can recover a fold yet misplace an interface. Multimodal preference training compares designs
+in the same molecular context, allowing each of 126 tasks to use its own criteria (Section 2.4).
+Only HyDeNovo-1.0 covered all 24 protein targets with both backbone and all-atom inputs (Table 2).
+Across the 77 ligand targets, 2,215 structural clusters contained a design that passed the strict test (Fig. 1d
+and Table A2).
+Protein features retained information about binding sites after partner removal. A classiﬁer trained
+without partners located these sites more accurately than one trained on intact complexes. In a separate
+test without multimodal preference training, functional prompts raised the mean score for the requested
+annotation, but we detected no enrichment among structurally similar proteins (Figs. 10 and 11).
 
 Study design
 
-The benchmark covers 168 target conditions with 200 attempts each. It includes 24 proteins with two
-inputs each (backbone and all atoms), 77 small molecules, 37 catalytic motifs and three DNA duplexes
-with ﬁxed and unﬁxed coordinates. The strict and DISCO tests scored the same ligand designs.
+We tested 24 proteins with two inputs each, 77 ligand tasks, 37 catalytic motifs and three DNA duplexes
+with two inputs each (200 attempts per condition, Table 2).
 
 Structural evaluation
 
-AlphaFold 3 (AF3) predicted structures from the proposed sequences and their molecular context. A
-pass required structural agreement within the limits for each task and any speciﬁed conﬁdence or steric
-criteria. Missing scores counted as failures. The ligand results illustrate three complementary measures
-of performance (Tables 2 and A2, Appendix A).
+AF3 (Abramson et al., 2024) predicted structures from the designed sequences and molecular context.
+Root-mean-square deviation (RMSD) measures the displacement of corresponding atoms after align-
+ment. Conﬁdence measures include predicted TM scores for the structure (pTM) or interface (ipTM)
+and predicted aligned error (PAE) between partners. Missing scores count as failures (Appendix O).
 
-Measure               Deﬁnition                                             Strict ligand criterion
-Pass rate             Fraction of all attempts that pass                    4,748 of 15,400 designs (30.8%)
-Target coverage       Number of targets with a passing design, out of all   77 of 77 ligands
-                      targets tested
-Cluster yield         Number of structural clusters containing a pass       2,215 clusters in 15,400 attempts
-                      divided by the number of attempts                     (14.4%)
+Measure               Deﬁnition                                                Strict ligand criterion
+Pass rate             Fraction of all attempts meeting every applicable        4,748 of 15,400 designs (30.8%)
+                      criterion
+Target coverage       Fraction of targets with at least one passing design     77 of 77 ligand targets
+Cluster yield         Distinct Foldseek clusters with a pass, divided by all   2,215 clusters in 15,400 attempts
+                      attempts                                                 (14.4%)
 
 
-Protein interface benchmark
+Inputs and scoring
 
-For the same 24 targets, HyDeNovo-1.0 and RFD4-Proteina High each contributed 4,800 designs per
-input type (200 per target). We used the published results for High.
-Both input types use the same test of binder backbone agreement after alignment on the target backbone.
-The benchmark also requires agreement with the speciﬁed target and sufﬁcient prediction conﬁdence
-(Table 2 and Appendix O).
+Backbone input speciﬁes the target sequence and backbone coordinates. All-atom input adds side chains.
+Both tests measure binder backbone RMSD after alignment on the target backbone.
+For pocket design, we speciﬁed the ligand identities and left their coordinates free. The strict and DISCO
+tests both assess protein backbone agreement. The strict test also assesses individual ligand atoms and
+AF3 conﬁdence, whereas DISCO measures ligand-centre displacement. We clustered generated struc-
+tures separately for each target with Foldseek (van Kempen et al., 2024) (Tables A1 and A2).
 
 Effect of preference training
 
-To assess the effects of multimodal preference training (MPT) on pass rates and fold composition, we
-compared HyDeNovo-1.0 with a model trained without MPT (No MPT) using the same architecture and
-decoder (Tables 10 and A79).
+We compared HyDeNovo-1.0 with the same model before multimodal preference training (MPT). Both
+underwent initial preference alignment and used the same decoder (Section 2.4, Tables 10 and A79).
 
 Guide to the report
-Molecular representation and training                                                                            4
-Community benchmarks, temporal generalization and cross-predictor comparisons                                    7
-Physical ﬁdelity, preference training and candidate selection                                                   16
-Functional information and structural examples                                                                  20
-Discussion                                                                                                      25
-Detailed comparisons and ablations                                                                              26
-References                                                                                                      33
-Supplementary information and index of analyses                                                                 34
-Benchmark criteria and results by target                                                                        85
+Molecular representation and training                                                                               4
+Community benchmarks, temporal generalization and cross-predictor comparisons                                       7
+Physical ﬁdelity, preference training and candidate selection                                                      16
+Functional information and structural examples                                                                     20
+Discussion                                                                                                         25
+Detailed comparisons and ablations                                                                                 26
+References                                                                                                         33
+Supplementary information and index of analyses                                                                    34
+Benchmark criteria and results by target                                                                           85
 
 
 
-                                                           2
+
+                                                         2
 
 ## Page 3
 
-HyDeNovo-1.0 Technical Report                                                                                                                                    Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                                                  Hyra Team
 
 
 
- a Biomolecular design                                                                 Designed chain         Protein partner           DNA           Ligand       Motif
+ a Biomolecular design                                                               Designed chain         Protein partner           DNA           Ligand       Motif
 
 
 
 
-                                                                              Catalytic motif scaffolding                                    ADP pocket
+                                                                            Catalytic motif scaffolding                                    ADP pocket
 
 
 
 
                                  800-residue monomer
                      N terminus                       C terminus
-                                                                               Protein–protein interface                              Protein–DNA interface
+                                                                            Protein–protein interface                               Protein–DNA interface
 
- b Residue representation                                                 c Joint generation of sequence and structure
+ b Residue representation                                               c Joint generation of sequence and structure
 
 
                 C position                           Side chain
-                                                                                                                  Decoding
+                                                                                                                Decoding
 
 
 
 
-                           32-dimensional residue vector                             Flow generator                                           Bio-VA-VAE
-                      Amino acid identity and local geometry               Updates C positions and vectors                        Sequence and atomic coordinates
+                           32-dimensional residue vector                           Flow generator                                           Bio-VA-VAE
+                      Amino acid identity and local geometry             Updates C positions and vectors                        Sequence and atomic coordinates
 
 
- d Structural diversity across 77 ligands                                            Passing designs (4,748)                     Clusters with a pass (2,215)
+ d Diversity across 77 ligand tasks                                                Passing designs (4,748)                     Clusters with a pass (2,215)
 
                      150
 
 
 
 
-  Count per ligand
+  Count per target
                      100
 
                       50
 
                         0
-                            1              10                 20             30                 40                   50                 60                 70              77
-                                                           Ligands ranked by number of passing designs (200 designs per ligand)
+                            1              10                 20           30                 40                   50                 60                 70              77
+                                                     Ligand targets ranked by number of passing designs (200 attempts per target)
 
- e Monomer self-consistency                                               f Target coverage at increasing pass-count thresholds
-                                Overall, 70.3% (135/192)                                            Conditions with at least the indicated number of passes Mean
-                     100                                                                               1         5        10         25      50       100 pass (%)
-                                                                                  PPI, BB input      24/24    22/24       19/24     18/24     11/24      6/24       32.0
+ e Monomer self-consistency                                             f Target coverage at increasing pass-count thresholds
+                                Overall, 70.3% (135/192)                                          Conditions with at least the indicated number of passes Mean
+                     100                                                                             1         5        10         25      50       100 pass (%)
+                                                                                PPI, BB input      24/24    22/24       19/24     18/24     11/24      6/24       32.0
 
 
 
 
  AF3 pass rate (%)
-                      75                                                           PPI, AA input     24/24    22/24       19/24     18/24     10/24      4/24       29.2
-                                                                                   Ligand, strict    77/77    74/77       70/77     61/77     45/77      16/77      30.8
+                      75                                                         PPI, AA input     24/24    22/24       19/24     18/24     10/24      4/24       29.2
+                                                                                 Ligand, strict    77/77    74/77       70/77     61/77     45/77      16/77      30.8
                       50
-                                                                                  Catalytic motif    36/37    28/37       22/37     17/37      7/37      3/37       15.0
-                      25                                                          DNA, unfixed         3/3     2/3         0/3        0/3      0/3        0/3        3.0
-                                                                                     DNA, fixed        3/3     1/3         0/3        0/3      0/3        0/3        2.0
+                                                                                Catalytic motif    36/37    28/37       22/37     17/37      7/37      3/37       15.0
+                      25                                                        DNA, unfixed         3/3     2/3         0/3        0/3      0/3        0/3        3.0
+                                                                                   DNA, fixed        3/3     1/3         0/3        0/3      0/3        0/3        2.0
                        0
                             100 150 250 400 500 600 700 800
-                                    Chain length (residues)                        200 designs per condition, 167 of 168 conditions with at least one pass
+                                    Chain length (residues)                      200 designs per condition, 167 of 168 conditions with at least one pass
 
 Figure 1: HyDeNovo-1.0 designs protein sequences and structures together. a, Five computational designs
 rendered from model outputs. The model designed the 800-residue monomer from chain length alone. Blue
 ribbons in the other examples show the designed chain. Red sticks mark catalytic residues and gold highlights
 small molecules, including adenosine diphosphate (ADP). b, The blue sphere marks a Cα atom in the monomer. A
 32-dimensional vector encodes residue identity and local geometry. c, The ﬂow model updates positions and
-vectors together. The Cα trace and all-atom view show the same C-terminal segment of the monomer. d, For each
-ligand, the full bar gives the number of strict passes. The dark portion gives the number of distinct clusters
-containing a pass. Foldseek clustered all 200 designs separately for each ligand (Table A2). e, Fraction of
-monomers whose backbones matched AlphaFold 3 predictions within 1.5 Å RMSD (24 per length, 95% Wilson
+vectors together. The Cα trace and all-atom view show the same C-terminal segment of the monomer. d, Each bar
+shows the number of designs that passed the strict test for one ligand target with unﬁxed coordinates. The dark
+segment counts distinct clusters containing a pass. Foldseek clustered all 200 designs per target (Table A2). e,
+Fraction of monomers whose backbones matched AF3 predictions within 1.5 Å RMSD (24 per length, 95% Wilson
 intervals, Table A15). f, Each cell gives the fraction of target conditions reaching the indicated number of passes in
 200 attempts. Shading follows that fraction. The rightmost column gives the mean pass rate across conditions. For
 protein interfaces (PPI), BB and AA denote backbone and all-atom inputs. Rates and coverage use the benchmark
@@ -215,7 +214,7 @@ criteria (Table 2).
 
 
 
-                                                                                          3
+                                                                                        3
 
 ## Page 4
 
@@ -235,9 +234,9 @@ atom structure (Fig. 2a). The generator and tokenizer together contain 471.0 mil
 
 Bio-VA-VAE is a variational autoencoder (Kingma and Welling, 2014) that encodes residue identities,
 coordinates and bonds in 32 dimensions per residue. It represents canonical and noncanonical amino
-acids, glycans, DNA and RNA in this way (Fig. 2b). Non-polymer ligands bypass the tokenizer and re-
-tain their input coordinates. We therefore evaluate reconstruction of the surrounding protein separately
-from preservation of ligand geometry (Table A63).
+acids, glycans, DNA and RNA in this way (Fig. 2b). During reconstruction, non-polymer ligands bypass
+the tokenizer and retain their input coordinates. We therefore evaluate reconstruction of the surrounding
+protein separately from preservation of ligand geometry (Table A63).
 In the tokenizer trained without feature alignment, 19 of the 32 dimensions were active on 640 complexes
 held out by date. To encourage the representation to capture both sequence and structural information,
 we adapted an approach from computer vision (Yao et al., 2025). We trained a tokenizer from scratch to
@@ -359,14 +358,14 @@ HyDeNovo-1.0 Technical Report                                                   
 
 Figure 2: Architecture of HyDeNovo-1.0. a, At ﬂow time t, the generator predicts a velocity vθ that updates the
 latent vector zt and Cα position rt of each of N residues. The condition c combines the molecular context with an
-optional functional prompt. After 60 steps, the decoder reconstructs the sequence and atomic coordinates.
-Non-polymer ligands retain their input coordinates. b, The Bio-VA-VAE encoder maps each residue to a
-distribution over 32 latent dimensions. The decoder receives a sample from this distribution and the Cα
-coordinates separately. c, In each cycle, residue features update the pair representation. Gated row and column
-attention returns pair information to residues, and pair features bias residue attention. d, Without a functional
-prompt, FuncHead pools residue features to predict annotations for the whole structure. SiteHead predicts
-contacts for each residue. We evaluated three of its four channels, covering proteins, ligand pockets and nucleic
-acids. Arrays are schematic (Supplementary Section N.1 and Table A40).
+optional functional prompt. After 60 steps, the decoder reconstructs the sequence and atomic coordinates. During
+reconstruction, the autoencoder preserves non-polymer ligand coordinates. b, The Bio-VA-VAE encoder maps
+each residue to a distribution over 32 latent dimensions. The decoder receives a sample from this distribution and
+the Cα coordinates separately. c, In each cycle, residue features update the pair representation. Gated row and
+column attention returns pair information to residues, and pair features bias residue attention. d, Without a
+functional prompt, FuncHead pools residue features to predict annotations for the whole structure. SiteHead
+predicts contacts for each residue. We evaluated three of its four channels, covering proteins, ligand pockets and
+nucleic acids. Arrays are schematic (Supplementary Section N.1 and Table A40).
 
 
 
@@ -382,9 +381,9 @@ HyDeNovo-1.0 Technical Report                                                   
 2.2   Bidirectional exchange between residues and residue pairs
 
 In HyDeNovo-1.0, residue features inform the representation of each pair, and the updated pair features
-in turn inform the residues (Fig. 2c). In the AlphaFold 3 Pairformer stack, pair features bias attention
-between tokens, but individual token features do not update the pair representation (Abramson et al.,
-2024, Supplementary Methods, Section 3.6).
+in turn inform the residues (Fig. 2c). In the AF3 Pairformer stack, pair features bias attention between
+tokens, but individual token features do not update the pair representation (Abramson et al., 2024, Sup-
+plementary Methods, Section 3.6).
 Each pass through the generator comprises seven cycles. The even block combines features of residues
 i and j with information about their relationships to other residues to update the pair (i, j). The odd
 block then reads the row and column for residue i in the updated pair matrix. A gate controls how
@@ -404,7 +403,6 @@ transport Gaussian noise x0 towards an encoded complex x1 along linear paths (Li
 The core ﬂow-matching objective, before weighting and auxiliary terms (Table A43), is
                                                                [                                ]
                   xt = (1 − t) x0 + tx1 ,   LFM = E x0 ,x1 ,t,c ∥vθ ( xt , t, c) − ( x1 − x0 )∥2 . (1)
-
 Flow pretraining relied primarily on synthetic and distilled examples. As the context expanded from
 256 to 640 tokens, the training mixture shifted towards experimental structures from the Protein Data
 Bank (PDB) and PLINDER (Durairaj et al., 2024). Appendix H describes the training schedule and the
@@ -412,83 +410,88 @@ composition of each dataset.
 
 2.4   Multimodal preference training
 
-A score that measures the accuracy of a protein fold has a different interpretation from one that measures
-interface placement. Comparing two designs for the same molecular context lets the generator learn
-from both types of assessment without putting the scores on a common scale.
-After standard preference alignment, the generator learned from 1,297 pairs spanning 126 tasks (Sup-
-plementary Section N.1). These included nanobody loop designs, matched and shufﬂed DNA duplexes,
-designs balanced by secondary structure and previously sampled examples from ﬁve modalities. Train-
-ing updated all generator parameters while the decoder remained ﬁxed.
-We adapted direct preference optimization (Rafailov et al., 2023) to ﬂow matching (Flow-DPO). Flow-
-DPO rewards the generator for widening the score gap between the preferred design x + and the rejected
-design x − relative to a reference model. A second term supervises the ﬂow on x + . The combined loss is
+Fold recovery and interface placement require different scoring rules. Comparing designs within a
+molecular context lets the generator learn from both outcomes without equating their numerical scores.
+We used direct preference optimization (Rafailov et al., 2023) adapted to ﬂow matching (Flow-DPO) in
+two successive rounds with different training pairs.
+The ﬁrst round combined pairs sampled from the generator across ﬁve molecular tasks with curated
+examples. We call this 200-update schedule standard alignment (Table A46). The resulting generator,
+evaluated without the second round, is the No MPT comparison.
+In the second round, multimodal preference training (MPT) expanded the dataset to 1,297 pairs across
+126 tasks. To address the predominance of all-α monomers, the set included examples balanced by sec-
+ondary structure. The remaining pairs covered nanobody loops, matched and shufﬂed DNA duplexes
+and examples from ﬁve molecular tasks. MPT updated the generator while keeping the decoder ﬁxed
+(Supplementary Section N.1).
+In both rounds, the ﬁrst term of the loss rewards an increase in the score gap between preferred and
+rejected designs (x + and x − ) relative to a reference model. The second term penalizes ﬂow-matching
+error on x + . Together they give
                                  ( [                                             ])
-               Lpref = −E log σ β (sθ − sref )( x + , c) − (sθ − sref )( x − , c) + αRPO LFM ( x + , c),   (2)
-                          [                            ]
-where sθ ( x, c) = −E t,ϵ ∥vθ ( xt , t, c) − ( x − ϵ)∥2 is the negative mean squared velocity error. Both can-
+               Lpref = −E log σ β (sθ − sref )( x + , c) − (sθ − sref )( x − , c) + αRPO LFM ( x + , c),  (2)
+                         [                              ]
+where sθ ( x, c) = −E t,ϵ ∥vθ ( xt , t, c) − ( x − ϵ)∥ is the negative mean squared velocity error. Both can-
+                                                      2
+
 didates share the noise and time sample (ϵ, t), and αRPO sets the weight of the supervised term.
 
 2.5   Separating the effects of alignment and decoding
 
-We varied decoder calibration and standard preference alignment independently to measure their contri-
-butions to design quality (Table A27). A separate comparison with and without multimodal preference
-training measured changes in pass rates and fold composition (Section 4.4 and Tables 10 and A79).
-AF3 contributed to preference labelling (Table A46), so agreement with AF3 can partly reﬂect the train-
-ing objective. To assess generalization, we examined targets withheld at different points in training
-(Section 3.2) and compared predictors that contributed to the labels with those that did not (Section 3.4).
+We varied decoder calibration and the duration of initial alignment independently to measure their
+contributions to design quality (Table A27). The MPT comparison measured changes in pass rates and
+fold composition (Section 4.4 and Tables 10 and A79).
+AF3 contributed to preference labelling (Table A46), so agreement with AF3 can partly reﬂect the training
+objective. We therefore compared targets withheld at different points in training and predictors with
+different roles in labelling (Sections 3.2 and 3.4).
 
 
-
-
-                                                      6
+                                                     6
 
 ## Page 7
 
-HyDeNovo-1.0 Technical Report                                                                  Hyra Team
+HyDeNovo-1.0 Technical Report                                                                   Hyra Team
 
 
 
 3 Computational design across molecular targets
 
-At 200 attempts per target condition, HyDeNovo-1.0 produced at least one passing design in 167 of
-168 conditions on the RFD4-Proteina benchmark (Corley et al., 2026) (Table 2). Only one catalytic motif
-yielded no passing design. The AlphaFold 3 (AF3) (Abramson et al., 2024) evaluation counted all 133
-attempts with incomplete scores as failures.
+At 200 attempts per target condition, HyDeNovo-1.0 produced a passing design in 167 of 168 conditions.
+Only one catalytic motif yielded no pass. We counted 133 incomplete AF3 evaluations as failures.
+We matched targets, scoring rules and sampling depth across methods using the public RFD4-Proteina
+benchmark (Corley et al., 2026). Table 2 separates one-shot generation from search and optimization.
+Computational costs differed at the same sampling depth (Fig. 4c).
 
 3.1   Pass rates and target coverage across molecular tasks
 
-Protein interfaces. HyDeNovo-1.0 achieved higher pass rates than RFD4-Proteina High with either
-representation of the 24 target proteins (Fig. 3a). With backbone input, 1,534 of 4,800 HyDeNovo-1.0
-designs passed (32.0%), compared with 926 of 4,800 for High (19.3%). With all-atom input, 1,402 (29.2%)
-and 813 (16.9%) passed, respectively. Both tests measured the root-mean-square deviation (RMSD) of
-the binder backbone after alignment of the target backbones.
-For each input type, HyDeNovo-1.0 had a higher pass rate on 19 of 24 targets and a lower rate on ﬁve
-(Fig. 3b). The mean gain was 12.7 percentage points with backbone input (95% paired bootstrap interval,
-6.3 to 19.3) and 12.3 points with all-atom input (6.2 to 19.1). Both differences remained signiﬁcant after
-Holm correction across 19 comparisons (adjusted p = 0.0038 for each, Table A4).
-With each input type, HyDeNovo-1.0 covered all 24 targets. High covered 22 with backbone input and
-21 with all-atom input (Fig. 4a and Table A77).
+Protein interfaces. HyDeNovo-1.0 covered all 24 targets with either input. Other methods covered at
+most 22 targets with backbone input and 21 with all-atom input (Fig. 4a). For HyDeNovo-1.0, 1,534 of
+4,800 designs passed with backbone input (32.0%) and 1,402 of 4,800 with all-atom input (29.2%).
+With all-atom input, the pass rate exceeded those of BoltzGen (4.8%), Proteina-Complexa (4.5%), RFdif-
+fusion3 (3.6%) and the optimization method BindCraft (9.9%). All four differences remained signiﬁcant
+after Holm correction across 19 paired tests (adjusted p = 0.0038 each, Table A4).
+For the per-target comparison, we chose RFD4-Proteina High because it was the only other one-shot
+method with results for both protein inputs. For each input, HyDeNovo-1.0 had a higher pass rate on
+19 targets and a lower rate on ﬁve (Fig. 3b). The mean gains were 12.7 percentage points with backbone
+input (95% paired bootstrap interval, 6.3 to 19.3) and 12.3 points with all-atom input (6.2 to 19.1, both
+adjusted p = 0.0038). With backbone input, the difference from RFD4-Proteina Search (28.1%) was
+inconclusive (adjusted p = 0.7811).
 
-Ligand pockets. HyDeNovo-1.0 and RFD4-Proteina High covered all 77 ligands under both criteria,
-but their relative pass rates depended on how we scored the pockets. The strict test combines prediction
-conﬁdence with protein and ligand geometry. Pass rates were 30.8% for HyDeNovo-1.0 and 34.3% for
-High. The difference was not signiﬁcant after adjustment for multiple comparisons (p = 0.2114).
-DISCO measures the position of the ligand centre and agreement between the designed and predicted
-protein backbones. By this criterion, HyDeNovo-1.0 had a higher pass rate than High (72.7% versus
-64.7%, adjusted p = 0.0038). Passing designs also spanned more distinct Foldseek (van Kempen et al.,
-2024) clusters per 100 attempts (25.6 versus 23.3, adjusted p = 0.0012).
-The strict and DISCO criteria selected partly overlapping sets of designs. Of 15,400 HyDeNovo-1.0
-designs, 4,496 passed both tests, 252 passed only the strict test and 6,706 passed only DISCO.
-With additional computation, RFD4-Proteina Search yielded more clusters containing a pass than
-HyDeNovo-1.0 under both criteria. Its advantage in pass rate was signiﬁcant only under the strict crite-
-rion after adjustment (Tables A4 and A76). Supplementary Section N.2 describes timing and clustering
-conventions.
+Ligand pockets. With ligand coordinates left free, HyDeNovo-1.0 covered all 77 targets under both
+scoring rules. Of 15,400 designs, 4,496 passed both tests, 252 passed only the strict test and 6,706 passed
+only DISCO (Fig. 4b). Under the strict criterion, pass rates were 30.8% for HyDeNovo-1.0, 4.0% for
+BoltzGen and 3.6% for RFdiffusion3. Under DISCO the corresponding rates were 72.7%, 27.7% and
+25.9%.
+Relative to RFD4-Proteina High, the strict pass rate was 3.5 percentage points lower (adjusted p =
+0.2114), whereas the DISCO pass rate was 8.1 points higher (adjusted p = 0.0038). Under DISCO,
+HyDeNovo-1.0 also yielded more distinct clusters containing a pass per 100 attempts (25.6 versus 23.3,
+adjusted p = 0.0012). With additional computation, RFD4-Proteina Search yielded more passing clusters
+under both tests. Its advantage in pass rate was signiﬁcant only under the strict criterion (Tables A4
+and A76).
 
-Catalytic motifs and duplex DNA. Across 37 motifs from the Mechanism and Catalytic Site Atlas (M-
-CSA) (Ribeiro et al., 2018), 1,112 of 7,400 designs (15.0%) passed the published criterion, which records
-clashes separately. The pass rate did not differ signiﬁcantly from that of High (14.7%). For duplex DNA,
-18 of 600 designs passed with unﬁxed DNA and 12 of 600 with ﬁxed DNA. The panel included only
-three DNA targets, too few to rank the methods reliably.
+Catalytic motifs and duplex DNA. Across 37 motifs from the Mechanism and Catalytic Site Atlas
+(M-CSA) (Ribeiro et al., 2018), 1,112 of 7,400 designs passed (15.0%). The rate exceeded those of
+AlphaProtein-novo (8.0%), RFdiffusion3 (3.3%) and RFdiffusion2 (0.8%, adjusted p = 0.0038 each). The
+difference from RFD4-Proteina High (14.7%) was inconclusive. For duplex DNA, 18 of 600 designs
+passed with unﬁxed coordinates and 12 of 600 with ﬁxed coordinates. Three duplexes provide little
+basis for ranking methods.
 
 
 
@@ -497,34 +500,34 @@ three DNA targets, too few to rank the methods reliably.
 
 ## Page 8
 
-HyDeNovo-1.0 Technical Report                                                                                                                                                                                     Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                                                                                                 Hyra Team
 
 
 
-   a Community benchmark                                                         HyDeNovo-1.0                     RFD4-Proteina High                                                               200 designs per target
-                                                            Pass rates                                                                            Paired differences with 95% confidence intervals
-                                                                                                                                        20
-                  80                                                           72.7
-                                                                                      64.7
+   a Community benchmark                                                                                                                                              200 designs per target condition
+                                                     PPI      PPI    Ligand              Ligand Catalytic                                              HyDeNovo-1.0 minus RFD4-Proteina High
+     Pass rate (%)                                 BB input AA input strict              DISCO   motif
+                                                                                                                                          20
+     HyDeNovo-1.0                                      32.0          29.2        30.8     72.7         15.0
+     RFD4-Proteina High                                19.3          16.9        34.3     64.7         14.7
 
 
 
+                                                                                                                       Difference (pp)
+     BoltzGen                                           —            4.8         4.0      27.7          —                                 10
+     Proteina-Complexa                                  —            4.5         0.1      14.8         3.3
+     RFdiffusion3                                       —            3.6         3.6      25.9         3.3                                     0
+     AlphaProtein-novo                                  —             —           —        —           8.0
+     RFdiffusion2                                       —             —           —        —           0.8
+                                                                                                                                          -10
+     RFD4-Proteina Search*                             28.1          —           46.6     76.4         18.7
+                                                                                                                                                     PPI           PPI          Ligand          Ligand        Catalytic
+     BindCraft*                                         —            9.9          —        —            —                                          BB input      AA input        strict         DISCO          motif
+     Targets                                         24           24            77         77           37                     Δ (pp)               +12.7         +12.3          −3.5            +8.1          +0.3
+     Attempts                                       4,800        4,800        15,400     15,400        7,400               95% CI                  6.3, 19.3     6.2, 19.1     −6.5, −0.3       4.5, 11.5     −2.0, 2.8
+     HyDeNovo passes                                1,534        1,402        4,748      11,202        1,112               Holm P                  0.0038        0.0038         0.2114          0.0038         0.8013
 
- Pass rate (%)                                                                                                        Difference (pp)
-                  60                                                                                                                    10
-
-                  40    32.0                 29.2             30.8 34.3
-                                19.3                                                                                                     0
-                  20                                16.9                                        15.0 14.7
-
-                   0                                                                                                                    -10
-                          PPI                   PPI            Ligand          Ligand           Catalytic                                         PPI               PPI            Ligand           Ligand        Catalytic
-                        BB input              AA input          strict         DISCO             motif                                          BB input          AA input          strict          DISCO          motif
-                   T      24                    24               77              77               37                            Δ (pp)           +12.7             +12.3            −3.5             +8.1          +0.3
-                   n      4,800                   4,800        15,400            15,400          7,400                  95% CI                  6.3, 19.3         6.2, 19.1    −6.5, −0.3           4.5, 11.5     −2.0, 2.8
-           Pass           1,534                   1,402         4,748            11,202          1,112                  Holm P                  0.0038            0.0038           0.2114           0.0038         0.8013
-
-   b Protein interfaces across 24 targets                                                                       HyDeNovo-1.0                             RFD4-Proteina High                        200 designs per target
+   b Protein interfaces across 24 targets                                                                       HyDeNovo-1.0                             RFD4-Proteina High                 200 designs per target
 
             Backbone                        100
               input
@@ -544,66 +547,68 @@ HyDeNovo-1.0 Technical Report                                                   
                   21/24
                                              0
                                                    1
-                                                  PD   AR
-                                                          2    45
-                                                                    din
-                                                                       1    4
-                                                                           F1      S6     rF7   rF21
+                                                  PD    AR
+                                                          2     45
+                                                                      din
+                                                                         1    4
+                                                                             F1     S6   rF7   rF21
                                                                                                        1
                                                                                                        tV       s9
-                                                                                                                      Ag      AA
-                                                                                                                                 o                       Trk                H1                 ra      ra    nr    l1
-                                                                                                                                                                                                                  pd
-                                                                                                                                                                                                                         2
-                                                                                                                                                                                                                        tie
-                                                              CD                  SA   De           Be      Ca             BH    V                           A            GF A                il2    il7    uli
-                                                    IFN             au    BB                 De          Sp       Cb      SC  RF 1R2                                  VEIL1 7A                             ins
-                                                                  Cl           Cr                                            2R BD                                  TN Fa
-                                                                                                                         HE                                               lph a
+                                                                                                                      Ag  AA
+                                                                                                                             o                           Trk             H1                ra     ra     nr    l1
+                                                                                                                                                                                                              pd
+                                                                                                                                                                                                                     2
+                                                                                                                                                                                                                    tie
+                                                              CD                    SA   De          Be     Ca         BH    V                               A         GF A               il2    il7    uli
+                                                    IFN              au     BB                De          Sp      Cb   R2
+                                                                                                                      SC  RF 1                                      VE
+                                                                                                                                                                     IL1 7A                            ins
+                                                                    Cl           Cr                                      2R BD                                   TN Fa
+                                                                                                                      HE                                               lph a
 
 
    c Held-out targets and indexed motifs
-                    HyDeNovo-1.0                                           RFD4-Proteina                                                  BoltzGen                                     RFdiffusion3
-                                            Protein interfaces                                              Ligands, strict                                                            Indexed motifs
-                  60                                                                                                                                                     53.3
-                                                                                                                                                                                       46.0
+                    HyDeNovo-1.0                                             RFD4-Proteina                                                BoltzGen                                  RFdiffusion3
+                                            Protein interfaces                                              Ligands, strict                                                        Indexed motifs
+                  60                                                                                                                                                  53.3
+                                                                                                                                                                                    46.0
 
 
 
  Pass rate (%)
-                                                                                                43.3                                                                                                    40.0
+                                                                                               43.3                                                                                                40.0
                   40      31.7
-                                                                                                            27.8                                                                                                    28.3
+                                                                                                            27.8                                                                                                28.3
                   20
                                              18.6
-                                                              6.1
-                                                                           0.0                                                           0.8         0.6
+                                                               6.1
+                                                                             0.0                                                         0.8          0.6
                    0
-                   n      180                 360           180            180                 180           180                        120          174                  300           300             300         300
-                  Hit    17/30               15/30          4/30           0/30               26/30         23/30                       1/20         1/29                14/15         14/15           10/15       10/15
+                   n     180                  360             180            180                180          180                   120               174               300          300            300          300
+                  Hit   17/30                15/30            4/30           0/30              26/30        23/30                  1/20              1/29             14/15        14/15          10/15        10/15
 
-   d Monomer pass rates (%)                                                                                                                                                                   Backbone RMSD ≤ 1.5 Å
-                  Residues                                  100             150              250            400                           500            600               700               800                   Mean
-                    HyDeNovo-1.0                           91.7            95.8              66.7           54.2                         66.7            79.2              54.2              54.2                 70.3%
+   d Monomer pass rates (%)                                                                                                                                                               Backbone RMSD ≤ 1.5 Å
+                  Residues                                    100             150             250           400                           500            600             700          800                      Mean
+                    HyDeNovo-1.0                              91.7           95.8             66.7          54.2                         66.7           79.2           54.2           54.2                    70.3%
 
-                    RFD4-Proteina                          87.5            75.0              75.0           72.5                         65.0            72.5              33.3              4.2                  60.6%
+                    RFD4-Proteina                             87.5           75.0             75.0          72.5                         65.0           72.5           33.3           4.2                     60.6%
 
-                    BoltzGen                               66.7            50.0              33.3           33.3                          4.2               0.0              0.0             0.0                  23.4%
+                    BoltzGen                                  66.7           50.0             33.3          33.3                          4.2            0.0             0.0          0.0                     23.4%
 
-                    RFdiffusion3                           62.5            37.5              0.0                0.0                       0.0               0.0              0.0             0.0                  12.5%
+                    RFdiffusion3                              62.5           37.5             0.0               0.0                       0.0            0.0             0.0          0.0                     12.5%
 
-                                                                                                            0                                                        100%
+                                                                                                            0                                                     100%
 
-Figure 3: Design performance across molecular tasks and individual protein targets. a, Pass rates and paired
-differences (HyDeNovo-1.0 minus RFD4-Proteina High) at 200 attempts per target condition. T and n give the
-numbers of targets and attempts per method. The blue counts show how many HyDeNovo-1.0 designs passed.
-Differences in percentage points (pp) use unrounded rates. Error bars show pointwise 95% paired bootstrap
-intervals. Bold P values are below 0.05 after Holm correction across 19 comparisons. b, Protein–protein interaction
-(PPI) pass rates for backbone (BB) and all-atom (AA) target inputs. The rows share the target order in Table A77.
-Fractions at left show target coverage for each method. c, Proteins and ligands held out of preference training and
-indexed motifs. Hit gives the number of targets with a pass relative to the number tested (Table 4). d, Each length
-contributes equally to the mean. At 800 residues, 13 of 24 HyDeNovo-1.0 designs passed (95% Wilson interval,
-35.1–72.1%, Tables A14 and A15).
+Figure 3: Design performance across molecular tasks and individual protein targets. a, Left, pass rates for
+methods in the public comparisons in Table A4 at 200 attempts per target. Ligand coordinates were unﬁxed for all
+pocket results shown here except Proteina-Complexa. Asterisks mark search or optimization. Dashes indicate
+unreported results. Right, differences from RFD4-Proteina High in percentage points (pp), calculated before
+rounding. Error bars show pointwise 95% paired bootstrap intervals. Bold P values are below 0.05 after Holm
+correction across 19 comparisons. b, Protein–protein interaction (PPI) pass rates for backbone (BB) and all-atom
+(AA) target inputs. The rows share the target order in Table A77. Fractions at left show target coverage for each
+method. c, Proteins and ligands held out of preference training and indexed motifs. Hit gives the number of
+targets with a pass relative to the number tested (Table 4). d, Each length contributes equally to the mean. At 800
+residues, 13 of 24 HyDeNovo-1.0 designs passed (95% Wilson interval, 35.1–72.1%, Tables A14 and A15).
 
 
 
@@ -612,12 +617,12 @@ contributes equally to the mean. At 800 residues, 13 of 24 HyDeNovo-1.0 designs 
 
 ## Page 9
 
-HyDeNovo-1.0 Technical Report                                                                                                                                                                  Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                                                                                Hyra Team
 
 
     a Protein interfaces, binder backbone RMSD                                                                                                        24 targets, 200 designs per target and input
 
-                                                        Backbone input                                                                                         All-atom input
+                                                        Backbone input                                                                                       All-atom input
                      40                                                                                                         40
                              32.0
                                            28.1                                                                                          29.2
@@ -630,45 +635,47 @@ HyDeNovo-1.0 Technical Report                                                   
                                                           19.3
                      20                                                  17.0                                                   20                 16.9
                                                                                       13.7
-                                                                                                     8.9                                                        9.9
+                                                                                                     8.9                                                      9.9
                      10                                                                                                         10
-                                                                                                                                                                           4.8        4.5         3.6
+                                                                                                                                                                         4.8        4.5         3.6
                       0                                                                                                          0
-                           HyDeNovo RFD4                RFD4         RFD4             RFD4     ESMFold2                               HyDeNovo RFD4                               Proteina
-                                                                                                                                                             BindCraft* BoltzGen Complexa        RFD3
-                              1.0   Search*             High        Medium             Low                                               1.0   High
-                     Hit     24/24         22/24        22/24         21/24           21/24      15/24                          Hit      24/24    21/24        19/24      16/24      12/24       16/24
+                           HyDeNovo                       RFD4-Proteina                                                                         RFD4-
+                                                                                                                                      HyDeNovo Proteina                      Proteina
+                              1.0                                                              ESMFold2                                  1.0            BindCraft* BoltzGen Complexa           RFD3
+                                    Search*             High        Medium             Low                                                       High
+                     Hit     24/24         22/24        22/24        21/24            21/24      15/24                          Hit      24/24    21/24      19/24      16/24      12/24       16/24
 
-    b Ligand pockets and catalytic scaffolds                                                                                                                                     200 designs per target
+    b Ligand pockets and catalytic scaffolds                                                                                                                                   200 designs per target
 
-                                              Unfixed ligands (77 targets)                                                                        Catalytic motifs, M-CSA (37 targets)
+                               Ligand pockets, unfixed coordinates (77 targets)                                                                   Catalytic motifs, M-CSA (37 targets)
                      80                                           Strict               DISCO                                    20                 18.7
                                    72.7
-                                                   64.7                                                                                  15.0                  14.7
+                                                   64.7                                                                                  15.0                14.7
 
 
 
  Pass rate (%)                                                                                              Pass rate (%)
                      60                                                                                                         15
 
-                     40                     34.3                                                                                10                                         8.0
+                     40                     34.3                                                                                10                                       8.0
                             30.8                                   27.7                              31.3
                                                                                       25.9
-                     20                                                                                                          5                                                    3.3
-                                                            4.0                 3.6            2.6                                                                                                0.8
+                     20                                                                                                          5                                                  3.3
+                                                            4.0                 3.6            2.6                                                                                              0.8
                       0                                                                                                          0
-                           HyDeNovo           RFD4          BoltzGen             RFD3          DISCO                                  HyDeNovo RFD4            RFD4      AlphaP.     RFD3        RFD2
-                              1.0             High                                                                                       1.0   Search*         High       novo
-      Strict                 77/77            77/77              54/77           64/77          57/77                           Hit      36/37    35/37        35/37      31/37      22/37       13/37
+                           HyDeNovo           RFD4-                                                                                   HyDeNovo     RFD4-Proteina       AlphaP.
+                              1.0            Proteina       BoltzGen             RFD3          DISCO                                     1.0                            novo       RFD3        RFD2
+                                               High                                                                                            Search*       High
+      Strict                 77/77            77/77              54/77           64/77          57/77                           Hit      36/37    35/37      35/37      31/37      22/37       13/37
     DISCO                    77/77            77/77              76/77           77/77          77/77
 
-                     Ligand outcomes for HyDeNovo-1.0                                                                                                                                   15,400 designs
+                     Ligand outcomes for HyDeNovo-1.0                                                                                                                                 15,400 designs
 
 
-                       Strict only 252 (1.6%)                            Both 4,496 (29.2%)                                     DISCO only 6,706 (43.5%)                 Neither 3,946 (25.6%)
+                       Strict only 252 (1.6%)                            Both 4,496 (29.2%)                                     DISCO only 6,706 (43.5%)               Neither 3,946 (25.6%)
 
     c Generation time and pass rate                                                                             d Variation across targets
-                                          One shot                  Optimization                                                                               HyDeNovo-1.0
+                                          One shot                  Optimization                                                                             HyDeNovo-1.0
 
                                                            HyDeNovo-1.0 15.86 s                                                 100
 
@@ -682,7 +689,7 @@ HyDeNovo-1.0 Technical Report                                                   
  AF3 pass rate (%)
                                                                                                                 Pass rate (%)
                      20
-                                          RFD4 High 4.01 s
+                                          RFD4-Proteina High 4.01 s
                                                                                                                                 50
                                                                           BindCraft* 153.40 s
                      10                                             PXDesign 39.80 s
@@ -691,22 +698,22 @@ HyDeNovo-1.0 Technical Report                                                   
                                        RFdiffusion3 5.15 s
                            Complexa 3.25 s
                       0                                                                                                          0
-                              3                    10                30                  100         200                                   PPI      PPI        Ligand    Catalytic    DNA        DNA
-                                                                                                                                         BB input AA input      strict    motif      unfixed     fixed
+                              3                    10                30                  100         200                                   PPI      PPI      Ligand    Catalytic    DNA        DNA
+                                                                                                                                         BB input AA input    strict    motif      unfixed     fixed
                                      Generation time (GPU-seconds, log scale)
-                                      RFD4 Search* (backbone) 28.1% pass                                                             n     24        24          77         37         3          3
-                                         62.69 s generation + 2.88 s AF3                                            Median                24.5      20.8        26.5       8.0        2.5        2.0
+                               RFD4-Proteina Search* (backbone) 28.1% pass                                                           n     24        24        77         37         3          3
+                                      62.69 s generation + 2.88 s AF3                                               Median                24.5      20.8      26.5       8.0        2.5        2.0
 
 Figure 4: Pass rates, target coverage and generation time. a, BB and AA denote backbone and all-atom target
 inputs. Both tests measure binder backbone RMSD. Hit gives the number of targets with at least one pass.
-Asterisks denote search or optimization. b, The strip shows agreement between two tests on the same ligand
-designs (Table A47). M-CSA uses ﬁxed ligands and records clashes separately. RFD2 and RFD3 denote
-RFdiffusion2 and RFdiffusion3. AlphaP. novo denotes AlphaProtein-novo. c, Times for all-atom protein inputs
-exclude AF3 refolding. Values are means for HyDeNovo-1.0, batch averages for RFD4-Proteina High and medians
-for PXDesign. Sample sizes and computing environments differed (Supplementary Section N.2 and Tables A6
-and A7). Backbone search costs are shown separately. d, Each point represents one target under the indicated
-condition (200 designs). Horizontal lines show medians across n targets under the criteria in Table 2. Table A47
-uses the local criteria.
+Asterisks denote search or optimization. b, All ﬁve methods used unﬁxed ligand coordinates for pocket design.
+The strip shows how often the two tests agreed for HyDeNovo-1.0 (Table A47). M-CSA uses ﬁxed ligands and
+records clashes separately. RFD2 and RFD3 denote RFdiffusion2 and RFdiffusion3. AlphaP. novo denotes
+AlphaProtein-novo. c, Times for all-atom protein inputs exclude AF3 refolding. Values are means for
+HyDeNovo-1.0, batch averages for RFD4-Proteina High and medians for PXDesign. Sample sizes and computing
+environments differed (Supplementary Section N.2 and Tables A6 and A7). Backbone search costs are shown
+separately. d, Each point represents one target under the indicated condition (200 designs). Horizontal lines show
+medians across n targets under the criteria in Table 2. Table A47 uses the local criteria.
 
 
 
@@ -715,83 +722,85 @@ uses the local criteria.
 
 ## Page 10
 
-HyDeNovo-1.0 Technical Report                                                                                           Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                            Hyra Team
 
 
 Table 2: Pass rates and target coverage at 200 attempts per target condition. Each cell gives the pass rate (%)
 above the fraction of targets with at least one passing design.
 
-                                            Protein input                  Ligand criterion                   Other tasks
+                                            Protein input                   Ligand criterion                   Other tasks
 
-Method                                 Backbone          All-atom            Strict         DISCO            M-CSA                DNA
-One-shot generation with unﬁxed ligands in the pocket task
-                                     32.0           29.2                      30.8             72.7            15.0               3.0 U
-HyDeNovo-1.0                        24/24          24/24                     77/77            77/77           36/37                 3/3
-                                             19.3             16.9            34.3             64.7            14.7               3.5 U
+Method                                 Backbone          All-atom             Strict         DISCO           M-CSA                DNA
+One-shot generation with unﬁxed ligand coordinates for pocket design
+                                     32.0           29.2          30.8                          72.7            15.0              3.0 U
+HyDeNovo-1.0                        24/24         24/24         77/77                          77/77           36/37                3/3
+                                             19.3             16.9             34.3             64.7            14.7              3.5 U
 RFD4-Proteina High
-                                            22/24            21/24           77/77            77/77           35/37                 3/3
-                                             17.0                             29.8             60.9            12.3               3.0 U
-RFD4-Proteina Medium                                            —
-                                            21/24                            77/77            77/77           35/37                 3/3
-                                             13.7                             29.0             62.0            12.1               2.8 U
-RFD4-Proteina Low                                               —
-                                            21/24                            77/77            77/77           32/37                 3/3
-                                                               4.8             4.0             27.7                               0.8 F
-BoltzGen                                        —                                                                 —
-                                                             16/24           54/77            76/77                                 2/3
-                                                               3.6             3.6             25.9             3.3               0.8 F
+                                            22/24            21/24            77/77            77/77           35/37                3/3
+                                             17.0                              29.8             60.9            12.3              3.0 U
+RFD4-Proteina Medium                                             —
+                                            21/24                             77/77            77/77           35/37                3/3
+                                             13.7                              29.0             62.0            12.1              2.8 U
+RFD4-Proteina Low                                                —
+                                            21/24                             77/77            77/77           32/37                3/3
+                                                               4.8              4.0             27.7                              0.8 F
+BoltzGen                                        —                                                                  —
+                                                             16/24            54/77            76/77                                2/3
+                                                               3.6              3.6             25.9             3.3              0.8 F
 RFdiffusion3                                    —
-                                                             16/24           64/77            77/77           22/37                 2/3
-                                                                                                                8.0
-AlphaProtein-novo                               —               —                —                —                                 —
-                                                                                                              31/37
-AlphaProtein-novo                                                                                               7.4
-                                                —               —                —                —                                 —
-+ LigandMPNN                                                                                                  30/37
-                                                                               2.6             31.3
-DISCO                                           —               —                                                 —                 —
-                                                                             57/77            77/77
+                                                             16/24            64/77            77/77           22/37                2/3
+                                                                                                                 8.0
+AlphaProtein-novo                               —                —                —               —                                    —
+                                                                                                               31/37
+AlphaProtein-novo                                                                                                7.4
+                                                —                —                —               —                                    —
++ LigandMPNN                                                                                                   30/37
+                                                                                2.6             31.3
+DISCO                                           —                —                                                 —                   —
+                                                                              57/77            77/77
                                               8.9
-ESMFold2                                                        —                —                —               —                 —
+ESMFold2                                                         —                —               —                —                   —
                                             15/24
                                                                2.6
-RFdiffusion                                     —                                —                —               —                 —
+RFdiffusion                                     —                                 —               —                —                   —
                                                              16/24
-                                                                                                                0.8
-RFdiffusion2                                    —               —                —                —                                 —
-                                                                                                              13/37
-                                                               0.7
-Genie3                                          —                                —                —               —                 —
-                                                              8/24
-One-shot generation with ﬁxed ligands in the pocket task
-                                                                              15.9             45.3                               2.2 F
-RFD4-Proteina High (ﬁxed)                       —               —                                                 —
-                                                                             72/77            77/77                                 3/3
-                                                               4.5             0.1             14.8             3.3
-Proteina-Complexa                               —                                                                                   —
-                                                             12/24           11/77            62/77           22/37
-                                                               1.5             0.1              1.6             0.9               0.0 F
-ODesign                                         —
-                                                             13/24            6/77            51/77            4/37                 0/3
+                                                                                                                 0.8
+RFdiffusion2                                    —                —                —               —                                    —
+                                                                                                               13/37
+                                                                0.7
+Genie3                                          —                                 —               —                —                   —
+                                                               8/24
+One-shot generation with ﬁxed ligand coordinates for pocket design
+                                                                  15.9                          45.3                              2.2 F
+RFD4-Proteina High (ﬁxed)               —              —                                                           —
+                                                                 72/77                         77/77                                3/3
+                                                      4.5          0.1                          14.8             3.3
+Proteina-Complexa                       —                                                                                              —
+                                                   12/24         11/77                         62/77           22/37
+                                                      1.5          0.1                           1.6             0.9              0.0 F
+ODesign                                 —
+                                                   13/24          6/77                         51/77            4/37                0/3
 Search and optimization
-                                             28.1                             46.6             76.4            18.7               4.8 U
-RFD4-Proteina Search*                                           —
-                                            22/24                            77/77            77/77           35/37                 3/3
+                                             28.1                              46.6             76.4            18.7              4.8 U
+RFD4-Proteina Search*                                            —
+                                            22/24                             77/77            77/77           35/37                3/3
                                                                9.9
-BindCraft*                                      —                                —                —               —                 —
+BindCraft*                                      —                                 —               —                —                   —
                                                              19/24
                                                                7.2
-BindCraft2*                                     —                                —                —               —                 —
+BindCraft2*                                     —                                 —               —                —                   —
                                                              18/24
-                                                               6.9             0.8              4.0                               0.3 U
-Protein-Hunter*                                 —                                                                 —
-                                                             21/24           40/77            63/77                                 1/3
-Sampling. Each target condition contributes 200 attempts, including failures. The HyDeNovo-1.0 row covers 33,600 attempts. Both
-ligand criteria score the same designs. The benchmark CSV gives counts for HyDeNovo-1.0 and RFD4-Proteina High. Public results
-use the RFD4-Proteina manuscript data of 21 October 2026 (Corley et al., 2026). An asterisk marks search or optimization.
-Computational costs varied at the same sampling depth.
+                                                               6.9              0.8              4.0                              0.3 U
+Protein-Hunter*                                 —                                                                  —
+                                                             21/24            40/77            63/77                                1/3
+Sampling. Each target condition contributes 200 attempts, including failures. The HyDeNovo-1.0 row covers 33,600 attempts. The
+benchmark CSV gives counts for HyDeNovo-1.0 and RFD4-Proteina High. Public results use the RFD4-Proteina manuscript data of 21
+October 2026 (Corley et al., 2026). An asterisk marks search or optimization. Computational costs varied at the same sampling depth.
 Protein inputs. Both input types covered the same 24 proteins (4,800 attempts each). For backbone and all-atom inputs alike, the test
 measures binder backbone RMSD after alignment of the target backbones. Table A77 gives counts by target.
+Ligand inputs. Both settings specify ligand identity. In the unﬁxed setting used by HyDeNovo-1.0, the model determines the ligand
+coordinates. In the ﬁxed setting, the supplied coordinates remain constant during generation. These settings apply to pocket design.
+We applied the strict and DISCO tests to the same designs (Appendix O).
 Other tasks. The M-CSA column uses fully ﬁxed ligands and treats clashes as diagnostic. F and U denote ﬁxed and unﬁxed DNA.
 With ﬁxed DNA, 12/600 HyDeNovo-1.0 attempts passed (2.0%, three of three targets). Dashes indicate unreported conditions.
 Table A73 lists additional settings.
@@ -814,12 +823,12 @@ HyDeNovo-1.0 Technical Report                                                   
 We tested generalization on two panels with different degrees of overlap with training data. Each com-
 prised 60 targets (30 proteins and 30 small molecules).
 
-Targets held out of preference alignment. The ﬁrst panel tests performance on targets encountered
-during pretraining but excluded from preference alignment. Target sets and sampling depths varied
-across methods (Table 4 and Fig. 6a). For protein interfaces, 57 of 180 HyDeNovo-1.0 designs passed
-(31.7%), compared with 18.6% for RFD4-Proteina (Fig. 3c). For ligand pockets, the corresponding rates
-were 43.3% and 27.8% under the strict criterion and 83.9% and 63.3% under DISCO. Across 30 ligands,
-the 151 DISCO passes occupied 136 clusters of generated chains and 128 of AF3 refolds (Table A18).
+Targets held out of preference alignment. We ﬁrst examined targets encountered during pretraining
+but excluded from preference alignment. Target sets and sampling depths differed across methods, so
+these comparisons are descriptive (Table 4). For protein interfaces, 57 of 180 HyDeNovo-1.0 designs
+passed (31.7%). The corresponding rates were 18.6% for RFD4-Proteina, 6.1% for BoltzGen and 0.0% for
+RFdiffusion3 (Fig. 3c). For ligand pockets, the strict and DISCO pass rates were 43.3% and 83.9%. The
+151 DISCO passes occupied 136 clusters of generated chains and 128 of AF3 refolds (Table A18).
 
 Targets released from February 2025 onwards. We ﬁltered protein targets by sequence identity and
 ligands by chemical similarity to training data. The ligand ﬁlter did not apply to the accompanying
@@ -828,23 +837,24 @@ covered 20 of 30 protein targets under each RMSD criterion. Pass rates were 45.6
 atoms and 44.4% for all binder atoms. The strict ligand test gave passes on 20 of 30 targets (28.3% of
 attempts) and DISCO on 27 of 30 (76.1% of attempts, Tables 3 and 10).
 
-Sensitivity to scoring. All methods received the same target backbones. Backbone RMSD was the
-primary measure because one BoltzGen-1 output lacked usable side chains. For HyDeNovo-1.0, 51 of
-84 designs passed on targets with continuous residue numbering and 31 of 96 on targets with gaps after
-cropping (Fig. 5c). The corresponding counts were 50 of 84 and 28 of 96 without MPT and 18 of 84 and 17
-of 96 for RFD4-Proteina Medium. Pass rates varied by predictor. With receptor templates, Protenix-mini
-gave 56.7% for HyDeNovo-1.0 and 15.0% for Medium. With ESMFold2.1, 32.8% and 10.6% met both
-conﬁdence and geometry thresholds. In single-sequence mode, Mol-1-base and Protenix-v1.0.0 gave
-much lower rates for HyDeNovo-1.0 (2.2% and 3.3%, Table A57).
-For ligand pockets, HyDeNovo-1.0 exceeded Medium under both the strict AF3 criterion (28.3% versus
-22.2%) and DISCO (76.1% versus 62.8%). All attempts counted, including those for three ligands absent
-from the AF3 dictionary used for HyDeNovo-1.0. RFD4-Proteina and BoltzGen-1 used custom entries.
-The four other predictors also gave higher rates for HyDeNovo-1.0 than for Medium, ranging from
-50.6% with ESMFold2.1 to 83.9% with Boltz-2. Mol-1-base (Molence-Bio, 2026) returned 176 scores, with
-125 passes across all 180 attempts.
+Sensitivity to scoring. All methods received the same target backbones. We used binder backbone
+RMSD as the primary measure because one BoltzGen-1 output lacked usable side chains. Pass rates
+were 45.6% for HyDeNovo-1.0, 19.4% for RFD4-Proteina Medium, 10.6% for BoltzGen-1 and 6.7% for
+PXDesign, the latter two with SolMPNN (Table 3). For HyDeNovo-1.0, 51 of 84 designs passed on
+targets with continuous residue numbering and 31 of 96 on targets with gaps after cropping (Fig. 5c).
+The choice of predictor affected these estimates. For HyDeNovo-1.0, 56.7% of designs passed with
+Protenix-mini using receptor templates. Under ESMFold2.1, 32.8% met both the conﬁdence and ge-
+ometry thresholds. In single-sequence mode, Mol-1-base (Molence-Bio, 2026) and Protenix-v1.0.0 gave
+much lower rates (2.2% and 3.3%, Table A57).
+For ligand pockets, the strict AF3 pass rate was 28.3% for HyDeNovo-1.0, 22.2% for RFD4-Proteina
+Medium and 1.1% for BoltzGen-1. DISCO gave 76.1%, 62.8% and 22.8%, respectively. Three ligands
+absent from the AF3 dictionary for HyDeNovo-1.0 counted as failures. The other methods used custom
+entries. Across four other predictors, HyDeNovo-1.0 pass rates ranged from 50.6% with ESMFold2.1 to
+83.9% with Boltz-2. Mol-1-base returned 176 scores, with 125 passes across all 180 attempts.
 
-Monomer length. Across eight equally weighted lengths from 100 to 800 residues, the mean AF3 pass
-rates were 70.3% for HyDeNovo-1.0 and 60.6% for RFD4-Proteina in local tests (pHolm = 0.6343, Fig. 3d).
+Monomer length. Across eight equally weighted lengths from 100 to 800 residues, local AF3 pass rates
+averaged 70.3% for HyDeNovo-1.0, 60.6% for RFD4-Proteina, 23.4% for BoltzGen and 12.5% for RFdif-
+fusion3 (Fig. 3d). The difference between the two highest means was inconclusive (pHolm = 0.6343).
 For HyDeNovo-1.0, each passing monomer from 250 to 800 residues formed a separate cluster within
 its length group. At 800 residues, 13 of 24 HyDeNovo-1.0 designs passed (54.2%, 95% Wilson interval,
 35.1–72.1%), compared with one of 24 RFD4-Proteina designs (Tables A14 and A15).
@@ -888,14 +898,14 @@ HyDeNovo-1.0 Technical Report                                                   
                                                                                                                                    8.9     6.7 6.1          5.6
                                                                                                            0.0                                                      0.0 0.0 0.0 0.0      0.0 0.0 0.0 0.0
                    0
-                          HyDeNovo-1.0                 No MPT                RFD4 Medium                 BoltzGen-1*                             PXDesign               Promera              OpenDDE-v2‡
-                                                                                                                                                  (0.1.0)               (2606)†
+                          HyDeNovo-1.0                 No MPT                RFD4-Proteina               BoltzGen-1*                             PXDesign               Promera              OpenDDE-v2‡
+                                                                               Medium                                                             (0.1.0)               (2606)†
                    BB           82/180                  78/180                     35/180                   19/180                                12/180                 0/180                  0/180
                    AA           80/180                  76/180                     34/180                       0/180                             11/180                 0/180                  0/180
                    Hit          20/30                    20/30                      17/30                          8/30                            8/30                   0/30                   0/30
 
    b Ligand pockets on recent targets                                                                                                                                 30 targets, six designs per target
-                          HyDeNovo-1.0                                  No MPT                                              RFD4 Medium                                          BoltzGen-1
+                          HyDeNovo-1.0                                  No MPT                                              RFD4-Proteina Medium                                 BoltzGen-1
                   100
                                                                                      83.9 86.1                                                                                        82.8
                   80                                   76.1                                       75.0                                                                                       78.3
@@ -942,22 +952,22 @@ HyDeNovo-1.0 Technical Report                                                   
                                                                                                10.7
                                                                                                                                                                                       2.1            3.1
                    0                                                                                                          0
-                         HyDeNovo           No MPT         RFD4         BoltzGen-1*
-                                                                                         PXDesign                                  HyDeNovo          No MPT           RFD4        BoltzGen-1*
-                                                                                                                                                                                                 PXDesign
-                            1.0                           Medium                          (0.1.0)                                     1.0                            Medium                       (0.1.0)
-
+                         HyDeNovo                         RFD4-                          PXDesign                                  HyDeNovo                           RFD4-                      PXDesign
+                            1.0             No MPT       Proteina       BoltzGen-1*
+                                                                                          (0.1.0)                                     1.0            No MPT          Proteina     BoltzGen-1*
+                                                                                                                                                                                                  (0.1.0)
+                                                         Medium                                                                                                      Medium
                            51/84            50/84          18/84            17/84              9/84                                  31/96           28/96            17/96           2/96           3/96
 
 Figure 5: Sensitivity to scoring on targets released from February 2025 onwards. No MPT denotes omission of
-multimodal preference training. RFD4 Medium denotes RFD4-Proteina Medium. Each rate includes all 180
-attempts per method and task (Table 3). a, AF3 scoring includes backbone (BB) or all binder atoms (AA). Hit
-denotes the number of targets with a backbone pass. Protenix-mini used templates (v0.5.0). ∗ One ﬁle lacked usable
-side chains. † Single sequence. ‡ No template. b, Hit gives the number of targets with a pass under each criterion.
-For both HyDeNovo-1.0 and No MPT, 161 of 180 ligand attempts had eligible AF3 scores. Both AF3 tests count
-unscored attempts as failures. The strict test gave 51 and 40 passes, respectively (Table 10). Other predictors require
-ipTM ≥ 0.8 and RMSD ≤ 2 Å after alignment on the binder (Boltz-2) or target (others). c, AF3 backbone pass rates
-by chain continuity before renumbering for BoltzGen-1. Promera and OpenDDE-v2 had no passes in either subset.
+multimodal preference training. Each rate includes all 180 attempts per method and task (Table 3). a, AF3 scoring
+includes backbone (BB) or all binder atoms (AA). Hit denotes the number of targets with a backbone pass.
+Protenix-mini used templates (v0.5.0). ∗ One ﬁle lacked usable side chains. † Single sequence. ‡ No template. b, Hit
+gives the number of targets with a pass under each criterion. For both HyDeNovo-1.0 and No MPT, 161 of 180
+ligand attempts had eligible AF3 scores. Both AF3 tests count unscored attempts as failures. The strict test gave 51
+and 40 passes, respectively (Table 10). Other predictors require ipTM ≥ 0.8 and RMSD ≤ 2 Å after alignment on
+the binder (Boltz-2) or target (others). c, AF3 backbone pass rates by chain continuity before renumbering for
+BoltzGen-1. Promera and OpenDDE-v2 had no passes in either subset.
 
 
 
@@ -1262,9 +1272,10 @@ HyDeNovo-1.0 Technical Report                                                   
 
 4.3   Pass rates before and after ranking six designs per target
 
-The temporal holdout allowed us to compare the pass rate across all six designs per target with the pass
-rate of a single design chosen from the six. Two predictors ranked HyDeNovo-1.0 designs for 30 protein
-and 30 ligand targets. We used AF3 only to evaluate the designs (Table 9).
+The temporal holdout allowed us to compare the pass rate across all six designs per target with the
+pass rate of a single design chosen from the six. For each of 30 protein and 30 ligand targets, reciprocal
+rank fusion (RRF) combined two predictor rankings. In the best-of-six comparison, AF3 evaluated the
+top-ranked design without contributing to the ranking (Table 9).
 For protein interfaces, 44.4% of individual designs passed the all-atom test, compared with 60.0% of the
 top-ranked designs (18 of 30). For ligand pockets, the strict pass rate rose from 28.3% to 50.0% (15 of 30).
 Ranking with Protenix-mini and receptor templates alone gave the same result for proteins. Protenix-
@@ -1276,12 +1287,11 @@ ranking gave the same pass rate as ranking by structure alone (Fig. 9c and Table
 
 4.4   Multimodal preference training shifts fold composition
 
-Across the community benchmark, multimodal preference training (MPT) had different effects on ligand
-pockets and catalytic scaffolds. In unranked samples with the same architecture, decoder and numerical
-criteria, MPT increased the DISCO pass rate by 4.1 percentage points and reduced the M-CSA pass rate
-by 2.1 points. Both changes remained signiﬁcant after correction for ﬁve comparisons. For each protein
-input format, coverage increased by one target and the interval for the change in mean pass rate spanned
-zero (Table A79).
+Across the community benchmark, MPT had different effects on ligand pockets and catalytic scaffolds.
+In unranked samples with the same architecture, decoder and numerical criteria, MPT increased the
+DISCO pass rate by 4.1 percentage points and reduced the M-CSA pass rate by 2.1 points. Both changes
+remained signiﬁcant after correction for ﬁve comparisons. For each protein input format, coverage
+increased by one target and the interval for the change in mean pass rate spanned zero (Table A79).
 
 Fold composition. In a separate analysis of fold composition, we matched 958 attempts per condition
 by task and replicate (Table 10). We classiﬁed chains as all-α if H ≥ 35% and E < 5%, where H and E
@@ -1295,13 +1305,14 @@ group, the number meeting the strict criterion rose from 40 to 51 overall and fr
 all-α class. Of 180 protein designs per group, 76 passed the all-atom test without MPT and 80 with MPT.
 Median target-aligned RMSD fell from 2.11 to 1.71 Å.
 
-Backbone recovery and interface placement. In the nanobody panel, MPT increased the number of
-designs meeting the backbone criterion from 1 to 15 in 160 attempts per condition. None met both cri-
-teria for interface placement and conﬁdence (Fig. 8d). In the DNA comparison, 5 of 246 designs passed
-the strict screen in each group. Boltz-2 assigned higher scores to cognate than to shufﬂed DNA in a
-subset of HyDeNovo-1.0 designs. The difference between cognate and shufﬂed scores did not vary sig-
-niﬁcantly with MPT (p = 0.239). These scores describe predicted sequence preferences (Supplementary
-Section N.3).
+Backbone recovery and interface placement. Of 160 nanobody designs per group, 15 met the back-
+bone criterion with MPT and one without. The strict interface test required both target-aligned binder-
+atom RMSD and minimum interface predicted aligned error (ipAE) to be at most 2 Å. Neither group had
+a pass. Relaxing only the ipAE limit to 5 Å gave ﬁve passes with MPT and none without (Fig. 8d). In the
+DNA comparison, 5 of 246 designs passed the strict screen in each group. Boltz-2 assigned higher scores
+to cognate than to shufﬂed DNA in a subset of HyDeNovo-1.0 designs. The difference between cognate
+and shufﬂed scores did not vary signiﬁcantly with MPT (p = 0.239). These scores describe predicted
+sequence preferences (Supplementary Section N.3).
 
 
 
@@ -1310,109 +1321,111 @@ Section N.3).
 
 ## Page 18
 
-HyDeNovo-1.0 Technical Report                                                                                                                                                            Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                                                                              Hyra Team
 
 
 
- a Bio-VA-VAE decoder latency                                                                        b Candidate selection on recent targets
+ a Bio-VA-VAE decoder latency                                                                         b Candidate selection on recent targets
                             W8A8 simulated                 INT8 eager                                                        Protein interfaces, all atoms
                             BF16 eager                     BF16 compiled
                                                                                                                              Ligand pockets, strict criterion
                             INT8 compiled            Batch size 4, then 2 at ≥800
                        40
-                                                                                                                       60                                                                60.0%
-                                                                                  33.6
+                                                                                                                        60                                                                 60.0%
+                                                                                   33.6
                        30
 
 
 
 
-                                                                                                 AF3 pass rate (%)
-                                                                                                                                                                                         50.0%
+                                                                                                  AF3 pass rate (%)
+                                                                                                                                                                                           50.0%
 
 
 
  Latency (ms)
-                                                                                                                       45
-                                                                                                                                   44.4%
-                       20                                                         18.9
+                                                                                                                        45
+                                                                                                                                 44.4%
+                       20                                                          18.9
 
-                                                                                  12.8                                 30
-                       10                                                                                                          28.3%
-                                                                                                                                                                                         22.2%
-                                                                                                                                                                                         18.9%
-                        0                                                                                              15
-                            100 200          400     600           800      1,000                                             1           2       3                                6
-                                         Chain length (residues)                                                                           Candidate pool size (K)
+                                                                                   12.8                                 30
+                       10                                                                                                        28.3%
+                                                                                                                                                                                           22.2%
+                                                                                                                                                                                           18.9%
+                        0                                                                                               15
+                            100 200          400     600          800         1,000                                          1           2          3                                6
+                                         Chain length (residues)                                                                         Candidate pool size (K)
 
-             INT8 storage              124.54 MiB (−74.5%)                                                           One draw             RFD4-Proteina Medium (dotted)
-             Agreement                 100% sequence, 0.0035–0.0115 Å RMSD                                           Top of six           18/30 protein and 15/30 ligand targets
+             INT8 storage                124.54 MiB (−74.5%)                                                          One draw                    RFD4-Proteina Medium (dotted)
+             Agreement                   100% sequence, 0.0035–0.0115 Å RMSD                                          Best of six by RRF          18/30 protein and 15/30 ligand targets
 
- c Fold composition and single-design success                                                                                                     No MPT                    HyDeNovo-1.0
+ c Fold composition and single-design success                                                                                                       No MPT                    HyDeNovo-1.0
 
-                      100                                                                                            100
-                                                                          88.3
-                                                                                                                                   77.6
-
-
+                      100                                                                                             100
+                                                                            88.3
+                                                                                                                                 77.6
 
 
-                                                                                                AF3 pass rate (%)
+
+
+                                                                                                 AF3 pass rate (%)
                                77.1
 
 
 
 
  All-α fraction (%)
-                       75                                                                                              75                  70.3
-                                                   56.7                           60.0
+                       75                                                                                              75                70.3
+                                                   56.7                            60.0
                                       48.4
-                       50                                                                                              50                                     42.2 44.4
-                                                           26.7                                                                                                                            28.3
-                       25                                                                                              25                                                          22.2
+                       50                                                                                              50                                       42.2 44.4
+                                                           26.7                                                                                                                              28.3
+                       25                                                                                              25                                                            22.2
 
 
-                        0                                                                                               0
-                               Monomer               Protein                Ligand                                                 Monomer                     Protein                 Ligand
-                               −28.6 pp             −30.0 pp               −28.3 pp                                                 −7.3 pp                    +2.2 pp                 +6.1 pp
+                        0                                                                                                0
+                               Monomer               Protein                 Ligand                                              Monomer                         Protein                 Ligand
+                               −28.6 pp             −30.0 pp                −28.3 pp                                              −7.3 pp                        +2.2 pp                 +6.1 pp
 
- d Nanobody and duplex DNA diagnostics
-    AF3 criterion                                                 Pass rate (%)               No MPT                     Model        Ratio           DNA partner discrimination
-                                                                                                                                                                              P = 0.239
-      VHH bbRMSD ≤ 2 Å                                                                         0.63                         9.38      15.0×
-                                                                                                                                                              0.03
-                                                                                                                                                                                        +0.0248
-      VHH ta ≤ 2 Å, ipAE ≤ 5 Å                                                                 0.00                         3.13      +5 hits
-                                                                                                                                                              0.02
-      VHH ta ≤ 5 Å, ipAE ≤ 5 Å                                                                 0.63                         5.63          9.0×
-                                                                                                                                                      ΔipTM
-                                                                                                                                                                         +0.0118
-      VHH chain-pair ipTM ≥ 50                                                                 4.38                      10.63            2.4×                0.01
+ d Nanobody (VHH) and duplex DNA diagnostics
+    AF3 criterion                                                           Pass rate (%)    No MPT HyDeNovo Δn                                         DNA partner discrimination
+                                                                                                                                                                                P = 0.239
+                      Backbone RMSD ≤ 2 Å                                                                     1/160           15/160         +14
+                                                                                                                                                                0.03
+                      Strict                                                                                  0/160              0/160        0                                           +0.0248
+                                taRMSD ≤ 2 Å and min ipAE ≤ 2 Å
 
+ VHH                  Relaxed taRMSD ≤ 2 Å and min ipAE ≤ 5 Å                                                 0/160              5/160       +5                 0.02
 
-      DNA min ipAE ≤ 1.5 Å                                                                     2.67                         6.67          2.5×                0.00
-                                                                                                                                                                         No MPT    HyDeNovo-1.0
-      DNA taRMSD ≤ 3 Å                                                                         0.67                         5.33          8.0×                           n = 37          n = 57
-                                                    0             4         8            12                                                                          P = 0.065         P = 0.00054
+                                                                                                                                                        ΔipTM
+                      Relaxed taRMSD ≤ 5 Å and min ipAE ≤ 5 Å                                                 1/160              9/160       +8                            +0.0118
+                                                                                                                                                                0.01
+                      Chain-pair ipTM ≥ 50                                                                    7/160           17/160         +10
+
+                      Min ipAE ≤ 1.5 Å                                                                        4/150           10/150         +6                 0.00
+ DNA
+                                                                                                                                                                           No MPT    HyDeNovo-1.0
+                      taRMSD ≤ 3 Å                                                                            1/150              8/150       +7                            n = 37          n = 57
+                                                                        0     4       8     12                                                                         P = 0.065         P = 0.00054
 
 
 Figure 8: Decoder efﬁciency, candidate selection and fold composition. a, Compiled INT8 decoding took
-0.44–0.73 times as long as eager BF16 and was 2.62–5.79 times faster than simulated W8A8 (Table A68). b, For each
-task, we combined two predictor rankings by reciprocal rank fusion. AF3 evaluated designs independently of
-ranking. Solid lines show HyDeNovo-1.0 at each pool size. Dotted lines show the pass rates for individual
-RFD4-Proteina Medium designs (Table 9). c, All-α fractions (H ≥ 35% and E < 5%) and single-design pass rates
-for 192 monomers and 180 designs per temporal task in each group. Differences in percentage points (pp) use
-unrounded counts. d, Geometry and conﬁdence for 160 nanobodies and 150 unﬁxed DNA designs per group. Two
-HyDeNovo-1.0 nanobodies lacked backbone scores. The chain-pair threshold yielded 17 hits and the overall ipTM
-threshold yielded 18. Under the strict criteria, 0/160 nanobodies and 5/246 DNA designs passed per group. The
-DNA total includes 96 ﬁxed designs. AF3 ipTM uses a 0–100 scale. Boltz-2 ∆ipTM is the mean cognate minus
-shufﬂed score (0–1 scale). One-sided paired Wilcoxon tests compare scores within groups and a two-sided
-Mann–Whitney test compares groups (Tables 10, A20 and A71).
+0.44–0.73 times as long as eager BF16 and was 2.62–5.79 times faster than simulated W8A8 (Table A68). b, Best of
+six denotes the highest-ranked design per target by reciprocal rank fusion (RRF). AF3 evaluated the selected
+designs independently. Solid lines show HyDeNovo-1.0 at each pool size. Dotted lines show single-design rates
+for RFD4-Proteina Medium (Table 9). c, All-α fractions (H ≥ 35% and E < 5%) and single-design pass rates for 192
+monomers and 180 designs per temporal task in each group. Differences in percentage points (pp) use unrounded
+counts. d, Bars show rates and entries give counts for nanobodies (VHH) and unﬁxed DNA. ∆n is the count for
+HyDeNovo-1.0 minus that for No MPT. Two HyDeNovo-1.0 nanobodies lacked backbone scores. The chain-pair
+and overall ipTM thresholds yielded 17 and 18 passes, respectively (0–100 scale). Including 96 ﬁxed designs, 5/246
+DNA designs passed the strict test in each group. Boltz-2 ∆ipTM is the mean cognate minus shufﬂed score (0–1
+scale). Tests use one-sided paired Wilcoxon within groups and two-sided Mann–Whitney between groups
+(Tables 10, A20 and A71).
 
 
 
 
-                                                                                              18
+                                                                                            18
 
 ## Page 19
 
@@ -1503,40 +1516,41 @@ and A28).
 
 ## Page 20
 
-HyDeNovo-1.0 Technical Report                                                                Hyra Team
+HyDeNovo-1.0 Technical Report                                                                  Hyra Team
 
 
 
 5 Functional annotation and binding-site prediction
 
-In an intact complex, the position of a molecular partner reveals which residues are in contact. A more
-demanding test is whether the protein alone indicates where the partner binds. We compared two
-ProDiT predictions before and after partner removal. SiteHead estimates contact probabilities for indi-
-vidual residues, whereas FuncHead pools residue features by attention to predict annotations for the
-whole protein.
+In an intact complex, the position of a molecular partner reveals which residues are in contact. To assess
+how much two ProDiT predictions depend on this information, we compared them before and after
+partner removal. SiteHead estimates contact probabilities for individual residues, whereas FuncHead
+pools residue features by attention to predict annotations for the whole protein.
 
 5.1   SiteHead relies on proximity to the partner
 
-The analysis covered three SiteHead channels (protein interfaces, ligand pockets and nucleic-acid bind-
-ing sites) and excluded the fourth (metal and catalytic contacts). We use holo for the intact complex
-and apo for the same structure after removing the partner. Both retain the bound protein conformation,
-allowing us to isolate the effect of partner coordinates from conformational changes on dissociation.
-SiteHead detected contacts almost perfectly in an internal panel of 256 intact PDB complexes (Tables A30
-and A31). This panel included homologues of pretraining examples. To assess generalization, we exam-
-ined complexes released after 2024 with less than 30% sequence identity to pretraining proteins. All
-methods could process 240 of the 256 complexes (Table A32).
+For each intact complex, we removed the molecular partner computationally and kept all protein coor-
+dinates ﬁxed. The protein therefore retained its bound conformation, which may preserve clues to the
+location of the binding site. We evaluated protein interfaces, ligand pockets and nucleic-acid binding
+sites, excluding the fourth SiteHead channel for metal and catalytic contacts.
+We measured how well SiteHead ranked contacting residues above other residues using the area under
+the receiver operating characteristic curve (AUROC). A score of 0.5 corresponds to chance. SiteHead de-
+tected contacts almost perfectly in an internal panel of 256 intact PDB complexes (Tables A30 and A31).
+This panel included homologues of pretraining examples. To assess generalization, we examined com-
+plexes released after 2024 with less than 30% sequence identity to pretraining proteins. All methods
+could process 240 of the 256 complexes (Table A32).
 On these held-out complexes, a distance rule and SiteHead both reached near-perfect discrimination
 with the partner present. When we placed a decoy partner elsewhere on the protein, the predicted
-contacts followed it. Removing the partner reduced the area under the receiver operating characteristic
-curve (AUROC) to 0.459 for protein interfaces and 0.582 for ligand pockets. Nucleic-acid binding sites
-were easier to locate (AUROC 0.710).
+contacts followed it. Removing the partner reduced AUROC to 0.459 for protein interfaces and 0.582 for
+ligand pockets. Nucleic-acid binding sites were easier to locate (AUROC 0.710).
 
-Functional annotation. Global annotations were less sensitive to partner removal. Across 187 anno-
-tated complexes and 5,120 classes, the maximum pooled F1 score (Fmax ) was 0.3896 with the partner
-present and 0.4075 after removal. On this pooled measure, FuncHead without the partner outperformed
-retrieval with either protein language model and the training-frequency baseline. The largest gain over
-the frequency baseline was for InterPro terms. Foldseek retrieval against PDB100 scored higher (0.5496,
-Table 11). FuncHead scored lower on held-out than on internal structures (Fig. 11a and Table A33).
+Functional annotation. Global annotations were less sensitive to partner removal. We measured Fmax ,
+the maximum harmonic mean of precision and recall across score thresholds. Pooled across 187 anno-
+tated complexes and 5,120 classes, Fmax was 0.3896 with the partner present and 0.4075 after removal.
+On this pooled measure, FuncHead without the partner outperformed retrieval with either protein lan-
+guage model and the training-frequency baseline. The largest gain over the frequency baseline was for
+InterPro terms. Foldseek retrieval against PDB100 scored higher (0.5496, Table 11). FuncHead scored
+lower on held-out than on internal structures (Fig. 11a and Table A33).
 
 5.2   Protein features retain information about binding sites
 
@@ -1557,71 +1571,72 @@ effect (Fig. 10 and Table A65).
 
 ## Page 21
 
-HyDeNovo-1.0 Technical Report                                                                                                                Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                              Hyra Team
 
 
 
- a Site prediction with intact, removed or substituted partners                                                                        240 complexes
+ a Site prediction with the partner present, removed or replaced by a decoy                                                          240 complexes
 
-                Training (%)                Macro AUROC                              APO by site           Decoy            Paired APO change
-  Head          Omit   Decoy       Intact      APO            True¹          PPI       Ligand        NA    False¹                    95% CI
-  Baseline         –      –        0.9998      0.5804         0.5624         0.456      0.577      0.708   0.8944                     —
+                Training (%)                Macro AUROC                      Site AUROC after removal    Decoy              Paired change
+  Head          Omit   Decoy       Intact     Removed         True¹           PPI     Ligand       NA    False¹                    95% CI
+  Baseline         –      –        0.9998      0.5804         0.5624         0.456    0.577      0.708   0.8944                     —
 
-  Linear           0      0        0.9999      0.6071         0.5916         0.472      0.614      0.736   0.8350                     —
-  Linear FT      50       0        0.9996      0.7302         0.6892         0.676      0.682      0.833   0.7871                      +0.161
-  Linear         50       0        0.9990      0.7563         0.7068         0.721      0.699      0.849   0.7551            +0.201
-  Linear FT      50      25        0.9992      0.7459         0.7294         0.703      0.691      0.844   0.7246                     —
-  Linear         50      25        0.9946      0.7761         0.7590         0.755      0.714      0.860   0.6462              +0.236
-  Linear        100       0        0.6339      0.7913         0.7665         0.787      0.727      0.861   0.3247                  +0.259
+  Linear           0      0        0.9999      0.6071         0.5916         0.472    0.614      0.736   0.8350                     —
+  Linear FT      50       0        0.9996      0.7302         0.6892         0.676    0.682      0.833   0.7871                      +0.161
+  Linear         50       0        0.9990      0.7563         0.7068         0.721    0.699      0.849   0.7551            +0.201
+  Linear FT      50      25        0.9992      0.7459         0.7294         0.703    0.691      0.844   0.7246                     —
+  Linear         50      25        0.9946      0.7761         0.7590         0.755    0.714      0.860   0.6462              +0.236
+  Linear        100       0        0.6339      0.7913         0.7665         0.787    0.727      0.861   0.3247                  +0.259
 
-  MLP            50      25        0.9978      0.8131         0.7959         0.835      0.731      0.873   0.6189                     +0.304
-  MLP           100       0        0.6484      0.8198         0.7957         0.848      0.738      0.874   0.3407                     +0.312
+  MLP            50      25        0.9978      0.8131         0.7959         0.835    0.731      0.873   0.6189                     +0.304
+  MLP           100       0        0.6484      0.8198         0.7957         0.848    0.738      0.874   0.3407                     +0.312
 
-  Tx2            50      25        0.9989      0.8144         0.8048         0.847      0.735      0.861   0.4380                      +0.323
+  Tx2            50      25        0.9989      0.8144         0.8048         0.847    0.735      0.861   0.4380                      +0.323
 
-  Unf2             0      0        0.9999      0.5854         0.5065         0.474      0.599      0.684   0.9285           +0.023
-  Unf2           50       0        0.9998      0.8434         0.6682         0.884      0.760      0.886   0.8105                           +0.355
-  Unf2           50      25        0.9987      0.8466         0.8588         0.887      0.763      0.890   0.4693                           +0.357
-  Unf2          100       0        0.6493      0.8561         0.8295         0.892      0.781      0.895   0.2856                           +0.363
+  Unf2             0      0        0.9999      0.5854         0.5065         0.474    0.599      0.684   0.9285           +0.023
+  Unf2           50       0        0.9998      0.8434         0.6682         0.884    0.760      0.886   0.8105                           +0.355
+  Unf2           50      25        0.9987      0.8466         0.8588         0.887    0.763      0.890   0.4693                           +0.357
+  Unf2          100       0        0.6493      0.8561         0.8295         0.892    0.781      0.895   0.2856                           +0.363
 
 
-  ¹ With a decoy present, evaluated at the true site or the decoy surface (false).                                    0.0    0.1      0.2      0.3   0.4
-  APO references Chance 0.50          Geometry and amino acid identity 0.6776
+  ¹ With a decoy present, evaluated at the true site or the decoy surface (false).                                  0.0    0.1      0.2      0.3   0.4
+  After partner removal        Chance 0.50     Geometry and amino acid identity 0.6776
 
- b Contributions to the gain in APO AUROC                                              c Initialization and evaluation panel
-  Change                                APO AUROC                            Share      Linear head        Fine-tuned         New             Change
+ b AUROC gains without the partner                                                    c Initialization and evaluation panel
+  Change                                 Macro AUROC                         Share    Linear head        Fine-tuned         New             Change
 
-  Baseline                     0.5804                                                   50%                  0.7302          0.7563           +0.0261
-  Retraining                      +0.0267                                    9.7%       50% / 25%            0.7459          0.7761           +0.0302
-  Partner removal                       +0.1842                              66.8%
-                                                                                        Panel size            256              240            Change
+  Baseline                      0.5804                                                50%                  0.7302          0.7563           +0.0261
+  Retraining                      +0.0267                                     9.7%    50% / 25%            0.7459          0.7761           +0.0302
+  Partner removal                        +0.1842                             66.8%
+                                                                                      Panel size            256              240            Change
   Nonlinear head                              +0.0285                        10.3%
 
-  Two blocks updated                              +0.0363                    13.2%      Unf2 (100%)          0.8480          0.8561           +0.0081
+  Two blocks updated                               +0.0363                   13.2%    Unf2 (100%)          0.8480          0.8561           +0.0081
 
-                            0.6         0.7             0.8            0.9              Baseline             0.5782          0.5804           +0.0022
+                            0.6         0.7             0.8            0.9            Baseline             0.5782          0.5804           +0.0022
   Total gain +0.2757 (0.5804 to 0.8561)
 
 Figure 10: Partner removal during training accounts for most of the gain in site prediction. a, AUROC for intact
-complexes, after partner removal (APO) and with a decoy. Darker cells indicate higher AUROC. Lower values are
-preferable at the decoy surface. Green intervals show 95% bootstrap conﬁdence intervals for the mean paired
-change from baseline across 234 complexes. Percentages denote training fractions. Tx2 uses a two-layer
-Transformer head and Unf2 updates the ﬁnal two blocks (Table 12). b, Successive changes in macro-average APO
-AUROC. c, Fine-tuning (FT) versus training from scratch (new) and comparison of the expanded (256) and
-standard (240) panels.
+complexes, proteins with the partner removed and complexes with a decoy. Protein coordinates remain ﬁxed.
+Darker cells indicate higher AUROC. Lower values are preferable at the decoy surface. Green bars show 95%
+bootstrap conﬁdence intervals for the mean paired change from baseline after partner removal (234 complexes).
+Training percentages indicate partner removal and decoy use. Tx2 uses a two-layer Transformer head and Unf2
+updates the ﬁnal two blocks (Table 12). b, Contributions to the gain in macro-average AUROC when evaluated
+without the partner. c, AUROC after partner removal for ﬁne-tuning (FT) versus training from scratch (new) and
+for the expanded (256) versus standard (240) panels.
 
 
-Distinguishing binding sites from decoy surfaces. A 55 MB prediction branch reads the features of
-the frozen generator without altering them. On a panel of 170 held-out complexes, training this branch
-with partner removal and decoys raised macro-average AUROC after partner removal from 0.548 to
-0.828 and retained near-perfect contact detection in intact complexes. The AUROC for detecting non-
-interacting decoy surfaces fell from 0.921 to 0.511, close to chance. Ligand pockets remained the hardest
-sites to locate (Table A69 and Supplementary Section N.4).
+Distinguishing binding sites from decoy surfaces. A separate 55 MB prediction branch used the
+frozen generator features. On a panel of 170 held-out complexes, training this branch with partner
+removal and decoys raised macro-average AUROC after partner removal from 0.548 to 0.828 and re-
+tained near-perfect contact detection in intact complexes. The AUROC for detecting non-interacting
+decoy surfaces fell from 0.921 to 0.511, close to chance. Ligand pockets remained the hardest sites to
+locate (Table A69 and Supplementary Section N.4).
 
 
 
 
-                                                                              21
+                                                                               21
 
 ## Page 22
 
@@ -1640,9 +1655,10 @@ at w = 2.5, where w is the guidance weight. Responses varied by term. The median
 intermediate guidance and ended slightly below its initial value. Boltz-2 predicted similar foldability at
 all three settings (Fig. 11b and Tables 13 and A35).
 For an external measure of annotation enrichment, we searched for the requested term among the ten
-closest structural matches returned by Foldseek with TM-align. The fraction of designs with a match
-was 20.8% at w = 0 and 14.6% at w = 2.5 (permutation p = 0.233, Table A34). Thus, the increase in
-mean probability did not translate into detectable enrichment among structural neighbours.
+closest structural matches returned by Foldseek with TM-align. The fraction of designs with at least one
+annotated match was 20.8% at w = 0 and 14.6% at w = 2.5 (permutation p = 0.233, Table A34). The
+mean score for the requested term increased, but we found no evidence of enrichment among structural
+neighbours.
 
 Contact maps of generated complexes. We re-encoded three generated complexes without a func-
 tional prompt. With the partner present, SiteHead highlighted the helix in the DNA groove of 7N5U,
@@ -1810,7 +1826,7 @@ and in close-up. Protenix scores use target alignment.
 
 ## Page 25
 
-HyDeNovo-1.0 Technical Report                                                                  Hyra Team
+HyDeNovo-1.0 Technical Report                                                                     Hyra Team
 
 
 
@@ -1823,20 +1839,19 @@ signed protein backbone while placing a partner in a different position or orien
 
 6.1   Fold recovery and interface placement
 
-At protein interfaces, the advantage over RFD4-Proteina High persisted when the target input changed
-from backbone coordinates to a full atomic structure. With 200 attempts per target, HyDeNovo-1.0
-covered all 24 targets and gained more than 12 percentage points in pass rate under each input condition.
-High had more passes on ﬁve targets with each input type.
-A ligand can occupy the intended region of a pocket in several orientations. DISCO measures the posi-
-tion of the ligand centre and the shape of the protein backbone. By this criterion, HyDeNovo-1.0 yielded
-both a higher pass rate and more clusters containing a pass than High. The strict criterion assesses in-
-dividual ligand atoms and prediction conﬁdence, with no separate threshold for centroid displacement.
-Under that criterion, the difference in pass rates was inconclusive after correction for multiple compar-
-isons. With additional computation, RFD4-Proteina Search yielded more passing clusters under both
-criteria.
-The nanobody and DNA results show where placement remains difﬁcult. More nanobodies met the
-backbone criterion after preference training, yet none met the joint requirements for interface placement
-and conﬁdence. Few DNA designs passed even when the duplex was ﬁxed.
+For protein interfaces, the benchmark changes the information supplied about the target while holding
+the scoring rule ﬁxed. HyDeNovo-1.0 covered all 24 targets with and without target side chains. Its
+mean pass rate exceeded those of ﬁve other methods in paired comparisons with all-atom inputs (Ta-
+ble A4). Performance still varied among proteins. With either input type, ﬁve targets yielded more
+passes for RFD4-Proteina High.
+A ligand can occupy the intended region of a pocket in several orientations. DISCO measures the po-
+sition of the ligand centre and the shape of the protein backbone. The strict test assesses individual
+ligand atoms and prediction conﬁdence. Of the 11,202 designs that passed DISCO, 6,706 did not meet
+the strict criterion. Conversely, 252 designs passed the strict test alone. The two criteria therefore capture
+overlapping aspects of pocket geometry.
+The nanobody results separate backbone recovery from interface placement. MPT increased the num-
+ber of designs meeting the backbone criterion, yet none met the strict joint requirements for interface
+placement and conﬁdence. Few DNA designs passed even when the duplex coordinates were ﬁxed.
 
 6.2   How training changes the distribution of designs
 
@@ -1870,11 +1885,11 @@ selectivity and catalytic activity have yet to be measured for these designs.
 
 
 
-                                                   25
+                                                     25
 
 ## Page 26
 
-HyDeNovo-1.0 Technical Report                                                                                                       Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                              Hyra Team
 
 
 
@@ -1884,25 +1899,25 @@ Table 3: Performance on recent targets at matched sampling depth. Each method co
 BB and AA refer to the binder atoms scored after target alignment. Table A57 gives the chain-break analysis,
 results from additional predictors and AF3 calibration.
 
-Protein interfaces                      AF3 BB                   AF3 AA            PTX-m-tmpl             ESM2.1       ESM2.1               AF3
-30 targets, N = 180                          (n, tgt)                 (n, tgt)               (tgt)      ta≤2 (tgt)   ≥0.8 (tgt)    cont14 / cb16
+Protein interfaces                      AF3 BB              AF3 AA        PTX-m-tmpl             ESM2.1       ESM2.1               AF3
+30 targets, N = 180                      (n, tgt)            (n, tgt)                (tgt)     ta≤2 (tgt)   ≥0.8 (tgt)    cont14 / cb16
 
-HyDeNovo-1.0                     45.6% (82, 20)           44.4% (80, 20)            56.7% (26)         32.8% (16)    54.4% (25)    51/84 / 31/96
-No MPT                           43.3% (78, 20)           42.2% (76, 20)            43.9% (23)         32.2% (19)    63.9% (27)    50/84 / 28/96
-RFD4-Proteina (med.)             19.4% (35, 17)           18.9% (34, 16)            15.0% (13)         10.6% (13)    24.4% (18)    18/84 / 17/96
-BoltzGen-1 + SolMPNN∗              10.6% (19, 8)              0.0% (0, 0)             12.2% (9)          8.9% (7)    19.4% (11)     17/84 / 2/96
-PXDesign (0.1.0) + SolMPNN          6.7% (12, 8)             6.1% (11, 7)           10.0% (12)           5.6% (9)    16.1% (17)      9/84 / 3/96
-Promera (2606) + SolMPNN†            0.0% (0, 0)              0.0% (0, 0)              0.0% (0)          0.0% (0)      0.0% (0)      0/84 / 0/96
-OpenDDE-v2 + SolMPNN‡                0.0% (0, 0)              0.0% (0, 0)              0.0% (0)          0.0% (0)      0.0% (0)      0/84 / 0/96
+HyDeNovo-1.0                     45.6% (82, 20)       44.4% (80, 20)        56.7% (26)        32.8% (16)    54.4% (25)    51/84 / 31/96
+No MPT                           43.3% (78, 20)       42.2% (76, 20)        43.9% (23)        32.2% (19)    63.9% (27)    50/84 / 28/96
+RFD4-Proteina Medium             19.4% (35, 17)       18.9% (34, 16)        15.0% (13)        10.6% (13)    24.4% (18)    18/84 / 17/96
+BoltzGen-1 + SolMPNN∗              10.6% (19, 8)         0.0% (0, 0)         12.2% (9)           8.9% (7)   19.4% (11)     17/84 / 2/96
+PXDesign (0.1.0) + SolMPNN          6.7% (12, 8)        6.1% (11, 7)        10.0% (12)           5.6% (9)   16.1% (17)      9/84 / 3/96
+Promera (2606) + SolMPNN†            0.0% (0, 0)         0.0% (0, 0)          0.0% (0)           0.0% (0)     0.0% (0)      0/84 / 0/96
+OpenDDE-v2 + SolMPNN‡                0.0% (0, 0)         0.0% (0, 0)          0.0% (0)           0.0% (0)     0.0% (0)      0/84 / 0/96
 
 
-Small molecules                AF3 strict           AF3 DISCO                     Boltz-2              ESM2.1             Mol-1          PTX-v1
-30 targets, N = 180                  (tgt)                    (tgt)              b≤2 (tgt)           ta≤2 (tgt)       ta≤2 (tgt)      ta≤2 (tgt)
+Small molecules                 AF3 strict          AF3 DISCO              Boltz-2             ESM2.1            Mol-1          PTX-v1
+30 targets, N = 180                   (tgt)               (tgt)          b≤2 (tgt)           ta≤2 (tgt)      ta≤2 (tgt)      ta≤2 (tgt)
 
-HyDeNovo-1.0                 28.3% (20)§                76.1% (27)           83.9% (30)              50.6% (28)      69.4% (29)      82.8% (30)
-No MPT                       22.2% (18)§                71.7% (26)           86.1% (30)              63.9% (29)      67.2% (29)      78.3% (30)
-RFD4-Proteina (med.)          22.2% (21)                62.8% (29)           75.0% (30)              46.1% (27)      44.4% (28)      62.2% (29)
-BoltzGen-1                      1.1% (2)                22.8% (20)           63.9% (26)               15.0% (9)       10.6% (8)      22.2% (13)
+HyDeNovo-1.0                  28.3% (20)§           76.1% (27)          83.9% (30)           50.6% (28)     69.4% (29)      82.8% (30)
+No MPT                        22.2% (18)§           71.7% (26)          86.1% (30)           63.9% (29)     67.2% (29)      78.3% (30)
+RFD4-Proteina Medium           22.2% (21)           62.8% (29)          75.0% (30)           46.1% (27)     44.4% (28)      62.2% (29)
+BoltzGen-1                        1.1% (2)          22.8% (20)          63.9% (26)            15.0% (9)      10.6% (8)      22.2% (13)
 
 Sampling. Each method generated six designs per target, with one sequence per backbone and 180 attempts per task. The panel
 covers targets released from February 2025 onwards. We matched targets, hotspot lists, binder length ranges and isomeric SMILES
@@ -1934,7 +1949,7 @@ used custom CCD deﬁnitions for all 30 targets.
 
 
 
-                                                                          26
+                                                                  26
 
 ## Page 27
 
@@ -2140,19 +2155,19 @@ IL17A). Tables A54–A56 include the full results and the Boltz-2 afﬁnity head
 
 ## Page 30
 
-HyDeNovo-1.0 Technical Report                                                                                              Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                               Hyra Team
 
 
 Table 7: Physical and sequence properties across preference training schedules. Designs were generated before
 preference alignment, after standard alignment or after extended alignment.
 
                                                   ∆Ebind         Force P95
-Alignment                    Updates                                                    NLL        PPL           GO MF               EC
-                                               kcal/mol                    eV/Å
+Alignment                    Updates                                                  NLL          PPL            GO MF              EC
+                                               kcal/mol                  eV/Å
 
-No alignment                     None            −95.47                    3.94       1.198        5.71          0.7691        0.8080
-Standard                           200           −96.85                    3.31       1.255        4.83          0.7883        0.8281
-Extended alignment               1,000             82.40            15871.22          1.947        7.38          0.7396        0.7757
+No alignment                     None            −95.47                  3.94       1.198          5.71           0.7691        0.8080
+Standard                           200           −96.85                  3.31       1.255          4.83           0.7883        0.8281
+Extended alignment               1,000             82.40            15871.22        1.947          7.38           0.7396        0.7757
 Before heavy-atom relaxation, HyFF-andante estimated interaction energy (∆Ebind ) for 16 ligand complexes and the 95th percentile of
 heavy-atom forces for 28, 29 and 30 evaluable PPI complexes, respectively, out of 32 per group. Values are medians across complexes.
 Interaction energy is a model estimate distinct from experimental ∆G. HyInv-2.0-Pro gives NLL and HyPLM-MoE-3B gives PPL. GO
@@ -2164,10 +2179,10 @@ warm-up, β and αRPO (Section N.1).
 Table 8: Decoder exchange with ﬁxed encoder and generator weights. We compared joint pass rates across two
 predictors, interaction energy, ligand pose and DNA backbone geometry.
 
-Fixed-ﬂow decoder swap                 PPI hits / n          Dual (%)               ∆Ebind         Ligand (%)             DNA bRMSD
+Fixed-ﬂow decoder swap                PPI hits / n           Dual (%)            ∆Ebind            Ligand (%)              DNA bRMSD
 
-Standard decoder                              6/32                  18.8          −52.47                  81.3                   0.466
-INT8 SR-polished decoder                      9/32                  28.1          −96.85                  75.0                   0.459
+Standard decoder                              6/32                18.8          −52.47                     81.3                  0.466
+INT8 SR-polished decoder                      9/32                28.1          −96.85                     75.0                  0.459
 Boltz-2, AF2-IG and HyFF-andante assessed 32 matched PPI pairs with ﬁxed ﬂow weights and identical encoder outputs. The paired
 difference in joint pass rates was +9.4 percentage points (95% bootstrap CI −6.3 to +25.0, two-sided exact McNemar p = 0.4531).
 Interaction energy is in kcal/mol and DNA bRMSD in Å.
@@ -2179,24 +2194,24 @@ same McNemar p value. Table A27 gives the 3 × 2 AF3 comparison.
 Table 9: Candidate selection for HyDeNovo-1.0 on the temporal holdout. AF3 evaluated designs selected by
 other predictors for 30 targets per task.
 
-Ranking method                                              K=1             K=2              K=3      K = 6 (top 1)         Top 2 of 6
+Ranking method                                              K=1            K=2             K=3            Best of six        Top 2 of 6
 
 Ligand pockets, strict AF3 criterion
-Boltz-2                                                    28.33%          37.07%       39.00%              40.00%            38.33%
-Protenix-v1.0.0                                            28.33%          36.13%       40.90%              50.00%            40.00%
-Dual RRF (Boltz-2 and Protenix-v1.0.0)                     28.33%          37.57%       41.20%              50.00%            45.00%
-Triple RRF (dual plus ESMFold2.1)                          28.33%          36.50%       40.23%              46.67%            41.67%
-Four-way RRF (triple plus Mol-1-base)                      28.33%          38.13%       42.53%              50.00%            45.00%
+Boltz-2                                                    28.33%         37.07%          39.00%             40.00%            38.33%
+Protenix-v1.0.0                                            28.33%         36.13%          40.90%             50.00%            40.00%
+Dual RRF (Boltz-2 and Protenix-v1.0.0)                     28.33%         37.57%          41.20%             50.00%            45.00%
+Triple RRF (dual plus ESMFold2.1)                          28.33%         36.50%          40.23%             46.67%            41.67%
+Four-way RRF (triple plus Mol-1-base)                      28.33%         38.13%          42.53%             50.00%            45.00%
 
 Protein interfaces, all-atom AF3 criterion
-Protenix-v1.0.0                                            44.44%          48.87%       50.43%              53.33%            53.33%
-Protenix-mini with templates (v0.5.0)                      44.44%          51.23%       54.47%              60.00%            58.33%
-Dual RRF (Protenix-v1.0.0 and ESMFold2.1)                  44.44%          48.47%       50.93%              60.00%            56.67%
-Triple RRF (dual plus templated Protenix-mini)             44.44%          50.30%       53.63%              60.00%            56.67%
+Protenix-v1.0.0                                            44.44%         48.87%          50.43%             53.33%            53.33%
+Protenix-mini with templates (v0.5.0)                      44.44%         51.23%          54.47%             60.00%            58.33%
+Dual RRF (Protenix-v1.0.0 and ESMFold2.1)                  44.44%         48.47%          50.93%             60.00%            56.67%
+Triple RRF (dual plus templated Protenix-mini)             44.44%         50.30%          53.63%             60.00%            56.67%
 Sampling. At K = 1, pass rates include all 180 designs per task. For K = 2 and 3, we drew 100 subsets of size K per target without
-replacement within each draw. Each rate is the fraction of 3,000 selections that passed AF3 evaluation. At K = 6, rates cover the top
-design per target (30 designs) or the top two (60 designs). Bold type marks ties for the highest ﬁrst-choice rate. RRF denotes
-reciprocal rank fusion.
+replacement within each draw. Each rate is the fraction of 3,000 selections that passed AF3 evaluation. For six candidates, the ranking
+method selects the best design per target (30 designs) or the top two (60 designs). AF3 scores the selections independently. Bold type
+marks ties for the highest ﬁrst-choice rate. RRF denotes reciprocal rank fusion.
 Subset estimates. Each subset contributed the outcome of its highest-ranked design. Across the 18 estimates, the largest absolute
 difference from the mean over all possible subsets was 0.81 percentage points. For each task, we seeded the NumPy random number
 generator with 2026 and drew subsets by ranking method in table order, then by pool size (K = 2, then 3) and ascending target
@@ -2207,7 +2222,7 @@ For individual designs, pass rates for RFD4-Proteina Medium and BoltzGen-1 were 
 
 
 
-                                                                    30
+                                                                  30
 
 ## Page 31
 
@@ -2263,7 +2278,7 @@ Training-frequency prior                          0.3192         0.2571        0
 HyPLM-MoE-3B NN (k = 25)∗                         0.3746         0.2955        0.5002         0.2898           0.1097              0.2378
 ESM-2 650M NN (k = 25)                            0.4262         0.3191        0.5190         0.3828           0.2720              0.2884
 ESM-2 650M NN (top-1)                             0.4167         0.3126        0.4993         0.3867           0.4110              0.3472
-FuncHead (τ = 0 apo)                              0.5098         0.3971        0.5186         0.5213           0.6943              0.4075
+FuncHead (τ = 0, partner removed)                 0.5098         0.3971        0.5186         0.5213           0.6943              0.4075
 Foldseek PDB100 NN (≤30% ID, k = 20)              0.5885         0.5197        0.5475         0.6390           0.8593              0.5496
 
 Zero-shot prediction and retrieval covered 5,120 terms on 187 post-2024 complexes with less than 30% sequence identity to
@@ -2282,62 +2297,62 @@ September 2026, which may have favoured its score of 0.2378. This exposure does 
 
 ## Page 32
 
-HyDeNovo-1.0 Technical Report                                                                                            Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                             Hyra Team
 
 
 Table 12: Effects of supervision and model capacity on site prediction. Selected variants were evaluated on 240
 held-out complexes. Tables A65–A67 give all comparisons, the expanded panel and paired uncertainty estimates.
 
-Arm (seeds)                           Params   HOLO      APO m3           PPI / Lig / NA       DT     D-MIS              ∆pc (95% CI)
+Predictor (seeds)                    Params    Intact    Removed           PPI / Lig / NA       DT     D-MIS              ∆pc (95% CI)
 
-Euclidean distance (holo)                 —    1.0000          —                     —          —     0.4138                         —
-Zero-shot apo RSA                         —    0.5839      0.5839      0.681/0.499/0.572   0.5839     0.6000                         —
-Geom + AA MLP (baseline) (3)            4.2k   0.6776      0.6776      0.740/0.632/0.661   0.6776     0.5218                         —
+Distance rule (intact complex)           —    1.0000             —                     —           —   0.4138                        —
+RSA (partner removed)                    —    0.5839        0.5839     0.681/0.499/0.572    0.5839     0.6000                        —
+Geom + AA MLP (baseline) (3)           4.2k   0.6776        0.6776     0.740/0.632/0.661    0.6776     0.5218                        —
 
-Baseline SiteHead (1)                   3.8k   0.9998      0.5804      0.456/0.577/0.708   0.5624     0.8944                         —
+Baseline SiteHead (1)                  3.8k   0.9998        0.5804     0.456/0.577/0.708    0.5624     0.8944                        —
 
-Linear (0%, holo only) (3)              3.8k   0.9999      0.6071      0.472/0.614/0.736   0.5916     0.8350                         —
-Linear FT (50%) (3)                     3.8k   0.9996      0.7302      0.676/0.682/0.833   0.6892     0.7871    +0.161 [0.145, 0.177]
-Linear, de novo (50%) (3)               3.8k   0.9990      0.7563      0.721/0.699/0.849   0.7068     0.7551    +0.201 [0.185, 0.218]
-Linear FT (50/25%) (3)                  3.8k   0.9992      0.7459      0.703/0.691/0.844   0.7294     0.7246                         —
-Linear, de novo (50/25%) (3)            3.8k   0.9946      0.7761      0.755/0.714/0.860   0.7590     0.6462    +0.236 [0.217, 0.255]
-Linear (100%, apo only) (3)             3.8k   0.6339      0.7913      0.787/0.727/0.861   0.7665     0.3247    +0.259 [0.238, 0.281]
+Linear (0%) (3)                        3.8k   0.9999        0.6071     0.472/0.614/0.736    0.5916     0.8350                        —
+Linear FT (50%) (3)                    3.8k   0.9996        0.7302     0.676/0.682/0.833    0.6892     0.7871    +0.161 [0.145, 0.177]
+Linear, de novo (50%) (3)              3.8k   0.9990        0.7563     0.721/0.699/0.849    0.7068     0.7551    +0.201 [0.185, 0.218]
+Linear FT (50/25%) (3)                 3.8k   0.9992        0.7459     0.703/0.691/0.844    0.7294     0.7246                        —
+Linear, de novo (50/25%) (3)           3.8k   0.9946        0.7761     0.755/0.714/0.860    0.7590     0.6462    +0.236 [0.217, 0.255]
+Linear (100%) (3)                      3.8k   0.6339        0.7913     0.787/0.727/0.861    0.7665     0.3247    +0.259 [0.238, 0.281]
 
-MLP (50/25%) (3)                      594.4k   0.9978      0.8131      0.835/0.731/0.873   0.7959     0.6189    +0.304 [0.285, 0.324]
-MLP (100%, apo only) (3)              594.4k   0.6484      0.8198      0.848/0.738/0.874   0.7957     0.3407    +0.312 [0.292, 0.331]
+MLP (50/25%) (3)                     594.4k   0.9978        0.8131     0.835/0.731/0.873    0.7959     0.6189    +0.304 [0.285, 0.324]
+MLP (100%) (3)                       594.4k   0.6484        0.8198     0.848/0.738/0.874    0.7957     0.3407    +0.312 [0.292, 0.331]
 
-Tx2 (50/25%) (3)                        1.2M   0.9989      0.8144      0.847/0.735/0.861   0.8048     0.4380    +0.323 [0.303, 0.342]
-Unf2 (0%, holo only) (1)               28.5M   0.9999      0.5854      0.474/0.599/0.684   0.5065     0.9285    +0.023 [0.006, 0.040]
-Unf2 (50%) (2)                         28.5M   0.9998      0.8434      0.884/0.760/0.886   0.6682     0.8105    +0.355 [0.336, 0.375]
-Unf2 (50/25%) (2)                      28.5M   0.9987      0.8466      0.887/0.763/0.890   0.8588     0.4693    +0.357 [0.337, 0.378]
-Unf2 (100%, apo only) (2)              28.5M   0.6493      0.8561      0.892/0.781/0.895   0.8295     0.2856    +0.363 [0.343, 0.384]
+Tx2 (50/25%) (3)                       1.2M   0.9989        0.8144     0.847/0.735/0.861    0.8048     0.4380    +0.323 [0.303, 0.342]
+Unf2 (0%) (1)                         28.5M   0.9999        0.5854     0.474/0.599/0.684    0.5065     0.9285    +0.023 [0.006, 0.040]
+Unf2 (50%) (2)                        28.5M   0.9998        0.8434     0.884/0.760/0.886    0.6682     0.8105    +0.355 [0.336, 0.375]
+Unf2 (50/25%) (2)                     28.5M   0.9987        0.8466     0.887/0.763/0.890    0.8588     0.4693    +0.357 [0.337, 0.378]
+Unf2 (100%) (2)                       28.5M   0.6493        0.8561     0.892/0.781/0.895    0.8295     0.2856    +0.363 [0.343, 0.384]
 
 Cohorts. The standard panel includes 240 post-2024 complexes below 30% identity. Excluding 140 entries with at least 30%
 sequence identity to test proteins left a maximum identity of 29.9%. The pre-2024 training and validation sets comprised 3,734 and 413
 complexes, respectively. Encoding was deterministic (τ = 0). All 29 evaluations used the same labels. The ﬁrst two rows of the full
 comparison give direct and stored-feature readouts of the same head.
 Variants. Percentages give the fraction of training examples with the partner removed. A second percentage gives the fraction with
-synthetic decoys. FT indicates initialization from baseline weights, Tx2 a two-layer Transformer head and Unf2 updates to the ﬁnal two
-model blocks.
-Scores. Macro AUROC averages three channels with the partner present (HOLO), after removal (APO m3), at the true site with a
-decoy present (DT) and at the decoy surface (D-MIS, lower is better). The paired bootstrap (10,000 resamples, 234 valid complexes)
-estimates the mean per-complex APO difference from the baseline model (∆pc ). All variants trained with partner removal and evaluated
-in paired tests had two-sided Wilcoxon p < 10−35 . For Unf2 trained on intact complexes, p = 0.027. A dash in the last column indicates
-that no paired estimate is reported.
-Decoy interpretation. Training and test decoys share a 6 Å rigid-body placement rule. The APO evaluation and training without
-partners are independent of this rule. D-MIS can fall below 0.50 after partner removal because decoy anchors lie more than 12 Å from
-the true site, while the negative set includes the 8–12 Å rim. Tables A65 and A66 give all 29 evaluations for 240 and 256 complexes.
+synthetic decoys. RSA denotes relative solvent accessibility. FT indicates initialization from baseline weights, Tx2 a two-layer
+Transformer head and Unf2 updates to the ﬁnal two model blocks.
+Scores. Intact and Removed give mean AUROC across three channels before and after partner removal. PPI, Lig and NA report
+individual channels after removal. DT and D-MIS score the true and decoy sites with a decoy present (lower D-MIS is better). The
+paired bootstrap (10,000 resamples, 234 complexes) estimates the mean per-complex difference from baseline after removal (∆pc ). All
+variants trained with partner removal and evaluated in paired tests had two-sided Wilcoxon p < 10−35 . For Unf2 trained on intact
+complexes, p = 0.027. A dash in the last column indicates that no paired estimate is reported.
+Decoy interpretation. Training and test decoys share a 6 Å rigid-body placement rule. Evaluation and training with partners removed
+do not use this rule. D-MIS can fall below 0.50 after partner removal because decoy anchors lie more than 12 Å from the true site, while
+the negative set includes the 8–12 Å rim. Tables A65 and A66 give all 29 evaluations for 240 and 256 complexes.
 
 
 
 Table 13: Functional guidance and predicted foldability without MPT. The mean and median summarize the
 probability assigned to the requested term before decoding. Foldability is assessed from Boltz-2 predictions.
 
-Guidance            Folded / total        Mean prob.         Median prob.           Folded (%)         95% CI (%)          RMSD (Å)
+Guidance            Folded / total       Mean prob.          Median prob.           Folded (%)          95% CI (%)          RMSD (Å)
 
-0.0                           91/96            0.0316                  0.0234              94.8        [88.4, 97.8]               0.491
-1.5                           92/96            0.0506                  0.0202              95.8        [89.8, 98.4]               0.434
-2.5                           91/96            0.0512                  0.0228              94.8        [88.4, 97.8]               0.533
+0.0                         91/96             0.0316                   0.0234               94.8        [88.4, 97.8]              0.491
+1.5                         92/96             0.0506                   0.0202               95.8        [89.8, 98.4]              0.434
+2.5                         91/96             0.0512                   0.0228               94.8        [88.4, 97.8]              0.533
 
 A design counted as folded if its Boltz-2 RMSD was at most 2 Å. Two-sided 95% Wilson intervals describe the fraction of designs
 meeting this threshold. The ﬁnal column gives median RMSD.
@@ -2493,11 +2508,11 @@ HyDeNovo-1.0 Technical Report                                                   
 
 A Evaluation criteria, statistical analysis and data provenance
 
-Primary and local criteria. For the community benchmark (Table 2), we applied the published crite-
-ria (Appendix O) to predictions from the ofﬁcial AlphaFold 3 weights (af3.bin.zst) (Abramson et al.,
-2024). Local analyses used the thresholds, atom selections and ﬁlters in Table A1. We report pTMcoi and
-ipTMcoi on a 0–100 scale and min ipAEcoi in Å. Unsupported Chemical Component Dictionary (CCD)
-entries, failed ﬁlters and missing predictions counted as failures.
+Primary and local criteria. For the community benchmark (Table 2), we applied the published criteria
+(Appendix O) to predictions from the ofﬁcial AF3 weights (af3.bin.zst) (Abramson et al., 2024). Local
+analyses used the thresholds, atom selections and ﬁlters in Table A1. We report pTMcoi and ipTMcoi on
+a 0–100 scale and min ipAEcoi in Å. Unsupported Chemical Component Dictionary (CCD) entries, failed
+ﬁlters and missing predictions counted as failures.
 
 Incomplete predictions. Of 33,600 HyDeNovo-1.0 designs, 33,467 had complete scores. Unknown
 residues accounted for 79 of the 133 incomplete cases (one all-atom protein input, 28 ligands and 50
@@ -2686,29 +2701,29 @@ HyDeNovo-1.0 Technical Report                                                   
 Table A4: Paired bootstrap tests for pass-rate differences in Table 2 and in local comparisons. We used 10,000
 resamples, add-one p values and Holm–Bonferroni correction across 19 tests (pHolm ).
 
-Comparison (pass rate)                    Units      HyDeNovo-1.0        Ref.      ∆ (pp)       95% CI (pp)            p        pHolm
+Comparison (pass rate)                        Units     HyDeNovo-1.0        Ref.     ∆ (pp)       95% CI (pp)           p       pHolm
 Benchmark results at 200 attempts per target vs. RFD4-Proteina High      Paired comparisons (CSV)
-PPI backbone vs. RFD4 (high)                 24                 32.0     19.3       +12.7       [+6.3, +19.3]     0.0002      0.0038
-PPI all-atom vs. RFD4 (high)                 24                 29.2     16.9       +12.3       [+6.2, +19.1]     0.0002      0.0038
-Ligand strict vs. RFD4 (high)                77                 30.8     34.3        -3.5          [-6.5, -0.3]   0.0302      0.2114
-Ligand DISCO vs. RFD4 (high)                 77                 72.7     64.7        +8.1       [+4.5, +11.5]     0.0002      0.0038
-M-CSA enzymes vs. RFD4 (high)                37                 15.0     14.7        +0.3         [-2.0, +2.8]    0.8013      0.8013
+PPI backbone                                     24               32.0      19.3      +12.7      [+6.3, +19.3]     0.0002     0.0038
+PPI all-atom                                     24               29.2      16.9      +12.3      [+6.2, +19.1]     0.0002     0.0038
+Ligand strict                                    77               30.8      34.3       -3.5         [-6.5, -0.3]   0.0302     0.2114
+Ligand DISCO                                     77               72.7      64.7       +8.1      [+4.5, +11.5]     0.0002     0.0038
+M-CSA enzymes                                    37               15.0      14.7       +0.3        [-2.0, +2.8]    0.8013     0.8013
 Additional public comparisons at 200 attempts per target
-PPI backbone vs. RFD4 (search)*              24                 32.0     28.1        +3.9        [-2.8, +10.6]    0.2604      0.7811
-Ligand strict vs. RFD4 (search)*             77                 30.8     46.6       -15.8       [-19.2, -12.4]    0.0002      0.0038
-Ligand DISCO vs. RFD4 (search)*              77                 72.7     76.4        -3.7          [-7.0, -0.5]   0.0244      0.1952
-M-CSA vs. RFD4 (search)*                     37                 15.0     18.7        -3.7          [-6.9, -0.2]   0.0368      0.2208
-PPI all-atom vs. BindCraft*                  24                 29.2      9.9       +19.3      [+12.8, +26.0]     0.0002      0.0038
-PPI all-atom vs. BoltzGen                    24                 29.2      4.8       +24.4      [+17.4, +31.7]     0.0002      0.0038
-PPI all-atom vs. Proteina-Complexa           24                 29.2      4.5       +24.7      [+17.4, +32.6]     0.0002      0.0038
-PPI all-atom vs. RFdiffusion3                24                 29.2      3.6       +25.6      [+17.7, +34.2]     0.0002      0.0038
-M-CSA vs. AlphaProtein-novo                  37                 15.0      8.0        +7.0         [+4.5, +9.6]    0.0002      0.0038
-M-CSA vs. RFdiffusion3                       37                 15.0      3.3       +11.8       [+8.0, +16.2]     0.0002      0.0038
-M-CSA vs. RFdiffusion2                       37                 15.0      0.8       +14.2       [+9.3, +19.6]     0.0002      0.0038
+PPI backbone vs. RFD4-Proteina Search*           24               32.0      28.1       +3.9       [-2.8, +10.6]    0.2604     0.7811
+Ligand strict vs. RFD4-Proteina Search*          77               30.8      46.6      -15.8      [-19.2, -12.4]    0.0002     0.0038
+Ligand DISCO vs. RFD4-Proteina Search*           77               72.7      76.4       -3.7         [-7.0, -0.5]   0.0244     0.1952
+M-CSA vs. RFD4-Proteina Search*                  37               15.0      18.7       -3.7         [-6.9, -0.2]   0.0368     0.2208
+PPI all-atom vs. BindCraft*                      24               29.2       9.9      +19.3     [+12.8, +26.0]     0.0002     0.0038
+PPI all-atom vs. BoltzGen                        24               29.2       4.8      +24.4     [+17.4, +31.7]     0.0002     0.0038
+PPI all-atom vs. Proteina-Complexa               24               29.2       4.5      +24.7     [+17.4, +32.6]     0.0002     0.0038
+PPI all-atom vs. RFdiffusion3                    24               29.2       3.6      +25.6     [+17.7, +34.2]     0.0002     0.0038
+M-CSA vs. AlphaProtein-novo                      37               15.0       8.0       +7.0        [+4.5, +9.6]    0.0002     0.0038
+M-CSA vs. RFdiffusion3                           37               15.0       3.3      +11.8      [+8.0, +16.2]     0.0002     0.0038
+M-CSA vs. RFdiffusion2                           37               15.0       0.8      +14.2      [+9.3, +19.6]     0.0002     0.0038
 Local comparisons with RFD4-Proteina by motif structure or monomer length
-Motif indexed (12 PDB; 15 cond.)             12                 53.3     46.0        +7.3        [-7.1, +18.4]    0.3090      0.7811
-Motif unindexed (12 PDB; 15 cond.)           12                 44.4     36.0        +8.4        [-1.8, +17.0]    0.1100      0.5499
-Monomers, 8 lengths weighted equally          8                 70.3     60.6        +9.7        [-3.3, +24.3]    0.1586      0.6343
+Motif indexed (12 PDB; 15 cond.)                 12               53.3      46.0       +7.3       [-7.1, +18.4]    0.3090     0.7811
+Motif unindexed (12 PDB; 15 cond.)               12               44.4      36.0       +8.4       [-1.8, +17.0]    0.1100     0.5499
+Monomers, 8 lengths weighted equally              8               70.3      60.6       +9.7       [-3.3, +24.3]    0.1586     0.6343
 
 Bold adjusted p values are below 0.05. The ﬁrst two blocks use results from Table 2, including conﬁrmed protein interface passes
 (Table A75). We calculated differences before rounding. Intervals are pointwise. We omitted DNA because there are only three targets
@@ -2722,25 +2737,25 @@ lengths carry equal weight (exact sign-ﬂip p = 0.2422).
 Table A5: Cluster yields under local scoring rules. The 16 comparisons use the passing designs in Table A6. Only
 for ligands did the local and published numerical criteria select identical designs (Table A76).
 
-Comparison (cluster yield)              Units      HyDeNovo-1.0         Ref.      ∆ (pp)        95% CI (pp)            p        pHolm
-Uniform 200-design/target unique-cluster rate vs. RFD4-Proteina (high)
-PPI backbone vs. RFD4 (high)               24                 16.9      10.6        +6.3       [+2.8, +10.1]      0.0002      0.0032
-PPI all-atom vs. RFD4 (high)               24                 16.3       9.6        +6.7       [+2.8, +10.9]      0.0002      0.0032
-Ligand strict vs. RFD4 (high)              77                 14.4      14.3       +0.06         [-1.0, +1.1]     0.9139      1.0000
-Ligand DISCO vs. RFD4 (high)               77                 25.6      23.3        +2.3        [+1.0, +3.6]      0.0006      0.0032
-M-CSA enzymes vs. RFD4 (high)              37                 12.6      12.1        +0.6         [-1.4, +2.6]     0.5967      1.0000
-Uniform 200-design/target unique-cluster rate vs. RFD4 (search), PPI and M-CSA baselines
-PPI backbone vs. RFD4 (search)*            24                 16.9      14.9        +2.0         [-1.4, +5.6]     0.2578      0.7733
-Ligand strict vs. RFD4 (search)*           77                 14.4      20.9        -6.6          [-7.8, -5.3]    0.0002      0.0032
-Ligand DISCO vs. RFD4 (search)*            77                 25.6      29.4        -3.8          [-5.3, -2.4]    0.0002      0.0032
-M-CSA vs. RFD4 (search)*                   37                 12.6      16.6        -4.0          [-6.8, -1.3]    0.0036      0.0144
-PPI all-atom vs. BindCraft*                24                 16.3       5.9       +10.4       [+6.5, +14.7]      0.0002      0.0032
-PPI all-atom vs. BoltzGen                  24                 16.3       1.3       +15.0      [+10.3, +20.0]      0.0002      0.0032
-PPI all-atom vs. Proteina-Complexa         24                 16.3       1.9       +14.4      [+10.2, +19.1]      0.0002      0.0032
-PPI all-atom vs. RFdiffusion3              24                 16.3       1.9       +14.4       [+9.7, +19.6]      0.0002      0.0032
-M-CSA vs. AlphaProtein-novo                37                 12.6       5.7        +6.9        [+4.8, +9.2]      0.0002      0.0032
-M-CSA vs. RFdiffusion3                     37                 12.6       2.4       +10.2       [+7.3, +13.4]      0.0002      0.0032
-M-CSA vs. RFdiffusion2                     37                 12.6       0.8       +11.8       [+8.2, +15.8]      0.0002      0.0032
+Comparison (cluster yield)                    Units     HyDeNovo-1.0        Ref.     ∆ (pp)       95% CI (pp)           p       pHolm
+Uniform 200-design/target unique-cluster rate vs. RFD4-Proteina High
+PPI backbone                                     24               16.9      10.6       +6.3      [+2.8, +10.1]     0.0002     0.0032
+PPI all-atom                                     24               16.3       9.6       +6.7      [+2.8, +10.9]     0.0002     0.0032
+Ligand strict                                    77               14.4      14.3      +0.06        [-1.0, +1.1]    0.9139     1.0000
+Ligand DISCO                                     77               25.6      23.3       +2.3       [+1.0, +3.6]     0.0006     0.0032
+M-CSA enzymes                                    37               12.6      12.1       +0.6        [-1.4, +2.6]    0.5967     1.0000
+Additional comparisons at 200 attempts per target
+PPI backbone vs. RFD4-Proteina Search*           24               16.9      14.9       +2.0        [-1.4, +5.6]    0.2578     0.7733
+Ligand strict vs. RFD4-Proteina Search*          77               14.4      20.9       -6.6         [-7.8, -5.3]   0.0002     0.0032
+Ligand DISCO vs. RFD4-Proteina Search*           77               25.6      29.4       -3.8         [-5.3, -2.4]   0.0002     0.0032
+M-CSA vs. RFD4-Proteina Search*                  37               12.6      16.6       -4.0         [-6.8, -1.3]   0.0036     0.0144
+PPI all-atom vs. BindCraft*                      24               16.3       5.9      +10.4      [+6.5, +14.7]     0.0002     0.0032
+PPI all-atom vs. BoltzGen                        24               16.3       1.3      +15.0     [+10.3, +20.0]     0.0002     0.0032
+PPI all-atom vs. Proteina-Complexa               24               16.3       1.9      +14.4     [+10.2, +19.1]     0.0002     0.0032
+PPI all-atom vs. RFdiffusion3                    24               16.3       1.9      +14.4      [+9.7, +19.6]     0.0002     0.0032
+M-CSA vs. AlphaProtein-novo                      37               12.6       5.7       +6.9       [+4.8, +9.2]     0.0002     0.0032
+M-CSA vs. RFdiffusion3                           37               12.6       2.4      +10.2      [+7.3, +13.4]     0.0002     0.0032
+M-CSA vs. RFdiffusion2                           37               12.6       0.8      +11.8      [+8.2, +15.8]     0.0002     0.0032
 
 Bold adjusted p values are below 0.05. Yield is the number of clusters with a pass per 100 attempts. Each target contributes 200
 structures before ﬁltering. The 16 contrasts form a separate Holm family. We scored HyDeNovo designs locally. The ligand pass sets
@@ -2769,59 +2784,59 @@ Table A6: Pass rates and cluster yields at 200 attempts per target. We scored Hy
 (Table A1) and used published results for the reference methods. Complete counts designs with all local scores or
 those the source marked as scored. Table A75 compares local and public criteria (Table 2).
 
-             Method                           Origin Attempts Complete Targets Pass (%) Clusters (%)
+             Method                             Origin Attempts Complete Targets Pass (%) Clusters (%)
              PPI backbone
-             HyDeNovo-1.0                      Local     4,800     4,800      24        31.5         16.9
-             RFD4-Proteina (high)          Published     4,800     4,800      24        19.3         10.6
-             RFD4-Proteina (medium)        Published     4,800     4,800      24        17.0          9.7
-             RFD4-Proteina (low)           Published     4,800     4,800      24        13.7          7.7
-             ESMFold2                      Published     4,800     4,800      24         8.9          2.5
-             RFD4-Proteina (search)        Published     4,800     4,800      24        28.1         14.9
+             HyDeNovo-1.0                        Local     4,800    4,800     24        31.5         16.9
+             RFD4-Proteina High              Published     4,800    4,800     24        19.3         10.6
+             RFD4-Proteina Medium            Published     4,800    4,800     24        17.0          9.7
+             RFD4-Proteina Low               Published     4,800    4,800     24        13.7          7.7
+             ESMFold2                        Published     4,800    4,800     24         8.9          2.5
+             RFD4-Proteina Search            Published     4,800    4,800     24        28.1         14.9
              PPI all-atom
-             HyDeNovo-1.0                      Local     4,800     4,799      24        28.5         16.3
-             RFD4-Proteina (high)          Published     4,800     4,800      24        16.9          9.6
-             BoltzGen                      Published     4,800     4,800      24         4.8          1.3
-             RFdiffusion3                  Published     4,800     4,800      24         3.6          1.9
-             RFdiffusion                   Published     4,800     4,800      24         2.6          0.8
-             Genie3                        Published     4,800     4,800      24         0.7          0.5
-             Proteina-Complexa             Published     4,800     4,800      24         4.5          1.9
-             ODesign                       Published     4,800     4,800      24         1.5          1.3
-             BindCraft                     Published     4,800     4,800      24         9.9          5.9
-             BindCraft2                    Published     4,800     4,800      24         7.2          4.8
-             Protein-Hunter                Published     4,800     4,800      24         6.9          4.1
-             Ligand: strict
-             HyDeNovo-1.0                      Local    15,400    15,372      77        30.8         14.4
-             RFD4-Proteina (high)          Published    15,400    15,400      77        34.3         14.3
-             RFD4-Proteina (medium)        Published    15,400    15,400      77        29.8         12.6
-             RFD4-Proteina (low)           Published    15,400    15,400      77        29.0         12.1
-             BoltzGen                      Published    15,400    15,400      77         4.0          1.3
-             RFdiffusion3                  Published    15,400    15,400      77         3.6          2.4
-             DISCO                         Published    15,400    15,400      77         2.6          1.6
-             RFD4-Proteina (high, ﬁxed)    Published    15,400    15,400      77        15.9          8.1
-             Proteina-Complexa             Published    15,400    15,400      77         0.1          0.1
-             ODesign                       Published    15,400    15,400      77         0.1          0.1
-             RFD4-Proteina (search)        Published    15,400    15,400      77        46.6         20.9
-             Protein-Hunter                Published    15,400    15,400      77         0.8          0.7
-             Ligand: DISCO
-             HyDeNovo-1.0                      Local    15,400    15,372      77        72.7         25.6
-             RFD4-Proteina (high)          Published    15,400    15,400      77        64.7         23.3
-             RFD4-Proteina (medium)        Published    15,400    15,400      77        60.9         21.6
-             RFD4-Proteina (low)           Published    15,400    15,400      77        62.0         21.4
-             BoltzGen                      Published    15,400    15,400      77        27.7          6.1
-             RFdiffusion3                  Published    15,400    15,400      77        25.9         12.9
-             DISCO                         Published    15,400    15,400      77        31.3         10.5
-             RFD4-Proteina (high, ﬁxed)    Published    15,400    15,400      77        45.3         19.2
-             Proteina-Complexa             Published    15,400    15,400      77        14.8         12.2
-             ODesign                       Published    15,400    15,400      77         1.6          1.0
-             RFD4-Proteina (search)        Published    15,400    15,400      77        76.4         29.4
-             Protein-Hunter                Published    15,400    15,400      77         4.0          2.4
+             HyDeNovo-1.0                        Local     4,800    4,799     24        28.5         16.3
+             RFD4-Proteina High              Published     4,800    4,800     24        16.9          9.6
+             BoltzGen                        Published     4,800    4,800     24         4.8          1.3
+             RFdiffusion3                    Published     4,800    4,800     24         3.6          1.9
+             RFdiffusion                     Published     4,800    4,800     24         2.6          0.8
+             Genie3                          Published     4,800    4,800     24         0.7          0.5
+             Proteina-Complexa               Published     4,800    4,800     24         4.5          1.9
+             ODesign                         Published     4,800    4,800     24         1.5          1.3
+             BindCraft                       Published     4,800    4,800     24         9.9          5.9
+             BindCraft2                      Published     4,800    4,800     24         7.2          4.8
+             Protein-Hunter                  Published     4,800    4,800     24         6.9          4.1
+             Ligand, strict (unﬁxed unless marked ﬁxed)
+             HyDeNovo-1.0                        Local    15,400   15,372     77        30.8         14.4
+             RFD4-Proteina High              Published    15,400   15,400     77        34.3         14.3
+             RFD4-Proteina Medium            Published    15,400   15,400     77        29.8         12.6
+             RFD4-Proteina Low               Published    15,400   15,400     77        29.0         12.1
+             BoltzGen                        Published    15,400   15,400     77         4.0          1.3
+             RFdiffusion3                    Published    15,400   15,400     77         3.6          2.4
+             DISCO                           Published    15,400   15,400     77         2.6          1.6
+             RFD4-Proteina High (ﬁxed)       Published    15,400   15,400     77        15.9          8.1
+             Proteina-Complexa (ﬁxed)        Published    15,400   15,400     77         0.1          0.1
+             ODesign (ﬁxed)                  Published    15,400   15,400     77         0.1          0.1
+             RFD4-Proteina Search            Published    15,400   15,400     77        46.6         20.9
+             Protein-Hunter                  Published    15,400   15,400     77         0.8          0.7
+             Ligand, DISCO (unﬁxed unless marked ﬁxed)
+             HyDeNovo-1.0                        Local    15,400   15,372     77        72.7         25.6
+             RFD4-Proteina High              Published    15,400   15,400     77        64.7         23.3
+             RFD4-Proteina Medium            Published    15,400   15,400     77        60.9         21.6
+             RFD4-Proteina Low               Published    15,400   15,400     77        62.0         21.4
+             BoltzGen                        Published    15,400   15,400     77        27.7          6.1
+             RFdiffusion3                    Published    15,400   15,400     77        25.9         12.9
+             DISCO                           Published    15,400   15,400     77        31.3         10.5
+             RFD4-Proteina High (ﬁxed)       Published    15,400   15,400     77        45.3         19.2
+             Proteina-Complexa (ﬁxed)        Published    15,400   15,400     77        14.8         12.2
+             ODesign (ﬁxed)                  Published    15,400   15,400     77         1.6          1.0
+             RFD4-Proteina Search            Published    15,400   15,400     77        76.4         29.4
+             Protein-Hunter                  Published    15,400   15,400     77         4.0          2.4
              M-CSA
-             HyDeNovo-1.0                      Local     7,400     7,296      37        15.0         12.6
-             RFD4-Proteina (high)          Published     7,400     7,400      37        14.7         12.1
+             HyDeNovo-1.0                        Local     7,400    7,296     37        15.0         12.6
+             RFD4-Proteina High              Published     7,400    7,400     37        14.7         12.1
                                                                                    Continued on next page
 
 
-                                                        39
+                                                          39
 
 ## Page 40
 
@@ -2829,52 +2844,52 @@ HyDeNovo-1.0 Technical Report                                                   
 
 
                  Continued
-                 Method                                 Origin Attempts Complete Targets Pass (%) Clusters (%)
-                 RFD4-Proteina (medium)               Published      7,400      7,400          37     12.3           10.6
-                 RFD4-Proteina (low)                  Published      7,400      7,400          37     12.1            9.8
-                 RFdiffusion3                         Published      7,400      7,400          37      3.3            2.4
-                 AlphaProtein-novo                    Published      7,400      7,400          37      8.0            5.7
-                 AlphaProtein-novo + LigandMPNN       Published      7,400      7,400          37      7.4            5.4
-                 RFdiffusion2                         Published      7,400      7,400          37      0.8            0.8
-                 Proteina-Complexa                    Published      7,400      7,400          37      3.3            2.3
-                 ODesign                              Published      7,400      7,400          37      0.9            0.3
-                 RFD4-Proteina (search)               Published      7,400      7,400          37     18.7           16.6
+                 Method                                Origin Attempts Complete Targets Pass (%) Clusters (%)
+                 RFD4-Proteina Medium                Published      7,400       7,400          37     12.3           10.6
+                 RFD4-Proteina Low                   Published      7,400       7,400          37     12.1            9.8
+                 RFdiffusion3                        Published      7,400       7,400          37      3.3            2.4
+                 AlphaProtein-novo                   Published      7,400       7,400          37      8.0            5.7
+                 AlphaProtein-novo + LigandMPNN      Published      7,400       7,400          37      7.4            5.4
+                 RFdiffusion2                        Published      7,400       7,400          37      0.8            0.8
+                 Proteina-Complexa                   Published      7,400       7,400          37      3.3            2.3
+                 ODesign                             Published      7,400       7,400          37      0.9            0.3
+                 RFD4-Proteina Search                Published      7,400       7,400          37     18.7           16.6
                  DNA
-                 HyDeNovo-1.0                             Local          600      600          3       3.0              2.0
-                 RFD4-Proteina (high)                 Published          600      600          3       3.5              3.5
-                 RFD4-Proteina (medium)               Published          600      600          3       3.0              3.0
-                 RFD4-Proteina (low)                  Published          600      600          3       2.8              2.8
-                 BoltzGen                             Published          600      600          3       0.8              0.8
-                 RFdiffusion3                         Published          600      600          3       0.8              0.5
-                 RFD4-Proteina (high, ﬁxed)           Published          600      600          3       2.2              2.0
-                 ODesign                              Published          600      600          3       0.0              0.0
-                 RFD4-Proteina (search)               Published          600      600          3       4.8              4.8
-                 Protein-Hunter                       Published          600      600          3       0.3              0.3
+                 HyDeNovo-1.0                            Local          600       600          3       3.0              2.0
+                 RFD4-Proteina High                  Published          600       600          3       3.5              3.5
+                 RFD4-Proteina Medium                Published          600       600          3       3.0              3.0
+                 RFD4-Proteina Low                   Published          600       600          3       2.8              2.8
+                 BoltzGen                            Published          600       600          3       0.8              0.8
+                 RFdiffusion3                        Published          600       600          3       0.8              0.5
+                 RFD4-Proteina High (ﬁxed)           Published          600       600          3       2.2              2.0
+                 ODesign                             Published          600       600          3       0.0              0.0
+                 RFD4-Proteina Search                Published          600       600          3       4.8              4.8
+                 Protein-Hunter                      Published          600       600          3       0.3              0.3
 
 
 
 Table A7: Local AF3 comparisons at varying sampling depths. The community benchmark used 200 attempts per
 target (Table 2).
 
-Baseline (local replication)            Designs             Pass (%)           Clusters (%)          Solved / targets                Origin
+Baseline (local replication)            Designs            Pass (%)           Clusters (%)           Solved / targets                Origin
 PPI backbone
-RFD4-Proteina (local)                         1,152               15.7                  10.8                    21/24              Local (R)
+RFD4-Proteina (local)                        1,152               15.7                   10.8                    21/24              Local (R)
 PPI all-atom
-RFD4-Proteina                                  288                16.7                  13.2                    15/24              Local (R)
-PXDesign                                       288                 8.0                    —                      9/24              Local (R)
-Proteina-Complexa                              288                 4.5                    —                      3/24              Local (R)
-BoltzGen                                       288                 4.5                   2.8                     5/24              Local (R)
-BindCraft (survivors† )                         59                 6.8                    —                      4/22              Local (R)
-RFdiffusion3 (Nseq = 1‡ )                      288                 0.0                   0.0                     0/24              Local (R)
+RFD4-Proteina                                 288                16.7                   13.2                    15/24              Local (R)
+PXDesign                                      288                 8.0                     —                      9/24              Local (R)
+Proteina-Complexa                             288                 4.5                     —                      3/24              Local (R)
+BoltzGen                                      288                 4.5                    2.8                     5/24              Local (R)
+BindCraft (survivors† )                        59                 6.8                     —                      4/22              Local (R)
+RFdiffusion3 (Nseq = 1‡ )                     288                 0.0                    0.0                     0/24              Local (R)
 Ligand: strict
-RFD4-Proteina (local)                         1,540               30.9                  23.4                    72/77              Local (R)
+RFD4-Proteina (local)                        1,540               30.9                   23.4                    72/77              Local (R)
 Ligand: DISCO
-RFD4-Proteina (local)                         1,540               60.2                  42.1                    77/77              Local (R)
+RFD4-Proteina (local)                        1,540               60.2                   42.1                    77/77              Local (R)
 M-CSA enzymes
-RFD4-Proteina (local)                         1,479               13.2                  12.3                    28/37              Local (R)
+RFD4-Proteina (local)                        1,479               13.2                   12.3                    28/37              Local (R)
 DNA: ﬁxed / unﬁxed
-RFD4-Proteina (local, ﬁxed)                     96                 2.1                    —                      —/—               Local (R)
-RFD4-Proteina (local, unﬁxed)                  960                 1.8                   1.6                      3/3              Local (R)
+RFD4-Proteina (local, ﬁxed)                    96                 2.1                     —                      —/—               Local (R)
+RFD4-Proteina (local, unﬁxed)                 960                 1.8                    1.6                      3/3              Local (R)
 
 Sampling depth varied by task and method. Table 2 uses 200 designs per target. For RFD4-Proteina with all-atom target input, we
 aligned target backbones and measured RMSD over all binder protein atoms, including side chains (Table A1). Of 288 designs, 48
@@ -2890,7 +2905,7 @@ passes and 1.9% clusters at 200 attempts per target (Table A6).
 
 
 
-                                                                    40
+                                                                   40
 
 ## Page 41
 
@@ -2965,65 +2980,66 @@ least one local pass divided by all attempts. Table A3 compares clustering proce
 
 ## Page 42
 
-HyDeNovo-1.0 Technical Report                                                                            Hyra Team
+HyDeNovo-1.0 Technical Report                                                                       Hyra Team
 
 
 
 C.2    Small-molecule ligands
 
-We applied the strict and DISCO criteria to the same 15,400 designs across 77 ligands.
-
-Table A10: Local benchmark results for 77 ligands. Both criteria use the same 200 attempts per ligand.
-
-                                                                      Strict                     DISCO
- Ligand                                      Attempts     Passes    Pass (%)   Yield (%)   Pass (%)      Yield (%)
- 6PPD-q                                            200        80        40.0        17.5       92.0          24.5
- ADP                                               200        53        26.5        15.0       67.0          31.0
- BODIPY                                            200        106       53.0        20.5       93.5          27.5
- Cu · Cu · ideal                                   200        78        39.0        18.5       48.0          19.5
- Cu · ideal                                        200        24        12.0         7.5       19.0          11.0
- DDT                                               200        19         9.5         6.5       96.5          25.0
- DFHBI                                             200        84        42.0        18.0       87.0          26.0
- DPA                                               200        79        39.5        13.0       97.0          20.5
- Fe4-S4 · ideal                                    200        146       73.0        29.5       82.5          30.5
- Mn · ideal                                        200        25        12.5        10.0       17.5          11.0
- N-acetyl-α-neuraminic acid                        200        29        14.5        12.0       58.0          31.0
- NAD                                               200         6         3.0         3.0       46.5          26.0
- NDI                                               200        122       61.0        18.0       96.5          22.5
- Ni · ideal                                        200        22        11.0         8.5       22.0          14.5
- PDI                                               200        123       61.5        17.0       95.0          21.5
- PFOA · PFOS                                       200         7         3.5         3.0       44.0          18.5
- PLP                                               200        46        23.0        14.0       73.0          32.0
- Rose Bengal                                       200        138       69.0        29.0       92.0          36.5
- UV-328                                            200        162       81.0        19.5       96.0          20.0
- Zn · ideal                                        200        32        16.0         9.0       22.5          10.5
- acetyl coenzyme A                                 200        48        24.0        16.5       59.0          30.5
- aﬂatoxin B1                                       200        93        46.5        17.0       92.0          24.5
- apixaban                                          200        148       74.0        23.0       90.5          23.5
- benzo[a]pyrene                                    200        14         7.0         5.0       96.0          20.5
- β-D-mannopyranose                                 200         1         0.5         0.5       53.0          24.0
- bilirubin                                         200         2         1.0         1.0       83.0          25.0
- biotin                                            200        61        30.5        18.0       79.0          31.5
- caffeine                                          200        30        15.0        10.5       90.0          34.0
- chloramphenicol                                   200        89        44.5        18.0       90.0          25.5
- cholesterol                                       200        100       50.0        16.0       95.0          23.5
- cholic acid                                       200        112       56.0        19.5       92.5          29.0
- coenzyme A                                        200        41        20.5        16.0       62.5          32.5
- coenzyme F420                                     200        54        27.0        20.0       42.0          27.0
- colchicine                                        200        109       54.5        20.0       89.0          25.0
- digoxigenin                                       200        32        16.0         9.5       90.5          30.5
- domoic acid                                       200        32        16.0         8.0       81.0          28.0
- dopamine                                          200        36        18.0        13.5       84.5          29.5
- erythromycin A                                    200        87        43.5        23.5       73.5          32.0
- estradiol                                         200        67        33.5        15.5       94.5          31.0
- Fe-AKG · ideal                                    200        34        17.0         8.0       84.0          29.5
- fentanyl                                          200        122       61.0        20.5       92.0          25.5
- ﬂavin mononucleotide                              200        136       68.0        33.5       84.0          39.0
- ﬂavin mononucleotide · Fe2-S2 · ideal             200        102       51.0        28.5       50.0          27.0
-                                                                                       Continued on next page
+The strict and DISCO tests each covered 15,400 designs across 65 single-ligand and 12 multi-ligand tasks.
 
 
-                                                         42
+Table A10: Pocket design with unﬁxed ligand coordinates. Each target contributed 200 attempts.
+
+                                                                    Strict                       DISCO
+ Ligand target                              Attempts    Passes    Pass (%)   Yield (%)   Pass (%)   Yield (%)
+ 6PPD-q                                          200        80        40.0       17.5        92.0        24.5
+ ADP                                             200        53        26.5       15.0        67.0        31.0
+ BODIPY                                          200        106       53.0       20.5        93.5        27.5
+ Cu · Cu · ideal                                 200        78        39.0       18.5        48.0        19.5
+ Cu · ideal                                      200        24        12.0         7.5       19.0        11.0
+ DDT                                             200        19         9.5         6.5       96.5        25.0
+ DFHBI                                           200        84        42.0       18.0        87.0        26.0
+ DPA                                             200        79        39.5       13.0        97.0        20.5
+ Fe4-S4 · ideal                                  200        146       73.0       29.5        82.5        30.5
+ Mn · ideal                                      200        25        12.5       10.0        17.5        11.0
+ N-acetyl-α-neuraminic acid                      200        29        14.5       12.0        58.0        31.0
+ NAD                                             200         6         3.0         3.0       46.5        26.0
+ NDI                                             200        122       61.0       18.0        96.5        22.5
+ Ni · ideal                                      200        22        11.0         8.5       22.0        14.5
+ PDI                                             200        123       61.5       17.0        95.0        21.5
+ PFOA · PFOS                                     200         7         3.5         3.0       44.0        18.5
+ PLP                                             200        46        23.0       14.0        73.0        32.0
+ Rose Bengal                                     200        138       69.0       29.0        92.0        36.5
+ UV-328                                          200        162       81.0       19.5        96.0        20.0
+ Zn · ideal                                      200        32        16.0         9.0       22.5        10.5
+ acetyl coenzyme A                               200        48        24.0       16.5        59.0        30.5
+ aﬂatoxin B1                                     200        93        46.5       17.0        92.0        24.5
+ apixaban                                        200        148       74.0       23.0        90.5        23.5
+ benzo[a]pyrene                                  200        14         7.0         5.0       96.0        20.5
+ β-D-mannopyranose                               200         1         0.5         0.5       53.0        24.0
+ bilirubin                                       200         2         1.0         1.0       83.0        25.0
+ biotin                                          200        61        30.5       18.0        79.0        31.5
+ caffeine                                        200        30        15.0       10.5        90.0        34.0
+ chloramphenicol                                 200        89        44.5       18.0        90.0        25.5
+ cholesterol                                     200        100       50.0       16.0        95.0        23.5
+ cholic acid                                     200        112       56.0       19.5        92.5        29.0
+ coenzyme A                                      200        41        20.5       16.0        62.5        32.5
+ coenzyme F420                                   200        54        27.0       20.0        42.0        27.0
+ colchicine                                      200        109       54.5       20.0        89.0        25.0
+ digoxigenin                                     200        32        16.0         9.5       90.5        30.5
+ domoic acid                                     200        32        16.0         8.0       81.0        28.0
+ dopamine                                        200        36        18.0       13.5        84.5        29.5
+ erythromycin A                                  200        87        43.5       23.5        73.5        32.0
+ estradiol                                       200        67        33.5       15.5        94.5        31.0
+ Fe-AKG · ideal                                  200        34        17.0         8.0       84.0        29.5
+ fentanyl                                        200        122       61.0       20.5        92.0        25.5
+ ﬂavin mononucleotide                            200        136       68.0       33.5        84.0        39.0
+
+                                                                                     Continued on next page
+
+
+                                                       42
 
 ## Page 43
 
@@ -3033,7 +3049,9 @@ HyDeNovo-1.0 Technical Report                                                   
 
    Table A10 continued
                                                                                     Strict                           DISCO
- Ligand                                               Attempts       Passes      Pass (%)      Yield (%)     Pass (%)      Yield (%)
+ Ligand target                                        Attempts       Passes      Pass (%)      Yield (%)     Pass (%)      Yield (%)
+
+ ﬂavin mononucleotide · Fe2-S2 · ideal                       200         102           51.0          28.5          50.0          27.0
  ﬂavin mononucleotide · NAD                                  200           10           5.0           5.0          11.0           9.0
  ﬂavin mononucleotide · heme b                               200         106           53.0          21.5          74.5          27.5
  geosmin                                                     200            2           1.0           1.0          94.5          29.0
@@ -3440,7 +3458,7 @@ strict criterion and 136 under DISCO. Clustering the AF3 refolds with no minimum
 
 ## Page 50
 
-HyDeNovo-1.0 Technical Report                                                                                          Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                         Hyra Team
 
 
 
@@ -3453,26 +3471,26 @@ Table A20 reports the strict criterion and auxiliary thresholds separately.
 
 Table A19: Adherence to the same geometric prompts by HyDeNovo-1.0 and RFD4-Proteina.
 
-Prompt                                           Endpoint            n per model           HyDeNovo-1.0             RFD4-Proteina
+Prompt                                          Endpoint             n per model          HyDeNovo-1.0             RFD4-Proteina
 
-2O5N, spatial SS                          SS accuracy (%)                      16                    82.18                     91.43
-2O5N, training-derived SS                 SS accuracy (%)                      16                    83.59                     84.94
-3WZS, SS + sequence                       SS accuracy (%)                      16                    79.46                     89.80
-3WZS, training-derived SS                 SS accuracy (%)                      16                    85.06                     87.70
-6E7S, unconditioned                       SS accuracy (%)                      16                    69.61                     66.58
-IAI, buried                                     Buried (%)                     20                    93.64                     98.49
-IAI, exposed                                 Exposed (%)                       20                    60.00                     61.37
-IAI, mixed                                      Buried (%)                     20                    80.83                     88.61
-IAI, mixed                                   Exposed (%)                       20                    60.67                     59.33
-Cholesterol, hydrophobic                 Hydrophobic (%)                       20                    37.96                     37.41
-SAM, hydrogen bonds                     H-bond donor (%)                       20                    66.67                     73.33
-SAM, hydrogen bonds                  H-bond acceptor (%)                       20                    37.50                     62.50
-SAM, cation–aromatic                  Cation–aromatic (%)                      20                     0.00                     13.33
-SAM, aromatic stacking              Aromatic stacking (%)                      20                    37.22                     70.00
-SAM, salt bridge                           Salt bridge (%)                     20                    70.00                     80.00
-Vitamin B12, metal site                     Not quantiﬁed                      20                       —                         —
-Heme + NAD, two chains                   Centroid MAE (Å)                      20                     9.98                      6.35
-Heme, single chain                       Centroid MAE (Å)                      20                     6.83                      6.05
+2O5N, spatial SS                         SS accuracy (%)                      16                    82.18                    91.43
+2O5N, training-derived SS                SS accuracy (%)                      16                    83.59                    84.94
+3WZS, SS + sequence                      SS accuracy (%)                      16                    79.46                    89.80
+3WZS, training-derived SS                SS accuracy (%)                      16                    85.06                    87.70
+6E7S, unconditioned                      SS accuracy (%)                      16                    69.61                    66.58
+IAI, buried                                    Buried (%)                     20                    93.64                    98.49
+IAI, exposed                                 Exposed (%)                      20                    60.00                    61.37
+IAI, mixed                                     Buried (%)                     20                    80.83                    88.61
+IAI, mixed                                   Exposed (%)                      20                    60.67                    59.33
+Cholesterol, hydrophobic                 Hydrophobic (%)                      20                    37.96                    37.41
+SAM, hydrogen bonds                     H-bond donor (%)                      20                    66.67                    73.33
+SAM, hydrogen bonds                  H-bond acceptor (%)                      20                    37.50                    62.50
+SAM, cation–aromatic                 Cation–aromatic (%)                      20                     0.00                    13.33
+SAM, aromatic stacking              Aromatic stacking (%)                     20                    37.22                    70.00
+SAM, salt bridge                           Salt bridge (%)                    20                    70.00                    80.00
+Vitamin B12, metal site                     Not quantiﬁed                     20                       —                         —
+Heme + NAD, two chains                  Centroid MAE (Å)                      20                     9.98                       6.35
+Heme, single chain                      Centroid MAE (Å)                      20                     6.83                       6.05
 
 For both mixed accessibility and hydrogen bonding, two measurements refer to the same 20 attempts per prompt. The four suites
 comprise 80, 60, 120 and 40 unique attempts per model, respectively.
@@ -3481,16 +3499,18 @@ comprise 80, 60, 120 and 40 unique attempts per model, respectively.
 
 Table A20: Nanobody CDR redesign under the strict criterion and auxiliary thresholds.
 
-Criterion                                        HyDeNovo-1.0                            No MPT                     RFD4-Proteina
-Strict joint criterion                              0/160 (0.0%)                     0/160 (0.0%)                      0/240 (0.0%)
-Minimum ipAE ≤ 5 Å                                 14/160 (8.8%)                    10/160 (6.3%)                      4/240 (1.7%)
-Overall ipTM ≥ 50                                18/160 (11.3%)                      8/160 (5.0%)                      4/240 (1.7%)
-Chain-pair ipTM ≥ 50                             17/160 (10.6%)                      7/160 (4.4%)                                 —
-Binder backbone RMSD ≤ 2 Å                         15/160 (9.4%)                     1/160 (0.6%)                      6/240 (2.5%)
+Criterion                                        HyDeNovo-1.0                           No MPT                    RFD4-Proteina
+Strict joint criterion                             0/160 (0.0%)                     0/160 (0.0%)                     0/240 (0.0%)
+Relaxed joint criterion                            5/160 (3.1%)                     0/160 (0.0%)                                 —
+Minimum ipAE ≤ 5 Å                                14/160 (8.8%)                    10/160 (6.3%)                     4/240 (1.7%)
+Overall ipTM ≥ 50                                18/160 (11.3%)                     8/160 (5.0%)                     4/240 (1.7%)
+Chain-pair ipTM ≥ 50                             17/160 (10.6%)                     7/160 (4.4%)                                 —
+Binder backbone RMSD ≤ 2 Å                        15/160 (9.4%)                     1/160 (0.6%)                     6/240 (2.5%)
 
 The strict criterion requires both minimum interface predicted aligned error (ipAE) ≤ 2 Å and target-aligned binder-atom RMSD ≤ 2 Å
-(Table A1). Other rows report separate diagnostics. The denominator includes all attempts, including two HyDeNovo-1.0 designs with
-unknown residues and no backbone score. The local reference reports a single ipTM measure.
+(Table A1). The relaxed criterion changes only the ipAE limit to 5 Å. Subsequent rows show separate diagnostics. The denominator
+includes all attempts, including two HyDeNovo-1.0 designs with unknown residues and no backbone score. The local reference reports
+a single ipTM measure. Dashes indicate unreported counts.
 
 
 
@@ -3749,8 +3769,9 @@ F Functional prediction and guidance
 We evaluated functional predictions and three of the 4 site channels on an internal panel of 256 PDB
 structures. The external panel included 256 complexes deposited after 2024 with less than 30% sequence
 identity to pretraining proteins. Coordinate preprocessing with a 600-token limit excluded 16 complexes.
-Of the remaining 240, 187 had functional annotations. We tested SiteHead and FuncHead under four
-conditions. The expanded panel includes all 256 complexes. For 12 functional prompts, we compared
+Of the remaining 240, 187 had functional annotations. We compared intact complexes with the same
+structures after partner removal. For decoy complexes, we scored contacts at both the original and
+decoy sites. The expanded panel includes all 256 complexes. For 12 functional prompts, we compared
 model probabilities with Foldseek retrieval.
 
 Table A30: FuncHead operating points by ontology on the internal panel.
@@ -3778,21 +3799,20 @@ excluded channel 4 of 4, which tracks metal and catalytic contacts during traini
 removal.
 
 
-Table A32: SiteHead performance under four input conditions on 240 of 256 held-out complexes (τ = 0.0 and
-τ = 1.0).
+Table A32: SiteHead performance on 240 of 256 held-out complexes (τ = 0.0 and τ = 1.0).
 
 SiteHead condition                          PPI AUROC / AUPRC                Lig. AUROC / AUPRC                NA AUROC / AUPRC
 
 Deterministic posterior mean (τ = 0.0; lnz (µ) ⊙ memit )
-Holo complex (partner present)                     0.9999 / 0.9991                  0.9999 / 0.9983                  0.9997 / 0.9954
-Trivial Euclidean distance (holo)                  1.0000 / 0.9999                  1.0000 / 0.9996                  1.0000 / 0.9987
-Partner-removed holo                               0.4593 / 0.1155                  0.5823 / 0.0780                  0.7099 / 0.1781
+Intact complex                                     0.9999 / 0.9991                  0.9999 / 0.9983                  0.9997 / 0.9954
+Distance rule (intact complex)                     1.0000 / 0.9999                  1.0000 / 0.9996                  1.0000 / 0.9987
+Partner removed                                    0.4593 / 0.1155                  0.5823 / 0.0780                  0.7099 / 0.1781
 Decoy partner (vs. true site)                      0.4499 / 0.1139                  0.6027 / 0.0801                  0.6408 / 0.1245
 Decoy partner (vs. decoy contact)                  0.9909 / 0.9643                  0.8682 / 0.4789                  0.8303 / 0.2242
 
 Stochastic latent sampling (τ = 1.0)
-Holo complex (partner present)                     0.9999 / 0.9991                  0.9999 / 0.9983                  0.9997 / 0.9953
-Partner-removed holo                               0.4569 / 0.1147                  0.5809 / 0.0777                  0.6940 / 0.1672
+Intact complex                                     0.9999 / 0.9991                  0.9999 / 0.9983                  0.9997 / 0.9953
+Partner removed                                    0.4569 / 0.1147                  0.5809 / 0.0777                  0.6940 / 0.1672
 Decoy partner (vs. true site)                      0.4498 / 0.1141                  0.6026 / 0.0798                  0.6310 / 0.1194
 Decoy partner (vs. decoy contact)                  0.9912 / 0.9647                  0.8662 / 0.4759                  0.8382 / 0.2236
 
@@ -3817,18 +3837,18 @@ HyDeNovo-1.0 Technical Report                                                   
 Table A33: Zero-shot FuncHead Fmax and the training-frequency prior on 187 annotated complexes (τ = 0.0 and
 τ = 1.0).
 
-Ontology (post-2024 <30% ID)            PDBs         τ = 0 Holo        τ = 0 Apo         τ = 1 Holo        τ = 1 Apo          Prior Fmax
+Ontology (post-2024 <30% ID)         PDBs        τ = 0 Intact    τ = 0 Removed         τ = 1 Intact      τ = 1 Removed        Prior Fmax
 
-GO molecular function                     117            0.5287            0.5098            0.5130             0.5012            0.3192
-GO biological process                      77            0.3697            0.3971            0.3711             0.4006            0.2571
-GO cellular component                      82            0.5042            0.5186            0.5125             0.5014            0.4715
-Enzyme Commission                          56            0.5663            0.5213            0.5677             0.5392            0.3339
-InterPro                                   85            0.6463            0.6943            0.6691             0.6753            0.0743
-All functional classes                    187            0.3896            0.4075            0.3811             0.3957            0.2047
+GO molecular function                   117           0.5287               0.5098           0.5130                0.5012         0.3192
+GO biological process                    77           0.3697               0.3971           0.3711                0.4006         0.2571
+GO cellular component                    82           0.5042               0.5186           0.5125                0.5014         0.4715
+Enzyme Commission                        56           0.5663               0.5213           0.5677                0.5392         0.3339
+InterPro                                 85           0.6463               0.6943           0.6691                0.6753         0.0743
+All functional classes                  187           0.3896               0.4075           0.3811                0.3957         0.2047
 
 We compared FuncHead with the training-frequency prior on 187 annotated structures from the 240/256 post-2024 complexes
-evaluated (< 30% sequence identity). We measured zero-shot Fmax with partners present or removed (Apo) using posterior means
-(τ = 0.0) or stochastic samples (τ = 1.0).
+evaluated (< 30% sequence identity). We measured zero-shot Fmax on intact complexes and after partner removal using posterior
+means (τ = 0.0) or stochastic samples (τ = 1.0).
 FuncHead exceeded the prior in every ontology. With partners removed at τ = 0.0, scores were 0.6943 versus 0.0743 for InterPro and
 0.4075 versus 0.2047 overall. Scores remained below those on the internal panel, which overlaps pretraining data (Table A30).
 
@@ -3836,11 +3856,11 @@ FuncHead exceeded the prior in every ontology. With partners removed at τ = 0.0
 
 Table A34: Structural similarity after functional guidance, assessed by Foldseek (3Di+AA and TM-align).
 
-CFG w            Int. mean           Int. med.           3Di Top-10           TM Top-10             Best qTM              On / Off-target
+CFG w            Int. mean           Int. med.           3Di Top-10           TM Top-10               Best qTM          On / Off-target
 
-0.0                 0.0316              0.0234                 0.0%                 20.8%               0.366             20.8% / 13.5%
-1.5                 0.0506              0.0202                 1.0%                 10.4%               0.343             10.4% / 13.0%
-2.5                 0.0512              0.0228                 0.0%                 14.6%               0.359             14.6% / 11.3%
+0.0                 0.0316              0.0234                  0.0%                20.8%                0.366             20.8% / 13.5%
+1.5                 0.0506              0.0202                  1.0%                10.4%                0.343             10.4% / 13.0%
+2.5                 0.0512              0.0228                  0.0%                14.6%                0.359             14.6% / 11.3%
 
 We compared ProDiT probabilities before decoding with Foldseek retrieval against 56,858 annotated PDB70/SIFTS structures (3Di+AA
 and TM-align, TM-score cutoff 0.50). Each guidance scale covered 96 designs across 12 terms. The mean probability rose, but the
@@ -3855,18 +3875,18 @@ Table A35: Mean probability of each requested term in the unconditioned readout,
 Term                                                                                                       w = 0.0 w = 1.5 w = 2.5
                Function
 
-GO:0005524 ATP binding                                                                                      0.0225       0.0255   0.0285
-GO:0003677 DNA binding                                                                                      0.0496       0.1555   0.1121
-GO:0008270 zinc ion binding                                                                                 0.0476       0.1072   0.1303
-GO:0020037 heme binding                                                                                     0.0073       0.0076   0.0097
-GO:0004672 protein kinase activity                                                                          0.0120       0.0172   0.0169
-GO:0016491 oxidoreductase activity                                                                          0.0397       0.0511   0.0578
-GO:0003723 RNA binding                                                                                      0.0237       0.0281   0.0369
-GO:0005509 calcium ion binding                                                                              0.1018       0.0943   0.1011
-GO:0004252 serine-type endopeptidase activity                                                               0.0046       0.0070   0.0092
-GO:0005515 protein binding                                                                                  0.0581       0.0896   0.0887
-EC:2.7.11.1    non-speciﬁc serine/threonine protein kinase                                                  0.0110       0.0218   0.0223
-EC:1.1.1.1     alcohol dehydrogenase                                                                        0.0016       0.0020   0.0015
+GO:0005524 ATP binding                                                                                      0.0225    0.0255     0.0285
+GO:0003677 DNA binding                                                                                      0.0496    0.1555     0.1121
+GO:0008270 zinc ion binding                                                                                 0.0476    0.1072     0.1303
+GO:0020037 heme binding                                                                                     0.0073    0.0076     0.0097
+GO:0004672 protein kinase activity                                                                          0.0120    0.0172     0.0169
+GO:0016491 oxidoreductase activity                                                                          0.0397    0.0511     0.0578
+GO:0003723 RNA binding                                                                                      0.0237    0.0281     0.0369
+GO:0005509 calcium ion binding                                                                              0.1018    0.0943     0.1011
+GO:0004252 serine-type endopeptidase activity                                                               0.0046    0.0070     0.0092
+GO:0005515 protein binding                                                                                  0.0581    0.0896     0.0887
+EC:2.7.11.1    non-speciﬁc serine/threonine protein kinase                                                  0.0110    0.0218     0.0223
+EC:1.1.1.1     alcohol dehydrogenase                                                                        0.0016    0.0020     0.0015
 
 
 
@@ -4684,49 +4704,49 @@ complete pairs (AUROC 0.535, p = 0.431).
 
 ## Page 69
 
-HyDeNovo-1.0 Technical Report                                                                                            Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                          Hyra Team
 
 
 Table A57: Temporal results by chain continuity, single-sequence protein prediction and ligand scoring
 criterion.
 
-PPI method (N = 180)               AF3 c14        AF3 cb16       PTX-m c14        PTX-m cb16             ESM2.1 c14     ESM2.1 cb16
+PPI method (N = 180)               AF3 c14       AF3 cb16        PTX-m c14         PTX-m cb16       ESM2.1 c14        ESM2.1 cb16
 
 PPI targets with continuous (c14) or discontinuous (cb16) numbering after cropping
 
-HyDeNovo-1.0                          51/84            31/96           50/84               52/96               52/84           46/96
-No MPT                                50/84            28/96           44/84               35/96               53/84           62/96
-RFD4-Proteina                         18/84            17/96           11/84               16/96               26/84           18/96
-BoltzGen-1 + SolMPNN                  17/84             2/96           19/84                3/96               29/84             6/96
-PXDesign (0.1.0) + SolMPNN             9/84             3/96            8/84               10/96               11/84           18/96
-Promera (2606) + SolMPNN               0/84             0/96            0/84                0/96                0/84             0/96
-OpenDDE-v2 + SolMPNN                   0/84             0/96            0/84                0/96                0/84             0/96
+HyDeNovo-1.0                          51/84           31/96            50/84             52/96             52/84               46/96
+No MPT                                50/84           28/96            44/84             35/96             53/84               62/96
+RFD4-Proteina Medium                  18/84           17/96            11/84             16/96             26/84               18/96
+BoltzGen-1 + SolMPNN                  17/84            2/96            19/84              3/96             29/84                6/96
+PXDesign (0.1.0) + SolMPNN             9/84            3/96             8/84             10/96             11/84               18/96
+Promera (2606) + SolMPNN               0/84            0/96             0/84              0/96              0/84                0/96
+OpenDDE-v2 + SolMPNN                   0/84            0/96             0/84              0/96              0/84                0/96
 
 
-PPI, single sequence (N = 180)         ipTM med         bRMSD (Å)              ipTM≥0.8            Tgt       ipTM≥0.8, ta≤2         Tgt
+PPI, single sequence (N = 180)                ipTM med        bRMSD (Å)            ipTM≥0.8       Tgt     ipTM≥0.8, ta≤2            Tgt
 
-Mol-1-base (HyDeNovo-1.0)                     0.214            0.88      23/180 (12.8%)         9/30            4/180 (2.2%)     1/30
-Mol-1-base (No MPT)                           0.183            0.95        13/180 (7.2%)        7/30            3/180 (1.7%)     1/30
-Mol-1-base (RFD4-Proteina)                    0.158            1.26         3/180 (1.7%)        2/30            1/180 (0.6%)     1/30
-Protenix-v1.0.0 (HyDeNovo-1.0)                0.221            0.95        14/180 (7.8%)        5/30            6/180 (3.3%)     2/30
-Protenix-v1.0.0 (No MPT)                      0.230            0.93         9/180 (5.0%)        4/30            4/180 (2.2%)     2/30
-Protenix-v1.0.0 (RFD4-Proteina)               0.175            1.46         2/180 (1.1%)        2/30            1/180 (0.6%)     1/30
+Mol-1-base (HyDeNovo-1.0)                         0.214              0.88      23/180 (12.8%)    9/30         4/180 (2.2%)      1/30
+Mol-1-base (No MPT)                               0.183              0.95       13/180 (7.2%)    7/30         3/180 (1.7%)      1/30
+Mol-1-base (RFD4-Proteina Medium)                 0.158              1.26        3/180 (1.7%)    2/30         1/180 (0.6%)      1/30
+Protenix-v1.0.0 (HyDeNovo-1.0)                    0.221              0.95       14/180 (7.8%)    5/30         6/180 (3.3%)      2/30
+Protenix-v1.0.0 (No MPT)                          0.230              0.93        9/180 (5.0%)    4/30         4/180 (2.2%)      2/30
+Protenix-v1.0.0 (RFD4-Proteina Medium)            0.175              1.46        2/180 (1.1%)    2/30         1/180 (0.6%)      1/30
 
 
-Ligand predictor and method (N = 180)           ipTM med       ipTM≥0.8, ta≤2 (tgt)         ipTM≥0.8, b≤2 (tgt)        ipTM≥0.8 (tgt)
+Ligand predictor and method (N = 180)          ipTM med        ipTM≥0.8, ta≤2 (tgt)       ipTM≥0.8, b≤2 (tgt)        ipTM≥0.8 (tgt)
 
-ESMFold2.1 (HyDeNovo-1.0)                             0.808               50.6% (28)                     51.7% (28)        51.7% (28)
-ESMFold2.1 (No MPT)                                   0.872               63.9% (29)                     65.0% (29)        65.6% (29)
-ESMFold2.1 (RFD4-Proteina)                            0.779               46.1% (27)                     46.1% (27)        47.8% (27)
-ESMFold2.1 (BoltzGen-1)                               0.681                15.0% (9)                     18.3% (13)        21.7% (15)
-Mol-1-base (HyDeNovo-1.0)                             0.939               69.4% (29)                     75.0% (30)        75.0% (30)
-Mol-1-base (No MPT)                                   0.938               67.2% (29)                     73.9% (30)        73.9% (30)
-Mol-1-base (RFD4-Proteina)                            0.842               44.4% (28)                     52.8% (30)        57.2% (30)
-Mol-1-base (BoltzGen-1)                               0.618                10.6% (8)                     17.8% (12)        21.7% (15)
-Protenix-v1.0.0 (HyDeNovo-1.0)                        0.956               82.8% (30)                     94.4% (30)        95.6% (30)
-Protenix-v1.0.0 (No MPT)                              0.956               78.3% (30)                     92.2% (30)        92.2% (30)
-Protenix-v1.0.0 (RFD4-Proteina)                       0.928               62.2% (29)                     75.0% (30)        77.8% (30)
-Protenix-v1.0.0 (BoltzGen-1)                          0.696               22.2% (13)                     39.4% (18)        43.9% (20)
+ESMFold2.1 (HyDeNovo-1.0)                           0.808                   50.6% (28)              51.7% (28)           51.7% (28)
+ESMFold2.1 (No MPT)                                 0.872                   63.9% (29)              65.0% (29)           65.6% (29)
+ESMFold2.1 (RFD4-Proteina Medium)                   0.779                   46.1% (27)              46.1% (27)           47.8% (27)
+ESMFold2.1 (BoltzGen-1)                             0.681                    15.0% (9)              18.3% (13)           21.7% (15)
+Mol-1-base (HyDeNovo-1.0)                           0.939                   69.4% (29)              75.0% (30)           75.0% (30)
+Mol-1-base (No MPT)                                 0.938                   67.2% (29)              73.9% (30)           73.9% (30)
+Mol-1-base (RFD4-Proteina Medium)                   0.842                   44.4% (28)              52.8% (30)           57.2% (30)
+Mol-1-base (BoltzGen-1)                             0.618                    10.6% (8)              17.8% (12)           21.7% (15)
+Protenix-v1.0.0 (HyDeNovo-1.0)                      0.956                   82.8% (30)              94.4% (30)           95.6% (30)
+Protenix-v1.0.0 (No MPT)                            0.956                   78.3% (30)              92.2% (30)           92.2% (30)
+Protenix-v1.0.0 (RFD4-Proteina Medium)              0.928                   62.2% (29)              75.0% (30)           77.8% (30)
+Protenix-v1.0.0 (BoltzGen-1)                        0.696                   22.2% (13)              39.4% (18)           43.9% (20)
 
 Protein interfaces. Before renumbering for BoltzGen-1, 14 targets had consecutive sequence IDs (c14, 84 attempts) and 16 had gaps
 (cb16, 96 attempts). AF3 uses the backbone criterion. Protenix-mini-tmpl (PTX-m) uses ipTM ≥ 0.8 and taRMSD ≤ 2 Å. ESMFold2.1
@@ -4816,31 +4836,31 @@ bond-length deviations were more frequent (0.83–3.69% versus 0.0%), as were in
 
 ## Page 71
 
-HyDeNovo-1.0 Technical Report                                                                                                 Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                             Hyra Team
 
 
 Table A60: Duplex DNA sequence speciﬁcity in 24 designs and 3 wild-type controls (162 refolds).
 
-Subset / metric               Cognate       GC-shuf.      Inv. R/Y        AUC shuf         Win% (p) shuf          AUC inv     Win% (p) inv
+Subset / metric               Cognate          GC-shuf.   Inv. R/Y        AUC shuf        Win% (p) shuf    AUC inv        Win% (p) inv
 
 Protenix v0.5.0 (used in preference scoring)
-All (n=24) ipTM                   0.853         0.876       0.855             0.467            45.8% (0.835)        0.502    50.0% (0.781)
-All (n=24) taRMSD (Å)              6.04         25.80       14.60             0.807     87.5% (2.66×10−5 )          0.660    66.7% (0.068)
-Fixed (n=11) ipTM                 0.838         0.836       0.860             0.504            63.6% (0.618)        0.496    54.5% (0.740)
-Fixed (n=11) taRMSD (Å)            3.76         20.42       10.05             0.893        90.9% (0.0068)           0.636    72.7% (0.160)
-Unﬁxed (n=13) ipTM                0.865         0.887       0.850             0.367            30.8% (0.927)        0.503    46.2% (0.632)
-Unﬁxed (n=13) taRMSD (Å)          13.92         27.57       16.07             0.775        84.6% (0.0023)           0.627    61.5% (0.108)
+All (n=24) ipTM                   0.853           0.876     0.855            0.467        45.8% (0.835)         0.502    50.0% (0.781)
+All (n=24) taRMSD (Å)              6.04           25.80     14.60            0.807    87.5% (2.66×10−5 )        0.660    66.7% (0.068)
+Fixed (n=11) ipTM                 0.838           0.836     0.860            0.504        63.6% (0.618)         0.496    54.5% (0.740)
+Fixed (n=11) taRMSD (Å)            3.76           20.42     10.05            0.893       90.9% (0.0068)         0.636    72.7% (0.160)
+Unﬁxed (n=13) ipTM                0.865           0.887     0.850            0.367        30.8% (0.927)         0.503    46.2% (0.632)
+Unﬁxed (n=13) taRMSD (Å)          13.92           27.57     16.07            0.775       84.6% (0.0023)         0.627    61.5% (0.108)
 Boltz-2 (used in preference scoring)
-All (n=24) ipTM                   0.966         0.940       0.953             0.764        79.2% (0.0020)           0.652    66.7% (0.057)
-All (n=24) taRMSD (Å)              4.00         25.57       15.34             0.877     79.2% (1.51×10−5 )          0.719   75.0% (0.0029)
-Fixed (n=11) ipTM                 0.954         0.907       0.951             0.777            90.9% (0.021)        0.628    63.6% (0.232)
-Fixed (n=11) taRMSD (Å)            4.58         22.32       16.05             0.835        72.7% (0.0093)           0.835   81.8% (0.0068)
-Unﬁxed (n=13) ipTM                0.968         0.947       0.956             0.757            69.2% (0.034)        0.651    69.2% (0.064)
-Unﬁxed (n=13) taRMSD (Å)           3.65         27.03       15.07             0.893     84.6% (6.10×10−4 )          0.651    69.2% (0.084)
+All (n=24) ipTM                   0.966           0.940     0.953            0.764       79.2% (0.0020)         0.652    66.7% (0.057)
+All (n=24) taRMSD (Å)              4.00           25.57     15.34            0.877    79.2% (1.51×10−5 )        0.719   75.0% (0.0029)
+Fixed (n=11) ipTM                 0.954           0.907     0.951            0.777        90.9% (0.021)         0.628    63.6% (0.232)
+Fixed (n=11) taRMSD (Å)            4.58           22.32     16.05            0.835       72.7% (0.0093)         0.835   81.8% (0.0068)
+Unﬁxed (n=13) ipTM                0.968           0.947     0.956            0.757        69.2% (0.034)         0.651    69.2% (0.064)
+Unﬁxed (n=13) taRMSD (Å)           3.65           27.03     15.07            0.893    84.6% (6.10×10−4 )        0.651    69.2% (0.084)
 Wild-type positive controls (max protein–DNA ipTM, single-sequence)
-WT 7M5W (PTX)                     0.271         0.232       0.229          WT (B2):                   0.985         0.981           0.980
-WT 7N5U (PTX)                     0.126         0.180       0.113          WT (B2):                   0.976         0.932           0.975
-WT 7RTE (PTX)                     0.144         0.101       0.102          WT (B2):                   0.937         0.860           0.945
+WT 7M5W (PTX)                     0.271           0.232     0.229          WT (B2):               0.985         0.981           0.980
+WT 7N5U (PTX)                     0.126           0.180     0.113          WT (B2):               0.976         0.932           0.975
+WT 7RTE (PTX)                     0.144           0.101     0.102          WT (B2):               0.937         0.860           0.945
 
 Two predictors evaluated 24 available passing designs and three wild-type (WT) controls under three duplex conditions, giving 162
 refolds without MSAs. Both predictors contributed to preference alignment. GC-shuf. permutes paired strand A to maximize Hamming
@@ -4855,31 +4875,31 @@ spanned only 3 targets, limiting generalization.
 
 Table A61: BioEmu2 ensembles for all 13 proteins with 24 conformers each.
 
-Protein / group                         L      Med RMSD (Å)                <2 Å        <3 Å        Pairwise (Å)             Mean RMSF (Å)
+Protein / group                           L       Med RMSD (Å)              <2 Å       <3 Å      Pairwise (Å)           Mean RMSF (Å)
 
 Group summaries (24 equilibrium conformers per protein, predictor absent from preference scoring)
-Monomers (L=400, n=5)                  —                 1.045            87.5%       88.3%               1.001                        —
-PPI binders apo (n=5)                  —                 1.429            60.8%       73.3%               1.420                        —
-Cropped PPI targets apo (n=3)          —                12.495            0.0%         0.0%              10.373                        —
+Monomers (L=400, n=5)                     —                1.045          87.5%       88.3%            1.001                       —
+PPI binders alone (n=5)                   —                1.429          60.8%       73.3%            1.420                       —
+Cropped PPI targets alone (n=3)           —               12.495            0.0%       0.0%           10.373                       —
 Individual proteins (13/13 succeeded)
-Monomer L400-0                      400                  0.708        100.0%          100.0%              0.807                     0.528
-Monomer L400-1                      400                  0.918        100.0%          100.0%              0.965                     0.651
-Monomer L400-2                      400                  1.045        100.0%          100.0%              1.001                     0.617
-Monomer L400-3                      400                  1.108        100.0%          100.0%              1.126                     0.723
-Monomer L400-4                      400                  4.186            37.5%       41.7%               4.230                     2.424
-Binder PD-1                            95                1.405        100.0%          100.0%              1.420                     0.933
-Binder Claudin-1                    150                  1.429        100.0%          100.0%              1.276                     0.717
-Binder BBF14                           88                1.132            95.8%       100.0%              1.290                     0.915
-Binder CD45                         148                  2.849            8.3%        66.7%               2.399                     1.568
-Binder IFNAR2                          92                5.901            0.0%         0.0%               4.556                     3.153
-Target PD-1 (crop)                  115                 17.097            0.0%         0.0%               8.966                    11.093
-Target IFNAR2 (crop)                103                 12.236            0.0%         0.0%              10.373                     7.964
-Target CD45 (crop)                     88               12.495            0.0%         0.0%              11.904                     9.087
+Monomer L400-0                         400                 0.708          100.0%      100.0%           0.807                    0.528
+Monomer L400-1                         400                 0.918          100.0%      100.0%           0.965                    0.651
+Monomer L400-2                         400                 1.045          100.0%      100.0%           1.001                    0.617
+Monomer L400-3                         400                 1.108          100.0%      100.0%           1.126                    0.723
+Monomer L400-4                         400                 4.186          37.5%       41.7%            4.230                    2.424
+Binder PD-1                               95               1.405          100.0%      100.0%           1.420                    0.933
+Binder Claudin-1                       150                 1.429          100.0%      100.0%           1.276                    0.717
+Binder BBF14                              88               1.132          95.8%       100.0%           1.290                    0.915
+Binder CD45                            148                 2.849            8.3%      66.7%            2.399                    1.568
+Binder IFNAR2                             92               5.901            0.0%       0.0%            4.556                    3.153
+Target PD-1 (crop)                     115                17.097            0.0%       0.0%            8.966                   11.093
+Target IFNAR2 (crop)                   103                12.236            0.0%       0.0%           10.373                    7.964
+Target CD45 (crop)                        88              12.495            0.0%       0.0%           11.904                    9.087
 
 BioEmu2 preview (microsoft/bioemu2, MIT licence) played no role in training. Equilibrium mode yielded 24 conformers per protein.
 RMSD uses the design as reference. Pairwise gives the median RMSD across 276 conformer pairs.
 Native PPI target fragments deviated after cropping and removing partners and MSAs (median 12.50 Å). Overall, 4/5 monomers at
-L = 400 and 3/5 apo PPI binders remained close to the designed backbone.
+L = 400 and 3/5 PPI binders evaluated alone remained close to the designed backbone.
 
 
 
@@ -4963,39 +4983,39 @@ in the differences.
 Table A64: Sensitivity of functional annotation to reference method in 187 PDB complexes below 30%
 sequence identity.
 
-Method / setting                           GO MF (117)       GO BP (77)      GO CC (82)      EC (56)     InterPro (85)     ALL (187)
+Method / setting                            GO MF (117)      GO BP (77)      GO CC (82)       EC (56)    InterPro (85)     ALL (187)
 
-Training-frequency prior                          0.3192          0.2571          0.4715      0.3339            0.0743         0.2047
+Training-frequency prior                          0.3192           0.2571          0.4715      0.3339           0.0743         0.2047
 
 FuncHead (zero-shot, 187 annotated post-2024 PDBs)
 
-FuncHead (τ = 0 apo)                              0.5098          0.3971          0.5186      0.5213            0.6943         0.4075
-FuncHead (τ = 0 holo)                             0.5287          0.3697          0.5042      0.5663            0.6463         0.3896
-FuncHead (τ = 1 apo)                              0.5012          0.4006          0.5014      0.5392            0.6753         0.3957
-FuncHead (τ = 1 holo)                             0.5130          0.3711          0.5125      0.5677            0.6691         0.3811
+FuncHead (τ = 0, partner removed)                 0.5098           0.3971          0.5186      0.5213           0.6943         0.4075
+FuncHead (τ = 0, intact complex)                  0.5287           0.3697          0.5042      0.5663           0.6463         0.3896
+FuncHead (τ = 1, partner removed)                 0.5012           0.4006          0.5014      0.5392           0.6753         0.3957
+FuncHead (τ = 1, intact complex)                  0.5130           0.3711          0.5125      0.5677           0.6691         0.3811
 
 HyPLM-MoE-3B (15k pre-2024 DB; backbone struct. pool through 2026-09-16)∗
 
-Cosine NN (all, top-1)                            0.2953          0.2382          0.3755      0.2115            0.1159         0.2018
-Cosine NN (all, k = 25)                           0.3746          0.2955          0.5002      0.2898            0.1097         0.2378
-Cosine NN (≤30% ID, k = 25)                       0.3592          0.2944          0.5046      0.2703            0.0979         0.2417
-Cosine NN (all, k = 50)                           0.3907          0.2895          0.5237      0.3346            0.0911         0.2554
-In-panel 5-fold CV ridge                          0.3096          0.2607          0.4788      0.3379            0.0000         0.2032
+Cosine NN (all, top-1)                            0.2953           0.2382          0.3755      0.2115           0.1159         0.2018
+Cosine NN (all, k = 25)                           0.3746           0.2955          0.5002      0.2898           0.1097         0.2378
+Cosine NN (≤30% ID, k = 25)                       0.3592           0.2944          0.5046      0.2703           0.0979         0.2417
+Cosine NN (all, k = 50)                           0.3907           0.2895          0.5237      0.3346           0.0911         0.2554
+In-panel 5-fold CV ridge                          0.3096           0.2607          0.4788      0.3379           0.0000         0.2032
 
 ESM-2 650M (15k pre-2024 DB)
 
-Cosine NN (all, top-1)                            0.4167          0.3126          0.4993      0.3867            0.4110         0.3472
-Cosine NN (≤30% ID, top-1)                        0.4079          0.2973          0.4930      0.3856            0.4277         0.3250
-Cosine NN (all, k = 25)                           0.4262          0.3191          0.5190      0.3828            0.2720         0.2884
-Cosine NN (≤30% ID, k = 25)                       0.4183          0.3119          0.5232      0.3752            0.2810         0.2918
-Cosine NN (all, k = 50)                           0.4266          0.3377          0.5167      0.3802            0.2625         0.2794
-In-panel 5-fold CV ridge                          0.3090          0.2635          0.4881      0.3478            0.0110         0.2031
+Cosine NN (all, top-1)                            0.4167           0.3126          0.4993      0.3867           0.4110         0.3472
+Cosine NN (≤30% ID, top-1)                        0.4079           0.2973          0.4930      0.3856           0.4277         0.3250
+Cosine NN (all, k = 25)                           0.4262           0.3191          0.5190      0.3828           0.2720         0.2884
+Cosine NN (≤30% ID, k = 25)                       0.4183           0.3119          0.5232      0.3752           0.2810         0.2918
+Cosine NN (all, k = 50)                           0.4266           0.3377          0.5167      0.3802           0.2625         0.2794
+In-panel 5-fold CV ridge                          0.3090           0.2635          0.4881      0.3478           0.0110         0.2031
 
 Foldseek PDB100 NN (182/187 with hit; identical at all / ≤50% / ≤30% ID)
 
-Foldseek (top-1)                                  0.5913          0.5179          0.5435      0.6103            0.8328         0.5185
-Foldseek (k = 20, TM-weighted)                    0.5885          0.5197          0.5475      0.6390            0.8593         0.5496
-Foldseek (k = 50, bitscore-weighted)              0.6078          0.5224          0.5271      0.6365            0.8435         0.5455
+Foldseek (top-1)                                  0.5913           0.5179          0.5435      0.6103           0.8328         0.5185
+Foldseek (k = 20, TM-weighted)                    0.5885           0.5197          0.5475      0.6390           0.8593         0.5496
+Foldseek (k = 50, bitscore-weighted)              0.6078           0.5224          0.5271      0.6365           0.8435         0.5455
 
 We evaluated 5,120 terms on 187 annotated post-2024 PDB entries (< 30% sequence identity). The reference set comprised 15,000
 of 204,175 eligible pre-2024 training structures, excluding the 256-entry panel and all 9xxx identiﬁers.
@@ -5015,45 +5035,45 @@ HyDeNovo-1.0 Technical Report                                                   
 
 Table A65: Effect of partner removal on site prediction across 29 evaluations in the standard panel (n = 240).
 
-                             Training    Intact                     Partner removed                        Decoy present
+                             Training    Intact                    Partner removed                         Decoy present
 
-Conﬁguration             s     Params    HOLO     APO m3     PPI        Lig   Lig-NT     NA     Med       DT    DM-all    DM-ni
+Conﬁguration             s     Params    Macro    Macro      PPI      Lig   Lig-NT      NA     Med        DT    DM-all    DM-ni
 
-Baseline (direct)       1           —    0.9998    0.5803   0.456     0.577    0.599   0.708   0.582   0.5625   0.8912   0.8945
-Baseline (stored)       1         3.8k   0.9998    0.5804   0.456     0.577    0.599   0.708   0.582   0.5624   0.8911   0.8944
+Baseline (direct)        1          —    0.9998   0.5803   0.456    0.577    0.599   0.708    0.582   0.5625    0.8912   0.8945
+Baseline (stored)        1        3.8k   0.9998   0.5804   0.456    0.577    0.599   0.708    0.582   0.5624    0.8911   0.8944
 
-Distance (intact)       0           —    1.0000        —       —         —        —       —       —        —    0.3787   0.4138
-Zero-shot apo RSA       0           —    0.5839    0.5839   0.681     0.499    0.503   0.572   0.579   0.5839   0.5908   0.6000
-Zero-shot −Cβ10         0           —    0.5869    0.5869   0.710     0.459    0.448   0.591   0.585   0.5869   0.6288   0.6392
-Zero-shot +Cβ12         0           —    0.4167    0.4167   0.285     0.551    0.572   0.415   0.417   0.4167   0.3721   0.3616
-Zero-shot −HSE-up12     0           —    0.5873    0.5873   0.687     0.477    0.491   0.598   0.586   0.5873   0.5977   0.6077
+Distance (intact)        0          —    1.0000       —       —        —        —        —       —         —    0.3787   0.4138
+RSA (partner removed)    0          —    0.5839   0.5839   0.681    0.499    0.503   0.572    0.579   0.5839    0.5908   0.6000
+Zero-shot −Cβ10          0          —    0.5869   0.5869   0.710    0.459    0.448   0.591    0.585   0.5869    0.6288   0.6392
+Zero-shot +Cβ12          0          —    0.4167   0.4167   0.285    0.551    0.572   0.415    0.417   0.4167    0.3721   0.3616
+Zero-shot −HSE-up12      0          —    0.5873   0.5873   0.687    0.477    0.491   0.598    0.586   0.5873    0.5977   0.6077
 
-Geom logreg             3           27   0.6444    0.6444   0.720     0.595    0.648   0.619   0.641   0.6444   0.5135   0.5279
-Geom+AA logreg          3           90   0.6603    0.6603   0.729     0.610    0.662   0.642   0.665   0.6603   0.4986   0.5147
-Geom+AA MLP             3         4.2k   0.6776    0.6776   0.740     0.632    0.689   0.661   0.684   0.6776   0.5039   0.5218
+Geom logreg              3          27   0.6444   0.6444   0.720    0.595    0.648   0.619    0.641   0.6444    0.5135   0.5279
+Geom+AA logreg           3          90   0.6603   0.6603   0.729    0.610    0.662   0.642    0.665   0.6603    0.4986   0.5147
+Geom+AA MLP              3        4.2k   0.6776   0.6776   0.740    0.632    0.689   0.661    0.684   0.6776    0.5039   0.5218
 
-Lin (0%)                3         3.8k   0.9999    0.6071   0.472     0.614    0.655   0.736   0.603   0.5916   0.8299   0.8350
-Lin FT (50%)            3         3.8k   0.9996    0.7302   0.676     0.682    0.732   0.833   0.730   0.6892   0.7775   0.7871
-Lin (50%)               3         3.8k   0.9990    0.7563   0.721     0.699    0.753   0.849   0.760   0.7068   0.7450   0.7551
-Lin FT (50/25%)         3         3.8k   0.9992    0.7459   0.703     0.691    0.748   0.844   0.753   0.7294   0.7150   0.7246
-Lin (50/25%)            3         3.8k   0.9946    0.7761   0.755     0.714    0.778   0.860   0.793   0.7590   0.6349   0.6462
-Lin (50/25%, variant)   3         3.8k   0.9920    0.7771   0.757     0.715    0.779   0.860   0.796   0.7607   0.6167   0.6290
-Lin (50/50%)            3         3.8k   0.6139    0.7865   0.778     0.722    0.791   0.859   0.803   0.7778   0.2441   0.2594
-Lin (100%)              3         3.8k   0.6339    0.7913   0.787     0.727    0.791   0.861   0.804   0.7665   0.3078   0.3247
+Lin (0%)                 3        3.8k   0.9999   0.6071   0.472    0.614    0.655   0.736    0.603   0.5916    0.8299   0.8350
+Lin FT (50%)             3        3.8k   0.9996   0.7302   0.676    0.682    0.732   0.833    0.730   0.6892    0.7775   0.7871
+Lin (50%)                3        3.8k   0.9990   0.7563   0.721    0.699    0.753   0.849    0.760   0.7068    0.7450   0.7551
+Lin FT (50/25%)          3        3.8k   0.9992   0.7459   0.703    0.691    0.748   0.844    0.753   0.7294    0.7150   0.7246
+Lin (50/25%)             3        3.8k   0.9946   0.7761   0.755    0.714    0.778   0.860    0.793   0.7590    0.6349   0.6462
+Lin (50/25%, variant)    3        3.8k   0.9920   0.7771   0.757    0.715    0.779   0.860    0.796   0.7607    0.6167   0.6290
+Lin (50/50%)             3        3.8k   0.6139   0.7865   0.778    0.722    0.791   0.859    0.803   0.7778    0.2441   0.2594
+Lin (100%)               3        3.8k   0.6339   0.7913   0.787    0.727    0.791   0.861    0.804   0.7665    0.3078   0.3247
 
-MLP (50%)               3       594.4k   0.9996    0.8055   0.829     0.724    0.780   0.864   0.822   0.6744   0.8220   0.8331
-MLP (50/25%)            3       594.4k   0.9978    0.8131   0.835     0.731    0.802   0.873   0.830   0.7959   0.6041   0.6189
-MLP (100%)              3       594.4k   0.6484    0.8198   0.848     0.738    0.810   0.874   0.838   0.7957   0.3198   0.3407
+MLP (50%)                3      594.4k   0.9996   0.8055   0.829    0.724    0.780   0.864    0.822   0.6744    0.8220   0.8331
+MLP (50/25%)             3      594.4k   0.9978   0.8131   0.835    0.731    0.802   0.873    0.830   0.7959    0.6041   0.6189
+MLP (100%)               3      594.4k   0.6484   0.8198   0.848    0.738    0.810   0.874    0.838   0.7957    0.3198   0.3407
 
-Tx2 (50%)               3         1.2M   0.9998    0.8149   0.846     0.736    0.810   0.863   0.851   0.6600   0.7218   0.7296
-Tx2 (50/25%)            3         1.2M   0.9989    0.8144   0.847     0.735    0.816   0.861   0.854   0.8048   0.4139   0.4380
-Tx2 (100%)              3         1.2M   0.6715    0.8174   0.851     0.737    0.812   0.864   0.855   0.7954   0.3165   0.3379
+Tx2 (50%)                3        1.2M   0.9998   0.8149   0.846    0.736    0.810   0.863    0.851   0.6600    0.7218   0.7296
+Tx2 (50/25%)             3        1.2M   0.9989   0.8144   0.847    0.735    0.816   0.861    0.854   0.8048    0.4139   0.4380
+Tx2 (100%)               3        1.2M   0.6715   0.8174   0.851    0.737    0.812   0.864    0.855   0.7954    0.3165   0.3379
 
-Unf2 (0%)               1       28.5M    0.9999    0.5854   0.474     0.599    0.662   0.684   0.594   0.5065   0.9285   0.9285
-Unf2 (50%)              2       28.5M    0.9998    0.8434   0.884     0.760    0.843   0.886   0.878   0.6682   0.8015   0.8105
-Unf2 (50/25%)           2       28.5M    0.9987    0.8466   0.887     0.763    0.852   0.890   0.875   0.8588   0.4437   0.4693
-Unf2 (50/50%)           1       28.5M    0.6757    0.8534   0.891     0.774    0.859   0.895   0.884   0.8549   0.2951   0.3200
-Unf2 (100%)             2       28.5M    0.6493    0.8561   0.892     0.781    0.863   0.895   0.886   0.8295   0.2656   0.2856
+Unf2 (0%)                1      28.5M    0.9999   0.5854   0.474    0.599    0.662   0.684    0.594   0.5065    0.9285   0.9285
+Unf2 (50%)               2      28.5M    0.9998   0.8434   0.884    0.760    0.843   0.886    0.878   0.6682    0.8015   0.8105
+Unf2 (50/25%)            2      28.5M    0.9987   0.8466   0.887    0.763    0.852   0.890    0.875   0.8588    0.4437   0.4693
+Unf2 (50/50%)            1      28.5M    0.6757   0.8534   0.891    0.774    0.859   0.895    0.884   0.8549    0.2951   0.3200
+Unf2 (100%)              2      28.5M    0.6493   0.8561   0.892    0.781    0.863   0.895    0.886   0.8295    0.2656   0.2856
 
 s gives the number of seeds. Percentages denote partner removal and, where given, decoys during training. The ﬁrst two rows
 compare direct and stored features for the same baseline head. Lig-NT denotes 88 nontrivial ligand pockets, of which 70 were
@@ -5074,50 +5094,50 @@ HyDeNovo-1.0 Technical Report                                                   
 
 Table A66: Effect of partner removal on site prediction across 29 evaluations in the expanded panel (n = 256).
 
-                             Training    Intact                      Partner removed                           Decoy present
+                              Training    Intact                     Partner removed                          Decoy present
 
-Conﬁguration             s     Params    HOLO     APO m3       PPI       Lig   Lig-NT      NA     Med        DT    DM-all    DM-ni
+Conﬁguration              s     Params    Macro    Macro       PPI      Lig   Lig-NT      NA      Med        DT    DM-all    DM-ni
 
-Baseline (direct)        1          —    0.9998     0.5782   0.455     0.574    0.605   0.705    0.580   0.5663    0.8981    0.9014
-Baseline (stored)        1        3.8k   0.9998     0.5782   0.455     0.574    0.605   0.705    0.580   0.5662    0.8980    0.9013
+Baseline (direct)         1          —    0.9998   0.5782    0.455    0.574    0.605    0.705   0.580    0.5663    0.8981    0.9014
+Baseline (stored)         1        3.8k   0.9998   0.5782    0.455    0.574    0.605    0.705   0.580    0.5662    0.8980    0.9013
 
-Distance (intact)        0          —    1.0000         —        —        —        —        —       —         —    0.3899    0.4269
-Zero-shot apo RSA        0          —    0.5841     0.5841   0.680     0.500    0.499   0.573    0.578   0.5841    0.5918    0.6009
-Zero-shot −Cβ10          0          —    0.5871     0.5871   0.710     0.460    0.442   0.591    0.585   0.5871    0.6301    0.6403
-Zero-shot +Cβ12          0          —    0.4177     0.4177   0.286     0.550    0.580   0.417    0.419   0.4177    0.3666    0.3565
-Zero-shot −HSE-up12      0          —    0.5874     0.5874   0.687     0.477    0.484   0.599    0.587   0.5874    0.6020    0.6117
+Distance (intact)         0          —    1.0000       —        —        —         —       —        —         —    0.3899    0.4269
+RSA (partner removed)     0          —    0.5841   0.5841    0.680    0.500    0.499    0.573   0.578    0.5841    0.5918    0.6009
+Zero-shot −Cβ10           0          —    0.5871   0.5871    0.710    0.460    0.442    0.591   0.585    0.5871    0.6301    0.6403
+Zero-shot +Cβ12           0          —    0.4177   0.4177    0.286    0.550    0.580    0.417   0.419    0.4177    0.3666    0.3565
+Zero-shot −HSE-up12       0          —    0.5874   0.5874    0.687    0.477    0.484    0.599   0.587    0.5874    0.6020    0.6117
 
-Geom logreg              3          27   0.6459     0.6459   0.719     0.596    0.657   0.623    0.642   0.6459    0.5154    0.5298
-Geom+AA logreg           3          90   0.6608     0.6608   0.728     0.610    0.670   0.644    0.666   0.6608    0.5031    0.5192
-Geom+AA MLP              3        4.2k   0.6777     0.6777   0.740     0.630    0.696   0.663    0.687   0.6777    0.5044    0.5225
+Geom logreg               3          27   0.6459   0.6459    0.719    0.596    0.657    0.623   0.642    0.6459    0.5154    0.5298
+Geom+AA logreg            3          90   0.6608   0.6608    0.728    0.610    0.670    0.644   0.666    0.6608    0.5031    0.5192
+Geom+AA MLP               3        4.2k   0.6777   0.6777    0.740    0.630    0.696    0.663   0.687    0.6777    0.5044    0.5225
 
-Lin (0%)                 3        3.8k   0.9998     0.6050   0.471     0.610    0.663   0.734    0.602   0.5952    0.8453    0.8506
-Lin FT (50%)             3        3.8k   0.9996     0.7268   0.675     0.676    0.739   0.831    0.733   0.6914    0.7945    0.8044
-Lin (50%)                3        3.8k   0.9990     0.7526   0.720     0.692    0.761   0.846    0.758   0.7077    0.7617    0.7720
-Lin FT (50/25%)          3        3.8k   0.9991     0.7421   0.703     0.683    0.757   0.841    0.749   0.7309    0.7354    0.7456
-Lin (50/25%)             3        3.8k   0.9944     0.7720   0.755     0.704    0.787   0.857    0.791   0.7587    0.6537    0.6655
-Lin (50/25%, variant)    3        3.8k   0.9918     0.7730   0.757     0.705    0.789   0.857    0.792   0.7601    0.6348    0.6477
-Lin (50/50%)             3        3.8k   0.6113     0.7824   0.779     0.711    0.800   0.857    0.804   0.7752    0.2639    0.2797
-Lin (100%)               3        3.8k   0.6310     0.7872   0.788     0.716    0.800   0.858    0.806   0.7638    0.3290    0.3463
+Lin (0%)                  3        3.8k   0.9998   0.6050    0.471    0.610    0.663    0.734   0.602    0.5952    0.8453    0.8506
+Lin FT (50%)              3        3.8k   0.9996   0.7268    0.675    0.676    0.739    0.831   0.733    0.6914    0.7945    0.8044
+Lin (50%)                 3        3.8k   0.9990   0.7526    0.720    0.692    0.761    0.846   0.758    0.7077    0.7617    0.7720
+Lin FT (50/25%)           3        3.8k   0.9991   0.7421    0.703    0.683    0.757    0.841   0.749    0.7309    0.7354    0.7456
+Lin (50/25%)              3        3.8k   0.9944   0.7720    0.755    0.704    0.787    0.857   0.791    0.7587    0.6537    0.6655
+Lin (50/25%, variant)     3        3.8k   0.9918   0.7730    0.757    0.705    0.789    0.857   0.792    0.7601    0.6348    0.6477
+Lin (50/50%)              3        3.8k   0.6113   0.7824    0.779    0.711    0.800    0.857   0.804    0.7752    0.2639    0.2797
+Lin (100%)                3        3.8k   0.6310   0.7872    0.788    0.716    0.800    0.858   0.806    0.7638    0.3290    0.3463
 
-MLP (50%)                3      594.4k   0.9996     0.8011   0.829     0.718    0.789   0.857    0.820   0.6740    0.8290    0.8399
-MLP (50/25%)             3      594.4k   0.9978     0.8075   0.835     0.721    0.810   0.866    0.831   0.7930    0.6182    0.6334
-MLP (100%)               3      594.4k   0.6468     0.8140   0.848     0.727    0.818   0.867    0.834   0.7918    0.3392    0.3604
+MLP (50%)                 3      594.4k   0.9996   0.8011    0.829    0.718    0.789    0.857   0.820    0.6740    0.8290    0.8399
+MLP (50/25%)              3      594.4k   0.9978   0.8075    0.835    0.721    0.810    0.866   0.831    0.7930    0.6182    0.6334
+MLP (100%)                3      594.4k   0.6468   0.8140    0.848    0.727    0.818    0.867   0.834    0.7918    0.3392    0.3604
 
-Tx2 (50%)                3        1.2M   0.9998     0.8085   0.846     0.722    0.818   0.857    0.848   0.6634    0.7369    0.7451
-Tx2 (50/25%)             3        1.2M   0.9990     0.8078   0.847     0.720    0.823   0.857    0.850   0.8038    0.4323    0.4565
-Tx2 (100%)               3        1.2M   0.6690     0.8119   0.852     0.724    0.819   0.860    0.853   0.7917    0.3322    0.3540
+Tx2 (50%)                 3        1.2M   0.9998   0.8085    0.846    0.722    0.818    0.857   0.848    0.6634    0.7369    0.7451
+Tx2 (50/25%)              3        1.2M   0.9990   0.8078    0.847    0.720    0.823    0.857   0.850    0.8038    0.4323    0.4565
+Tx2 (100%)                3        1.2M   0.6690   0.8119    0.852    0.724    0.819    0.860   0.853    0.7917    0.3322    0.3540
 
-Unf2 (0%)                1      28.5M    0.9999     0.5800   0.474     0.596    0.672   0.669    0.593   0.5003    0.9313    0.9312
-Unf2 (50%)               2      28.5M    0.9997     0.8374   0.884     0.750    0.849   0.878    0.875   0.6636    0.8071    0.8156
-Unf2 (50/25%)            2      28.5M    0.9987     0.8406   0.887     0.753    0.857   0.881    0.873   0.8575    0.4575    0.4832
-Unf2 (50/50%)            1      28.5M    0.6745     0.8456   0.890     0.761    0.864   0.886    0.883   0.8507    0.3156    0.3418
-Unf2 (100%)              2      28.5M    0.6457     0.8480   0.892     0.768    0.868   0.885    0.884   0.8223    0.2909    0.3121
+Unf2 (0%)                 1      28.5M    0.9999   0.5800    0.474    0.596    0.672    0.669   0.593    0.5003    0.9313    0.9312
+Unf2 (50%)                2      28.5M    0.9997   0.8374    0.884    0.750    0.849    0.878   0.875    0.6636    0.8071    0.8156
+Unf2 (50/25%)             2      28.5M    0.9987   0.8406    0.887    0.753    0.857    0.881   0.873    0.8575    0.4575    0.4832
+Unf2 (50/50%)             1      28.5M    0.6745   0.8456    0.890    0.761    0.864    0.886   0.883    0.8507    0.3156    0.3418
+Unf2 (100%)               2      28.5M    0.6457   0.8480    0.892    0.768    0.868    0.885   0.884    0.8223    0.2909    0.3121
 
 s gives the number of seeds. Percentages denote partner removal and, where given, decoys during training. The expanded panel
 includes all 256 complexes deposited after 2024 with less than 30% sequence identity to pretraining proteins. On the expanded and
-standard panels, respectively, the three-channel APO AUROC was 0.8480 and 0.8561 for Unf2 trained without partners and 0.5782
-and 0.5804 for the baseline head.
+standard panels, respectively, macro AUROC after partner removal was 0.8480 and 0.8561 for Unf2 trained without partners and
+0.5782 and 0.5804 for the baseline head.
 
 
 
@@ -5126,72 +5146,72 @@ and 0.5804 for the baseline head.
 
 ## Page 76
 
-HyDeNovo-1.0 Technical Report                                                                                           Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                            Hyra Team
 
 
 Table A67: Paired AUROC differences between site predictors with the partner removed. We report bootstrap
 intervals and two-sided Wilcoxon tests for 234 evaluable complexes.
 
-                                     Baseline SiteHead                                           Linear head (0%)
+                                      Baseline SiteHead                                           Linear head (0%)
 
-Conﬁguration           ∆AUROC                  95% CI                   p       ∆AUROC                     95% CI                   p
+Conﬁguration           ∆AUROC                   95% CI                   p       ∆AUROC                     95% CI                   p
 
-Lin FT (50%)             +0.161         [0.145, 0.177]        7.4×10−36            +0.150           [0.136, 0.165]        5.9×10−36
-Lin (50%)                +0.201         [0.185, 0.218]        2.5×10−38            +0.190           [0.174, 0.207]        1.3×10−38
-Lin (50/25%)             +0.236         [0.217, 0.255]        1.1×10−38            +0.225           [0.207, 0.244]        5.8×10−39
-Lin (50/50%)             +0.253         [0.231, 0.275]        2.4×10−37            +0.242           [0.220, 0.263]        1.6×10−37
-Lin (100%)               +0.259         [0.238, 0.281]        4.9×10−38            +0.248           [0.227, 0.270]        3.8×10−38
+Lin FT (50%)             +0.161          [0.145, 0.177]        7.4×10−36            +0.150           [0.136, 0.165]        5.9×10−36
+Lin (50%)                +0.201          [0.185, 0.218]        2.5×10−38            +0.190           [0.174, 0.207]        1.3×10−38
+Lin (50/25%)             +0.236          [0.217, 0.255]        1.1×10−38            +0.225           [0.207, 0.244]        5.8×10−39
+Lin (50/50%)             +0.253          [0.231, 0.275]        2.4×10−37            +0.242           [0.220, 0.263]        1.6×10−37
+Lin (100%)               +0.259          [0.238, 0.281]        4.9×10−38            +0.248           [0.227, 0.270]        3.8×10−38
 
-MLP (50/25%)             +0.304         [0.285, 0.324]        8.2×10−40            +0.294           [0.274, 0.314]        8.4×10−40
-MLP (100%)               +0.312         [0.292, 0.331]        8.2×10−40            +0.301           [0.280, 0.321]        9.4×10−40
+MLP (50/25%)             +0.304          [0.285, 0.324]        8.2×10−40            +0.294           [0.274, 0.314]        8.4×10−40
+MLP (100%)               +0.312          [0.292, 0.331]        8.2×10−40            +0.301           [0.280, 0.321]        9.4×10−40
 
-Tx2 (50/25%)             +0.323         [0.303, 0.342]        9.6×10−40            +0.312           [0.292, 0.331]        7.1×10−40
-Tx2 (100%)               +0.324         [0.304, 0.344]        8.3×10−40            +0.313           [0.294, 0.334]        7.0×10−40
+Tx2 (50/25%)             +0.323          [0.303, 0.342]        9.6×10−40            +0.312           [0.292, 0.331]        7.1×10−40
+Tx2 (100%)               +0.324          [0.304, 0.344]        8.3×10−40            +0.313           [0.294, 0.334]        7.0×10−40
 
-Unf2 (0%)                +0.023         [0.006, 0.040]             0.027           +0.012         [−0.004, 0.029]              0.389
-Unf2 (50%)               +0.355         [0.336, 0.375]        5.7×10−40            +0.345           [0.324, 0.365]        5.8×10−40
-Unf2 (50/25%)            +0.357         [0.337, 0.378]        6.9×10−40            +0.346           [0.326, 0.367]        6.5×10−40
-Unf2 (50/50%)            +0.359         [0.338, 0.380]        6.9×10−40            +0.348           [0.327, 0.369]        6.7×10−40
-Unf2 (100%)              +0.363         [0.343, 0.384]        7.5×10−40            +0.352           [0.332, 0.373]        7.0×10−40
-
-
-                         Geometry and amino acid identity (MLP)                             Solvent accessibility (APO)
-
-Conﬁguration         ∆AUROC                     95% CI                      p     ∆AUROC                     95% CI                 p
-
-Lin FT (50%)           −0.036        [−0.054, −0.018]                 0.0017        +0.057            [0.030, 0.084]       1.5×10−4
-Lin (50%)              +0.005          [−0.013, 0.023]                 0.250        +0.097            [0.072, 0.123]      4.2×10−12
-Lin (50/25%)           +0.039            [0.023, 0.055]           4.4×10−7          +0.132            [0.107, 0.157]      1.8×10−19
-Lin (50/50%)           +0.056            [0.041, 0.072]          1.9×10−12          +0.149            [0.124, 0.173]      7.1×10−23
-Lin (100%)             +0.063            [0.048, 0.078]          2.9×10−15          +0.155            [0.132, 0.179]      8.1×10−25
-
-MLP (50/25%)           +0.108            [0.095, 0.121]          4.2×10−30          +0.201            [0.180, 0.222]      1.3×10−33
-MLP (100%)             +0.115            [0.103, 0.128]          3.6×10−33          +0.208            [0.187, 0.228]      1.6×10−34
-
-Tx2 (50/25%)           +0.126            [0.112, 0.140]          8.7×10−33          +0.219            [0.199, 0.238]      1.3×10−36
-Tx2 (100%)             +0.128            [0.115, 0.141]          1.5×10−33          +0.220            [0.201, 0.240]      7.2×10−37
-
-Unf2 (0%)              −0.174        [−0.193, −0.154]            1.0×10−33          −0.081        [−0.108, −0.053]         5.8×10−9
-Unf2 (50%)             +0.159            [0.146, 0.172]          1.8×10−37          +0.252            [0.233, 0.271]      1.6×10−38
-Unf2 (50/25%)          +0.161            [0.148, 0.174]          2.5×10−37          +0.254            [0.235, 0.272]      1.8×10−38
-Unf2 (50/50%)          +0.163            [0.150, 0.176]          2.5×10−37          +0.255            [0.236, 0.275]      3.7×10−38
-Unf2 (100%)            +0.167            [0.154, 0.180]          6.5×10−38          +0.259            [0.240, 0.278]      7.6×10−39
-
-For 234 complexes, each column group gives the mean paired difference in APO AUROC (conﬁguration minus the indicated reference),
-95% bootstrap intervals (10,000 resamples) and two-sided Wilcoxon signed-rank p values. We averaged scores per complex over
-three seeds for frozen features and geometric references, two for Unf2 with 50%, 100% or 50/25% training, and one for the remaining
-Unf2 conditions and the baseline. Percentages denote partner removal and, where given, decoys. Available observations cover 193
-protein, 102 ligand and 32 nucleic-acid sites. With equal weight for each channel, Unf2 trained without partners exceeded the baseline
-by 0.2757.
+Unf2 (0%)                +0.023          [0.006, 0.040]             0.027           +0.012         [−0.004, 0.029]              0.389
+Unf2 (50%)               +0.355          [0.336, 0.375]        5.7×10−40            +0.345           [0.324, 0.365]        5.8×10−40
+Unf2 (50/25%)            +0.357          [0.337, 0.378]        6.9×10−40            +0.346           [0.326, 0.367]        6.5×10−40
+Unf2 (50/50%)            +0.359          [0.338, 0.380]        6.9×10−40            +0.348           [0.327, 0.369]        6.7×10−40
+Unf2 (100%)              +0.363          [0.343, 0.384]        7.5×10−40            +0.352           [0.332, 0.373]        7.0×10−40
 
 
+                        Geometry and amino acid identity (MLP)                      Solvent accessibility (partner removed)
+
+Conﬁguration         ∆AUROC                    95% CI                        p   ∆AUROC                    95% CI                    p
+
+Lin FT (50%)           −0.036       [−0.054, −0.018]                0.0017         +0.057           [0.030, 0.084]          1.5×10−4
+Lin (50%)              +0.005         [−0.013, 0.023]                  0.250       +0.097           [0.072, 0.123]         4.2×10−12
+Lin (50/25%)           +0.039           [0.023, 0.055]           4.4×10−7          +0.132           [0.107, 0.157]         1.8×10−19
+Lin (50/50%)           +0.056           [0.041, 0.072]          1.9×10−12          +0.149           [0.124, 0.173]         7.1×10−23
+Lin (100%)             +0.063           [0.048, 0.078]          2.9×10−15          +0.155           [0.132, 0.179]         8.1×10−25
+
+MLP (50/25%)           +0.108           [0.095, 0.121]          4.2×10−30          +0.201           [0.180, 0.222]         1.3×10−33
+MLP (100%)             +0.115           [0.103, 0.128]          3.6×10−33          +0.208           [0.187, 0.228]         1.6×10−34
+
+Tx2 (50/25%)           +0.126           [0.112, 0.140]          8.7×10−33          +0.219           [0.199, 0.238]         1.3×10−36
+Tx2 (100%)             +0.128           [0.115, 0.141]          1.5×10−33          +0.220           [0.201, 0.240]         7.2×10−37
+
+Unf2 (0%)              −0.174       [−0.193, −0.154]            1.0×10−33          −0.081       [−0.108, −0.053]            5.8×10−9
+Unf2 (50%)             +0.159           [0.146, 0.172]          1.8×10−37          +0.252           [0.233, 0.271]         1.6×10−38
+Unf2 (50/25%)          +0.161           [0.148, 0.174]          2.5×10−37          +0.254           [0.235, 0.272]         1.8×10−38
+Unf2 (50/50%)          +0.163           [0.150, 0.176]          2.5×10−37          +0.255           [0.236, 0.275]         3.7×10−38
+Unf2 (100%)            +0.167           [0.154, 0.180]          6.5×10−38          +0.259           [0.240, 0.278]         7.6×10−39
+
+For 234 complexes, each column group gives the mean paired difference in AUROC after partner removal (conﬁguration minus the
+indicated reference), 95% bootstrap intervals (10,000 resamples) and two-sided Wilcoxon signed-rank p values. We averaged scores
+per complex over three seeds for frozen features and geometric references, two for Unf2 with 50%, 100% or 50/25% training, and one
+for the remaining Unf2 conditions and the baseline. Percentages denote partner removal and, where given, decoys. Available
+observations cover 193 protein, 102 ligand and 32 nucleic-acid sites. With equal weight for each channel, Unf2 trained without partners
+exceeded the baseline by 0.2757.
 
 
-                                                                 76
+
+
+                                                                  76
 
 ## Page 77
 
-HyDeNovo-1.0 Technical Report                                                                                                Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                 Hyra Team
 
 
 
@@ -5211,12 +5231,12 @@ Table A68: Single-device latency and reconstruction accuracy of the native INT8 
 
 L (B)       BF16 eager W8A8 simulated INT8 eager INT8 compiled BF16 compiled Speed-up RMSD (Å) Seq. match
 
-100 (4)           13.22       33.48 (2.53×)          21.31      8.61 (0.65×)                5.27       3.89×        0.0035        100.0%
-200 (4)           13.77       35.34 (2.57×)          21.67      6.10 (0.44×)                5.21       5.79×        0.0036        100.0%
-400 (4)           13.96       36.19 (2.59×)          21.88      9.66 (0.69×)                7.47       3.75×        0.0115        100.0%
-600 (4)           18.52       35.73 (1.93×)          21.98     12.78 (0.69×)               10.39       2.80×        0.0047        100.0%
-800 (2)           14.42       35.63 (2.47×)          21.84     10.49 (0.73×)                8.07       3.40×        0.0053        100.0%
-1,000 (2)         18.85       33.61 (1.78×)          21.24     12.84 (0.68×)               10.59       2.62×        0.0056        100.0%
+100 (4)           13.22       33.48 (2.53×)          21.31      8.61 (0.65×)                 5.27        3.89×       0.0035       100.0%
+200 (4)           13.77       35.34 (2.57×)          21.67      6.10 (0.44×)                 5.21        5.79×       0.0036       100.0%
+400 (4)           13.96       36.19 (2.59×)          21.88      9.66 (0.69×)                 7.47        3.75×       0.0115       100.0%
+600 (4)           18.52       35.73 (1.93×)          21.98     12.78 (0.69×)                10.39        2.80×       0.0047       100.0%
+800 (2)           14.42       35.63 (2.47×)          21.84     10.49 (0.73×)                 8.07        3.40×       0.0053       100.0%
+1,000 (2)         18.85       33.61 (1.78×)          21.24     12.84 (0.68×)                10.59        2.62×       0.0056       100.0%
 
 Latency in milliseconds for a single device at chain length L and batch size B. The native kernel combines packed INT8 weights, a
 single-pass Triton quantizer for activation rows and INT8 matrix multiplication in 136 linear layers (127.6 million parameters). Decoder
@@ -5230,18 +5250,19 @@ native INT8 implementation with BF16.
 Table A69: Independent SiteHead branch on 170 post-2024 complexes. The maximum change in generator
 features was 0.0.
 
-Prediction branch (n = 170)                  Holo     Apo m3       Apo PPI      Apo Lig      Apo NA       Decoy True       Decoy Misﬁre
+Prediction branch (n = 170)                 Intact     Removed            PPI         Lig           NA    Decoy True       Decoy Misﬁre
 
-Baseline head                              0.9994      0.5477        0.4415       0.5135      0.6880           0.5306              0.9208
-Partner removal (50%, no decoys)           0.9992      0.8219        0.9130       0.6300      0.9228           0.7223              0.8472
-Mixed training (50/25%)                    0.9974      0.8275        0.9142       0.6423      0.9260           0.8059              0.5112
-Mixed training, independent replicate      0.9964      0.8209        0.9164       0.6234      0.9228           0.8040              0.5182
-Partner removal (100%)                     0.6209      0.8368        0.9193       0.6675      0.9236           0.8102              0.4166
+Baseline head                              0.9994         0.5477      0.4415      0.5135      0.6880             0.5306            0.9208
+Partner removal (50%, no decoys)           0.9992         0.8219      0.9130      0.6300      0.9228             0.7223            0.8472
+Mixed training (50/25%)                    0.9974         0.8275      0.9142      0.6423      0.9260             0.8059            0.5112
+Mixed training, independent replicate      0.9964         0.8209      0.9164      0.6234      0.9228             0.8040            0.5182
+Partner removal (100%)                     0.6209         0.8368      0.9193      0.6675      0.9236             0.8102            0.4166
 
+Intact and Removed give macro AUROC before and after partner removal. PPI, Lig and NA show the three channels after removal.
 Mixed training used 50% partner removal and 25% decoys. The 55 MB prediction branch left the frozen generator features unchanged
 (maximum absolute difference 0.0). Across 170 post-2024 complexes, the branch with mixed training raised macro-average AUROC
-after partner removal by +0.2798 and retained a holo AUROC of 0.9974. The AUROC for identifying non-interacting decoy surfaces fell
-from 0.9208 to 0.5112, close to the chance value of 0.50.
+after partner removal by +0.2798 and achieved 0.9974 on intact complexes. The AUROC for identifying non-interacting decoy surfaces
+fell from 0.9208 to 0.5112, close to the chance value of 0.50.
 
 
 
@@ -5455,51 +5476,55 @@ HyDeNovo-1.0 Technical Report                                                   
 Training and preference data. We trained the ﬂow model with GroupedMuon and Adam. During
 pretraining, the distogram weight rose from 1.0 to 6.0. At 640 tokens, context extension included FP8
 E4M3 QAT with stochastic rounding followed by RTNE calibration (Appendix H).
-After context extension, we scored on-policy pairs from the generator with Boltz-2, AlphaFold2 with
-an initial guess and Protenix (Chen et al., 2025). Curated off-policy trajectories accounted for 28.0% of
-the sampling weight. Over 200 updates, we sampled each on-policy pair 67.6 times on average (120 for
-monomers and 90 for DNA). Table A46 describes the preference data and gaps in score coverage.
+For the initial round of preference training after context extension, we scored on-policy pairs from the
+generator with Boltz-2, AlphaFold2 with an initial guess and Protenix (Chen et al., 2025). Curated off-
+policy trajectories accounted for 28.0% of the sampling weight. Over 200 updates, we sampled each on-
+policy pair 67.6 times on average (120 for monomers and 90 for DNA). Table A46 describes the preference
+data and gaps in score coverage.
 We chose 200 alignment updates, including 30 warm-up updates, based on energy, force, inverse-folding
-likelihood, sequence perplexity and functional predictions. The extended schedule differed in duration,
-warm-up (50 updates), learning rate (1.5 × 10−5 ) and both loss weights (β = 2.0, αRPO = 0.25).
+likelihood, sequence perplexity and functional predictions. The extended schedule was an alternative to
+standard alignment. It differed in duration, warm-up (50 updates), learning rate (1.5 × 10−5 ) and both
+loss weights (β = 2.0, αRPO = 0.25).
 
-Multimodal preference training. MPT began with the exponential moving average (EMA) of the gen-
-erator parameters after standard alignment. After exclusions, the preference set comprised 1,297 pairs
-from 1,279 distinct structures across 126 tasks. It included nanobody CDR1–3 inpainting (478 pairs, 32%
-sampling weight), matched and shufﬂed duplexes (266, 24%), balanced secondary structures with ex-
-plicit prompts removed (115, 18%) and replay across ﬁve modalities (438, 26%). We updated all genera-
-tor parameters for 350 steps using Flow-DPO with the supervised RPO term, a learning rate of 1.2 × 10−5 ,
-β = 2.0 and αRPO = 0.30. Based on validation across four tasks, we selected the EMA parameters at
-update 250 for HyDeNovo-1.0 across all tasks (Table A70, row 7).
+Multimodal preference training. The second round (MPT) began with the exponential moving aver-
+age (EMA) of the generator parameters after standard alignment. After exclusions, the preference set
+comprised 1,297 pairs from 1,279 distinct structures across 126 tasks. It included nanobody CDR1–3
+inpainting (478 pairs, 32% sampling weight), matched and shufﬂed duplexes (266, 24%), balanced sec-
+ondary structures with explicit prompts removed (115, 18%) and replay across ﬁve modalities (438, 26%).
+We updated all generator parameters for 350 steps using Flow-DPO with the supervised RPO term, a
+learning rate of 1.2 × 10−5 , β = 2.0 and αRPO = 0.30. Based on validation across four tasks, we selected
+the EMA parameters at update 250 for HyDeNovo-1.0 across all tasks (Table A70, row 7).
 
 N.2 Benchmark cohorts, uncertainty and predictor coverage
 
-Reference methods. The methods in Table 2 differ in their inputs and use of search. For unﬁxed lig-
-ands, one-shot methods include BoltzGen, RFdiffusion3 and the DISCO generator (Rector-Brooks et al.,
-2026). Proteina-Complexa (Didi et al., 2026) and ODesign (Zhang et al., 2025) use ﬁxed coordinates. We
-group methods that use search or optimization, including Protein-Hunter (Cho et al., 2025), separately.
+Reference methods. For pocket design (Table 2), HyDeNovo-1.0, BoltzGen, RFdiffusion3 and the
+DISCO generator (Rector-Brooks et al., 2026) use unﬁxed ligand coordinates. Proteina-Complexa (Didi
+et al., 2026) and ODesign (Zhang et al., 2025) use ﬁxed coordinates. We group methods that use search
+or optimization, including Protein-Hunter (Cho et al., 2025), separately.
 
 Uncertainty across targets. For all-atom protein inputs, HyDeNovo-1.0 had a higher conﬁrmed pass
 rate than RFD4-Proteina High, BindCraft, BoltzGen, Proteina-Complexa and RFdiffusion3. All ﬁve dif-
-ferences remained signiﬁcant after Holm correction (Table A4). Table A75 documents the checks on pro-
-tein targets. For ligands, the difference from High was signiﬁcant after correction only under DISCO. On
-M-CSA, the difference from High was 0.3 percentage points (adjusted p = 0.8013). The differences from
-AlphaProtein-novo (Wu et al., 2026), RFdiffusion3 and RFdiffusion2 (Ahern et al., 2026) were larger.
+ferences remained signiﬁcant after Holm correction (Table A4). Table A75 documents the checks on
+protein targets. For ligands, the difference from RFD4-Proteina High was signiﬁcant after correction
+only under DISCO. On M-CSA, the difference from RFD4-Proteina High was 0.3 percentage points
+(adjusted p = 0.8013). The differences from AlphaProtein-novo (Wu et al., 2026), RFdiffusion3 and
+RFdiffusion2 (Ahern et al., 2026) were larger.
 
 Cluster yield. With backbone and all-atom protein inputs, HyDeNovo-1.0 yielded 16.9 and 16.3 dis-
-tinct passing clusters per 100 attempts under the local criteria (Table A5). Published yields for High were
-10.6 and 9.6, respectively. The local screen includes binder side chains in the RMSD, whereas Table 2 uses
-only the binder backbone. For ligands, the local and public protocols agreed on every classiﬁcation. The
-difference in yield per 100 attempts relative to High was 0.06 clusters under the strict criterion and 2.3
-under DISCO (Table A76). Yields varied with the clustering procedure and across targets (Tables A3
-and A47).
+tinct passing clusters per 100 attempts under the local criteria (Table A5). Published yields for RFD4-
+Proteina High were 10.6 and 9.6, respectively. The local screen includes binder side chains in the RMSD,
+whereas Table 2 uses only the binder backbone. For ligands, the local and public protocols agreed on
+every classiﬁcation. The difference in yield per 100 attempts relative to RFD4-Proteina High was 0.06
+clusters under the strict criterion and 2.3 under DISCO (Table A76). Yields varied with the clustering
+procedure and across targets (Tables A3 and A47).
 
 Generation time. Across 4,800 attempts with all-atom protein inputs, HyDeNovo-1.0 took 15.9 sec-
 onds per design on average. For PXDesign, the median was 39.8 seconds across 12 attempts per target.
-High averaged 4.01 GPU-seconds for generation and 2.88 for AF3 per attempt across batches. Backbone
-Search used 62.69 and 2.88, respectively, including estimates of generation time for 20 of 4,800 attempts.
-BoltzGen, Proteina-Complexa and RFdiffusion3 also reported shorter times than HyDeNovo-1.0. Differ-
-ences in equipment, workload, batching and summary statistics preclude a direct comparison of speed.
+RFD4-Proteina High averaged 4.01 GPU-seconds for generation and 2.88 for AF3 per attempt across
+batches. With backbone input, RFD4-Proteina Search used 62.69 and 2.88, respectively, including esti-
+mates of generation time for 20 of 4,800 attempts. BoltzGen, Proteina-Complexa and RFdiffusion3 also
+reported shorter times than HyDeNovo-1.0. Differences in equipment, workload, batching and sum-
+mary statistics preclude a direct comparison of speed.
 For BindCraft, we counted both retained candidates and all attempts (Table A7). Local RFdiffusion3
 tests of protein interfaces, ligand pockets and monomers used one sequence per backbone (Tables 4
 and A14).
@@ -5509,10 +5534,6 @@ Temporal holdout. Protein targets released between February and December 2025 sh
 September 2026 had a maximum Morgan ﬁngerprint Tanimoto similarity below 0.50 to training ligands
 (RDKit). Of these ligands, 20 were released in 2026. We applied no sequence ﬁlter to the protein partners
 in the ligand panel. Excluding 5 proteins and 3 ligands released before July 2025 left 52 targets. Table A16
-distinguishes all attempts from supported and scored subsets. Rejections for unknown residues count
-as failures (Tables A39 and A62).
-
-
 
 
                                                     81
@@ -5522,6 +5543,9 @@ as failures (Tables A39 and A62).
 HyDeNovo-1.0 Technical Report                                                                  Hyra Team
 
 
+
+distinguishes all attempts from supported and scored subsets. Rejections for unknown residues count
+as failures (Tables A39 and A62).
 
 Predictor coverage. On the temporal panel, Promera (2606) (Promera Authors, 2026) used a tem-
 plate and a single sequence. Its recommended inputs include deep alignments for non-binder chains.
@@ -5581,9 +5605,6 @@ passing the strict screen (Table 8). In the AF3 comparison, the calibrated decod
 of 31.3% after 100 alignment updates and 27.1% after 200. At 200 updates, calibration changed the raw
 clash rate from 0.0068% to 0.0076% (Table A27).
 
-Decoder latency. Both tests measured decoding time alone after 60 ﬂow steps. For chains of 100–800
-residues at batch size one, simulated INT8 quantization around BF16 matrix multiplications in PyTorch
-
 
                                                    82
 
@@ -5593,6 +5614,8 @@ HyDeNovo-1.0 Technical Report                                                   
 
 
 
+Decoder latency. Both tests measured decoding time alone after 60 ﬂow steps. For chains of 100–800
+residues at batch size one, simulated INT8 quantization around BF16 matrix multiplications in PyTorch
 increased latency by a factor of 2.52–2.73. BF16 decoding took 21.9–25.5 ms and simulated quantization
 took 59.4–64.2 ms (Table A38).
 The native implementation used batches of two or four, depending on chain length. Its 136 linear layers
@@ -5648,8 +5671,6 @@ For each unﬁxed design with AF3 minimum ipAE ≤ 3 Å, we compared the Boltz-2
 duplex with the mean for two GC-matched decoys from Altschul–Erickson dinucleotide shufﬂing. AF3
 reports ipTM on a 0–100 scale and Boltz-2 on a 0–1 scale. The AF3 criterion identiﬁed 37 designs without
 MPT and 57 with MPT. The mean differences favouring the cognate duplex were +0.0118 (p = 0.0647)
-and +0.0248 (p = 5.39 × 10−4 ), respectively. Among the 30 designs per group with the highest AF3
-
 
 
                                                    83
@@ -5660,17 +5681,20 @@ HyDeNovo-1.0 Technical Report                                                   
 
 
 
+and +0.0248 (p = 5.39 × 10−4 ), respectively. Among the 30 designs per group with the highest AF3
 ipTM, the mean differences were −0.0015 (p = 0.208) and +0.0186 (p = 0.0128). We used one-sided
 paired Wilcoxon tests within cohorts and two-sided Mann–Whitney tests between cohorts (Table A71).
 
 N.4 Functional readouts and structural examples
 
 Evaluation panels. All methods could process the 240 held-out complexes in the standard panel (Ta-
-ble A32). The expanded panel included 16 additional complexes. All 29 evaluations used the same labels.
-We evaluated the original SiteHead directly and with stored features (Tables A65 and A66). Training and
-validation used complexes available by 31 December 2023. Changing the tie-breaking rule for three ho-
-modimers shifted AUROC by at most 0.0174. Direct inference and evaluation on stored features agreed
-within 0.0003 AUROC across channels.
+ble A32). The expanded panel included 16 additional complexes. All 29 evaluations used the same
+contact labels. For each protein, both the labels and the coordinates came from the intact complex.
+Removing the partner retained the bound conformation. Prediction from independently determined
+unbound structures remains untested. We evaluated the original SiteHead directly and with stored
+features (Tables A65 and A66). Training and validation used complexes available by 31 December 2023.
+Changing the tie-breaking rule for three homodimers shifted AUROC by at most 0.0174. Direct inference
+and evaluation on stored features agreed within 0.0003 AUROC across channels.
 
 Site prediction after partner removal. For nucleic-acid sites, the area under the precision–recall curve
 was 0.1781 at 7.92% prevalence. The signal persisted with stochastic encoding. For Unf2 (100% partner
@@ -5679,11 +5703,11 @@ across site types and 0.8863 after averaging the three channels. On the nontrivi
 AUROC was 0.8630. Across 234 eligible complexes, the mean paired difference from the original head
 was +0.3631 (95% bootstrap CI 0.3427 to 0.3840, two-sided Wilcoxon p = 7.52 × 10−40 , Table A67).
 With each channel weighted equally, the AUROC gain over the original head was +0.2757. In Fig. 10b,
-retraining the linear head (+0.0267) and removing partners (+0.1842) together accounted for 76.5% of
-that gain. Increasing head capacity added +0.0285 and updating two blocks added +0.0363. With 50%
-partner removal, linear heads trained from scratch outperformed heads initialized from the original
-weights both with and without 25% decoys. With 25% decoys, AUROC fell at the decoy surface but
-remained high for intact complexes. We used the same decoy placement procedure in training and
+retraining the linear head (+0.0267) and omitting partners during training (+0.1842) together accounted
+for 76.5% of that gain. Increasing head capacity added +0.0285 and updating two blocks added +0.0363.
+With 50% partner removal, linear heads trained from scratch outperformed heads initialized from the
+original weights both with and without 25% decoys. With 25% decoys, AUROC fell at the decoy surface
+but remained high for intact complexes. We used the same decoy placement procedure in training and
 testing, so the result may depend on that procedure (Table 12).
 The separate prediction branch used Unf2 with 50% partner removal and 25% decoys. Relative to the
 original head, AUROC changed by +0.2798 after partner removal, +0.2753 for the true site with a decoy
@@ -5719,7 +5743,6 @@ contributed to training (Table A45), but we did not isolate the effects of broad
 
 
 
-
                                                      84
 
 ## Page 85
@@ -5736,10 +5759,10 @@ We used the RFD4-Proteina benchmark explorer released with the 21 October 2026 m
 matched its 3,073 public records by method, protocol, input, criterion and target, counting each target
 once per endpoint within each setting. Tables 2 and A6 cover 56 settings and 2,451 records. Table A73
 lists the remaining 14 settings and 622 records.
-We retained the public labels Low, Medium, High and Search. Some High entries for ligands and cat-
-alytic scaffolds include medium in their identiﬁers, but their records and timings differ from the Medium
-entries. All settings used 200 attempts per target, but computational costs varied. We calculated differ-
-ences before rounding.
+We retained the published RFD4-Proteina labels for one-shot generation (Low, Medium and High) and
+search (RFD4-Proteina Search). For some ligand and catalytic tasks, the identiﬁers for RFD4-Proteina
+High include medium, but their records and timings differ from those for RFD4-Proteina Medium. Each
+setting used 200 attempts per target. We calculated differences before rounding.
 
 Scoring. We applied both the published numerical criteria and the local rules in Table A1 to the same
 AF3 predictions for HyDeNovo-1.0 (200 attempts for each of 168 target conditions). Missing measure-
@@ -5748,8 +5771,11 @@ ments counted as failures.
  • Protein interfaces. The numerical criteria require binder backbone RMSD ≤ 2.5 Å after target back-
    bone alignment, binder pTM ≥ 80 and minimum interface PAE ≤ 1.5 Å. We checked target corre-
    spondence separately (Table A75).
- • Ligand pockets. The strict and DISCO criteria were identical across protocols. We applied both tests
-   to all 15,400 designs.
+ • Ligand pockets. The 65 single-ligand and 12 multi-ligand tasks speciﬁed ligand identities. In all
+   paired comparisons, both HyDeNovo-1.0 and the reference method generated structures with un-
+   ﬁxed ligand coordinates. We applied both tests to all 15,400 designs. The strict test assesses atom
+   positions and conﬁdence. DISCO requires backbone RMSD and the largest ligand-centre displace-
+   ment after protein alignment to be at most 2 Å each (Table A1).
  • Catalytic scaffolds. We required valid motif mapping and sequence, backbone RMSD ≤ 2 Å, motif
    all-atom RMSD ≤ 1.5 Å and minimum interface PAE strictly below 1.5 Å. The main analysis uses
    fully ﬁxed ligands and records clashes separately.
@@ -5758,25 +5784,25 @@ ments counted as failures.
 
 Table A73: Additional public benchmark conditions. These settings supplement those in Table A6.
 
-Method                              Criterion          Attempts            Passes (%)            Clusters (%)           Coverage
+Method                            Criterion           Attempts            Passes (%)             Clusters (%)           Coverage
 Ligand pockets, ﬁxed coordinates
-RFD4-Proteina (Low)                 Strict                15,400           2,212 (14.4)            1,057 (6.9)               68/77
-RFD4-Proteina (Medium)              Strict                15,400           2,161 (14.0)            1,131 (7.3)               70/77
-RFD4-Proteina (Search)              Strict                15,400           3,519 (22.9)           1,860 (12.1)               72/77
-RFD4-Proteina (Low)                 DISCO                 15,400           6,766 (43.9)           2,630 (17.1)               77/77
-RFD4-Proteina (Medium)              DISCO                 15,400           6,489 (42.1)           2,739 (17.8)               77/77
-RFD4-Proteina (Search)              DISCO                 15,400           8,122 (52.7)           3,604 (23.4)               77/77
+RFD4-Proteina Low                 Strict                 15,400           2,212 (14.4)             1,057 (6.9)               68/77
+RFD4-Proteina Medium              Strict                 15,400           2,161 (14.0)             1,131 (7.3)               70/77
+RFD4-Proteina Search              Strict                 15,400           3,519 (22.9)            1,860 (12.1)               72/77
+RFD4-Proteina Low                 DISCO                  15,400           6,766 (43.9)            2,630 (17.1)               77/77
+RFD4-Proteina Medium              DISCO                  15,400           6,489 (42.1)            2,739 (17.8)               77/77
+RFD4-Proteina Search              DISCO                  15,400           8,122 (52.7)            3,604 (23.4)               77/77
 Catalytic scaffolds, partially ﬁxed ligand coordinates
-RFD4-Proteina (Low)                 M-CSA                  7,400             981 (13.3)             753 (10.2)               36/37
-RFD4-Proteina (Medium)              M-CSA                  7,400           1,012 (13.7)             823 (11.1)               35/37
-RFD4-Proteina (High)                M-CSA                  7,400           1,126 (15.2)             914 (12.4)               36/37
-RFD4-Proteina (Search)              M-CSA                  7,400           1,448 (19.6)           1,260 (17.0)               37/37
+RFD4-Proteina Low                 M-CSA                   7,400             981 (13.3)              753 (10.2)               36/37
+RFD4-Proteina Medium              M-CSA                   7,400           1,012 (13.7)              823 (11.1)               35/37
+RFD4-Proteina High                M-CSA                   7,400           1,126 (15.2)              914 (12.4)               36/37
+RFD4-Proteina Search              M-CSA                   7,400           1,448 (19.6)            1,260 (17.0)               37/37
 Duplex DNA, ﬁxed context
-RFD4-Proteina (Low)                 DNA                      600                 8 (1.3)                8 (1.3)                  3/3
-RFD4-Proteina (Medium)              DNA                      600               10 (1.7)                10 (1.7)                  3/3
-RFD4-Proteina (Search)              DNA                      600               27 (4.5)                24 (4.0)                  3/3
+RFD4-Proteina Low                 DNA                       600                 8 (1.3)                 8 (1.3)                  3/3
+RFD4-Proteina Medium              DNA                       600                10 (1.7)               10 (1.7)                   3/3
+RFD4-Proteina Search              DNA                       600                27 (4.5)               24 (4.0)                   3/3
 Duplex DNA, unﬁxed context
-RFdiffusion3                        DNA                      600                 2 (0.3)                2 (0.3)                  2/3
+RFdiffusion3                      DNA                       600                 2 (0.3)                 2 (0.3)                  2/3
 Each row covers 200 scored attempts per target. Parentheses show the pass rate and distinct passing clusters per 100 attempts.
 Coverage counts targets with at least one pass. The two ligand criteria score the same designs. We report these conditions
 descriptively and exclude them from the tests in Tables A4 and A5.
@@ -5794,10 +5820,10 @@ HyDeNovo-1.0 Technical Report                                                   
 
 O.2 Local comparison at equal sampling depth
 
-Both methods received all-atom structures of the same 24 protein targets. We matched the 12 local RFD4-
-Proteina attempts per target to the ﬁrst 12 HyDeNovo-1.0 attempts in generation order, without ranking.
-This local run was separate from the public High entry. After aligning target backbones, we measured
-RMSD over all binder atoms, including side chains (Tables A1 and A7).
+Both methods received all-atom structures of the same 24 protein targets. We matched the 12 local
+RFD4-Proteina attempts per target to the ﬁrst 12 HyDeNovo-1.0 attempts in generation order, without
+ranking. This local run was separate from the published RFD4-Proteina High results. After aligning
+target backbones, we measured RMSD over all binder atoms, including side chains (Tables A1 and A7).
 For HyDeNovo-1.0, 76/288 designs (26.4%) passed across 19 targets, compared with 48/288 (16.7%)
 across 15 targets for RFD4-Proteina. The paired difference was 9.7 percentage points (95% interval, 3.5 to
 17.0). Including all 200 HyDeNovo-1.0 attempts per target against the same 12 RFD4-Proteina attempts
@@ -5854,7 +5880,7 @@ one.
 
 ## Page 87
 
-HyDeNovo-1.0 Technical Report                                                                                             Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                                 Hyra Team
 
 
 
@@ -5863,27 +5889,26 @@ O.3 Sensitivity to scoring criteria
 The two screens differed in pass counts for protein interfaces, catalytic motifs and ﬁxed DNA. For every
 endpoint, they identiﬁed the same targets with at least one pass. The statistical supplement gives joint
 frequencies of threshold outcomes for all 33,600 attempts.
-
 Table A75: Numerical criteria and veriﬁcation of protein targets. The upper panel compares the local screen with
 published numerical thresholds. The lower panel shows how many designs meeting those thresholds also passed
 independent target checks.
 
-Endpoint             Attempts         Local       Numerical only          Local only      Numerical        Rate (%)       95% CI (%)
+Endpoint             Attempts         Local       Numerical only           Local only     Numerical           Rate (%)        95% CI (%)
 
-PPI, backbone             4,800        1,512                       22               0           1,534            32.0      [30.7, 33.3]
-PPI, all-atom             4,800        1,370                       32               0           1,402            29.2      [27.9, 30.5]
-Ligand, strict           15,400        4,748                       0                0           4,748            30.8      [30.1, 31.6]
-Ligand, DISCO            15,400      11,202                        0                0          11,202            72.7      [72.0, 73.4]
-M-CSA                     7,400        1,108                       4                0           1,112            15.0      [14.2, 15.9]
-DNA, unﬁxed                 600           18                       0                0               18            3.0         [1.9, 4.7]
-DNA, ﬁxed                   600           11                       1                0               12            2.0         [1.1, 3.5]
+PPI, backbone             4,800        1,512                       22                0          1,534             32.0        [30.7, 33.3]
+PPI, all-atom             4,800        1,370                       32                0          1,402             29.2        [27.9, 30.5]
+Ligand, strict           15,400        4,748                       0                 0          4,748             30.8        [30.1, 31.6]
+Ligand, DISCO            15,400      11,202                        0                 0         11,202             72.7        [72.0, 73.4]
+M-CSA                     7,400        1,108                       4                 0          1,112             15.0        [14.2, 15.9]
+DNA, unﬁxed                 600           18                       0                 0              18             3.0          [1.9, 4.7]
+DNA, ﬁxed                   600           11                       1                 0              12             2.0          [1.1, 3.5]
 
 Wilson intervals quantify uncertainty in per-attempt pass rates without accounting for variation among targets. Table A4 uses paired
 resampling by target. Both ligand rows cover the same 15,400 attempts. Target coverage was unchanged for every endpoint.
 
-Target input        Attempts          Scored         Numerical          Archived         Repeated         Conﬁrmed           Rate (%)
-Backbone                 4,800          4,800              1,534            1,512                22              1,534              32.0
-All atoms                4,800          4,799              1,402            1,370                32              1,402              29.2
+Target input        Attempts          Scored         Numerical          Archived         Repeated         Conﬁrmed              Rate (%)
+Backbone                 4,800          4,800              1,534             1,512               22               1,534              32.0
+All atoms                4,800          4,799              1,402             1,370               32               1,402              29.2
 Scored counts complete AF3 scores. Archived and Repeated distinguish passes veriﬁed using the original or repeated AF3 predictions.
 The repeats veriﬁed target correspondence. Counts and rates use the original attempts and scores.
 
@@ -5899,22 +5924,22 @@ the original seeds. We checked the repeat predictions both before and after mapp
 numerical failures, the absence of archived AF3 coordinates limited the checks to generated structures.
 No structure examined had a disqualifying substitution at a hotspot or within 5 Å of the binder.
 All 54 repeats conﬁrmed the original classiﬁcations. Archived predictions alone give lower bounds of
-31.5% for backbone and 28.5% for all-atom inputs, 12.2 and 11.6 percentage points above High, respec-
-tively (both adjusted p = 0.0038).
+31.5% for backbone and 28.5% for all-atom inputs, 12.2 and 11.6 percentage points above RFD4-Proteina
+High, respectively (both adjusted p = 0.0038).
 
 Cluster yield. We clustered all designs for each target before screening. Changing the scoring rule can
 therefore change which clusters contain a passing design. The protocols agreed on every ligand design
 within each criterion, allowing paired comparisons of cluster yields. Protein, catalytic and ﬁxed DNA
 cluster counts use the local screens. The protocols agreed for all three unﬁxed DNA targets.
+Table A76: Ligand cluster yields under the strict and DISCO criteria. Each comparison pairs the same 77 targets
+with unﬁxed ligand coordinates.
 
-Table A76: Ligand cluster yields under the strict and DISCO criteria. Each comparison pairs the same 77 targets.
+Comparison                                  HyDeNovo-1.0            Ref.        ∆ (pp)       95% CI (pp)                  p         pHolm
 
-Comparison                    HyDeNovo-1.0              Ref.            ∆ (pp)          95% CI (pp)                  p           pHolm
-
-Strict vs. High                           14.4          14.3            +0.06            [-1.0, +1.1]         0.9139            0.9139
-DISCO vs. High                            25.6          23.3            +2.31           [+1.0, +3.6]          0.0006            0.0012
-Strict vs. Search                         14.4          20.9             -6.55           [-7.8, -5.3]         0.0002            0.0008
-DISCO vs. Search                          25.6          29.4             -3.82           [-5.3, -2.4]         0.0002            0.0008
+Strict vs. RFD4-Proteina High                           14.4        14.3        +0.06          [-1.0, +1.1]       0.9139          0.9139
+DISCO vs. RFD4-Proteina High                            25.6        23.3        +2.31         [+1.0, +3.6]        0.0006          0.0012
+Strict vs. RFD4-Proteina Search                         14.4        20.9         -6.55         [-7.8, -5.3]       0.0002          0.0008
+DISCO vs. RFD4-Proteina Search                          25.6        29.4         -3.82         [-5.3, -2.4]       0.0002          0.0008
 
 Bold adjusted p values are below 0.05. Yields are distinct passing clusters per 100 attempts. We adjusted these four tests as one
 family, separately from the 16 local comparisons in Table A5.
@@ -5937,42 +5962,46 @@ Restricting RMSD to the binder backbone accounted for all 54 additional passes, 
 and 32 with all-atom input.
 
 Table A77: Protein and duplex DNA pass counts by target. Each column reports passes in 200 attempts. Local
-and Benchmark give the counts for HyDeNovo-1.0 under the local rules and the criteria in Table 2. High gives the
-published RFD4-Proteina counts.
+and Benchmark give the counts for HyDeNovo-1.0 under the local rules and the criteria in Table 2. The reference
+columns give published counts for RFD4-Proteina High.
 
-Protein target                           Backbone input                                             All-atom input
-                           Local            Benchmark                High            Local            Benchmark             High
-01_PD1                         26                      26              28                31                      33           27
-04_IFNAR2                       3                       5                0                1                       1            0
-05_CD45                        36                      38                3               21                      21            0
-12_Claudin1                    48                      49              20                38                      38           28
-13_BBF14                       87                      87              25                77                      77           13
-14_CrSAS6                    119                     123               29                91                      97           15
-15_DerF7                     115                     118               58              101                     105            52
-18_DerF21                    167                     169               69              159                     162            39
-23_BetV1                       47                      47                7               41                      41           13
-24_SpCas9                    117                     118               86                93                      94           64
-26_CbAgo                       73                      73              10                39                      42            2
-28_HER2_AAV                     7                       7                1                6                       6            2
-29_BHRF1                     173                     173              142              161                     162           111
-30_SC2RBD                      49                      49              29                39                      39           21
-33_TrkA                      119                     123               67                98                    102            46
-35_H1                          54                      55              42                82                      84           74
-36_VEGFA                       42                      42              34                38                      39           25
-37_IL17A                       23                      23              18                41                      42           18
-38_TNFalpha                     1                       1                0                2                       2            0
-il2ra                           6                       6              29                 7                       8           30
-il7ra                          46                      46              54                40                      41           50
-insulinr                       76                      77              98                92                      93          102
-pdl1                           76                      76              71                65                      66           71
-tie2                            2                       3                6                7                       7           10
-Total                      1,512                   1,534              926            1,370                   1,402           813
-DNA target                                 Unﬁxed DNA                                                 Fixed DNA
-                            Local            Benchmark               High            Local             Benchmark            High
-7m5w                            9                       9                8                2                       2            3
-7n5u                            5                       5                8                3                       4            7
-7rte                            4                       4                5                6                       6            3
-Total                          18                      18              21                11                      12           13
+Protein target                          Backbone input                                            All-atom input
+                                                         RFD4-Proteina                                             RFD4-Proteina
+                       Local         Benchmark                                   Local         Benchmark
+                                                                 High                                                      High
+01_PD1                     26                  26                      28            31                  33                   27
+04_IFNAR2                   3                    5                       0            1                   1                    0
+05_CD45                    36                  38                        3           21                  21                    0
+12_Claudin1                48                  49                      20            38                  38                   28
+13_BBF14                   87                  87                      25            77                  77                   13
+14_CrSAS6                 119                 123                      29            91                  97                   15
+15_DerF7                  115                 118                      58          101                  105                   52
+18_DerF21                 167                 169                      69          159                  162                   39
+23_BetV1                   47                  47                        7           41                  41                   13
+24_SpCas9                 117                 118                      86            93                  94                   64
+26_CbAgo                   73                  73                      10            39                  42                    2
+28_HER2_AAV                 7                    7                       1            6                   6                    2
+29_BHRF1                  173                 173                     142          161                  162                  111
+30_SC2RBD                  49                  49                      29            39                  39                   21
+33_TrkA                   119                 123                      67            98                 102                   46
+35_H1                      54                  55                      42            82                  84                   74
+36_VEGFA                   42                  42                      34            38                  39                   25
+37_IL17A                   23                  23                      18            41                  42                   18
+38_TNFalpha                 1                    1                       0            2                   2                    0
+il2ra                       6                    6                     29             7                   8                   30
+il7ra                      46                  46                      54            40                  41                   50
+insulinr                   76                  77                      98            92                  93                  102
+pdl1                       76                  76                      71            65                  66                   71
+tie2                        2                    3                       6            7                   7                   10
+Total                   1,512               1,534                     926        1,370                1,402                  813
+DNA target                               Unﬁxed DNA                                                 Fixed DNA
+                                                          RFD4-Proteina                                             RFD4-Proteina
+                        Local         Benchmark                                   Local         Benchmark
+                                                                  High                                                      High
+7m5w                        9                    9                       8            2                   2                    3
+7n5u                        5                    5                       8            3                   4                    7
+7rte                        4                    4                       5            6                   6                    3
+Total                      18                  18                      21            11                  12                   13
 For both protein inputs, Benchmark counts designs meeting the published numerical criteria and independent target checks
 (Table A75). Totals use 4,800 attempts per protein input or 600 per DNA condition. Table A9 reports local cluster counts.
 
@@ -5987,7 +6016,7 @@ design passed with ﬁxed DNA. The two criteria agreed on every design with un�
 
 ## Page 89
 
-HyDeNovo-1.0 Technical Report                                                                                           Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                             Hyra Team
 
 
 
@@ -6000,45 +6029,47 @@ Table A78: Catalytic motif recovery with fully ﬁxed ligands. Each method contr
 The ﬁnal column gives the difference between the HyDeNovo-1.0 pass rate under the published numerical criteria
 and the reported RFD4-Proteina High rate.
 
-Target                  Local           Benchmark               High           Benchmark (%)              High (%)            ∆ (pp)
-M0040_13pk                   9                      9             16                         4.5                 8.0               -3.5
-M0050_1dbt                   1                      1                 1                      0.5                 0.5               0.00
-M0058_1cju                   6                      6             26                         3.0               13.0            -10.0
-M0078_1al6                   8                      8             12                         4.0                 6.0               -2.0
-M0092_1dli                   1                      1                 1                      0.5                 0.5               0.00
-M0093_1dqa                   4                      4                 1                      2.0                 0.5               +1.5
-M0096_1chm                   1                      1                 3                      0.5                 1.5               -1.0
-M0097_1ctt                  87                     87             94                        43.5               47.0                -3.5
-M0110_1c0p                  30                     30             26                        15.0               13.0                +2.0
-M0129_1os7                123                    124             126                        62.0               63.0                -1.0
-M0151_1q0n                  13                     13             32                         6.5               16.0                -9.5
-M0157_1qh5                  29                     29             41                        14.5               20.5                -6.0
-M0179_1q3s                  40                     40             33                        20.0               16.5                +3.5
-M0188_1xel                   5                      5                 3                      2.5                 1.5               +1.0
-M0209_1lij                  36                     36             34                        18.0               17.0                +1.0
-M0255_1mg5                   0                      0                 0                      0.0                 0.0               0.00
-M0315_1ey3                  24                     24             12                        12.0                 6.0               +6.0
-M0349_1e3v                  57                     57             21                        28.5               10.5            +18.0
-M0365_1pfk                   7                      7                 5                      3.5                 2.5               +1.0
-M0375_4ts9                   1                      1                 0                      0.5                 0.0               +0.5
-M0500_1e3i                  43                     43             40                        21.5               20.0                +1.5
-M0552_1fgh                   1                      1                 2                      0.5                 1.0               -0.5
-M0555_1f8r                  30                     30             53                        15.0               26.5            -11.5
-M0584_1ldm                   3                      3                 4                      1.5                 2.0               -0.5
-M0630_1j79                126                    127              92                        63.5               46.0            +17.5
-M0636_1uaq                107                    107              67                        53.5               33.5            +20.0
-M0663_1rk2                  16                     16             26                         8.0               13.0                -5.0
-M0664_2dhn                  33                     33             17                        16.5                 8.5               +8.0
-M0674_1uf7                  26                     26                 8                     13.0                 4.0               +9.0
-M0710_1ra0                  91                     91             74                        45.5               37.0                +8.5
-M0717_1x7d                   9                     10             16                         5.0                 8.0               -3.0
-M0732_1xs1                   2                      2                 2                      1.0                 1.0               0.00
-M0738_1o98                  59                     59             86                        29.5               43.0            -13.5
-M0739_1knp                  25                     25             34                        12.5               17.0                -4.5
-M0870_1oh9                  16                     16             19                         8.0                 9.5               -1.5
-M0904_1qgx                   7                      7             14                         3.5                 7.0               -3.5
-M0907_1rbl                  32                     33             46                        16.5               23.0                -6.5
-Total                   1,108                  1,112           1,087                        15.0               14.7                +0.3
+                                                      RFD4-Proteina                                   RFD4-Proteina
+Target               Local        Benchmark                                   Benchmark (%)                                   ∆ (pp)
+                                                              High                                         High (%)
+M0040_13pk                9                   9                       16                    4.5                     8.0            -3.5
+M0050_1dbt                1                   1                       1                     0.5                     0.5            0.00
+M0058_1cju                6                   6                       26                    3.0                   13.0         -10.0
+M0078_1al6                8                   8                       12                    4.0                     6.0            -2.0
+M0092_1dli                1                   1                       1                     0.5                     0.5            0.00
+M0093_1dqa                4                   4                       1                     2.0                     0.5            +1.5
+M0096_1chm                1                   1                       3                     0.5                     1.5            -1.0
+M0097_1ctt               87                  87                       94                   43.5                   47.0             -3.5
+M0110_1c0p               30                  30                       26                   15.0                   13.0             +2.0
+M0129_1os7             123                 124                     126                     62.0                   63.0             -1.0
+M0151_1q0n               13                  13                       32                    6.5                   16.0             -9.5
+M0157_1qh5               29                  29                       41                   14.5                   20.5             -6.0
+M0179_1q3s               40                  40                       33                   20.0                   16.5             +3.5
+M0188_1xel                5                   5                       3                     2.5                     1.5            +1.0
+M0209_1lij               36                  36                       34                   18.0                   17.0             +1.0
+M0255_1mg5                0                   0                       0                     0.0                     0.0            0.00
+M0315_1ey3               24                  24                       12                   12.0                     6.0            +6.0
+M0349_1e3v               57                  57                       21                   28.5                   10.5         +18.0
+M0365_1pfk                7                   7                       5                     3.5                     2.5            +1.0
+M0375_4ts9                1                   1                       0                     0.5                     0.0            +0.5
+M0500_1e3i               43                  43                       40                   21.5                   20.0             +1.5
+M0552_1fgh                1                   1                       2                     0.5                     1.0            -0.5
+M0555_1f8r               30                  30                       53                   15.0                   26.5         -11.5
+M0584_1ldm                3                   3                       4                     1.5                     2.0            -0.5
+M0630_1j79             126                 127                        92                   63.5                   46.0         +17.5
+M0636_1uaq             107                 107                        67                   53.5                   33.5         +20.0
+M0663_1rk2               16                  16                       26                    8.0                   13.0             -5.0
+M0664_2dhn               33                  33                       17                   16.5                     8.5            +8.0
+M0674_1uf7               26                  26                       8                    13.0                     4.0            +9.0
+M0710_1ra0               91                  91                       74                   45.5                   37.0             +8.5
+M0717_1x7d                9                  10                       16                    5.0                     8.0            -3.0
+M0732_1xs1                2                   2                       2                     1.0                     1.0            0.00
+M0738_1o98               59                  59                       86                   29.5                   43.0         -13.5
+M0739_1knp               25                  25                       34                   12.5                   17.0             -4.5
+M0870_1oh9               16                  16                       19                    8.0                     9.5            -1.5
+M0904_1qgx                7                   7                       14                    3.5                     7.0            -3.5
+M0907_1rbl               32                  33                       46                   16.5                   23.0             -6.5
+Total                1,108               1,112                   1,087                     15.0                   14.7             +0.3
 Shading identiﬁes targets with changed counts. Rates and differences include attempts that failed preliminary checks or lacked a
 required score. Each method contributed 7,400 attempts. The ligand pocket criteria did not change, so Table A10 gives the ligand
 counts for both analyses.
@@ -6050,7 +6081,7 @@ counts for both analyses.
 
 ## Page 90
 
-HyDeNovo-1.0 Technical Report                                                                                                  Hyra Team
+HyDeNovo-1.0 Technical Report                                                                                           Hyra Team
 
 
 
@@ -6067,32 +6098,33 @@ RFD4-Proteina High results at the same sampling depth.
 
 A   Paired comparisons under the numerical criteria in Table 2
 
-Endpoint               Targets         HyDeNovo-1.0            No MPT           ∆ (pp)        95% CI (pp)                  p        pHolm
+Endpoint               Targets        HyDeNovo-1.0           No MPT          ∆ (pp)       95% CI (pp)               p         pHolm
 
-PPI, backbone                 24                   32.0             32.9           -0.9         [-5.0, +3.4]       0.6803         1.0000
-PPI, all-atom                 24                   29.2             30.7           -1.5         [-6.0, +3.2]       0.5161         1.0000
-Ligand, strict                77                   30.8             31.7           -0.9       [-1.9, +0.05]        0.0672         0.2016
-Ligand, DISCO                 77                   72.7             68.6          +4.1         [+3.1, +5.1]        0.0002         0.0010
-M-CSA                         37                   15.0             17.1           -2.1           [-3.1, -1.0]     0.0004         0.0016
+PPI, backbone               24                   32.0            32.9          -0.9         [-5.0, +3.4]      0.6803         1.0000
+PPI, all-atom               24                   29.2            30.7          -1.5         [-6.0, +3.2]      0.5161         1.0000
+Ligand, strict              77                   30.8            31.7          -0.9       [-1.9, +0.05]       0.0672         0.2016
+Ligand, DISCO               77                   72.7            68.6          +4.1        [+3.1, +5.1]       0.0002         0.0010
+M-CSA                       37                   15.0            17.1          -2.1         [-3.1, -1.0]      0.0004         0.0016
 
 
 B   Pass counts at 200 attempts per target condition
 
-                                                    Published numerical criteria                                 Local criteria
+                                                  Published numerical criteria                              Local criteria
 
-Endpoint                Attempts          HyDeNovo-1.0            No MPT           RFD4 High             HyDeNovo-1.0            No MPT
+                                                                             RFD4-Proteina
+Endpoint              Attempts         HyDeNovo-1.0           No MPT                                HyDeNovo-1.0           No MPT
+                                                                                        High
 
-PPI, backbone               4,800                    1,534           1,577                  926                   1,512            1,510
-PPI, all-atom               4,800                    1,402           1,474                  813                   1,370            1,397
-Ligand, strict             15,400                    4,748           4,889                5,280                   4,748            4,889
-Ligand, DISCO              15,400                  11,202           10,565                9,959                  11,202           10,565
-M-CSA                       7,400                    1,112           1,264                1,087                   1,108            1,262
-DNA, unﬁxed                    600                      18                 17                21                       18              16
-DNA, ﬁxed                      600                      12                 13                13                       11              13
+PPI, backbone              4,800                 1,534          1,577                     926                 1,512           1,510
+PPI, all-atom              4,800                 1,402          1,474                     813                 1,370           1,397
+Ligand, strict           15,400                  4,748          4,889                   5,280                 4,748           4,889
+Ligand, DISCO            15,400                 11,202         10,565                   9,959                11,202          10,565
+M-CSA                      7,400                 1,112          1,264                   1,087                 1,108           1,262
+DNA, unﬁxed                  600                     18              17                    21                     18             16
+DNA, ﬁxed                    600                     12              13                    13                     11             13
 
-External reference. RFD4 High denotes RFD4-Proteina High (Table 2). The published counts use the same number of attempts per
-target, with unﬁxed ligands for the two ligand tests and ﬁxed ligands for M-CSA. Only the two training conditions enter the paired tests
-in panel A.
+External reference. HyDeNovo-1.0 and RFD4-Proteina High used 200 attempts per target, with unﬁxed ligand coordinates for pocket
+design and ﬁxed ligand coordinates for M-CSA (Table 2). Only the two training conditions enter the paired tests in panel A.
 Coverage. Pass rates include all 33,600 attempts per condition. Scores were complete for 33,467 HyDeNovo-1.0 attempts and 33,416
 No MPT attempts. We counted unknown residues (79 and 151, respectively), failed sequence checks (4 and 3) and missing motif
 RMSDs (50 and 30) as failures.
@@ -6119,4 +6151,4 @@ Haowei Lin, Cai Zhou and Xiangxin Zhou. All authors are afﬁliated with Tencent
 
 
 
-                                                                   90
+                                                                90

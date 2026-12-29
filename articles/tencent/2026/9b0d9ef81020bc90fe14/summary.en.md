@@ -1,30 +1,30 @@
 ---
 article_id: 9b0d9ef81020bc90fe14
-source_content_hash: 8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7
-source_summary_hash: 4f7e8aaa950e5a9eacc86f46309c63e0f7516940ffefbf24c3cc88ae55453fd9
-generated_at: '2026-12-27T00:50:00+00:00'
+source_content_hash: 499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d
+source_summary_hash: fb8267722339ed68169bad3242e4586b01f64b8bb3a63545df59d65e207e42a0
+generated_at: '2026-12-29T00:53:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: On the RFD4-Proteina benchmark, we evaluated 33,600 designs at 200
-  attempts per target condition
+source_anchor: HyDeNovo-1.0 is a general-purpose model for biomolecular design that
+  jointly generates protein sequences
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-27T00:50:52+00:00'
-  input_hash: 63087f8a9741458dfb26aaeab4868c7062a7c84f86e79a8b97734f31067b9509
+  checked_at: '2026-12-29T00:54:24+00:00'
+  input_hash: a7387aeac6d11841176e232efa268afdb99ce0b0620ffb0646f8eb1d9942408e
 ---
 
 # HyDeNovo-1.0 Technical Report
 
-HyDeNovo-1.0 is a general biomolecular design model that jointly generates protein sequences and all-atom structures, built from a Bio-VA-VAE molecular tokenizer (32-dim per-residue vectors) and a 213.8M-parameter flow generator, totaling 471.0M parameters. It supports direct generation from chain length, motif scaffolding around catalytic sites, and design of interfaces with proteins, small molecules, and DNA. On the RFD4-Proteina benchmark (200 attempts per condition, 33,600 designs total), AlphaFold 3 evaluation passed at least one design in 167 of 168 conditions, and protein interface design improved over RFD4-Proteina High (backbone input 32.0% vs 19.3%; all-atom input 29.2% vs 16.9%). Multimodal preference training (MPT) raised DISCO ligand pass rates by 4.1 percentage points but lowered M-CSA catalytic motif pass rates by 2.1 points and reduced the share of all-alpha monomer folds. The report also tests generalization to recent (post-February 2025) targets, functional prompt guidance, and binding site prediction, noting that binding, selectivity, and catalytic activity require experimental validation.
+Tencent Hunyuan Hyra team's HyDeNovo-1.0 is a biomolecular design model that jointly generates protein sequences and all-atom structures. It uses a Bio-VA-VAE tokenizer encoding each residue as a Cα coordinate plus a 32-dimensional vector (147 molecule types), with a 213.8M-parameter flow model inside a 471.0M-parameter generator, trained via flow-matching pretraining, Flow-DPO preference alignment, and multimodal preference training (MPT; 1,297 pairs, 126 tasks). In AF3-scored evaluation of 33,600 designs (200 attempts per condition), 167/168 conditions had at least one pass; all 24 protein targets were covered, with pass rates of 32.0% for backbone and 29.2% for all-atom inputs, 30.8% for ligands under strict criteria (77/77 targets), 15.0% for M-CSA catalytic motifs, and only 2-3% for DNA double strands. MPT reduced the all-alpha monomer fraction from 77.1% to 48.4% and total passes from 149 to 135.
 
 ## Practical use
 
-Readers can learn the model's architecture (residue-residue pair bidirectional updates, Flow-DPO preference training), benchmark evaluation protocols, and ablation findings, useful for comparing pass rates, cluster diversity, and compute costs of protein/ligand interface design methods; benchmark data and analysis code are provided for verification.
+Details the residue representation and Flow-DPO preference training method for joint sequence-structure generation, plus large-scale AF3 benchmark data (pass rates, cluster yields, ~15.9 s per design). Ablations on MPT's effects on fold diversity and catalytic-motif pass rates, and on extended alignment causing chain breakage, are useful for candidate selection and training schedules in protein design workflows.
 
 ## Evidence and limitations
 
-All results are computational (AF3, Boltz-2 and other predictors), with no wet-lab validation of binding, selectivity, or catalytic activity; some evaluation predictors contributed to preference-training labels, limiting independence. DNA has only three targets, too few to reliably rank methods, and long-chain evaluation relies on Boltz-2 with small sample sizes.
+All results are computational evaluations using AF3 and other predictor scores; binding, selectivity, and catalytic activity are unverified experimentally, and AF3's involvement in preference labeling partially reflects the training objective. DNA results cover only 3 targets and are descriptive; comparisons with some methods used different sampling depths and compute (speed not directly comparable); the model has no native support for head-to-tail covalent closure of cyclic peptides.
 
 [Source](https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf)

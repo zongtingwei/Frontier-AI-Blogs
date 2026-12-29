@@ -212056,13 +212056,13 @@
     }
   },
   "9b0d9ef81020bc90fe14": {
-    "input_hash": "14c925cabf0ce0f0dea2f2e28424b36c1bac7b01c2e956513c5f975d489f9766",
-    "source_content_hash": "8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7",
-    "model": "k3.1-pro-highspeed",
+    "input_hash": "c6940de74bdacdad6b9815d2fdb3045abb03c45ee896cd08ee17a73f28e7fc4a",
+    "source_content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-27T00:56:21+00:00",
+    "checked_at": "2026-12-29T00:58:13+00:00",
     "result": {
       "article_id": "9b0d9ef81020bc90fe14",
       "tags": [
@@ -212070,10 +212070,10 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "A molecular tokenizer learns to encode residue identity and local geometry using signals from sequence and structure models. The generative ﬂow updates positions and vectors together",
-        "life-sciences": "The benchmark covers 168 target conditions with 200 attempts each. It includes 24 proteins with two inputs each (backbone and all atoms), 77 small molecules, 37 catalytic motifs and three DNA duplexes"
+        "llm": "HyDeNovo-1.0 is a general-purpose model for biomolecular design that jointly gener- ates protein sequences and all-atom structures.",
+        "life-sciences": "It can generate a protein from its length alone, build a scaffold around a catalytic motif or design interfaces with proteins, small molecules and DNA."
       },
-      "reason": "The report substantively covers a generative model's architecture, training, preference optimization, inference, and evaluation. Its primary research purpose is computational biomolecular design across proteins, ligands, catalytic motifs, and DNA, so both llm and life-sciences apply. Workplace productivity is not a subject."
+      "reason": "The report's central subject is a generative biomolecular design model: it documents architecture, tokenizer, flow-matching training, preference alignment, quantization and extensive protein/ligand/DNA design benchmarks. This is substantive technical generative-model development (llm) and the application domain is protein/enzyme/ligand/DNA molecular design (life-sciences). No productivity content; not a customer story or language-model product, so those tags are excluded."
     }
   },
   "626a9cf1fa76876d35b8": {

@@ -1,47 +1,23 @@
 {
-  "checked_at": "2026-12-29T00:44:13+00:00",
-  "scope": "blogs",
-  "total": 10492,
-  "reviewed": 10492,
+  "checked_at": "2026-12-29T00:58:30+00:00",
+  "scope": "all",
+  "total": 11329,
+  "reviewed": 11329,
   "pending": 0,
-  "changed": 4,
+  "changed": 1,
   "topics": {
-    "llm": 3064,
-    "productivity": 6463,
-    "life-sciences": 481
+    "llm": 3688,
+    "productivity": 6567,
+    "life-sciences": 547
   },
   "changes": [
     {
-      "article_id": "6f8368ac763b73731923",
-      "title": "The builder’s guide to GPT‑5.6",
+      "article_id": "9b0d9ef81020bc90fe14",
+      "title": "HyDeNovo-1.0 Technical Report",
       "before": [],
       "after": [
         "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c5c5248230951857dae9",
-      "title": "A scorecard for the AI age",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c3b0ed374d41680783fa",
-      "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f638b08bd5b476c79994",
-      "title": "Hypa: Scaling Agents to the Physical World",
-      "before": [],
-      "after": [
-        "llm"
+        "life-sciences"
       ]
     }
   ]

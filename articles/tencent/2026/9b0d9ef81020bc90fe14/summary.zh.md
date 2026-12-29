@@ -1,28 +1,28 @@
 ---
 article_id: 9b0d9ef81020bc90fe14
-source_content_hash: 8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7
-generated_at: '2026-12-27T00:49:40+00:00'
+source_content_hash: 499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d
+generated_at: '2026-12-29T00:53:14+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 8ef1e1826a5b9ae88b0c
-source_anchor: On the RFD4-Proteina benchmark, we evaluated 33,600 designs at 200
-  attempts per target condition
+batch_id: 499b1a72a1db8343f09d
+source_anchor: HyDeNovo-1.0 is a general-purpose model for biomolecular design that
+  jointly generates protein sequences
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-27T00:49:39+00:00'
-  source_content_hash: 8ef1e1826a5b9ae88b0cda054e438ec3ce77ae8990a89df27d67f65411db34a7
+  checked_at: '2026-12-29T00:53:14+00:00'
+  source_content_hash: 499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d
   reading_scope: full_text
 ---
 
-# HyDeNovo-1.0 技术报告：联合生成蛋白质序列与全原子结构的生物分子设计模型
+# HyDeNovo-1.0 技术报告：蛋白质序列与全原子结构联合生成的生物分子设计模型
 
-报告介绍 HyDeNovo-1.0，一个通用生物分子设计模型，由 Bio-VA-VAE 分子分词器（每残基 32 维向量）与 213.8M 参数的流生成器组成，总计 471.0M 参数，联合生成蛋白质序列与全原子结构，支持从链长直接生成、围绕催化基序搭骨架以及设计与蛋白质、小分子和 DNA 的界面。评测采用 RFD4-Proteina 基准，每目标条件 200 次尝试、共 33,600 个设计，AlphaFold 3 评估下 168 个条件中 167 个至少有一个通过；蛋白质界面设计相对 RFD4-Proteina High 提升明显（骨架输入 32.0% 对 19.3%，全原子输入 29.2% 对 16.9%）。多模态偏好训练（MPT）使 DISCO 配体通过率上升 4.1 个百分点，但使 M-CSA 催化基序通过率下降 2.1 个百分点，并降低单体全α折叠占比。报告还测试了近期（2025 年 2 月后）目标的泛化、功能提示引导与结合位点预测，并说明结合、选择性与催化活性均需实验验证。
+报告介绍腾讯混元 Hyra 团队的 HyDeNovo-1.0，一个联合生成蛋白质序列与全原子结构的生物分子设计模型。模型用 Bio-VA-VAE 分词器将每个残基编码为 Cα 坐标加 32 维向量（147 种分子类型），生成器为 213.8M 参数的流模型，共 471.0M 参数，经流匹配预训练、Flow-DPO 偏好对齐与多模态偏好训练（MPT，1,297 对、126 任务）。评测用 AF3 打分，33,600 个设计、200 次尝试/条件，167/168 个条件至少一个通过；24 个蛋白靶标全覆盖，骨架与全原子输入通过率分别为 32.0% 和 29.2%，配体严格标准 30.8%（77/77 靶标），M-CSA 催化基序 15.0%，DNA 双链仅 2-3%。MPT 使单体的全α结构占比从 77.1% 降至 48.4%、整体通过数从 149 降至 135。
 
-**阅读价值：**了解该模型的架构（残基-残基对双向更新、Flow-DPO 偏好训练）、基准评测协议与消融结论，可用于对比蛋白质/配体界面设计方法的通过率、簇多样性与计算成本指标；报告附基准数据与分析代码供复核。
+**阅读价值：**可了解联合序列-结构生成模型的残基表示与 Flow-DPO 偏好训练方法，以及大规模 AF3 评测的设计基准数据（通过率、簇产出、生成耗时约 15.9 s/设计）；消融结果（MPT 对折叠多样性与催化基莫通过率的影响、扩展对齐导致链断裂）对蛋白设计工作流的候选选择与训练调度有参考价值。
 
-**证据与限制：**结果全部为计算评估（AF3、Boltz-2 等预测器），结合、选择性与催化活性未做湿实验验证；部分评估预测器参与了偏好训练标签，独立性受限；DNA 仅有三个目标，样本不足以可靠排名方法；超长链评估依赖 Boltz-2 且样本量小。
+**证据与限制：**全部结果为计算评测（AF3 等预测器打分），结合、选择性与催化活性未经实验验证；AF3 参与偏好标注，跨预测器一致性部分反映训练目标；DNA 仅 3 个靶标，结果为描述性；部分对比方法采样深度与计算成本不同，速度比较不具直接可比性；模型对环肽首尾共价闭合无原生支持。
 
 [原文](https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf)
