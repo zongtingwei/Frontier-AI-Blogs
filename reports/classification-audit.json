@@ -1,24 +1,14 @@
 {
-  "checked_at": "2026-12-29T02:41:01+00:00",
-  "scope": "all",
-  "total": 11330,
-  "reviewed": 11330,
+  "checked_at": "2026-12-29T04:37:05+00:00",
+  "scope": "blogs",
+  "total": 10493,
+  "reviewed": 10493,
   "pending": 0,
-  "changed": 1,
+  "changed": 0,
   "topics": {
-    "llm": 3689,
-    "productivity": 6567,
-    "life-sciences": 548
+    "llm": 3065,
+    "productivity": 6463,
+    "life-sciences": 482
   },
-  "changes": [
-    {
-      "article_id": "699859a80f98f8df18d0",
-      "title": "Claude Conjectures",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    }
-  ]
+  "changes": []
 }
