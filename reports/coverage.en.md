@@ -2,7 +2,7 @@
 
 [Home](../README.en.md) · [Chinese page](coverage.md)
 
-**10,491 archived blog posts**.
+**10,492 archived blog posts**.
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
@@ -10,7 +10,7 @@
 | [Anthropic](../indexes/en/anthropic/README.md) | 1,744 | 1,744 | 1,744 |
 | [Google](../indexes/en/google/README.md) | 6,938 | 6,938 | 6,938 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 86 | 86 | 86 |
-| [Tencent Hunyuan](../indexes/en/tencent/README.md) | 30 | 30 | 30 |
+| [Tencent Hunyuan](../indexes/en/tencent/README.md) | 31 | 31 | 31 |
 | [ByteDance Seed](../indexes/en/bytedance/README.md) | 71 | 71 | 71 |
 
 [Browse blog posts](../indexes/en/all.md) · [Update log](../digests/en/README.md)

@@ -19,6 +19,8 @@ The ultimate scorecard for the age of AI could be looked at as “Useful Intelli
 3. Can people depend on the result?
 4. Does each AI dollar produce more value as usage grows?
 
+## 1. How much useful work gets done?
+
 Start with the work itself.
 
 How many customer issues did AI help resolve? How many code changes did it help ship? How many contracts did it review? How much time did it give back to people? How many decisions improved because the right context was available at the right moment?
@@ -34,6 +36,8 @@ Consider a finance team preparing for a forecast review. Much of the work happen
 ChatGPT Work can take on much of that process, giving the team more time to focus on the questions that matter: What changed? Why? What should we do next?
 
 That is useful intelligence per dollar in practice. More work gets completed, faster, while people spend more of their time applying judgment, creativity, and expertise.
+
+## 2. What does a successful task actually cost?
 
 The next question is what it costs to complete that work well.
 
@@ -60,6 +64,8 @@ We trained GPT‑5.6 to get more useful work from every token. On the Artificial
 Across the GPT‑5.6 family, the goal is the same: more successful work per dollar. Greater efficiency makes existing tasks more affordable. Greater capability makes entirely new kinds of work possible.
 
 Each new model generation should improve both sides of that equation. Customers should be able to accomplish more valuable work while, at the same time, the cost of completing each task continues to fall.
+
+## 3. How often does AI get the work right?
 
 The third measure is dependability.
 
@@ -89,6 +95,8 @@ ChatGPT Work builds on the security, privacy, compliance, and workspace-manageme
 
 Capability earns first use. Dependability makes AI part of how work gets done.
 
+## 4. Does each AI dollar buy more work as usage grows?
+
 The final question is whether the economics improve at scale.
 
 Companies can measure this by following the same workflow over time. Track how many tasks met the quality bar, the total cost of completing them, and the cost per successful task. If completed work grows faster than total cost while quality holds or improves, each AI dollar is producing more value.
@@ -106,6 +114,8 @@ The gains compound. Better infrastructure accelerates research. Research produce
 OpenAI brings these pieces together through one shared intelligence platform. People use it through ChatGPT and ChatGPT Work. Developers build with it through Codex and the API. Enterprises deploy it into the systems where work happens.
 
 When one layer improves, every product and customer can benefit.
+
+## A scorecard for the AI age
 
 Taken together, these four measures tell us whether useful intelligence per dollar is improving.
 

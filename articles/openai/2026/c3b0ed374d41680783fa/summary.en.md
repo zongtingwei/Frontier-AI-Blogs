@@ -1,30 +1,30 @@
 ---
 article_id: c3b0ed374d41680783fa
-source_content_hash: df8a317aa32a5b6bd96c6772e7dc6b418941d474d13c1c5aead5c2e65b984dc2
-source_summary_hash: 9ca9584060112b68909e9c8074e1fd3a0bdcbf0615f2c4874cbb142ca1191a99
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: 5162c9f776dab676c051b9add9f565e6627a5f7e5bd1b18406ca14281c5c9925
+source_summary_hash: 41d34b4eff0c4973942395f8d611115f899f806241323155cc779c311c49c55b
+generated_at: '2026-12-29T00:39:35+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It provides stronger built-in safety protections for teens, including
-  features to promote healthy use
+source_anchor: If our system estimates someone is under 18 or they state their age
+  is between 13 and 17
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:02+00:00'
-  input_hash: 638c8cac0b52609335e719903c32d165275af7db114c85f06f9f96fa82bff9bc
+  checked_at: '2026-12-29T00:40:20+00:00'
+  input_hash: f282c3bef44b7002334b5a6641bc3320fb31b545bbc3c16f787d9d9831cba9f2
 ---
 
 # Introducing ChatGPT for Teens: Built for learning, backed by protections
 
-The article introduces ChatGPT for Teens: users the system estimates to be under 18, or who self-report ages 13-17, automatically enter this experience, which supports active out-of-school learning via Study Mode, homework reminders, quizzes, and study-session settings. Age-appropriate content protections are enabled by default, with parental controls, limited crisis notifications, rest and sensitive-image reminders, and explicit avoidance of romantic language and emotional dependency, emphasizing real-world relationships and ongoing safety evaluations.
+OpenAI introduced ChatGPT for Teens, which activates automatically when the system estimates a user is under 18 or the user states an age between 13 and 17. Features include Study Mode guided problem-solving with redirection away from homework shortcuts, quizzes, Learning Visualizations, and Study Hours that can default Study Mode on, set by teens or parents. Safety measures include age-appropriate protections by default covering self-harm, violence, eating disorders, dangerous activities, and explicit content, parental Quiet Hours with notifications in limited high-risk cases, sensitive image upload warnings, teen-specific guidance, and product reminders emphasizing the AI's identity.
 
 ## Practical use
 
-Helps parents and educators understand the product's learning guidance, usage-habit management, and risk interventions, and serves as a reference for evaluating teen-oriented AI products.
+Helps parents and educators understand the teen version's feature scope, default protections, and parental controls as a reference for managing teen AI use for learning.
 
 ## Evidence and limitations
 
-The article provides no specific evaluation data on learning benefits or safety outcomes; early learning assessments and teen-program case examples do not prove overall product effectiveness, and age-prediction error is not quantified.
+This is an official product announcement, so safety and learning-effectiveness claims are company-reported; Study Mode's student performance gains come from OpenAI's own early evaluations, not independent verification, and the teen projects shown are individual examples, not generalizable outcomes.
 
 [Source](https://openai.com/index/chatgpt-for-teens)

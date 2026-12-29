@@ -511,7 +511,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;18 | [加强国家安全领域的民主监督](../../../articles/openai/2026/f0aa91974e0ad6ca5868/README.md) | [↗](https://openai.com/index/strengthening-democratic-oversight-in-national-security) |
-| 2026&#8209;08&#8209;18 | [ChatGPT 青少年版：以学习为中心并内置保护措施](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
+| 2026&#8209;08&#8209;18 | [ChatGPT for Teens 介绍：面向青少年学习与安全保护的产品说明](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
 | 2026&#8209;08&#8209;18 | [NVIDIA 如何借助 ChatGPT Work 复用团队经验](../../../articles/openai/2026/baf07daff59f271b9079/README.md) | [↗](https://openai.com/index/nvidia/chatgpt-work) |
 | 2026&#8209;08&#8209;18 | [OpenAI 介绍网络关键能力时代的模型开发放缓与安全措施](../../../articles/openai/2026/9c25f4ae7a186d68926f/README.md) | [↗](https://openai.com/index/pacing-model-development-cyber-capabilities) |
 | 2026&#8209;08&#8209;18 | [ChatGPT Ads 扩展至31个欧洲市场](../../../articles/openai/2026/8393c843a171d72369b2/README.md) | [↗](https://openai.com/index/chatgpt-ads-expands-across-europe) |
@@ -522,7 +522,7 @@
 | 2026&#8209;08&#8209;17 | [OpenAI 加入俄亥俄州 PORTS-Pike 数据中心项目](../../../articles/openai/2026/22405ea1e27b33a112e5/README.md) | [↗](https://openai.com/index/openai-joins-ports-pike-project) |
 | 2026&#8209;08&#8209;17 | [防守者的窗口期：用 AI 加速网络安全防护](../../../articles/openai/2026/1380f7766171a5a616fa/README.md) | [↗](https://openai.com/index/the-defenders-window) |
 | 2026&#8209;08&#8209;13 | [Ultrafast 模式预览：GPT-5.6 Sol 速度提升至 14 倍](../../../articles/openai/2026/c0986f6628d189a1ac37/README.md) | [↗](https://openai.com/index/previewing-ultrafast) |
-| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与智能体架构优化](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
+| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与 API 架构降低代理成本](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
 | 2026&#8209;08&#8209;13 | [OpenAI 任命 Dali Rajic 为首席营收官](../../../articles/openai/2026/6eaab463a55def8752bc/README.md) | [↗](https://openai.com/index/dali-rajic-chief-revenue-officer) |
 | 2026&#8209;08&#8209;12 | [OpenAI 发布两份企业 AI 使用报告：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 | 2026&#8209;08&#8209;12 | [RingCentral如何将AI工作方式从工程推广到运营](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.md) | [↗](https://openai.com/index/ringcentral) |
@@ -585,7 +585,7 @@
 | 2026&#8209;07&#8209;21 | [推出面向小企业的 ChatGPT 支持计划](../../../articles/openai/2026/3064e426d18ccd85acab/README.md) | [↗](https://openai.com/index/introducing-chatgpt-small-business-program) |
 | 2026&#8209;07&#8209;20 | [OpenAI：长时程模型的安全与对齐经验总结](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.md) | [↗](https://openai.com/index/safety-alignment-long-horizon-models) |
 | 2026&#8209;07&#8209;20 | [为 Codex 代码审查配置自定义规则](../../../articles/openai/2026/041186766274edbf7f54/README.md) | [↗](https://developers.openai.com/blog/custom-code-review-rules-for-codex) |
-| 2026&#8209;07&#8209;17 | [AI 时代的价值评分卡](../../../articles/openai/2026/c5c5248230951857dae9/README.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) |
+| 2026&#8209;07&#8209;17 | [AI 时代的记分卡：用“每美元有用智能”衡量 AI 投入价值](../../../articles/openai/2026/c5c5248230951857dae9/README.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) |
 | 2026&#8209;07&#8209;16 | [Cars24 如何借助 OpenAI 扩大客户对话服务并加快业务协作](../../../articles/openai/2026/f47e8f0dcf67a37eae93/README.md) | [↗](https://openai.com/index/cars24) |
 | 2026&#8209;07&#8209;16 | [OpenAI说明青少年安全使用ChatGPT的防护措施与政策](../../../articles/openai/2026/a907415b440a72c97ae1/README.md) | [↗](https://openai.com/index/why-teens-deserve-access-safe-ai) |
 
@@ -676,7 +676,7 @@
 | 2026&#8209;06&#8209;04 | [Endava 如何围绕 AI 智能体重塑软件交付](../../../articles/openai/2026/2e1f29b50d98a2b5df93/README.md) | [↗](https://openai.com/index/endava-frontiers) |
 | 2026&#8209;06&#8209;03 | [前沿 AI 民主治理的联邦框架蓝图](../../../articles/openai/2026/df48d050ae2c7c166739/README.md) | [↗](https://openai.com/index/frontier-safety-blueprint) |
 | 2026&#8209;06&#8209;03 | [GPT‑Rosalind 生命科学模型更新：MedChemBench、GeneBench、LabWorkBench 评测与插件发布](../../../articles/openai/2026/ba562226725de1d8218d/README.md) | [↗](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind) |
-| 2026&#8209;06&#8209;03 | [OpenAI 的公共政策议程](../../../articles/openai/2026/b90e074e514a25d9b3e8/README.md) | [↗](https://openai.com/index/public-policy-agenda) |
+| 2026&#8209;06&#8209;03 | [OpenAI 公共政策议程：安全、青年保护、经济转型与AI基础设施](../../../articles/openai/2026/b90e074e514a25d9b3e8/README.md) | [↗](https://openai.com/index/public-policy-agenda) |
 | 2026&#8209;06&#8209;03 | [Wasmer 如何用 Codex 构建面向边缘计算的 Node.js 运行时](../../../articles/openai/2026/032a72a6e2127c3b4bf2/README.md) | [↗](https://openai.com/index/wasmer) |
 | 2026&#8209;06&#8209;02 | [OpenAI 提议建立国际青少年 AI 安全机构并提出九项原则](../../../articles/openai/2026/f4e0423d66a14da4798d/README.md) | [↗](https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership) |
 | 2026&#8209;06&#8209;02 | [Codex 扩展至更多岗位、工具与工作流程](../../../articles/openai/2026/b040c6a9760044cef0af/README.md) | [↗](https://openai.com/index/codex-for-every-role-tool-workflow) |

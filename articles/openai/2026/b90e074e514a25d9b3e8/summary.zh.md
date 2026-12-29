@@ -1,22 +1,28 @@
 ---
 article_id: b90e074e514a25d9b3e8
-source_content_hash: 3c2ab2c62c8f52c55e57d5b7ab491b321ddef86a87c3ace69adf5b9fca6cc909
-generated_at: '2026-11-13T08:21:16+00:00'
+source_content_hash: ffb1c615a060e8117fcf2e381cd70363e7ff180ff0110ca5bf80aa1d5bbb110f
+generated_at: '2026-12-29T00:39:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6a16e073e9ebe9
-source_anchor: We also support Congressional action to establish a comprehensive federal
-  framework
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ffb1c615a060e8117fcf
+source_anchor: OpenAI’s mission is to ensure that artificial general intelligence
+  (AGI) benefits all of humanity
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-29T00:39:16+00:00'
+  source_content_hash: ffb1c615a060e8117fcf2e381cd70363e7ff180ff0110ca5bf80aa1d5bbb110f
+  reading_scope: full_text
 ---
 
-# OpenAI 的公共政策议程
+# OpenAI 公共政策议程：安全、青年保护、经济转型与AI基础设施
 
-文章以民主化、赋能、普遍繁荣、韧性和适应性五项原则，说明 OpenAI 当时的公共政策立场，涵盖前沿模型安全、网络防御、青少年保护、教育与就业、内容真实性及基础设施。公司主张建立强化 CAISI 评估职责的联邦安全框架，并在完整框架建立后排除监管相同风险的州法适用；同时支持年龄保障、独立审计、内容来源标记、劳动转型支持和数据中心成本责任。
+OpenAI 官方发布公共政策议程，基于民主化、赋权、普遍繁荣、韧性、适应性五项原则。政策重点包括：支持美国州级前沿模型安全立法（加州 SB 53、纽约 RAISE 法案、伊利诺伊 SB 315）并推动建立以 CAISI 为核心的联邦框架；青少年安全方面支持隐私保护年龄验证、家长控制、独立审计及打击 AI 生成 CSAM；教育方面支持 AI 素养投资和教师培训；就业方面支持劳动力培训、区域 AI 中心与便携福利等经济转型议程；还涉及内容溯源（C2PA）、深度伪造防范、数据中心透明度、电费分摊与社区参与等议题。
 
-**阅读价值：**可作为对照企业政策主张与后续立法、产品治理和基础设施承诺的主题清单。
+**阅读价值：**可用于了解 OpenAI 在前沿安全、青少年保护、教育、就业、内容溯源和基础设施能源等领域的官方政策立场及其支持的具体立法与监管框架。
 
-**证据与限制：**这是企业倡议和承诺汇总，不代表相关法律已经通过或措施已全面落实；文中未系统评估各项政策的成本、效果及取舍。
+**证据与限制：**该页面为企业自述的政策主张，反映 OpenAI 立场而非中立分析；其政策优先级会随 AI 发展演进，文中表示列表并非穷尽；文中用户规模等数据为 OpenAI 自报。
 
 [原文](https://openai.com/index/public-policy-agenda)

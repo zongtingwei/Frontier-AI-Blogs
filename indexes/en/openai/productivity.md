@@ -347,7 +347,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6: model selection and agent architecture optimization](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
+| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
 | 2026&#8209;08&#8209;12 | [From assistance to execution: How enterprises put AI to work](../../../articles/openai/2026/e063daae6225e1569539/README.en.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) | [Chinese](../../../articles/openai/2026/e063daae6225e1569539/README.md) |
 | 2026&#8209;08&#8209;12 | [How RingCentral builds AI-native work from engineering to ops](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.en.md) | [↗](https://openai.com/index/ringcentral) | [Chinese](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.md) |
 | 2026&#8209;08&#8209;10 | [Model ML completes finance work more efficiently with GPT-5.6 Sol](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.en.md) | [↗](https://openai.com/index/model-ml) | [Chinese](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) |

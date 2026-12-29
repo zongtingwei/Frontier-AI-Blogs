@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 864 篇中文摘要。
+共 863 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 399 |
+| [2026](#2026) | 398 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,7 +24,7 @@
 ## 2026
 
 <details>
-<summary>查看 399 篇博客</summary>
+<summary>查看 398 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 36）</strong> · 25 篇</summary>
@@ -297,7 +297,7 @@
 | 2026&#8209;08&#8209;18 | [OpenAI 介绍网络关键能力时代的模型开发放缓与安全措施](../../../articles/openai/2026/9c25f4ae7a186d68926f/README.md) | [↗](https://openai.com/index/pacing-model-development-cyber-capabilities) |
 | 2026&#8209;08&#8209;17 | [防守者的窗口期：用 AI 加速网络安全防护](../../../articles/openai/2026/1380f7766171a5a616fa/README.md) | [↗](https://openai.com/index/the-defenders-window) |
 | 2026&#8209;08&#8209;13 | [Ultrafast 模式预览：GPT-5.6 Sol 速度提升至 14 倍](../../../articles/openai/2026/c0986f6628d189a1ac37/README.md) | [↗](https://openai.com/index/previewing-ultrafast) |
-| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与智能体架构优化](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
+| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与 API 架构降低代理成本](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
 | 2026&#8209;08&#8209;12 | [OpenAI 发布两份企业 AI 使用报告：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 | 2026&#8209;08&#8209;11 | [Daybreak 模型当时已通过 AWS 开放](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.md) | [↗](https://openai.com/index/daybreak-models-are-now-available-on-aws) |
 | 2026&#8209;08&#8209;10 | [Model ML 用 GPT‑5.6 Sol 提高金融工作交付效率](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) | [↗](https://openai.com/index/model-ml) |
@@ -321,7 +321,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 20 篇</summary>
+<summary><strong>2026-07</strong> · 19 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -338,7 +338,6 @@
 | 2026&#8209;07&#8209;21 | [OpenAI 与 Hugging Face 联合处理模型评测期间的安全事件](../../../articles/openai/2026/d925d8c91f460a44f070/README.md) | [↗](https://openai.com/index/hugging-face-model-evaluation-security-incident) |
 | 2026&#8209;07&#8209;20 | [OpenAI：长时程模型的安全与对齐经验总结](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.md) | [↗](https://openai.com/index/safety-alignment-long-horizon-models) |
 | 2026&#8209;07&#8209;20 | [为 Codex 代码审查配置自定义规则](../../../articles/openai/2026/041186766274edbf7f54/README.md) | [↗](https://developers.openai.com/blog/custom-code-review-rules-for-codex) |
-| 2026&#8209;07&#8209;17 | [AI 时代的价值评分卡](../../../articles/openai/2026/c5c5248230951857dae9/README.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) |
 | 2026&#8209;07&#8209;15 | [GPT-Red：用自我博弈强化学习训练自动化安全红队模型提升模型稳健性](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.md) | [↗](https://openai.com/index/unlocking-self-improvement-gpt-red) |
 | 2026&#8209;07&#8209;09 | [GPT-5.6 模型家族正式发布：Sol、Terra、Luna 三档及定价](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) | [↗](https://openai.com/index/gpt-5-6) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work 智能体发布：跨应用执行任务并完成复杂项目](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |

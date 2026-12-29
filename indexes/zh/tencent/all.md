@@ -2,13 +2,13 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/all.md)
 
-共 30 篇中文摘要。
+共 31 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 25 |
+| [2026](#2026) | 26 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 1 |
 | [2023](#2023) | 2 |
@@ -16,13 +16,14 @@
 ## 2026
 
 <details>
-<summary>查看 25 篇博客</summary>
+<summary>查看 26 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 3 篇</summary>
+<summary><strong>2026-12</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;28 | [腾讯混元 Hypa：用数字智能体框架驱动机器人](../../../articles/tencent/2026/f638b08bd5b476c79994/README.md) | [↗](https://hunyuan.tencent.com/hypa) |
 | 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版：图像生成、编辑与图层拆分升级](../../../articles/tencent/2026/0ab22f6da2153bd30786/README.md) | [↗](https://hunyuan.tencent.com/hy-image35) |
 | 2026&#8209;12&#8209;03 | [腾讯混元 Hy4：用140个未解数学问题评测开源模型并给出证明结果](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) | [↗](https://hunyuan.tencent.com/hymath) |
 | 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |

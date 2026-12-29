@@ -8,5 +8,5 @@
 | [Anthropic](anthropic/README.md) | 1,744 |
 | [Google](google/README.md) | 6,938 |
 | [Alibaba Qwen](qwen/README.md) | 86 |
-| [Tencent Hunyuan](tencent/README.md) | 30 |
+| [Tencent Hunyuan](tencent/README.md) | 31 |
 | [ByteDance Seed](bytedance/README.md) | 71 |

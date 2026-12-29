@@ -2,6 +2,8 @@
 
 Source: https://openai.com/index/chatgpt-for-teens
 
+# Introducing ChatGPT for Teens: Built for learning, backed by protections
+
 We’re introducing ChatGPT for Teens, an experience designed to help teens learn, think critically, deepen understanding, and use AI with confidence. It provides stronger built-in safety protections for teens, including features to promote healthy use and additional controls for parents. If our system estimates someone is under 18 or they state their age is between 13 and 17, they are automatically placed into ChatGPT for Teens.
 
 This launch builds on the foundational work to support teens on our platform including: Introducing [<u>Parental Controls</u>](https://openai.com/index/introducing-parental-controls/), updating our [<u>Under-18 Model Spec</u>](https://openai.com/index/updating-model-spec-with-teen-protections/), creating our [<u>Teen Safety Blueprint</u>](https://openai.com/index/introducing-the-teen-safety-blueprint/), rolling out [<u>Age-Prediction</u>](https://openai.com/index/our-approach-to-age-prediction/) and expanding [<u>features to support learning and healthy AI use for teens</u>](https://openai.com/index/why-teens-deserve-access-safe-ai/). Across that work, we have been guided by four commitments: put teen safety first, encourage real-world support, treat teens like teens, and be transparent about how our systems should behave. We’re reinforcing and furthering those commitments in ChatGPT for Teens with a focus on learning and even stronger built-in protections.

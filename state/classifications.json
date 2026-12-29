@@ -3825,12 +3825,13 @@
     }
   },
   "6f8368ac763b73731923": {
-    "input_hash": "387542862798f8a82b8e89990751869ceb895d19e731682f883835bb2e2cff4d",
-    "source_content_hash": "e763dbbecae6247630469933de60f4de550cad3e6f5c9ced6424e2a164dfcc14",
+    "input_hash": "179d56c375b6679e912951ad2f43833e6f018d45dcd28f72dced5862db5b7559",
+    "source_content_hash": "319a4f97c720b07408ece5161bd5df042ff07b4b34dac9cf6fcc398341324e69",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:34+00:00",
+    "checked_at": "2026-12-29T00:44:03+00:00",
     "result": {
       "article_id": "6f8368ac763b73731923",
       "tags": [
@@ -3838,10 +3839,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "We trained GPT‑5.6 end-to-end with three complementary architectural interventions that enable agents to operate more efficiently",
-        "productivity": "startups report seeing significant cost improvements across a range of workflows by reducing the reasoning effort"
+        "llm": "on ARC-AGI-3, GPT‑5.6 Sol scored 13.3% with the standard harness. After enabling retained reasoning and compaction, however, the score jumped to 38.3%",
+        "productivity": "we show how startups are using smarter model selection and new API controls that help with reasoning continuity, multi-agent orchestration, and programmatic tool calling to build faster, more capable agents"
       },
-      "reason": "Technical model guide covering training interventions, API primitives, benchmarks, and agent engineering, plus practical cost-efficient deployment practices for builders. No life-sciences content."
+      "reason": "Confirmed on re-read: a technical guide to the GPT-5.6 family covering benchmarks, reasoning effort, API primitives (compaction, multi-agent, programmatic tool calling, prompt caching), plus concrete agent-building workflows for startups. No biomedical content."
     }
   },
   "0be51744a6aa57797e6d": {
@@ -6037,23 +6038,22 @@
     }
   },
   "c5c5248230951857dae9": {
-    "input_hash": "0174063b796e130a006554c80012f6a7a3ef797a88782918e2e91eaafed4c26a",
-    "source_content_hash": "2c62a705a9034d8c26d393b53869c4ab8051541e47a95e19dbd1c934f8634771",
+    "input_hash": "f79ca8b574148c9dfadc9f8d298831d8a65cdd13046cfd41d2ef02521be52cce",
+    "source_content_hash": "31887a29c79e3a20c2420f69bc6ccdf70fe98470688b04a38c1ee14d0e213cf7",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:39+00:00",
+    "checked_at": "2026-12-29T00:44:03+00:00",
     "result": {
       "article_id": "c5c5248230951857dae9",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "GPT‑5.6 Sol with max reasoning set a new state of the art while using 54% fewer output tokens than another leading model",
-        "productivity": "ChatGPT Work can take on much of that process, giving the team more time to focus on the questions that matter"
+        "productivity": "Start with the work itself.\n\nHow many customer issues did AI help resolve? How many code changes did it help ship? How many contracts did it review?"
       },
-      "reason": "AI ROI measurement for enterprise work (forecast prep, support, contract review) is a substantial productivity focus, and the article discusses GPT-5.6 tiers, coding benchmarks, and cost-per-successful-task in real model detail."
+      "reason": "Confirmed: the article is a CFO-oriented ROI framework measuring AI value in workplace tasks (support, engineering, finance, legal). Model tiers and one coding benchmark are supporting detail, not a substantive model-technology discussion; no life-sciences content."
     }
   },
   "6f1209c6c0e07aba0da6": {
@@ -9696,17 +9696,18 @@
     }
   },
   "b90e074e514a25d9b3e8": {
-    "input_hash": "99396172700f6abb4deb27bf127e33b57453c26f7c1b9e399d1644b321090ea0",
-    "source_content_hash": "3c2ab2c62c8f52c55e57d5b7ab491b321ddef86a87c3ace69adf5b9fca6cc909",
+    "input_hash": "c347722a2b84a757d8a66d18f555cd095c4d12d1bd6471406f8882748af38b13",
+    "source_content_hash": "ffb1c615a060e8117fcf2e381cd70363e7ff180ff0110ca5bf80aa1d5bbb110f",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:50+00:00",
+    "checked_at": "2026-12-29T00:44:03+00:00",
     "result": {
       "article_id": "b90e074e514a25d9b3e8",
       "tags": [],
       "evidence": {},
-      "reason": "Public policy agenda covering frontier safety regulation, youth protection, education, workforce transition, and infrastructure. CBRN risks appear only inside broad policy discussion, not substantive technical safety or biomedical content; no concrete productivity workflows."
+      "reason": "Confirmed: a policy agenda covering safety regulation, youth protection, education policy, workforce transition, deepfakes, and datacenter infrastructure at a legislative level. CBRN bio-risk is one item in a policy risk list, not substantive biological evaluation; no concrete productivity workflows or technical model discussion."
     }
   },
   "b0366f9850a9d166d4a5": {
@@ -12205,21 +12206,22 @@
     }
   },
   "c3b0ed374d41680783fa": {
-    "input_hash": "174dc4d756b8ab71b3dbb019a0a509370c24ad107cc336268ce629e44dc9e483",
-    "source_content_hash": "df8a317aa32a5b6bd96c6772e7dc6b418941d474d13c1c5aead5c2e65b984dc2",
+    "input_hash": "dd98b33747928e6e2b136403e4932990487b587339a134fb5082aa67d4475fb7",
+    "source_content_hash": "5162c9f776dab676c051b9add9f565e6627a5f7e5bd1b18406ca14281c5c9925",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:55+00:00",
+    "checked_at": "2026-12-29T00:44:03+00:00",
     "result": {
       "article_id": "c3b0ed374d41680783fa",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Study Mode, which uses guiding questions and step-by-step support to help teens understand the material"
+        "productivity": "Study Mode, which uses guiding questions and step-by-step support to help teens understand the material."
       },
-      "reason": "Central subject is concrete learning and study workflows (Study Mode, quizzes, study hours) plus parental controls. Safety content is policy and product-level rather than substantive model research, so llm is excluded."
+      "reason": "Confirmed: a product launch centered on learning workflows (Study Mode, homework guidance, quizzes, Study Hours) for teens. Safety content is product-level protections and evaluations for minors, not technical alignment research; no biomedical subject despite mentions of eating disorders/self-harm as content policies."
     }
   },
   "4de1cea0a8965778fe62": {
@@ -212091,6 +212093,25 @@
         "llm": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes"
       },
       "reason": "Article is centrally about technical AI safety/security: model-level safeguards and usage policy restricting Gemini's use for cryptanalysis, with discussion of permitted defensive uses and false-positive refinement. No productivity workflow or life-sciences content; cryptography is treated as a security topic, not a separate focus category."
+    }
+  },
+  "f638b08bd5b476c79994": {
+    "input_hash": "5d72bed19f15f2f257c5a63d1a68195282b59e97ca98c265c7904c8fce22ed85",
+    "source_content_hash": "8aa0e0181aa0a8aac20dd912b6a94d830dc01aeeca1bfba798536c68db2a8e15",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-29T00:44:03+00:00",
+    "result": {
+      "article_id": "f638b08bd5b476c79994",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Coding agents and computer-use agents (CUAs) already have many of the capabilities robots need, including reasoning, task planning, tool use, and long-horizon execution. We can therefore build robot-use agents (RUAs) directly on top of digital agents."
+      },
+      "reason": "Confirmed: research on extending LLM-based agents to physical tasks, reusing coding-agent harnesses (Claude Code, Codex), ablation studies on tool/context design, post-training a foundation model on agent trajectories, and benchmarking frontier models. This is agent/model engineering applied to robotics, not standalone motor-control policy learning, so llm applies; no productivity or life-sciences focus."
     }
   }
 }

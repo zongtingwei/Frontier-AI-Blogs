@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-27T11:06:53.043Z",
   "title": "OpenAI public policy agenda",
   "published_at": "2026-06-03",
-  "last_attempt_at": "2026-11-28T15:02:24+00:00",
+  "last_attempt_at": "2026-12-29T00:37:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/public-policy-agenda",
@@ -27,21 +27,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3c2ab2c62c8f52c55e57d5b7ab491b321ddef86a87c3ace69adf5b9fca6cc909",
-  "word_count": 2454,
+  "content_hash": "ffb1c615a060e8117fcf2e381cd70363e7ff180ff0110ca5bf80aa1d5bbb110f",
+  "word_count": 2261,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/public-policy-agenda",
-  "last_checked_at": "2026-11-28T15:02:27+00:00",
+  "last_checked_at": "2026-12-29T00:37:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:07+00:00",
-  "content_updated_at": "2026-11-13T05:11:07+00:00",
+  "content_updated_at": "2026-12-29T00:37:47+00:00",
   "path": "articles/openai/2026/b90e074e514a25d9b3e8",
   "feed_published_at": "2026-06-03",
-  "classification_input_hash": "99396172700f6abb4deb27bf127e33b57453c26f7c1b9e399d1644b321090ea0",
   "aliases": [],
   "resource_links": [
     {
@@ -75,5 +74,6 @@
   ],
   "page_published_at": "2026-06-03",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c347722a2b84a757d8a66d18f555cd095c4d12d1bd6471406f8882748af38b13"
 }

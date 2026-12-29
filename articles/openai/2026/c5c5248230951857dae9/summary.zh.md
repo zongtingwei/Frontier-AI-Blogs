@@ -1,22 +1,28 @@
 ---
 article_id: c5c5248230951857dae9
-source_content_hash: 2c62a705a9034d8c26d393b53869c4ab8051541e47a95e19dbd1c934f8634771
-generated_at: '2026-11-13T06:46:47+00:00'
+source_content_hash: 31887a29c79e3a20c2420f69bc6ccdf70fe98470688b04a38c1ee14d0e213cf7
+generated_at: '2026-12-29T00:39:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2c3afa6b2a15ca
-source_anchor: What matters is the full cost of producing a successful outcome, measured
-  against the value
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 31887a29c79e3a20c242
+source_anchor: The ultimate scorecard for the age of AI could be looked at as “Useful
+  Intelligence per Dollar.”
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-29T00:39:17+00:00'
+  source_content_hash: 31887a29c79e3a20c2420f69bc6ccdf70fe98470688b04a38c1ee14d0e213cf7
+  reading_scope: full_text
 ---
 
-# AI 时代的价值评分卡
+# AI 时代的记分卡：用“每美元有用智能”衡量 AI 投入价值
 
-文章提出以“每美元的有用智能”衡量 AI 投入，关注实际完成的工作、每项成功任务的成本、结果可靠性及规模扩大后的价值变化。作者建议先为单一工作流定义完成标准，将人工复核、重试与返工计入总成本，再区分可直接使用、需要修正和需要人工接管的结果。文中以当时的 ChatGPT Work 和 GPT‑5.6 产品及评测说明这一框架。
+博客介绍面向 CFO 与企业领导者的 AI 价值衡量框架：以“每美元有用智能”取代按席位或活跃用户的传统软件指标，从四个维度评估——AI 完成的有用工作量、单个成功任务的完整成本（含人工复核、重试与返工）、结果可靠性（直接可用、需修正、需升级三类结果追踪）、以及规模化后每美元是否产生更多价值。文章建议从单一工作流入手定义“完成”标准，并介绍当时发布的 GPT‑5.6 三个层级模型（Sol、Terra、Luna）作为按任务经济性选择模型的起点。
 
-**阅读价值：**可据此建立工作流级 AI 成本与质量台账，比较不同模型在完整任务上的投入产出，而不只比较 token 单价。
+**阅读价值：**为企业评估 AI 支出提供可操作的四问框架和具体计算方法：汇总完成工作全部成本、统计达标任务数、得出单个成功任务成本；并给出按任务复杂度匹配模型层级的选型思路。
 
-**证据与限制：**这是厂商提出的管理框架，未给出通用价值换算方法；所引模型基准和估算 API 成本不能直接替代企业实际收益测量。
+**证据与限制：**这是 OpenAI 的观点性框架文章，而非实证研究；GPT‑5.6 相关性能数据（如 Artificial Analysis Coding Agent Index 得分 72.7%、输出 token 减少 54%）为官方或第三方基准报告结果，实际效果因任务和场景而异。
 
 [原文](https://openai.com/index/a-scorecard-for-the-ai-age)

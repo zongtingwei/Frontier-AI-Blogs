@@ -4,14 +4,14 @@
 
 Published: 2026-07-17
 
-The article proposes measuring AI spend by 'useful intelligence per dollar', focusing on work actually completed, cost per successful task, result reliability, and how value changes at scale. The author suggests first defining completion criteria for a single workflow, counting human review, retries, and rework in total cost, then distinguishing results that are directly usable, need correction, or require human takeover. The framework is illustrated with the then-current ChatGPT Work and GPT-5.6 products and evaluations.
+This post introduces a framework for CFOs and business leaders to measure AI value using "useful intelligence per dollar" instead of traditional per-seat or active-user software metrics. It evaluates AI along four dimensions: useful work completed, full cost per successful task (including human review, retries, and rework), outcome reliability (tracking results as directly usable, needing correction, or needing escalation), and whether each dollar yields more value at scale. The article recommends starting with a single workflow and defining "done," and introduces the three tiers of GPT-5.6 (Sol, Terra, Luna) as a starting point for choosing models based on task economics.
 
 ## Practical use
 
-Can be used to build workflow-level AI cost and quality ledgers, comparing models' input-output on complete tasks rather than only token prices.
+Provides an actionable four-question framework and concrete calculations for assessing AI spend: total the full cost of completed work, count tasks meeting standards, and derive cost per successful task, plus guidance on matching model tiers to task complexity.
 
 ## Evidence and limitations
 
-This is a vendor-proposed management framework without a universal value conversion method; the cited model benchmarks and estimated API costs cannot substitute for measuring actual enterprise returns.
+This is OpenAI's opinion piece framing a metric, not empirical research. GPT-5.6 performance figures (e.g., 72.7% on the Artificial Analysis Coding Agent Index and 54% fewer output tokens) come from official or third-party benchmark reports, and real-world results vary by task and context.
 
 [Source](https://openai.com/index/a-scorecard-for-the-ai-age)

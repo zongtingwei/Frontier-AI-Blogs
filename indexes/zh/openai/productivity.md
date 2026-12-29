@@ -331,7 +331,7 @@
 | 2026&#8209;08&#8209;20 | [Stampli 使用 ChatGPT Work，将产品发布制作工时减少约 68%](../../../articles/openai/2026/ad89fb510e3c78c26282/README.md) | [↗](https://openai.com/index/stampli) |
 | 2026&#8209;08&#8209;19 | [将 Codex 作为平台：基于开放智能体执行框架构建应用](../../../articles/openai/2026/adc2fb98c295eaf3fc52/README.md) | [↗](https://developers.openai.com/blog/codex-as-a-platform) |
 | 2026&#8209;08&#8209;19 | [Replit 借助 GPT‑5.6 Luna 扩大软件创作的可及性](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) | [↗](https://openai.com/index/replit) |
-| 2026&#8209;08&#8209;18 | [ChatGPT 青少年版：以学习为中心并内置保护措施](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
+| 2026&#8209;08&#8209;18 | [ChatGPT for Teens 介绍：面向青少年学习与安全保护的产品说明](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
 | 2026&#8209;08&#8209;18 | [NVIDIA 如何借助 ChatGPT Work 复用团队经验](../../../articles/openai/2026/baf07daff59f271b9079/README.md) | [↗](https://openai.com/index/nvidia/chatgpt-work) |
 | 2026&#8209;08&#8209;18 | [与 CodeAI 合作，为首个伴随 AI 成长的世代做准备](../../../articles/openai/2026/6d4ec902c728a02128d0/README.md) | [↗](https://openai.com/index/partnering-with-codeai) |
 | 2026&#8209;08&#8209;18 | [Asana 借助 Codex 在两周内完成原预计还需多年的代码迁移](../../../articles/openai/2026/6023038a8912cd08a228/README.md) | [↗](https://openai.com/index/asana) |
@@ -347,7 +347,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与智能体架构优化](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
+| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与 API 架构降低代理成本](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
 | 2026&#8209;08&#8209;12 | [OpenAI 发布两份企业 AI 使用报告：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 | 2026&#8209;08&#8209;12 | [RingCentral如何将AI工作方式从工程推广到运营](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.md) | [↗](https://openai.com/index/ringcentral) |
 | 2026&#8209;08&#8209;10 | [Model ML 用 GPT‑5.6 Sol 提高金融工作交付效率](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) | [↗](https://openai.com/index/model-ml) |
@@ -377,7 +377,7 @@
 | 2026&#8209;07&#8209;22 | [NTT DATA Group 使用 Codex 将一次故障分析缩短至30分钟](../../../articles/openai/2026/389ebd02d2834f48054d/README.md) | [↗](https://openai.com/index/ntt-data) |
 | 2026&#8209;07&#8209;21 | [推出面向小企业的 ChatGPT 支持计划](../../../articles/openai/2026/3064e426d18ccd85acab/README.md) | [↗](https://openai.com/index/introducing-chatgpt-small-business-program) |
 | 2026&#8209;07&#8209;20 | [为 Codex 代码审查配置自定义规则](../../../articles/openai/2026/041186766274edbf7f54/README.md) | [↗](https://developers.openai.com/blog/custom-code-review-rules-for-codex) |
-| 2026&#8209;07&#8209;17 | [AI 时代的价值评分卡](../../../articles/openai/2026/c5c5248230951857dae9/README.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) |
+| 2026&#8209;07&#8209;17 | [AI 时代的记分卡：用“每美元有用智能”衡量 AI 投入价值](../../../articles/openai/2026/c5c5248230951857dae9/README.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) |
 | 2026&#8209;07&#8209;16 | [Cars24 如何借助 OpenAI 扩大客户对话服务并加快业务协作](../../../articles/openai/2026/f47e8f0dcf67a37eae93/README.md) | [↗](https://openai.com/index/cars24) |
 | 2026&#8209;07&#8209;16 | [OpenAI说明青少年安全使用ChatGPT的防护措施与政策](../../../articles/openai/2026/a907415b440a72c97ae1/README.md) | [↗](https://openai.com/index/why-teens-deserve-access-safe-ai) |
 | 2026&#8209;07&#8209;16 | [Codex 如何成为 OpenAI 创意团队的协作伙伴](../../../articles/openai/2026/49857bbbb2f8af4d0586/README.md) | [↗](https://openai.com/index/codex-collaborator-creative-team) |

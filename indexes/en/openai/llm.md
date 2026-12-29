@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**864 blog posts** · English summaries and archived originals
+**863 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 399 |
+| [2026](#2026) | 398 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,7 +24,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 399 blog posts</summary>
+<summary>View 398 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 36)</strong> · 25 blog posts</summary>
@@ -297,7 +297,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;18 | [Pacing model development in an era of cyber-critical capabilities](../../../articles/openai/2026/9c25f4ae7a186d68926f/README.en.md) | [↗](https://openai.com/index/pacing-model-development-cyber-capabilities) | [Chinese](../../../articles/openai/2026/9c25f4ae7a186d68926f/README.md) |
 | 2026&#8209;08&#8209;17 | [The Defender&#x27;s Window](../../../articles/openai/2026/1380f7766171a5a616fa/README.en.md) | [↗](https://openai.com/index/the-defenders-window) | [Chinese](../../../articles/openai/2026/1380f7766171a5a616fa/README.md) |
 | 2026&#8209;08&#8209;13 | [Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed](../../../articles/openai/2026/c0986f6628d189a1ac37/README.en.md) | [↗](https://openai.com/index/previewing-ultrafast) | [Chinese](../../../articles/openai/2026/c0986f6628d189a1ac37/README.md) |
-| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6: model selection and agent architecture optimization](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
+| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
 | 2026&#8209;08&#8209;12 | [From assistance to execution: How enterprises put AI to work](../../../articles/openai/2026/e063daae6225e1569539/README.en.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) | [Chinese](../../../articles/openai/2026/e063daae6225e1569539/README.md) |
 | 2026&#8209;08&#8209;11 | [Daybreak models are now available on AWS](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.en.md) | [↗](https://openai.com/index/daybreak-models-are-now-available-on-aws) | [Chinese](../../../articles/openai/2026/5d3aff0aba5d0b8a3f2e/README.md) |
 | 2026&#8209;08&#8209;10 | [Model ML completes finance work more efficiently with GPT-5.6 Sol](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.en.md) | [↗](https://openai.com/index/model-ml) | [Chinese](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) |
@@ -321,7 +321,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 20 blog posts</summary>
+<summary><strong>2026-07</strong> · 19 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -338,7 +338,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;21 | [OpenAI and Hugging Face partner to address security incident during model evaluation](../../../articles/openai/2026/d925d8c91f460a44f070/README.en.md) | [↗](https://openai.com/index/hugging-face-model-evaluation-security-incident) | [Chinese](../../../articles/openai/2026/d925d8c91f460a44f070/README.md) |
 | 2026&#8209;07&#8209;20 | [Safety and alignment in an era of long-horizon models](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.en.md) | [↗](https://openai.com/index/safety-alignment-long-horizon-models) | [Chinese](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.md) |
 | 2026&#8209;07&#8209;20 | [Custom Code Review rules for Codex](../../../articles/openai/2026/041186766274edbf7f54/README.en.md) | [↗](https://developers.openai.com/blog/custom-code-review-rules-for-codex) | [Chinese](../../../articles/openai/2026/041186766274edbf7f54/README.md) |
-| 2026&#8209;07&#8209;17 | [A scorecard for the AI age](../../../articles/openai/2026/c5c5248230951857dae9/README.en.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) | [Chinese](../../../articles/openai/2026/c5c5248230951857dae9/README.md) |
 | 2026&#8209;07&#8209;15 | [GPT-Red: Unlocking Self-Improvement for Robustness](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.en.md) | [↗](https://openai.com/index/unlocking-self-improvement-gpt-red) | [Chinese](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.md) |
 | 2026&#8209;07&#8209;09 | [GPT-5.6: Frontier intelligence that scales with your ambition](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.en.md) | [↗](https://openai.com/index/gpt-5-6) | [Chinese](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work Agent Launch: Executing Tasks Across Apps and Completing Complex Projects](../../../articles/openai/2026/2015b07b78a1afecfd58/README.en.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | [Chinese](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) |

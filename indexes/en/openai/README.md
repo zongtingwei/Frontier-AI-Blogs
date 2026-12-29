@@ -12,7 +12,7 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 864 |
+| [🧠 LLM research & capabilities](llm.md) | 863 |
 | [💼 Work & productivity](productivity.md) | 709 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 75 |
 

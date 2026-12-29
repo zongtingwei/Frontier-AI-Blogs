@@ -1,0 +1,47 @@
+{
+  "id": "f638b08bd5b476c79994",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-12-29T00:37:11+00:00",
+  "url": "https://hunyuan.tencent.com/hypa",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "title": "Hypa: Scaling Agents to the Physical World",
+  "published_at": "2026-12-28",
+  "source_language": "en",
+  "source_identity": "hunyuan:100158",
+  "aliases": [],
+  "feed_published_at": "2026-12-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-29T00:37:42+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hypa",
+  "language": "en",
+  "page_published_at": "2026-12-28",
+  "content_hash": "8aa0e0181aa0a8aac20dd912b6a94d830dc01aeeca1bfba798536c68db2a8e15",
+  "word_count": 3471,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hypa",
+  "last_checked_at": "2026-12-29T00:37:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Coding agents and computer-use agents (CUAs) already have many of the capabilities robots need, including reasoning, task planning, tool use, and long-horizon execution. We can therefore build robot-use agents (RUAs) directly on top of digital agents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-29T00:37:42+00:00",
+  "content_updated_at": "2026-12-29T00:37:42+00:00",
+  "path": "articles/tencent/2026/f638b08bd5b476c79994",
+  "classification_input_hash": "5d72bed19f15f2f257c5a63d1a68195282b59e97ca98c265c7904c8fce22ed85"
+}

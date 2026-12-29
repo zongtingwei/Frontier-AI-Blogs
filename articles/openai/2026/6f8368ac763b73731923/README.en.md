@@ -1,17 +1,17 @@
-# The builder's guide to GPT-5.6: model selection and agent architecture optimization
+# The builder's guide to GPT-5.6
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-13
 
-Drawing on startup practice, this guide outlines cost optimization with GPT-5.6: choosing Sol, Terra, or Luna per task, adjusting reasoning effort, and using reasoning retention, context compression, multi-agent orchestration, and programmatic tool calls. In official benchmarks, Sol's ARC-AGI-3 score rose from 13.3% to 38.3% with reasoning retention and compression enabled, while output token usage fell to roughly one-sixth. It also covers cache control, recommending that deterministic data processing be handled by code so model capacity is reserved for judgment.
+The blog presents the GPT-5.6 model family as delivering high agentic performance at lower cost: the smaller models Luna and Terra scored 84.04% on BrowseComp for $1.33, close to GPT-5.5 (Extra High)'s 84.36% at $33.27. The Responses API adds three capabilities: retained reasoning across calls with compaction for long conversations, native multi-agent orchestration, and programmatic tool calling (the model writes JavaScript to process tool outputs outside the context window). OpenAI reports that with retained reasoning and compaction enabled, GPT-5.6 Sol's ARC-AGI-3 score rose from 13.3% to 38.3% with roughly 6x fewer output tokens.
 
 ## Practical use
 
-Provides verifiable optimization directions for agent development: testing model size, reasoning effort, context continuity, and tool orchestration for per-task cost and success rate.
+Offers developers concrete model-selection and architecture guidance for building agents: use smaller models like Terra/Luna with lower reasoning effort for high-throughput or latency-sensitive steps, and cut cost and latency via prompt caching (TTL of at least 30 minutes, cache breakpoints and prompt_cache_key), multi-agent parallelism, and programmatic tool calling.
 
 ## Evidence and limitations
 
-Benchmark results depend on the specific runtime framework and configuration, and enterprise experience is self-reported, so equivalent gains are not guaranteed for arbitrary workflows; features and pricing reflect the article's publication time.
+The performance and cost figures are OpenAI's own benchmarks plus startups' self-reported production results, and reflect the models and API as of publication. The ARC-AGI-3 gain depends on a specific harness setup, so real-world benefits for other workloads need independent verification.
 
 [Source](https://openai.com/index/builders-guide-to-gpt-5-6)

@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/tencent/README.md)
 
-共 **30 篇中文摘要**。
+共 **31 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 30 |
+| [大模型技术与能力](llm.md) | 31 |
 | [办公与生产力](productivity.md) | 20 |
 | [生物医药与生命科学](life-sciences.md) | 4 |
 
 ## 按年份浏览
 
-[2026（25）](by-year/2026.md) · [2025（2）](by-year/2025.md) · [2024（1）](by-year/2024.md) · [2023（2）](by-year/2023.md)
+[2026（26）](by-year/2026.md) · [2025（2）](by-year/2025.md) · [2024（1）](by-year/2024.md) · [2023（2）](by-year/2023.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;28 | [腾讯混元 Hypa：用数字智能体框架驱动机器人](../../../articles/tencent/2026/f638b08bd5b476c79994/README.md) | [↗](https://hunyuan.tencent.com/hypa) |
 | 2026&#8209;12&#8209;17 | [Hy Image3.5 正式版：图像生成、编辑与图层拆分升级](../../../articles/tencent/2026/0ab22f6da2153bd30786/README.md) | [↗](https://hunyuan.tencent.com/hy-image35) |
 | 2026&#8209;12&#8209;03 | [腾讯混元 Hy4：用140个未解数学问题评测开源模型并给出证明结果](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) | [↗](https://hunyuan.tencent.com/hymath) |
 | 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
@@ -35,4 +36,3 @@
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 | 2026&#8209;10&#8209;29 | [腾讯云公布 WorkBuddy 企业功能并预告 Hy4 模型发布](../../../articles/tencent/2026/12017457d35678d336cf/README.md) | [↗](https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships) |
 | 2026&#8209;09&#8209;22 | [Hy Image3.5 preview 发布：文本渲染、真实感与编辑一致性提升的图像生成模型](../../../articles/tencent/2026/43a0eb705c4154f72bc9/README.md) | [↗](https://hunyuan.tencent.com/hy-image35-preview) |
-| 2026&#8209;09&#8209;22 | [更大 batch 何时能加速 LLM 强化学习训练：腾讯混元的双效率分析](../../../articles/tencent/2026/31d2c54679ae2a416cc7/README.md) | [↗](https://hunyuan.tencent.com/blog/100116) |
