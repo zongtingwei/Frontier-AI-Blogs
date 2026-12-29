@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-29T00:58:30+00:00",
+  "checked_at": "2026-12-29T02:41:01+00:00",
   "scope": "all",
-  "total": 11329,
-  "reviewed": 11329,
+  "total": 11330,
+  "reviewed": 11330,
   "pending": 0,
   "changed": 1,
   "topics": {
-    "llm": 3688,
+    "llm": 3689,
     "productivity": 6567,
-    "life-sciences": 547
+    "life-sciences": 548
   },
   "changes": [
     {
-      "article_id": "9b0d9ef81020bc90fe14",
-      "title": "HyDeNovo-1.0 Technical Report",
+      "article_id": "699859a80f98f8df18d0",
+      "title": "Claude Conjectures",
       "before": [],
       "after": [
         "llm",

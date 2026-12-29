@@ -142,6 +142,8 @@ def test_scope_rejects_localized_and_navigation_pages():
     an = sources[2]
     assert not accepted('https://www.anthropic.com/research/team', an)
     assert accepted('https://www.anthropic.com/research/real-paper', an)
+    assert accepted('https://www.anthropic.com/conjectures', an)
+    assert not accepted('https://www.anthropic.com/conjectures/other', an)
 
 
 def test_publication_not_confused_with_modification():

@@ -212113,5 +212113,26 @@
       },
       "reason": "Confirmed: research on extending LLM-based agents to physical tasks, reusing coding-agent harnesses (Claude Code, Codex), ablation studies on tool/context design, post-training a foundation model on agent trajectories, and benchmarking frontier models. This is agent/model engineering applied to robotics, not standalone motor-control policy learning, so llm applies; no productivity or life-sciences focus."
     }
+  },
+  "699859a80f98f8df18d0": {
+    "input_hash": "0d75e10b744803e02b3d0a9a962dda743885be546d7fe4c6a797ae957875d634",
+    "source_content_hash": "9a52d89065bfb2c047526f0a6caa3f6e279ef6ff6e74e0934ae7d832229785d8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-29T02:40:44+00:00",
+    "result": {
+      "article_id": "699859a80f98f8df18d0",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures.",
+        "life-sciences": "This has produced tens of thousands of candidate discoveries in biology."
+      },
+      "reason": "The article centrally describes Claude agent teams, their orchestration, and technical methods (genome gazing, VIA-align, mgdb) applied to genomic/protein data, and the substance of the discoveries is molecular biology: genetic codes, gene editors, RNA splicing, protein structures. Both subjects are substantive, not incidental."
+    }
   }
 }

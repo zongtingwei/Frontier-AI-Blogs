@@ -45,7 +45,7 @@ sources:
   paths:
   - ^/(news|research|engineering|institute)/[^/]+/?$
   - ^/claude-(fable-and-mythos|haiku|opus|sonnet)-[0-9][^/]*$
-  - ^/(glasswing|path-to-hope|policy-on-the-ai-exponential|threat-intelligence-report-[^/]+)$
+  - ^/(conjectures|glasswing|path-to-hope|policy-on-the-ai-exponential|threat-intelligence-report-[^/]+)$
   exclude:
   - ^/research/(team|alignment|economics|interpretability|science|frontier-red-team|engineering)/?$
   - ^/news/(product|company)/?$

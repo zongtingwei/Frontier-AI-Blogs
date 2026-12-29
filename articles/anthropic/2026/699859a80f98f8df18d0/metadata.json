@@ -1,0 +1,59 @@
+{
+  "id": "699859a80f98f8df18d0",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-29T02:34:07+00:00",
+  "url": "https://www.anthropic.com/conjectures",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-17T17:08:04.479Z",
+  "title": "Claude Conjectures",
+  "aliases": [],
+  "last_attempt_at": "2026-12-29T02:34:08+00:00",
+  "published_at": "2026-12-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/conjectures",
+  "description": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+  "author": null,
+  "resources": [
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+      "label": "a preprint"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+      "label": "methods"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9a52d89065bfb2c047526f0a6caa3f6e279ef6ff6e74e0934ae7d832229785d8",
+  "word_count": 2753,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/conjectures",
+  "last_checked_at": "2026-12-29T02:34:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures.",
+    "life-sciences": "This has produced tens of thousands of candidate discoveries in biology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-29T02:34:09+00:00",
+  "content_updated_at": "2026-12-29T02:34:09+00:00",
+  "path": "articles/anthropic/2026/699859a80f98f8df18d0",
+  "classification_input_hash": "0d75e10b744803e02b3d0a9a962dda743885be546d7fe4c6a797ae957875d634"
+}

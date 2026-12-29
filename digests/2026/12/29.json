@@ -1,7 +1,8 @@
 {
   "date": "2026-12-29",
   "new": [
-    "f638b08bd5b476c79994"
+    "f638b08bd5b476c79994",
+    "699859a80f98f8df18d0"
   ],
   "updated": [
     "c3b0ed374d41680783fa",
@@ -21,6 +22,19 @@
       "new": 1,
       "updated": 4,
       "failures": 0
+    },
+    {
+      "started_at": "2026-12-29T02:34:00+00:00",
+      "finished_at": "2026-12-29T02:34:23+00:00",
+      "mode": "backfill",
+      "status": "success",
+      "discovered": 11330,
+      "archived": 11330,
+      "pending": 0,
+      "new": 1,
+      "updated": 0,
+      "failures": 0,
+      "full_scan": false
     }
   ]
 }

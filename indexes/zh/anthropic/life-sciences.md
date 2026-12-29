@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 72 篇中文摘要。
+共 73 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 39 |
+| [2026](#2026) | 40 |
 | [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 24 |
@@ -16,14 +16,15 @@
 ## 2026
 
 <details>
-<summary>查看 39 篇博客</summary>
+<summary>查看 40 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 3 篇</summary>
+<summary><strong>2026-12</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;21 | [Claude Opus 5.6 与 Claude Sonnet 5.6 发布：能力提升与安全防护说明](../../../articles/anthropic/2026/5685e97eef09b169923c/README.md) | [↗](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
+| 2026&#8209;12&#8209;17 | [Claude Conjectures：Claude 智能体生成的生物学猜想开放目录与资助计划](../../../articles/anthropic/2026/699859a80f98f8df18d0/README.md) | [↗](https://www.anthropic.com/conjectures) |
 | 2026&#8209;12&#8209;15 | [Claude Science 并入 Claude 网页与桌面端并支持协作共享](../../../articles/anthropic/2026/aea05961fdb42ef7c513/README.md) | [↗](https://claude.com/resources/articles/claude-science-easier-to-use-and-share) |
 | 2026&#8209;12&#8209;15 | [Anthropic智能体团队规模化报告：团队扩展因子与科研加速证据](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) | [↗](https://www.anthropic.com/institute/scaling-agents) |
 

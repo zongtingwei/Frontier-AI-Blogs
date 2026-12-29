@@ -18,13 +18,13 @@
     "last_usable_discovery_at": "2026-12-29T00:35:06+00:00"
   },
   "anthropic": {
-    "last_attempt_at": "2026-12-29T00:35:13+00:00",
-    "discovered_this_run": 539,
+    "last_attempt_at": "2026-12-29T02:34:07+00:00",
+    "discovered_this_run": 540,
     "errors": [],
-    "last_success_at": "2026-12-29T00:35:13+00:00",
-    "last_healthy_discovered_count": 539,
+    "last_success_at": "2026-12-29T02:34:07+00:00",
+    "last_healthy_discovered_count": 540,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-29T00:35:13+00:00"
+    "last_usable_discovery_at": "2026-12-29T02:34:07+00:00"
   },
   "claude": {
     "last_attempt_at": "2026-12-29T00:35:46+00:00",
