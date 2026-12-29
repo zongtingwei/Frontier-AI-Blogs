@@ -1,39 +1,39 @@
 {
   "openai": {
-    "checked_at": "2026-12-29T04:44:59+00:00",
+    "checked_at": "2026-12-29T04:50:12+00:00",
     "errors": [],
     "discovered": 41,
     "last_healthy_count": 41,
     "sitemap_reports": 43
   },
   "anthropic": {
-    "checked_at": "2026-12-29T04:44:59+00:00",
+    "checked_at": "2026-12-29T04:50:15+00:00",
     "errors": [],
     "discovered": 24,
     "last_healthy_count": 24
   },
   "google": {
-    "checked_at": "2026-12-29T04:45:00+00:00",
+    "checked_at": "2026-12-29T04:50:16+00:00",
     "errors": [],
     "discovered": 63,
     "last_healthy_count": 63
   },
   "qwen": {
-    "checked_at": "2026-12-29T00:50:04+00:00",
+    "checked_at": "2026-12-29T04:50:19+00:00",
     "errors": [],
     "repositories": 60,
     "discovered": 8,
     "last_healthy_count": 8
   },
   "tencent": {
-    "checked_at": "2026-12-29T00:50:21+00:00",
+    "checked_at": "2026-12-29T04:50:35+00:00",
     "errors": [],
     "repositories": 108,
     "discovered": 14,
     "last_healthy_count": 14
   },
   "bytedance": {
-    "checked_at": "2026-12-29T00:50:57+00:00",
+    "checked_at": "2026-12-29T04:51:05+00:00",
     "errors": [],
     "repositories": 66,
     "discovered": 9,
