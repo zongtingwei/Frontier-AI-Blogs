@@ -1,0 +1,51 @@
+{
+  "id": "e69ef195ac7c92080dfb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-30T03:08:11+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-29",
+  "aliases": [],
+  "last_attempt_at": "2026-12-30T03:10:08+00:00",
+  "title": "The latest AI news we announced in December 2026",
+  "published_at": "2026-12-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+  "description": "Read Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "184f1593a7bf85874dc22a3180f27f9b69ca6169f55828bee066bbfefdab8fe4",
+  "word_count": 1571,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+  "last_checked_at": "2026-12-30T03:10:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It matches Hydrogen’s top intelligence score while using over 40% fewer output tokens",
+    "productivity": "proactively flagging urgent emails, coordinating your schedule, and running errands in the background",
+    "life-sciences": "MedGemma 2 helps developers create clinician-supervised tools that query patient histories, calculate clinical scores, flag missing information, and cite hospital guidelines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-30T03:10:09+00:00",
+  "content_updated_at": "2026-12-30T03:10:09+00:00",
+  "path": "articles/google/2026/e69ef195ac7c92080dfb",
+  "classification_input_hash": "b3d14fe1e00516d860cc08397046829c3e271a14845cf247badd36b43b7a5744"
+}

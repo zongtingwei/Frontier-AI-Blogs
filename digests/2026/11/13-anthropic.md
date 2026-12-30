@@ -832,7 +832,7 @@
 | 2025&#8209;09&#8209;15 | [Claude 正式接入 Xcode 26：用 Claude Sonnet 4 驱动编码智能功能](../../../articles/anthropic/2025/6aa7a091427c87028d43/README.md) | [↗](https://www.anthropic.com/news/claude-in-xcode) |
 | 2025&#8209;09&#8209;15 | [Anthropic Economic Index 第三期报告：AI 在美国各州、各国及企业中的使用模式](../../../articles/anthropic/2025/4eb52a51fe3e0f9ebb16/README.md) | [↗](https://www.anthropic.com/research/economic-index-geography) |
 | 2025&#8209;09&#8209;12 | [通过与美国 CAISI、英国 AISI 合作加强安全防护](../../../articles/anthropic/2025/4bdb43a2c86b9ea3cf18/README.md) | [↗](https://www.anthropic.com/news/strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi) |
-| 2025&#8209;09&#8209;11 | [与智能体协作，为智能体编写有效工具](../../../articles/anthropic/2025/b8397818825a87be97b9/README.md) | [↗](https://www.anthropic.com/research/writing-tools-for-agents) |
+| 2025&#8209;09&#8209;11 | [与 agent 协作为 agent 编写高效工具：方法与设计原则](../../../articles/anthropic/2025/b8397818825a87be97b9/README.md) | [↗](https://www.anthropic.com/research/writing-tools-for-agents) |
 | 2025&#8209;09&#8209;11 | [为 Claude 引入可控的项目记忆](../../../articles/anthropic/2025/456f65cf74c4cfec75ae/README.md) | [↗](https://claude.com/resources/articles/memory) |
 | 2025&#8209;09&#8209;09 | [Claude 引入文件创建与编辑功能](../../../articles/anthropic/2025/4d3bb4f4d14cd25d6876/README.md) | [↗](https://claude.com/resources/articles/create-files) |
 | 2025&#8209;09&#8209;08 | [Anthropic 宣布支持加州 SB 53 前沿 AI 监管法案](../../../articles/anthropic/2025/523ff672174f35cfd046/README.md) | [↗](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53) |

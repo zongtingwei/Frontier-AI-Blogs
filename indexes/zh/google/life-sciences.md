@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/life-sciences.md)
 
-共 327 篇中文摘要。
+共 328 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 68 |
+| [2026](#2026) | 69 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,13 +23,14 @@
 ## 2026
 
 <details>
-<summary>查看 68 篇博客</summary>
+<summary>查看 69 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 13 篇</summary>
+<summary><strong>2026-12</strong> · 14 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;29 | [Google 2026年12月AI动态汇总：Gemini Helium、Titanium与多款新模型发布](../../../articles/google/2026/e69ef195ac7c92080dfb/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026) |
 | 2026&#8209;12&#8209;18 | [Google 2026 年研究与 AI 应用年度回顾](../../../articles/google/2026/4f3661a5955767928c8c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review) |
 | 2026&#8209;12&#8209;17 | [EmbeddingGemma for Biomedicine 本地多模态检索模型](../../../articles/google/2026/4b512fbdde871c84489d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) |
 | 2026&#8209;12&#8209;16 | [Google Earth AI 推出疫情韧性预测支持](../../../articles/google/2026/11371d5175f359ec60c7/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience) |

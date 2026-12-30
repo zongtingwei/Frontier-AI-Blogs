@@ -1,21 +1,28 @@
 ---
 article_id: b8397818825a87be97b9
-source_content_hash: ddd30c76e18ae5ab7a52a3e99096a4c2399674f4d1480568d1f2e85b54c61840
-generated_at: '2026-11-13T07:23:17+00:00'
+source_content_hash: 5c9886ec71113826d837293feb6a58aa18782d4702370f578d814ea1153cdafd
+generated_at: '2026-12-30T03:11:53+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: eec400ced012e9
-source_anchor: We relied on held-out test sets to ensure we did not overfit
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5c9886ec71113826d837
+source_anchor: most of the advice in this post came from repeatedly optimizing our
+  internal tool implementations with Claude Code
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-30T03:11:53+00:00'
+  source_content_hash: 5c9886ec71113826d837293feb6a58aa18782d4702370f578d814ea1153cdafd
+  reading_scope: full_text
 ---
 
-# 与智能体协作，为智能体编写有效工具
+# 与 agent 协作为 agent 编写高效工具：方法与设计原则
 
-文章提出以真实任务评估驱动智能体工具开发：先构建原型，再结合执行轨迹、准确率、调用次数、耗时与 token 消耗持续改进，并使用留出测试集检查过拟合。其核心原则包括围绕高价值工作流选择工具、明确命名与功能边界、返回相关且易理解的信息、控制上下文体积，以及细化工具描述、参数和错误反馈。
+博客介绍 Anthropic 为 MCP 等 agent 系统编写工具的方法：先搭建快速原型并连接 Claude Code 或 Claude Desktop 测试，再基于真实世界用例生成评测任务（任务需配可验证的响应，可附预期的工具调用），用简单 agentic 循环程序化运行评测并收集准确率、运行时间、调用次数、token 消耗与错误等指标，随后把评测记录交给 Claude Code 批量分析并改进工具。官方报告称基于内部工作区评测、用 held-out 测试集验证，总结了选择合适的工具、命名空间分组、返回有意义上下文、token 效率优化与提示工程工具描述等原则。
 
-**阅读价值：**为 MCP 服务和智能体工具设计提供可操作的评估流程，可用于发现冗余调用、含糊参数及低效输出，并检验工具修改是否真正改善任务完成情况。
+**阅读价值：**为 MCP 服务器或 API 工具开发者提供一套评测驱动的工具改进流程和具体设计规则，可用于诊断工具调用错误、减少上下文浪费并提升 agent 任务完成率。
 
-**证据与限制：**建议主要来自 Anthropic 内部工作流和 Claude 相关评估，命名方式、输出格式等效果随模型和任务变化。智能体反馈未必准确，需要结合原始调用记录和可验证结果判断。
+**证据与限制：**结论来自 Anthropic 内部工作流评测，效果因 LLM、任务与命名方式而异；博客建议命名方案和响应结构需依各自评测选定，token 上限等参数可能随模型更新而变化。
 
 [原文](https://www.anthropic.com/research/writing-tools-for-agents)

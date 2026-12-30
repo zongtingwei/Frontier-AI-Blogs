@@ -869,7 +869,7 @@
 | 2025&#8209;09&#8209;17 | [Anthropic 复盘影响 Claude 响应质量的三个基础设施 bug](../../../articles/anthropic/2025/4a0e0cde48f1cda8ea4d/README.md) | [↗](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues) |
 | 2025&#8209;09&#8209;15 | [Anthropic Economic Index 报告：AI 采用的地理与企业分布不均](../../../articles/anthropic/2025/99d3d029848cb1e288a9/README.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-september-2025-report) |
 | 2025&#8209;09&#8209;12 | [通过与美国 CAISI、英国 AISI 合作加强安全防护](../../../articles/anthropic/2025/4bdb43a2c86b9ea3cf18/README.md) | [↗](https://www.anthropic.com/news/strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi) |
-| 2025&#8209;09&#8209;11 | [与智能体协作，为智能体编写有效工具](../../../articles/anthropic/2025/b8397818825a87be97b9/README.md) | [↗](https://www.anthropic.com/research/writing-tools-for-agents) |
+| 2025&#8209;09&#8209;11 | [与 agent 协作为 agent 编写高效工具：方法与设计原则](../../../articles/anthropic/2025/b8397818825a87be97b9/README.md) | [↗](https://www.anthropic.com/research/writing-tools-for-agents) |
 | 2025&#8209;09&#8209;11 | [为 Claude 引入可控的项目记忆](../../../articles/anthropic/2025/456f65cf74c4cfec75ae/README.md) | [↗](https://claude.com/resources/articles/memory) |
 | 2025&#8209;09&#8209;09 | [Claude 引入文件创建与编辑功能](../../../articles/anthropic/2025/4d3bb4f4d14cd25d6876/README.md) | [↗](https://claude.com/resources/articles/create-files) |
 | 2025&#8209;09&#8209;08 | [Anthropic 宣布支持加州 SB 53 前沿 AI 监管法案](../../../articles/anthropic/2025/523ff672174f35cfd046/README.md) | [↗](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53) |

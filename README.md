@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
-<p align="center"><strong data-company="openai">1,622 篇博客</strong></p>
+<p align="center"><strong data-company="openai">1,623 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=openai">按年份</a></p>
 </td>
 <td width="33%" align="center" valign="top">
@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">6,938 篇博客</strong></p>
+<p align="center"><strong data-company="google">6,941 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=google">按年份</a></p>
 </td>
 </tr>
@@ -64,7 +64,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="字节豆包" /></p>
 <h3 align="center">字节豆包</h3>
-<p align="center"><strong data-company="bytedance">71 篇博客</strong></p>
+<p align="center"><strong data-company="bytedance">72 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=bytedance">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=bytedance">按年份</a></p>
 </td>
 </tr>

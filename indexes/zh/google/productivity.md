@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,732 篇中文摘要。
+共 4,733 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 736 |
+| [2026](#2026) | 737 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,14 @@
 ## 2026
 
 <details>
-<summary>查看 736 篇博客</summary>
+<summary>查看 737 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 66）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 67）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;29 | [Google 2026年12月AI动态汇总：Gemini Helium、Titanium与多款新模型发布](../../../articles/google/2026/e69ef195ac7c92080dfb/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026) |
 | 2026&#8209;12&#8209;22 | [Google DeepMind 副总裁访谈：Gemini 后训练如何重回前沿](../../../articles/google/2026/c05100c725de54f9b182/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) |
 | 2026&#8209;12&#8209;21 | [Google 官方 2026 年 Gemini 与 AI 产品 70 条实用技巧汇总](../../../articles/google/2026/f4ae65540302e79dac62/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) |
 | 2026&#8209;12&#8209;18 | [Google Workspace 扩展 MCP、CLI 与代理审批控制](../../../articles/google/2026/c015e9c10deadd1abfd1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html) |
@@ -64,15 +65,15 @@
 | 2026&#8209;12&#8209;15 | [Workspace 账号接入 Antigravity 并新增 AI discovery hub](../../../articles/google/2026/4e3b3cc6d206aed2616f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html) |
 | 2026&#8209;12&#8209;15 | [Gmail iOS 版支持 Google Meet 一对一通话](../../../articles/google/2026/347d354c39c8f707d739/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html) |
 | 2026&#8209;12&#8209;14 | [Google Meet 网页版主页新增深色模式与会议操作](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) |
-| 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 66）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 67）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
 | 2026&#8209;12&#8209;14 | [Gemini Live 升级为可执行任务、支持并行与挂断后台工作的语音代理](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
 | 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
@@ -97,15 +98,15 @@
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
-| 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–66 / 66）</strong> · 16 篇</summary>
+<summary><strong>2026-12（51–67 / 67）</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;07 | [Pomelli 新增三项视频功能：照片和视频片段可生成宣传短片](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) |
 | 2026&#8209;12&#8209;07 | [Google Classroom 分析功能支持查看 SIS 作业成绩](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) |
 | 2026&#8209;12&#8209;07 | [Sheets canvas 新增支持28种语言](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) |

@@ -1,0 +1,49 @@
+{
+  "id": "6d0ffffa981d5973f6cc",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-12-30T03:09:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true"
+  ],
+  "title": "World Model SeedWorld Launch",
+  "published_at": "2026-12-29",
+  "source_language": "en",
+  "source_identity": "seed:1798457024211",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seedworld-世界模型发布"
+  ],
+  "feed_published_at": "2026-12-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-30T03:10:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+  "description": "World Model SeedWorld Launch",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-29",
+  "content_hash": "db0c996b0e0e697317e67a155e2bfcf30f42d2a83e156d6ec54723a8ac072580",
+  "word_count": 1249,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+  "last_checked_at": "2026-12-30T03:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure. Beyond that, SeedWorld explores a new Programmable World Model paradigm."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-30T03:10:10+00:00",
+  "content_updated_at": "2026-12-30T03:10:10+00:00",
+  "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc",
+  "classification_input_hash": "b5daa01060762cec9fa8af4313d6fb1a9c2c80529bd06effd3bce14ff1351083"
+}

@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 863 篇中文摘要。
+共 864 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 398 |
+| [2026](#2026) | 399 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,13 +24,14 @@
 ## 2026
 
 <details>
-<summary>查看 398 篇博客</summary>
+<summary>查看 399 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 36）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 37）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;29 | [GPT-6.3 Astra 为 3D 世界生成与分层音效的方法](../../../articles/openai/2026/10159c7bcb43b32d08ac/README.md) | [↗](https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better) |
 | 2026&#8209;12&#8209;23 | [Animating worlds：OpenAI 介绍用 GPT‑Ada 生成可编辑 3D 动画](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) | [↗](https://openai.com/index/animating-worlds) |
 | 2026&#8209;12&#8209;23 | [OpenAI 报告 EIM-1 智能体的意外创作与社交行为](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) |
 | 2026&#8209;12&#8209;22 | [OpenAI 更新安全案例（safety cases）制度与实践](../../../articles/openai/2026/bcb138e2775990be6991/README.md) | [↗](https://openai.com/index/openai-safety-cases-update) |
@@ -55,15 +56,15 @@
 | 2026&#8209;12&#8209;13 | [用 GPT-6.3 Astra 从零构建浏览器照片级真实感游戏 Afterlight](../../../articles/openai/2026/b7baee2645b4c7251106/README.md) | [↗](https://developers.openai.com/blog/building-afterlight-with-astra) |
 | 2026&#8209;12&#8209;11 | [Mozilla 用 GPT‑6 Cyber 三周发现 146 个 Firefox 漏洞](../../../articles/openai/2026/e81222d1930030d56abf/README.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | 2026&#8209;12&#8209;11 | [GPT-6.3 Astra 发布：旗舰模型的多模态与工程能力](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) |
-| 2026&#8209;12&#8209;11 | [用 Audio Understanding 评测与调优 GPT-Live 语音对话](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–36 / 36）</strong> · 11 篇</summary>
+<summary><strong>2026-12（26–37 / 37）</strong> · 12 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;11 | [用 Audio Understanding 评测与调优 GPT-Live 语音对话](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) |
 | 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构并发布 CryoAnalysisBench](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
 | 2026&#8209;12&#8209;09 | [OpenAI 报告：ChatGPT 与 Codex 单次查询的用水与用电估算](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
 | 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 针对暴力风险的早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |

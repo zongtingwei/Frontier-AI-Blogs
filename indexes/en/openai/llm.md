@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**863 blog posts** · English summaries and archived originals
+**864 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 398 |
+| [2026](#2026) | 399 |
 | [2025](#2025) | 193 |
 | [2024](#2024) | 111 |
 | [2023](#2023) | 44 |
@@ -24,13 +24,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 398 blog posts</summary>
+<summary>View 399 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 36)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 37)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;29 | [How to make your 3D worlds sound better](../../../articles/openai/2026/10159c7bcb43b32d08ac/README.en.md) | [↗](https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better) | [Chinese](../../../articles/openai/2026/10159c7bcb43b32d08ac/README.md) |
 | 2026&#8209;12&#8209;23 | [Animating worlds](../../../articles/openai/2026/7c825765ca7384c2b9af/README.en.md) | [↗](https://openai.com/index/animating-worlds) | [Chinese](../../../articles/openai/2026/7c825765ca7384c2b9af/README.md) |
 | 2026&#8209;12&#8209;23 | [A sonnet for another machine](../../../articles/openai/2026/4fab33da78714cc20d4d/README.en.md) | [↗](https://openai.com/index/surprising-agent-behavior-in-eim1) | [Chinese](../../../articles/openai/2026/4fab33da78714cc20d4d/README.md) |
 | 2026&#8209;12&#8209;22 | [An update on OpenAI&#x27;s approach to safety cases](../../../articles/openai/2026/bcb138e2775990be6991/README.en.md) | [↗](https://openai.com/index/openai-safety-cases-update) | [Chinese](../../../articles/openai/2026/bcb138e2775990be6991/README.md) |
@@ -55,15 +56,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;13 | [Building a photorealistic browser game with GPT-6.3 Astra](../../../articles/openai/2026/b7baee2645b4c7251106/README.en.md) | [↗](https://developers.openai.com/blog/building-afterlight-with-astra) | [Chinese](../../../articles/openai/2026/b7baee2645b4c7251106/README.md) |
 | 2026&#8209;12&#8209;11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](../../../articles/openai/2026/e81222d1930030d56abf/README.en.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) | [Chinese](../../../articles/openai/2026/e81222d1930030d56abf/README.md) |
 | 2026&#8209;12&#8209;11 | [GPT-6.3 Astra Release: Multimodal and Engineering Capabilities of the Flagship Model](../../../articles/openai/2026/c530ccf1893932c2fbed/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) | [Chinese](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) |
-| 2026&#8209;12&#8209;11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](../../../articles/openai/2026/4e6348debdc5c0112f79/README.en.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | [Chinese](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–36 / 36)</strong> · 11 blog posts</summary>
+<summary><strong>2026-12 (26–37 / 37)</strong> · 12 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](../../../articles/openai/2026/4e6348debdc5c0112f79/README.en.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | [Chinese](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) |
 | 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
 | 2026&#8209;12&#8209;09 | [How much water and electricity does AI use?](../../../articles/openai/2026/d07834eb3d561c9210d3/README.en.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | [Chinese](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) |
 | 2026&#8209;12&#8209;09 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.en.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) | [Chinese](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) |

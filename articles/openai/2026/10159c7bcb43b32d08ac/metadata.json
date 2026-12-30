@@ -1,0 +1,51 @@
+{
+  "id": "10159c7bcb43b32d08ac",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-30T03:07:06+00:00",
+  "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "How to make your 3D worlds sound better",
+  "aliases": [],
+  "last_attempt_at": "2026-12-30T03:10:08+00:00",
+  "published_at": "2026-12-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+  "description": "Create immersive soundscapes with ChatGPT and Codex.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1e18cf5b227972cc44f805832bb839160cb35b5777fb121709c3a41f49eea162",
+  "word_count": 1001,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+  "last_checked_at": "2026-12-30T03:10:09+00:00",
+  "last_error": null,
+  "etag": "W/\"7fc406846dfdfc8e80d6aed28baae3eb\"",
+  "http_last_modified": "Tue, 29 Dec 2026 23:00:03 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With audio understanding, Astra can listen to each clip and refine its prompt based on what it hears. It can then ask the audio model for another take"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-30T03:10:09+00:00",
+  "content_updated_at": "2026-12-30T03:10:09+00:00",
+  "path": "articles/openai/2026/10159c7bcb43b32d08ac",
+  "classification_input_hash": "3140f45a6d25d0a069b605fd71f125fd59586704476edbc20afd1a4b99f1243f"
+}

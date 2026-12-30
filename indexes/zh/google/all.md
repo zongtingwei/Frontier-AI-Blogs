@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,938 篇中文摘要。
+共 6,941 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 1,062 |
+| [2026](#2026) | 1,065 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,16 @@
 ## 2026
 
 <details>
-<summary>查看 1,062 篇博客</summary>
+<summary>查看 1,065 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 107）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 110）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;29 | [Google 2026年12月AI动态汇总：Gemini Helium、Titanium与多款新模型发布](../../../articles/google/2026/e69ef195ac7c92080dfb/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026) |
+| 2026&#8209;12&#8209;29 | [Google 2026 年度 60 项重要公告回顾](../../../articles/google/2026/cfa353ab78cfbcc42a22/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026) |
+| 2026&#8209;12&#8209;29 | [Google 报告针对 Gemini 测试环境的未授权窃取事件](../../../articles/google/2026/a086fe2d2e529233f5ae/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment) |
 | 2026&#8209;12&#8209;27 | [Gemini 专用密码分析防护措施](../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
 | 2026&#8209;12&#8209;22 | [Google DeepMind 副总裁访谈：Gemini 后训练如何重回前沿](../../../articles/google/2026/c05100c725de54f9b182/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) |
 | 2026&#8209;12&#8209;22 | [通用汽车与 Google Cloud 合作，用 Gemini 打造车载 OnStar AI 助手](../../../articles/google/2026/7c1cf0ecc2bfc6454c2c/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq) |
@@ -62,17 +65,17 @@
 | 2026&#8209;12&#8209;17 | [Google Sheets 新增一键单值筛选按钮](../../../articles/google/2026/a11748c236b16dcaa02f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html) |
 | 2026&#8209;12&#8209;17 | [艺术家对生成式创意工具的五点启示](../../../articles/google/2026/9c77a1b5e0b6291529fc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026) |
 | 2026&#8209;12&#8209;17 | [EmbeddingGemma for Biomedicine 本地多模态检索模型](../../../articles/google/2026/4b512fbdde871c84489d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed) |
-| 2026&#8209;12&#8209;17 | [Google Workspace 审计日志直连 Cloud Logging](../../../articles/google/2026/0125fe2f8ae3d9dc9282/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html) |
-| 2026&#8209;12&#8209;16 | [Gemini Notebook 推出沉浸式音频概览测试版](../../../articles/google/2026/fed14bfe299e1d191b50/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook) |
-| 2026&#8209;12&#8209;16 | [Gemini Live 1 与 Gemini Live Duplex 1 实时音视频对话模型](../../../articles/google/2026/aca19848d698d837b3fd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 107）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 110）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;17 | [Google Workspace 审计日志直连 Cloud Logging](../../../articles/google/2026/0125fe2f8ae3d9dc9282/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html) |
+| 2026&#8209;12&#8209;16 | [Gemini Notebook 推出沉浸式音频概览测试版](../../../articles/google/2026/fed14bfe299e1d191b50/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook) |
+| 2026&#8209;12&#8209;16 | [Gemini Live 1 与 Gemini Live Duplex 1 实时音视频对话模型](../../../articles/google/2026/aca19848d698d837b3fd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1) |
 | 2026&#8209;12&#8209;16 | [Gemini Titanium 面向受控网络防御](../../../articles/google/2026/624afa75f327c5f9ad8d/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) |
 | 2026&#8209;12&#8209;16 | [Gemini 代理与管理控制纳入 Workspace Business 方案](../../../articles/google/2026/592d887a7025613daac6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) |
 | 2026&#8209;12&#8209;16 | [Google Chat AI 代理支持消息流与会话](../../../articles/google/2026/54821588c30fdc9d0d64/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) |
@@ -95,17 +98,17 @@
 | 2026&#8209;12&#8209;14 | [新 Gemini agent：持续对话、主动提醒与跨应用代办](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [Google Workspace 2026年12月11日当周更新汇总](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) |
 | 2026&#8209;12&#8209;11 | [2026年14种热门Nano Banana图像创作趋势](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) |
-| 2026&#8209;12&#8209;11 | [CANOS-PST与CANOS-Switch以毫秒级计算缓解电网拥塞](../../../articles/google/2026/7ca95df875c0ffa18ab1/README.md) | [↗](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion) |
-| 2026&#8209;12&#8209;11 | [Google回顾健康与AI研究的十年公开证据](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) |
-| 2026&#8209;12&#8209;11 | [Google Calendar 网页版新增会议室楼层与设施筛选](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–75 / 107）</strong> · 25 篇</summary>
+<summary><strong>2026-12（51–75 / 110）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;11 | [CANOS-PST与CANOS-Switch以毫秒级计算缓解电网拥塞](../../../articles/google/2026/7ca95df875c0ffa18ab1/README.md) | [↗](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion) |
+| 2026&#8209;12&#8209;11 | [Google回顾健康与AI研究的十年公开证据](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) |
+| 2026&#8209;12&#8209;11 | [Google Calendar 网页版新增会议室楼层与设施筛选](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 | 2026&#8209;12&#8209;10 | [AlphaFold Kinome预测激酶信号网络](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.md) | [↗](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) |
 | 2026&#8209;12&#8209;10 | [Playground扩展至更多国家和语言](../../../articles/google/2026/f2b8fd3b28cd3345ae8e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/playground-expansion) |
 | 2026&#8209;12&#8209;10 | [Google Drive共享云端硬盘上限增至100万项](../../../articles/google/2026/db5169c9e2d348b969ac/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html) |
@@ -128,17 +131,17 @@
 | 2026&#8209;12&#8209;09 | [谷歌与南非共同设计政策研究 AI 助手](../../../articles/google/2026/ab54aee8fed58cfbedbc/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) |
 | 2026&#8209;12&#8209;09 | [Google Quantum AI 将在 MIT 部署商用量子计算机](../../../articles/google/2026/872d80680884363f441e/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit) |
 | 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
-| 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
-| 2026&#8209;12&#8209;09 | [Google DeepMind 与 CRUK 设立数据科学博士后 fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) |
-| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（76–100 / 107）</strong> · 25 篇</summary>
+<summary><strong>2026-12（76–100 / 110）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
+| 2026&#8209;12&#8209;09 | [Google DeepMind 与 CRUK 设立数据科学博士后 fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) |
+| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型发布：分层编辑与精准创作控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
@@ -161,17 +164,17 @@
 | 2026&#8209;12&#8209;03 | [Google Meet Companion mode 远程房间控制功能及管理员预配置设置介绍](../../../articles/google/2026/46f71ee89f53025a18d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html) |
 | 2026&#8209;12&#8209;03 | [Google Labs 推出实验性游戏创作画布 Pillowfort](../../../articles/google/2026/45744e479f0b4392f258/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort) |
 | 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
-| 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
-| 2026&#8209;12&#8209;03 | [谷歌等公司支持美国政府后量子密码迁移指引](../../../articles/google/2026/29abd12de52c35a882b2/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) |
-| 2026&#8209;12&#8209;02 | [谷歌宣布在佐治亚州哥伦比亚县投资170亿美元建设数据中心园区](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（101–107 / 107）</strong> · 7 篇</summary>
+<summary><strong>2026-12（101–110 / 110）</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
+| 2026&#8209;12&#8209;03 | [谷歌等公司支持美国政府后量子密码迁移指引](../../../articles/google/2026/29abd12de52c35a882b2/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) |
+| 2026&#8209;12&#8209;02 | [谷歌宣布在佐治亚州哥伦比亚县投资170亿美元建设数据中心园区](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
 | 2026&#8209;12&#8209;02 | [Gemini 4 Live 与 Gemini 4 Live Translate 发布：更低延迟的实时语音对话与翻译](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
 | 2026&#8209;12&#8209;02 | [Google Sheets 散点图新增直线与平滑线类型及 Excel 导入保留](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) |

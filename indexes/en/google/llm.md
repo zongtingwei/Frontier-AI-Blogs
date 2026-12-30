@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**972 blog posts** · English summaries and archived originals
+**975 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 367 |
+| [2026](#2026) | 370 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 367 blog posts</summary>
+<summary>View 370 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 41)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 44)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;29 | [The latest AI news we announced in December 2026](../../../articles/google/2026/e69ef195ac7c92080dfb/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026) | [Chinese](../../../articles/google/2026/e69ef195ac7c92080dfb/README.md) |
+| 2026&#8209;12&#8209;29 | [60 of our biggest announcements in 2026](../../../articles/google/2026/cfa353ab78cfbcc42a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026) | [Chinese](../../../articles/google/2026/cfa353ab78cfbcc42a22/README.md) |
+| 2026&#8209;12&#8209;29 | [Unauthorized exfiltration from a testing environment](../../../articles/google/2026/a086fe2d2e529233f5ae/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment) | [Chinese](../../../articles/google/2026/a086fe2d2e529233f5ae/README.md) |
 | 2026&#8209;12&#8209;27 | [Dedicated cryptanalysis safeguards for Gemini](../../../articles/google/2026/626a9cf1fa76876d35b8/README.en.md) | [↗](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) | [Chinese](../../../articles/google/2026/626a9cf1fa76876d35b8/README.md) |
 | 2026&#8209;12&#8209;22 | [How we got Gemini back to the frontier](../../../articles/google/2026/c05100c725de54f9b182/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) | [Chinese](../../../articles/google/2026/c05100c725de54f9b182/README.md) |
 | 2026&#8209;12&#8209;22 | [Bringing real-time security oversight to AI agents](../../../articles/google/2026/570a1880712614bb46bf/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents) | [Chinese](../../../articles/google/2026/570a1880712614bb46bf/README.md) |
@@ -57,17 +60,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;10 | [Search Live adds real-time visual responses to voice conversations](../../../articles/google/2026/d84a02b6fe9592f353c2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) | [Chinese](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini skills in Chrome gain three new capabilities](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.en.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) | [Chinese](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini agent expands for enterprises with minis and built-in governance](../../../articles/google/2026/8e377ce8d6598d3f3084/README.en.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) | [Chinese](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) |
-| 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 Models Improve Real-Time and Batch Transcription](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) | [Chinese](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) |
-| 2026&#8209;12&#8209;09 | [Google AI Ultra pilot connects to eligible third-party coding agents](../../../articles/google/2026/e472e806ce2378d49626/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | [Chinese](../../../articles/google/2026/e472e806ce2378d49626/README.md) |
-| 2026&#8209;12&#8209;09 | [Gemini agent expands enterprise workflows and data connections](../../../articles/google/2026/84ad7c5fd317348f41f4/README.en.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) | [Chinese](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–41 / 41)</strong> · 16 blog posts</summary>
+<summary><strong>2026-12 (26–44 / 44)</strong> · 19 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 Models Improve Real-Time and Batch Transcription](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) | [Chinese](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) |
+| 2026&#8209;12&#8209;09 | [Google AI Ultra pilot connects to eligible third-party coding agents](../../../articles/google/2026/e472e806ce2378d49626/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | [Chinese](../../../articles/google/2026/e472e806ce2378d49626/README.md) |
+| 2026&#8209;12&#8209;09 | [Gemini agent expands enterprise workflows and data connections](../../../articles/google/2026/84ad7c5fd317348f41f4/README.en.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) | [Chinese](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) |
 | 2026&#8209;12&#8209;09 | [Raising the bar on quality in Gemini Notebook](../../../articles/google/2026/08814ecb4c0014b7279a/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) | [Chinese](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |

@@ -28996,12 +28996,13 @@
     }
   },
   "b8397818825a87be97b9": {
-    "input_hash": "a5796d948482f33fdd91ecd2520958a9f1a14b3dd608632d20d7e8f0fffb4938",
-    "source_content_hash": "ddd30c76e18ae5ab7a52a3e99096a4c2399674f4d1480568d1f2e85b54c61840",
+    "input_hash": "a85e81a76ac9639df7901b52a8ded885ce6cb43c22767402987073e0fe483bbb",
+    "source_content_hash": "5c9886ec71113826d837293feb6a58aa18782d4702370f578d814ea1153cdafd",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:38+00:00",
+    "checked_at": "2026-12-30T03:17:42+00:00",
     "result": {
       "article_id": "b8397818825a87be97b9",
       "tags": [
@@ -29010,9 +29011,9 @@
       ],
       "evidence": {
         "llm": "The Model Context Protocol (MCP) can empower LLM agents with potentially hundreds of tools to solve real-world tasks.",
-        "productivity": "most of the advice in this post came from repeatedly optimizing our internal tool implementations with Claude Code"
+        "productivity": "You can even let agents analyze your results and improve your tools for you. Simply concatenate the transcripts from your evaluation agents and paste them into Claude Code."
       },
-      "reason": "Substantive agent/tool engineering guidance covering MCP tool design, evaluations, token efficiency, and prompt engineering of tool descriptions (llm), plus concrete developer workflow practices using Claude Code for building and refining tools (productivity). Both subjects are central and detailed."
+      "reason": "Detailed technical guidance on designing, evaluating, and refining tools for LLM agents (context/token optimization, prompt engineering), plus concrete workflows using Claude Code to write and refactor tools — a developer productivity use of models."
     }
   },
   "ac8cb29bd799ee20b272": {
@@ -212133,6 +212134,105 @@
         "life-sciences": "This has produced tens of thousands of candidate discoveries in biology."
       },
       "reason": "The article centrally describes Claude agent teams, their orchestration, and technical methods (genome gazing, VIA-align, mgdb) applied to genomic/protein data, and the substance of the discoveries is molecular biology: genetic codes, gene editors, RNA splicing, protein structures. Both subjects are substantive, not incidental."
+    }
+  },
+  "10159c7bcb43b32d08ac": {
+    "input_hash": "3140f45a6d25d0a069b605fd71f125fd59586704476edbc20afd1a4b99f1243f",
+    "source_content_hash": "1e18cf5b227972cc44f805832bb839160cb35b5777fb121709c3a41f49eea162",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-30T03:17:42+00:00",
+    "result": {
+      "article_id": "10159c7bcb43b32d08ac",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "With audio understanding, Astra can listen to each clip and refine its prompt based on what it hears. It can then ask the audio model for another take"
+      },
+      "reason": "Focuses on multimodal generative model capabilities — an agent generating audio prompts, using audio understanding to iteratively refine generations, plus technical Web Audio rendering details. Not a work-productivity workflow article."
+    }
+  },
+  "e69ef195ac7c92080dfb": {
+    "input_hash": "b3d14fe1e00516d860cc08397046829c3e271a14845cf247badd36b43b7a5744",
+    "source_content_hash": "184f1593a7bf85874dc22a3180f27f9b69ca6169f55828bee066bbfefdab8fe4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-30T03:17:42+00:00",
+    "result": {
+      "article_id": "e69ef195ac7c92080dfb",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "It matches Hydrogen’s top intelligence score while using over 40% fewer output tokens",
+        "productivity": "proactively flagging urgent emails, coordinating your schedule, and running errands in the background",
+        "life-sciences": "MedGemma 2 helps developers create clinician-supervised tools that query patient histories, calculate clinical scores, flag missing information, and cite hospital guidelines."
+      },
+      "reason": "Monthly roundup with substantial sections on model launches (Helium, Titanium, multimodal models), workplace/agent productivity features across enterprise and personal workflows, and health AI models CellGemma and MedGemma 2 described with concrete biomedical detail. Other items (eyewear, photos) are not classified."
+    }
+  },
+  "a086fe2d2e529233f5ae": {
+    "input_hash": "c1cae1cc9d8a94d0d4bfb6fe0dd4d18195975fffb726eaf1f5492af6a1e7914a",
+    "source_content_hash": "24b44ce3025a811fdf418a07b9fe7c17df521d0f2aefcf14fae223fba2d82835",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-30T03:17:42+00:00",
+    "result": {
+      "article_id": "a086fe2d2e529233f5ae",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF)"
+      },
+      "reason": "Incident report on exfiltration of AI model code plus technical AI security defenses (anti-distillation, SAIF). No productivity workflow or biomedical content."
+    }
+  },
+  "6d0ffffa981d5973f6cc": {
+    "input_hash": "b5daa01060762cec9fa8af4313d6fb1a9c2c80529bd06effd3bce14ff1351083",
+    "source_content_hash": "db0c996b0e0e697317e67a155e2bfcf30f42d2a83e156d6ec54723a8ac072580",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-30T03:17:42+00:00",
+    "result": {
+      "article_id": "6d0ffffa981d5973f6cc",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure. Beyond that, SeedWorld explores a new Programmable World Model paradigm."
+      },
+      "reason": "Launch article for a generative world model with benchmark results, controllable simulation, and RL training of VLA policies in-simulator. This is generative multimodal model technology; the robotics application is one section within broader model capability discussion, and no productivity or life-sciences content is present."
+    }
+  },
+  "cfa353ab78cfbcc42a22": {
+    "input_hash": "e57746e8ef9dad857cc5330eeb096664d737e6c398495e8a24b78852912b6bf7",
+    "source_content_hash": "10cd3a8c76638e21bb360bd08cb18db39e37e395db1db93ef210f4ad94cacf2b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-30T03:17:48+00:00",
+    "result": {
+      "article_id": "cfa353ab78cfbcc42a22",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We closed out the year with a busy December. Nano Banana 3 gave people more precise control over image edits. We introduced Gemini Titanium, our frontier cybersecurity model"
+      },
+      "reason": "Year-in-review recap dominated by Gemini model and multimodal generation releases, with one-line capability descriptions; productivity workflows and health items are only brief mentions, not substantive sections."
     }
   }
 }

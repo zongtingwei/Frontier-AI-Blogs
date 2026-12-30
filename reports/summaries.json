@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-29T04:55:10+00:00",
-  "catalog_total": 10493,
-  "originals_available": 10493,
-  "current_summaries": 10493,
+  "updated_at": "2026-12-30T03:18:27+00:00",
+  "catalog_total": 10498,
+  "originals_available": 10498,
+  "current_summaries": 10498,
   "pending_summaries": 0,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
     "openai": {
-      "total": 1622,
-      "summarized": 1622
+      "total": 1623,
+      "summarized": 1623
     },
     "anthropic": {
       "total": 1745,
       "summarized": 1745
     },
     "google": {
-      "total": 6938,
-      "summarized": 6938
+      "total": 6941,
+      "summarized": 6941
     },
     "qwen": {
       "total": 86,
@@ -28,22 +28,22 @@
       "summarized": 31
     },
     "bytedance": {
-      "total": 71,
-      "summarized": 71
+      "total": 72,
+      "summarized": 72
     }
   },
   "topics": {
     "life-sciences": {
-      "total": 482,
-      "summarized": 482
+      "total": 483,
+      "summarized": 483
     },
     "llm": {
-      "total": 3065,
-      "summarized": 3065
+      "total": 3070,
+      "summarized": 3070
     },
     "productivity": {
-      "total": 6463,
-      "summarized": 6463
+      "total": 6464,
+      "summarized": 6464
     }
   }
 }
