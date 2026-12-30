@@ -1,6 +1,6 @@
 # HyDeNovo-1.0 技术报告：蛋白质序列与全原子结构联合生成的生物分子设计模型
 
-[腾讯混元 报告目录](../../../../indexes/zh/tencent/reports.md) · [原始 PDF](files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[腾讯混元 报告目录](../../../../indexes/zh/tencent/reports.md) · [原始 PDF](files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-12-22
 

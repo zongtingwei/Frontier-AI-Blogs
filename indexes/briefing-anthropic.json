@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:20:00+00:00",
+  "generated_at": "2026-12-30T03:34:59+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-30T03:06:07+00:00",
@@ -1218,17 +1218,17 @@
       "description": null,
       "published_at": "2026-11-14",
       "first_seen_at": "2026-12-12T02:53:07+00:00",
-      "content_updated_at": "2026-12-12T02:54:20+00:00",
+      "content_updated_at": "2026-12-30T03:26:20+00:00",
       "canonical_url": "https://arxiv.org/pdf/2611.19507",
-      "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+      "content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
       "tags": [
         "llm"
       ],
       "path": "articles/anthropic/2026/71ce06f7754d39f2f653",
-      "word_count": 7760,
+      "word_count": 7763,
       "kind": "model_report",
       "report_kind": "technical_report",
-      "file_path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+      "file_path": "files/1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://transformer-circuits.pub/2026/december-update/index.html"

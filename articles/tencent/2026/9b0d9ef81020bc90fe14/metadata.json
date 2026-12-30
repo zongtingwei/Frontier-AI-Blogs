@@ -20,8 +20,8 @@
   "date_source": "official_report",
   "path": "articles/tencent/2026/9b0d9ef81020bc90fe14",
   "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
-  "file_hash": "a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814",
-  "file_path": "files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf",
+  "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
+  "file_path": "files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf",
   "pages": 90,
   "extraction_quality": {
     "pages": 90,
@@ -39,6 +39,12 @@
       "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
       "path": "files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf",
       "archived_at": "2026-12-29T00:52:11+00:00"
+    },
+    {
+      "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
+      "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
+      "path": "files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf",
+      "archived_at": "2026-12-30T03:26:46+00:00"
     }
   ],
   "word_count": 46607,
@@ -46,21 +52,21 @@
   "last_error": null,
   "first_seen_at": "2026-12-27T01:03:17+00:00",
   "first_archived_at": "2026-12-27T01:04:42+00:00",
-  "last_checked_at": "2026-12-29T00:52:11+00:00",
+  "last_checked_at": "2026-12-30T03:26:46+00:00",
   "resources": [],
   "discovered_via": [
     "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/README.md"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814",
+    "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
     "publisher": "tencent",
     "authors": [
       "tencent"
     ],
     "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-29T00:52:11+00:00"
+    "checked_at": "2026-12-30T03:26:46+00:00"
   },
   "content_updated_at": "2026-12-29T00:52:11+00:00",
   "tags": [
@@ -72,6 +78,6 @@
     "life-sciences": "It can generate a protein from its length alone, build a scaffold around a catalytic motif or design interfaces with proteins, small molecules and DNA."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-29T00:52:11+00:00",
+  "file_updated_at": "2026-12-30T03:26:46+00:00",
   "classification_input_hash": "c6940de74bdacdad6b9815d2fdb3045abb03c45ee896cd08ee17a73f28e7fc4a"
 }

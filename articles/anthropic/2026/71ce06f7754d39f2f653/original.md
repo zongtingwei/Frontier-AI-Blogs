@@ -10,9 +10,12 @@ Evaluating and Improving Natural Language Autoencoders
 
 
 
-
-arXiv:2611.19507v1 [cs.CL] 14 Nov 2026
                                                                                              Abstract
+
+
+
+
+arXiv:2611.19507v2 [cs.CL] 11 Dec 2026
                                                        Natural language autoencoders (NLAs) are a method for generating natural language
                                                    explanations of LLM activations. We develop evaluations based on auditing tasks that test
                                                    the ability of NLAs to surface latent knowledge, identify whether a model was misled by a
@@ -375,7 +378,9 @@ Figure 5: Recovery of the secret word on six of the taboo organisms (left) and s
 concept (right) by the baseline NLA at iteration 500, when it is given activations from different layers.
 
 
-input. Let hℓ (t) be the residual stream activation after layer ℓ at position t. The AV receives the
+input. Let hℓ (t)
+              (︁
+                  be the residual)︁ stream activation after layer ℓ at position t. The AV receives the
 28-slot stack h8 (t), . . . , h35 (t) , and the AR reconstructs only h24 (t), since we found no benefit
 from reconstructing additional layers (Appendix E). This NLA shows increased sensitivity to
 early-layer steering and the early-layer taboo organisms (Fig. 6). However, the improvement
@@ -473,13 +478,13 @@ In addition to using information from multiple layers (§4.1), it is natural to 
 porating information from earlier positions could be helpful. We do this by using an attention
 layer to pool all the preceding activations and provide the pooled activation to the AV. Let Ht
 be the matrix with rows h24 (s) for s < t. We add z(t) to the AV input, where
-                                                                        h24 (t)
+                                       (︂        )︂                       h24 (t)
                         z(t) = softmax τ q̂ K̂ ⊤ V,               q̂ =             ,           ⊤
                                                                                        K = Ht WK ,              V = Ht WV⊤ ,     (1)
                                                                          ∥h24 (t)∥
 
 where WK and WV are learned matrices, K̂ is K with normalized rows, and τ is a learned
-temperature parameter.                                    
+temperature parameter.               (︁                   )︁
     The AV receives the 29-slot stack h8 , . . . , h35 , z and the reconstruction target is unchanged.
 We train the pooler jointly with the AV during RL and compare it with the multilayer NLA
 in Fig. 8. The attention-pooling NLA outperforms the multilayer NLA on the historical period
@@ -579,7 +584,7 @@ Claim accuracy
                     Blog author age
 
 
-                                                  0          5        10     15       20
+                                                  0           5        10     15      20
                                          after minus before supervision (percentage points)
 
 
@@ -604,19 +609,18 @@ grows beyond the fabricated span, after which surfacing decreases monotonically 
     To improve performance when fed mean-pooled inputs, we trained a multiscale NLA that
 can take in mean-pooled activations. Define
 
-                                          (w)         1 w−1
-                                                        X hℓ (t − i)
-                                         h̄ℓ (t) =                       .                          (2)
-                                                      w i=0 ∥hℓ (t − i)∥
-
-                           (w)              (w)                                              (w)
+                                          (w)          1 w−1
+                                                         ∑︂ hℓ (t − i)
+                                         h̄ℓ (t) =                        .                         (2)
+                                                       w i=0 ∥hℓ (t − i)∥
+                        (︁ (w)              (w)   )︁                                          (w)
 The AV input is then h̄8 (t), . . . , h̄35 (t) and the AR reconstruction target is h̄24 (t). When
 w = 1 this is equivalent to the multilayer NLA. During training, w = 1 for 75% of examples and
 w ∈ {4, 16, 64, 256} uniformly otherwise. At wide pooling widths, multiscale training improves
 taboo recovery and steering sensitivity (Fig. 11). At w = 1 the multiscale and multilayer NLAs
 perform similarly on most evaluations (Fig. 12). However, the multiscale NLA performs better
 
-                                                        10
+                                                         10
 
 ## Page 11
 
@@ -937,7 +941,7 @@ We audit Qwen3-8B and initialize both NLA components from it. Unless stated othe
 sample NLA verbalizations at temperature 1.0 and top-p 1.0. Unless noted otherwise, Opus
 (claude-opus-4-8) is the judge.
    Code for our NLA training and evaluation pipelines is released at https://github.com/
-mbazzani/nla-release.
+safety-research/nla-release.
 
 
 B     NLA training

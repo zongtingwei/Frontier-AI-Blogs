@@ -16,11 +16,11 @@
   ],
   "published_at": "2026-11-14",
   "publication_label": null,
-  "date_source": "official_report",
+  "date_source": "arxiv_first_submission",
   "path": "articles/anthropic/2026/71ce06f7754d39f2f653",
-  "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
-  "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
-  "file_path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+  "content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
+  "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
+  "file_path": "files/1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62.pdf",
   "pages": 23,
   "extraction_quality": {
     "pages": 23,
@@ -32,31 +32,37 @@
       "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
       "path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
       "archived_at": "2026-12-12T02:54:20+00:00"
+    },
+    {
+      "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
+      "content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
+      "path": "files/1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62.pdf",
+      "archived_at": "2026-12-30T03:26:20+00:00"
     }
   ],
-  "word_count": 7760,
+  "word_count": 7763,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-12T02:53:07+00:00",
   "first_archived_at": "2026-12-12T02:54:20+00:00",
-  "last_checked_at": "2026-12-22T05:55:37+00:00",
+  "last_checked_at": "2026-12-30T03:26:20+00:00",
   "resources": [],
   "discovered_via": [
     "https://transformer-circuits.pub/2026/december-update/index.html"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
+    "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
     "publisher": "anthropic",
     "authors": [
       "anthropic"
     ],
-    "evidence": "∗ Work done as part of the Anthropic Fellows Program. † Anthropic.",
-    "reason": "Author affiliation footnote explicitly lists Anthropic; one author completed work via the Anthropic Fellows Program.",
+    "evidence": "Work done as part of the Anthropic Fellows Program. † Anthropic.",
+    "reason": "Author affiliation footnote lists Anthropic; the Fellows Program footnote also indicates work done at Anthropic.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-12T02:54:20+00:00"
+    "checked_at": "2026-12-30T03:26:19+00:00"
   },
-  "content_updated_at": "2026-12-12T02:54:20+00:00",
+  "content_updated_at": "2026-12-30T03:26:20+00:00",
   "tags": [
     "llm"
   ],
@@ -64,6 +70,7 @@
     "llm": "Natural language autoencoders (NLAs) are a method for generating natural language explanations of LLM activations."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-12T02:54:20+00:00",
-  "classification_input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9"
+  "file_updated_at": "2026-12-30T03:26:20+00:00",
+  "date_source_url": "https://arxiv.org/abs/2611.19507",
+  "classification_input_hash": "ae1ffba888ee3e2d4ab90f2364ab561ac60be439c680d398934d634034612333"
 }

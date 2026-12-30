@@ -206251,13 +206251,13 @@
     }
   },
   "71ce06f7754d39f2f653": {
-    "input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9",
-    "source_content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+    "input_hash": "ae1ffba888ee3e2d4ab90f2364ab561ac60be439c680d398934d634034612333",
+    "source_content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-12T03:00:47+00:00",
+    "checked_at": "2026-12-30T03:32:51+00:00",
     "result": {
       "article_id": "71ce06f7754d39f2f653",
       "tags": [
@@ -206266,7 +206266,7 @@
       "evidence": {
         "llm": "Natural language autoencoders (NLAs) are a method for generating natural language explanations of LLM activations."
       },
-      "reason": "Interpretability research on training and evaluating NLAs that verbalize LLM activations, with auditing evaluations, GRPO training, and steering experiments. This is central technical AI safety/model research; no productivity or life-sciences content is present."
+      "reason": "Technical interpretability paper: trains and evaluates NLAs that verbalize LLM internal activations, with training recipes (GRPO, pooling, factuality supervision) and auditing-based evaluations of latent knowledge, hint influence, and fabrication. No life-sciences or productivity subject; the clerical tasks are synthetic evaluation scenarios only."
     }
   },
   "5621652fa3b8c3c8a4da": {

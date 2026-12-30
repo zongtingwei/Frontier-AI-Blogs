@@ -36,7 +36,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-22 | [HyDeNovo-1.0 技术报告：蛋白质序列与全原子结构联合生成的生物分子设计模型](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf?raw=1) |
+| 2026-12-22 | [HyDeNovo-1.0 技术报告：蛋白质序列与全原子结构联合生成的生物分子设计模型](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/tencent/2026/9b0d9ef81020bc90fe14/files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf?raw=1) |
 | 2026-12-08 | [Hy-Embodied-Apexio-1.0：常开感知分层具身智能体技术报告](../../../articles/tencent/2026/a9b0164f5709f7e7a846/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/a9b0164f5709f7e7a846/files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf?raw=1) |
 | 2026-10-15 | [Hy-Memory-30B-A3B 技术报告：跨记忆框架的长时记忆写入模型与归因强化学习](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/5621652fa3b8c3c8a4da/files/ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23.pdf?raw=1) |
 | 2026-09-01 | [Tencent Hunyuan报告：LLM强化学习中大批量何时有益](../../../articles/tencent/2026/16bf66f0deec3129fae3/README.md) | 大模型 | [PDF](../../../articles/tencent/2026/16bf66f0deec3129fae3/files/4b9e1bce794a3f883c9e21115d002e557c4a0b4555fbca1fe914ec16c3f425be.pdf?raw=1) |

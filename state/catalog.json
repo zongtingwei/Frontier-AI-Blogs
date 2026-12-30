@@ -165946,7 +165946,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:31+00:00",
-    "last_checked_at": "2026-12-28T00:07:51+00:00",
+    "last_checked_at": "2026-12-30T03:26:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/training/evaluations",
@@ -165975,7 +165975,7 @@
       ],
       "evidence": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-22T06:35:32+00:00"
     }
   },
   "b473df8343ee14147808": {
@@ -171309,7 +171309,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:49+00:00",
-    "last_checked_at": "2026-12-28T00:07:37+00:00",
+    "last_checked_at": "2026-12-30T03:25:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/training/interventions",
@@ -171333,9 +171333,9 @@
       "authors": [
         "anthropic"
       ],
-      "evidence": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+      "evidence": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-22T06:35:20+00:00"
     }
   },
   "1b2bfa31a560671d4b8e": {
@@ -185578,7 +185578,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-15T06:19:43+00:00",
+    "last_checked_at": "2026-12-30T03:25:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -547742,7 +547742,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:37:20+00:00",
-    "last_checked_at": "2026-12-29T00:51:41+00:00",
+    "last_checked_at": "2026-12-30T03:25:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3"
@@ -558058,7 +558058,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-23T01:53:09+00:00",
+    "last_checked_at": "2026-12-30T03:25:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -560790,7 +560790,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-29T00:51:38+00:00",
+    "last_checked_at": "2026-12-30T03:25:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -560860,7 +560860,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-29T00:51:26+00:00",
+    "last_checked_at": "2026-12-30T03:25:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -560930,7 +560930,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-29T00:51:29+00:00",
+    "last_checked_at": "2026-12-30T03:25:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -561676,7 +561676,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-29T00:51:27+00:00",
+    "last_checked_at": "2026-12-30T03:25:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -561746,7 +561746,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-29T00:51:28+00:00",
+    "last_checked_at": "2026-12-30T03:25:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -578806,7 +578806,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-09T01:00:56+00:00",
     "first_archived_at": "2026-12-09T01:05:21+00:00",
-    "last_checked_at": "2026-12-29T00:51:29+00:00",
+    "last_checked_at": "2026-12-30T03:25:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -580653,7 +580653,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:51:51+00:00",
-    "last_checked_at": "2026-12-29T00:51:26+00:00",
+    "last_checked_at": "2026-12-30T03:25:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
@@ -580721,7 +580721,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:52:01+00:00",
-    "last_checked_at": "2026-12-29T00:51:26+00:00",
+    "last_checked_at": "2026-12-30T03:25:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/multi-agent-governance"
@@ -582821,7 +582821,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:05+00:00",
     "first_archived_at": "2026-12-11T12:09:15+00:00",
-    "last_checked_at": "2026-12-29T00:51:29+00:00",
+    "last_checked_at": "2026-12-30T03:25:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -584268,7 +584268,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:41+00:00",
-    "last_checked_at": "2026-12-29T00:52:16+00:00",
+    "last_checked_at": "2026-12-30T03:26:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/reconstructing-molecular-structures-with-ai"
@@ -585639,7 +585639,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:42+00:00",
-    "last_checked_at": "2026-12-29T00:51:42+00:00",
+    "last_checked_at": "2026-12-30T03:25:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
@@ -586076,7 +586076,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-12T02:53:01+00:00",
     "first_archived_at": "2026-12-12T02:53:57+00:00",
-    "last_checked_at": "2026-12-29T00:51:44+00:00",
+    "last_checked_at": "2026-12-30T03:25:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -586187,11 +586187,11 @@
     ],
     "published_at": "2026-11-14",
     "publication_label": null,
-    "date_source": "official_report",
+    "date_source": "arxiv_first_submission",
     "path": "articles/anthropic/2026/71ce06f7754d39f2f653",
-    "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
-    "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
-    "file_path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+    "content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
+    "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
+    "file_path": "files/1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62.pdf",
     "pages": 23,
     "extraction_quality": {
       "pages": 23,
@@ -586203,31 +586203,37 @@
         "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
         "path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
         "archived_at": "2026-12-12T02:54:20+00:00"
+      },
+      {
+        "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
+        "content_hash": "a54f0aeb9832e479c10b0e76718c18607c40f301e99d31e15ba4d567c420f659",
+        "path": "files/1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62.pdf",
+        "archived_at": "2026-12-30T03:26:20+00:00"
       }
     ],
-    "word_count": 7760,
+    "word_count": 7763,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-12-12T02:53:07+00:00",
     "first_archived_at": "2026-12-12T02:54:20+00:00",
-    "last_checked_at": "2026-12-22T05:55:37+00:00",
+    "last_checked_at": "2026-12-30T03:26:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://transformer-circuits.pub/2026/december-update/index.html"
     ],
     "ownership": {
       "version": 1,
-      "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
+      "file_hash": "1707c513a7895bf19e5a70a65994e1af2a4d39523e02e6cc688e0c97ba049c62",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "∗ Work done as part of the Anthropic Fellows Program. † Anthropic.",
-      "reason": "Author affiliation footnote explicitly lists Anthropic; one author completed work via the Anthropic Fellows Program.",
+      "evidence": "Work done as part of the Anthropic Fellows Program. † Anthropic.",
+      "reason": "Author affiliation footnote lists Anthropic; the Fellows Program footnote also indicates work done at Anthropic.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-12T02:54:20+00:00"
+      "checked_at": "2026-12-30T03:26:19+00:00"
     },
-    "content_updated_at": "2026-12-12T02:54:20+00:00",
+    "content_updated_at": "2026-12-30T03:26:20+00:00",
     "tags": [
       "llm"
     ],
@@ -586235,8 +586241,9 @@
       "llm": "Natural language autoencoders (NLAs) are a method for generating natural language explanations of LLM activations."
     },
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-12-12T02:54:20+00:00",
-    "classification_input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9"
+    "file_updated_at": "2026-12-30T03:26:20+00:00",
+    "date_source_url": "https://arxiv.org/abs/2611.19507",
+    "classification_input_hash": "ae1ffba888ee3e2d4ab90f2364ab561ac60be439c680d398934d634034612333"
   },
   "6bf72d44415fa1cbcab3": {
     "id": "6bf72d44415fa1cbcab3",
@@ -592696,7 +592703,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-12-16T04:38:58+00:00",
-    "last_checked_at": "2026-12-29T00:51:33+00:00",
+    "last_checked_at": "2026-12-30T03:25:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
@@ -593854,7 +593861,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-15T16:56:00+00:00",
     "first_archived_at": "2026-12-16T04:39:37+00:00",
-    "last_checked_at": "2026-12-29T00:51:30+00:00",
+    "last_checked_at": "2026-12-30T03:25:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/institute/scaling-agents"
@@ -595335,7 +595342,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:19+00:00",
     "first_archived_at": "2026-12-17T03:37:29+00:00",
-    "last_checked_at": "2026-12-29T00:51:31+00:00",
+    "last_checked_at": "2026-12-30T03:25:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -595404,7 +595411,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:19+00:00",
     "first_archived_at": "2026-12-17T03:37:30+00:00",
-    "last_checked_at": "2026-12-29T00:51:32+00:00",
+    "last_checked_at": "2026-12-30T03:25:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -595813,7 +595820,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-17T03:37:20+00:00",
     "first_archived_at": "2026-12-17T05:49:45+00:00",
-    "last_checked_at": "2026-12-29T00:51:31+00:00",
+    "last_checked_at": "2026-12-30T03:25:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
@@ -599541,7 +599548,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-19T02:23:13+00:00",
     "first_archived_at": "2026-12-19T02:23:23+00:00",
-    "last_checked_at": "2026-12-29T00:51:32+00:00",
+    "last_checked_at": "2026-12-30T03:25:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -599619,7 +599626,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-19T02:23:13+00:00",
     "first_archived_at": "2026-12-19T02:23:24+00:00",
-    "last_checked_at": "2026-12-29T00:51:34+00:00",
+    "last_checked_at": "2026-12-30T03:25:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -601314,7 +601321,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:34+00:00",
-    "last_checked_at": "2026-12-29T00:51:37+00:00",
+    "last_checked_at": "2026-12-30T03:25:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -601384,7 +601391,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:36+00:00",
-    "last_checked_at": "2026-12-29T00:51:53+00:00",
+    "last_checked_at": "2026-12-30T03:26:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -601453,7 +601460,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:22+00:00",
     "first_archived_at": "2026-12-22T04:03:36+00:00",
-    "last_checked_at": "2026-12-29T00:51:42+00:00",
+    "last_checked_at": "2026-12-30T03:25:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -601522,7 +601529,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:23+00:00",
     "first_archived_at": "2026-12-22T05:56:00+00:00",
-    "last_checked_at": "2026-12-29T00:51:35+00:00",
+    "last_checked_at": "2026-12-30T03:25:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-ada-physics"
@@ -601591,7 +601598,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T04:03:23+00:00",
     "first_archived_at": "2026-12-22T05:56:07+00:00",
-    "last_checked_at": "2026-12-29T00:51:37+00:00",
+    "last_checked_at": "2026-12-30T03:25:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/piloting-a-speed-limit",
@@ -603064,7 +603071,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-22T07:00:27+00:00",
     "first_archived_at": "2026-12-22T07:01:07+00:00",
-    "last_checked_at": "2026-12-29T00:51:42+00:00",
+    "last_checked_at": "2026-12-30T03:25:55+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/reports/active-concealment-of-information",
@@ -603939,7 +603946,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-23T01:52:27+00:00",
     "first_archived_at": "2026-12-23T01:53:24+00:00",
-    "last_checked_at": "2026-12-23T01:53:24+00:00",
+    "last_checked_at": "2026-12-30T03:25:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/openai-safety-cases-update"
@@ -604007,7 +604014,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-23T01:52:27+00:00",
     "first_archived_at": "2026-12-23T01:53:31+00:00",
-    "last_checked_at": "2026-12-29T00:51:37+00:00",
+    "last_checked_at": "2026-12-30T03:25:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
@@ -604075,7 +604082,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-23T01:52:27+00:00",
     "first_archived_at": "2026-12-23T01:53:49+00:00",
-    "last_checked_at": "2026-12-23T01:53:49+00:00",
+    "last_checked_at": "2026-12-30T03:25:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
@@ -604371,7 +604378,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-24T02:27:05+00:00",
     "first_archived_at": "2026-12-24T02:28:13+00:00",
-    "last_checked_at": "2026-12-29T00:51:38+00:00",
+    "last_checked_at": "2026-12-30T03:25:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -604421,8 +604428,8 @@
     "date_source": "official_report",
     "path": "articles/tencent/2026/9b0d9ef81020bc90fe14",
     "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
-    "file_hash": "a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814",
-    "file_path": "files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf",
+    "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
+    "file_path": "files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf",
     "pages": 90,
     "extraction_quality": {
       "pages": 90,
@@ -604440,6 +604447,12 @@
         "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
         "path": "files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf",
         "archived_at": "2026-12-29T00:52:11+00:00"
+      },
+      {
+        "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
+        "content_hash": "499b1a72a1db8343f09d05eb3aa2b9fcf9d58bad69a4f2f45f4178566f219c6d",
+        "path": "files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf",
+        "archived_at": "2026-12-30T03:26:46+00:00"
       }
     ],
     "word_count": 46607,
@@ -604447,21 +604460,21 @@
     "last_error": null,
     "first_seen_at": "2026-12-27T01:03:17+00:00",
     "first_archived_at": "2026-12-27T01:04:42+00:00",
-    "last_checked_at": "2026-12-29T00:52:11+00:00",
+    "last_checked_at": "2026-12-30T03:26:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/README.md"
     ],
     "ownership": {
       "version": 1,
-      "file_hash": "a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814",
+      "file_hash": "6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e",
       "publisher": "tencent",
       "authors": [
         "tencent"
       ],
       "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-29T00:52:11+00:00"
+      "checked_at": "2026-12-30T03:26:46+00:00"
     },
     "content_updated_at": "2026-12-29T00:52:11+00:00",
     "tags": [
@@ -604473,7 +604486,7 @@
       "life-sciences": "It can generate a protein from its length alone, build a scaffold around a catalytic motif or design interfaces with proteins, small molecules and DNA."
     },
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-12-29T00:52:11+00:00",
+    "file_updated_at": "2026-12-30T03:26:46+00:00",
     "classification_input_hash": "c6940de74bdacdad6b9815d2fdb3045abb03c45ee896cd08ee17a73f28e7fc4a"
   },
   "626a9cf1fa76876d35b8": {

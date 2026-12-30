@@ -1,6 +1,6 @@
 # HyDeNovo-1.0 Technical Report
 
-[Tencent Hunyuan reports](../../../../indexes/en/tencent/reports.md) · [Archived PDF](files/a8873b0d769fc1e63034401b22c7b1513527fed7ed6a5acc78a8edec2d12f814.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Tencent Hunyuan reports](../../../../indexes/en/tencent/reports.md) · [Archived PDF](files/6c83cb20c1c6460e1dd8793139e36f6a0db375176a30d1ebb892219ef7a9162e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-12-22
 
