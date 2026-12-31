@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "new": [],
+  "updated": [],
+  "runs": [
+    {
+      "started_at": "2026-12-31T16:20:55+00:00",
+      "finished_at": "2026-12-31T16:24:42+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 11336,
+      "archived": 11336,
+      "pending": 0,
+      "new": 0,
+      "updated": 0,
+      "failures": 0
+    }
+  ]
+}
