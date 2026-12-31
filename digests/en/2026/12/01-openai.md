@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;30 | [People must remain in control of the future](../../../../articles/openai/2026/ed36a6f663ddfbb00cf6/README.en.md) | [↗](https://openai.com/index/people-must-remain-in-control-of-the-future) | [Chinese](../../../../articles/openai/2026/ed36a6f663ddfbb00cf6/README.md) |
-| 2026&#8209;11&#8209;30 | [Netomi unlocks the agentic web for the enterprise](../../../../articles/openai/2026/c342853d324ffd162b14/README.en.md) | [↗](https://openai.com/business/customer-stories/netomi-2026) | [Chinese](../../../../articles/openai/2026/c342853d324ffd162b14/README.md) |
+| 2026&#8209;11&#8209;30 | [Netomi unlocks the agentic web for the enterprise](../../../../articles/openai/2026/c342853d324ffd162b14/original.md) | [↗](https://openai.com/business/customer-stories/netomi-2026) | — |
 | 2026&#8209;11&#8209;30 | [Smart Biz iT builds a cyber coach for small businesses with dots](../../../../articles/openai/2026/a435f3dde9cf1dba2e55/README.en.md) | [↗](https://openai.com/business/customer-stories/smart-biz-it-dots) | [Chinese](../../../../articles/openai/2026/a435f3dde9cf1dba2e55/README.md) |
 
 </details>

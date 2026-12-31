@@ -26,7 +26,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../../articles/openai/2026/67672a694e389b29af55/README.md) |
-| 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
+| 2026&#8209;11&#8209;10 | [Cogent and OpenAI build cyber defense factories for enterprises](../../../../articles/openai/2026/37e4452e64c861cffe83/original.md) | [↗](https://openai.com/index/cogent-security) | — |
 
 </details>
 

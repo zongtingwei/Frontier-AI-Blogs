@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:38.087Z",
+  "sitemap_lastmod": "2026-12-30T15:55:49.240Z",
   "title": "Replit expands access to software creation with GPT‑5.6 Luna",
   "published_at": "2026-08-19",
-  "last_attempt_at": "2026-12-09T00:46:11+00:00",
+  "last_attempt_at": "2026-12-31T03:48:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/replit",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032",
-  "word_count": 562,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available to millions of users.",
-    "productivity": "users can get fast, accurate answers, suggestions, feedback, and analysis in seconds without consuming usage."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "42170bde2d05312c18a34516cb3b0e5fa2df14ddf4f1860741e15ffe6ad6b580",
+  "word_count": 568,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/replit",
-  "last_checked_at": "2026-12-09T00:46:17+00:00",
+  "last_checked_at": "2026-12-31T03:48:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:37+00:00",
-  "content_updated_at": "2026-11-13T05:05:37+00:00",
+  "content_updated_at": "2026-12-31T03:48:24+00:00",
   "path": "articles/openai/2026/2f00013902a29bc1e23d",
   "feed_published_at": "2026-08-19",
-  "classification_input_hash": "ee580212ab8619790e91c6685619a92ad0d62880983776bd5cb9c3fe91da3fad",
   "aliases": [],
   "resource_links": [
     {

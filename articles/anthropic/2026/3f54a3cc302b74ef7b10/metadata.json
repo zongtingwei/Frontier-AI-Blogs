@@ -9,16 +9,17 @@
     "https://alignment.anthropic.com/",
     "https://alignment.anthropic.com/fellows/"
   ],
-  "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+  "title": "Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:29+00:00",
+  "last_attempt_at": "2026-12-31T03:48:13+00:00",
   "published_at": "2026-11-23",
   "date_source": "visible_article_header",
   "modified_at": null,
   "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
-  "description": null,
+  "description": "With no extra training, a model’s own neurons beat SAEs and text search at detection, steer like trained vectors, and show how fine-tuning and unlearning work.",
   "author": null,
   "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
     "https://arxiv.org/abs/1609.07843",
     "https://arxiv.org/abs/1610.01644",
     "https://arxiv.org/abs/1912.03817",
@@ -69,6 +70,10 @@
     "https://huggingface.co/datasets/Transluce/WeirdChat"
   ],
   "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows Program"
+    },
     {
       "url": "https://arxiv.org/abs/2605.00994",
       "label": "arXiv:2605.00994"
@@ -263,24 +268,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "86eeac532a38931c7eec125dfe274f9182a06f363a3038d3097f33d77e5670b5",
-  "word_count": 13728,
+  "content_hash": "7059f486254ca1c5dde1aaa80ebf8c91027c60b1fbc771a215d205216b49b5ad",
+  "word_count": 13191,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
-  "last_checked_at": "2026-11-30T04:22:30+00:00",
+  "last_checked_at": "2026-12-31T03:48:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-24T06:01:20+00:00",
-  "content_updated_at": "2026-11-24T06:01:20+00:00",
-  "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10",
-  "classification_input_hash": "3e6154ad08118ef94deac20155e919957a71d7b54bf8b1589adf43ec818c7766"
+  "content_updated_at": "2026-12-31T03:48:13+00:00",
+  "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10"
 }

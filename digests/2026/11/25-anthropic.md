@@ -28,7 +28,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;23 | [Claude Ship 介绍：PR 自动审查、修复与批准（beta）](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) |
+| 2026&#8209;11&#8209;23 | [Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship) | [↗](https://claude.com/resources/articles/introducing-claude-ship) |
 | 2026&#8209;11&#8209;23 | [KPMG Todd Lohr谈在客户敏感数据场景下采用前沿AI](../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.md) | [↗](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) |
 
 </details>

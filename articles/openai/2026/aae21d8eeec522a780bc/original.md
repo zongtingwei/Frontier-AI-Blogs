@@ -10,6 +10,8 @@ Short-form video drives modern commerce, but producing video that actually perfo
 
 “Users rarely describe what a model actually needs. They describe what they want to feel. Our job is to translate that intent into something a video model can execute, using OpenAI models to turn goals into technical instructions.”
 
+## Creators describe outcomes, not camera instructions
+
 People don’t think in shot lists. They say things like “make it dramatic” or “this should feel premium.” Video models, by contrast, require structured direction: timing rules, motion constraints, and visual priorities.
 
 To bridge that gap, the Higgsfield team built what they call a cinematic logic layer to interpret creative intent and expand it into a concrete video plan before any generation happens.
@@ -28,6 +30,8 @@ These presets power Sora 2 Trends, which lets creators generate trend-accurate v
 
 Compared to Higgsfield’s earlier baseline, videos generated through this system show a 150% increase in share velocity and roughly 3x higher cognitive capture, measured through downstream engagement behavior.
 
+## Turning product pages into ads with Click-to-Ad
+
 Built on the same planning-first principles that guide the rest of the platform, Click-to-Ad grew out of the positive reception to Sora 2 Trends. The feature removes the “prompting barrier” by using GPT‑4.1 to interpret product intent and Sora 2 to generate videos.
 
 Here’s how it works:
@@ -43,6 +47,8 @@ A typical generation takes 2–5 minutes, depending on the workflow. Because the
 
 Since launching in early November, Click-to-Ad has been adopted by more than 20% of professional creators and enterprise teams on the platform, measured by whether outputs are downloaded, published, or shared as part of live campaigns.
 
+## Routing the right job to the right model
+
 Higgsfield’s system relies on multiple OpenAI models, each selected based on the demands of the task.
 
 For deterministic, format-constrained workflows, such as enforcing preset structure or applying known camera-motion schemas, the platform routes requests to GPT‑4.1 mini. These tasks benefit from high steerability, predictable outputs, low variance, and fast inference.
@@ -57,6 +63,8 @@ Routing decisions are guided by internal heuristics that weigh:
 - Machine-consumed versus human-facing outputs
 
 “We don’t think of this as choosing the best model,” says Yerzat Dulat, CTO and co-founder of Higgsfield. “We think in terms of behavioral strengths. Some models are better at precision. Others are better at interpretation. The system routes accordingly.”
+
+## Pushing the boundaries of AI video
 
 Many of Higgsfield’s workflows would not have been viable six months ago.
 

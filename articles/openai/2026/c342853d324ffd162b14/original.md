@@ -18,11 +18,15 @@ Attempting to leverage frontier intelligence to shape digital experiences posed 
 
 “Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship.”
 
+## Bringing OpenAI’s frontier intelligence to a brand’s digital world
+
 Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences. It combines three technical breakthroughs developed by Netomi: stream-based agentic systems, graph-structured digital world models, and primed reasoning.
 
 “Frontier AI opens the possibility of transforming the entire relationship between a company and its customers. Intelligence that once responded at isolated moments can now shape the experience continuously,” said Nikunj Handa, Head of Product, OpenAI API.
 
 He adds, “Netomi’s technical breakthroughs now make it possible for enterprises to bring OpenAI’s frontier intelligence to their whole digital experience within the constraints of the web.”
+
+## Giving enterprises control over their customers’ digital experience
 
 ADX Studio lets enterprises operate their entire digital presence as one intelligent system, continuously adapting to each customer under the brand’s direction.
 
@@ -36,11 +40,15 @@ Through Cortex, Netomi’s AI interface, teams use natural language to investiga
 
 Experience Simulator tests changes before deployment, comparing how experiences adapt to synthetic audiences with different histories, goals, and circumstances. Teams can use results to refine changes and plan live experiments.
 
+## Responding to customer signals in real time
+
 Netomi’s first breakthrough is its stream-based AI architecture.
 
 Turn-based AI is task-oriented. Customer messages and system responses unfold in a linear sequence of turns. A digital experience, however, is a multidimensional environment. Every element occupies a position in space, relative to every other element. A change in the prominence, placement, or behavior of one element reshapes how the customer perceives and interacts with the experience as a whole.
 
 To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events. As a customer explores, the runtime tracks which elements are visible, how they are arranged, and how the customer interacts with them. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s objectives.
+
+## Preparing brand context for live reasoning
 
 That architecture draws on Netomi’s second breakthrough: a graph-structured digital world model. The model represents a brand’s digital presence, with products, content assets, policies, and actions as distinct nodes. It can span millions of nodes and tens of millions of connections, capturing which content describes each product, which actions customers can take, and which policies govern them.
 
@@ -54,9 +62,13 @@ A self-driving car maps roads and traffic rules before a trip, then responds to 
 
 During the visit, the signals include New Year’s Eve being three days away, the shopper’s saved preference for matte finishes, and the shopper viewing two red lipsticks. Netomi combines those signals with its prepared understanding of the brand to feature a red-lip holiday look and prioritize matte shades available for delivery or pickup before the holiday.
 
+## Bringing voice and interactive elements to websites and apps
+
 Alongside this reasoning architecture, ADX Studio uses GPT‑Live to support spoken exchanges directly within a brand’s digital experience. OpenAI’s Intelligent UI can render interactive elements so customers can evaluate options and make selections within the page as Netomi adapts the broader experience.
 
 Netomi envisions recommending new interface elements that reflect a brand’s values, voice, and visual identity. Over time, enterprises could authorize real-time generation and rendering within the same brand policies and runtime controls, without advance review.
+
+## A blueprint for the agentic web
 
 With these breakthroughs, Netomi brings OpenAI’s intelligence to entire digital experiences within the web’s latency and cost constraints. Netomi offers enterprises a blueprint for exercising collective judgment and acting on it across millions of customer relationships in real time.
 

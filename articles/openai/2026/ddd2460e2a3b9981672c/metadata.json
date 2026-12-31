@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:37.019Z",
+  "sitemap_lastmod": "2026-12-30T15:55:46.415Z",
   "title": "Warp’s big bet on building open source with GPT‑5.5",
   "published_at": "2026-05-27",
-  "last_attempt_at": "2026-12-09T00:46:30+00:00",
+  "last_attempt_at": "2026-12-31T03:48:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/warp",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "6476c82dc3c9cf3c5602d12e9510fd2baf2efae27945206c8bc4e73ce01e742e",
-  "word_count": 1043,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "In internal benchmarks, GPT‑5.5 used 30% fewer tokens per agentic coding task than GPT‑5.4",
-    "productivity": "agents now co-create around 90% of the company’s pull requests"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4ce88ac3cc1b770ecf1f69eeb91187741cc5a4b7f124eadccc9c10a9500c0c72",
+  "word_count": 957,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/warp",
-  "last_checked_at": "2026-12-09T00:46:36+00:00",
+  "last_checked_at": "2026-12-31T03:48:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:32+00:00",
-  "content_updated_at": "2026-11-13T05:12:32+00:00",
+  "content_updated_at": "2026-12-31T03:48:25+00:00",
   "path": "articles/openai/2026/ddd2460e2a3b9981672c",
   "feed_published_at": "2026-05-27",
-  "classification_input_hash": "58167723f5e76523bb6736f38ca18528529887ba01556869c5ae6b070e882e67",
   "aliases": [],
   "resource_links": [
     {

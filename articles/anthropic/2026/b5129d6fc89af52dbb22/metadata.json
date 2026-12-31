@@ -11,7 +11,7 @@
   ],
   "title": "Introducing Claude Ship",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:28+00:00",
+  "last_attempt_at": "2026-12-31T03:48:12+00:00",
   "published_at": "2026-11-23",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -21,26 +21,19 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
-  "word_count": 1451,
+  "content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
+  "word_count": 1332,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/introducing-claude-ship",
-  "last_checked_at": "2026-11-30T04:22:29+00:00",
+  "last_checked_at": "2026-12-31T03:48:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a PR.",
-    "productivity": "They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-24T06:01:18+00:00",
-  "content_updated_at": "2026-11-25T00:42:49+00:00",
-  "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
-  "classification_input_hash": "75b26810f34b08afbaa342e31be20359293337900523dd95445901ad295d0646"
+  "content_updated_at": "2026-12-31T03:48:13+00:00",
+  "path": "articles/anthropic/2026/b5129d6fc89af52dbb22"
 }

@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/bytedance/README.md)
 
-共 **72 篇中文摘要**。
+共 **71 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,19 +12,18 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 64 |
+| [大模型技术与能力](llm.md) | 63 |
 | [办公与生产力](productivity.md) | 5 |
 | [生物医药与生命科学](life-sciences.md) | 2 |
 
 ## 按年份浏览
 
-[2026（21）](by-year/2026.md) · [2025（47）](by-year/2025.md) · [2024（4）](by-year/2024.md)
+[2026（20）](by-year/2026.md) · [2025（47）](by-year/2025.md) · [2024（4）](by-year/2024.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;29 | [字节跳动 Seed 发布 SeedWorld 1.0 Preview 可编程世界模型](../../../articles/bytedance/2026/6d0ffffa981d5973f6cc/README.md) | [↗](https://seed.bytedance.com/en/blog/world-model-seedworld-launch) |
 | 2026&#8209;12&#8209;14 | [Seed3D 3.0 发布：几何精度可选、多视角参考与部件级精修](../../../articles/bytedance/2026/d4187e1b1389214d5fe4/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83) |
 | 2026&#8209;11&#8209;30 | [字节Seed Audio 1.5发布：面向专业制作的音频生成模型](../../../articles/bytedance/2026/10c49621256034fe046c/README.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) |
 | 2026&#8209;11&#8209;16 | [Seed STEM 计划分子逆合成挑战赛启动公告](../../../articles/bytedance/2026/7aff43f6462563ef8693/README.md) | [↗](https://seed.bytedance.com/zh/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8) |
@@ -36,3 +35,4 @@
 | 2026&#8209;07&#8209;20 | [Seed Audio 1.0统一生成完整声音场景](../../../articles/bytedance/2026/f2216746044e84e66614/README.md) | [↗](https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model) |
 | 2026&#8209;07&#8209;08 | [Seedream 5.0 Pro：信息图生成与交互式精确编辑](../../../articles/bytedance/2026/fbaad63d3a07d36c29f5/README.md) | [↗](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) |
 | 2026&#8209;07&#8209;07 | [EdgeBench：长时环境学习评测与经验缩放规律](../../../articles/bytedance/2026/b5a78c513b9beb66239a/README.md) | [↗](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law) |
+| 2026&#8209;06&#8209;23 | [Seed2.1：面向工作流的智能体、编码与多模态升级](../../../articles/bytedance/2026/3dca707bb39947f4b312/README.md) | [↗](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) |

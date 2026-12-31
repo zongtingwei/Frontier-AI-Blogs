@@ -34,6 +34,8 @@ In banking, resolving a customer issue is rarely simple. Cases like fraud or blo
 
 “We needed three things simultaneously: accuracy at instruction-following, low hallucination rates, and function-calling reliability, all under voice latency constraints. OpenAI was the only provider that passed on all three.”
 
+## Moving from SOPs to real-time systems
+
 In banking, customer interactions are governed by standard operating procedures (SOPs) that define what should happen at each step.
 
 A typical customer interaction might look like this:
@@ -59,6 +61,8 @@ Internally, the system is composed of specialized skills orchestrated by a centr
 
 For every interaction, 15+ guardrail systems run in parallel to ensure conversations stay within defined procedures and compliance boundaries, including financial advice detection, vulnerability signals, complaints, and attempts to bypass verification or access sensitive data.
 
+## Proving reliability in high-risk environments
+
 Financial institutions don’t deploy systems like this on faith. They need to see, step-by-step, that it behaves correctly under real-world conditions.
 
 “You have to architect from the ground up for no hallucinations,” says Antoniou. “That needs to be the guiding principle as you’re building.”
@@ -72,6 +76,8 @@ Gradient Labs also gives teams control over how the system is introduced. They a
 Before going live, customers can simulate conversations to review how the system responds across different scenarios, building confidence that it behaves as expected.
 
 Deployment typically begins with a small percentage of traffic, with continuous monitoring and automated checks flagging conversations that may require human review. Over time, coverage expands as the system demonstrates consistent performance.
+
+## Showing impact on day one, and the path ahead
 
 Gradient Labs’ customers report CSAT scores as high as 98%, in some cases outperforming their best human agents. Most deployments start with over 50% resolution rates on day one, even for complex workflows like disputes, account verification, and fraud.
 

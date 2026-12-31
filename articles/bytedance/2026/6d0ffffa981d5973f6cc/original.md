@@ -18,16 +18,16 @@ Key features of SeedWorld include:
 
 SeedWorld 1.0 Preview is now available to invited enterprise partners and will gradually expand access based on feedback. Click the links below to learn more about the SeedWorld 1.0 Preview model and join the waitlist.
 
-Model page:  [https://seed.bytedance.com/seedworld](https://seed.bytedance.com/seedworld)
+Model page: [https://seed.bytedance.com/seedworld](https://seed.bytedance.com/seedworld)
 
 
-### **World building and interaction with SeedWorld: independent control over viewpoint, motion, and events**
+# **World building and interaction with SeedWorld: independent control over viewpoint, motion, and events**
 
 With SeedWorld, you can sketch out a world from a single prompt or image, place 3D views, objects, and cameras in space and time, and decide when each element appears. SeedWorld brings the world to life: It renders scenes accurately from different viewpoints, recreates events and motion, simulates how the scene unfolds, and generates ambient sound, dialogue, and music in parallel.
 
 SeedWorld supports a range of world-building and interaction features, and the viewpoint, motion, and events in a scene can all be controlled independently.
 
-### **Create 4D worlds from 3D layouts**
+## **Create 4D worlds from 3D layouts**
 
 SeedWorld can build worlds from images, videos, sketches, and 3D shapes. Given a 3D layout and motion trajectories, it can link multiple static scenes to create a 4D world that unfolds over time. In this example, a boy steps through a picture frame into one famous painting after another. Scenes once frozen on canvas become three-dimensional spaces that can be explored.
 
@@ -46,7 +46,7 @@ SeedWorld can go a step further by freezing the world at a chosen moment while t
 SeedWorld holds the scene still in time while rendering it faithfully from novel viewpoints.
 
 
-### **Flexible real-time interaction and a responsive world**
+## **Flexible real-time interaction and a responsive world**
 
 Within the same interaction, SeedWorld can respond to continuous keyboard and mouse operations as well as natural-language instructions. For example, you can first use the keyboard to move a character across a tabletop, and once it reaches a teacup, instruct it in one sentence to grab the tea bag string and climb to the rim of the cup.
 
@@ -58,7 +58,7 @@ In a single continuous interaction, the keyboard controls the character's moveme
 The blue curve is the path the user dragged within the frame.
 
 
-### **Maintaining physics, memory, and audio-visual consistency during interaction**
+## **Maintaining physics, memory, and audio-visual consistency during interaction**
 
 In actual interaction, the user only needs to specify one action, and SeedWorld can simulate physical phenomena such as gravity, inertia, and collisions on its own, inferring how the action affects the surrounding environment. For example, when a ball lands on a trampoline, the trampoline mat sinks upon the impact, and its deformation, in turn, affects the ball's rebound.
 
@@ -82,7 +82,7 @@ To further quantify SeedWorld's world-building and interaction capabilities, we 
 Data as of December 15, 2026. Scores are reported in each benchmark's original units.
 
 
-### **Applying SeedWorld: from content creation to embodied AI**
+# **Applying SeedWorld: from content creation to embodied AI**
 
 With SeedWorld, creators can more easily bring their ideas to life in fields such as design, gaming, and AR, and explore entirely new content formats.
 

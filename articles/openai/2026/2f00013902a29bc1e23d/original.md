@@ -12,9 +12,13 @@ As models become more capable, their economics are changing just as quickly. Bet
 
 “For the first time, you'll get access to an amazing experience where you can build applications, build agents, build all sorts of software in Free Mode. And that's powered by GPT-5.6 Luna.”
 
+## Making capable models available at scale
+
 For Replit, model cost was one of the final barriers to making software creation widely accessible. GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available to millions of users.
 
 “Thanks to OpenAI and the price cuts that you made recently, you made it possible for us to offer it to millions of users in Free Mode.”
+
+## Helping anyone shape an idea before they build
 
 With Replit Free Mode, users can get fast, accurate answers, suggestions, feedback, and analysis in seconds without consuming usage. Because Agent understands the full context of a user's projects, it can help them plan, ideate, shape, optimize, and explore ideas before they move into Build Mode.
 

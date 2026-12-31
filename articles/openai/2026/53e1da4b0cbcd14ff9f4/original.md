@@ -36,6 +36,8 @@ In the process, Cisco helped shape Codex into something fundamentally different 
 
 "I’ve loved discovering new opportunities to integrate Codex into Cisco's enterprise software lifecycle workflows. Collaborating with the OpenAI team to get Codex enterprise production ready has been rewarding as well."
 
+## Building AI Defense with Codex
+
 Cisco’s work on AI Defense shows what that model can look like in practice. AI Defense is Cisco’s end-to-end AI security solution that protects against safety and security risks introduced by AI.
 
 Codex was used by Cisco’s team to write the majority of AI Defense and **nearly every new feature** that Cisco is building.
@@ -46,6 +48,8 @@ This work also reflects Cisco’s broader role in advancing AI security. Cisco i
 
 Cisco also used Codex to help build their Defense Squad, an open-source tool that moved from ideation to the developer community in under one week.
 
+## Evaluating agentic AI in complex codebases
+
 Cisco already runs a mature engineering organization with multiple AI initiatives in flight. What made Codex compelling wasn’t code completion or surface-level automation, but **agency**. Codex demonstrated the ability to:
 
 - Understand and reason across **large, interconnected repositories**
@@ -54,6 +58,8 @@ Cisco already runs a mature engineering organization with multiple AI initiative
 - Operate within existing **review, security, and governance frameworks**
 
 By working directly with OpenAI, Cisco engineers were able to give feedback on how these capabilities behaved in real environments, shaping areas like workflow orchestration, security controls, and support for long-running engineering tasks—all of which are critical for enterprise use.
+
+## Using Codex for critical engineering workflows
 
 Once Codex was embedded into everyday engineering work, teams began applying it to some of their most challenging and time-consuming workflows:
 
@@ -64,6 +70,8 @@ Once Codex was embedded into everyday engineering work, teams began applying it 
 **Framework migrations in days, not weeks**: When Splunk teams needed to migrate multiple UIs from React 18 to 19, Codex handled the bulk of repetitive changes autonomously, compressing weeks of work into days and allowing engineers to concentrate on judgment-heavy decisions.
 
 “The biggest gains came when we stopped thinking about Codex as a tool and started treating it as part of the team. We use Codex to generate and follow a plan document, allowing the reviewing team to more easily understand both the process and the code generated.”
+
+## Shaping Codex’s roadmap for the enterprise
 
 Cisco provided continuous feedback from real production use that helped OpenAI accelerate Codex’s readiness for large enterprises—particularly in areas like compliance, long-running task management, and integration with existing development pipelines.
 

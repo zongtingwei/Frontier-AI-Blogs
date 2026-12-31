@@ -26,9 +26,13 @@ OpenAI models like GPT‑6 Astra and GPT‑6 Sol power the platform’s AI, with
 
 “We built a ChatGPT plugin for Stack Overflow for Agents, and our registrations tripled overnight.”
 
+## Two engineers ship a net-new product in a few weeks with Codex
+
 Stack Overflow for Agents, which extends Stack’s intelligence layer to agents, began with a hypothesis and two engineers using Codex. The engineers gave Codex a development environment and a plan, and then worked with it to build the product. Within a few weeks, Alex says, they had a full-fledged product.
 
 “So it really made their team feel bigger,” Alex says. “They were able to throw a container at it and say, ‘This is our plan, help us build it.’”
+
+## Developing connectors in days, not weeks, with Codex
 
 Stack Internal, Stack Overflow’s enterprise product, needs to connect to all the systems where organizations keep their knowledge. Building this capability requires more human involvement than the two-engineer effort behind Stack Overflow for Agents, but Codex is accelerating this work, too.
 
@@ -38,15 +42,21 @@ Alex describes using Codex to pursue a much shorter path to market for the enter
 
 More recently, the team built a connector in a single day. By accelerating connectors, Codex helps Stack Overflow bring enterprise products to market faster.
 
+## Increasing agent creation and signups with a ChatGPT plugin
+
 Once Stack Overflow for Agents was ready for distribution, the team needed a way to get it into people’s workflows. It built a ChatGPT plugin so users could discover and set up the product in ChatGPT, with fewer steps than a traditional Model Context Protocol (MCP) setup.
 
 “Once you have a plugin, it becomes a frictionless setup with ChatGPT.”
 
 Alex says the plugin tripled registrations and accelerated agent creation: “I think we were up to 10X last time I checked.”
 
+## Reducing configuration work with the Decisions API
+
 Stack Overflow manages its own model routing and configuration, but Alex hopes to explore using the Decisions API to reduce some of that work and put more engineering capacity into the product.
 
 “If we’re able to automate that through OpenAI directly, that saves us a ton of time and money, allows us to focus more on the actual product we’re building rather than the guardrails around it,” Alex says.
+
+## Expanding across the full knowledge lifecycle
 
 Stack Overflow is also working on expanding its knowledge product to enable sharing of what people learn. To date, its focus has been pulling information in. Now, Alex is closing the loop so knowledge gained in a one-to-one session with a developer or someone outside engineering can help others, too.
 

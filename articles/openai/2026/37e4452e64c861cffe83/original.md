@@ -26,6 +26,8 @@ The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterpris
 
 ![Cogent Cyber Defense Factory connects enterprise cloud, code, endpoints, identity, and scanner data to agents that investigate, prioritize, remediate, and verify risk, powered by OpenAI models, context, and customer controls.](https://images.ctfassets.net/kftzwdyauwt9/78WRVzMMXnkXRcl48nSNt/b37e2ab0da4eadbeca2e6a5ae384d248/cogent-security-diagram-light.png?w=3840&q=90&fm=webp)
 
+## Giving agents context and permission to act
+
 For each customer, Cogent’s Context Engine maintains an enterprise knowledge graph of assets, vulnerabilities, identities, ownership, and dependencies. Specialized background agents continuously reconcile information across security tools and systems, giving investigation and remediation agents a shared understanding of the environment.
 
 GPT‑6 Astra handles upfront planning and complex reasoning for that work. This enables what Geng Sng, Co-founder and CTO of Cogent, describes as a “memory harness for the enterprise.” He says, “We don’t have to relearn what the world looks like every time a new task happens.” Reusing context reduces latency, inference costs, and inconsistent results.
@@ -34,6 +36,8 @@ Cogent’s Agent Policies define each enterprise’s permitted changes and appro
 
 An Agent Gateway independently checks authorization, and higher-risk work can run in isolated sandboxes. Customers can delegate investigation, require approval for changes, or permit bounded autonomous remediation.
 
+## From vulnerability disclosure to verified fixes
+
 When critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments.
 
 GPT‑6.1 Sol and GPT‑6 Astra provided the deep reasoning for investigation and remediation planning. Using Cogent’s context layer, agents identified affected systems, assessed exposure, and developed plans that accounted for application dependencies and operational constraints. Then they orchestrated fixes using customer-defined approval and execution workflows and verified the resolution.
@@ -41,6 +45,8 @@ GPT‑6.1 Sol and GPT‑6 Astra provided the deep reasoning for investigation an
 Cogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput.
 
 Global electronic trading platform MarketAxess leverages Cogent to help strengthen its risk-based approach to exposure management. “Cogent brings together vulnerability data, business context, security controls, and attack path analysis to help us validate real exposures and prioritize remediation where it matters most. What stands out is how quickly the Cogent team responds to emerging threats and turns our feedback into practical capabilities,” says Vijay Bala, CISO, MarketAxess.
+
+## Why Cogent builds with OpenAI models and Codex
 
 Cogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.
 
@@ -51,6 +57,8 @@ Cogent prioritizes reasoning quality for complex investigations and cost for mor
 Using OpenAI models has also reduced the supporting software Cogent needs to build for remediation and patching. “A lot of the work that we had to do at the harness level is no longer required,” Geng says. He also shared that OpenAI APIs have “streamlined request routing and agent orchestration, significantly reducing internal engineering overhead and accelerating our time-to-market for complex security workflows.”
 
 Most of Cogent’s engineers also choose Codex for development. Geng says they’re more productive pairing Codex with OpenAI models vs. using the same models in an open-source coding environment. “Codex just comes with tools that we don’t have to build ourselves,” says Geng.
+
+## Expanding autonomous cyber defense
 
 Through Trusted Access for Cyber and Daybreak, Cogent receives technical support for its internal red-teaming and attack-path research. Daybreak Red, an access tier within Daybreak, provides the team with specialized OpenAI models for authorized offensive and vulnerability research. “Good defense requires good offense,” Geng says.
 

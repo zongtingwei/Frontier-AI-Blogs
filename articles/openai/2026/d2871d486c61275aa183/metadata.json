@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:55:30.204Z",
+  "sitemap_lastmod": "2026-12-30T15:55:45.279Z",
   "title": "V7 cuts costs 78% while boosting accuracy with GPT‑5.6 Luna",
   "published_at": "2026-09-21",
-  "last_attempt_at": "2026-12-09T00:45:57+00:00",
+  "last_attempt_at": "2026-12-31T03:48:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/v7",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "0bb146ebe15354eb543d17bb2bea7bdfac1c7672b40faf7ee489838892d1b61b",
-  "word_count": 1381,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "V7 tests new models against a continuously maintained benchmark suite covering citation accuracy, extraction quality across hundreds of document types, answer correctness, instruction following, latency, cost",
-    "productivity": "V7 Go uses GPT‑5.6 Luna to extract information from millions of files and organize it in the Context Graph"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "2564efd9fa70b6833c4d1303eace6b362c6fa579cb7858e53ad0194f856d9d93",
+  "word_count": 1384,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/v7",
-  "last_checked_at": "2026-12-09T00:46:03+00:00",
+  "last_checked_at": "2026-12-31T03:48:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:04+00:00",
-  "content_updated_at": "2026-11-13T05:12:04+00:00",
+  "content_updated_at": "2026-12-31T03:48:21+00:00",
   "path": "articles/openai/2026/d2871d486c61275aa183",
   "feed_published_at": "2026-09-21",
-  "classification_input_hash": "f96cf5c55b75b106f86626c05478bdd53d3f82956f2a29e0689637c296e1ff3c",
   "aliases": [],
   "resource_links": [
     {

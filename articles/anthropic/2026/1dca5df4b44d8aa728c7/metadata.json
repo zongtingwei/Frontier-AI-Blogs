@@ -11,7 +11,7 @@
   ],
   "title": "The enterprise guide to securing coding agents",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:29+00:00",
+  "last_attempt_at": "2026-12-31T03:48:13+00:00",
   "published_at": "2026-11-23",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -28,26 +28,19 @@
     }
   ],
   "language": "en",
-  "content_hash": "12efc7fbe7e8615597735de26512bdc01c5ef75e12ff22e01eadc7986ec9e173",
-  "word_count": 4053,
+  "content_hash": "dfd94b67387d828a526cbbc3970fb8a0bf1ca567bd8ce77a7a73c3b75eb2ecd7",
+  "word_count": 3717,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-  "last_checked_at": "2026-11-30T04:22:30+00:00",
+  "last_checked_at": "2026-12-31T03:48:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Alignment training teaches Claude to refuse malicious requests and favor cautious actions.",
-    "productivity": "Coding agents likely write code and open pull requests at your organization already."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-24T06:01:21+00:00",
-  "content_updated_at": "2026-11-24T06:01:21+00:00",
-  "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7",
-  "classification_input_hash": "9310e68f2f2f7139344bb12edc383349a6409aab0e17ff455167a555ee0a94af"
+  "content_updated_at": "2026-12-31T03:48:14+00:00",
+  "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7"
 }

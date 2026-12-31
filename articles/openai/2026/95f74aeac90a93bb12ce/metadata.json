@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-08T23:56:00.140Z",
+  "sitemap_lastmod": "2026-12-30T15:55:47.814Z",
   "title": "Model ML completes finance work more efficiently with GPT‑5.6 Sol",
   "published_at": "2026-08-10",
-  "last_attempt_at": "2026-12-09T00:46:15+00:00",
+  "last_attempt_at": "2026-12-31T03:48:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/model-ml",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4561e36fa4d9c1d631cad33a4824b0f3669a130825b74bf69ceb3dc89ca92283",
-  "word_count": 1195,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "GPT‑5.6 Sol completed the PowerPoint workflow in 100% of test cases, compared with 76% for Opus 5",
-    "productivity": "a bespoke tearsheet that took an analyst about an hour to assemble now takes about five minutes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "afa9f7c5c34ee1bcd21bead7c34b93cf91fd435e1da121e7d3ed6b681d97cf07",
+  "word_count": 1610,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/model-ml",
-  "last_checked_at": "2026-12-09T00:46:20+00:00",
+  "last_checked_at": "2026-12-31T03:48:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:47+00:00",
-  "content_updated_at": "2026-11-13T05:09:47+00:00",
+  "content_updated_at": "2026-12-31T03:48:24+00:00",
   "path": "articles/openai/2026/95f74aeac90a93bb12ce",
   "feed_published_at": "2026-08-10",
-  "classification_input_hash": "3a165c02efb980cd038b039a4a139f1ce4a50e875102eabb2e399da0163610f8",
   "aliases": [],
   "resource_links": [
     {

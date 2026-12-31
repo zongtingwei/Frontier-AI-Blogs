@@ -30,6 +30,8 @@ But traditional language education fell short. Despite years of study, the found
 
 [<u>Praktika</u>(opens in a new window)](https://praktika.ai/) was built to close that gap. It’s a language learning app designed to help people build real-world fluency through daily conversations, with personalized AI tutors who guide them through interactive, goal-based lessons. Users include students preparing for exams, professionals working on job-related language skills, and immigrants building new lives in foreign countries.
 
+## Building a multi-agent tutoring system that adapts and improvises
+
 As the product matured, Praktika moved beyond a single-model architecture into a multi-agent system designed to mirror how real tutors adapt lessons in real time.
 
 **Lesson Agent** is the primary conversation agent, interacting with learners as the tutor. Running on GPT‑5.2, it blends tutor personality, lesson context, learner goals, and recent conversations to deliver lessons that feel natural and unscripted. This is the point where the system starts to feel like a real tutor rather than a scripted experience.
@@ -44,6 +46,8 @@ All agents share access to a persistent memory layer that stores learner goals, 
 
 “The system can switch to a completely different exercise if the learner isn’t feeling it,” says Turaev. “That brings the magic back. It starts to feel much closer to a real human tutor.”
 
+## Making AI conversations feel like a live exchange
+
 For conversational learning to feel natural, memory has to work the way it does in real life. Praktika’s memory layer retrieves relevant context only *after* the learner finishes speaking. That allows the tutor to respond to what was just said, not what it anticipated.
 
 “If a learner makes a mistake right now, the tutor responds to *that mistake*, not one from yesterday,” says co-founder and CEO Adam Turaev. “That timing difference is subtle, but it’s what makes the interaction feel attentive instead of robotic.”
@@ -51,6 +55,8 @@ For conversational learning to feel natural, memory has to work the way it does 
 Speech recognition plays a similar role. Language learners hesitate, restart sentences, and pronounce words imperfectly. Praktika uses Transcription API to handle fragmented, accented, and non-native speech more reliably than traditional systems trained on fluent speech. That lets learners focus on communicating without being penalized for their beginner status.
 
 Together, memory timing and speech recognition form a single loop: listen carefully, recall the right context, and respond immediately.
+
+## Turning model improvements into more effective learning experiences
 
 Early versions of Praktika’s product paired expressive avatars with rule-based NLP and the first davinci models, but conversations still felt constrained. With the release of GPT‑3.5, the team experienced its first major breakthrough.
 
@@ -63,6 +69,8 @@ As Praktika evaluated newer models, GPT‑4.1 proved to be the strongest fit acr
 Those improvements translated directly into user and business results. After introducing their new long-term memory system, Praktika saw a 24% increase in Day-1 retention and doubled revenue in just a few months.
 
 More recently, Praktika began using GPT‑5.2 models to power its architecture. GPT‑5.2 now powers the primary conversation agent, while GPT‑5.2 Pro handles supervisory reasoning and GPT‑5 mini supports continuous progress tracking. Together, these models allow the system to reason in parallel, balancing conversation quality, pedagogy, and efficiency at scale.
+
+## What’s next
 
 Today, Praktika supports millions of learners across nine languages, with more on the way. With its agentic foundation in place, Praktika is now focused on expanding what an AI tutor can understand, remember, and create alongside each learner.
 

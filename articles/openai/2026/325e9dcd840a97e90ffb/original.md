@@ -24,9 +24,13 @@ In game development, a model needs to do more than write code. It must reason ab
 
 “GPT-6 Astra is much better at reasoning about space and positioning elements in a way that makes sense. Also, its vision capabilities seem to be improved. We also saw improvements in UI responsiveness in game engines.”
 
+## Building three playable worlds from one grey box
+
 Using GPT‑6 Astra, the Playco team created an unthemed grey box prototype from simple primitives, and then made a few iterations on gameplay and creative details. From that shared foundation, the team developed three themed game prototypes. Playco says GPT‑6 Astra produced all three in one go.
 
 Most prototypes also worked on the first take. “With Astra, the first prototype was already strong. The only changes we needed to make were based on our gameplay preferences,” said Joao Vieira, Lead Product Engineer. One cyberpunk version needed a performance fix, but the rest came together without additional iteration.
+
+## Cutting manual fixes in half
 
 With the previous model, Playco’s initial grey box was less polished. Prompting the model to correct it eventually became counterproductive, so engineers had to step in and fix the game by hand. With GPT‑6 Astra, Playco reports 50% fewer manual fixes.
 

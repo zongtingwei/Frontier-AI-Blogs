@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-12-16T04:37:10+00:00",
-  "last_checked_at": "2026-12-16T04:37:10+00:00",
+  "last_checked_at": "2026-12-31T03:49:39+00:00",
   "resources": [],
   "discovered_via": [
     "https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning"

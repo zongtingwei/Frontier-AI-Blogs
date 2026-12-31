@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 75 篇中文摘要。
+共 74 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 43 |
+| [2026](#2026) | 42 |
 | [2025](#2025) | 15 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 1 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 43 篇博客</summary>
+<summary>查看 42 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -44,11 +44,10 @@
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 4 篇</summary>
+<summary><strong>2026-10</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;23 | [Anima 借助 GPT‑6 与 GPT‑Live 帮助诊所将电话等待时间缩短至少 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) | [↗](https://openai.com/index/anima) |
 | 2026&#8209;10&#8209;21 | [OpenAI、PerturbAI 与 Scripps 用数千个 AI 代理并行分析小鼠全脑 CRISPR 数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
 | 2026&#8209;10&#8209;20 | [OpenAI 收购 Orchestra Bio：面向生物医药的药物开发协调平台](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.md) | [↗](https://openai.com/index/openai-to-acquire-orchestra-bio) |
 | 2026&#8209;10&#8209;15 | [Rosalind Academic Plan：面向学术实验室的 GPT-Rosalind 使用计划介绍](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) |

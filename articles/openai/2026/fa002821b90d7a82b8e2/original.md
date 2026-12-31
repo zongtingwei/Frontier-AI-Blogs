@@ -20,6 +20,8 @@ Parloa runs these interactions end to end, handling everything from simple routi
 
 “The models only matter if they work in production. We work closely with OpenAI on how to make the models fast and reliable enough for real-time conversations.”
 
+## Designing AMP for enterprise builders
+
 Parloa’s Agent Management Platform (AMP) is designed for business users and subject matter experts to be able to build AI agents without writing code.
 
 “With AMP, we can have subject matter experts from different business units actually build the agents and connect the APIs in a much leaner and simpler way,” says O’Reilly.
@@ -48,6 +50,8 @@ At the same time, the platform incorporates deterministic controls where reliabi
 
 Parloa uses models like GPT‑4.1, GPT‑5‑mini, and others to simulate realistic customer interactions before an agent ever goes live, then evaluates those interactions using a combination of LLM-as-a-judge and deterministic rules. This allows teams to test edge cases, iterate quickly, and validate performance before exposing customers to failure.
 
+## An evaluation-first approach
+
 Parloa works primarily with large enterprises, where consistency matters as much as capability.
 
 “When a new model comes out, we run our benchmarking suite against it,” says Matthäus Deutsch, Senior Applied Scientist. “It’s very important for us that things do not only work in theoretical benchmarks but in actual real use cases.”
@@ -61,6 +65,8 @@ These evaluations determine which models are ready for production. Only models t
 As a result, systems behave predictably in production, even at scale. Across millions of customer interactions, most conversations are resolved without friction. Even when calls are routed to human agents, escalation is rarely driven by failure. In one deployment, a global travel company reduced requests for a human agent by 80%.
 
 This evaluation-first mindset has become a core differentiator, allowing Parloa to move quickly without sacrificing reliability in production.
+
+## Building for voice at global scale
 
 Voice introduces a different set of constraints than text-based chat. Every interaction runs through a low-latency pipeline: speech-to-text, model reasoning, and text-to-speech.
 
@@ -77,6 +83,8 @@ Parloa evaluates each component of the voice stack independently:
 From the beginning, these systems have been built for global deployment. Benchmarks span multiple languages, with customers operating across regions worldwide. This multilingual rigor reflects both Parloa’s European roots and the expectations of enterprise customers, who require consistent performance across markets, not just in a single language or region.
 
 Today, Parloa’s agents handle millions of conversations across industries including retail, travel, and insurance, supporting use cases that range from support automation to revenue-generating flows such as teleshopping.
+
+## Changing tech for changing customer journeys
 
 Parloa sees customer service evolving into a fully multimodal experience.
 

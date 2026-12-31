@@ -20,6 +20,8 @@ The release of the GPT‑5.1 models marked a turning point, delivering major gai
 
 “GPT-5.1 gave us the steerability to finally express the characters we had in mind. It wasn’t just smarter—it was more faithful to the tone and personality we wanted to create.”
 
+## Designing for natural voice interactions
+
 Tolan’s architecture is shaped by the demands of voice. Voice users expect instant, natural responses, even when conversations shift midstream. Tolan had to respond quickly, track changing topics, and maintain a consistent personality without lag or tone drift.
 
 To feel natural, conversations required near-instant latency. Introducing OpenAI GPT‑5.1 and the Responses API cut speech initiation time by over 0.7 seconds—enough to noticeably improve conversational flow.
@@ -31,6 +33,8 @@ Equally critical was how the system handled context. Unlike many agents that cac
 This real-time reconstruction approach is both technically intensive and foundational to Tolan’s success.
 
 ![Flow diagram showing Tolan’s conversational loop. A “Recompute persona” step feeds four inputs, chat summary and recent raw messages, user and Tolan personas and other context, memory, and tone. These inputs combine to generate a Tolan response, which leads to a user response. The user response then drives two parallel processes: deriving an updated tone and extracting memories. Extracted memories update memory, updated tone feeds back into tone, and the conversation history is periodically re-summarized and compressed, looping back into the chat summary for the next turn.](https://images.ctfassets.net/kftzwdyauwt9/2KmVLcxFmx3GdYbvqyokt4/ed6e65c182e24ccf3c725b7c9f558520/Tolan_Chart_1_Light.png?w=3840&q=90&fm=webp)
+
+## Building memory and personality that hold together over time
 
 Context handling is important, but it wasn’t enough to keep conversations feeling coherent over time. To support long, nonlinear conversations, Tolan built a memory system that retains not just facts and preferences, but also emotional “vibe” signals—clues that help steer how a Tolan should respond.
 
@@ -48,6 +52,8 @@ Those changes added up to a more consistent and believable personality, which in
 
 ![Flow diagram illustrating how Tolan retrieves and refines memories during conversation. A user message (“I’m so excited for my trip this weekend”) triggers a step that synthesizes follow-up questions, such as upcoming trips, plans for a specific week, and user preferences. These questions are embedded and used to query a memory vector database, with results merged using mean reciprocal rank. The retrieved context informs Tolan’s response (“camping with Steven in Yosemite”). A later user message about a future trip to Iceland is stored as a new memory, then reflected on, clustered with related memories using embedding-based k-nearest neighbors, and compressed by combining, editing, and refining memories within each cluster.](https://images.ctfassets.net/kftzwdyauwt9/hSJM1UHJSW6cffyNiMM3R/49006fc4a8502951fdc7c4cadf1132dd/Tolan_Chart_2_Light.png?w=3840&q=90&fm=webp)
 
+## Tolan’s core principles for building natural voice agents
+
 As Tolan evolved, a few principles emerged that now guide how the team builds and evolves its voice architecture:
 
 - **Design for conversational volatility:** Voice conversations shift mid-sentence. Systems need to pivot just as quickly to feel natural.
@@ -56,6 +62,8 @@ As Tolan evolved, a few principles emerged that now guide how the team builds an
 - **Rebuild context every turn:** Don’t fight drift with bigger prompts. Regenerating context each turn keeps agents grounded as conversations meander.
 
 Together, these lessons form the foundation for Tolan’s next phase of innovation and set the direction for where voice AI is headed.
+
+## Expanding what’s possible with voice AI
 
 Since launching in February 2025, Tolan has grown to more than 200,000 monthly active users. Its 4.8-star rating and more than 100,000 App Store reviews highlight how well the system maintains consistency across long, shifting conversations. One reviewer noted, “They remember things we talked about two days ago and they bring it back into the conversation that we’re having today.”
 
