@@ -12,6 +12,19 @@ def test_yesterday_is_not_a_daily_scan(tmp_path):
     assert daily.stale_archive(tmp_path, datetime(2026, 12, 11, 16, 5, tzinfo=timezone.utc))
 
 
+def test_late_evening_check_does_not_suppress_morning_scan():
+    overnight = '2026-12-31T16:21:00+00:00'  # Jan 1, 00:21 in Beijing
+    before = datetime(2027, 1, 1, 0, 29, 59, tzinfo=timezone.utc)
+    first = datetime(2027, 1, 1, 0, 30, tzinfo=timezone.utc)
+    later = datetime(2027, 1, 1, 12, 30, tzinfo=timezone.utc)
+    assert job.current(overnight, at=before)
+    assert not job.current(overnight, at=first)
+    assert not job.current(overnight, at=later)
+    assert job.current('2027-01-01T08:30:00+08:00', at=later)
+    assert not job.current('2026-12-31T15:59:00+00:00', at=before)
+    assert not job.current(None, at=first)
+
+
 def test_require_all_six_current_report_sources(tmp_path):
     summary = dict(finished_at=now(), pending=0, pending_ids=[], source_errors=0)
     write_json(tmp_path / 'reports/model-report-sync.json', summary)

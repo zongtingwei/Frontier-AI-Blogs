@@ -20,8 +20,14 @@ REPORTS = {'openai', 'anthropic', 'google', 'qwen', 'tencent', 'bytedance'}
 PENDING = ('chinese_pending', 'english_pending', 'review_pending', 'classification_pending')
 
 
-def current(timestamp):
-    return bool(timestamp) and datetime.fromisoformat(timestamp).astimezone(ZONE).date() == datetime.now(ZONE).date()
+def current(timestamp, *, at=None):
+    """A delayed evening check after midnight must not replace the 08:30 scan."""
+    if not timestamp:
+        return False
+    local = (at or datetime.now(ZONE)).astimezone(ZONE)
+    checked = datetime.fromisoformat(timestamp).astimezone(ZONE)
+    first_run = local.replace(hour=8, minute=30, second=0, microsecond=0)
+    return checked.date() == local.date() and (checked >= first_run) == (local >= first_run)
 
 
 def blogs_ready(work):
