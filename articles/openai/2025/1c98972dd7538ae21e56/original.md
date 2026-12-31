@@ -12,6 +12,8 @@ AI Foundations focuses on providing workers with hands-on, real-world training o
 
 AI is a powerful productivity tool that can help people do more, learn faster, and unlock new kinds of work. But those gains only materialize when people have the skills to use the technology and when employers can find workers who know how to apply it. Our goal is to enable them to do so.
 
+## AI Foundations
+
 Our starting point is the AI Foundations course, which is designed to help users learn core, practical AI skills that apply across roles and industries. For the first time, a full learning experience is available directly inside ChatGPT, where learners can practice real tasks, receive feedback in context, and reflect on their work in a single environment. ChatGPT acts as the tutor, the practice space, and the feedback loop.
 
 As people complete AI Foundations, they’ll earn a certification verifying that they have job-ready AI skills. With additional courses and a hands-on project, they’ll build toward full OpenAI Certification. It’s a broader, more comprehensive credential that shows those skills in real-world settings and helps people grow in their current roles or move into new ones.
@@ -21,6 +23,8 @@ AI Foundations is launching through pilot programs with leading employers and pu
 Coursera, ETS, and Credly by Pearson will help ensure our courses and certifications meet high standards for learning design, psychometric rigor, and real-world impact, allowing learners to earn high-value and portable evidence of their skill development. We’ll work with our initial partners over the next couple of months to learn more about what worked well and what could be improved, and then to expand access to the course so more people can develop – and show potential employers—their new AI skills.
 
 As more young people enter a workforce increasingly shaped by AI, we’re giving college students in the ChatGPT Lab early access to AI Foundations. We are also piloting certifications with Arizona State University and the California State University system staff, faculty, and students to create pathways for students to hone their AI skills and showcase them to employers as they enter the job market.
+
+## ChatGPT Foundations for Teachers
 
 Alongside AI Foundations, we’re also launching a [ChatGPT Foundations for Teachers(opens in a new window)](https://www.coursera.org/learn/chatgpt-foundations-for-teachers/) course. [<u>Three in five</u>(opens in a new window)](https://news.gallup.com/poll/691967/three-teachers-weekly-saving-six-weeks-year.aspx) teachers already use an AI tool, with many relying on it to save time, personalize classroom materials and lesson plans while also providing better support to their students. Teachers also play a central role in helping students and families learn how to use AI tools effectively, confidently, and responsibly.
 

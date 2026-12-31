@@ -3019,21 +3019,24 @@
     }
   },
   "aae21d8eeec522a780bc": {
-    "input_hash": "cda11c99d4c6100994bda42804537e670d6a5e3dbfcaeec5f783d9771d1a16d7",
-    "source_content_hash": "173b3467ef6db7299a8c987352a920238ad56bf4ecf4ff603b6f93d056112a4b",
+    "input_hash": "3dd47ae6733774a6c3b02dcea49462a09564b721523be8acf6aca61bc4ab929e",
+    "source_content_hash": "cbeea4167aea8ce44f2affb5c7ab126758a1f1d9448ec3fa3db2b0986965e86f",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:33+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "aae21d8eeec522a780bc",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "evidence": {
-        "llm": "Higgsfield routes requests to GPT‑5, where deeper reasoning and multimodal understanding outweigh latency or cost considerations."
+        "llm": "the platform routes requests to GPT‑4.1 mini. These tasks benefit from high steerability, predictable outputs, low variance, and fast inference.",
+        "productivity": "using GPT‑4.1 to interpret product intent and Sora 2 to generate videos."
       },
-      "reason": "Centrally about multimodal generative model capabilities and model-routing design (GPT-4.1, GPT-5, Sora 2) for video generation. Creative content production is not an office/work productivity workflow; no life-sciences content."
+      "reason": "Confirmed: substantial model routing, inference, and multimodal generation detail (llm) plus concrete video/marketing production workflows (productivity). No life-sciences content."
     }
   },
   "c656f0e8a5153e575368": {
@@ -3455,12 +3458,13 @@
     }
   },
   "53e1da4b0cbcd14ff9f4": {
-    "input_hash": "abdbc083346f4ded4acfed7d7f6106ec48e2f112b3ac2e2fc98efe50fbfdc3f1",
-    "source_content_hash": "cf241a26287333f2a00eb06bc0b0a3130adb4cf6d1cd95c2c78f13918b24f560",
-    "model": "glm-5.3-flash",
+    "input_hash": "b28b4ae88af74e6ba5c91b7e81358668aa36cdb36207e4f5da99f28ed17f3c3e",
+    "source_content_hash": "eb633a23f8b002b3698458d147223f29d19349bf77b4ea5212bb0c67f62bd150",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:34+00:00",
+    "checked_at": "2026-12-31T05:34:27+00:00",
     "result": {
       "article_id": "53e1da4b0cbcd14ff9f4",
       "tags": [
@@ -3471,7 +3475,7 @@
         "llm": "Execute real workflows through **CLI-based, autonomous compile-test-fix loops**",
         "productivity": "Using Codex-CLI, Cisco automated defect repair with iterative, agentic execution on large-scale C/C++ codebases."
       },
-      "reason": "Central discussion of Codex agentic capabilities at enterprise scale (repo reasoning, feedback shaping the tool) plus concrete software development gains: build optimization, defect remediation, migrations."
+      "reason": "The article substantively examines Codex’s agentic capabilities in complex repositories and details concrete software-development workflows, including defect remediation, build optimization, and framework migrations. It contains no life-sciences subject."
     }
   },
   "687d02cff737b9059cad": {
@@ -10869,21 +10873,22 @@
     }
   },
   "1c98972dd7538ae21e56": {
-    "input_hash": "8b1a40e460403c33c5bd2b5e5cb6c3915d7427fc2b5da07201bdafdc2a928a8f",
-    "source_content_hash": "bba7e351396fecc8be0e6c51559ea7f73cb8ebd216b631cfd4ba702e97255f38",
+    "input_hash": "35759a4dae395999eaf4da3b63aeb29d072e9e741a19275f2a522233ed27242d",
+    "source_content_hash": "68e6ba1592c24cda3a4690aa42a26a6db23205f90f80b9d8267141d4475e4696",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:52+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "1c98972dd7538ae21e56",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "the new course introduces the essentials of how ChatGPT works, how to navigate and personalize the tool, and how to apply it to real classroom and administrative tasks."
+        "productivity": "learners can practice real tasks, receive feedback in context, and reflect on their work in a single environment."
       },
-      "reason": "Confirmed: substantive focus on practical AI skills training for workers and teachers, certification, and workplace/classroom adoption — a productivity subject despite passing model descriptions."
+      "reason": "Confirmed: certification courses focused on practical AI skill training for workers and teachers; no substantive model technology or life-sciences content."
     }
   },
   "29f37c1598117e08bf60": {
@@ -18290,12 +18295,13 @@
     }
   },
   "ddd2460e2a3b9981672c": {
-    "input_hash": "58167723f5e76523bb6736f38ca18528529887ba01556869c5ae6b070e882e67",
-    "source_content_hash": "6476c82dc3c9cf3c5602d12e9510fd2baf2efae27945206c8bc4e73ce01e742e",
+    "input_hash": "2b57fb1433efa862bc50001654e92fc3b441617f7dfe84b46d2d1596275e240a",
+    "source_content_hash": "4ce88ac3cc1b770ecf1f69eeb91187741cc5a4b7f124eadccc9c10a9500c0c72",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "ddd2460e2a3b9981672c",
       "tags": [
@@ -18303,19 +18309,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "In internal benchmarks, GPT‑5.5 used 30% fewer tokens per agentic coding task than GPT‑5.4",
-        "productivity": "agents now co-create around 90% of the company’s pull requests"
+        "llm": "GPT‑5.5 used 30% fewer tokens per agentic coding task than GPT‑5.4",
+        "productivity": "agents plan work, write code, test changes, and open pull requests."
       },
-      "reason": "Central subjects are model benchmarking/selection for agentic coding and concrete software development workflows (agent orchestration, pull requests, evaluations). No biomedical content."
+      "reason": "Confirmed: agent orchestration, evaluation pipelines, and model selection detail (llm) alongside concrete coding/development workflows and pull-request outcomes (productivity)."
     }
   },
   "a9c488820a62ac4adcd9": {
-    "input_hash": "e13e00ec4c0d14203b7a90f961c91667b2e4f560f3b57d95cd928febab2d3d69",
-    "source_content_hash": "ff564e4c195b6f82f99d898f9af5db51a5b682e22f71c11c9fb0bddcae378641",
+    "input_hash": "fdb2cfcc0bf9e978abdee7e68498468f3d5a6d63b62638871ec07d9a68b891f4",
+    "source_content_hash": "0b8adfd33a907e0350f856ad62142a61b68594806ff1bf846b77b322cdea14f3",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "a9c488820a62ac4adcd9",
       "tags": [
@@ -18323,10 +18330,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "GPT‑6 Astra’s computer use gives Greptile a way to automate testing at scale",
-        "productivity": "This allows Codex to write code that follows the customer’s existing patterns"
+        "llm": "The model’s visual understanding lets it inspect the screen and spot the hidden button.",
+        "productivity": "This allows Codex to write code that follows the customer’s existing patterns, and thousands of customers have connected Codex to Greptile’s knowledge base"
       },
-      "reason": "Covers model capabilities (computer use, visual understanding, Codex integration) and concrete code review/testing/security workflows. No biomedical content."
+      "reason": "Confirmed: GPT-6 Astra computer-use and multimodal testing detail plus Codex/MCP integration (llm), applied to concrete QA testing and code-review development workflows (productivity)."
     }
   },
   "3fcefd9c665fb2c24849": {
@@ -18433,12 +18440,13 @@
     }
   },
   "b447a90ef28095434607": {
-    "input_hash": "441a3b134c65eed0d3510ab762516df9c9895de08fec6e6cc4ed08fe850b1f31",
-    "source_content_hash": "6b69f3fd5bac5ebce5882f2bfe6a8da285f46b96393f6cbc52e222a8db7a6f00",
+    "input_hash": "3c0f69b5cb7ee5e407486ec6f5870fd6ce719e16facebb010780133c126ef4a6",
+    "source_content_hash": "75cec7f3f4710530bad8b7b8e8aa58b8374b5d438e23589dc7adb033a8d43fd2",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "b447a90ef28095434607",
       "tags": [
@@ -18446,46 +18454,50 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "As the product matured, Praktika moved beyond a single-model architecture into a multi-agent system designed to mirror how real tutors adapt lessons in real time.",
-        "productivity": "It’s a language learning app designed to help people build real-world fluency through daily conversations, with personalized AI tutors who guide them through interactive, goal-based lessons."
+        "llm": "GPT‑5.2 now powers the primary conversation agent, while GPT‑5.2 Pro handles supervisory reasoning and GPT‑5 mini supports continuous progress tracking.",
+        "productivity": "Users include students preparing for exams, professionals working on job-related language skills, and immigrants building new lives in foreign countries."
       },
-      "reason": "Detailed multi-agent architecture, model evaluation, memory retrieval, and transcription handling qualify as llm; personalized language-learning support is a concrete study/workflow use, qualifying as productivity. Not biomedical."
+      "reason": "Substantial coverage of a multi-agent tutoring architecture, memory retrieval timing, transcription handling, and model evaluation against retention metrics. The product is a concrete study/learning tool, qualifying for productivity. No life-sciences content."
     }
   },
   "7339e10bcdac8587fe3c": {
-    "input_hash": "45862b31b9e656df49570256397d32e3ffc8b55502b0b2958c86e30cfb5dbf12",
-    "source_content_hash": "b9b02850c28e027c5c5577ed4bcb68ccdb397715f17ead24ade0ff1ad1a3a7be",
+    "input_hash": "ba2053b4a06fe62721bb1d2424465d89ad5d13dce698a349df79e1d074b1a4e0",
+    "source_content_hash": "0613155a552615374abf54662261f6fea94b38f783e70152a792c68ab5bdd98e",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "7339e10bcdac8587fe3c",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Tolan rebuilds its context window from scratch each turn. Each context reconstruction pulls in a summary of recent messages, a persona card, vector-retrieved memories, tone guidance, and real-time app signals."
+        "llm": "Each context reconstruction pulls in a summary of recent messages, a persona card, vector-retrieved memories, tone guidance, and real-time app signals."
       },
-      "reason": "Deep technical treatment of voice-agent architecture: latency, per-turn context reconstruction, embedding-based memory retrieval and compression, and GPT-5.1 steerability. Consumer companion use is not workplace productivity."
+      "reason": "Deep technical discussion of GPT-5.1 latency and steerability, per-turn context rebuilding, embedding-based memory retrieval and compression. Tolan is a personal companion app, not a work/study productivity tool, so productivity is excluded."
     }
   },
   "57c3309db5bedcdec4e0": {
-    "input_hash": "103f7ceff79990f8d64f32780d51b9cade69053a2c0e04f91a1d101a6c724afb",
-    "source_content_hash": "1edef4cdbb7a83ed10546e6a99f3abdbfa74b102a946aac0250c5280e3e0539c",
+    "input_hash": "7bc1c967a131370089c807a5299b8d661c99c4b333af697472e3b1cef8bf0faa",
+    "source_content_hash": "1671fa2025d3db74cb714cae0816b7d9ca0a37640910ba3d1f0ab1620872ae72",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "57c3309db5bedcdec4e0",
       "tags": [
+        "llm",
         "productivity"
       ],
       "evidence": {
+        "llm": "Amp has been testing Ultrafast mode with GPT‑6 Astra, and Quinn says the greater speed changes how people use agents.",
         "productivity": "Amp wants agents to help with all the work that goes into building and growing a product."
       },
-      "reason": "Concrete coding and software-development agent workflows, including documentation, design, and marketing use. Model discussion is promotional usage description without substantive technical or evaluation content, so llm is dropped."
+      "reason": "Covers agent capabilities and model behavior (GPT-6 Astra writing/design quality, Ultrafast latency, GPT-Live-1 voice interaction, token access via Sign in with ChatGPT) alongside concrete developer and software-building workflows. No biomedical content."
     }
   },
   "aa8847d44cbae3328f3c": {
@@ -18560,13 +18572,13 @@
     }
   },
   "37e4452e64c861cffe83": {
-    "input_hash": "6a6c9ac3f59d3cb90f0f476fa33923dcd4be64d91f9c36f748eab7692632b76b",
-    "source_content_hash": "19bb11f82e6404eab5c9428502457da71ccb84d85d0a3a3c14508cb3f2143518",
+    "input_hash": "bd165611360b546e92f58e51bcd51e81f37837c2d34d91aab038f4ea7ee8dfd1",
+    "source_content_hash": "0cc704861558f7e885b93172a9955428d41d750f05aae68340fba2fe943a3bb0",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T08:51:23+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "37e4452e64c861cffe83",
       "tags": [
@@ -18574,10 +18586,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.",
-        "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%"
+        "llm": "The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterprise context and controls to handle investigation through verified remediation.",
+        "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput."
       },
-      "reason": "Customer story whose core is building and deploying security-remediation agents on OpenAI models, with detailed discussion of model selection, evaluation, context handling, tool-calling, and policy enforcement (llm), and concrete enterprise vulnerability-management workflows with measured outcomes (productivity). No biomedical content."
+      "reason": "Confirmed: detailed agent architecture, model selection, tool-call orchestration and internal red-team research (llm), plus concrete enterprise security remediation workflows with measurable outcomes (productivity). Cybersecurity is not life sciences."
     }
   },
   "02e9abf47eaf3fa01f98": {
@@ -18602,12 +18614,13 @@
     }
   },
   "2f00013902a29bc1e23d": {
-    "input_hash": "ee580212ab8619790e91c6685619a92ad0d62880983776bd5cb9c3fe91da3fad",
-    "source_content_hash": "4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032",
+    "input_hash": "f0aa9d103905b579bae0cd54db16dcee16480ba76282aa3f1b49cc891462efef",
+    "source_content_hash": "42170bde2d05312c18a34516cb3b0e5fa2df14ddf4f1860741e15ffe6ad6b580",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-12-31T05:34:03+00:00",
     "result": {
       "article_id": "2f00013902a29bc1e23d",
       "tags": [
@@ -18615,10 +18628,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available to millions of users.",
-        "productivity": "users can get fast, accurate answers, suggestions, feedback, and analysis in seconds without consuming usage."
+        "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available",
+        "productivity": "it can help them plan, ideate, shape, optimize, and explore ideas before they move into Build Mode."
       },
-      "reason": "Concrete deployment of models into a software-creation workflow, discussing model economics, routing, and context handling, and how non-specialists build applications. No biomedical content."
+      "reason": "Confirmed: model capability/economics and routing between GPT-5.6 variants discussed substantively, with concrete software-creation workflows for non-specialists."
     }
   },
   "75f26884ae626588ef5c": {
@@ -19490,12 +19503,13 @@
     }
   },
   "325e9dcd840a97e90ffb": {
-    "input_hash": "93c5f3f86bd9a514e60fcb81b71a84e4178f2361c314ec5d75e685522fb6d1be",
-    "source_content_hash": "efac176d6023e0da0ae449612142fd2d6d77983c53c80f5239b7e4b1876ba8e3",
+    "input_hash": "6bc93222b81a8a0d675b75b04e782d133a8b2da5cfdaa0f104ccbccde4840061",
+    "source_content_hash": "41a6bc88a322721a8ae0e38028a0ac960d3938868e40e852bb2cb71638693925",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:14+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "325e9dcd840a97e90ffb",
       "tags": [
@@ -19503,10 +19517,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "The team also saw improvements in spatial reasoning, recreating reference images, responsive UI inside Unity, and game feel.",
-        "productivity": "It connects directly to engines such as Unity and Godot so AI models can edit scenes, play and test games, validate changes, and work in parallel"
+        "llm": "GPT-6 Astra is much better at reasoning about space and positioning elements in a way that makes sense. Also, its vision capabilities seem to be improved.",
+        "productivity": "With GPT‑6 Astra, Playco reports 50% fewer manual fixes."
       },
-      "reason": "Article centers on evaluating GPT-6 Astra capabilities (spatial reasoning, vision, bug finding) and a concrete game-development prototyping workflow via an AI IDE; no life-sciences content."
+      "reason": "Confirmed: substantive model capability discussion (spatial reasoning, vision, self-validation in engines) plus concrete game-prototyping development workflow."
     }
   },
   "855092fba1df7e8a668b": {
@@ -19552,12 +19566,13 @@
     }
   },
   "878b3b60e9d012151268": {
-    "input_hash": "d46f0984894a5969e874d98132a96874094c35cee52ea65bf00c257107a50f31",
-    "source_content_hash": "c2cdeb006ba1482516e2fb88157190033359fcf6876642246dbef3bbf7cf5403",
+    "input_hash": "11e3ee904cd778a8001537408ae6ba6181b883535fb4de19e863833da088a0de",
+    "source_content_hash": "61026607dbfa4736259d61ec6438675c989aec4b44f62ff902ca9c7d3bbc4056",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:14+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "878b3b60e9d012151268",
       "tags": [
@@ -19565,19 +19580,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "GPT‑5 series models brought a level of reasoning consistency that earlier models lacked, especially on tasks like syllable counting and constraint tracking.",
-        "productivity": "In the first 30 days after rollout, exports of translated videos with dubbing increased 15%, and duration adherence improved by 13 to 43 percentage points"
+        "llm": "The prompt asks the model to optimize for both duration adherence and meaning preservation. Surrounding chunks are passed in as context so that the model maintains semantic coherence across segments.",
+        "productivity": "In the first 30 days after rollout, exports of translated videos with dubbing increased 15%"
       },
-      "reason": "Deeply technical pipeline design, evals, and constraint optimization with language models, deployed in a concrete video localization/editing workflow."
+      "reason": "Confirmed: detailed pipeline engineering (chunking, syllable counting, evals, model selection) serving a concrete video localization/editing workflow."
     }
   },
   "a0904673d8e83392bf08": {
-    "input_hash": "0bade8d1a4dccbda0ef8e8423b5db8986100fe6f23554be931f364eaefdcd0ad",
-    "source_content_hash": "b73ce7c4c15b4ce86ec9851980b0f915830877bbcbd4b6de10eee7d6c238b3c6",
+    "input_hash": "1253a3cd9334c48c935342fc0e61215231124bbba162760d244c5bf15bef9654",
+    "source_content_hash": "68b618e2ae7838a63cb1bd70c4ff2736145c412277009843e8c37e4637981316",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:14+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "a0904673d8e83392bf08",
       "tags": [
@@ -19585,19 +19601,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "We needed three things simultaneously: accuracy at instruction-following, low hallucination rates, and function-calling reliability, all under voice latency constraints.",
+        "llm": "The team built a hybrid architecture that uses OpenAI models for reasoning-intensive steps and smaller models for faster, deterministic tasks, with routing that adapts based on complexity and latency constraints.",
         "productivity": "Most deployments start with over 50% resolution rates on day one, even for complex workflows like disputes, account verification, and fraud."
       },
-      "reason": "Substantial model benchmarking, guardrails, hybrid architecture, and eval methodology applied to automating banking support workflows; no life-sciences content."
+      "reason": "Confirmed: substantive agent architecture, evaluation, guardrails, and model routing plus concrete banking support workflow automation."
     }
   },
   "95f74aeac90a93bb12ce": {
-    "input_hash": "3a165c02efb980cd038b039a4a139f1ce4a50e875102eabb2e399da0163610f8",
-    "source_content_hash": "4561e36fa4d9c1d631cad33a4824b0f3669a130825b74bf69ceb3dc89ca92283",
+    "input_hash": "0e787a828ebf4e7cf00dab055f9d5fe67352de5cb3460dde308e1d69694ef9fd",
+    "source_content_hash": "afa9f7c5c34ee1bcd21bead7c34b93cf91fd435e1da121e7d3ed6b681d97cf07",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:14+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "95f74aeac90a93bb12ce",
       "tags": [
@@ -19605,10 +19622,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "GPT‑5.6 Sol completed the PowerPoint workflow in 100% of test cases, compared with 76% for Opus 5",
-        "productivity": "a bespoke tearsheet that took an analyst about an hour to assemble now takes about five minutes"
+        "llm": "Model ML evaluated GPT‑5.6 Sol alongside other leading models across a range of finance workflows.",
+        "productivity": "the agent can carry an assignment through research and modeling to finished materials for clients or deal teams"
       },
-      "reason": "Extensive comparative model evaluation in an agent harness plus concrete finance workflow automation producing editable decks and spreadsheets."
+      "reason": "Confirmed: extensive model benchmarking and agent harness engineering plus concrete finance document workflows with detailed benchmarks."
     }
   },
   "db8b9d45a99ee7967461": {
@@ -19847,34 +19864,34 @@
     }
   },
   "3b5a2a6a27ab5490f80a": {
-    "input_hash": "9da1ff277b34b93da684ce4a8e848617ca089158c6fde150c22dba308964932e",
-    "source_content_hash": "d8425c169f1630b3c724bcff92532b7c34e1be1f3e30dea1bea0eed6b4cae73c",
+    "input_hash": "63c25f1b2be5f0a8a31c2141f7d578d53afeb9ba1afa1d575e92dd8aa813833f",
+    "source_content_hash": "74343abb7238ff5e3b6caf57c6b581cef948382b7e2d1851b21820e0261344ef",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:15+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "3b5a2a6a27ab5490f80a",
       "tags": [
-        "llm",
         "productivity",
         "life-sciences"
       ],
       "evidence": {
-        "llm": "Anima uses in-context learning to adapt model decisions to each practice. This approach requires models that can follow instructions consistently.",
-        "productivity": "Documents helps teams process incoming clinical information. Scribe drafts notes and follow-up communications for clinicians to review.",
-        "life-sciences": "A multi-stage pipeline then matches each document to the correct patient, identifies the appropriate clinical codes, and suggests the next action for clinic staff to review."
+        "productivity": "Anima’s Documents product uses GPT‑6 models to extract information from incoming clinical documents such as the sender, recipient, document type, and event dates.",
+        "life-sciences": "Anima’s AI receptionist, Andi, is built on GPT‑Live. Patients can describe their symptoms over the phone to Andi"
       },
-      "reason": "Healthcare platform with substantive clinical workflows (SNOMED coding, phone intake, clinical notes) plus technical model selection details and concrete document/operations productivity gains."
+      "reason": "Centrally about clinical operations: symptom intake, SNOMED clinical coding, medical document processing, and clinical note/referral drafting with concrete healthcare outcomes. Model use is applied workflow automation rather than a deep technical model-development focus, so llm is excluded as a secondary subject here."
     }
   },
   "d2871d486c61275aa183": {
-    "input_hash": "f96cf5c55b75b106f86626c05478bdd53d3f82956f2a29e0689637c296e1ff3c",
-    "source_content_hash": "0bb146ebe15354eb543d17bb2bea7bdfac1c7672b40faf7ee489838892d1b61b",
+    "input_hash": "d7d831455bf9ffcc386de47db06f6a79d0f43cb31e88d379dc110c3b1183d079",
+    "source_content_hash": "2564efd9fa70b6833c4d1303eace6b362c6fa579cb7858e53ad0194f856d9d93",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:15+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "d2871d486c61275aa183",
       "tags": [
@@ -19882,19 +19899,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "V7 tests new models against a continuously maintained benchmark suite covering citation accuracy, extraction quality across hundreds of document types, answer correctness, instruction following, latency, cost",
-        "productivity": "V7 Go uses GPT‑5.6 Luna to extract information from millions of files and organize it in the Context Graph"
+        "llm": "V7 tests new models against a continuously maintained benchmark suite covering citation accuracy, extraction quality across hundreds of document types, answer correctness, instruction following, latency, cost, and real-world enterprise workflows.",
+        "productivity": "Asset managers can screen deals 21x faster than before, reducing a full-day process to just 15 minutes"
       },
-      "reason": "Central subjects are agent context/retrieval technology and detailed model benchmarking, plus concrete enterprise document workflows like deal screening and insurance underwriting."
+      "reason": "Substantial technical content on model evaluation, tool-call reliability, retrieval architecture (Context Graph, RAG), and API migration, plus concrete enterprise document-analysis and deal-screening workflows. No biomedical content."
     }
   },
   "4094d4340f9e66f9e2fc": {
-    "input_hash": "d6b5833775b506994ca6c622db7dd6185a6c248e7ac0d8346d292b4e2f065f3e",
-    "source_content_hash": "e25b1b10b0b8aac6db34cdad5ab92c7ba32318e865a50b3df8c4ff6be21cf38f",
+    "input_hash": "6c43100fa16f569b8d6fa51905682c5d178c9c29815e814260f1ab20f3daff55",
+    "source_content_hash": "8a18e0a649d8afddac88ba461fa6e916ea1eb7754fca0ed9a4148716585b9605",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:15+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "4094d4340f9e66f9e2fc",
       "tags": [
@@ -19902,10 +19920,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Nnenna has been using GPT‑6 Astra’s Extra High and Ultra effort settings in her own automated development workflows as well as knowledge work",
-        "productivity": "Before Codex starts writing code, it can use Qodo’s plugin to retrieve the relevant codebase rules and pull request history and patterns"
+        "llm": "Qodo’s plugin gives Codex access to codebase knowledge, organizational rules, and independent review through Qodo’s Agentic Toolbox.",
+        "productivity": "Before Codex starts writing code, it can use Qodo’s plugin to retrieve the relevant codebase rules and pull request history and patterns."
       },
-      "reason": "Substantive agent engineering (model effort settings, Decisions API, independent review agents) and concrete coding/code-review developer workflows; no biomedical content."
+      "reason": "Confirmed: substantive agent/model engineering (Codex plugin, Decisions API rule routing) plus concrete code-review and development workflows."
     }
   },
   "a8b8c31de898145e14c8": {
@@ -19930,23 +19948,22 @@
     }
   },
   "9e63539289a31c8631b6": {
-    "input_hash": "56213c9c73ab9b6c2ba401ab4b3d1b71fbcac11745644e43b887426219d2b509",
-    "source_content_hash": "92a1f24d293a12ff76b4c1971cd1628830198e8a40bae0b28bc6c67c82725821",
+    "input_hash": "ef692129c8e993bce81da85b6d34a2a0a52be6cbc4c1f80a7be590c2906d9eb0",
+    "source_content_hash": "b8a2f3c27c550edccf5bf95deafcb76a2f79c64dc8b43dff17be2b5717d6433a",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:15+00:00",
+    "checked_at": "2026-12-31T05:34:02+00:00",
     "result": {
       "article_id": "9e63539289a31c8631b6",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "OpenAI models like GPT‑6 Astra and GPT‑6 Sol power the platform’s AI, with tasks routing to different models based on the reasoning required and cost",
-        "productivity": "On average, it takes us 3 to 6 weeks to build one connector. With Codex, we were able to build it within 4 days"
+        "productivity": "On average, it takes us 3 to 6 weeks to build one connector. With Codex, we were able to build it within 4 days."
       },
-      "reason": "Agentic knowledge platform with model routing, MCP/plugin integration, and concrete Codex-assisted software development workflows; no biomedical content."
+      "reason": "Confirmed: centers on developer and enterprise productivity gains from Codex and a ChatGPT plugin; model-routing discussion is brief and not a substantive LLM research focus."
     }
   },
   "8d45898e533e591d4241": {
@@ -40561,13 +40578,13 @@
     }
   },
   "81cd30ad3d84d73eb384": {
-    "input_hash": "325fe1ea652336e3085f6ba69f78bbb0509f33cff2b315c4811bed7c62e0b5b9",
-    "source_content_hash": "24e2082c555e3285913928c6c0b12b121fc1be0fa857ec8b24e314aebceebdd2",
+    "input_hash": "0695b019eae3d9701b86594be362e35d6e7e8ac6bd124ce0e8f23874bbb0cbb0",
+    "source_content_hash": "4600e31b53cd83cb86326577c46754bdfefd010d750fbb0c5d1580cad9e5b71a",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-01T04:43:20+00:00",
+    "checked_at": "2026-12-31T05:34:16+00:00",
     "result": {
       "article_id": "81cd30ad3d84d73eb384",
       "tags": [
@@ -40575,10 +40592,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as agents",
-        "productivity": "It includes frameworks for identifying promising use cases, clear patterns for designing agent logic and orchestration"
+        "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as **agents**.",
+        "productivity": "distilling insights from numerous customer deployments into practical and actionable best practices. It includes frameworks for identifying promising use cases"
       },
-      "reason": "Technical guide on building LLM-based agents: model selection, tools, instructions, orchestration, and guardrails—substantive agent engineering (llm) and practical deployment guidance for teams automating work workflows (productivity). No life-sciences content."
+      "reason": "Re-checked the full text: it is a substantive technical guide to LLM agent design (model selection, tools, orchestration, guardrails), qualifying for llm. It is also explicitly aimed at product/engineering teams adopting agents for business workflows, so practical deployment guidance supports productivity. No biomedical content anywhere, so life-sciences is correctly omitted."
     }
   },
   "263bb20ab847d00a475d": {
@@ -45623,12 +45640,13 @@
     }
   },
   "fa002821b90d7a82b8e2": {
-    "input_hash": "1dfe482d3b1185cf212cf3e4d8eb5d7fff1e9f7a56772a919d684fa10b60033a",
-    "source_content_hash": "6beff5dae739094cfdeae4b1fc2f2c2e73fabdd5282135eb82037ac820623313",
+    "input_hash": "15fc585cae0c2bfb38d751708fbefd6fd9984fd415070aa8ce4ea3b17502c591",
+    "source_content_hash": "775963ae3279affb7319c549e665c7b87878b027ab01e762fd68e1c56b3c2ca3",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:57+00:00",
+    "checked_at": "2026-12-31T05:34:11+00:00",
     "result": {
       "article_id": "fa002821b90d7a82b8e2",
       "tags": [
@@ -45636,10 +45654,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Parloa simulates customer conversations using models like GPT‑5.4, with one model acting as the caller and another running the configured agent.",
-        "productivity": "AMP gives enterprises a way to design, deploy, and manage customer service interactions at scale."
+        "llm": "Parloa introduced a modular approach. Tasks like authentication, booking changes, or account updates can be separated into distinct sub-agents, improving instruction-following",
+        "productivity": "AMP gives enterprises a way to design, deploy, and manage customer service interactions at scale"
       },
-      "reason": "Confirmed. Substantive technical detail on LLM agent building, LLM-as-a-judge evaluation, voice pipelines, latency optimization, and RAG orchestration supports llm. Concrete enterprise customer-service automation workflows support productivity. No life-sciences content."
+      "reason": "Article is centrally about agent engineering: modular prompts, sub-agents, RAG, LLM-as-a-judge evaluations, voice latency optimization, and model benchmarking. It also details concrete enterprise customer-service deployment workflows, supporting productivity. No biomedical content."
     }
   },
   "19b78ea11083222742b3": {
@@ -195540,32 +195558,32 @@
     }
   },
   "3f54a3cc302b74ef7b10": {
-    "input_hash": "3e6154ad08118ef94deac20155e919957a71d7b54bf8b1589adf43ec818c7766",
-    "source_content_hash": "86eeac532a38931c7eec125dfe274f9182a06f363a3038d3097f33d77e5670b5",
+    "input_hash": "69195f1d8a2bed0230fc841896e413090e84291c334e0fd886f8c92ba60e6460",
+    "source_content_hash": "7059f486254ca1c5dde1aaa80ebf8c91027c60b1fbc771a215d205216b49b5ad",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:32+00:00",
+    "checked_at": "2026-12-31T05:33:56+00:00",
     "result": {
       "article_id": "3f54a3cc302b74ef7b10",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work."
+        "llm": "In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search"
       },
-      "reason": "Technical interpretability and AI safety research on language models: neuron-based detection, steering, backdoor auditing, and unlearning evaluation. Not about productivity workflows; WMDP bio/cyber content is a benchmark for hazardous-knowledge evaluation, not a biomedical application."
+      "reason": "Core technical interpretability and AI safety research on language models: neuron-based detection, steering, backdoor auditing, and unlearning analysis. WMDP-cyber is a cybersecurity benchmark, not biomedical science, so life-sciences is excluded; no productivity subject."
     }
   },
   "af840c1ba75ea70e4c43": {
-    "input_hash": "ef4b6e4d8caac45e796f0645c08fcd3c91216cf2b443fce9cb28ce39733d5e24",
-    "source_content_hash": "f969c8089c1ba9ed4fc9261fa3c6e24220829410209dc072ec2cb38b80f15651",
+    "input_hash": "93f2953fd96c5e3803a91db4b3bc51a965165caa1995c91fb79e7bd6b0fac28c",
+    "source_content_hash": "8e746c98cd68c5ce19e03cd11c8b4deca5904b9beb8b54cbd36a36bfad61bd8e",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:40+00:00",
+    "checked_at": "2026-12-31T05:34:04+00:00",
     "result": {
       "article_id": "af840c1ba75ea70e4c43",
       "tags": [
@@ -195574,7 +195592,7 @@
       "evidence": {
         "llm": "We revisit these objections by looking at what each neuron contributes to a model’s output, not just what causes it to fire"
       },
-      "reason": "In-depth mechanistic interpretability research on language models: neuron-level analysis of polysemanticity, cross-layer representations, and factual recall in Llama, Qwen, and OLMo models. No productivity or life-sciences content (mentions like 'protein translation' are just neuron concepts)."
+      "reason": "Deep technical interpretability research on neuron-level function, polysemanticity, layer-basis stability, and fact recall in Llama, Qwen, and OLMo models. Pure model research; no productivity or life-sciences content (mentions of protein translation, etc. are only example concepts)."
     }
   },
   "895b540db6a8889e694c": {
@@ -195751,13 +195769,13 @@
     }
   },
   "1dca5df4b44d8aa728c7": {
-    "input_hash": "9310e68f2f2f7139344bb12edc383349a6409aab0e17ff455167a555ee0a94af",
-    "source_content_hash": "12efc7fbe7e8615597735de26512bdc01c5ef75e12ff22e01eadc7986ec9e173",
+    "input_hash": "8c6b61a239e7da676cb8919517c76f5d8218fc23fe56625891b24521fb579b47",
+    "source_content_hash": "dfd94b67387d828a526cbbc3970fb8a0bf1ca567bd8ce77a7a73c3b75eb2ecd7",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:47+00:00",
+    "checked_at": "2026-12-31T05:34:16+00:00",
     "result": {
       "article_id": "1dca5df4b44d8aa728c7",
       "tags": [
@@ -195768,17 +195786,17 @@
         "llm": "Alignment training teaches Claude to refuse malicious requests and favor cautious actions.",
         "productivity": "Coding agents likely write code and open pull requests at your organization already."
       },
-      "reason": "A technical guide to securing coding agents: prompt injection, alignment training refusal rates, classifiers, sandboxing, permission rules — substantive agent security content (llm). It is equally focused on enterprise software development workflows and deployment of Claude Code (productivity). No life-sciences content despite a passing HIPAA configuration note."
+      "reason": "The article substantively covers technical AI agent security: alignment training refusal rates, prompt injection probes, the auto mode classifier, sandboxing, and permission rules, plus enterprise deployment of Claude Code in software development workflows. Re-review confirms both tags; the Salesforce figures are a customer illustration within a substantive coding-agent guide, and no life-sciences content appears despite a passing HIPAA configuration mention, which is a compliance detail rather than a healthcare subject."
     }
   },
   "b5129d6fc89af52dbb22": {
-    "input_hash": "75b26810f34b08afbaa342e31be20359293337900523dd95445901ad295d0646",
-    "source_content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
+    "input_hash": "659da5b8d53322c7d79c127f2e63d98af0529b8dc509faf6dfe8702103a5e7b1",
+    "source_content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T00:51:57+00:00",
+    "checked_at": "2026-12-31T05:34:01+00:00",
     "result": {
       "article_id": "b5129d6fc89af52dbb22",
       "tags": [
@@ -195786,10 +195804,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a PR.",
-        "productivity": "They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it."
+        "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them",
+        "productivity": "It can review PRs, fix them, and decide what's ready to merge based on policies each team sets."
       },
-      "reason": "Describes agent capabilities (review, verification, policy-based approval) plus concrete developer workflow setup and administration; both subjects have detailed sections."
+      "reason": "Product launch for agentic PR review, fixing, and policy-based approval with detail on agent components and evaluation results, applied directly to software development workflows. No life-sciences content."
     }
   },
   "a401628e25e3fc9d5990": {
@@ -195831,13 +195849,13 @@
     }
   },
   "1259b534687dd8b31711": {
-    "input_hash": "33b89834e6e95531fcd1ee5b53eea9fd44702a17ec8c096df89387467b8ea3c4",
-    "source_content_hash": "8ac40a2b6c45a4cd1de14e5018f38c57e9eac7b5a0de17b18b9daccfe6e0ac9c",
+    "input_hash": "38b6a3a886582882c65e6f4a66c5011f77068144a9bb1f1e812bbcfeda2b2577",
+    "source_content_hash": "65d78a0c1967bf4d8bf010b68c261e25003bab7c9175d60fd583236f6d246eaf",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:54+00:00",
+    "checked_at": "2026-12-31T05:34:15+00:00",
     "result": {
       "article_id": "1259b534687dd8b31711",
       "tags": [
@@ -195845,10 +195863,10 @@
         "productivity"
       ],
       "evidence": {
-        "productivity": "Richpanel had completed approximately 300 AI customer-support deployments over the previous six months",
-        "llm": "OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient."
+        "llm": "OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient.",
+        "productivity": "Richpanel built it: an AI manager to handle agent setup. Customers began calling it Boss AI. It writes procedures and defines how Richpanel’s frontline support agent, copilot, and quality-assurance agent call the tools they need."
       },
-      "reason": "Customer story centered on concrete customer-support automation workflows including agent setup, copilot, and QA agents, with substantive discussion of model selection, long-context capability, and cost/intelligence tradeoffs across OpenAI models."
+      "reason": "Customer story about concrete customer-support automation workflows: an AI setup manager, procedures, tool use, and model selection balancing accuracy and cost across different OpenAI models. Substantive discussion of model capabilities and agent deployment supports llm; concrete workplace/enterprise operations workflows support productivity. No life-sciences content."
     }
   },
   "96c81d7f4ff6551a2dc6": {
@@ -196023,24 +196041,22 @@
     }
   },
   "44c8626624ee5ac8a8fe": {
-    "input_hash": "73fca0cde1eaa2034e716d2f48d8977b252fa4b8ccb9ea0e13ff060465a69ca2",
-    "source_content_hash": "01824c4e8b58215ec2d987503e1f8f6be656441ae0b042406649674ad8bc6152",
+    "input_hash": "f5b0f7ee328a751d0281e4ec99512035e5037a155fd671bd011391565f25ed73",
+    "source_content_hash": "82ad3bb570f2a6c929d2a9d138dc6f017300328d9a54512ff175dccd52481f70",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T00:51:54+00:00",
+    "checked_at": "2026-12-31T05:34:04+00:00",
     "result": {
       "article_id": "44c8626624ee5ac8a8fe",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "an agent commonly does this follow-up work. For example, it can pick up an issue a reviewer found, so when the author gets back, the PR has already been updated once.",
-        "productivity": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow."
+        "productivity": "It will work on failing checks, conflicts, and review comments, and will exit if the PR is merged or closed"
       },
-      "reason": "Detailed guide to developer workflows using Claude Code agents (/code-review, /ship, /steward): PR review, CI fixes, conflict handling, policy files, and team rollout. Covers agent capabilities and constraints plus concrete coding productivity; no biomedical content."
+      "reason": "Practical developer-workflow guide for using /code-review, /ship, and /steward to automate PR follow-up, review rules, and team rollout. Concrete coding productivity; the article focuses on workflow configuration, not model internals or capabilities research, so llm does not apply."
     }
   },
   "141c148d6874e34e1405": {
@@ -196198,13 +196214,13 @@
     }
   },
   "b3db646d86cce70fafc8": {
-    "input_hash": "1a650fcf8579fb25d3340cdbdde67241529e4437505a12f838359ab8d4d33e97",
-    "source_content_hash": "5cdad2209830056c5ff8fa02ed319ac0770e06a610d8b60208f981bda7bf9bd6",
+    "input_hash": "b53057ff8c6eebf6ea5e5800e69372aebb140855936471aae01f565bd88d1dd3",
+    "source_content_hash": "06e5693e0f6e18e98fd1505d7b92ad67f490e33e4207d9a5d400250877f74872",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T00:51:55+00:00",
+    "checked_at": "2026-12-31T05:34:04+00:00",
     "result": {
       "article_id": "b3db646d86cce70fafc8",
       "tags": [
@@ -196213,17 +196229,17 @@
       "evidence": {
         "productivity": "People now use them as tools for everyday work, like a meeting prep page that regularly pulls from their calendar and email"
       },
-      "reason": "Feature announcement about installing Claude artifacts as desktop apps, focused on everyday work tools and permissions; no substantive model-technology discussion."
+      "reason": "Feature announcement about packaging Claude artifacts as desktop apps for daily work tasks (file managers, trackers, terminal helpers). It is product usage/deployment guidance, not substantive model technology discussion, so llm is not warranted."
     }
   },
   "8befc30ac765ba8adae6": {
-    "input_hash": "ce4c95a6583a5226c32f5d0045fdcae052d08f0b1d355819ab11a332f9ac6a12",
-    "source_content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
+    "input_hash": "a044163d72217d268ed135ac3063f8aaea5a7c63402d5c3ddface9cf2ec5330e",
+    "source_content_hash": "389ff599df6c5d3d2c8e06acc8729cd169b1f2d8b5d754142ce4ecac19cbb26d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T00:51:55+00:00",
+    "checked_at": "2026-12-31T05:34:04+00:00",
     "result": {
       "article_id": "8befc30ac765ba8adae6",
       "tags": [
@@ -196231,10 +196247,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "a new standard for connecting AI agents to the systems where data lives",
-        "productivity": "servers can publish skills alongside their tools to help Claude take on longer, multi-step work"
+        "llm": "With Tasks, servers can run operations that take time, or even full agent loops, while Claude keeps working and picks up the result when it's ready.",
+        "productivity": "Shopify helps Claude design and update a merchant's online store end to end."
       },
-      "reason": "Technical update on MCP protocol extensions (Skills over MCP, Tasks, Elicitation, File Uploads) for agent architecture and orchestration, plus concrete developer adoption and enterprise workflow examples."
+      "reason": "Announcement of MCP protocol extensions (Skills over MCP, Tasks, Elicitation, File Uploads) — substantive agent-engineering infrastructure for connecting Claude to tools, which qualifies for llm. It also describes concrete enterprise workflow uses (store design, research, infrastructure changes), so productivity applies as a secondary subject. No life-sciences content."
     }
   },
   "a3c9028eefd69cfd15ff": {
@@ -196470,13 +196486,13 @@
     }
   },
   "c342853d324ffd162b14": {
-    "input_hash": "1feaf3f41c27433fe95490dd25e84fe5b542a0f50566c2227c2c2b9a0b6dbcfd",
-    "source_content_hash": "5254e160abcf354583281a3921cdcc443e5a7830f93a52ab7d1ab00a91b8edfa",
+    "input_hash": "275763211da579760906f50d8d8338444f2605ead3660721fe8fdd2bc223c8e0",
+    "source_content_hash": "b90586cf5a1f5cb87270f53796785c68bcb1e5d90b30aabca8135e2e937fc624",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-01T04:43:22+00:00",
+    "checked_at": "2026-12-31T05:34:04+00:00",
     "result": {
       "article_id": "c342853d324ffd162b14",
       "tags": [
@@ -196484,10 +196500,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "stream-based agentic systems, graph-structured digital world models, and primed reasoning",
-        "productivity": "ADX Studio lets enterprises operate their entire digital presence as one intelligent system"
+        "llm": "Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events.",
+        "productivity": "Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements."
       },
-      "reason": "Detailed technical description of an agentic architecture built on OpenAI models (stream-based runtime, world model, primed reasoning, GPT-Live), plus concrete enterprise deployment of customer-experience workflows. Exclusions: no biomedical content."
+      "reason": "Customer story with substantive technical detail on building agentic systems on OpenAI models (stream-based runtime, graph-structured world model, primed reasoning, GPT-Live), qualifying llm. It also details concrete enterprise operations for digital customer experience (real-time adaptation, Cortex analytics, simulator testing), supporting productivity. No life-sciences content."
     }
   },
   "a435f3dde9cf1dba2e55": {
@@ -196944,13 +196960,13 @@
     }
   },
   "b0b0d8a03e09294cc39e": {
-    "input_hash": "d59a3daaed2bda3c820a4b9a71adf90ac74ab81c809cb6a82815b75b920b9433",
-    "source_content_hash": "970793517086aaa660ecda5f57a22d200732e7315af11e47e277aa12a02932d1",
+    "input_hash": "cdf516bc26637d4a99ae08e7287a24449b45b9a3bf91021ce67a4cd453a224f9",
+    "source_content_hash": "b51623ccd790f9ee51a192d6708ea0940eaccbefc7672dfed3f069f36d939df8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-03T02:30:32+00:00",
+    "checked_at": "2026-12-31T05:34:01+00:00",
     "result": {
       "article_id": "b0b0d8a03e09294cc39e",
       "tags": [
@@ -196958,10 +196974,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows",
-        "productivity": "Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps"
+        "llm": "Today, Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures",
+        "productivity": "Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify."
       },
-      "reason": "Customer story with substantive agent architecture (two dozen specialized sub-agents, autohealing, QA Bench benchmarking) built on OpenAI models (llm), applied to software QA and engineering workflows (productivity)."
+      "reason": "Central subject is a customer story with substantive technical detail on agent architecture (two dozen specialized sub-agents, failure categorization, autohealing) and a public benchmark (QA Bench), plus concrete software QA workflows that remove test maintenance from engineers. No life-sciences content."
     }
   },
   "b29cd02dde08de0185eb": {
@@ -212198,22 +212214,22 @@
     }
   },
   "6d0ffffa981d5973f6cc": {
-    "input_hash": "b5daa01060762cec9fa8af4313d6fb1a9c2c80529bd06effd3bce14ff1351083",
-    "source_content_hash": "db0c996b0e0e697317e67a155e2bfcf30f42d2a83e156d6ec54723a8ac072580",
+    "input_hash": "7ec9497b9355ac7e62c0e1cc528cdbbda335983e1254e0c262ddb1c255d787a6",
+    "source_content_hash": "bf15a384daa7ceb351f83cb53f47ca74e44034fef31722e09f0e9a5c0879670b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-30T03:17:42+00:00",
+    "checked_at": "2026-12-31T05:34:01+00:00",
     "result": {
       "article_id": "6d0ffffa981d5973f6cc",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure. Beyond that, SeedWorld explores a new Programmable World Model paradigm."
+        "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure."
       },
-      "reason": "Launch article for a generative world model with benchmark results, controllable simulation, and RL training of VLA policies in-simulator. This is generative multimodal model technology; the robotics application is one section within broader model capability discussion, and no productivity or life-sciences content is present."
+      "reason": "Technical launch of a generative multimodal world model with detailed capabilities (viewpoint generation, physics, memory, audio-visual consistency), benchmark evaluations, and reinforcement-learning training validated on physical robots. Not a language-only model but qualifies under generative multimodal systems; no productivity or biomedical focus."
     }
   },
   "cfa353ab78cfbcc42a22": {
@@ -212233,6 +212249,25 @@
         "llm": "We closed out the year with a busy December. Nano Banana 3 gave people more precise control over image edits. We introduced Gemini Titanium, our frontier cybersecurity model"
       },
       "reason": "Year-in-review recap dominated by Gemini model and multimodal generation releases, with one-line capability descriptions; productivity workflows and health items are only brief mentions, not substantive sections."
+    }
+  },
+  "05f16bb220d1b8e67ec3": {
+    "input_hash": "8d4278e69aed3a35aad1ce5c7f0e8c3dd94aaf9ffbeadca4f0fa4971a0f247b2",
+    "source_content_hash": "bdd4caad9620645a96e6b474bfaa1f734d76cd954d1dedbd3dd877d306bf3015",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-31T05:34:01+00:00",
+    "result": {
+      "article_id": "05f16bb220d1b8e67ec3",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Qwen-Image-3.5 supports text-to-image generation, image-to-image generation, and multi-turn editing."
+      },
+      "reason": "Detailed announcement of an image generation/editing model covering consistent multi-turn editing, reference-image composition, RGBA transparency, and multilingual text rendering. Generative multimodal model capabilities fit llm; design use cases are illustrative, not a productivity-workflow or life-sciences focus."
     }
   }
 }

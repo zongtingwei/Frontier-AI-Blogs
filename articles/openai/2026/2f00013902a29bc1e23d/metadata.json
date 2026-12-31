@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "42170bde2d05312c18a34516cb3b0e5fa2df14ddf4f1860741e15ffe6ad6b580",
   "word_count": 568,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available",
+    "productivity": "it can help them plan, ideate, shape, optimize, and explore ideas before they move into Build Mode."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/replit",
   "last_checked_at": "2026-12-31T03:48:24+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-08-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f0aa9d103905b579bae0cd54db16dcee16480ba76282aa3f1b49cc891462efef"
 }

@@ -1,29 +1,30 @@
 ---
 article_id: b5129d6fc89af52dbb22
-source_content_hash: a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6
-source_summary_hash: 6b5b37028943e700fd36a21606721d0542063d46701e839fb125530c741a11e1
-generated_at: '2026-11-25T00:47:33+00:00'
+source_content_hash: c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae
+source_summary_hash: 45d9efca6207502247853c7cdfe0109c2f4f2c396c273d2bbd9754cb72bbe4dd
+generated_at: '2026-12-31T05:26:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude can now review pull requests, fix them, and approve the ones
+source_anchor: It can review PRs, fix them, and decide what's ready to merge based
+  on policies
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-25T00:48:18+00:00'
-  input_hash: 58c349f44c3d99833592449c3d4d02ece535d01169d867961ed2f03393a8a087
+  checked_at: '2026-12-31T05:27:54+00:00'
+  input_hash: 6888b4dc5f672e74f3fed194a3b4cb27b20a0cf3e2bcb7bb2abe2e1b8af0c997
 ---
 
 # Introducing Claude Ship
 
-The post introduces Claude Ship (beta), composed of the generally available Code Review plus two beta components, PR Steward and Claude Approvals, covering review, fixes, and policy-based approval decisions per repository policy files. PR Steward handles failing CI, merge conflicts, and review feedback but does not approve or merge PRs. Developers can try it via the /ship command in Claude Code, and teams can configure review level, spend limits, and observe mode per repository; Anthropic reports its Claude Code team more than doubled merged PRs from June to September with regressions down over 40%.
+Anthropic introduces Claude Ship (beta), comprising generally available Code Review, the new PR Steward, and Claude Approvals, covering PR review, fixing, and merge approval decisions. PR Steward handles failed CI checks, merge conflicts, and review feedback but does not approve merges; Claude Approvals decides mergeability based on policy files in the repository, with observe-only mode recommended for initial rollout. Developers can run /ship in Claude Code, and admins can enable it per repository with review levels and spending caps.
 
 ## Practical use
 
-Readers learn the division of labor among the three components, configuration options (repo-level review level, spend limits, observe mode), and billing, useful for evaluating automated PR workflows on GitHub repos. Eligible Claude Enterprise organizations can claim at least $10,000 in credits to be used within 30 days of claiming (claim deadline January 15, 2027).
+Learn how to speed up PR workflows via the /ship command or per-repo configuration, including concrete steps for setting review levels, spending limits, and trialing approval policies in observe mode.
 
 ## Evidence and limitations
 
-PR Steward and Claude Approvals were beta at publication; the product supports only GitHub repos and is unavailable to organizations with Zero Data Retention, HIPAA configurations, or customer-managed encryption keys. The efficiency figures are Anthropic self-reported and limited to its own Claude Code team; Anthropic notes AI review may miss bugs or security vulnerabilities, and customer feedback is self-reported without independent verification.
+PR Steward and Claude Approvals are beta and GitHub-only, available on Team and Enterprise plans but not for Zero Data Retention, HIPAA, or customer-managed encryption key configurations; token-based billing adds cost. As an AI tool it may miss bugs or security vulnerabilities, and the claims of doubled merged PRs and over 40% fewer reverts are Claude Code team self-reported figures.
 
 [Source](https://claude.com/resources/articles/introducing-claude-ship)

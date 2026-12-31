@@ -5372,9 +5372,15 @@
     "language": "en-US",
     "content_hash": "eb633a23f8b002b3698458d147223f29d19349bf77b4ea5212bb0c67f62bd150",
     "word_count": 831,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Execute real workflows through **CLI-based, autonomous compile-test-fix loops**",
+      "productivity": "Using Codex-CLI, Cisco automated defect repair with iterative, agentic execution on large-scale C/C++ codebases."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/cisco",
     "last_checked_at": "2026-12-31T03:48:25+00:00",
     "last_error": null,
@@ -5393,7 +5399,8 @@
     ],
     "page_published_at": "2026-05-27",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "b28b4ae88af74e6ba5c91b7e81358668aa36cdb36207e4f5da99f28ed17f3c3e"
   },
   "687d02cff737b9059cad": {
     "id": "687d02cff737b9059cad",
@@ -12746,9 +12753,15 @@
     "language": "en-US",
     "content_hash": "cbeea4167aea8ce44f2affb5c7ab126758a1f1d9448ec3fa3db2b0986965e86f",
     "word_count": 1118,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "the platform routes requests to GPT‑4.1 mini. These tasks benefit from high steerability, predictable outputs, low variance, and fast inference.",
+      "productivity": "using GPT‑4.1 to interpret product intent and Sora 2 to generate videos."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/higgsfield",
     "last_checked_at": "2026-12-31T03:48:28+00:00",
     "last_error": null,
@@ -12767,7 +12780,8 @@
     ],
     "page_published_at": "2026-01-21",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3dd47ae6733774a6c3b02dcea49462a09564b721523be8acf6aca61bc4ab929e"
   },
   "c656f0e8a5153e575368": {
     "id": "c656f0e8a5153e575368",
@@ -42365,7 +42379,7 @@
     "sitemap_lastmod": "2026-11-30T16:14:19.725Z",
     "title": "Launching our first OpenAI Certifications courses",
     "published_at": "2025-12-09",
-    "last_attempt_at": "2026-12-01T04:34:34+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/openai-certificate-courses",
@@ -42376,25 +42390,24 @@
       "https://github.com/openai"
     ],
     "language": "en-US",
-    "content_hash": "bba7e351396fecc8be0e6c51559ea7f73cb8ebd216b631cfd4ba702e97255f38",
-    "word_count": 1143,
+    "content_hash": "68e6ba1592c24cda3a4690aa42a26a6db23205f90f80b9d8267141d4475e4696",
+    "word_count": 1013,
     "tags": [
       "productivity"
     ],
     "tag_evidence": {
-      "productivity": "the new course introduces the essentials of how ChatGPT works, how to navigate and personalize the tool, and how to apply it to real classroom and administrative tasks."
+      "productivity": "learners can practice real tasks, receive feedback in context, and reflect on their work in a single environment."
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-certificate-courses",
-    "last_checked_at": "2026-12-01T04:34:37+00:00",
+    "last_checked_at": "2026-12-31T05:24:33+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:04:52+00:00",
-    "content_updated_at": "2026-11-13T05:04:52+00:00",
+    "content_updated_at": "2026-12-31T05:24:33+00:00",
     "path": "articles/openai/2025/1c98972dd7538ae21e56",
     "feed_published_at": "2025-12-09",
-    "classification_input_hash": "8b1a40e460403c33c5bd2b5e5cb6c3915d7427fc2b5da07201bdafdc2a928a8f",
     "aliases": [],
     "resource_links": [
       {
@@ -42408,7 +42421,8 @@
     ],
     "page_published_at": "2025-12-09",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "35759a4dae395999eaf4da3b63aeb29d072e9e741a19275f2a522233ed27242d"
   },
   "29f37c1598117e08bf60": {
     "id": "29f37c1598117e08bf60",
@@ -80246,9 +80260,15 @@
     "language": "en-US",
     "content_hash": "0cc704861558f7e885b93172a9955428d41d750f05aae68340fba2fe943a3bb0",
     "word_count": 1054,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterprise context and controls to handle investigation through verified remediation.",
+      "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/cogent-security",
     "last_checked_at": "2026-12-31T03:48:15+00:00",
     "last_error": null,
@@ -80267,7 +80287,8 @@
     "page_published_at": "2026-11-10",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "bd165611360b546e92f58e51bcd51e81f37837c2d34d91aab038f4ea7ee8dfd1"
   },
   "02e9abf47eaf3fa01f98": {
     "id": "02e9abf47eaf3fa01f98",
@@ -80351,9 +80372,15 @@
     "language": "en-US",
     "content_hash": "42170bde2d05312c18a34516cb3b0e5fa2df14ddf4f1860741e15ffe6ad6b580",
     "word_count": 568,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available",
+      "productivity": "it can help them plan, ideate, shape, optimize, and explore ideas before they move into Build Mode."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/replit",
     "last_checked_at": "2026-12-31T03:48:24+00:00",
     "last_error": null,
@@ -80372,7 +80399,8 @@
     ],
     "page_published_at": "2026-08-19",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "f0aa9d103905b579bae0cd54db16dcee16480ba76282aa3f1b49cc891462efef"
   },
   "ddd2460e2a3b9981672c": {
     "id": "ddd2460e2a3b9981672c",
@@ -80400,9 +80428,15 @@
     "language": "en-US",
     "content_hash": "4ce88ac3cc1b770ecf1f69eeb91187741cc5a4b7f124eadccc9c10a9500c0c72",
     "word_count": 957,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "GPT‑5.5 used 30% fewer tokens per agentic coding task than GPT‑5.4",
+      "productivity": "agents plan work, write code, test changes, and open pull requests."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/warp",
     "last_checked_at": "2026-12-31T03:48:25+00:00",
     "last_error": null,
@@ -80421,7 +80455,8 @@
     ],
     "page_published_at": "2026-05-27",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2b57fb1433efa862bc50001654e92fc3b441617f7dfe84b46d2d1596275e240a"
   },
   "a9c488820a62ac4adcd9": {
     "id": "a9c488820a62ac4adcd9",
@@ -80449,9 +80484,15 @@
     "language": "en-US",
     "content_hash": "0b8adfd33a907e0350f856ad62142a61b68594806ff1bf846b77b322cdea14f3",
     "word_count": 580,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The model’s visual understanding lets it inspect the screen and spot the hidden button.",
+      "productivity": "This allows Codex to write code that follows the customer’s existing patterns, and thousands of customers have connected Codex to Greptile’s knowledge base"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/greptile-code-review-codex-astra",
     "last_checked_at": "2026-12-31T03:48:17+00:00",
     "last_error": null,
@@ -80470,7 +80511,8 @@
     ],
     "page_published_at": "2026-10-26",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "fdb2cfcc0bf9e978abdee7e68498468f3d5a6d63b62638871ec07d9a68b891f4"
   },
   "3fcefd9c665fb2c24849": {
     "id": "3fcefd9c665fb2c24849",
@@ -80666,9 +80708,15 @@
     "language": "en-US",
     "content_hash": "775963ae3279affb7319c549e665c7b87878b027ab01e762fd68e1c56b3c2ca3",
     "word_count": 1314,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Parloa introduced a modular approach. Tasks like authentication, booking changes, or account updates can be separated into distinct sub-agents, improving instruction-following",
+      "productivity": "AMP gives enterprises a way to design, deploy, and manage customer service interactions at scale"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/parloa",
     "last_checked_at": "2026-12-31T03:48:26+00:00",
     "last_error": null,
@@ -80687,7 +80735,8 @@
     ],
     "page_published_at": "2026-05-07",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "15fc585cae0c2bfb38d751708fbefd6fd9984fd415070aa8ce4ea3b17502c591"
   },
   "981785a01550309d0739": {
     "id": "981785a01550309d0739",
@@ -80825,9 +80874,15 @@
     "language": "en-US",
     "content_hash": "75cec7f3f4710530bad8b7b8e8aa58b8374b5d438e23589dc7adb033a8d43fd2",
     "word_count": 1016,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "GPT‑5.2 now powers the primary conversation agent, while GPT‑5.2 Pro handles supervisory reasoning and GPT‑5 mini supports continuous progress tracking.",
+      "productivity": "Users include students preparing for exams, professionals working on job-related language skills, and immigrants building new lives in foreign countries."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/praktika",
     "last_checked_at": "2026-12-31T03:48:27+00:00",
     "last_error": null,
@@ -80846,7 +80901,8 @@
     ],
     "page_published_at": "2026-01-22",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3c0f69b5cb7ee5e407486ec6f5870fd6ce719e16facebb010780133c126ef4a6"
   },
   "7339e10bcdac8587fe3c": {
     "id": "7339e10bcdac8587fe3c",
@@ -80874,9 +80930,13 @@
     "language": "en-US",
     "content_hash": "0613155a552615374abf54662261f6fea94b38f783e70152a792c68ab5bdd98e",
     "word_count": 1343,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Each context reconstruction pulls in a summary of recent messages, a persona card, vector-retrieved memories, tone guidance, and real-time app signals."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/tolan",
     "last_checked_at": "2026-12-31T03:48:28+00:00",
     "last_error": null,
@@ -80895,7 +80955,8 @@
     ],
     "page_published_at": "2026-01-07",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ba2053b4a06fe62721bb1d2424465d89ad5d13dce698a349df79e1d074b1a4e0"
   },
   "57c3309db5bedcdec4e0": {
     "id": "57c3309db5bedcdec4e0",
@@ -80923,9 +80984,15 @@
     "language": "en-US",
     "content_hash": "1671fa2025d3db74cb714cae0816b7d9ca0a37640910ba3d1f0ab1620872ae72",
     "word_count": 780,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Amp has been testing Ultrafast mode with GPT‑6 Astra, and Quinn says the greater speed changes how people use agents.",
+      "productivity": "Amp wants agents to help with all the work that goes into building and growing a product."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/amp-beyond-coding",
     "last_checked_at": "2026-12-31T03:48:19+00:00",
     "last_error": null,
@@ -80944,7 +81011,8 @@
     ],
     "page_published_at": "2026-10-14",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "7bc1c967a131370089c807a5299b8d661c99c4b333af697472e3b1cef8bf0faa"
   },
   "aa8847d44cbae3328f3c": {
     "id": "aa8847d44cbae3328f3c",
@@ -81028,9 +81096,15 @@
     "language": "en-US",
     "content_hash": "74343abb7238ff5e3b6caf57c6b581cef948382b7e2d1851b21820e0261344ef",
     "word_count": 1051,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "productivity": "Anima’s Documents product uses GPT‑6 models to extract information from incoming clinical documents such as the sender, recipient, document type, and event dates.",
+      "life-sciences": "Anima’s AI receptionist, Andi, is built on GPT‑Live. Patients can describe their symptoms over the phone to Andi"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/anima",
     "last_checked_at": "2026-12-31T03:48:17+00:00",
     "last_error": null,
@@ -81049,7 +81123,8 @@
     ],
     "page_published_at": "2026-10-23",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "63c25f1b2be5f0a8a31c2141f7d578d53afeb9ba1afa1d575e92dd8aa813833f"
   },
   "d2871d486c61275aa183": {
     "id": "d2871d486c61275aa183",
@@ -81077,9 +81152,15 @@
     "language": "en-US",
     "content_hash": "2564efd9fa70b6833c4d1303eace6b362c6fa579cb7858e53ad0194f856d9d93",
     "word_count": 1384,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "V7 tests new models against a continuously maintained benchmark suite covering citation accuracy, extraction quality across hundreds of document types, answer correctness, instruction following, latency, cost, and real-world enterprise workflows.",
+      "productivity": "Asset managers can screen deals 21x faster than before, reducing a full-day process to just 15 minutes"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/v7",
     "last_checked_at": "2026-12-31T03:48:21+00:00",
     "last_error": null,
@@ -81098,7 +81179,8 @@
     ],
     "page_published_at": "2026-09-21",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d7d831455bf9ffcc386de47db06f6a79d0f43cb31e88d379dc110c3b1183d079"
   },
   "4094d4340f9e66f9e2fc": {
     "id": "4094d4340f9e66f9e2fc",
@@ -81126,9 +81208,15 @@
     "language": "en-US",
     "content_hash": "8a18e0a649d8afddac88ba461fa6e916ea1eb7754fca0ed9a4148716585b9605",
     "word_count": 795,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Qodo’s plugin gives Codex access to codebase knowledge, organizational rules, and independent review through Qodo’s Agentic Toolbox.",
+      "productivity": "Before Codex starts writing code, it can use Qodo’s plugin to retrieve the relevant codebase rules and pull request history and patterns."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/qodo-codex-plugin",
     "last_checked_at": "2026-12-31T03:48:16+00:00",
     "last_error": null,
@@ -81147,7 +81235,8 @@
     ],
     "page_published_at": "2026-11-02",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6c43100fa16f569b8d6fa51905682c5d178c9c29815e814260f1ab20f3daff55"
   },
   "a8b8c31de898145e14c8": {
     "id": "a8b8c31de898145e14c8",
@@ -81231,9 +81320,13 @@
     "language": "en-US",
     "content_hash": "b8a2f3c27c550edccf5bf95deafcb76a2f79c64dc8b43dff17be2b5717d6433a",
     "word_count": 702,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "On average, it takes us 3 to 6 weeks to build one connector. With Codex, we were able to build it within 4 days."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
     "last_checked_at": "2026-12-31T03:48:18+00:00",
     "last_error": null,
@@ -81252,7 +81345,8 @@
     ],
     "page_published_at": "2026-10-16",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ef692129c8e993bce81da85b6d34a2a0a52be6cbc4c1f80a7be590c2906d9eb0"
   },
   "8d45898e533e591d4241": {
     "id": "8d45898e533e591d4241",
@@ -81336,9 +81430,15 @@
     "language": "en-US",
     "content_hash": "41a6bc88a322721a8ae0e38028a0ac960d3938868e40e852bb2cb71638693925",
     "word_count": 459,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "GPT-6 Astra is much better at reasoning about space and positioning elements in a way that makes sense. Also, its vision capabilities seem to be improved.",
+      "productivity": "With GPT‑6 Astra, Playco reports 50% fewer manual fixes."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/playco-game-prototyping-with-astra",
     "last_checked_at": "2026-12-31T03:48:23+00:00",
     "last_error": null,
@@ -81357,7 +81457,8 @@
     ],
     "page_published_at": "2026-09-03",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6bc93222b81a8a0d675b75b04e782d133a8b2da5cfdaa0f104ccbccde4840061"
   },
   "855092fba1df7e8a668b": {
     "id": "855092fba1df7e8a668b",
@@ -81497,9 +81598,15 @@
     "language": "en-US",
     "content_hash": "61026607dbfa4736259d61ec6438675c989aec4b44f62ff902ca9c7d3bbc4056",
     "word_count": 1328,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The prompt asks the model to optimize for both duration adherence and meaning preservation. Surrounding chunks are passed in as context so that the model maintains semantic coherence across segments.",
+      "productivity": "In the first 30 days after rollout, exports of translated videos with dubbing increased 15%"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/descript",
     "last_checked_at": "2026-12-31T03:48:27+00:00",
     "last_error": null,
@@ -81518,7 +81625,8 @@
     ],
     "page_published_at": "2026-03-06",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "11e3ee904cd778a8001537408ae6ba6181b883535fb4de19e863833da088a0de"
   },
   "a0904673d8e83392bf08": {
     "id": "a0904673d8e83392bf08",
@@ -81546,9 +81654,15 @@
     "language": "en-US",
     "content_hash": "68b618e2ae7838a63cb1bd70c4ff2736145c412277009843e8c37e4637981316",
     "word_count": 1043,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The team built a hybrid architecture that uses OpenAI models for reasoning-intensive steps and smaller models for faster, deterministic tasks, with routing that adapts based on complexity and latency constraints.",
+      "productivity": "Most deployments start with over 50% resolution rates on day one, even for complex workflows like disputes, account verification, and fraud."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/gradient-labs",
     "last_checked_at": "2026-12-31T03:48:26+00:00",
     "last_error": null,
@@ -81567,7 +81681,8 @@
     ],
     "page_published_at": "2026-04-01",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1253a3cd9334c48c935342fc0e61215231124bbba162760d244c5bf15bef9654"
   },
   "95f74aeac90a93bb12ce": {
     "id": "95f74aeac90a93bb12ce",
@@ -81595,9 +81710,15 @@
     "language": "en-US",
     "content_hash": "afa9f7c5c34ee1bcd21bead7c34b93cf91fd435e1da121e7d3ed6b681d97cf07",
     "word_count": 1610,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Model ML evaluated GPT‑5.6 Sol alongside other leading models across a range of finance workflows.",
+      "productivity": "the agent can carry an assignment through research and modeling to finished materials for clients or deal teams"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/model-ml",
     "last_checked_at": "2026-12-31T03:48:24+00:00",
     "last_error": null,
@@ -81616,7 +81737,8 @@
     ],
     "page_published_at": "2026-08-10",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0e787a828ebf4e7cf00dab055f9d5fe67352de5cb3460dde308e1d69694ef9fd"
   },
   "52b80abd4e046c041ffb": {
     "id": "52b80abd4e046c041ffb",
@@ -109698,7 +109820,7 @@
     ],
     "sitemap_lastmod": "2026-11-30T19:21:01.801Z",
     "title": "Patterns and problems in emerging multiagent systems",
-    "last_attempt_at": "2026-12-01T04:34:33+00:00",
+    "last_attempt_at": "2026-12-31T05:24:30+00:00",
     "published_at": "2026-08-13",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-30",
@@ -109712,7 +109834,7 @@
     "resources": [],
     "language": "en",
     "content_hash": "40593b7af88ebbfff38e01a4a8c02617fd07691f689440faea750b96d9edccd0",
-    "word_count": 4174,
+    "word_count": 4054,
     "tags": [
       "llm"
     ],
@@ -109721,7 +109843,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/multiagent-systems",
-    "last_checked_at": "2026-12-01T04:34:34+00:00",
+    "last_checked_at": "2026-12-31T05:24:32+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -158801,7 +158923,7 @@
     "published_at": "2026-01-15",
     "feed_published_at": "2026-01-15",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:34+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "path": "articles/openai/2026/81cd30ad3d84d73eb384",
     "modified_at": null,
@@ -158813,8 +158935,8 @@
     ],
     "language": "en-US",
     "page_published_at": "2026-01-15",
-    "content_hash": "24e2082c555e3285913928c6c0b12b121fc1be0fa857ec8b24e314aebceebdd2",
-    "word_count": 3644,
+    "content_hash": "4600e31b53cd83cb86326577c46754bdfefd010d750fbb0c5d1580cad9e5b71a",
+    "word_count": 3639,
     "tags": [
       "llm",
       "productivity"
@@ -158822,16 +158944,16 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "tag_evidence": {
-      "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as agents",
-      "productivity": "It includes frameworks for identifying promising use cases, clear patterns for designing agent logic and orchestration"
+      "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as **agents**.",
+      "productivity": "distilling insights from numerous customer deployments into practical and actionable best practices. It includes frameworks for identifying promising use cases"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents",
-    "last_checked_at": "2026-12-01T04:34:37+00:00",
+    "last_checked_at": "2026-12-31T05:24:32+00:00",
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:17:47+00:00",
-    "content_updated_at": "2026-12-01T04:34:37+00:00",
+    "content_updated_at": "2026-12-31T05:24:32+00:00",
     "aliases": [],
     "resource_links": [
       {
@@ -158839,7 +158961,7 @@
         "label": "(opens in a new window)"
       }
     ],
-    "classification_input_hash": "325fe1ea652336e3085f6ba69f78bbb0509f33cff2b315c4811bed7c62e0b5b9"
+    "classification_input_hash": "0695b019eae3d9701b86594be362e35d6e7e8ac6bd124ce0e8f23874bbb0cbb0"
   },
   "263bb20ab847d00a475d": {
     "id": "263bb20ab847d00a475d",
@@ -229397,7 +229519,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-31T03:48:28+00:00",
+    "last_attempt_at": "2026-12-31T05:24:33+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -229416,7 +229538,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-31T03:48:31+00:00",
+    "last_checked_at": "2026-12-31T05:24:39+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -229933,7 +230055,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-31T03:48:28+00:00",
+    "last_attempt_at": "2026-12-31T05:24:33+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -229959,7 +230081,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-31T03:48:30+00:00",
+    "last_checked_at": "2026-12-31T05:24:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -247211,7 +247333,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-31T03:48:26+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -247230,7 +247352,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-31T03:48:26+00:00",
+    "last_checked_at": "2026-12-31T05:24:34+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -275913,7 +276035,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-31T03:48:28+00:00",
+    "last_attempt_at": "2026-12-31T05:24:33+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -275939,7 +276061,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-31T03:48:30+00:00",
+    "last_checked_at": "2026-12-31T05:24:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -275978,7 +276100,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-31T03:48:28+00:00",
+    "last_attempt_at": "2026-12-31T05:24:33+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -276004,7 +276126,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-31T03:48:30+00:00",
+    "last_checked_at": "2026-12-31T05:24:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276980,7 +277102,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-31T03:48:27+00:00",
+    "last_attempt_at": "2026-12-31T05:24:32+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -276999,7 +277121,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-31T03:48:29+00:00",
+    "last_checked_at": "2026-12-31T05:24:37+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277228,7 +277350,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-31T03:48:27+00:00",
+    "last_attempt_at": "2026-12-31T05:24:32+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -277247,7 +277369,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-31T03:48:28+00:00",
+    "last_checked_at": "2026-12-31T05:24:36+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277571,7 +277693,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-31T03:48:27+00:00",
+    "last_attempt_at": "2026-12-31T05:24:32+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -277590,7 +277712,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-31T03:48:28+00:00",
+    "last_checked_at": "2026-12-31T05:24:36+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -507831,7 +507953,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-31T03:48:23+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -507850,7 +507972,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-31T03:48:23+00:00",
+    "last_checked_at": "2026-12-31T05:24:34+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508776,7 +508898,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-31T03:48:18+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -508802,7 +508924,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-31T03:48:18+00:00",
+    "last_checked_at": "2026-12-31T05:24:33+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508843,7 +508965,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-31T03:48:17+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -508909,7 +509031,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-31T03:48:17+00:00",
+    "last_checked_at": "2026-12-31T05:24:33+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513108,7 +513230,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-31T03:48:28+00:00",
+    "last_attempt_at": "2026-12-31T05:24:32+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -513134,7 +513256,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-31T03:48:29+00:00",
+    "last_checked_at": "2026-12-31T05:24:37+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513433,7 +513555,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-31T03:48:27+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -513452,7 +513574,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-31T03:48:27+00:00",
+    "last_checked_at": "2026-12-31T05:24:35+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -523782,7 +523904,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-31T03:48:26+00:00",
+    "last_attempt_at": "2026-12-31T05:24:31+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -523808,7 +523930,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-31T03:48:27+00:00",
+    "last_checked_at": "2026-12-31T05:24:35+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -556756,12 +556878,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient.",
+      "productivity": "Richpanel built it: an AI manager to handle agent setup. Customers began calling it Boss AI. It writes procedures and defines how Richpanel’s frontline support agent, copilot, and quality-assurance agent call the tools they need."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-24T06:01:18+00:00",
     "content_updated_at": "2026-12-31T03:48:14+00:00",
-    "path": "articles/openai/2026/1259b534687dd8b31711"
+    "path": "articles/openai/2026/1259b534687dd8b31711",
+    "classification_input_hash": "38b6a3a886582882c65e6f4a66c5011f77068144a9bb1f1e812bbcfeda2b2577"
   },
   "e8c73626679201e23c0e": {
     "id": "e8c73626679201e23c0e",
@@ -556866,7 +556995,7 @@
     "sitemap_lastmod": "2026-11-30T10:08:01.993Z",
     "title": "Working with AI",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:32+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-30",
@@ -556937,11 +557066,11 @@
     ],
     "language": "en",
     "content_hash": "46969878e88fb84faba0b1e122b7b31999359c1027036d8a787c7504152d9904",
-    "word_count": 8319,
+    "word_count": 8061,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://www.anthropic.com/research/working-with-ai",
-    "last_checked_at": "2026-12-01T04:34:33+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -556998,12 +557127,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Alignment training teaches Claude to refuse malicious requests and favor cautious actions.",
+      "productivity": "Coding agents likely write code and open pull requests at your organization already."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-24T06:01:21+00:00",
     "content_updated_at": "2026-12-31T03:48:14+00:00",
-    "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7"
+    "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7",
+    "classification_input_hash": "8c6b61a239e7da676cb8919517c76f5d8218fc23fe56625891b24521fb579b47"
   },
   "b5129d6fc89af52dbb22": {
     "id": "b5129d6fc89af52dbb22",
@@ -557037,12 +557173,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them",
+      "productivity": "It can review PRs, fix them, and decide what's ready to merge based on policies each team sets."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-24T06:01:18+00:00",
     "content_updated_at": "2026-12-31T03:48:13+00:00",
-    "path": "articles/anthropic/2026/b5129d6fc89af52dbb22"
+    "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
+    "classification_input_hash": "659da5b8d53322c7d79c127f2e63d98af0529b8dc509faf6dfe8702103a5e7b1"
   },
   "a401628e25e3fc9d5990": {
     "id": "a401628e25e3fc9d5990",
@@ -557411,12 +557554,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search"
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-24T06:01:20+00:00",
     "content_updated_at": "2026-12-31T03:48:13+00:00",
-    "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10"
+    "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10",
+    "classification_input_hash": "69195f1d8a2bed0230fc841896e413090e84291c334e0fd886f8c92ba60e6460"
   },
   "af840c1ba75ea70e4c43": {
     "id": "af840c1ba75ea70e4c43",
@@ -557537,12 +557685,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We revisit these objections by looking at what each neuron contributes to a model’s output, not just what causes it to fire"
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-24T06:01:17+00:00",
     "content_updated_at": "2026-12-31T03:48:12+00:00",
-    "path": "articles/anthropic/2026/af840c1ba75ea70e4c43"
+    "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
+    "classification_input_hash": "93f2953fd96c5e3803a91db4b3bc51a965165caa1995c91fb79e7bd6b0fac28c"
   },
   "895b540db6a8889e694c": {
     "id": "895b540db6a8889e694c",
@@ -558849,7 +559002,7 @@
     ],
     "title": "Production monitoring with Codex",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:31+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "published_at": "2026-11-24",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -558867,14 +559020,14 @@
     ],
     "language": "en",
     "content_hash": "1980883e929ec5f915148fe6539b2e8be8369f2562dbdd735f704671e194e89c",
-    "word_count": 954,
+    "word_count": 929,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:30+00:00",
     "last_error": null,
-    "etag": "W/\"005d412469cb5d74a7dc88fce34560b0\"",
-    "http_last_modified": "Tue, 01 Dec 2026 03:43:59 GMT",
+    "etag": "W/\"377b42f068451ec2a9af11fdd217cef6\"",
+    "http_last_modified": "Thu, 31 Dec 2026 03:16:22 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -558902,7 +559055,7 @@
     ],
     "title": "Turn artifacts into Mac and Windows apps",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -558912,12 +559065,12 @@
     "resources": [],
     "resource_links": [],
     "language": "en",
-    "content_hash": "5cdad2209830056c5ff8fa02ed319ac0770e06a610d8b60208f981bda7bf9bd6",
-    "word_count": 711,
+    "content_hash": "06e5693e0f6e18e98fd1505d7b92ad67f490e33e4207d9a5d400250877f74872",
+    "word_count": 675,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/install-as-app",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -558929,9 +559082,9 @@
     },
     "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-25T00:42:47+00:00",
-    "content_updated_at": "2026-11-25T00:42:47+00:00",
+    "content_updated_at": "2026-12-31T05:24:31+00:00",
     "path": "articles/anthropic/2026/b3db646d86cce70fafc8",
-    "classification_input_hash": "1a650fcf8579fb25d3340cdbdde67241529e4437505a12f838359ab8d4d33e97"
+    "classification_input_hash": "b53057ff8c6eebf6ea5e5800e69372aebb140855936471aae01f565bd88d1dd3"
   },
   "8befc30ac765ba8adae6": {
     "id": "8befc30ac765ba8adae6",
@@ -558946,7 +559099,7 @@
     ],
     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:31+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -558963,12 +559116,12 @@
       }
     ],
     "language": "en",
-    "content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
-    "word_count": 1147,
+    "content_hash": "389ff599df6c5d3d2c8e06acc8729cd169b1f2d8b5d754142ce4ecac19cbb26d",
+    "word_count": 963,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -558977,14 +559130,14 @@
       "productivity"
     ],
     "tag_evidence": {
-      "llm": "a new standard for connecting AI agents to the systems where data lives",
-      "productivity": "servers can publish skills alongside their tools to help Claude take on longer, multi-step work"
+      "llm": "With Tasks, servers can run operations that take time, or even full agent loops, while Claude keeps working and picks up the result when it's ready.",
+      "productivity": "Shopify helps Claude design and update a merchant's online store end to end."
     },
     "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-25T00:42:48+00:00",
-    "content_updated_at": "2026-11-25T00:42:48+00:00",
+    "content_updated_at": "2026-12-31T05:24:31+00:00",
     "path": "articles/anthropic/2026/8befc30ac765ba8adae6",
-    "classification_input_hash": "ce4c95a6583a5226c32f5d0045fdcae052d08f0b1d355819ab11a332f9ac6a12"
+    "classification_input_hash": "a044163d72217d268ed135ac3063f8aaea5a7c63402d5c3ddface9cf2ec5330e"
   },
   "44c8626624ee5ac8a8fe": {
     "id": "44c8626624ee5ac8a8fe",
@@ -559000,7 +559153,7 @@
     "sitemap_lastmod": "2026-11-24",
     "title": "A practical guide to shipping with Claude Code",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:31+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -559013,28 +559166,26 @@
     "resources": [],
     "resource_links": [],
     "language": "en",
-    "content_hash": "01824c4e8b58215ec2d987503e1f8f6be656441ae0b042406649674ad8bc6152",
-    "word_count": 4118,
+    "content_hash": "82ad3bb570f2a6c929d2a9d138dc6f017300328d9a54512ff175dccd52481f70",
+    "word_count": 4022,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
-    "etag": "W/\"f5332ddf4717164fe4510aa336a0bd32\"",
+    "etag": "W/\"5da8c763af15f5b625025826d8cb38a5\"",
     "http_last_modified": null,
     "tags": [
-      "llm",
       "productivity"
     ],
     "tag_evidence": {
-      "llm": "an agent commonly does this follow-up work. For example, it can pick up an issue a reviewer found, so when the author gets back, the PR has already been updated once.",
-      "productivity": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow."
+      "productivity": "It will work on failing checks, conflicts, and review comments, and will exit if the PR is merged or closed"
     },
     "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-25T00:42:47+00:00",
-    "content_updated_at": "2026-11-25T00:42:47+00:00",
+    "content_updated_at": "2026-12-31T05:24:31+00:00",
     "path": "articles/anthropic/2026/44c8626624ee5ac8a8fe",
-    "classification_input_hash": "73fca0cde1eaa2034e716d2f48d8977b252fa4b8ccb9ea0e13ff060465a69ca2"
+    "classification_input_hash": "f5b0f7ee328a751d0281e4ec99512035e5037a155fd671bd011391565f25ed73"
   },
   "141c148d6874e34e1405": {
     "id": "141c148d6874e34e1405",
@@ -559048,7 +559199,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:32+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "title": "See what 5 builders are making with Gemini 4 Neon",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -559063,11 +559214,11 @@
     "resource_links": [],
     "language": "en-us",
     "content_hash": "f554a671f503083a9f1d695c89aa37062c928ac71e44e38794ea118aa9f24339",
-    "word_count": 373,
+    "word_count": 291,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
-    "last_checked_at": "2026-12-01T04:34:34+00:00",
+    "last_checked_at": "2026-12-31T05:24:33+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559095,7 +559246,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:32+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -559110,11 +559261,11 @@
     "resource_links": [],
     "language": "en-us",
     "content_hash": "a58beb93fa82440aafe100fcfb6598e74e78333aeaf01eeb52cd9e8b2d12341e",
-    "word_count": 302,
+    "word_count": 288,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow",
-    "last_checked_at": "2026-12-01T04:34:33+00:00",
+    "last_checked_at": "2026-12-31T05:24:32+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559142,7 +559293,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -559164,11 +559315,11 @@
     ],
     "language": "en-us",
     "content_hash": "8b68ea4e75bcac9981735e0dcad1fea22a3acabc82677f906499503a2f0b1dcf",
-    "word_count": 255,
+    "word_count": 213,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559201,7 +559352,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "modified_at": "2026-11-24",
     "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
     "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
@@ -559211,11 +559362,11 @@
     "language": "en-us",
     "page_published_at": "2026-11-24",
     "content_hash": "cdaaa3400f50165854926a9f04d2d3dce6baccf3e0b463b23a1d736fae350c2f",
-    "word_count": 199,
+    "word_count": 182,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:32+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559244,7 +559395,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
     "description": null,
@@ -559254,11 +559405,11 @@
     "language": "en",
     "page_published_at": "2026-11-24",
     "content_hash": "de882834b6619660f9d814d2f87395e6be114c635ff7c941c1a9ce34a6cae441",
-    "word_count": 1608,
+    "word_count": 1414,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-    "last_checked_at": "2026-12-01T04:34:30+00:00",
+    "last_checked_at": "2026-12-31T05:24:29+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559293,7 +559444,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:32+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
     "description": null,
@@ -559303,11 +559454,11 @@
     "language": "en",
     "page_published_at": "2026-11-24",
     "content_hash": "8b9c0e588bbbafeded29ce8c7403505fee7180993fb4e17288c6adc0e97e72e9",
-    "word_count": 286,
+    "word_count": 225,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-31T05:24:29+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -559922,12 +560073,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events.",
+      "productivity": "Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-01T04:34:31+00:00",
     "content_updated_at": "2026-12-31T03:48:14+00:00",
-    "path": "articles/openai/2026/c342853d324ffd162b14"
+    "path": "articles/openai/2026/c342853d324ffd162b14",
+    "classification_input_hash": "275763211da579760906f50d8d8338444f2605ead3660721fe8fdd2bc223c8e0"
   },
   "21894885e9a508e5d498": {
     "id": "21894885e9a508e5d498",
@@ -561927,12 +562085,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Today, Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures",
+      "productivity": "Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-03T01:48:01+00:00",
     "content_updated_at": "2026-12-31T03:48:14+00:00",
-    "path": "articles/openai/2026/b0b0d8a03e09294cc39e"
+    "path": "articles/openai/2026/b0b0d8a03e09294cc39e",
+    "classification_input_hash": "cdf516bc26637d4a99ae08e7287a24449b45b9a3bf91021ce67a4cd453a224f9"
   },
   "b29cd02dde08de0185eb": {
     "id": "b29cd02dde08de0185eb",
@@ -589359,7 +589524,7 @@
     ],
     "feed_published_at": "2026-12-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-31T03:48:11+00:00",
+    "last_attempt_at": "2026-12-31T05:24:29+00:00",
     "modified_at": "2026-12-22",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
     "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
@@ -589376,7 +589541,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-    "last_checked_at": "2026-12-31T03:48:12+00:00",
+    "last_checked_at": "2026-12-31T05:24:31+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -604731,12 +604896,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-30T03:10:10+00:00",
     "content_updated_at": "2026-12-31T03:48:11+00:00",
-    "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc"
+    "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc",
+    "classification_input_hash": "7ec9497b9355ac7e62c0e1cc528cdbbda335983e1254e0c262ddb1c255d787a6"
   },
   "05f16bb220d1b8e67ec3": {
     "id": "05f16bb220d1b8e67ec3",
@@ -604773,11 +604943,16 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Qwen-Image-3.5 supports text-to-image generation, image-to-image generation, and multi-turn editing."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-31T03:48:10+00:00",
     "content_updated_at": "2026-12-31T03:48:10+00:00",
-    "path": "articles/qwen/2026/05f16bb220d1b8e67ec3"
+    "path": "articles/qwen/2026/05f16bb220d1b8e67ec3",
+    "classification_input_hash": "8d4278e69aed3a35aad1ce5c7f0e8c3dd94aaf9ffbeadca4f0fa4971a0f247b2"
   }
 }

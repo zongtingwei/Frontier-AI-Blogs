@@ -1,30 +1,30 @@
 ---
 article_id: 8befc30ac765ba8adae6
-source_content_hash: 7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2
-source_summary_hash: b73e69e0dc997a5d8a347670059bcf94deb268bb3d39146efdaf86783acb3739
-generated_at: '2026-11-25T00:47:28+00:00'
+source_content_hash: 389ff599df6c5d3d2c8e06acc8729cd169b1f2d8b5d754142ce4ecac19cbb26d
+source_summary_hash: 0abfd6ee6c758f886454fea5ac1eb0fa02e48b48f105090e11ab95d0fa7bb4f7
+generated_at: '2026-12-31T05:26:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Skills over MCP is now in public beta in Claude, so MCP servers can
-  ship skills
+source_anchor: Skills over MCP is generally available in Claude and Claude Code, on
+  by default for Pro, Max, and Ultra plans.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-25T00:48:16+00:00'
-  input_hash: e6d85b96e4581ef016a26cca5fa459af05f244f591681589afa702dba0078db0
+  checked_at: '2026-12-31T05:27:56+00:00'
+  input_hash: 4d8e6b59ced0b887b7aba0042bdf391ceeb9c0469d269c3f1acb5b3440830565
 ---
 
 # MCP servers can now ship skills, run tasks, and more with Claude
 
-Claude's MCP update brings Skills over MCP to public beta, letting servers ship skills alongside tools and load them on demand to reduce context usage. Tasks and Elicitation are now generally available, enabling servers to run long-running jobs in the background and ask users for confirmation mid-task, while File Uploads—supporting PDFs, spreadsheets, and images without passing through the context window—is coming soon. The post cites examples from Shopify, HubSpot, Supabase, and GitHub, and reports over 700 million monthly MCP SDK downloads and more than 10,000 Claude connectors.
+Anthropic announced that Skills over MCP is generally available in Claude and Claude Code: MCP servers can ship skills alongside tools, and Claude loads them only when needed to reduce context usage, with skills updating with the server and requiring no extra installation. Tasks and Elicitation are also generally available: Tasks let servers run long operations in the background while Claude continues working and retrieves results later, and Elicitation lets servers pause mid-execution to request user input via forms or links, as Supabase does to confirm costs before creating paid projects or running destructive SQL. A File Uploads extension is upcoming, allowing PDFs, spreadsheets, and images to be passed directly to servers without going through the context window.
 
 ## Practical use
 
-Helps developers learn how to add Skills, Tasks, Elicitation, and File Uploads support to MCP servers and choose the right extensions from official documentation; users can understand the availability and activation of these features in Claude.
+Developers can follow the documentation to add Skills, Tasks, Elicitation, and File Uploads support to MCP servers; these features are part of the open MCP specification and extensions and work in any compatible client. Users can also see how connectors like Shopify, HubSpot, and Atlassian use these capabilities for multi-step workflows.
 
 ## Evidence and limitations
 
-Availability varies by plan and tier: Skills is in public beta, Tasks and Elicitation are generally available, File Uploads is still rolling out, and some Enterprise support is not yet open. The cited examples reflect partner features at the time of writing; actual results depend on real usage.
+The reported effects and use cases are blog descriptions and vendor claims (e.g., tool search cutting over 85% of tool-definition context usage in multi-server setups), and File Uploads was not fully released at publication. Feature rollout differs by plan: Skills over MCP is on by default for Pro, Max, and Ultra but off by default for Team and Enterprise, requiring organizations to enable it.
 
 [Source](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)

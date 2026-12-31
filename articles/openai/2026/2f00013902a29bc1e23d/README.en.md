@@ -4,14 +4,14 @@
 
 Published: 2026-08-19
 
-The article covers Replit's launch of Free Mode powered by GPT-5.6 Luna, converting lower model costs into a broader entry point for software creation. Users can get answers, suggestions, and analysis while retaining project context for ideation, planning, and refinement before moving to Build Mode; when deeper reasoning is needed, requests can be routed to GPT-5.6 Sol before returning to Free Mode. The article frames this design as lowering the barrier to participation for non-technical users.
+Replit has launched Free Mode powered by GPT-5.6 Luna, letting users get fast answers, suggestions, feedback, and analysis without consuming usage or worrying about token costs. The Agent understands the full context of a user's project and can help plan, brainstorm, refine, and explore ideas before entering Build Mode. When stronger reasoning is needed, Replit routes tasks to GPT-5.6 Sol and then returns to Free Mode while preserving project context; the company says recent price reductions make Free Mode available to millions of users.
 
 ## Practical use
 
-Offers AI product design references for routing models by task complexity, preserving project context, and connecting free exploration to a subsequent build workflow.
+Clarifies Free Mode's functional boundaries (free Q&A and ideation, with Build Mode needed to produce software), the model routing mechanism, and how model price-performance changes enable products like this to open at scale.
 
 ## Evidence and limitations
 
-The usage-fee waiver described applies to answers and exploration in Free Mode; the full pricing boundary of Build Mode is not given. There are no independent performance tests or startup outcome data, and the accessibility vision is not a demonstrated result.
+The content comes from official OpenAI and Replit descriptions and executive quotes, making it promotional in nature; claims such as "millions of users" are company-reported, with no independent usage data or benchmark results provided.
 
 [Source](https://openai.com/index/replit)

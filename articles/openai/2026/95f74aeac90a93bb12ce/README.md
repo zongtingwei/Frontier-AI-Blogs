@@ -1,17 +1,17 @@
-# Model ML 用 GPT‑5.6 Sol 提高金融工作交付效率
+# Model ML 使用 GPT‑5.6 Sol 提升金融文档生成效率
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-08-10
 
-文章介绍 Model ML 将 GPT‑5.6 Sol 与代理流程及文档工具结合，从资料研究和计算推进到生成可编辑、可追溯来源的 PowerPoint 与 Excel 文件。其自有 Composite 评估报告称，该模型的演示文稿任务完成率为100%，达到实质审阅门槛的比例为43.3%，Opus 5 分别为76%和26.7%；每份演示文稿的 token 用量较 Fable 5 少约21%，每份工作簿较 Opus 5 少36%。
+博客介绍 Model ML 在其金融工作流 agent 中使用 GPT‑5.6 Sol，生成可编辑的 PowerPoint 和 Excel 文件。官方报告称 PowerPoint 每份幻灯片比 Fable 5 少用 21% tokens，Excel 每个工作簿比 Opus 5 少用 36% tokens，专业就绪率高出 Opus 5 16.6 个百分点；一家全球资管公司的定制 tearsheet 从约一小时缩短到约五分钟。其 Composite 评测覆盖从金融简报、研究计算到成品的完整流程，检查数字、来源、公式和结构。
 
 ### 用途
 
-展示金融文档代理应同时评估任务完成、数字与来源、公式结构、可编辑性及审阅准备程度，而不只看视觉效果。
+了解金融团队如何用 agent 自动化从简报到可审查的幻灯片或财务模型的全流程，以及基于真实工作流的模型评测指标（完成率、就绪率、token 效率）的对比方法。
 
 ### 证据与限制
 
-结果来自企业自有评估及其工具环境，不能直接归因于模型本身或推广到所有金融任务；达到审阅门槛仍需专业人员检查，token 减少也不直接等于总成本同比下降。
+数据来自 OpenAI 官方博客与 Model ML 自建 Composite 评测基准及企业自报效率，样本为其特定金融工作流，结果不必然泛化到其他场景；表格中部分单项指标（如数据可视化、布局）GPT‑5.6 Sol 并未领先 Opus 5。
 
 [原文](https://openai.com/index/model-ml)

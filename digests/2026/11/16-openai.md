@@ -30,7 +30,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
-| 2026&#8209;11&#8209;10 | [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) | [↗](https://openai.com/index/cogent-security) |
+| 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 合作为企业搭建网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
 
 </details>
 

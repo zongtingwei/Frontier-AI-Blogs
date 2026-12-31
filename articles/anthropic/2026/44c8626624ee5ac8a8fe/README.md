@@ -1,17 +1,17 @@
-# Claude Code PR 后续工作实操指南：/code-review、/ship 与 /steward 用法
+# 用 Claude Code 的 /ship、/steward 与 Claude Ship 打理 PR 的实操指南
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-24
 
-博客介绍 Claude Code 团队在 PR 打开后用 agent 处理 CI 失败、评审意见、合并冲突等后续工作，以减少上下文切换。文章讲解个人级命令：/code-review 检查分支正确性 bug，/ship 自动提交推送、建 PR、评审并监控最长七天（修检查、解冲突、回复评论），/steward 只监控已有 PR。还说明如何用 CLAUDE.md、REVIEW.md、.claude/skills/ 目录沉淀团队规则，以及团队向管理员申请启用 Code Review、PR Steward 和 observe 模式审批策略的步骤。
+博客介绍 Claude Ship 的三个代理（Code Review、PR Steward、Claude Approvals）及本地命令：/code-review 在推送前审查分支和未提交改动，/ship 自动提交、建 PR、审查并最长盯 PR 七天处理失败检查、冲突和评审意见，/steward 对已存在的 PR 只做看护。文中给出命令变体（如 /code-review --fix、/ship high、+bot）以及 CLAUDE.md、REVIEW.md、.claude/skills/ 下 SKILL.md 和 .claude/approvals.yml 各规则文件的写入与读取方式。
 
 ### 用途
 
-开发者可按文中命令与规则文件模板，在不需管理员权限的情况下先在自己的 PR 上试用这些命令，并把重复出现的问题写成规则文件供团队评审；文中给出 observe 模式决策的复盘对照表和分阶段推广清单。
+适合无管理员权限的开发者按步骤自行配置仓库，把 PR 后续杂事交给代理处理；文中表格明确了每类重复问题应写入哪个文件、由哪个工具读取，并附 observe 模式策略示例和上线前后的核对清单。
 
 ### 证据与限制
 
-文中标注 PR Steward 与 Claude Approvals 为 beta，Code Review 为正式发布；watch 使用者自己的配额并在本地运行，Windows 不启动 watch，且仅监控自己打开的 PR。博客承认 agent 会漏检 bug，要求保留现有测试、扫描器和人工评审；调用 agent 的人对变更负责。涉及计费的功能（ultra 评审、classifier、override 策略）即使 observe 模式也可能产生费用。
+适用对象是使用 GitHub 且无管理员权限的开发者或技术负责人；/ship 以本人身份在本机运行并消耗个人配额，Windows 上不会启动 watch，watch 期间基分支可合并的人能在本机执行命令，需仅在信任的仓库使用。AI 可能漏检 bug 和安全问题，应保留现有测试、扫描器和评审；Claude 的批准在 GitHub 上算真实批准，使用 override 的策略会产生 Code Review 计费。
 
 [原文](https://claude.dev/blog/the-work-after-you-open-a-pr)

@@ -40,10 +40,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today, Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures",
+    "productivity": "Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-03T01:48:01+00:00",
   "content_updated_at": "2026-12-31T03:48:14+00:00",
-  "path": "articles/openai/2026/b0b0d8a03e09294cc39e"
+  "path": "articles/openai/2026/b0b0d8a03e09294cc39e",
+  "classification_input_hash": "cdf516bc26637d4a99ae08e7287a24449b45b9a3bf91021ce67a4cd453a224f9"
 }

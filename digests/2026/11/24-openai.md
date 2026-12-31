@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;23 | [用 Codex Security 将安全审查融入 SDLC](../../../articles/openai/2026/e8c73626679201e23c0e/README.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) |
 | 2026&#8209;11&#8209;23 | [OpenAI 与 Cisco 发布开源运行时防护工具 Shirudo](../../../articles/openai/2026/b0689cf87ab570a441c8/README.md) | [↗](https://openai.com/index/introducing-shirudo) |
-| 2026&#8209;11&#8209;23 | [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) |
+| 2026&#8209;11&#8209;23 | [Richpanel 用 OpenAI 模型自动化客服支持](../../../articles/openai/2026/1259b534687dd8b31711/README.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) |
 | 2026&#8209;11&#8209;23 | [OpenAI 面向企业内部法务的互联智能介绍页](../../../articles/openai/2026/10878202550bbbf922d1/README.md) | [↗](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) |
 
 </details>

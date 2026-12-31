@@ -24,7 +24,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;23 | [Introducing Claude Ship](../../../../articles/anthropic/2026/b5129d6fc89af52dbb22/original.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) | — |
+| 2026&#8209;11&#8209;23 | [Introducing Claude Ship](../../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) | [Chinese](../../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) |
 | 2026&#8209;11&#8209;23 | [KPMG&#x27;s Todd Lohr on AI when your data is also your clients&#x27; data](../../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md) | [↗](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) | [Chinese](../../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.md) |
 
 </details>

@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-30T03:10:10+00:00",
   "content_updated_at": "2026-12-31T03:48:11+00:00",
-  "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc"
+  "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc",
+  "classification_input_hash": "7ec9497b9355ac7e62c0e1cc528cdbbda335983e1254e0c262ddb1c255d787a6"
 }

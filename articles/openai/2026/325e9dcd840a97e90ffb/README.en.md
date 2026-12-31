@@ -4,14 +4,14 @@
 
 Published: 2026-09-03
 
-Playco used GPT-6 Astra in its game development IDE Playbot, letting the model edit scenes, playtest, and verify changes in engines like Unity and Godot. From a theme-less greybox base, the team produced three themed prototypes, most running on first generation; the company reports 50% fewer manual fixes versus the previous model and improvements in spatial layout, reference image reproduction, UI responsiveness, and issue spotting.
+Playco used GPT-6 Astra while building Playbot, an AI IDE for professional game developers. The tool connects to engines like Unity and Godot, letting the model edit scenes, run and test games, verify changes, and work in parallel. From a themeless grey box prototype made of simple geometry, the team generated three themed game prototypes in one pass; most worked on first run, with only a cyberpunk version needing performance fixes. Compared with previous models, manual fixes dropped 50%, with improvements in spatial reasoning, reconstruction from reference images, responsive UI in Unity, and game feel.
 
 ## Practical use
 
-Demonstrates a prototyping workflow combining generation, engine execution, and playtest feedback, useful for teams needing to quickly compare multiple game ideas.
+Shows a concrete approach to having a model build, playtest, and self-verify changes inside a game engine, useful as a reference for wiring AI models into game engines for prototype iteration and evaluating the benefits.
 
 ## Evidence and limitations
 
-Data come from a small number of Playco prototypes with no systematic test methodology or definition of manual fixes disclosed. One version still needed performance fixes, and results cannot be generalized to full game production.
+Data is self-reported by Playco based on a small sample (three prototypes) from its grey box workflow, with no independent evaluation; the cited model capability improvements are the team's subjective observations and do not generalize.
 
 [Source](https://openai.com/index/playco-game-prototyping-with-astra)

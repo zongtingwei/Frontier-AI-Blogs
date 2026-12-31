@@ -4,14 +4,14 @@
 
 Published: 2026-11-30
 
-The post introduces Netomi's Agentic Digital Experience (ADX) Studio, built on OpenAI models, which lets enterprise websites and apps act as unified intelligent systems that adjust content, offers, and layout based on each visitor's real-time signals. Core technologies include a streaming AI architecture, graph-structured digital world models, and primed reasoning, with a Cortex natural-language interface, observability analytics, and an Experience Simulator for teams to test and refine experiences.
+The post covers Netomi's Agentic Digital Experience (ADX) Studio, built on OpenAI models, which lets enterprise websites and apps adjust content and layout in real time based on each visitor's signals. The technology includes a streaming AI architecture, a graph-structured digital world model (potentially millions of nodes and tens of millions of connections), and primed reasoning: relationships among brand products, content, policies, and actions are reasoned through before a customer visits, with only changed parts computed at visit time. The system also uses multi-objective optimization to weigh trade-offs like repurchase gains versus return risk from promotions, and offers Cortex natural language interface, Experience Simulator, GPT-Live voice, and Intelligent UI interactive elements for teams to manage experiences.
 
 ## Practical use
 
-Offers a technical approach and architecture reference for building intelligent digital experience systems, showing how to combine pre-reasoning and real-time inference to personalize web experiences under latency and cost constraints, and how to use a simulator to test changes before launch.
+Shows how enterprises can deploy real-time adaptive digital experiences under web latency and cost constraints, including the pre-computed-plus-real-time reasoning architecture, experience simulation testing, and multi-objective decision optimization — a useful reference for building enterprise agentic web applications.
 
 ## Evidence and limitations
 
-The content is an official Netomi/OpenAI customer story, i.e., company self-description and product vision, with no third-party-verified performance data or customer-scale results. Some capabilities (such as real-time generation of interface elements) are described as envisioned plans rather than deployed features.
+The content is a customer story published by OpenAI, i.e., self-described claims and vision from Netomi and OpenAI (e.g., real-time generated UI elements are envisioned rather than shipped), with no independent evaluation or quantified performance data; the lipstick shopping example is illustrative only.
 
 [Source](https://openai.com/business/customer-stories/netomi-2026)

@@ -4,14 +4,14 @@
 
 Published: 2026-01-22
 
-Praktika moved from a single model to a multi-agent language tutoring system, with separate agents handling live teaching, performance tracking, and long-term learning planning, all sharing a persistent memory of learner goals, preferences, and past mistakes. After a learner speaks, the system retrieves relevant memory and combines it with speech transcription to adjust feedback and practice. The company reports that after introducing the new long-term memory system, day-one retention rose 24% and revenue doubled over several months.
+Praktika builds a multi-agent language learning system on GPT-4.1, GPT-5.2, GPT-5 Pro and other models: a Lesson Agent delivers conversational teaching, a Student Progress Agent tracks fluency, accuracy, and vocabulary use, and a Learning Planning Agent designs long-term study paths. The system uses a shared persistent memory layer, retrieves context only after the learner finishes speaking, and uses the Transcription API to handle accents and fragmented speech. The company reports that adding the long-term memory system raised Day-1 retention by 24% and doubled revenue within a few months.
 
 ## Practical use
 
-Offers an architectural reference for conversational education products on dividing teaching, assessment, and planning across agents, especially in showing how memory retrieval timing serves in-turn error correction and personalized practice.
+Shows how a multi-agent architecture divides teaching, progress tracking, and planning responsibilities, and how memory retrieval timing affects conversational naturalness, serving as an architecture reference for adaptive AI tutor products.
 
 ## Evidence and limitations
 
-Retention and revenue are company-reported business metrics that do not demonstrate language-skill gains or the independent causal effect of the memory system; the article's descriptions of which models handle planning, supervision, and progress tracking are inconsistent across sections.
+Retention and revenue figures are company-reported results; the blog does not disclose evaluation methods or sample details, and as an official case study the outcomes are not guaranteed to generalize.
 
 [Source](https://openai.com/index/praktika)

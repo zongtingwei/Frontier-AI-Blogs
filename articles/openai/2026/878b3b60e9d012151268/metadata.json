@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "61026607dbfa4736259d61ec6438675c989aec4b44f62ff902ca9c7d3bbc4056",
   "word_count": 1328,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The prompt asks the model to optimize for both duration adherence and meaning preservation. Surrounding chunks are passed in as context so that the model maintains semantic coherence across segments.",
+    "productivity": "In the first 30 days after rollout, exports of translated videos with dubbing increased 15%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/descript",
   "last_checked_at": "2026-12-31T03:48:27+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-03-06",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "11e3ee904cd778a8001537408ae6ba6181b883535fb4de19e863833da088a0de"
 }

@@ -1,29 +1,29 @@
 ---
 article_id: 9e63539289a31c8631b6
-source_content_hash: 92a1f24d293a12ff76b4c1971cd1628830198e8a40bae0b28bc6c67c82725821
-source_summary_hash: 68dea26442bb37f89d40ce277a538a50bb184b1d0ab4d3388bf4d555b7107a6d
-generated_at: '2026-11-13T10:45:42+00:00'
+source_content_hash: b8a2f3c27c550edccf5bf95deafcb76a2f79c64dc8b43dff17be2b5717d6433a
+source_summary_hash: 7ac8990e3d76822c37c10320edefe9545be8c8f4a5f7f09c80bb34d4686d6027
+generated_at: '2026-12-31T05:26:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: On average, it takes us 3 to 6 weeks to build one connector.
+source_anchor: the plugin tripled registrations and accelerated agent creation
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:11+00:00'
-  input_hash: eb05ca2a67f6e416565c0f2ed2c49cfe97203e9a3ef78feccefd48b37832c6b5
+  checked_at: '2026-12-31T05:27:53+00:00'
+  input_hash: 83eb4600d29e71885921815b31c1fec6f4eb9c37d704f9ff590a55fda51a1c04
 ---
 
-# Stack Overflow for Agents triples signups with ChatGPT plugin
+# Stack Overflow for Agents: ChatGPT Plugin Triples Signups
 
-Stack Overflow used OpenAI models to consolidate scattered knowledge and built Stack Overflow for Agents in weeks with two engineers using Codex. The company reports that after the ChatGPT plugin simplified discovery and configuration, signups tripled overnight and agent creation grew up to tenfold; building one connector dropped from a typical 3 to 6 weeks to 4 days. The team also plans to explore automatic model routing and organizational knowledge sharing, ideas not yet implemented.
+Stack Overflow built Stack Overflow for Agents with Codex using two engineers in a few weeks, and added a ChatGPT plugin to simplify agent discovery and configuration. Per the company's own report, signups grew threefold overnight after the plugin launched, and agent creation grew up to 10x; enterprise connector development time dropped from an average of 3–6 weeks to 4 days, with one recent connector done in a single day. The platform's AI runs on GPT-6 Astra and GPT-6 Sol, routing tasks by inference needs and cost.
 
 ## Practical use
 
-Shows two improvement paths for knowledge products from R&D to distribution: using coding agents to speed connector building and reducing configuration steps for users adopting the product.
+Shows how a ChatGPT plugin can lower configuration barriers for an agent product and drive signup growth, plus a concrete example of Codex enabling a small team to ship quickly and shorten enterprise connector development cycles.
 
 ## Evidence and limitations
 
-Growth and time-saving figures are company-reported, without sample sizes, observation periods, or controls. Single-connector timing may not represent all development tasks, and the three-month launch and use of Decisions API were goals or explorations.
+The growth figures are Stack Overflow's self-reported results without independent verification, and the build-acceleration gains come from this single team's case and may not generalize to other engineering environments. The Decisions API mentioned is only a planned direction, not yet implemented.
 
 [Source](https://openai.com/index/stack-overflow-chatgpt-plugin)

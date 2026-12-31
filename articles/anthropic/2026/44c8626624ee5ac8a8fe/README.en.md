@@ -4,14 +4,14 @@
 
 Published: 2026-11-24
 
-The blog describes how the Claude Code team uses agents to handle follow-up work after a PR is opened—CI failures, review comments, and merge conflicts—to reduce context switching. It covers personal-level commands: /code-review checks a branch for correctness bugs, /ship automatically commits, pushes, opens a PR, reviews it, and monitors it for up to seven days (fixing checks, resolving conflicts, replying to comments), and /steward only monitors existing PRs. It also explains how to codify team rules using CLAUDE.md, REVIEW.md, and the .claude/skills/ directory, and the steps for teams to request that admins enable Code Review, PR Steward, and observe-mode approval policies.
+This post explains how to manage PR follow-up work with Claude Ship, covering three agents (Code Review, PR Steward, Claude Approvals) and local commands: /code-review reviews branches and uncommitted changes before pushing; /ship auto-commits, opens a PR, reviews it, and can watch the PR for up to seven days to handle failing checks, conflicts, and review comments; /steward only watches an existing PR. It also describes command variants (e.g., /code-review --fix, /ship high, +bot) and how rule files are written and read, including CLAUDE.md, REVIEW.md, SKILL.md under .claude/skills/, and .claude/approvals.yml.
 
 ## Practical use
 
-Developers can try these commands on their own PRs without admin permission using the templates provided, and capture recurring issues as rule files for team review; the post includes an observe-mode decision retrospective table and a phased rollout checklist.
+Useful for developers without admin rights who want to configure a repository themselves step by step and delegate PR follow-up chores to agents. Tables clarify which file each type of recurring issue should be written to and which tool reads it, with observe-mode policy examples and pre- and post-launch checklists.
 
 ## Evidence and limitations
 
-PR Steward and Claude Approvals are marked beta, while Code Review is generally available; watch uses the user's own quota, runs locally, does not start on Windows, and only monitors PRs the user opened. The blog acknowledges agents miss bugs, requires keeping existing tests, scanners, and human review, holds the invoking person responsible for changes, and notes billing-related features (ultra review, classifier, override policies) may incur costs even in observe mode.
+The guide targets GitHub users without admin privileges, such as developers or tech leads. /ship runs locally under your identity and consumes your personal quota; watch does not start on Windows; people who can merge to the base branch can run commands locally during watch, so use it only in trusted repositories. AI may miss bugs and security issues, so existing tests, scanners, and reviews should be kept; Claude's approvals count as real approvals on GitHub, and policies using override incur Code Review billing.
 
 [Source](https://claude.dev/blog/the-work-after-you-open-a-pr)

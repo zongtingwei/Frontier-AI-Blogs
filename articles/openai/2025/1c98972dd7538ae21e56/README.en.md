@@ -4,14 +4,14 @@
 
 Published: 2025-12-09
 
-The article introduces the first two courses: AI Foundations, piloted inside ChatGPT with enterprise and public-sector partners, and a teacher course launched first on Coursera, targeting workplace practice and K-12 teaching respectively. The former places task practice, feedback, and reflection in one environment; completion yields a basic-skills certification, with further courses and projects leading toward the full OpenAI Certification. OpenAI states a goal of certifying 10 million Americans by 2030 and plans to expand course coverage.
+OpenAI has launched its first two certification courses. AI Foundations delivers learning, practice, and feedback directly inside ChatGPT, with completion earning a certification, and is being rolled out through pilot programs with employers and public-sector partners including Walmart, Accenture, and Boston Consulting Group. ChatGPT Foundations for Teachers, aimed at K-12 teachers, is now available on Coursera, covering how ChatGPT works, personalizing the tool, and applying it to classroom and administrative tasks; the stated goal is to certify 10 million Americans by 2030, with the teacher course planned to be integrated into ChatGPT in early 2026.
 
 ## Practical use
 
-Useful for understanding the courses' target audiences, learning format, and staged certification path at the time, with relevance to corporate training and teacher AI-literacy course design.
+Readers can learn who each course is for and how it works: workers can learn and practice inside ChatGPT via AI Foundations and earn a skills certification, while K-12 teachers can learn on Coursera how to use ChatGPT for lesson prep, classroom, and administrative work.
 
 ## Evidence and limitations
 
-AI Foundations was still in partner pilot at the time; certification scale and future access plans are goals, and the article offers no causal evidence of course effectiveness, employment gains, or salary improvement.
+AI Foundations is currently open only through pilot programs to selected employers, public-sector partners, and some universities (e.g., Arizona State University and the California State University system), not to everyone, and the teacher course is initially offered only on Coursera. Certification value, learning outcomes, and employment impact are official plans and targets; cited figures such as a 50% wage premium come from external research (e.g., PwC), not from validated results of the courses themselves.
 
 [Source](https://openai.com/index/openai-certificate-courses)

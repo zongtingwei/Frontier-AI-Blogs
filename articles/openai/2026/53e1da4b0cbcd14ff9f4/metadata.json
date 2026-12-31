@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "eb633a23f8b002b3698458d147223f29d19349bf77b4ea5212bb0c67f62bd150",
   "word_count": 831,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Execute real workflows through **CLI-based, autonomous compile-test-fix loops**",
+    "productivity": "Using Codex-CLI, Cisco automated defect repair with iterative, agentic execution on large-scale C/C++ codebases."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cisco",
   "last_checked_at": "2026-12-31T03:48:25+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-05-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b28b4ae88af74e6ba5c91b7e81358668aa36cdb36207e4f5da99f28ed17f3c3e"
 }

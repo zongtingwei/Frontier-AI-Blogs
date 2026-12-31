@@ -1,17 +1,17 @@
-# Amp 借助 OpenAI 模型将智能体工作拓展到编程之外
+# Amp 使用 OpenAI 模型将 AI agent 扩展到编码之外
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-10-14
 
-文章介绍 Amp 当时利用 GPT‑6 Astra 等 OpenAI 模型，将智能体用途从编程延伸至产品规划、文档、页面设计和营销，并通过 Sign in with ChatGPT 集成缓解用户对用量的顾虑。其内置助手 Puck 用于启动、协调智能体及查找历史对话，Calling Puck 则借助 GPT‑Live‑1 支持实时语音交互。团队还在测试 Ultrafast 模式，探索更快响应如何改变任务切换与结果检查方式。
+博客介绍 Amp 如何基于 GPT‑6 Astra、Ultrafast、GPT‑Live‑1 和 Sign in with ChatGPT 扩展 agent 能力。通过 Sign in with ChatGPT 集成，用户获得更多 token，不再逐次计较用量，敢于让 agent 承担规划、决定构建内容等更大任务；有用户每周消耗约 100 亿 token。Amp 的 20 人团队用 GPT‑6 Astra 生成文档、设计页面并负责营销工作，CEO 还用它根据房屋平面图在 Blender 中建 3D 模型。GPT‑Live‑1 驱动的 Calling Puck 支持实时语音对话（包括从手表发起），用于启动和协调其他 agent；Ultrafast 模式则通过更快响应改变多任务并行方式。
 
 ### 用途
 
-为开发者工具设计提供参考，包括用对话助手协调多个智能体，以及将产品开发前后的写作、设计和增长任务纳入工作流。
+了解 AI agent 产品如何按任务选择模型、用 token 供给策略降低用户使用门槛，以及语音交互和高速模式对 agent 工作流的具体影响，可作为构建 agent 产品的参考案例。
 
 ### 证据与限制
 
-内容主要来自 CEO 的经验与产品介绍，没有独立质量、速度或成本评测；Ultrafast 的影响及离开电脑后的使用场景包含预期，不能当作已验证收益。
+内容为 Amp CEO 的自述与产品介绍，属企业自报的使用体验和效果，无独立评测数据；所提及的模型和功能以博客发布时的表述为准。
 
 [原文](https://openai.com/index/amp-beyond-coding)

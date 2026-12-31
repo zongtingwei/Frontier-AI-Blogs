@@ -4,14 +4,14 @@
 
 Published: 2026-05-07
 
-The article describes how Parloa uses OpenAI models in its enterprise voice customer-service platform AMP, letting business experts define personas, tools, and boundaries in natural language, then iteratively validate via simulated calls, rule checks, and model-based scoring. The runtime combines retrieval, backend tool calls, modular subagents, and deterministic steps, with latency and quality evaluated separately across the voice pipeline. A customer case self-reports an 80% reduction in requests for human agents at a global travel company, but the full evaluation design is not disclosed.
+Berlin-based Parloa built its AI Agent Management Platform (AMP) on OpenAI models (GPT-5.4, GPT-4.1, GPT-5-mini), letting non-technical enterprise staff define agent behavior in natural language, connect internal systems, and deploy voice customer service agents. Before launch, agents are tested via model-simulated customer conversations, evaluated with a mix of LLM-as-a-judge and deterministic rules, and tasks like authentication and booking are split into sub-agents with deterministic controls. The voice pipeline is evaluated separately for speech-to-text (word error rate), text-to-speech (blind listening tests), and speech-to-speech models, with multilingual benchmarks; one global travel company saw a 80% reduction in human handoff requests after deployment.
 
 ## Practical use
 
-Gives voice-agent teams a reference for the pipeline from pre-launch simulation to post-launch evaluation, and for combining flexible dialogue with deterministic control of critical steps.
+Offers a reference for designing, deploying, and evaluating enterprise voice AI customer service agents, including combined simulated testing, LLM review, and deterministic controls, plus per-stage voice pipeline metrics useful for customer service automation architecture.
 
 ## Evidence and limitations
 
-The benefit is company-reported in a customer case without sample size, baseline, or observation period, and fewer human handoffs does not directly equal higher satisfaction; speech-to-speech models were still being evaluated for production suitability at the time.
+The content is an OpenAI official case study of Parloa; efficiency figures such as the 80% reduction in handoffs are company-reported and independently unverified. Speech-to-speech models were still being assessed for production readiness at the time, and results come from deployments in retail, travel, and insurance, so they may not generalize to other settings.
 
 [Source](https://openai.com/index/parloa)

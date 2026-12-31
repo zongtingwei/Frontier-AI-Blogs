@@ -1,29 +1,30 @@
 ---
 article_id: 2f00013902a29bc1e23d
-source_content_hash: 4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032
-source_summary_hash: 57f2e3bcddbd6df22bc3127d0322d1e11bbc0204b09111f4ef4511320a405192
-generated_at: '2026-11-13T10:46:31+00:00'
+source_content_hash: 42170bde2d05312c18a34516cb3b0e5fa2df14ddf4f1860741e15ffe6ad6b580
+source_summary_hash: 7e6d66d075a8c22ac02048e22f80d70582d01b9ac070658020fb1a415e8937c7
+generated_at: '2026-12-31T05:26:59+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Replit can route it to GPT‑5.6 Sol, then return to Free Mode
+source_anchor: Replit is introducing Free Mode, powered by GPT‑5.6 Luna, so anyone
+  can turn ideas
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: a02ba16bce6095b81b5cb3247889ddfef09d28479a2e0ba5a2612e2d1febe877
+  checked_at: '2026-12-31T05:27:51+00:00'
+  input_hash: 1accb2a5cb4646bb53e739e59fe9f7dc42ac2141a600a6b5d475caf7a4a92490
 ---
 
 # Replit expands access to software creation with GPT-5.6 Luna
 
-The article covers Replit's launch of Free Mode powered by GPT-5.6 Luna, converting lower model costs into a broader entry point for software creation. Users can get answers, suggestions, and analysis while retaining project context for ideation, planning, and refinement before moving to Build Mode; when deeper reasoning is needed, requests can be routed to GPT-5.6 Sol before returning to Free Mode. The article frames this design as lowering the barrier to participation for non-technical users.
+Replit has launched Free Mode powered by GPT-5.6 Luna, letting users get fast answers, suggestions, feedback, and analysis without consuming usage or worrying about token costs. The Agent understands the full context of a user's project and can help plan, brainstorm, refine, and explore ideas before entering Build Mode. When stronger reasoning is needed, Replit routes tasks to GPT-5.6 Sol and then returns to Free Mode while preserving project context; the company says recent price reductions make Free Mode available to millions of users.
 
 ## Practical use
 
-Offers AI product design references for routing models by task complexity, preserving project context, and connecting free exploration to a subsequent build workflow.
+Clarifies Free Mode's functional boundaries (free Q&A and ideation, with Build Mode needed to produce software), the model routing mechanism, and how model price-performance changes enable products like this to open at scale.
 
 ## Evidence and limitations
 
-The usage-fee waiver described applies to answers and exploration in Free Mode; the full pricing boundary of Build Mode is not given. There are no independent performance tests or startup outcome data, and the accessibility vision is not a demonstrated result.
+The content comes from official OpenAI and Replit descriptions and executive quotes, making it promotional in nature; claims such as "millions of users" are company-reported, with no independent usage data or benchmark results provided.
 
 [Source](https://openai.com/index/replit)

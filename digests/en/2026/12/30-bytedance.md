@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;29 | [World Model SeedWorld Launch](../../../../articles/bytedance/2026/6d0ffffa981d5973f6cc/original.md) | [↗](https://seed.bytedance.com/en/blog/world-model-seedworld-launch) | — |
+| 2026&#8209;12&#8209;29 | [World Model SeedWorld Launch](../../../../articles/bytedance/2026/6d0ffffa981d5973f6cc/README.en.md) | [↗](https://seed.bytedance.com/en/blog/world-model-seedworld-launch) | [Chinese](../../../../articles/bytedance/2026/6d0ffffa981d5973f6cc/README.md) |
 
 </details>
 

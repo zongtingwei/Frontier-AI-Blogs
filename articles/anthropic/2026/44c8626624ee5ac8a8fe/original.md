@@ -255,7 +255,7 @@ If there are some paths that need to always require a human, put them in a rule 
 
 You can also build your own classifiers for questions like "is this PR related to a migration?" [Custom classifiers](https://code.claude.com/docs/en/approvals-classifiers#add-a-custom-classifier) live in `.claude/classifiers/<name>/def.yml` on the default branch, and each run is billed, even in observe mode. Start out by focusing on paths and the Code Review result.
 
-Our team uses the same process as observe mode for our own internal commit gate. It logs the decisions it would have made in observe mode, so we can analyze false positives before making them mandatory. You will see the decisions in the Claude Approvals check and the associated comment.
+Our team uses the same process as observe mode for [our own internal commit gate](https://claude.dev/blog/our-prs-doubled-every-45-days/). It logs the decisions it would have made in observe mode, so we can analyze false positives before making them mandatory. You will see the decisions in the Claude Approvals check and the associated comment.
 
 Keep in mind that you only get the value of observe mode if you actually monitor it. After a week or two of having it in place, revisit the merged PRs and see how the decisions compare to your reviewers' behavior.
 

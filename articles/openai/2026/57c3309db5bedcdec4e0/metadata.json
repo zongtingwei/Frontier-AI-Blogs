@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "1671fa2025d3db74cb714cae0816b7d9ca0a37640910ba3d1f0ab1620872ae72",
   "word_count": 780,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Amp has been testing Ultrafast mode with GPT‑6 Astra, and Quinn says the greater speed changes how people use agents.",
+    "productivity": "Amp wants agents to help with all the work that goes into building and growing a product."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/amp-beyond-coding",
   "last_checked_at": "2026-12-31T03:48:19+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-10-14",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7bc1c967a131370089c807a5299b8d661c99c4b333af697472e3b1cef8bf0faa"
 }

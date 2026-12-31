@@ -4,14 +4,14 @@
 
 Published: 2026-05-27
 
-The article describes Warp's Open Agentic Development effort following the open-sourcing of its terminal client: humans define objectives and supervise outcomes, while agents plan work, write code, test changes, and open pull requests. Its Oz platform coordinates local and cloud tasks, using persistent memory, context compression, and subagents to support long-running work. The company's internal evaluations claim GPT-5.5 uses 30% fewer tokens per agentic coding task than GPT-5.4, and it reports that roughly 90% of internal pull requests are co-created by agents.
+Warp has open-sourced its terminal client and launched an Open Agentic Development model in which humans define goals and oversee outcomes while agents plan, write code, test, and submit pull requests. Warp uses GPT-5.5 to power its open-source contribution-management agent, reporting in internal benchmarks 30% fewer tokens per task than GPT-5.4, and says roughly 90% of the company's internal pull requests are created collaboratively by agents. Its Oz cloud orchestration platform deploys and coordinates agents across local and cloud environments, supporting shared memory, context compression, and scheduled loop workflows.
 
 ## Practical use
 
-Offers an architectural reference for long-running multi-agent engineering systems, covering shared memory, environment reproduction, centralized monitoring, evaluation, and human review.
+Offers a concrete look at multi-agent orchestration architecture for the terminal (Oz control plane, evaluation pipelines, LLM-as-a-judge), plus scale figures for enterprise adoption of agent-driven development workflows—useful as a reference for designing long-horizon agent systems.
 
 ## Evidence and limitations
 
-The token savings come from internal evaluations, with no disclosure of task distribution or quality-equivalence conditions. Pull-request participation rates do not equal independent completion rates, and the article explicitly describes the open-source collaboration model as an early experiment.
+The 30% token reduction and 90% pull-request share are Warp's self-reported internal benchmarks or statistics, not independently verified. The blog itself acknowledges the agentic development workflows are early-stage and highly experimental, with scale and growth figures coming from the company.
 
 [Source](https://openai.com/index/warp)

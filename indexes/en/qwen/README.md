@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/README.md)
 
-**87 blog posts** · **86 English summaries**
+**87 blog posts** · **87 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,7 +12,7 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 80 |
+| [🧠 LLM research & capabilities](llm.md) | 81 |
 | [💼 Work & productivity](productivity.md) | 19 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 1 |
 
@@ -24,7 +24,7 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;30 | [Qwen-Image-3.5: From Generation to the 100th Edit](../../../articles/qwen/2026/05f16bb220d1b8e67ec3/original.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.5) | — |
+| 2026&#8209;12&#8209;30 | [Qwen-Image-3.5: From Generation to the 100th Edit](../../../articles/qwen/2026/05f16bb220d1b8e67ec3/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.5) | [Chinese](../../../articles/qwen/2026/05f16bb220d1b8e67ec3/README.md) |
 | 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision, Language, and Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | [Chinese](../../../articles/qwen/2026/697bdb4187ed92c19596/README.md) |
 | 2026&#8209;11&#8209;16 | [Qwen4-Max: New Architecture, Long-Task Execution, and Scientific Research Case Studies](../../../articles/qwen/2026/756563a4144915c6b62a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen4-max) | [Chinese](../../../articles/qwen/2026/756563a4144915c6b62a/README.md) |
 | 2026&#8209;09&#8209;20 | [Qwen-Image-2.1 Unifies Image Generation and Editing](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) | [Chinese](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.md) |

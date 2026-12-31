@@ -4,14 +4,14 @@
 
 Published: 2026-03-06
 
-Descript rebuilt its translation dubbing pipeline with OpenAI reasoning models: chunking at sentence boundaries and pauses, optimizing for both semantics and duration using syllable counts, per-language speech-rate assumptions, and neighboring context. Company-reported results: segments fitting acceptable pacing windows rose from 40–60% to 73–83%, gains of 13–43 points across languages, and dubbed video exports grew 15% in the first 30 days after launch. In independent model scoring, 85.5% of segments received four or five on semantic fidelity.
+Descript redesigned its translation and dubbing pipeline around OpenAI's GPT-5 reasoning models: transcription text is split into chunks at sentence boundaries and pauses, syllable counts per chunk are computed and converted into target syllable budgets using per-language speaking rates, and generation optimizes duration matching and semantic fidelity jointly, using neighboring chunks as context for coherence. In the 30 days after launch, exports of dubbed translated videos grew 15%, duration adherence improved by 13 to 43 percentage points, the share of segments meeting the target rose from 40%–60% to 73%–83%, and 85.5% of segments scored 4–5 on semantics.
 
 ## Practical use
 
-Shows how to front-load duration constraints into text generation for video localization, and how to continuously compare models and prompts with listening tests plus automated semantic scoring.
+Shows how enterprise video localization can treat speaking-rate duration as a first-class constraint in LLM translation, with listening tests defining natural-rate ranges and automated metrics to keep evaluating model versions and prompt variants; the chunking and syllable-budget design is directly reusable.
 
 ## Evidence and limitations
 
-Results come from internal company evaluations with language-dependent performance, and semantic scores are model-judged. Dubbing uses a looser semantic threshold than pure subtitling, and export growth alone doesn't prove quality improvements caused it.
+Results are self-reported by Descript, with duration and semantic metrics relying on its own evaluation (including LLM-as-judge) and listening-test thresholds (slowing up to 10%, speeding up to 20% counts as natural); dubbing accepts a lower semantic threshold, results vary notably by language, and long-term effects are undisclosed.
 
 [Source](https://openai.com/index/descript)

@@ -1,30 +1,29 @@
 ---
 article_id: 53e1da4b0cbcd14ff9f4
-source_content_hash: cf241a26287333f2a00eb06bc0b0a3130adb4cf6d1cd95c2c78f13918b24f560
-source_summary_hash: 5421f9ac657ec0ae9f84bcddac3d4322ba7beda82b283b8c8d463e8221faccbb
-generated_at: '2026-11-13T10:56:01+00:00'
+source_content_hash: eb633a23f8b002b3698458d147223f29d19349bf77b4ea5212bb0c67f62bd150
+source_summary_hash: 3a1c58f40b936799e15bdb9f505e967a6ed72ef3ca966dfddd73dc0e4e6dbbbe
+generated_at: '2026-12-31T05:27:00+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Cisco automated defect repair with iterative, agentic execution on
-  large-scale C/C++ codebases.
+source_anchor: Of new AI features written by Codex
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:12+00:00'
-  input_hash: 6f336e56eb55a164d895ea492d3976622186b1985a48443276918fac2e94d717
+  checked_at: '2026-12-31T05:27:52+00:00'
+  input_hash: 1342f8cc9b37bb9f2d39b92e61cde3fdc4c2dce7ec68cebfc0cb2c453e3d6254
 ---
 
-# Cisco and OpenAI Redefine Enterprise Engineering with Codex
+# Cisco Deploys Codex at Scale to Reshape Enterprise Software Engineering
 
-The article describes how Cisco integrated Codex into multi-repository, complex C/C++ code and existing review governance workflows, applying it to AI Defense development, build optimization, defect repair, and frontend framework migration. As a case report, optimizations across more than 15 repositories cut build times by roughly 20% and saved over 1,500 engineering hours per month, while Codex CLI reportedly increased defect-fix throughput by 10 to 15 times. Teams supported human review with planning documents.
+Cisco has integrated Codex directly into its production engineering workflows across multi-repo systems, C/C++-heavy codebases, and enterprise security and compliance requirements. The company reports that over 95% of new AI features in its AI Defense product were written by Codex, cutting key engineering work from several quarters to weeks, with Codex CLI delivering 10–15x throughput gains in automated defect fixes on large C/C++ codebases. Cross-repo analysis of build logs and dependency graphs across 15+ interconnected repositories reduced build times by roughly 20% and saved over 1,500 engineering hours per month, while the Splunk team compressed React 18-to-19 UI migrations from weeks to days.
 
 ## Practical use
 
-Useful for seeing how an enterprise embeds coding agents into compilation, testing, repair, and review workflows, and how it measures benefits against specific engineering bottlenecks.
+Shows concrete patterns for embedding agentic AI in complex multi-repo, compliance-heavy enterprise environments, including cross-repo build optimization, batch defect fixing, framework migration, and using plan documents to help review teams understand generated changes—a useful reference for enterprises adopting AI engineering tools.
 
 ## Evidence and limitations
 
-The efficiency figures are company self-reported case results without disclosed measurement methods or control conditions; speedups on specific projects cannot be generalized to all codebases or teams.
+The figures are company-reported results from Cisco's collaboration with OpenAI, based on its specific codebases and workloads and not independently audited; outcomes will vary by organization and code environment.
 
 [Source](https://openai.com/index/cisco)

@@ -30,10 +30,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them",
+    "productivity": "It can review PRs, fix them, and decide what's ready to merge based on policies each team sets."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-24T06:01:18+00:00",
   "content_updated_at": "2026-12-31T03:48:13+00:00",
-  "path": "articles/anthropic/2026/b5129d6fc89af52dbb22"
+  "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
+  "classification_input_hash": "659da5b8d53322c7d79c127f2e63d98af0529b8dc509faf6dfe8702103a5e7b1"
 }

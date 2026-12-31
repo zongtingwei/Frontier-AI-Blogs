@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;30 | [Qwen-Image-3.5: From Generation to the 100th Edit](https://qwen.ai/blog?id=qwen-image-3.5) | [↗](https://qwen.ai/blog?id=qwen-image-3.5) |
+| 2026&#8209;12&#8209;30 | [Qwen-Image-3.5：图像生成与多轮编辑能力介绍](../../../articles/qwen/2026/05f16bb220d1b8e67ec3/README.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.5) |
 
 </details>
 

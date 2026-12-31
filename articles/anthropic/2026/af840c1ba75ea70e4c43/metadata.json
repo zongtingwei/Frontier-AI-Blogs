@@ -117,10 +117,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We revisit these objections by looking at what each neuron contributes to a model’s output, not just what causes it to fire"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-24T06:01:17+00:00",
   "content_updated_at": "2026-12-31T03:48:12+00:00",
-  "path": "articles/anthropic/2026/af840c1ba75ea70e4c43"
+  "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
+  "classification_input_hash": "93f2953fd96c5e3803a91db4b3bc51a965165caa1995c91fb79e7bd6b0fac28c"
 }

@@ -1,30 +1,29 @@
 ---
 article_id: 878b3b60e9d012151268
-source_content_hash: c2cdeb006ba1482516e2fb88157190033359fcf6876642246dbef3bbf7cf5403
-source_summary_hash: 817337f43cbb7c4fb9c265d745d9a9c4c49ad776c84c25f2712ba79e6f4f5d13
-generated_at: '2026-11-13T10:48:44+00:00'
+source_content_hash: 61026607dbfa4736259d61ec6438675c989aec4b44f62ff902ca9c7d3bbc4056
+source_summary_hash: d867c068757854fb5481b543a5270718c1240adeedd891d65e35803eaed0e074
+generated_at: '2026-12-31T05:27:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The prompt asks the model to optimize for both duration adherence and
-  meaning preservation.
+source_anchor: duration adherence improved by 13 to 43 percentage points
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: e49b471aa05eb56a264b889ab1570059afc5527abbf9bbbdfb6b8dd1d601aa60
+  checked_at: '2026-12-31T05:27:54+00:00'
+  input_hash: 91c6058946c543104a27064bef051dc4b8a80ea76cd0be8c865a4fc5ea569ebf
 ---
 
 # How Descript engineers multilingual video dubbing at scale
 
-Descript rebuilt its translation dubbing pipeline with OpenAI reasoning models: chunking at sentence boundaries and pauses, optimizing for both semantics and duration using syllable counts, per-language speech-rate assumptions, and neighboring context. Company-reported results: segments fitting acceptable pacing windows rose from 40–60% to 73–83%, gains of 13–43 points across languages, and dubbed video exports grew 15% in the first 30 days after launch. In independent model scoring, 85.5% of segments received four or five on semantic fidelity.
+Descript redesigned its translation and dubbing pipeline around OpenAI's GPT-5 reasoning models: transcription text is split into chunks at sentence boundaries and pauses, syllable counts per chunk are computed and converted into target syllable budgets using per-language speaking rates, and generation optimizes duration matching and semantic fidelity jointly, using neighboring chunks as context for coherence. In the 30 days after launch, exports of dubbed translated videos grew 15%, duration adherence improved by 13 to 43 percentage points, the share of segments meeting the target rose from 40%–60% to 73%–83%, and 85.5% of segments scored 4–5 on semantics.
 
 ## Practical use
 
-Shows how to front-load duration constraints into text generation for video localization, and how to continuously compare models and prompts with listening tests plus automated semantic scoring.
+Shows how enterprise video localization can treat speaking-rate duration as a first-class constraint in LLM translation, with listening tests defining natural-rate ranges and automated metrics to keep evaluating model versions and prompt variants; the chunking and syllable-budget design is directly reusable.
 
 ## Evidence and limitations
 
-Results come from internal company evaluations with language-dependent performance, and semantic scores are model-judged. Dubbing uses a looser semantic threshold than pure subtitling, and export growth alone doesn't prove quality improvements caused it.
+Results are self-reported by Descript, with duration and semantic metrics relying on its own evaluation (including LLM-as-judge) and listening-test thresholds (slowing up to 10%, speeding up to 20% counts as natural); dubbing accepts a lower semantic threshold, results vary notably by language, and long-term effects are undisclosed.
 
 [Source](https://openai.com/index/descript)

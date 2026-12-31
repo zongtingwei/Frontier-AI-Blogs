@@ -14,7 +14,7 @@
   "published_at": "2026-01-15",
   "feed_published_at": "2026-01-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-01T04:34:34+00:00",
+  "last_attempt_at": "2026-12-31T05:24:31+00:00",
   "last_error": null,
   "path": "articles/openai/2026/81cd30ad3d84d73eb384",
   "modified_at": null,
@@ -26,8 +26,8 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-01-15",
-  "content_hash": "24e2082c555e3285913928c6c0b12b121fc1be0fa857ec8b24e314aebceebdd2",
-  "word_count": 3644,
+  "content_hash": "4600e31b53cd83cb86326577c46754bdfefd010d750fbb0c5d1580cad9e5b71a",
+  "word_count": 3639,
   "tags": [
     "llm",
     "productivity"
@@ -35,16 +35,16 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as agents",
-    "productivity": "It includes frameworks for identifying promising use cases, clear patterns for designing agent logic and orchestration"
+    "llm": "Advances in reasoning, multimodality, and tool use have unlocked a new category of LLM-powered systems known as **agents**.",
+    "productivity": "distilling insights from numerous customer deployments into practical and actionable best practices. It includes frameworks for identifying promising use cases"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents",
-  "last_checked_at": "2026-12-01T04:34:37+00:00",
+  "last_checked_at": "2026-12-31T05:24:32+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:47+00:00",
-  "content_updated_at": "2026-12-01T04:34:37+00:00",
+  "content_updated_at": "2026-12-31T05:24:32+00:00",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +52,5 @@
       "label": "(opens in a new window)"
     }
   ],
-  "classification_input_hash": "325fe1ea652336e3085f6ba69f78bbb0509f33cff2b315c4811bed7c62e0b5b9"
+  "classification_input_hash": "0695b019eae3d9701b86594be362e35d6e7e8ac6bd124ce0e8f23874bbb0cbb0"
 }

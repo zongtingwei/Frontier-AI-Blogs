@@ -4,14 +4,14 @@
 
 Published: 2026-04-01
 
-Gradient Labs built banking customer-service agents on OpenAI models, using a central reasoning agent, specialized skills, and parallel guardrails to maintain procedural state through identity verification, card freezing, and dispute handling. The company reports GPT-4.1 reached 97% process-trajectory accuracy in one early evaluation versus 88% for another vendor, and was migrating some production traffic to GPT-5.4 mini and nano at the time. Deployment combined replaying real conversations, synthetic edge cases, and gradual small-traffic expansion.
+London-based Gradient Labs builds AI customer service agents for banks using OpenAI models, handling complex workflows like fraud and frozen cards. The company reports that in its initial evaluations GPT-4.1 achieved 97% trajectory accuracy versus 88% for the next-best vendor, while GPT-5.4 mini and nano offer roughly 500 ms latency suited to voice conversations. The system uses a hybrid architecture where a central reasoning agent orchestrates specialized skills, with 15+ parallel guardrail systems on every interaction for compliance.
 
 ## Practical use
 
-Offers a reference for end-to-end process evaluation, routing by task complexity, and progressive deployment, especially for customer-service systems that must maintain state across steps.
+Shows an architecture for compliant voice AI support in banking: benchmarking vendors by trajectory accuracy, hybrid model routing, testing with real conversation replays and synthetic edge cases, gradual traffic ramp-up, and automatic flagging of conversations needing human review.
 
 ## Evidence and limitations
 
-The accuracy, latency, up-to-98% customer satisfaction, and revenue growth figures are company or customer self-reported without full samples or independent verification in the text. These results do not prove zero hallucination or full compliance.
+Claims such as 10x revenue growth, 98% CSAT, and over 50% first-day resolution are company-reported without third-party verification; the GPT-4.1 comparison comes from the company's own evaluation set and applies only to its specific banking workflows.
 
 [Source](https://openai.com/index/gradient-labs)

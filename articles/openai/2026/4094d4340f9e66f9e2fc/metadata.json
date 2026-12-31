@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "8a18e0a649d8afddac88ba461fa6e916ea1eb7754fca0ed9a4148716585b9605",
   "word_count": 795,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Qodo’s plugin gives Codex access to codebase knowledge, organizational rules, and independent review through Qodo’s Agentic Toolbox.",
+    "productivity": "Before Codex starts writing code, it can use Qodo’s plugin to retrieve the relevant codebase rules and pull request history and patterns."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/qodo-codex-plugin",
   "last_checked_at": "2026-12-31T03:48:16+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-11-02",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6c43100fa16f569b8d6fa51905682c5d178c9c29815e814260f1ab20f3daff55"
 }

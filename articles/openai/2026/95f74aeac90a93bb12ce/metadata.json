@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "afa9f7c5c34ee1bcd21bead7c34b93cf91fd435e1da121e7d3ed6b681d97cf07",
   "word_count": 1610,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Model ML evaluated GPT‑5.6 Sol alongside other leading models across a range of finance workflows.",
+    "productivity": "the agent can carry an assignment through research and modeling to finished materials for clients or deal teams"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/model-ml",
   "last_checked_at": "2026-12-31T03:48:24+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-08-10",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0e787a828ebf4e7cf00dab055f9d5fe67352de5cb3460dde308e1d69694ef9fd"
 }

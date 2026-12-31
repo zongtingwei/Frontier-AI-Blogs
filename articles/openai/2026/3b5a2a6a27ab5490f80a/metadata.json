@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "74343abb7238ff5e3b6caf57c6b581cef948382b7e2d1851b21820e0261344ef",
   "word_count": 1051,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Anima’s Documents product uses GPT‑6 models to extract information from incoming clinical documents such as the sender, recipient, document type, and event dates.",
+    "life-sciences": "Anima’s AI receptionist, Andi, is built on GPT‑Live. Patients can describe their symptoms over the phone to Andi"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/anima",
   "last_checked_at": "2026-12-31T03:48:17+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
   ],
   "page_published_at": "2026-10-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "63c25f1b2be5f0a8a31c2141f7d578d53afeb9ba1afa1d575e92dd8aa813833f"
 }

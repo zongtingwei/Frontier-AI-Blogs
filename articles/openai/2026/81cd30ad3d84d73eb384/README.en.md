@@ -1,17 +1,17 @@
-# A practical guide to building agents
+# A Practical Guide to Building Agents: Architecture, Orchestration, and Guardrails
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-01-15
 
-OpenAI published a guide for product and engineering teams on building agents, defining an agent as a system that independently completes workflows on a user's behalf, with core components of model, tools, and instructions. The guide presents two orchestration approaches—single agent and multi-agent (manager mode and decentralized handoff mode)—and recommends first establishing a performance baseline with the strongest model before switching to smaller models to cut costs. It also covers layered guardrails and conditions for human intervention.
+The blog presents a practical approach for product and engineering teams building their first agent, defining an agent as a system that independently completes workflows on behalf of users, suited to three scenarios: complex decisions, hard-to-maintain rule systems, and large volumes of unstructured data. It lays out design foundations for the three agent components (model, tools, instructions), recommends starting with a single agent and adding tools incrementally to control complexity, splitting into multi-agent setups only when prompt logic is complex or tools are too numerous, and describes two orchestration patterns: manager and decentralized handoffs. The guardrails section recommends layered protections including relevance classification, safety classification, PII filtering, moderation, tool risk rating, and rule-based safeguards, plus human intervention mechanisms for failures exceeding thresholds or high-risk actions.
 
 ## Practical use
 
-Offers an actionable framework for teams building their first agent, including selection order, orchestration patterns, tool taxonomy (data/action/orchestration), and guardrail design.
+Serves as an introductory framework for building LLM agents: use it to judge whether a use case needs an agent versus a deterministic solution, select models via baseline evaluations, define tools across data/action/orchestration types, configure instructions, choose between single- and multi-agent designs, and design layered guardrails with human escalation triggers.
 
 ## Evidence and limitations
 
-Based on OpenAI's customer deployment experience at the time, with examples using the OpenAI Agents SDK and its models. It is methodological guidance rather than experimentally validated results, and outcomes vary by use case.
+Content is distilled from OpenAI customer deployment experience and official Agents SDK examples, constituting general best practices without specific production performance data or independent evaluations; products and examples reflect the time of writing, so readers should verify applicability to their own scenarios.
 
 [Source](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents)

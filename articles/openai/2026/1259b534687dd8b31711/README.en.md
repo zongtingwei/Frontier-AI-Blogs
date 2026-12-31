@@ -4,14 +4,14 @@
 
 Published: 2026-11-23
 
-Richpanel uses GPT-6 Astra and GPT-6.1 Sol to power an AI manager called Boss AI, which automatically writes workflows for customer support agents and defines how tools are called, while frontline conversation agents use the cheaper GPT-6 Luna. CEO Amit RG said that as of an October 2026 interview, the company had completed about 300 deployments in the prior six months, all meeting its promise of a 50% automation rate in the first 30 days, with customer satisfaction exceeding that of human agents.
+Richpanel uses GPT-6 Astra and GPT-6.1 Sol to power its 'Boss AI' manager, which writes workflows for frontline support agents and defines how tools are called, while frontline conversations run on more economical models like GPT-6 Luna to balance cost and intelligence. According to the blog, in an interview as of October 2026 the company had completed roughly 300 AI support deployments in the prior six months and guarantees a 50% automation rate within 30 days or a refund; CEO Amit RG says all deployments met the guarantee and that AI's customer satisfaction exceeded that of human agents.
 
 ## Practical use
 
-Illustrates an architecture pattern for support automation: use high-capability models to build workflows and tools and low-cost models to run conversations, and how automation rate and cost balance serve as the basis for a commercial commitment.
+Illustrates a tiered model selection approach for enterprise AI support deployments: stronger models for building tools and workflows, cheaper models for high-volume conversations, plus data on cost trade-offs and deployment scale.
 
 ## Evidence and limitations
 
-The data is self-reported by Richpanel (October 2026 interview); the automation rate and satisfaction comparison are company claims and statements, not verified by third parties, and the article does not disclose evaluation methods or customer sample details.
+The automation rates, satisfaction comparison, and refund guarantee are company-reported figures with no independent verification or detailed evaluation data in the blog; product and model capabilities reflect the October 2026 interview.
 
 [Source](https://openai.com/business/customer-stories/richpanel-ai-customer-support)

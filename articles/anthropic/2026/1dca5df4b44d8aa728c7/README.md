@@ -1,17 +1,17 @@
-# 企业级 coding agent 安全指南：部署 Claude Code 时理解并约束风险
+# 企业编码代理安全指南：Claude Code 的风险评估与分层控制
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-23
 
-博客介绍一份面向安全与技术负责人的 Claude Code 企业安全框架，分六章：用六个问题评估 coding agent 是否企业可用、识别四类 AI 特有风险（凭证泄露与权限滥用、未审查依赖与扩展、数据外泄、提示注入）、部署判断层（对齐训练、提示注入探针、auto mode 分类器）与固定边界层（权限规则、Bash 命令解析、hooks、沙箱与出口白名单），并通过托管设置集中锁定策略。文中给出 Salesforce 的自报数据（每位开发者合并 PR 增加 79%、事故减少 5%），并引用 Anthropic 2026 年 8 月一项受控研究：1053 名付费测试者检出 13.6% 的危险命令，auto mode 拦截了其中 89%。
+这篇面向 Team 和 Enterprise 计划管理者的指南介绍如何评估和约束编码代理风险。它给出评估供应商的六个问题、四类代理特有风险（凭据泄露、未审查依赖、数据外泄、提示注入），以及判断层（对齐训练、提示注入探针、auto mode 分类器）和固定边界层（权限规则、Bash 命令解析、hooks、沙箱与出口允许列表）的防御机制，并说明通过 managed settings 集中锁定策略、从单仓库试点开始推广的做法。
 
 ### 用途
 
-可作为企业规模化部署 coding agent 前的安全评估清单与分层控制参考：明确应向 AI 供应商提出的 SaaS 类合规要求、高风险操作需人工审批的判断标准（不可逆且单次失误代价大），以及权限规则优先级（deny 先于 ask 与 allow）、PreToolUse/ConfigChange hooks 和沙箱/托管设置的具体配置思路，并给出单仓库试点再推广的落地路径。
+帮助安全和技术负责人按检查清单评估编码代理供应商，按风险类型配置权限规则、沙箱、hooks 和集中管控设置，并参考指南中列明的高风险操作（如生产数据库迁移、IAM 变更）设置人工审批流程。
 
 ### 证据与限制
 
-Salesforce 效率与事故数据为企业自报结果，非独立对照实验；auto mode 对人工审查的拦截率对比来自 Anthropic 自己发布的受控研究，其结论未经第三方验证；对齐训练、探针和分类器均为概率性控制，博客也说明不能保证消除风险；部分功能（如 Enterprise Frontier Safeguards、BAA）标注为分阶段推出或限特定计划与配置，博客面向 Claude Team 和 Enterprise 用户撰写。
+文中的部分功能（如 Enterprise Frontier Safeguards、技能与插件扫描）按博客介绍处于分阶段推出状态；Salesforce 的效率与事故数据为企业自报且 Salesforce Ventures 是 Anthropic 投资方；模型拒绝率与 auto mode 拦截率来自官方测试和受控研究，非生产环境实测；云会话不适用于零数据保留、HIPAA 配置或客户自管密钥的组织。
 
 [原文](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)

@@ -1,22 +1,28 @@
 ---
 article_id: aae21d8eeec522a780bc
-source_content_hash: 173b3467ef6db7299a8c987352a920238ad56bf4ecf4ff603b6f93d056112a4b
-generated_at: '2026-11-13T07:07:31+00:00'
+source_content_hash: cbeea4167aea8ce44f2affb5c7ab126758a1f1d9448ec3fa3db2b0986965e86f
+generated_at: '2026-12-31T05:26:33+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 91aca95b5656c4
-source_anchor: the Higgsfield team built what they call a cinematic logic layer to
-  interpret creative intent
+method: api_reading
+generator: glm-5.3-flash
+batch_id: cbeea4167aea8ce44f2a
+source_anchor: videos generated through this system show a 150% increase in share
+  velocity
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-31T05:26:33+00:00'
+  source_content_hash: cbeea4167aea8ce44f2affb5c7ab126758a1f1d9448ec3fa3db2b0986965e86f
+  reading_scope: full_text
 ---
 
-# Higgsfield 如何将简单创意变成电影感社交短视频
+# Higgsfield 介绍：用 GPT-4.1、GPT-5 与 Sora 2 生成社媒短视频
 
-文章介绍 Higgsfield 的先规划后生成流程：用 GPT 系列模型将产品链接、图像或模糊创意转化为叙事、节奏和镜头指令，再由 Sora 2 生成视频。平台将高互动内容中的重复结构整理为趋势预设，并按任务的确定性、推理深度与延迟要求路由模型。企业报告，相较早期基线，新系统的视频分享速度提高 150%，通常一两次尝试即可获得可用结果。
+博客介绍 Higgsfield 这一生成媒体平台，用户只需提供产品链接、图片或简单创意，系统先用 GPT-4.1 mini 和 GPT-5 解析创意意图并规划叙事、节奏与镜头逻辑，再由 Sora 2 渲染成片，日均生成约 400 万条视频。平台将爆款短视频的可测模式（以分享速度衡量的传播力）沉淀为每日约新增 10 个的视频预设库，并推出 Click-to-Ad 功能，把产品页链接转化为广告视频。与早期基线相比，系统生成的视频分享速度提升 150%，认知捕获约为原来的 3 倍（由下游互动行为测得）。
 
-**阅读价值：**为生成式视频产品提供意图解释、结构化预设和模型路由的设计参考，也展示如何把创意生成组织成可批量测试的营销工作流。
+**阅读价值：**了解规划优先的视频生成架构：如何将用户模糊的创意意图转成模型可执行的镜头指令，并按任务路由到 GPT-4.1 mini（格式约束类）或 GPT-5（意图推断类）。Click-to-Ad 的四步流程、单次生成约 2-5 分钟、可并发批量出片等信息，对营销团队低成本批量测试素材有直接参考意义。
 
-**证据与限制：**生成规模、互动提升和可用率均来自企业报告，缺少样本、对照设计及独立验证；所谓认知捕获以互动行为衡量，不能直接解释为认知能力测量或销售增长。
+**证据与限制：**分享速度提升 150% 和约 3 倍认知捕获是 Higgsfield 基于下游互动行为的自报对比结果，仅与其自身早期基线相比，无第三方验证；Click-to-Ad 自 11 月初上线以来被平台超 20% 专业创作者与企业团队采用的数字为官方报告。文中功能与数据反映博客发布时的情况，不代表当前可用状态。
 
 [原文](https://openai.com/index/higgsfield)

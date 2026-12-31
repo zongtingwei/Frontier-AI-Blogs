@@ -11,7 +11,7 @@
   ],
   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
   "aliases": [],
-  "last_attempt_at": "2026-12-01T04:34:31+00:00",
+  "last_attempt_at": "2026-12-31T05:24:29+00:00",
   "published_at": "2026-11-24",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -28,12 +28,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
-  "word_count": 1147,
+  "content_hash": "389ff599df6c5d3d2c8e06acc8729cd169b1f2d8b5d754142ce4ecac19cbb26d",
+  "word_count": 963,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-  "last_checked_at": "2026-12-01T04:34:32+00:00",
+  "last_checked_at": "2026-12-31T05:24:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,12 +42,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "a new standard for connecting AI agents to the systems where data lives",
-    "productivity": "servers can publish skills alongside their tools to help Claude take on longer, multi-step work"
+    "llm": "With Tasks, servers can run operations that take time, or even full agent loops, while Claude keeps working and picks up the result when it's ready.",
+    "productivity": "Shopify helps Claude design and update a merchant's online store end to end."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:42:48+00:00",
-  "content_updated_at": "2026-11-25T00:42:48+00:00",
+  "content_updated_at": "2026-12-31T05:24:31+00:00",
   "path": "articles/anthropic/2026/8befc30ac765ba8adae6",
-  "classification_input_hash": "ce4c95a6583a5226c32f5d0045fdcae052d08f0b1d355819ab11a332f9ac6a12"
+  "classification_input_hash": "a044163d72217d268ed135ac3063f8aaea5a7c63402d5c3ddface9cf2ec5330e"
 }

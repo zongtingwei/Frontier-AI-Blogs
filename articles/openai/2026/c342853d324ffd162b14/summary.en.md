@@ -1,8 +1,8 @@
 ---
 article_id: c342853d324ffd162b14
-source_content_hash: 5254e160abcf354583281a3921cdcc443e5a7830f93a52ab7d1ab00a91b8edfa
-source_summary_hash: f6740a388acc7e955bea7ca9d7d85e3dc2d49384b8a277aa17d86770df9362c2
-generated_at: '2026-12-01T04:38:41+00:00'
+source_content_hash: b90586cf5a1f5cb87270f53796785c68bcb1e5d90b30aabca8135e2e937fc624
+source_summary_hash: 9b7e3f02a5f66a4564c90ad905f9ecc3489387626fd5809fcb42fed1544b87c9
+generated_at: '2026-12-31T05:26:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: stream-based agentic systems, graph-structured digital world mode
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-01T04:39:31+00:00'
-  input_hash: fb60a0f9fd5f37b262c7985432ff7171df9a5f08d75a6138d6dcf1ec1f17b55a
+  checked_at: '2026-12-31T05:27:56+00:00'
+  input_hash: 4ae9f39f869b32c17375c1611f526367e818adb72dfccb533f02559a30963f27
 ---
 
 # Netomi unlocks the agentic web for the enterprise
 
-The post introduces Netomi's Agentic Digital Experience (ADX) Studio, built on OpenAI models, which lets enterprise websites and apps act as unified intelligent systems that adjust content, offers, and layout based on each visitor's real-time signals. Core technologies include a streaming AI architecture, graph-structured digital world models, and primed reasoning, with a Cortex natural-language interface, observability analytics, and an Experience Simulator for teams to test and refine experiences.
+The post covers Netomi's Agentic Digital Experience (ADX) Studio, built on OpenAI models, which lets enterprise websites and apps adjust content and layout in real time based on each visitor's signals. The technology includes a streaming AI architecture, a graph-structured digital world model (potentially millions of nodes and tens of millions of connections), and primed reasoning: relationships among brand products, content, policies, and actions are reasoned through before a customer visits, with only changed parts computed at visit time. The system also uses multi-objective optimization to weigh trade-offs like repurchase gains versus return risk from promotions, and offers Cortex natural language interface, Experience Simulator, GPT-Live voice, and Intelligent UI interactive elements for teams to manage experiences.
 
 ## Practical use
 
-Offers a technical approach and architecture reference for building intelligent digital experience systems, showing how to combine pre-reasoning and real-time inference to personalize web experiences under latency and cost constraints, and how to use a simulator to test changes before launch.
+Shows how enterprises can deploy real-time adaptive digital experiences under web latency and cost constraints, including the pre-computed-plus-real-time reasoning architecture, experience simulation testing, and multi-objective decision optimization — a useful reference for building enterprise agentic web applications.
 
 ## Evidence and limitations
 
-The content is an official Netomi/OpenAI customer story, i.e., company self-description and product vision, with no third-party-verified performance data or customer-scale results. Some capabilities (such as real-time generation of interface elements) are described as envisioned plans rather than deployed features.
+The content is a customer story published by OpenAI, i.e., self-described claims and vision from Netomi and OpenAI (e.g., real-time generated UI elements are envisioned rather than shipped), with no independent evaluation or quantified performance data; the lipstick shopping example is illustrative only.
 
 [Source](https://openai.com/business/customer-stories/netomi-2026)

@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 976 篇中文摘要。
+共 978 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 538 |
+| [2026](#2026) | 540 |
 | [2025](#2025) | 96 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 8 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 538 篇博客</summary>
+<summary>查看 540 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 98）</strong> · 25 篇</summary>
@@ -150,7 +150,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 73）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -163,30 +163,32 @@
 | 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust 的验证方法](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
 | 2026&#8209;11&#8209;24 | [Claude Security 插件支持安全发现分流](../../../articles/anthropic/2026/eb588ba26bd8b5dac362/README.md) | [↗](https://claude.com/changelog/claude-security-plugin-triages-findings) |
 | 2026&#8209;11&#8209;24 | [Claude artifacts 可安装为 Mac 和 Windows 桌面应用](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) | [↗](https://claude.com/resources/articles/install-as-app) |
-| 2026&#8209;11&#8209;24 | [MCP 服务器新增 Skills、Tasks 与 File Uploads 支持](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
+| 2026&#8209;11&#8209;24 | [MCP 服务器可随工具发布 Skills、运行任务等 Claude 新功能](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 | 2026&#8209;11&#8209;24 | [Claude artifacts 可安装为桌面应用](../../../articles/anthropic/2026/648ca35a1e4887c64371/README.md) | [↗](https://claude.com/changelog/install-claude-artifacts-as-apps) |
 | 2026&#8209;11&#8209;24 | [移动端新增测验、翻译和链接卡片](../../../articles/anthropic/2026/4b122b71c4ee2b92ac1c/README.md) | [↗](https://claude.com/changelog/cards-come-to-iphone-and-android) |
-| 2026&#8209;11&#8209;24 | [Claude Code PR 后续工作实操指南：/code-review、/ship 与 /steward 用法](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) |
+| 2026&#8209;11&#8209;24 | [用 Claude Code 的 /ship、/steward 与 Claude Ship 打理 PR 的实操指南](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) |
 | 2026&#8209;11&#8209;23 | [Claude Ship 公测：拉取请求代理与审批策略](../../../articles/anthropic/2026/c21768760a15fed0bd76/README.md) | [↗](https://claude.com/changelog/claude-ship-unblocks-pull-requests) |
+| 2026&#8209;11&#8209;23 | [Claude Ship 发布：自动审查、修复和批准 PR](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) |
 | 2026&#8209;11&#8209;23 | [KPMG Todd Lohr谈在客户敏感数据场景下采用前沿AI](../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.md) | [↗](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) |
 | 2026&#8209;11&#8209;23 | [旧版 Claude Security 退役及项目迁移](../../../articles/anthropic/2026/97d11cc0be0496c53eb1/README.md) | [↗](https://claude.com/changelog/earlier-claude-security-version-retires) |
 | 2026&#8209;11&#8209;23 | [Working with AI：企业AI采用中的价值来源、瓶颈与组织重组](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) | [↗](https://www.anthropic.com/research/working-with-ai) |
+| 2026&#8209;11&#8209;23 | [企业编码代理安全指南：Claude Code 的风险评估与分层控制](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
 | 2026&#8209;11&#8209;20 | [插件、技能和连接器合并至统一页面](../../../articles/anthropic/2026/f250ac89f874d1df568a/README.md) | [↗](https://claude.com/changelog/plugins-page) |
 | 2026&#8209;11&#8209;20 | [企业管理控制台新增 Claude Code 与 Microsoft 365 加载项管理](../../../articles/anthropic/2026/ba341b9c7961ff32d930/README.md) | [↗](https://claude.com/changelog/enterprise-admin-console-adds-products) |
 | 2026&#8209;11&#8209;20 | [Team 与 Enterprise 版测试 Computer Use](../../../articles/anthropic/2026/9af0a2af66470f6ee9df/README.md) | [↗](https://claude.com/changelog/computer-use-beta-team-enterprise) |
 | 2026&#8209;11&#8209;20 | [Claude Code 更新：终端内直接绘制图表](../../../articles/anthropic/2026/8092226c855eb44e790a/README.md) | [↗](https://claude.com/changelog/charts-in-claude-code) |
 | 2026&#8209;11&#8209;20 | [Cyber Verification Program 开放受限产品申请](../../../articles/anthropic/2026/78b989039e770de4a685/README.md) | [↗](https://claude.com/changelog/cyber-verification-program-constrained-product-applications) |
 | 2026&#8209;11&#8209;19 | [Claude Desktop 通过第三方提供商测试 Design 与 Slides](../../../articles/anthropic/2026/86809d8e5b7aff561668/README.md) | [↗](https://claude.com/changelog/design-and-slides-in-claude-desktop-beta) |
-| 2026&#8209;11&#8209;18 | [Claude 按敏感度标签阻止读取 Microsoft 365 文件与邮件](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) |
-| 2026&#8209;11&#8209;17 | [用 chaos loop 加固 Claude Docs 发布：20 亿次请求仅 60 个服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 73）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;18 | [Claude 按敏感度标签阻止读取 Microsoft 365 文件与邮件](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) |
+| 2026&#8209;11&#8209;17 | [用 chaos loop 加固 Claude Docs 发布：20 亿次请求仅 60 个服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 | 2026&#8209;11&#8209;17 | [Claude for Outlook 正式面向全部付费计划开放](../../../articles/anthropic/2026/9a09d128cbd9959694b2/README.md) | [↗](https://claude.com/changelog/claude-for-outlook-generally-available) |
 | 2026&#8209;11&#8209;16 | [Enterprise 组织默认启用 Unified Claude](../../../articles/anthropic/2026/fcb1d388553f826b090d/README.md) | [↗](https://claude.com/changelog/unified-claude-on-by-default-enterprise) |
 | 2026&#8209;11&#8209;16 | [Claude Code 团队的验证方法：端到端、性质与差分测试](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
@@ -210,16 +212,16 @@
 | 2026&#8209;11&#8209;10 | [Claude 推出 Sheets、Whiteboards、Data 新工件类型与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
 | 2026&#8209;11&#8209;10 | [Claude Sheets 测试版可生成协作电子表格](../../../articles/anthropic/2026/1470e9da46e9ca76cb47/README.md) | [↗](https://claude.com/changelog/claude-sheets-beta) |
-| 2026&#8209;11&#8209;10 | [交互式连接器可在 Claude 中打开完整工具](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) |
-| 2026&#8209;11&#8209;10 | [Claude Code 快速模式支持 Google Cloud](../../../articles/anthropic/2026/067ff432cd2f49dcaa22/README.md) | [↗](https://claude.com/changelog/claude-code-fast-mode-google-cloud) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–73 / 73）</strong> · 23 篇</summary>
+<summary><strong>2026-11（51–75 / 75）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;10 | [交互式连接器可在 Claude 中打开完整工具](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) |
+| 2026&#8209;11&#8209;10 | [Claude Code 快速模式支持 Google Cloud](../../../articles/anthropic/2026/067ff432cd2f49dcaa22/README.md) | [↗](https://claude.com/changelog/claude-code-fast-mode-google-cloud) |
 | 2026&#8209;11&#8209;10 | [Claude Dashboards 更名 Claude Data 并正式发布](../../../articles/anthropic/2026/00b846b756eccf3b61d6/README.md) | [↗](https://claude.com/changelog/claude-data-generally-available) |
 | 2026&#8209;11&#8209;10 | [Claude Whiteboards、Claude Sheets 与 Claude Data 产品介绍](../../../articles/anthropic/2026/001cd33c965241bc7333/README.md) | [↗](https://claude.com/resources/articles/sheets-whiteboards-data) |
 | 2026&#8209;11&#8209;09 | [摩根大通将 Claude Code 推广至公司内更多员工](../../../articles/anthropic/2026/efcd29611b5022c67331/README.md) | [↗](https://claude.com/resources/articles/jpmorganchase-expands-claude-code) |

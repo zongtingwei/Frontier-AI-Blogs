@@ -4,14 +4,14 @@
 
 Published: 2026-01-07
 
-After integrating GPT-5.1 and the Responses API, Tolan cut voice startup time by more than 0.7 seconds and rebuilds context each turn from recent conversation, persona settings, retrieved memories, and tone signals. Its memory system combines vector retrieval with nightly compaction, removing redundant information and resolving contradictions to support topic changes and persona consistency. The team reports a 30% drop in memory recall misses based on in-product frustration signal statistics, and over 20% improvement in next-day retention after the new persona launch.
+Portola's voice AI app Tolan lets users have open-ended voice conversations with personalized animated characters. To handle the immediacy and topic shifts of voice chat, Tolan rebuilds its context window from scratch each turn, incorporating message summaries, character cards, vector-retrieved memories, and tone signals. Memories are embedded with text-embedding-3-large and stored in Turbopuffer for sub-50ms retrieval, with nightly compression of low-value memories and conflict resolution. The team reports that switching to GPT-5.1 cut voice response startup time by more than 0.7 seconds, reduced memory recall misses by 30% (measured via in-product frustration signals), and raised next-day retention by more than 20% after launching the GPT-5.1-driven character.
 
 ## Practical use
 
-Offers a reference for context and memory engineering in low-latency voice products, showing how per-turn context rebuilding, fast retrieval, periodic compaction, and separate tone control combine.
+Shows concrete architecture patterns for voice-first agents: per-turn context rebuilding, vector-based memory retrieval, nightly memory compression, and dynamic personality/tone control—useful references for building low-latency voice AI with long-conversation consistency.
 
 ## Evidence and limitations
 
-The latency and retention improvements are team self-reported, with no controlled experiments or sample details disclosed. Memory misses used product signals as a proxy metric, retention changes cannot be attributed solely to the model upgrade, and no mental health outcomes are implied.
+The efficiency and retention figures are team self-reported, and the recall improvement is based on in-product frustration signals rather than independent evaluation. Publication timing, ratings, and user scale reflect the blog at the time and may have changed since.
 
 [Source](https://openai.com/index/tolan)

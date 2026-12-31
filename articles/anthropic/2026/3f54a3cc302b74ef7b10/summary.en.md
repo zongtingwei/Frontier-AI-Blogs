@@ -1,30 +1,30 @@
 ---
 article_id: 3f54a3cc302b74ef7b10
-source_content_hash: 86eeac532a38931c7eec125dfe274f9182a06f363a3038d3097f33d77e5670b5
-source_summary_hash: 8c6c7c8c1621e1df1634e57cd8602098dcbb5e47f0c0ce1aec8875f0f95aa142
-generated_at: '2026-11-24T06:04:40+00:00'
+source_content_hash: 7059f486254ca1c5dde1aaa80ebf8c91027c60b1fbc771a215d205216b49b5ad
+source_summary_hash: 5d67c05373488e1f6127c254412bc8831d456fe9dee8e9b37cc4fd543952f308
+generated_at: '2026-12-31T05:26:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we select neurons by what makes them fire and what they contribute
-  to a model’s output
+source_anchor: These neurons generally detect harmful text better than keyword or
+  similarity search, though usually less well than classifiers
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-24T06:05:40+00:00'
-  input_hash: 05224bb8b53e20d2e3288823e4fdf684743e7c6d5d59bd5896470ad3587208f4
+  checked_at: '2026-12-31T05:27:54+00:00'
+  input_hash: 1f65ddd931ce94d792ee8d8463ea8f69f8acb2fc4da31e7e465efddc1c6b95b6
 ---
 
-# Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons for Safety Applications
+# Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications
 
-An Anthropic blog post describes using MLP neurons directly in open-weight models, with no extra training or labeling, as detection and steering tools. Neurons reached AUROC 0.903 on concept detection, outperforming text search and sparse autoencoder baselines; zero-shot neuron probes beat text search on most of 16 safety benchmarks, sometimes approaching probes trained on labeled data, and neuron steering matched trained steering vectors (21% elicitation rate). Comparing neurons between fine-tuned and base models enabled blind auditing (75% accuracy vs 40% from outputs alone), and 14 of 23 WMDP-cyber unlearning checkpoints still ranked the correct answer first under cloze scoring, suggesting most unlearning methods conceal rather than delete knowledge.
+The blog describes selecting MLP neurons in open-weight models (mainly Llama-3.1-8B-Instruct) using only activation descriptions, J-lens readouts, and weight changes, without training or labels. Label-free neuron detectors reach AUROC 0.903 on AxBench concept detection, beating text search and sparse autoencoder baselines; zero-shot safety classification beats text search on 11 of 16 benchmarks and matches a linear probe trained on 400 labels on 4; readout-selected neurons elicit the target behavior 21% of the time, comparable to trained steering vectors. Comparing fine-tuned to base models, a readout-informed auditor correctly named hidden behavior in 75% of 58 blind audits of LoRA adapters with hidden behaviors (vs 40% from outputs alone); neuron voting located backdoor trigger words from weights, placing on average 54% of triggers in the top 50 across 74 backdoored models. Of 23 WMDP-cyber unlearning checkpoints, 14 still ranked the correct answer first under cloze scoring, suggesting most methods act like backdoors that inject perturbations on cyber-text triggers rather than genuinely removing knowledge.
 
 ## Practical use
 
-Shows how label-free interpretability can support rapid response to new harm categories, auditing backdoor trigger words in fine-tuned models, and assessing whether unlearning truly removes knowledge, with concrete experimental data and baselines for concept detection, safety classification, model auditing, and unlearning checkpoint analysis.
+Provides concrete methods (neuron voting, contribution recovery) and quantitative results for building zero-shot detectors for new harm categories without labels, auditing fine-tuned models for backdoors and hidden behaviors from weights alone, and testing whether unlearning methods truly delete knowledge or merely conceal it.
 
 ## Evidence and limitations
 
-Results come mainly from short fine-tunes and LoRA on open models like Llama-3.1-8B-Instruct, not full post-training. Neuron selection relies on Claude reading descriptions and readouts, activations on benign same-topic text could not be checked, zero-shot probes lagged clearly on WMDP-cyber safety news (AUROC 0.49 vs 0.95 with 40 labels), and the unlearning conclusion covers only the 23 checkpoints examined.
+Results are limited to the open-weight models and short fine-tunes/LoRA models tested, without longer training like full post-training; neuron selection did not check activations on harmless same-topic text, and zero-shot probes clearly trail the 40-label probe on WMDP-cyber news-style text (AUROC 0.49 vs 0.95). Some audit conclusions have low confidence, and the unlearning findings apply only to the checkpoints examined—research reference rather than validated deployment.
 
 [Source](https://alignment.anthropic.com/2026/neuron-basis-applications)

@@ -1,28 +1,28 @@
 ---
 article_id: b0b0d8a03e09294cc39e
-source_content_hash: 970793517086aaa660ecda5f57a22d200732e7315af11e47e277aa12a02932d1
-generated_at: '2026-12-03T01:52:36+00:00'
+source_content_hash: b51623ccd790f9ee51a192d6708ea0940eaccbefc7672dfed3f069f36d939df8
+generated_at: '2026-12-31T05:26:07+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 970793517086aaa660ec
+batch_id: b51623ccd790f9ee51a1
 source_anchor: Mo ended up finding 4.6x as many labeled bugs as Claude Code’s best
   setup
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:52:36+00:00'
-  source_content_hash: 970793517086aaa660ecda5f57a22d200732e7315af11e47e277aa12a02932d1
+  checked_at: '2026-12-31T05:26:07+00:00'
+  source_content_hash: b51623ccd790f9ee51a192d6708ea0940eaccbefc7672dfed3f069f36d939df8
   reading_scope: full_text
 ---
 
-# Momentic 客户案例：用 OpenAI 模型构建自维护软件测试与 AI QA 工程师
+# Momentic 用 GPT‑6.2 Sol 与 GPT‑6 Luna 构建自适应软件测试
 
-博客介绍 Momentic 基于 GPT-6.2 Sol 和 GPT-6 Luna 构建 AI 测试产品：自维护测试套件可在产品变更后自动更新测试，其 AI QA 工程师 Mo 可对 Web、移动和桌面应用做 bug bash 并复现 bug。据官方报告，2026 年 9 月至 11 月其测试了 120 万次提交，为客户运行超 360 万次测试；其公开基准 QA Bench 上，Mo 找到的已标注 bug 数为 Claude Code 最佳配置的 4.6 倍。
+博客介绍 Momentic 基于 GPT‑6.2 Sol 和 GPT‑6 Luna 构建自维护测试套件：工程师用自然语言描述目标，AI Action、失败分类和自动修复三类代理执行测试、诊断失败原因并随产品界面变化更新测试。其 AI QA 工程师 Mo 可对 web、移动和桌面应用做 bug bash，提交含复现步骤、日志和录屏的缺陷，并能将缺陷转为回归测试。官方数据显示 2026 年 9 月至 11 月测试了 120 万次 commit、运行超 360 万次测试；自建 QA Bench 上 Mo 找到的已标注缺陷为 Claude Code 最佳配置的 4.6 倍。
 
-**阅读价值：**了解基于意图而非选择器的 AI 测试架构设计（AI Action、失败分类、自动修复等子代理分工），以及自建公开基准 QA Bench 的评测方法，可为软件测试自动化产品选型和 QA 流程改造提供参考。
+**阅读价值：**可了解意图驱动测试替代选择器脚本的具体做法、多子代理协作架构，以及 QA Bench 这类公开基准的评测设计（四个开源应用、相同时限、不看源码、人工标注打分），用于参考 AI 测试工具的选型与对比方法。
 
-**证据与限制：**数据为 Momentic 2026 年 9-11 月自报运营指标；QA Bench 结果仅覆盖四个开源应用、不给源码、限时对比，4.6 倍为该公司自报结果，未经独立验证。
+**证据与限制：**数据与 4.6 倍对比为 Momentic 官方自报及自建基准结果，仅覆盖四个开源应用和特定时限，未含第三方审计；产品功能为博客当时的描述，不保证当前可用。
 
 [原文](https://openai.com/business/customer-stories/momentic)

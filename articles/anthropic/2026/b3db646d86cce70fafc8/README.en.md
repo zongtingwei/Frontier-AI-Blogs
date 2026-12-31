@@ -4,14 +4,14 @@
 
 Published: 2026-11-24
 
-Claude introduced the "Install as app" beta, letting users install artifacts as Mac and Windows desktop apps with their own icons and windows, notification support, menu bar/system tray items, and automatic updates after artifact edits. Permissions come in three tiers: default (equivalent to browser capabilities), app permissions, and full computer access; app permission requests require user approval, and Team and Enterprise admins can control the toggle. Anthropic demonstrated example apps including the Linnet image editor, Sift file organizer, and Tern terminal.
+Claude has introduced a beta "Install as app" feature that lets users install frequently used artifacts as Mac or Windows desktop apps with their own icon and window, shareable with others. Apps can send notifications, live in the menu bar or system tray, and update automatically when the underlying artifact is edited. Permissions come in three tiers: default browser-only capabilities, controlled app permissions, and full computer access, with full access limited to apps created by oneself or members of the same organization and requiring re-authorization after each update.
 
 ## Practical use
 
-Shows how to install frequently used artifacts as desktop apps: after updating Claude for Mac/Windows, choose "Install as app" from the Share menu, with no packaging, signing, or API key required; useful for checking plan availability and permission configuration.
+Shows how to turn common artifacts (such as a calendar meeting-prep page or order shipment tracker) into standalone desktop tools: after updating the Claude desktop client, open the artifact and choose "Install as app" from the Share menu, with no packaging, signing, or API keys needed. Anthropic employees' example apps (the Wryneck image editor, the Phosphor file manager, etc.) are available as references.
 
 ## Evidence and limitations
 
-The feature was in beta: unavailable to HIPAA-ready organizations and hybrid deployments, disabled by default on Enterprise until an owner enables it, and apps require an internet connection and Claude sign-in to open. Claude Docs, Slides, and Sheets cannot be installed; app requests to Claude count against plan usage limits; Anthropic does not review apps, and full computer access is limited to self-built or in-organization apps.
+The feature rolls out in beta by plan: Team has it on by default with full access off, Enterprise requires owner enablement, and HIPAA-compliant and hybrid deployments are excluded. App requests to Claude count against plan usage limits, opening an app requires being online and logged into Claude, Docs/Slides/Sheets artifacts cannot be installed, and Anthropic does not review apps before installation.
 
 [Source](https://claude.com/resources/articles/install-as-app)
