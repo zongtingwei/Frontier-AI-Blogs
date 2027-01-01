@@ -420,7 +420,7 @@
 | 2026&#8209;07&#8209;09 | [GPT-5.6 模型家族正式发布：Sol、Terra、Luna 三档及定价](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) | [↗](https://openai.com/index/gpt-5-6) |
 | 2026&#8209;07&#8209;09 | [GPT‑5.6 将成为 Microsoft 365 Copilot 的首选模型](../../../articles/openai/2026/b98a594ec40e8f26c796/README.md) | [↗](https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work 智能体发布：跨应用执行任务并完成复杂项目](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
-| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](https://openai.com/index/bio-bug-bounty) | [↗](https://openai.com/index/bio-bug-bounty) |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物安全越狱赏金计划升级为长期私人项目](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 | 2026&#8209;07&#8209;08 | [OpenAI 审计 SWE-Bench Pro：约30%任务存在缺陷](../../../articles/openai/2026/e9167e656930e3f1b732/README.md) | [↗](https://openai.com/index/separating-signal-from-noise-coding-evaluations) |
 | 2026&#8209;07&#8209;08 | [OpenAI 的政府与国家安全合作原则](../../../articles/openai/2026/e00d55023af7c16fccc8/README.md) | [↗](https://openai.com/index/government-national-security-partnerships) |
 | 2026&#8209;07&#8209;08 | [GPT‑Live 发布：全双工对话与后台任务委派](../../../articles/openai/2026/3fb14968493dc68260e4/README.md) | [↗](https://openai.com/index/introducing-gpt-live) |

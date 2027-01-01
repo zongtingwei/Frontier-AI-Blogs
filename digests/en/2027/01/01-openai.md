@@ -15,6 +15,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](../../../../articles/openai/2026/07aa5a8a45a2217e5772/original.md) | [↗](https://openai.com/index/bio-bug-bounty) | — |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](../../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
 
 </details>

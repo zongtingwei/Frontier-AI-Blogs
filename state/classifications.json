@@ -19430,13 +19430,13 @@
     }
   },
   "07aa5a8a45a2217e5772": {
-    "input_hash": "bae0333eeef6b8333f3adef754863eb2a75ae466ab36f1cf04c4576a1eb737d8",
-    "source_content_hash": "fb493fe83b41311650af432a2409e5c86c6ae2e3844c45fba5a2dd0ff7d11e20",
+    "input_hash": "b8ce26fb9198c448202f1548204f87b9b53b7afad36c7bc2f7a042306bcae7a6",
+    "source_content_hash": "f006badbf264017aff340b58c098c4fc428c845398df5425bd021eba803c7f6d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-02T01:41:17+00:00",
+    "checked_at": "2027-01-01T04:41:42+00:00",
     "result": {
       "article_id": "07aa5a8a45a2217e5772",
       "tags": [
@@ -19447,7 +19447,7 @@
         "llm": "universal jailbreaks that can defeat our predefined biosafety challenge against OpenAI’s frontier models",
         "life-sciences": "strengthen our safeguards for advanced AI capabilities in biology"
       },
-      "reason": "Announces a bounty program for universal jailbreaks against biosafety safeguards on frontier models; technical AI safety plus a substantive biological-risk evaluation program."
+      "reason": "The entire article is a program for red-teaming frontier model jailbreaks against biosafety challenges—technical model safety/security (llm) and a dedicated biological-risk evaluation effort (life-sciences). Both are central, not incidental."
     }
   },
   "85771c0fe867964da36e": {

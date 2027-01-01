@@ -35,7 +35,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](https://openai.com/index/bio-bug-bounty) | [↗](https://openai.com/index/bio-bug-bounty) |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物安全越狱赏金计划升级为长期私人项目](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 
 </details>
 

@@ -1,14 +1,24 @@
 {
-  "checked_at": "2027-01-01T00:50:32+00:00",
-  "scope": "all",
-  "total": 11336,
-  "reviewed": 11336,
+  "checked_at": "2027-01-01T04:41:52+00:00",
+  "scope": "blogs",
+  "total": 10499,
+  "reviewed": 10499,
   "pending": 0,
-  "changed": 0,
+  "changed": 1,
   "topics": {
-    "llm": 3693,
-    "productivity": 6569,
-    "life-sciences": 549
+    "llm": 3069,
+    "productivity": 6465,
+    "life-sciences": 483
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "07aa5a8a45a2217e5772",
+      "title": "OpenAI Bio Bug Bounty",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    }
+  ]
 }

@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 74 篇中文摘要。
+共 75 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 42 |
+| [2026](#2026) | 43 |
 | [2025](#2025) | 15 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 1 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 42 篇博客</summary>
+<summary>查看 43 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -77,13 +77,14 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 篇</summary>
+<summary><strong>2026-07</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：向学术研究者免费开放前沿模型](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [OpenAI 智能体时代科学计算实地报告：八个案例的经验与局限](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;23 | [ChatGPT Health 上线：连接 Apple Health 与医疗记录辅助理解健康信息](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物安全越狱赏金计划升级为长期私人项目](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 
 </details>
 
