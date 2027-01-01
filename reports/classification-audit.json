@@ -1,23 +1,14 @@
 {
-  "checked_at": "2027-01-01T00:40:12+00:00",
-  "scope": "blogs",
-  "total": 10499,
-  "reviewed": 10499,
+  "checked_at": "2027-01-01T00:50:32+00:00",
+  "scope": "all",
+  "total": 11336,
+  "reviewed": 11336,
   "pending": 0,
-  "changed": 1,
+  "changed": 0,
   "topics": {
-    "llm": 3069,
-    "productivity": 6465,
-    "life-sciences": 483
+    "llm": 3693,
+    "productivity": 6569,
+    "life-sciences": 549
   },
-  "changes": [
-    {
-      "article_id": "6d0ffffa981d5973f6cc",
-      "title": "World Model SeedWorld Launch",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
