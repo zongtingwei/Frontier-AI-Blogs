@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-01T13:29:32.658Z",
-  "last_attempt_at": "2026-12-02T01:33:18+00:00",
+  "last_attempt_at": "2027-01-01T03:53:58+00:00",
   "title": "Anthropic Education Report: How educators use Claude",
   "published_at": "2025-08-27",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "577b93f1bdb5ea40c1507ea25c752cec1164e45da98d44e2c57364683aa6cc33",
-  "word_count": 2367,
+  "word_count": 2270,
   "tags": [
     "productivity"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
-  "last_checked_at": "2026-12-02T01:33:19+00:00",
+  "last_checked_at": "2027-01-01T03:54:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

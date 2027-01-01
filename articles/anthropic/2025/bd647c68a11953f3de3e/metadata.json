@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-01T13:28:23.563Z",
-  "last_attempt_at": "2026-12-02T01:33:19+00:00",
+  "last_attempt_at": "2027-01-01T03:54:00+00:00",
   "title": "Anthropic Economic Index: Insights from Claude 3.7 Sonnet",
   "published_at": "2025-03-27",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "131c407d9edf7cfba2fa90442cd7763e1dd7c0feb3781ccce9009463314c7228",
-  "word_count": 2307,
+  "word_count": 2087,
   "tags": [
     "llm",
     "productivity"
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
-  "last_checked_at": "2026-12-02T01:33:20+00:00",
+  "last_checked_at": "2027-01-01T03:54:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

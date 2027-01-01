@@ -2,7 +2,8 @@
   "date": "2027-01-01",
   "new": [],
   "updated": [
-    "6d0ffffa981d5973f6cc"
+    "6d0ffffa981d5973f6cc",
+    "07aa5a8a45a2217e5772"
   ],
   "runs": [
     {
@@ -20,6 +21,18 @@
     {
       "started_at": "2027-01-01T00:30:47+00:00",
       "finished_at": "2027-01-01T00:34:27+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 11336,
+      "archived": 11336,
+      "pending": 0,
+      "new": 0,
+      "updated": 1,
+      "failures": 0
+    },
+    {
+      "started_at": "2027-01-01T03:52:15+00:00",
+      "finished_at": "2027-01-01T03:54:20+00:00",
       "mode": "daily",
       "status": "success",
       "discovered": 11336,

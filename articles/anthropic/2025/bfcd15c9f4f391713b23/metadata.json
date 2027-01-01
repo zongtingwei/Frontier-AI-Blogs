@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-01T13:27:44.421Z",
-  "last_attempt_at": "2026-12-02T01:33:19+00:00",
+  "last_attempt_at": "2027-01-01T03:53:59+00:00",
   "title": "Anthropic Education Report: How university students use Claude",
   "published_at": "2025-04-08",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "042b7affd4f1c1f783b01aaaf8744b960419d8e3a42406d76e811538e7e13335",
-  "word_count": 2748,
+  "word_count": 2510,
   "tags": [
     "productivity"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
-  "last_checked_at": "2026-12-02T01:33:20+00:00",
+  "last_checked_at": "2027-01-01T03:54:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
