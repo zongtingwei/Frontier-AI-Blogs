@@ -1,29 +1,30 @@
 ---
 article_id: 6d0ffffa981d5973f6cc
-source_content_hash: bf15a384daa7ceb351f83cb53f47ca74e44034fef31722e09f0e9a5c0879670b
-source_summary_hash: 60e622bd7f9df6b76d99c95763e9f796107f6300028702b66f3e646be19621fd
-generated_at: '2026-12-31T05:26:52+00:00'
+source_content_hash: 6cc0392605bae509eec7ac695eb0178788edbf27e1d0ab2b822173a3e141bc0b
+source_summary_hash: 5ca41ff9209a5745025d6f86541a1e1a14d578ce50c7f0971633ac16607a5703
+generated_at: '2027-01-01T00:36:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A world model must simulate not only how a world looks but also
+source_anchor: SeedWorld 1.0 Preview surpassed the previous best published results
+  across all benchmarks.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-31T05:27:56+00:00'
-  input_hash: 5dd5488fed1813ace5c1374460dd37451370b2cfb941fa6238238fc83551e94c
+  checked_at: '2027-01-01T00:36:47+00:00'
+  input_hash: a44a2225f6e2e6db581dae3e44bdbce78307709f20392e91764b215991088dec
 ---
 
-# World Model SeedWorld Launch
+# ByteDance Seed Launches Programmable World Model SeedWorld
 
-ByteDance Seed officially released SeedWorld 1.0 Preview, introducing a programmable world model paradigm: users can build 4D worlds from prompts, images, or 3D layouts, independently control camera viewpoints, object motion trajectories, and event logic, and natively generate ambient sound, dialogue, and music. The model supports real-time interaction via keyboard, mouse, and natural language, simulates physical phenomena like gravity and collisions, and maintains consistent scene memory over long interactions. The company reports it surpasses previously published best results on five public benchmarks—physical prediction, audio-video physics, camera control, interactive navigation, and long-horizon simulation—and in robot experiments, a VLA policy trained with reinforcement learning in the SeedWorld simulator achieved higher success rates on a real robot than the starting policy.
+ByteDance Seed released SeedWorld 1.0 Preview, described by the company as a new paradigm for programmable world models. Users can build worlds from prompts, images, or 3D layouts, independently control camera, object trajectories, and event logic, interact via keyboard, mouse, and natural language, and natively generate video, ambient sound, dialogue, and music jointly. The company reports scores exceeding the previous best published results on five public benchmarks (physical prediction, audiovisual physics, camera control, interactive navigation, long-horizon simulation), and in robotics, RL training of a VLA policy in the SeedWorld simulator showed steadily rising real-robot success rates as RL compute scaled from 1× to 64×.
 
 ## Practical use
 
-Useful for learning the control methods of programmable world models (3D layouts, dragged trajectories, freezing time, language instructions) and their application paths in content creation and robot RL training; the data showing robot experiment success rates rising steadily as RL compute scales from 1× to 64× can serve as a reference.
+Helps developers and creators understand the model's interface, interaction methods (dragging trajectories, freezing time, cross-door scene memory), and programmable control APIs; interested users can join a waitlist for enterprise preview access.
 
 ## Evidence and limitations
 
-The content comes from the vendor's official blog; benchmark scores are self-reported, data is as of December 15, 2026, reported in each benchmark's original units, and the blog gives no full evaluation details. SeedWorld 1.0 Preview is open only to invited enterprise partners with gradual expansion; ordinary users must join a waitlist, and the real-robot experiments were validated only within the tasks tested in the blog, without details on task types.
+Benchmark scores, dated December 15, 2026, are company-reported using each benchmark's native units; benchmark names and score details are not listed, only images. The robotics results are blog self-reported without specific tasks, scenarios, or sample sizes, and the model is currently limited to invited enterprise partners.
 
 [Source](https://seed.bytedance.com/en/blog/world-model-seedworld-launch)

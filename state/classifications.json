@@ -212214,22 +212214,22 @@
     }
   },
   "6d0ffffa981d5973f6cc": {
-    "input_hash": "7ec9497b9355ac7e62c0e1cc528cdbbda335983e1254e0c262ddb1c255d787a6",
-    "source_content_hash": "bf15a384daa7ceb351f83cb53f47ca74e44034fef31722e09f0e9a5c0879670b",
+    "input_hash": "1bca44e40de3c036d59bbeaa9561f3235bd3278340780afea0c567c6626ba8f3",
+    "source_content_hash": "6cc0392605bae509eec7ac695eb0178788edbf27e1d0ab2b822173a3e141bc0b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-31T05:34:01+00:00",
+    "checked_at": "2027-01-01T00:40:01+00:00",
     "result": {
       "article_id": "6d0ffffa981d5973f6cc",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure."
+        "llm": "SeedWorld 1.0 Preview surpassed the previous best published results across all benchmarks."
       },
-      "reason": "Technical launch of a generative multimodal world model with detailed capabilities (viewpoint generation, physics, memory, audio-visual consistency), benchmark evaluations, and reinforcement-learning training validated on physical robots. Not a language-only model but qualifies under generative multimodal systems; no productivity or biomedical focus."
+      "reason": "Launch of a generative multimodal world model with substantive technical detail on simulation, controllability, benchmark evaluations, and reinforcement learning for robot policies. No productivity or life-sciences subject."
     }
   },
   "cfa353ab78cfbcc42a22": {

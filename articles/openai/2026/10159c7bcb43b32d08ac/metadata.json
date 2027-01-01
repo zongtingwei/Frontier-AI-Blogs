@@ -11,7 +11,7 @@
   ],
   "title": "How to make your 3D worlds sound better",
   "aliases": [],
-  "last_attempt_at": "2026-12-31T03:48:10+00:00",
+  "last_attempt_at": "2027-01-01T00:34:06+00:00",
   "published_at": "2026-12-29",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
-  "last_checked_at": "2026-12-31T03:48:10+00:00",
+  "last_checked_at": "2027-01-01T00:34:07+00:00",
   "last_error": null,
-  "etag": "W/\"752339c6f6349f72b1691f924d00d720\"",
-  "http_last_modified": "Thu, 31 Dec 2026 03:17:50 GMT",
+  "etag": "W/\"8e4e2bd07a06e048e20825ad9ff2dbe0\"",
+  "http_last_modified": "Thu, 31 Dec 2026 17:33:14 GMT",
   "tags": [
     "llm"
   ],

@@ -34,7 +34,7 @@ SeedWorld can build worlds from images, videos, sketches, and 3D shapes. Given a
 The model understands foreground and background, distance, and occlusion in an image, reconstructing a flat image as a scene with spatial depth.
 
 
-### **Novel viewpoint generation and time control**
+## **Novel viewpoint generation and time control**
 
 Given a video and a camera trajectory, SeedWorld can take you along the specified path through the world. Even from a novel viewpoint, it can generate a natural-looking view while keeping the dynamic scene consistent with the original world.
 

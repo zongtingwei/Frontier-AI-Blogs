@@ -17,7 +17,7 @@
   ],
   "feed_published_at": "2026-12-29",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-31T03:48:10+00:00",
+  "last_attempt_at": "2027-01-01T00:34:06+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
   "description": "World Model SeedWorld Launch",
@@ -26,12 +26,12 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-12-29",
-  "content_hash": "bf15a384daa7ceb351f83cb53f47ca74e44034fef31722e09f0e9a5c0879670b",
+  "content_hash": "6cc0392605bae509eec7ac695eb0178788edbf27e1d0ab2b822173a3e141bc0b",
   "word_count": 1249,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
-  "last_checked_at": "2026-12-31T03:48:11+00:00",
+  "last_checked_at": "2027-01-01T00:34:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,11 +39,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "SeedWorld simulates worlds with high realism, natural, natively generated audio, and clear geometric structure."
+    "llm": "SeedWorld 1.0 Preview surpassed the previous best published results across all benchmarks."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-30T03:10:10+00:00",
-  "content_updated_at": "2026-12-31T03:48:11+00:00",
+  "content_updated_at": "2027-01-01T00:34:08+00:00",
   "path": "articles/bytedance/2026/6d0ffffa981d5973f6cc",
-  "classification_input_hash": "7ec9497b9355ac7e62c0e1cc528cdbbda335983e1254e0c262ddb1c255d787a6"
+  "classification_input_hash": "1bca44e40de3c036d59bbeaa9561f3235bd3278340780afea0c567c6626ba8f3"
 }
