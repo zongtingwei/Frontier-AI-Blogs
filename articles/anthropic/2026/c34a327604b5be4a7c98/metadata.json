@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T03:00:59.136Z",
-  "last_attempt_at": "2026-12-02T18:23:43+00:00",
+  "last_attempt_at": "2027-01-02T03:36:12+00:00",
   "title": "Introducing Claude Opus 5",
   "published_at": "2026-07-24",
   "date_source": "structured_metadata",
@@ -23,28 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "5f9673c6cfde065feff47a2d4b0c12cfa9a015447e3c3a8c7cce56c38eb9733d",
-  "word_count": 1685,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "on **Frontier-Bench v0.1,** Opus 5 surpasses all other models",
-    "life-sciences": "better performance than Opus 4.8 on every one of our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "92b836a4341cc7c0d56ea1f6086ef57d6a1eef8a8f7894079c9f7d961934fbe6",
+  "word_count": 1495,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-5",
-  "last_checked_at": "2026-12-02T18:23:43+00:00",
+  "last_checked_at": "2027-01-02T03:36:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
-  "content_updated_at": "2026-12-02T18:23:43+00:00",
+  "content_updated_at": "2027-01-02T03:36:12+00:00",
   "path": "articles/anthropic/2026/c34a327604b5be4a7c98",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "bec692de1eda436d7b6e310572e8901cb2a1c668830dc96c98293018d0f615b4"
+  "content_quality": "extracted"
 }

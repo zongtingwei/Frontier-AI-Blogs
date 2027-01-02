@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T02:29:52.894Z",
-  "last_attempt_at": "2026-12-02T18:23:53+00:00",
+  "last_attempt_at": "2027-01-02T03:36:14+00:00",
   "title": "Introducing Claude Opus 4.7",
   "published_at": "2026-04-16",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a104841ab52669a0c243090ac7b8497de9caace1adad627524e329695a941edd",
-  "word_count": 1336,
+  "word_count": 1172,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-7",
-  "last_checked_at": "2026-12-02T18:23:53+00:00",
+  "last_checked_at": "2027-01-02T03:36:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

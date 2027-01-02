@@ -8,6 +8,8 @@ Our mission is to ensure that artificial general intelligence benefits all of hu
 
 We recently banned a cluster of ChatGPT accounts originating in Russia that were being used to promote the International Burke Institute (IBI), a self-described “expert community” based in Israel. What began as an investigation into AI-generated social media posts led us to a much broader influence operation, built around a website containing copied and misattributed academic work, a “sovereignty” index *called the Burke Sovereignty Index* that cast Russia in a favorable light, and efforts to disguise the operators’ Russian origins. Although the campaign appears to have reached relatively small audiences, its elaborate construction distinguishes it from other [Russia-linked(opens in a new window)](https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf) [influence(opens in a new window)](https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf) [operations(opens in a new window)](https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf) we have [disrupted(opens in a new window)](https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf) since the start of the war in Ukraine. This report explains how the operation worked, where ChatGPT fit into it, and what we did to disrupt it.
 
+## Actor
+
 We banned a cluster of ChatGPT accounts that very likely originated in Russia. The operators prompted in Russian to generate social media comments that were posted on Substack, Telegram, X, Facebook and LinkedIn. Most of the comments they generated were in English, and the operators instructed ChatGPT to hide any linguistic clues that they were Russian. As we do not allow access to our models from Russia, they used VPNs to access our platform.
 
 Much of the generated content was to promote a self-described “expert community” called the International Burke Institute (IBI). The IBI brand was associated with a website which was registered in February 2025. This site claimed that the Institute was based in Israel. Articles published on the site were not generated from our models. Many were copied from real academic writings, sometimes with false attribution; some appear to have been drafted by a Slavic speaker and machine translated. As an example, the screenshot below from the IBI website uses an unnatural phrase that is most readily explained as a literal machine translation from a Slavic language.
@@ -17,6 +19,8 @@ Much of the generated content was to promote a self-described “expert communit
 *Screenshot from an article about Germany on the IBI website. The phrase “the Svetofor coalition” is meant to refer to Germany’s coalition of socialists, liberals and greens, known from their party colors of red, yellow and green as the “traffic-light coalition” or, in German, “Ampelkoalition”. The word “svetofor” (светофор) means “traffic light” in a number of Slavic languages, including Russian, but is exceptionally unlikely to occur to an English or German speaker to describe the coalition: it was likely machine translated from a Slavic original.*
 
 This is, to the best of our knowledge, a new and previously unreported covert influence campaign. Its most notable feature is its creation of the “sovereignty index” promoted by the ostensible “think tank” to praise Russia and denigrate Western countries. This is the first time we have disrupted an influence operation tied to Russia that went to such elaborate lengths.
+
+## AI activity
 
 The operation’s main use of ChatGPT was to generate social media posts that promoted articles on the IBI website. We identified these posts on X, LinkedIn, Facebook, Substack and Telegram. Some were posted by accounts that bore the IBI name and logo; others appeared to come from everyday users (likely inauthentic) whose main activity consisted of posting IBI articles.
 
@@ -37,6 +41,8 @@ A second operator, alongside their IBI-related content, generated logos for a do
 ![Telegram profile for American Observer with non-idiomatic English in the bio.](https://images.ctfassets.net/kftzwdyauwt9/1kDpxY5AWXIn3mETVOyzjd/8c4655c4864e1b6335b1d4eceb2ebf26/covert-influence-campaign-russia-figure-4.png?w=3840&q=90&fm=webp)
 
 *Profile of the Telegram account “American Observer”. One of the ChatGPT users in this case generated a profile picture for the channel and repeatedly asked for Russian-language summaries. Note the non-idiomatic English, including the mysterious, “a totally unhackneyed perspective on hazzy”.*
+
+## Non-AI activity
 
 The core of this operation appeared to be the International Burke Institute (IBI), although the activity we disrupted was focused on social media content promoting or linking to the website rather than content hosted directly on its website.
 
@@ -74,6 +80,8 @@ Alongside these articles, the IBI website included reports on different countrie
 - [EU(opens in a new window)](https://web.archive.org/web/20260706162404/https://ibi.institute/read/slovakia-vs-italy-the-paradoxes-of-the-sovereignty-of-the-hostage-countries-of-the-big-union?type=research): “Slovakia vs Italy: The paradoxes of the Sovereignty of the Hostage-Countries of the ‘Big’ Union”
 
 While the social media content promoting the IBI was generated by ChatGPT users in Russia who took pains to hide their origins, and much of the content on the IBI website appeared copied from elsewhere, some online traces suggest that a handful of real individuals in Israel may also have represented the IBI in article submissions and at conferences. We are not in a position to determine the relationship between these individuals, the IBI, and the operators in Russia.
+
+## Impact
 
 The operation’s immediate impact appears to have been limited: typical social media posts only received low numbers of views, and the official IBI accounts had low subscriber numbers. The operation’s Telegram channels appear to have attracted more subscribers, generally counting 10-20,000 followers each. Using the Brookings [Breakout Scale(opens in a new window)](https://www.brookings.edu/articles/the-breakout-scale-measuring-the-impact-of-influence-operations/) to assess the impact of this operation, we would assess it as at the lower end of **Category Three** (multiple platforms, with some indications of breakout to authentic audiences).
 

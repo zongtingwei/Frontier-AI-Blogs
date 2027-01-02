@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T03:00:59.128Z",
-  "last_attempt_at": "2026-12-02T18:23:55+00:00",
+  "last_attempt_at": "2027-01-02T03:36:15+00:00",
   "title": "Introducing Claude Sonnet 4.6",
   "published_at": "2026-02-17",
   "date_source": "structured_metadata",
@@ -23,28 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "e94837e32ef61eb96f7f8eb9e8baf8fa548166fb440bbe54146beb0a28e88825",
-  "word_count": 1634,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "we’ve run extensive safety evaluations of Sonnet 4.6, which overall showed it to be as safe as, or safer than, our other recent Claude models",
-    "productivity": "Users reported that it more effectively read the context before modifying code and consolidated shared logic rather than duplicating it."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "aff73f4351ae279e05744f6a4290cd475a840f358782c2933e801ecb02f06657",
+  "word_count": 1315,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
-  "last_checked_at": "2026-12-02T18:23:55+00:00",
+  "last_checked_at": "2027-01-02T03:36:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:35+00:00",
-  "content_updated_at": "2026-12-02T18:23:55+00:00",
+  "content_updated_at": "2027-01-02T03:36:17+00:00",
   "path": "articles/anthropic/2026/c4a45eed67ee9087aae3",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "5343ddb1e78972d37b08dff484586836473991171c1a434a9f319a11274f184d"
+  "content_quality": "extracted"
 }

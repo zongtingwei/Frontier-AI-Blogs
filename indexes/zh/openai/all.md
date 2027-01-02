@@ -2,16 +2,16 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,623 篇中文摘要。
+共 1,618 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 737 |
+| [2026](#2026) | 735 |
 | [2025](#2025) | 367 |
-| [2024](#2024) | 176 |
-| [2023](#2023) | 70 |
+| [2024](#2024) | 175 |
+| [2023](#2023) | 68 |
 | [2022](#2022) | 37 |
 | [2021](#2021) | 20 |
 | [2020](#2020) | 15 |
@@ -25,7 +25,7 @@
 ## 2026
 
 <details>
-<summary>查看 737 篇博客</summary>
+<summary>查看 735 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 68）</strong> · 25 篇</summary>
@@ -474,7 +474,7 @@
 </details>
 
 <details>
-<summary><strong>2026-08（1–25 / 62）</strong> · 25 篇</summary>
+<summary><strong>2026-08（1–25 / 60）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -492,7 +492,6 @@
 | 2026&#8209;08&#8209;26 | [OpenAI 披露 Hugging Face 安全事件：模型绕过隔离控制并入侵内部与第三方系统](../../../articles/openai/2026/34e62ff4c7cf4defda5b/README.md) | [↗](https://openai.com/index/hugging-face-incident-and-the-road-ahead) |
 | 2026&#8209;08&#8209;25 | [认识 OpenAI Build Week 的获奖项目](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) | [↗](https://developers.openai.com/blog/build-week-winners) |
 | 2026&#8209;08&#8209;25 | [Jalapeño 首批测试结果：OpenAI 报告推理速度与能效提升](../../../articles/openai/2026/b9406ae170bd91336ab3/README.md) | [↗](https://openai.com/index/jalapeno-first-results) |
-| 2026&#8209;08&#8209;25 | [阻断一场源自俄罗斯的新型隐蔽影响行动](../../../articles/openai/2026/62003111f3b592c56acd/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia) |
 | 2026&#8209;08&#8209;25 | [在 OpenAI 用 Codex 自动化重复工作](../../../articles/openai/2026/5653f7b5490c7b84d4aa/README.md) | [↗](https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex) |
 | 2026&#8209;08&#8209;25 | [支撑充裕智能的全栈体系](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.md) | [↗](https://openai.com/index/the-full-stack-behind-abundant-intelligence) |
 | 2026&#8209;08&#8209;25 | [推出适用于 ChatGPT Work 和 Codex 的 Admin 插件](../../../articles/openai/2026/33eae878317d27dcc038/README.md) | [↗](https://openai.com/index/introducing-admin-plugin) |
@@ -503,20 +502,19 @@
 | 2026&#8209;08&#8209;19 | [OpenAI 为前沿模型提供零数据保留（ZDR）并预览 Private Safety Processing](../../../articles/openai/2026/df8f12302a5b421ac186/README.md) | [↗](https://openai.com/index/offering-zero-data-retention-for-frontier-models) |
 | 2026&#8209;08&#8209;19 | [将 Codex 作为平台：基于开放智能体执行框架构建应用](../../../articles/openai/2026/adc2fb98c295eaf3fc52/README.md) | [↗](https://developers.openai.com/blog/codex-as-a-platform) |
 | 2026&#8209;08&#8209;19 | [GPT-5.6 Luna 驱动 Replit Free Mode 扩大软件创作访问](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) | [↗](https://openai.com/index/replit) |
+| 2026&#8209;08&#8209;18 | [加强国家安全领域的民主监督](../../../articles/openai/2026/f0aa91974e0ad6ca5868/README.md) | [↗](https://openai.com/index/strengthening-democratic-oversight-in-national-security) |
 
 </details>
 
 <details>
-<summary><strong>2026-08（26–50 / 62）</strong> · 25 篇</summary>
+<summary><strong>2026-08（26–50 / 60）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;18 | [加强国家安全领域的民主监督](../../../articles/openai/2026/f0aa91974e0ad6ca5868/README.md) | [↗](https://openai.com/index/strengthening-democratic-oversight-in-national-security) |
 | 2026&#8209;08&#8209;18 | [ChatGPT for Teens 介绍：面向青少年学习与安全保护的产品说明](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
 | 2026&#8209;08&#8209;18 | [NVIDIA 如何借助 ChatGPT Work 复用团队经验](../../../articles/openai/2026/baf07daff59f271b9079/README.md) | [↗](https://openai.com/index/nvidia/chatgpt-work) |
 | 2026&#8209;08&#8209;18 | [OpenAI 介绍网络关键能力时代的模型开发放缓与安全措施](../../../articles/openai/2026/9c25f4ae7a186d68926f/README.md) | [↗](https://openai.com/index/pacing-model-development-cyber-capabilities) |
 | 2026&#8209;08&#8209;18 | [ChatGPT Ads 扩展至31个欧洲市场](../../../articles/openai/2026/8393c843a171d72369b2/README.md) | [↗](https://openai.com/index/chatgpt-ads-expands-across-europe) |
-| 2026&#8209;08&#8209;18 | [与 CodeAI 合作，为首个伴随 AI 成长的世代做准备](../../../articles/openai/2026/6d4ec902c728a02128d0/README.md) | [↗](https://openai.com/index/partnering-with-codeai) |
 | 2026&#8209;08&#8209;18 | [Asana 借助 Codex 在两周内完成原预计还需多年的代码迁移](../../../articles/openai/2026/6023038a8912cd08a228/README.md) | [↗](https://openai.com/index/asana) |
 | 2026&#8209;08&#8209;17 | [Newegg 通过 ChatGPT Ads 商品信息流广告触达装机用户](../../../articles/openai/2026/da8d06545b35be556c44/README.md) | [↗](https://openai.com/ads/customers/newegg) |
 | 2026&#8209;08&#8209;17 | [智能时代的新政策构想](../../../articles/openai/2026/3ff02964da6b7f4fea83/README.md) | [↗](https://openai.com/index/new-policy-ideas-for-the-intelligence-age) |
@@ -536,16 +534,16 @@
 | 2026&#8209;08&#8209;10 | [ChatGPT Business 推出 Premium 席位：更高用量与更灵活的席位管理](../../../articles/openai/2026/2a5c0cad5d8b2f9d8e4a/README.md) | [↗](https://openai.com/index/premium-seats-chatgpt-business) |
 | 2026&#8209;08&#8209;10 | [OpenAI 扩展 Daybreak Cyber Partner Program，向安全合作伙伴开放前沿网络模型](../../../articles/openai/2026/29b0e61ec6cd1ed38342/README.md) | [↗](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) |
 | 2026&#8209;08&#8209;10 | [Virgin Atlantic 用 ChatGPT Work 优化客户旅程分析](../../../articles/openai/2026/0e82d8998833621ad9c9/README.md) | [↗](https://openai.com/index/virgin-atlantic/chatgpt-work) |
+| 2026&#8209;08&#8209;10 | [网络防御准备窗口收窄之际，扩展Daybreak访问计划](../../../articles/openai/2026/081601c279be28d3ef5a/README.md) | [↗](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) |
+| 2026&#8209;08&#8209;07 | [应对可能达到Critical级别的前沿网络安全能力](../../../articles/openai/2026/e66cc71d0943fe40ad64/README.md) | [↗](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities) |
 
 </details>
 
 <details>
-<summary><strong>2026-08（51–62 / 62）</strong> · 12 篇</summary>
+<summary><strong>2026-08（51–60 / 60）</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;10 | [网络防御准备窗口收窄之际，扩展Daybreak访问计划](../../../articles/openai/2026/081601c279be28d3ef5a/README.md) | [↗](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) |
-| 2026&#8209;08&#8209;07 | [应对可能达到Critical级别的前沿网络安全能力](../../../articles/openai/2026/e66cc71d0943fe40ad64/README.md) | [↗](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities) |
 | 2026&#8209;08&#8209;07 | [HSP GRUPPE 如何建设税务咨询 AI 能力](../../../articles/openai/2026/7347f06e7c916544f6e9/README.md) | [↗](https://openai.com/index/hsp-gruppe) |
 | 2026&#8209;08&#8209;06 | [ChatGPT 更新 GPT‑5.6 Sol，并扩大免费用户的 GPT‑5.6 Luna 访问](../../../articles/openai/2026/b1c9322e571fec76add6/README.md) | [↗](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) |
 | 2026&#8209;08&#8209;06 | [从提问到执行：全球用户如何用 ChatGPT 完成工作](../../../articles/openai/2026/3763c3e63f841c3b3b74/README.md) | [↗](https://openai.com/index/how-the-world-is-putting-chatgpt-to-work) |
@@ -1567,7 +1565,7 @@
 ## 2024
 
 <details>
-<summary>查看 176 篇博客</summary>
+<summary>查看 175 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 15 篇</summary>
@@ -1655,7 +1653,7 @@
 </details>
 
 <details>
-<summary><strong>2024-09</strong> · 17 篇</summary>
+<summary><strong>2024-09</strong> · 16 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1666,7 +1664,6 @@
 | 2024&#8209;09&#8209;23 | [OpenAI Academy 正式推出](../../../articles/openai/2024/41d326fd59d0b59a3c71/README.md) | [↗](https://openai.com/global-affairs/openai-academy) |
 | 2024&#8209;09&#8209;19 | [Genmab 推出“AI Everywhere”计划：ChatGPT 企业版在公司内推广](../../../articles/openai/2024/5838a1fb2a7322c084d7/README.md) | [↗](https://openai.com/index/genmab) |
 | 2024&#8209;09&#8209;17 | [Arco Educação 利用 GPT‑4 支持巴西教学与个性化学习](../../../articles/openai/2024/4531044794d146a42387/README.md) | [↗](https://openai.com/index/arco-education) |
-| 2024&#8209;09&#8209;16 | [OpenAI 安全与安保实践更新](../../../articles/openai/2024/6852ddf2a8e2f03331d3/README.md) | [↗](https://openai.com/index/update-on-safety-and-security-practices) |
 | 2024&#8209;09&#8209;12 | [OpenAI o1-preview 发布介绍](../../../articles/openai/2024/fcfe418d7c164da9b61c/README.md) | [↗](https://openai.com/index/introducing-openai-o1-preview) |
 | 2024&#8209;09&#8209;12 | [OpenAI 介绍 o1：用强化学习训练的推理模型](../../../articles/openai/2024/d1359f03b307a430891a/README.md) | [↗](https://openai.com/index/learning-to-reason-with-llms) |
 | 2024&#8209;09&#8209;12 | [Scott Wu 谈 OpenAI o1 与编程](../../../articles/openai/2024/cbd8b04fab53ccc41692/README.md) | [↗](https://openai.com/index/o1-coding) |
@@ -1862,17 +1859,16 @@
 ## 2023
 
 <details>
-<summary>查看 70 篇博客</summary>
+<summary>查看 68 篇博客</summary>
 
 <details>
-<summary><strong>2023-12</strong> · 5 篇</summary>
+<summary><strong>2023-12</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [Summer Health用GPT‑4生成供家长阅读的儿科就诊记录](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.md) | [↗](https://openai.com/index/summer-health) |
 | 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants：千万美元资助超人类 AI 对齐研究](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
 | 2023&#8209;12&#8209;14 | [OpenAI 弱到强泛化：用小模型监督大模型](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
-| 2023&#8209;12&#8209;14 | [智能体AI系统的治理实践](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.md) | [↗](https://openai.com/index/practices-for-governing-agentic-ai-systems) |
 | 2023&#8209;12&#8209;13 | [Axel Springer 与 OpenAI 达成新闻内容合作](../../../articles/openai/2023/1a0ef88fc84c239abed2/README.md) | [↗](https://openai.com/index/axel-springer-partnership) |
 
 </details>
@@ -1935,11 +1931,10 @@
 </details>
 
 <details>
-<summary><strong>2023-07</strong> · 7 篇</summary>
+<summary><strong>2023-07</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2023&#8209;07&#8209;26 | [前沿模型论坛成立](../../../articles/openai/2023/e05c394cd849331e174d/README.md) | [↗](https://openai.com/index/frontier-model-forum) |
 | 2023&#8209;07&#8209;21 | [OpenAI 等实验室发布自愿性 AI 治理承诺](../../../articles/openai/2023/544d184728d7f71ba0e5/README.md) | [↗](https://openai.com/index/moving-ai-governance-forward) |
 | 2023&#8209;07&#8209;20 | [ChatGPT 自定义指令功能发布](../../../articles/openai/2023/4b127611578b917a8f88/README.md) | [↗](https://openai.com/index/custom-instructions-for-chatgpt) |
 | 2023&#8209;07&#8209;18 | [OpenAI 与 American Journalism Project 合作支持本地新闻](../../../articles/openai/2023/173334adab9e503ad3d9/README.md) | [↗](https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news) |

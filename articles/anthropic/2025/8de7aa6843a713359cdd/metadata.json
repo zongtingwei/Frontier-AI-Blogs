@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T02:29:52.888Z",
-  "last_attempt_at": "2026-12-02T18:24:00+00:00",
+  "last_attempt_at": "2027-01-02T03:36:16+00:00",
   "title": "Claude for Nonprofits",
   "published_at": "2025-12-02",
   "date_source": "structured_metadata",
@@ -23,26 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0",
-  "word_count": 800,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Sonnet 4.5 is best suited to sophisticated tasks like grant writing and program analysis"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "063f27d08df94faffe9e4398c46891ea105dc439e1ef348bc7a7755a72ce328d",
+  "word_count": 659,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-for-nonprofits",
-  "last_checked_at": "2026-12-02T18:24:01+00:00",
+  "last_checked_at": "2027-01-02T03:36:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:28+00:00",
-  "content_updated_at": "2026-12-02T18:24:01+00:00",
+  "content_updated_at": "2027-01-02T03:36:19+00:00",
   "path": "articles/anthropic/2025/8de7aa6843a713359cdd",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "b0ea71d6748c2396c41a93ebb8da8df83d59b02e9dc170ae3261abb7cd4a2e28"
+  "content_quality": "extracted"
 }

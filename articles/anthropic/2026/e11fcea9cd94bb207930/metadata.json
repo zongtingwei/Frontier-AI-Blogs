@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T02:29:52.889Z",
-  "last_attempt_at": "2026-12-02T18:23:47+00:00",
+  "last_attempt_at": "2027-01-02T03:36:12+00:00",
   "title": "Claude Fable 5 and Claude Mythos 5",
   "published_at": "2026-06-09",
   "date_source": "structured_metadata",
@@ -26,26 +26,18 @@
     "https://www.biorxiv.org/content/10.64898/2026.03.12.711259v1"
   ],
   "language": "en",
-  "content_hash": "aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2",
-  "word_count": 3401,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering, knowledge work, vision, scientific research",
-    "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand",
-    "life-sciences": "Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4b2707fbb6e585e944b41cfa0b83802358dc9536f69158bd0801093a968e3ab3",
+  "word_count": 3020,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-  "last_checked_at": "2026-12-02T18:23:47+00:00",
+  "last_checked_at": "2027-01-02T03:36:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:41+00:00",
-  "content_updated_at": "2026-12-02T18:23:47+00:00",
+  "content_updated_at": "2027-01-02T03:36:14+00:00",
   "path": "articles/anthropic/2026/e11fcea9cd94bb207930",
   "resource_links": [
     {
@@ -59,6 +51,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "108cae5b5845c9aa3c370a0d4bc0a4d3dc6455ed9ac03667ef19de0977ff2679"
+  "aliases": []
 }

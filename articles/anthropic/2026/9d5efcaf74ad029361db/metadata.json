@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T07:43:29.295Z",
-  "last_attempt_at": "2026-12-02T18:23:58+00:00",
+  "last_attempt_at": "2027-01-02T03:36:15+00:00",
   "title": "How scientists are using Claude to accelerate research and discovery",
   "published_at": "2026-01-15",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "04b1d885c1f294c8e45004ed106ac29514790ac7a638a518f956191292148d98",
-  "word_count": 2290,
+  "word_count": 2189,
   "tags": [
     "llm",
     "productivity",
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/accelerating-scientific-research",
-  "last_checked_at": "2026-12-02T18:23:58+00:00",
+  "last_checked_at": "2027-01-02T03:36:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T03:00:59.138Z",
-  "last_attempt_at": "2026-12-02T18:24:03+00:00",
+  "last_attempt_at": "2027-01-02T03:36:18+00:00",
   "title": "Introducing Claude Haiku 4.5",
   "published_at": "2025-10-15",
   "date_source": "structured_metadata",
@@ -25,24 +25,18 @@
     "https://cdn.openai.com/gpt-5-system-card.pdf"
   ],
   "language": "en",
-  "content_hash": "fe552832898e3e6478fafc61ff9b70fa657b2b6589e6db02ebb223346ecbd04a",
-  "word_count": 645,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We ran a detailed series of safety and alignment evaluations on Claude Haiku 4.5.",
-    "productivity": "users of Claude Code will find that Haiku 4.5 makes the coding experience—from multiple-agent projects to rapid prototyping—markedly more responsive."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "611b0670af42dfcabf56b7f51c8b85320a84641ed40d6f8d841997f622d8bdb8",
+  "word_count": 547,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-haiku-4-5",
-  "last_checked_at": "2026-12-02T18:24:03+00:00",
+  "last_checked_at": "2027-01-02T03:36:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:01+00:00",
-  "content_updated_at": "2026-12-02T18:24:03+00:00",
+  "content_updated_at": "2027-01-02T03:36:21+00:00",
   "path": "articles/anthropic/2025/e99bd76836c10fea04c1",
   "aliases": [],
   "resource_links": [
@@ -52,6 +46,5 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "2cd8d95d5eab0e3a9025451c60634dfa2b5f56ba1fd5808acabac24919bb9003"
+  "content_quality": "extracted"
 }

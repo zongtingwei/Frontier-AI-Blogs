@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T03:00:59.133Z",
-  "last_attempt_at": "2026-12-02T18:24:01+00:00",
+  "last_attempt_at": "2027-01-02T03:36:17+00:00",
   "title": "Introducing Claude Opus 4.5",
   "published_at": "2025-11-24",
   "date_source": "structured_metadata",
@@ -26,24 +26,18 @@
     "https://github.com/sierra-research/tau2-bench"
   ],
   "language": "en",
-  "content_hash": "8771103f3a3beabc941cd96307a9beb27de46e24b83ffff1b1604f591aba78ca",
-  "word_count": 1691,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Opus 4.5 is state-of-the-art on tests of real-world software engineering",
-    "productivity": "new ways to use Claude in Excel, Chrome, and on desktop"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6eff7f5646a9ab21dee004f71360b8b25571195b9b6ab0dd668136a885b1ed5c",
+  "word_count": 1368,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
-  "last_checked_at": "2026-12-02T18:24:01+00:00",
+  "last_checked_at": "2027-01-02T03:36:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:20+00:00",
-  "content_updated_at": "2026-12-02T18:24:01+00:00",
+  "content_updated_at": "2027-01-02T03:36:20+00:00",
   "path": "articles/anthropic/2025/57f01cae307e1cb179e1",
   "aliases": [],
   "resource_links": [
@@ -57,6 +51,5 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "49cf48c5c537918c5046d33abfb11865f54f76acbb87fdda98330c403ef7843b"
+  "content_quality": "extracted"
 }

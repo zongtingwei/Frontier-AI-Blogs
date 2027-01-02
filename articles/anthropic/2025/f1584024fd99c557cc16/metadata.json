@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-12-02T03:00:59.135Z",
-  "last_attempt_at": "2026-12-02T18:24:02+00:00",
+  "last_attempt_at": "2027-01-02T03:36:18+00:00",
   "title": "Claude for Life Sciences",
   "published_at": "2025-10-20",
   "date_source": "structured_metadata",
@@ -25,26 +25,18 @@
     "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf"
   ],
   "language": "en",
-  "content_hash": "0bcce78e720654534ba9edbfcc6d8b796ad7b9e2c775b0cd049bead386c9c3a2",
-  "word_count": 1074,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Our most capable model, Claude Sonnet 4.5, is significantly better than previous models at a range of life sciences tasks",
-    "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data",
-    "productivity": "Claude can draft study protocols, standard operating procedures and consent documents"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "48606d0bdeaa0f0d567ff6bc83b3905aab8cf411014d6f4d9be8eb097dcf62c1",
+  "word_count": 917,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
-  "last_checked_at": "2026-12-02T18:24:03+00:00",
+  "last_checked_at": "2027-01-02T03:36:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:22+00:00",
-  "content_updated_at": "2026-12-02T18:24:03+00:00",
+  "content_updated_at": "2027-01-02T03:36:20+00:00",
   "path": "articles/anthropic/2025/f1584024fd99c557cc16",
   "aliases": [],
   "resource_links": [
@@ -54,6 +46,5 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "c3d016058f771fe6fd92f1e468261fc2fea1399dc05e71621c44347ffa169423"
+  "content_quality": "extracted"
 }

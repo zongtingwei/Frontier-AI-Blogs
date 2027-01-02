@@ -2,16 +2,16 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**863 blog posts** · English summaries and archived originals
+**860 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 398 |
+| [2026](#2026) | 397 |
 | [2025](#2025) | 193 |
-| [2024](#2024) | 111 |
-| [2023](#2023) | 44 |
+| [2024](#2024) | 110 |
+| [2023](#2023) | 43 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 15 |
 | [2020](#2020) | 14 |
@@ -24,7 +24,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 398 blog posts</summary>
+<summary>View 397 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 37)</strong> · 25 blog posts</summary>
@@ -278,14 +278,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (1–25 / 27)</strong> · 25 blog posts</summary>
+<summary><strong>2026-08 (1–25 / 26)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;08&#8209;26 | [The Hugging Face incident and the road ahead](../../../articles/openai/2026/34e62ff4c7cf4defda5b/README.en.md) | [↗](https://openai.com/index/hugging-face-incident-and-the-road-ahead) | [Chinese](../../../articles/openai/2026/34e62ff4c7cf4defda5b/README.md) |
 | 2026&#8209;08&#8209;25 | [Meet the winners of OpenAI Build Week](../../../articles/openai/2026/d42bc163255efd8daeee/README.en.md) | [↗](https://developers.openai.com/blog/build-week-winners) | [Chinese](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) |
 | 2026&#8209;08&#8209;25 | [Jalapeño&#x27;s First Results: OpenAI Reports Faster, More Efficient AI Inference](../../../articles/openai/2026/b9406ae170bd91336ab3/README.en.md) | [↗](https://openai.com/index/jalapeno-first-results) | [Chinese](../../../articles/openai/2026/b9406ae170bd91336ab3/README.md) |
-| 2026&#8209;08&#8209;25 | [Disrupting a new covert influence campaign from Russia](../../../articles/openai/2026/62003111f3b592c56acd/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia) | [Chinese](../../../articles/openai/2026/62003111f3b592c56acd/README.md) |
 | 2026&#8209;08&#8209;25 | [Automating repetitive work at OpenAI with Codex](../../../articles/openai/2026/5653f7b5490c7b84d4aa/README.en.md) | [↗](https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex) | [Chinese](../../../articles/openai/2026/5653f7b5490c7b84d4aa/README.md) |
 | 2026&#8209;08&#8209;25 | [The full stack behind abundant intelligence](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.en.md) | [↗](https://openai.com/index/the-full-stack-behind-abundant-intelligence) | [Chinese](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.md) |
 | 2026&#8209;08&#8209;24 | [Advancing price-performance for developers with GPT-5.6 in Kiro](../../../articles/openai/2026/abd52c9f1dde403ea312/README.en.md) | [↗](https://openai.com/index/gpt-5-6-in-kiro) | [Chinese](../../../articles/openai/2026/abd52c9f1dde403ea312/README.md) |
@@ -307,15 +306,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;06 | [Improving GPT-5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users](../../../articles/openai/2026/b1c9322e571fec76add6/README.en.md) | [↗](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | [Chinese](../../../articles/openai/2026/b1c9322e571fec76add6/README.md) |
 | 2026&#8209;08&#8209;04 | [Third-party cyber evaluations involving OpenAI models](../../../articles/openai/2026/c99ec862b4e71599bc42/README.en.md) | [↗](https://openai.com/index/third-party-cyber-evaluations-involving-openai-models) | [Chinese](../../../articles/openai/2026/c99ec862b4e71599bc42/README.md) |
 | 2026&#8209;08&#8209;03 | [How we built a realtime system for responsive voice AI in six months](../../../articles/openai/2026/deec56a13e2b9b57f5b5/README.en.md) | [↗](https://openai.com/index/continuous-voice-interaction-with-gpt-live) | [Chinese](../../../articles/openai/2026/deec56a13e2b9b57f5b5/README.md) |
+| 2026&#8209;08&#8209;03 | [Circles powers telco personalization with OpenAI technology](../../../articles/openai/2026/97e92714d577da88c6e3/README.en.md) | [↗](https://openai.com/index/circles) | [Chinese](../../../articles/openai/2026/97e92714d577da88c6e3/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-08 (26–27 / 27)</strong> · 2 blog posts</summary>
+<summary><strong>2026-08 (26–26 / 26)</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;03 | [Circles powers telco personalization with OpenAI technology](../../../articles/openai/2026/97e92714d577da88c6e3/README.en.md) | [↗](https://openai.com/index/circles) | [Chinese](../../../articles/openai/2026/97e92714d577da88c6e3/README.md) |
 | 2026&#8209;08&#8209;01 | [Ten Advances in Mathematics and Theoretical Computer Science](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.en.md) | [↗](https://openai.com/index/ten-advances-in-mathematics) | [Chinese](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.md) |
 
 </details>
@@ -919,7 +918,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 111 blog posts</summary>
+<summary>View 110 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 blog posts</summary>
@@ -980,14 +979,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-09</strong> · 12 blog posts</summary>
+<summary><strong>2024-09</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;09&#8209;26 | [Upgrading the Moderation API with our new multimodal moderation model](../../../articles/openai/2024/51451d5e60a14009c625/README.en.md) | [↗](https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model) | [Chinese](../../../articles/openai/2024/51451d5e60a14009c625/README.md) |
 | 2024&#8209;09&#8209;24 | [Mercado Libre introduces Verdi, an AI developer platform powered by GPT-4o](../../../articles/openai/2024/e7704551fa59bea8e022/README.en.md) | [↗](https://openai.com/index/mercado-libre) | [Chinese](../../../articles/openai/2024/e7704551fa59bea8e022/README.md) |
 | 2024&#8209;09&#8209;17 | [Arco Educação uses GPT‑4 to improve teaching and learning in Brazil](../../../articles/openai/2024/4531044794d146a42387/README.en.md) | [↗](https://openai.com/index/arco-education) | [Chinese](../../../articles/openai/2024/4531044794d146a42387/README.md) |
-| 2024&#8209;09&#8209;16 | [An update on our safety &amp; security practices](../../../articles/openai/2024/6852ddf2a8e2f03331d3/README.en.md) | [↗](https://openai.com/index/update-on-safety-and-security-practices) | [Chinese](../../../articles/openai/2024/6852ddf2a8e2f03331d3/README.md) |
 | 2024&#8209;09&#8209;12 | [Introducing OpenAI o1-preview](../../../articles/openai/2024/fcfe418d7c164da9b61c/README.en.md) | [↗](https://openai.com/index/introducing-openai-o1-preview) | [Chinese](../../../articles/openai/2024/fcfe418d7c164da9b61c/README.md) |
 | 2024&#8209;09&#8209;12 | [Learning to Reason with LLMs](../../../articles/openai/2024/d1359f03b307a430891a/README.en.md) | [↗](https://openai.com/index/learning-to-reason-with-llms) | [Chinese](../../../articles/openai/2024/d1359f03b307a430891a/README.md) |
 | 2024&#8209;09&#8209;12 | [Catherine Brownstein: OpenAI o1 &amp; Genetics](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.en.md) | [↗](https://openai.com/index/o1-genetics) | [Chinese](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.md) |
@@ -1134,16 +1132,15 @@ Expand a year, then a month to view blog posts.
 ## 2023
 
 <details>
-<summary>View 44 blog posts</summary>
+<summary>View 43 blog posts</summary>
 
 <details>
-<summary><strong>2023-12</strong> · 3 blog posts</summary>
+<summary><strong>2023-12</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants: $10M to Fund Superhuman AI Alignment Research](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.en.md) | [↗](https://openai.com/index/superalignment-fast-grants) | [Chinese](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) |
 | 2023&#8209;12&#8209;14 | [Weak-to-Strong Generalization](../../../articles/openai/2023/b276b4af9d56c95521c9/README.en.md) | [↗](https://openai.com/index/weak-to-strong-generalization) | [Chinese](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) |
-| 2023&#8209;12&#8209;14 | [Practices for Governing Agentic AI Systems](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.en.md) | [↗](https://openai.com/index/practices-for-governing-agentic-ai-systems) | [Chinese](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.md) |
 
 </details>
 

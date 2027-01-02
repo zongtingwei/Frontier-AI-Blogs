@@ -18,6 +18,8 @@ This partnership coincides with the launch of ChatGPT for Teens, a dedicated exp
 
 “Every student should know how AI actually works and be able to question the technology, catch its mistakes, and know when to stop trusting it,” said **Karim Meghji, CEO of CodeAI.** “Give them that foundation, and AI becomes less a force shaping their future and instead something they can question, shape, and create on their own.”
 
+## How we’ll work together
+
 Over the next year, OpenAI and CodeAI will focus on practical programs that help students understand AI, use it with care, and explore how it can support learning and creativity.
 
 - **Creating a continuous feedback loop for responsible AI innovation.** OpenAI and CodeAI will establish a joint advisory council that will bring together experts and leaders on child development, youth public policy, and learning science. The council will provide ongoing guidance on emerging risks, responsible AI practices, and evolving educational needs, helping to shape the future development of ChatGPT for Teens.

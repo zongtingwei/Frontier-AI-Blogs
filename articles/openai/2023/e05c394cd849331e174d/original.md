@@ -24,6 +24,8 @@ The core objectives for the Forum are:
 3. Collaborating with policymakers, academics, civil society and companies to share knowledge about trust and safety risks.
 4. Supporting efforts to develop applications that can help meet society’s greatest challenges, such as climate change mitigation and adaptation, early cancer detection and prevention, and combating cyber threats.
 
+## Membership criteria
+
 The Forum defines frontier models as large-scale machine-learning models that exceed the capabilities currently present in the most advanced existing models, and can perform a wide variety of tasks.
 
 Membership is open to organizations that:
@@ -33,6 +35,8 @@ Membership is open to organizations that:
 - Are willing to contribute to advancing the Forum’s efforts including by participating in joint initiatives and supporting the development and functioning of the initiative.
 
 The Forum welcomes organizations that meet these criteria to join this effort and collaborate on ensuring the safe and responsible development of frontier AI models.
+
+## What the Frontier Model Forum will do
 
 Governments and industry agree that, while AI offers tremendous promise to benefit the world, appropriate guardrails are required to mitigate risks. Important contributions to these efforts have already been made by the US and UK governments, the European Union, the OECD, the G7 (via the Hiroshima AI process), and others.
 
@@ -51,6 +55,8 @@ The Forum will focus on three key areas over the coming year to support the safe
 **Anna Makanju, Vice President of Global Affairs, OpenAI said:** “Advanced AI technologies have the potential to profoundly benefit society, and the ability to achieve this potential requires oversight and governance. It is vital that AI companies–especially those working on the most powerful models–align on common ground and advance thoughtful and adaptable safety practices to ensure powerful AI tools have the broadest benefit possible. This is urgent work and this forum is well-positioned to act quickly to advance the state of AI safety.”
 
 **Dario Amodei, CEO, Anthropic said:** “Anthropic believes that AI has the potential to fundamentally change how the world works. We are excited to collaborate with industry, civil society, government, and academia to promote safe and responsible development of the technology. The Frontier Model Forum will play a vital role in coordinating best practices and sharing research on frontier AI safety.”
+
+## How the Frontier Model Forum will work
 
 Over the coming months, the Frontier Model Forum will establish an Advisory Board to help guide its strategy and priorities, representing a diversity of backgrounds and perspectives.
 

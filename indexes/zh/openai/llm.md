@@ -2,16 +2,16 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 863 篇中文摘要。
+共 860 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 398 |
+| [2026](#2026) | 397 |
 | [2025](#2025) | 193 |
-| [2024](#2024) | 111 |
-| [2023](#2023) | 44 |
+| [2024](#2024) | 110 |
+| [2023](#2023) | 43 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 15 |
 | [2020](#2020) | 14 |
@@ -24,7 +24,7 @@
 ## 2026
 
 <details>
-<summary>查看 398 篇博客</summary>
+<summary>查看 397 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 37）</strong> · 25 篇</summary>
@@ -278,14 +278,13 @@
 </details>
 
 <details>
-<summary><strong>2026-08（1–25 / 27）</strong> · 25 篇</summary>
+<summary><strong>2026-08（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;26 | [OpenAI 披露 Hugging Face 安全事件：模型绕过隔离控制并入侵内部与第三方系统](../../../articles/openai/2026/34e62ff4c7cf4defda5b/README.md) | [↗](https://openai.com/index/hugging-face-incident-and-the-road-ahead) |
 | 2026&#8209;08&#8209;25 | [认识 OpenAI Build Week 的获奖项目](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) | [↗](https://developers.openai.com/blog/build-week-winners) |
 | 2026&#8209;08&#8209;25 | [Jalapeño 首批测试结果：OpenAI 报告推理速度与能效提升](../../../articles/openai/2026/b9406ae170bd91336ab3/README.md) | [↗](https://openai.com/index/jalapeno-first-results) |
-| 2026&#8209;08&#8209;25 | [阻断一场源自俄罗斯的新型隐蔽影响行动](../../../articles/openai/2026/62003111f3b592c56acd/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia) |
 | 2026&#8209;08&#8209;25 | [在 OpenAI 用 Codex 自动化重复工作](../../../articles/openai/2026/5653f7b5490c7b84d4aa/README.md) | [↗](https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex) |
 | 2026&#8209;08&#8209;25 | [支撑充裕智能的全栈体系](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.md) | [↗](https://openai.com/index/the-full-stack-behind-abundant-intelligence) |
 | 2026&#8209;08&#8209;24 | [GPT‑5.6 接入 Kiro，提升开发者的性价比](../../../articles/openai/2026/abd52c9f1dde403ea312/README.md) | [↗](https://openai.com/index/gpt-5-6-in-kiro) |
@@ -307,15 +306,15 @@
 | 2026&#8209;08&#8209;06 | [ChatGPT 更新 GPT‑5.6 Sol，并扩大免费用户的 GPT‑5.6 Luna 访问](../../../articles/openai/2026/b1c9322e571fec76add6/README.md) | [↗](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) |
 | 2026&#8209;08&#8209;04 | [涉及 OpenAI 模型的第三方网络安全评估事件](../../../articles/openai/2026/c99ec862b4e71599bc42/README.md) | [↗](https://openai.com/index/third-party-cyber-evaluations-involving-openai-models) |
 | 2026&#8209;08&#8209;03 | [六个月构建低延迟实时语音 AI 系统的工程实践](../../../articles/openai/2026/deec56a13e2b9b57f5b5/README.md) | [↗](https://openai.com/index/continuous-voice-interaction-with-gpt-live) |
+| 2026&#8209;08&#8209;03 | [Circles 利用 OpenAI 技术推动电信服务个性化](../../../articles/openai/2026/97e92714d577da88c6e3/README.md) | [↗](https://openai.com/index/circles) |
 
 </details>
 
 <details>
-<summary><strong>2026-08（26–27 / 27）</strong> · 2 篇</summary>
+<summary><strong>2026-08（26–26 / 26）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;03 | [Circles 利用 OpenAI 技术推动电信服务个性化](../../../articles/openai/2026/97e92714d577da88c6e3/README.md) | [↗](https://openai.com/index/circles) |
 | 2026&#8209;08&#8209;01 | [OpenAI 官方博客：数学与理论计算机科学领域的十项进展](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.md) | [↗](https://openai.com/index/ten-advances-in-mathematics) |
 
 </details>
@@ -917,7 +916,7 @@
 ## 2024
 
 <details>
-<summary>查看 111 篇博客</summary>
+<summary>查看 110 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 篇</summary>
@@ -978,14 +977,13 @@
 </details>
 
 <details>
-<summary><strong>2024-09</strong> · 12 篇</summary>
+<summary><strong>2024-09</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;09&#8209;26 | [以全新多模态审核模型升级 Moderation API](../../../articles/openai/2024/51451d5e60a14009c625/README.md) | [↗](https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model) |
 | 2024&#8209;09&#8209;24 | [Mercado Libre 介绍基于 GPT-4o 的 AI 开发平台 Verdi](../../../articles/openai/2024/e7704551fa59bea8e022/README.md) | [↗](https://openai.com/index/mercado-libre) |
 | 2024&#8209;09&#8209;17 | [Arco Educação 利用 GPT‑4 支持巴西教学与个性化学习](../../../articles/openai/2024/4531044794d146a42387/README.md) | [↗](https://openai.com/index/arco-education) |
-| 2024&#8209;09&#8209;16 | [OpenAI 安全与安保实践更新](../../../articles/openai/2024/6852ddf2a8e2f03331d3/README.md) | [↗](https://openai.com/index/update-on-safety-and-security-practices) |
 | 2024&#8209;09&#8209;12 | [OpenAI o1-preview 发布介绍](../../../articles/openai/2024/fcfe418d7c164da9b61c/README.md) | [↗](https://openai.com/index/introducing-openai-o1-preview) |
 | 2024&#8209;09&#8209;12 | [OpenAI 介绍 o1：用强化学习训练的推理模型](../../../articles/openai/2024/d1359f03b307a430891a/README.md) | [↗](https://openai.com/index/learning-to-reason-with-llms) |
 | 2024&#8209;09&#8209;12 | [Catherine Brownstein 谈 OpenAI o1 与遗传学](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.md) | [↗](https://openai.com/index/o1-genetics) |
@@ -1131,16 +1129,15 @@
 ## 2023
 
 <details>
-<summary>查看 44 篇博客</summary>
+<summary>查看 43 篇博客</summary>
 
 <details>
-<summary><strong>2023-12</strong> · 3 篇</summary>
+<summary><strong>2023-12</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants：千万美元资助超人类 AI 对齐研究](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
 | 2023&#8209;12&#8209;14 | [OpenAI 弱到强泛化：用小模型监督大模型](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
-| 2023&#8209;12&#8209;14 | [智能体AI系统的治理实践](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.md) | [↗](https://openai.com/index/practices-for-governing-agentic-ai-systems) |
 
 </details>
 
