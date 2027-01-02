@@ -27,9 +27,17 @@
   "language": "en",
   "content_hash": "48606d0bdeaa0f0d567ff6bc83b3905aab8cf411014d6f4d9be8eb097dcf62c1",
   "word_count": 917,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data, using scverse best practices",
+    "llm": "on Protocol QA, a benchmark that tests the model's understanding and facility with laboratory protocols, Sonnet 4.5 scores 0.83, against a human baseline of 0.79",
+    "productivity": "Claude can draft and review regulatory submissions, and compile compliance data"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
   "last_checked_at": "2027-01-02T03:36:20+00:00",
   "last_error": null,
@@ -46,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "51a396181f03b89357feb2534090bcb25a026cb4137cd6df333aac2c54604745"
 }

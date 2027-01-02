@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "063f27d08df94faffe9e4398c46891ea105dc439e1ef348bc7a7755a72ce328d",
   "word_count": 659,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "grant writing, program evaluation, donor engagement, organizational efficiency"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-nonprofits",
   "last_checked_at": "2027-01-02T03:36:19+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a41cdf016caa994addf0bc9c0079d3539d6c49839239d31a260673a0d447daaa"
 }

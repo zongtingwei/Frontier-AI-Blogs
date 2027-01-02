@@ -1,17 +1,17 @@
-# 阻断一场源自俄罗斯的新型隐蔽影响行动
+# OpenAI 报告：查禁来自俄罗斯的新隐蔽影响力行动
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-08-25
 
-OpenAI 报告封禁了一组极可能源自俄罗斯的账户，其利用 ChatGPT 生成多平台推广内容，并隐藏俄语背景，为自称位于以色列的 International Burke Institute 引流。调查发现，该网站借助所谓专家、复制或错署的学术文章及偏向俄罗斯的主权指数塑造权威；抽查36篇文章中有34篇来自其他来源。官方认为直接传播影响有限，但其机构化包装值得关注。
+OpenAI 封禁了一批很可能来自俄罗斯的 ChatGPT 账号，该账号用俄语提示词生成英文社交媒体评论，发布于 Substack、Telegram、X、Facebook 和 LinkedIn，以推广自称位于以色列的“专家社区”International Burke Institute（IBI）。该行动围绕 IBI 网站构建，网站大量抄袭并错误署名真实学术文章，并发布对俄有利、批评法德美欧的“Burke 主权指数”报告；操作者还通过 VPN 绕过地区限制并要求 ChatGPT 隐藏俄语痕迹。其传播规模有限，按 Brookings Breakout Scale 评估处于第三类低端。
 
 ### 用途
 
-为识别隐蔽影响行动提供案例：应同时检查社交账号、语言线索、专家身份、文章出处和所推广机构，而不只判断帖子是否由 AI 生成。
+提供该影响力行动的运作方式、AI 使用环节、非 AI 基础设施（抄袭网站与伪指数）及识别线索的具体分析，可用于研究隐蔽影响行动的识别方法与 AI 辅助证据链。
 
 ### 证据与限制
 
-归属和影响评估带有不确定性，不能据此认定国家指挥关系。网站文章及指数报告并非由 OpenAI 模型生成；以色列相关人员与运营者的关系未查明。
+该行动实际触达受众较小；IBI 网站文章并非由 OpenAI 模型生成；以色列少数真实个人与 IBI 及俄操作者之间的关系无法确定；判定“很可能源自俄罗斯”基于平台证据而非确证。
 
 [原文](https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia)

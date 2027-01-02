@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "6eff7f5646a9ab21dee004f71360b8b25571195b9b6ab0dd668136a885b1ed5c",
   "word_count": 1368,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 4.5 is state-of-the-art on tests of real-world software engineering"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
   "last_checked_at": "2027-01-02T03:36:20+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7d25cbead73f22f9cfe03eb233e782eb1eec9e51c8995d3703dda6bc3e21b539"
 }

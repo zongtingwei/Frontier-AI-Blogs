@@ -4,14 +4,14 @@
 
 Published: 2026-05-13
 
-Anthropic announced Claude for Small Business, a package of connectors and workflows that can be enabled with one click in Claude Cowork, integrating Intuit QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace, and Microsoft 365. The product includes 15 ready-to-use agentic workflows and 15 skills covering scenarios such as payroll planning, month-end close, marketing campaigns, and invoice collections, with user approval required before tasks are sent, published, or paid. Supporting measures include a free AI Fluency online course with PayPal, an SMB Tour of in-person training across several cities, and pro bono collaborations with Workday, LISC, and three CDFIs.
+Anthropic launched Claude for Small Business, installable via one-click Claude Cowork, connecting Intuit QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace, and Microsoft 365. The package includes 15 agentic workflows and 15 skills spanning finance, operations, sales, marketing, HR, and customer service — such as a 30-day payroll forecast combining QuickBooks cash positions with PayPal settlements, reconciliation with P&L generation, and HubSpot campaign analysis with Canva asset creation. All tasks are user-initiated and require approval before sending, publishing, or paying; existing permissions apply, and Team and Enterprise plans do not train on user data by default.
 
 ## Practical use
 
-Small business owners can learn the product's features, the list of connected tools, and typical workflow examples (such as reconciliation, 30-day cash flow forecasting, and campaign asset generation), along with trust mechanisms (user approval, reuse of existing permissions, and Team/Enterprise plans defaulting to not training on data). They can also find sign-up links for the free course and in-person training.
+Shows the package's feature composition, connector roles, and approval mechanism, useful for assessing whether a small business should adopt it or for trying listed scenarios like payroll planning, month-end close, and invoice chasing.
 
 ## Evidence and limitations
 
-This is a product announcement; features and partnerships reflect official statements at the time, with actual availability, pricing, and covered cities subject to official pages. The survey of small business owners (half citing data security as their top concern) is self-reported without disclosed sample or methodology, and the 2026 accelerator program is a planned description.
+The content is an official product announcement, and feature descriptions reflect the blog's publication date; data safety commitments depend on Team/Enterprise plan settings, with details available in the Trust Center.
 
 [Source](https://www.anthropic.com/news/claude-for-small-business)

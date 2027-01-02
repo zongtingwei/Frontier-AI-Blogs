@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "2a481aa90314282b96d2b91ae50e6d55299555240f4c19599b70b706de306da9",
   "word_count": 655,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "create polished visual work like designs, prototypes, slides, one-pagers, and more"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
   "last_checked_at": "2027-01-02T03:36:16+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "62e7e9eb78dbf0ac17b0c1770b556b125550a3d0e7209815134d3cc3bc669f9e"
 }

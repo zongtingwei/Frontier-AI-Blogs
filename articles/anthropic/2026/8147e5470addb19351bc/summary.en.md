@@ -1,30 +1,30 @@
 ---
 article_id: 8147e5470addb19351bc
-source_content_hash: 5ee9e14ff479be479473628089dee57711ef2a2d0aa37cbeec9e02898359b420
-source_summary_hash: f739a9a7c5bd22b948749f924ab3b3a7714b73999a4a93e8f962bf123fd42f37
-generated_at: '2026-12-03T01:54:40+00:00'
+source_content_hash: 50cd7b643543d8fa07968f54142460522dfcf9405968d3039f6c2d48bee109dd
+source_summary_hash: 4c0d7c9e2774c072af1763eeea1b29684b99a805182be49961d21860ce5c6cba
+generated_at: '2027-01-02T14:28:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: runs the close checklist, prepares journal entries, and produces close
-  reports
+source_anchor: 'packages three things: skills (instructions and domain knowledge for
+  the task), connectors'
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:45+00:00'
-  input_hash: b94701d4cbabb58857486d04d069eff64f463ea66b9623607245baf73897ee4f
+  checked_at: '2027-01-02T14:29:38+00:00'
+  input_hash: 5975f5332d499aeab9f34f5bf555fb4e14105bd66a066112885c6e8d07689c8a
 ---
 
 # Agents for financial services
 
-Anthropic released ten ready-to-use agent templates for financial services, covering work like pitchbook creation, KYC screening, and month-end close. The templates can be used as plugins for Claude Cowork/Code or as cookbooks for Claude Managed Agents, with each template bundling skills, connectors, and subagents. Anthropic also announced Claude integration with Excel, PowerPoint, and Word via add-ins (Outlook coming soon) with automatic context passing across apps, eight new data connectors including Dun & Bradstreet, Guidepoint, and Third Bridge plus a Moody's MCP app, and a company-reported Claude Opus 4.7 score of 64.37% on the Vals AI Finance Agent benchmark.
+Anthropic released ten ready-to-run financial agent templates covering tasks such as pitchbook creation, KYC screening, and month-end closing. Each template packages skills (instructions and domain knowledge), connectors, and subagents, and can be used as a plugin in Claude Cowork or Claude Code, or as a cookbook for Claude Managed Agents. The post also describes a Microsoft 365 add-in that lets Claude pass context across Excel, PowerPoint, Word, and Outlook (upcoming), plus new connectors including Dun & Bradstreet, Guidepoint, and Third Bridge, and Moody's MCP application.
 
 ## Practical use
 
-Financial services teams can review the specific roles of the ten templates (e.g., Pitch builder, Month-end closer, KYC screener), choose between plugin or managed agent deployment, and assess whether the new connectors can plug into their own data sources; templates are available in the official financial services marketplace repository.
+Financial teams can pick templates matching their scenarios (e.g., Pitch builder, KYC screener, Month-end closer) and deploy quickly via the financial services marketplace plugins or cookbooks; the connector descriptions also help judge fit with existing research or deal workflows.
 
 ## Evidence and limitations
 
-The content is product-launch promotional material; template effectiveness and the benchmark score are company-reported with no independent third-party evaluation attached. The Outlook add-in was not yet available at the time, Managed Agents is in public beta, and users must verify actual availability and accuracy themselves.
+This is a product announcement; efficiency gains and template effectiveness are vendor-reported. The 64.37% figure is a Vals AI Finance Agent benchmark score, officially stated for use with Claude Opus 4.7. Managed Agents is in public beta, the Outlook add-in was not yet generally available, and connectors/MCP apps are limited to joint customers on paid plans. Users must review and approve Claude's output before delivery or execution.
 
 [Source](https://www.anthropic.com/news/finance-agents)

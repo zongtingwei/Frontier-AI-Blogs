@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "aff73f4351ae279e05744f6a4290cd475a840f358782c2933e801ecb02f06657",
   "word_count": 1315,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.6 has improved on benchmarks across the board. It approaches Opus-level intelligence at a price point that makes it more practical for far more tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
   "last_checked_at": "2027-01-02T03:36:17+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "20d6eba0e908c1db1347db5552723c21d15342e54e5fba050c327212c625cce0"
 }

@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 709 篇中文摘要。
+共 710 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 426 |
+| [2026](#2026) | 427 |
 | [2025](#2025) | 160 |
 | [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
@@ -22,7 +22,7 @@
 ## 2026
 
 <details>
-<summary>查看 426 篇博客</summary>
+<summary>查看 427 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 39）</strong> · 25 篇</summary>
@@ -310,7 +310,7 @@
 </details>
 
 <details>
-<summary><strong>2026-08（1–25 / 35）</strong> · 25 篇</summary>
+<summary><strong>2026-08（1–25 / 36）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -333,20 +333,21 @@
 | 2026&#8209;08&#8209;19 | [GPT-5.6 Luna 驱动 Replit Free Mode 扩大软件创作访问](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) | [↗](https://openai.com/index/replit) |
 | 2026&#8209;08&#8209;18 | [ChatGPT for Teens 介绍：面向青少年学习与安全保护的产品说明](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) | [↗](https://openai.com/index/chatgpt-for-teens) |
 | 2026&#8209;08&#8209;18 | [NVIDIA 如何借助 ChatGPT Work 复用团队经验](../../../articles/openai/2026/baf07daff59f271b9079/README.md) | [↗](https://openai.com/index/nvidia/chatgpt-work) |
+| 2026&#8209;08&#8209;18 | [OpenAI 与 CodeAI 合作推出 ChatGPT for Teens 及青少年 AI 教育计划](../../../articles/openai/2026/6d4ec902c728a02128d0/README.md) | [↗](https://openai.com/index/partnering-with-codeai) |
 | 2026&#8209;08&#8209;18 | [Asana 借助 Codex 在两周内完成原预计还需多年的代码迁移](../../../articles/openai/2026/6023038a8912cd08a228/README.md) | [↗](https://openai.com/index/asana) |
 | 2026&#8209;08&#8209;17 | [Newegg 通过 ChatGPT Ads 商品信息流广告触达装机用户](../../../articles/openai/2026/da8d06545b35be556c44/README.md) | [↗](https://openai.com/ads/customers/newegg) |
 | 2026&#8209;08&#8209;17 | [OpenAI 加入俄亥俄州 PORTS-Pike 数据中心项目](../../../articles/openai/2026/22405ea1e27b33a112e5/README.md) | [↗](https://openai.com/index/openai-joins-ports-pike-project) |
 | 2026&#8209;08&#8209;17 | [防守者的窗口期：用 AI 加速网络安全防护](../../../articles/openai/2026/1380f7766171a5a616fa/README.md) | [↗](https://openai.com/index/the-defenders-window) |
 | 2026&#8209;08&#8209;13 | [Ultrafast 模式预览：GPT-5.6 Sol 速度提升至 14 倍](../../../articles/openai/2026/c0986f6628d189a1ac37/README.md) | [↗](https://openai.com/index/previewing-ultrafast) |
-| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与 API 架构降低代理成本](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
 
 </details>
 
 <details>
-<summary><strong>2026-08（26–35 / 35）</strong> · 10 篇</summary>
+<summary><strong>2026-08（26–36 / 36）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;08&#8209;13 | [GPT‑5.6 开发者指南：模型选择与 API 架构降低代理成本](../../../articles/openai/2026/6f8368ac763b73731923/README.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) |
 | 2026&#8209;08&#8209;12 | [OpenAI 发布两份企业 AI 使用报告：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 | 2026&#8209;08&#8209;12 | [RingCentral如何将AI工作方式从工程推广到运营](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.md) | [↗](https://openai.com/index/ringcentral) |
 | 2026&#8209;08&#8209;10 | [Model ML 使用 GPT‑5.6 Sol 提升金融文档生成效率](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) | [↗](https://openai.com/index/model-ml) |

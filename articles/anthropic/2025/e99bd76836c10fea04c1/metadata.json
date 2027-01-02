@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "611b0670af42dfcabf56b7f51c8b85320a84641ed40d6f8d841997f622d8bdb8",
   "word_count": 547,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We ran a detailed series of safety and alignment evaluations on Claude Haiku 4.5. The model showed low rates of concerning behaviors, and was substantially more aligned than its predecessor"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-haiku-4-5",
   "last_checked_at": "2027-01-02T03:36:21+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e424fafd811e1ff3e074834d097d18128e66cfe4b651ddc6f454a44399ef2216"
 }

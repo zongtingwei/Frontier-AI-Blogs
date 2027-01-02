@@ -4,14 +4,14 @@
 
 Published: 2026-02-17
 
-Anthropic's blog introduces Claude Sonnet 4.6 as its most capable Sonnet model, covering coding, computer use, long-context reasoning, and agent planning, with a 1 million token beta context window and pricing unchanged from Sonnet 4.5 ($3/$15 per million tokens). The company reports that in early testing, Claude Code users preferred Sonnet 4.6 over Sonnet 4.5 in roughly 70% of cases and over the November 2025 Opus 4.5 in 59% of cases; OSWorld computer-use benchmark scores continue to improve, and the model shows a long-horizon strategy of scaling capacity before turning profitable in Vending-Bench Arena. Safety evaluations claim markedly improved prompt-injection resistance versus Sonnet 4.5, with overall safety no worse than other recent Claude models.
+Anthropic has released Claude Sonnet 4.6, which the company says improves across coding, computer use, long-context reasoning, agentic planning, knowledge work, and design, and offers a beta 1M-token context window. In early Claude Code testing, users preferred Sonnet 4.6 over Sonnet 4.5 in roughly 70% of cases and over Opus 4.5 in roughly 59%, with reported improvements including less over-engineering, fewer false claims of success, and fewer hallucinations. The model shows steady gains over its predecessor on the OSWorld computer-use benchmark, significantly improved prompt-injection resistance compared to Sonnet 4.5, and pricing unchanged from Sonnet 4.5 ($3/$15 per million tokens starting).
 
 ## Practical use
 
-Useful for understanding the official capability positioning, pricing, and platform availability (Claude.ai, Claude Code, API, major cloud providers) of Sonnet 4.6, plus new platform features such as adaptive thinking, context editing beta, and the Excel add-in's MCP connector, aiding migration and selection decisions.
+Developers can use the official benchmarks and user preference data to decide whether to migrate applications from Sonnet 4.5 to Sonnet 4.6; teams handling very long context such as entire codebases or lengthy contracts can look at the 1M context window and compaction feature; users automating older software without APIs can evaluate its computer-use capability; free and Pro users can access it directly on claude.ai and other platforms.
 
 ## Evidence and limitations
 
-The content is vendor self-reporting plus early user preference feedback, not independent third-party evaluation; benchmark results and preference percentages rely on official reporting, and OSWorld and Vending-Bench Arena are simulated environments, so real-task capability remains limited. The 1M context window and context editing are beta features.
+Performance figures come mainly from Anthropic's self-reported benchmarks, early user preference tests, and third-party benchmarks like OSWorld, and the model still trails the most skilled humans at computer use. Vending-Bench Arena is a simulated business environment evaluation and does not reflect real operating results; the 1M context and compaction are beta features.
 
 [Source](https://www.anthropic.com/news/claude-sonnet-4-6)

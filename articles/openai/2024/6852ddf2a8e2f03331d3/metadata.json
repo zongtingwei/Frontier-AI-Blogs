@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "d62ad141db8851409043c64186b04a403041b513b2f1bb4c152a78f95878d797",
   "word_count": 984,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the safety and security criteria that OpenAI used to assess OpenAI o1’s fitness for launch as well as the results of safety evaluations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/update-on-safety-and-security-practices",
   "last_checked_at": "2027-01-02T03:36:21+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "page_published_at": "2024-09-16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0129ced0a5286b55e39af4e650f5db0264e0c649ca419bfde9fd9cc9305de15a"
 }

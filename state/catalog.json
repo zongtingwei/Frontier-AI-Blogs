@@ -16888,9 +16888,13 @@
     "language": "en-US",
     "content_hash": "674d65ddc20e01a22a047f43d2594f181e1a387eb47f5dfb9fcb08e8a9a6daeb",
     "word_count": 848,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "helping teens understand how AI works, direct it, question it, and create with it"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/partnering-with-codeai",
     "last_checked_at": "2027-01-02T03:36:12+00:00",
     "last_error": null,
@@ -16909,7 +16913,8 @@
     ],
     "page_published_at": "2026-08-18",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "558df0c236f0c21b46db2fb64b73910bdbe68284b246d4ad6fea99c4296e9f06"
   },
   "387cb8d894c7424e8166": {
     "id": "387cb8d894c7424e8166",
@@ -31705,9 +31710,13 @@
     "language": "en-US",
     "content_hash": "6021ea215916ce3a723da990d3f5e5e18ab549434e5a2624d1a5ea5e3f649bdf",
     "word_count": 1867,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "banned a cluster of ChatGPT accounts originating in Russia that were being used to promote the International Burke Institute"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
     "last_checked_at": "2027-01-02T03:36:12+00:00",
     "last_error": null,
@@ -31742,7 +31751,8 @@
     "page_published_at": "2026-08-25",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "88228822c56e4c4ffc68d641a0069974c99846200001d61ae0589bafb4fdbd61"
   },
   "9fe200ec9daf7a50af69": {
     "id": "9fe200ec9daf7a50af69",
@@ -67155,9 +67165,13 @@
     "language": "en-US",
     "content_hash": "8f21d3b2ff44b33ac5bab8e59e58e3d989525eb5c411598830cccefffd9530de",
     "word_count": 237,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we suggest a definition of agentic AI systems and the parties in the agentic AI system life-cycle"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
     "last_checked_at": "2027-01-02T03:36:22+00:00",
     "last_error": null,
@@ -67180,7 +67194,8 @@
     ],
     "page_published_at": "2023-12-14",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "244a26307c4ead16f6f56bc55005d8a8eab964a58ee181d767625aae4b826b1f"
   },
   "7ff7a8c4064ad617246c": {
     "id": "7ff7a8c4064ad617246c",
@@ -77312,9 +77327,13 @@
     "language": "en-US",
     "content_hash": "d62ad141db8851409043c64186b04a403041b513b2f1bb4c152a78f95878d797",
     "word_count": 984,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "the safety and security criteria that OpenAI used to assess OpenAI o1’s fitness for launch as well as the results of safety evaluations"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/update-on-safety-and-security-practices",
     "last_checked_at": "2027-01-02T03:36:21+00:00",
     "last_error": null,
@@ -77337,7 +77356,8 @@
     ],
     "page_published_at": "2024-09-16",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0129ced0a5286b55e39af4e650f5db0264e0c649ca419bfde9fd9cc9305de15a"
   },
   "b34c98233be7b51ec97b": {
     "id": "b34c98233be7b51ec97b",
@@ -77904,9 +77924,13 @@
     "language": "en-US",
     "content_hash": "3fecc32f304e49315be7bf4e2cd11c42e77f4cea473366da3990136e6f4ca1a5",
     "word_count": 1166,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "advancing technical evaluations and benchmarks, and developing a public library of solutions"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/frontier-model-forum",
     "last_checked_at": "2027-01-02T03:36:22+00:00",
     "last_error": null,
@@ -77925,7 +77949,8 @@
     ],
     "page_published_at": "2023-07-26",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "61f257af728aa501127715741bab83af1183e299536e7af731a2353c989775e6"
   },
   "08af580a2cf07093ccb1": {
     "id": "08af580a2cf07093ccb1",
@@ -85604,9 +85629,15 @@
     "language": "en",
     "content_hash": "5290412dcb500c48bfd5c688db2d42402dd3c961f371b29a315f3b787cdee9d0",
     "word_count": 872,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Sonnet 4.5’s state of the art performance on financial tasks, topping the Finance Agent benchmark from Vals AI at 55.3% accuracy",
+      "productivity": "building discounted cash flow models and initiating coverage reports"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
     "last_checked_at": "2027-01-02T03:36:20+00:00",
     "last_error": null,
@@ -85618,7 +85649,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "91077f04592499259ace89280c6ac6e5a0d2dec86564ad240e2bebf2a58070f9"
   },
   "b531a6249412cc4f4209": {
     "id": "b531a6249412cc4f4209",
@@ -89424,9 +89456,13 @@
     "language": "en",
     "content_hash": "2a481aa90314282b96d2b91ae50e6d55299555240f4c19599b70b706de306da9",
     "word_count": 655,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "create polished visual work like designs, prototypes, slides, one-pagers, and more"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
     "last_checked_at": "2027-01-02T03:36:16+00:00",
     "last_error": null,
@@ -89438,7 +89474,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "62e7e9eb78dbf0ac17b0c1770b556b125550a3d0e7209815134d3cc3bc669f9e"
   },
   "9e2c679974b090021c1a": {
     "id": "9e2c679974b090021c1a",
@@ -89536,9 +89573,15 @@
     "language": "en",
     "content_hash": "4b2707fbb6e585e944b41cfa0b83802358dc9536f69158bd0801093a968e3ab3",
     "word_count": 3020,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering, knowledge work, vision, scientific research",
+      "life-sciences": "Mythos 5 conducted novel genomics research in over a week of largely autonomous work. It assembled single-cell data for millions of cells spanning 138 animal species"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
     "last_checked_at": "2027-01-02T03:36:14+00:00",
     "last_error": null,
@@ -89559,7 +89602,8 @@
     ],
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "393f6dea3862746c1c53c4ce8a44be576ff19a562a78f2afb6cfc4eb6d743e0a"
   },
   "8330c219eab8f9285b18": {
     "id": "8330c219eab8f9285b18",
@@ -89693,9 +89737,17 @@
     "language": "en",
     "content_hash": "48606d0bdeaa0f0d567ff6bc83b3905aab8cf411014d6f4d9be8eb097dcf62c1",
     "word_count": 917,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data, using scverse best practices",
+      "llm": "on Protocol QA, a benchmark that tests the model's understanding and facility with laboratory protocols, Sonnet 4.5 scores 0.83, against a human baseline of 0.79",
+      "productivity": "Claude can draft and review regulatory submissions, and compile compliance data"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
     "last_checked_at": "2027-01-02T03:36:20+00:00",
     "last_error": null,
@@ -89712,7 +89764,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "51a396181f03b89357feb2534090bcb25a026cb4137cd6df333aac2c54604745"
   },
   "8de7aa6843a713359cdd": {
     "id": "8de7aa6843a713359cdd",
@@ -89741,9 +89794,13 @@
     "language": "en",
     "content_hash": "063f27d08df94faffe9e4398c46891ea105dc439e1ef348bc7a7755a72ce328d",
     "word_count": 659,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "grant writing, program evaluation, donor engagement, organizational efficiency"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-for-nonprofits",
     "last_checked_at": "2027-01-02T03:36:19+00:00",
     "last_error": null,
@@ -89755,7 +89812,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a41cdf016caa994addf0bc9c0079d3539d6c49839239d31a260673a0d447daaa"
   },
   "b205cd86d4ec238df483": {
     "id": "b205cd86d4ec238df483",
@@ -89784,9 +89842,13 @@
     "language": "en",
     "content_hash": "677c6e06c4c5f6819a62c99e84491fa9ae29cb0499fe401dcc093a001528b395",
     "word_count": 1353,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "plan payroll, close the month, run a sales campaign, chase invoices, and more"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-for-small-business",
     "last_checked_at": "2027-01-02T03:36:15+00:00",
     "last_error": null,
@@ -89798,7 +89860,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e52238d9da5d1208d7569514456a52fb28a92d25c0da063d07ae2c24b035fbd1"
   },
   "ad504bbdb221cc4452d2": {
     "id": "ad504bbdb221cc4452d2",
@@ -89981,9 +90044,13 @@
     "language": "en",
     "content_hash": "611b0670af42dfcabf56b7f51c8b85320a84641ed40d6f8d841997f622d8bdb8",
     "word_count": 547,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We ran a detailed series of safety and alignment evaluations on Claude Haiku 4.5. The model showed low rates of concerning behaviors, and was substantially more aligned than its predecessor"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-haiku-4-5",
     "last_checked_at": "2027-01-02T03:36:21+00:00",
     "last_error": null,
@@ -90000,7 +90067,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e424fafd811e1ff3e074834d097d18128e66cfe4b651ddc6f454a44399ef2216"
   },
   "3c6f08515b77762add1a": {
     "id": "3c6f08515b77762add1a",
@@ -90333,9 +90401,13 @@
     "language": "en",
     "content_hash": "6eff7f5646a9ab21dee004f71360b8b25571195b9b6ab0dd668136a885b1ed5c",
     "word_count": 1368,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Opus 4.5 is state-of-the-art on tests of real-world software engineering"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
     "last_checked_at": "2027-01-02T03:36:20+00:00",
     "last_error": null,
@@ -90356,7 +90428,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "7d25cbead73f22f9cfe03eb233e782eb1eec9e51c8995d3703dda6bc3e21b539"
   },
   "6c20810f6d90adf92db3": {
     "id": "6c20810f6d90adf92db3",
@@ -90495,9 +90568,13 @@
     "language": "en",
     "content_hash": "2cb3d430529b8f7d3256e443187849040746ffc6f1365b05a9c33947e050b732",
     "word_count": 976,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we ran a detailed alignment assessment on the model before release"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-opus-4-8",
     "last_checked_at": "2027-01-02T03:36:15+00:00",
     "last_error": null,
@@ -90509,7 +90586,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3d0dc26e9504a95cf02ff78f06c5ee9d06b010270d6250f9767c6a9962d712d0"
   },
   "c34a327604b5be4a7c98": {
     "id": "c34a327604b5be4a7c98",
@@ -90538,9 +90616,15 @@
     "language": "en",
     "content_hash": "92b836a4341cc7c0d56ea1f6086ef57d6a1eef8a8f7894079c9f7d961934fbe6",
     "word_count": 1495,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "On coding and knowledge work evaluations like Frontier-Bench and GDPval-AA, Opus 5 is the new state-of-the-art",
+      "life-sciences": "It shows better performance than Opus 4.8 on every one of our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-opus-5",
     "last_checked_at": "2027-01-02T03:36:12+00:00",
     "last_error": null,
@@ -90552,7 +90636,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "4138ac23685451bdbc19349a8e07842b783e6f0b776b78b0f42f983d75b817ce"
   },
   "9d6a48ccf42b9ba3eebc": {
     "id": "9d6a48ccf42b9ba3eebc",
@@ -90732,9 +90817,13 @@
     "language": "en",
     "content_hash": "63ead31c5a08593d645165b7cc72ecc4dd93794feb128bac2441cff918810f8e",
     "word_count": 1554,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Claude Sonnet 4.5 is state-of-the-art on the SWE-bench Verified evaluation, which measures real-world software coding abilities."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
     "last_checked_at": "2027-01-02T03:36:22+00:00",
     "last_error": null,
@@ -90755,7 +90844,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "dc107f4b122fe9b49da451f7722aacfd412428e8df62da05a4aa85535e85fd87"
   },
   "c4a45eed67ee9087aae3": {
     "id": "c4a45eed67ee9087aae3",
@@ -90784,9 +90874,13 @@
     "language": "en",
     "content_hash": "aff73f4351ae279e05744f6a4290cd475a840f358782c2933e801ecb02f06657",
     "word_count": 1315,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Claude Sonnet 4.6 has improved on benchmarks across the board. It approaches Opus-level intelligence at a price point that makes it more practical for far more tasks."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
     "last_checked_at": "2027-01-02T03:36:17+00:00",
     "last_error": null,
@@ -90798,7 +90892,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "20d6eba0e908c1db1347db5552723c21d15342e54e5fba050c327212c625cce0"
   },
   "4307222bc7e5f2e47115": {
     "id": "4307222bc7e5f2e47115",
@@ -92510,9 +92605,13 @@
     "language": "en",
     "content_hash": "5c9edd83c9fcf4932e1a03e88b9f5a03f2e291e9b4fdb4435804d8d315c55ab6",
     "word_count": 1087,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
     "last_checked_at": "2027-01-02T03:36:12+00:00",
     "last_error": null,
@@ -92524,7 +92623,8 @@
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "22527dfe7908b94913861cdc626e6d5b506857aec67a94a49f49ca5be9235412"
   },
   "d2d165078e5dd023c5b6": {
     "id": "d2d165078e5dd023c5b6",
@@ -93122,9 +93222,15 @@
     "language": "en",
     "content_hash": "50cd7b643543d8fa07968f54142460522dfcf9405968d3039f6c2d48bee109dd",
     "word_count": 1258,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Each agent template is a reference architecture that packages three things: skills (instructions and domain knowledge for the task), connectors (governed access to the data the task runs on), and subagents",
+      "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/finance-agents",
     "last_checked_at": "2027-01-02T03:36:16+00:00",
     "last_error": null,
@@ -93145,7 +93251,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d836953270da03e70fcefbf709ae7a07363ae90c37eb15edb430c15fe4c6545b"
   },
   "5a51bac8c3b3abfebea1": {
     "id": "5a51bac8c3b3abfebea1",
@@ -229404,7 +229511,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2027-01-02T03:36:22+00:00",
+    "last_attempt_at": "2027-01-02T14:26:24+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -229423,7 +229530,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2027-01-02T03:36:23+00:00",
+    "last_checked_at": "2027-01-02T14:26:29+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -229940,7 +230047,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2027-01-02T03:36:21+00:00",
+    "last_attempt_at": "2027-01-02T14:26:23+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -229966,7 +230073,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2027-01-02T03:36:23+00:00",
+    "last_checked_at": "2027-01-02T14:26:28+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -247218,7 +247325,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2027-01-02T03:36:17+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -247237,7 +247344,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2027-01-02T03:36:17+00:00",
+    "last_checked_at": "2027-01-02T14:26:24+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -275920,7 +276027,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2027-01-02T03:36:21+00:00",
+    "last_attempt_at": "2027-01-02T14:26:23+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -275946,7 +276053,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2027-01-02T03:36:22+00:00",
+    "last_checked_at": "2027-01-02T14:26:28+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -275985,7 +276092,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2027-01-02T03:36:21+00:00",
+    "last_attempt_at": "2027-01-02T14:26:22+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -276011,7 +276118,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2027-01-02T03:36:21+00:00",
+    "last_checked_at": "2027-01-02T14:26:27+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -276987,7 +277094,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2027-01-02T03:36:20+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -277006,7 +277113,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2027-01-02T03:36:21+00:00",
+    "last_checked_at": "2027-01-02T14:26:26+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277235,7 +277342,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2027-01-02T03:36:20+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -277254,7 +277361,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2027-01-02T03:36:20+00:00",
+    "last_checked_at": "2027-01-02T14:26:26+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -277578,7 +277685,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2027-01-02T03:36:19+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -277597,7 +277704,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2027-01-02T03:36:20+00:00",
+    "last_checked_at": "2027-01-02T14:26:25+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -507838,7 +507945,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2027-01-02T03:36:13+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -507857,7 +507964,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2027-01-02T03:36:13+00:00",
+    "last_checked_at": "2027-01-02T14:26:24+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508783,7 +508890,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2027-01-02T03:36:11+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -508809,7 +508916,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2027-01-02T03:36:13+00:00",
+    "last_checked_at": "2027-01-02T14:26:23+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -508850,7 +508957,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2027-01-02T03:36:11+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -508916,7 +509023,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2027-01-02T03:36:12+00:00",
+    "last_checked_at": "2027-01-02T14:26:23+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513115,7 +513222,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2027-01-02T03:36:20+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -513141,7 +513248,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2027-01-02T03:36:21+00:00",
+    "last_checked_at": "2027-01-02T14:26:27+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -513440,7 +513547,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2027-01-02T03:36:19+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -513459,7 +513566,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2027-01-02T03:36:19+00:00",
+    "last_checked_at": "2027-01-02T14:26:25+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -523789,7 +523896,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2027-01-02T03:36:17+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -523815,7 +523922,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2027-01-02T03:36:18+00:00",
+    "last_checked_at": "2027-01-02T14:26:25+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -589409,7 +589516,7 @@
     ],
     "feed_published_at": "2026-12-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2027-01-02T03:36:10+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "modified_at": "2026-12-22",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
     "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
@@ -589426,7 +589533,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-    "last_checked_at": "2027-01-02T03:36:12+00:00",
+    "last_checked_at": "2027-01-02T14:26:22+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -604068,7 +604175,7 @@
     ],
     "title": "A sonnet for another machine",
     "aliases": [],
-    "last_attempt_at": "2027-01-02T03:36:10+00:00",
+    "last_attempt_at": "2027-01-02T14:26:21+00:00",
     "published_at": "2026-12-23",
     "date_source": "official_feed",
     "modified_at": null,
@@ -604090,7 +604197,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "last_checked_at": "2027-01-02T03:36:11+00:00",
+    "last_checked_at": "2027-01-02T14:26:24+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -604104,7 +604211,7 @@
     "first_archived_at": "2026-12-24T02:02:38+00:00",
     "content_updated_at": "2026-12-24T02:02:38+00:00",
     "path": "articles/openai/2026/4fab33da78714cc20d4d",
-    "sitemap_lastmod": "2027-01-02T00:45:35.361Z",
+    "sitemap_lastmod": "2027-01-02T13:52:21.933Z",
     "feed_published_at": "2026-12-23",
     "page_published_at": "2026-12-23",
     "classification_input_hash": "7b913091fec0607c9806fcf923965c0e808d4ee41b892cd7ead6c4182d9e84d6"

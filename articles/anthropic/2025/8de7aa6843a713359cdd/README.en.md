@@ -4,14 +4,14 @@
 
 Published: 2025-12-02
 
-Anthropic partnered with GivingTuesday to launch Claude for Nonprofits, which includes three components: discounts of up to 75% on Team and Enterprise plans (covering Claude Opus 4.6, Sonnet 4.5, and Haiku 4.5), three new open-source connectors for Benevity, Blackbaud, and Candid, and a free course called AI Fluency for Nonprofits aimed at people without technical backgrounds. The post cites usage by the Epilepsy Foundation, International Rescue Committee, and IDinsight, and describes a pilot with Constellation Fund, Robin Hood, and Tipping Point Community supporting over 60 grantees.
+The post announces Claude for Nonprofits, launched with GivingTuesday, comprising three parts: up to 75% discounts on Team and Enterprise plans (including Opus 4.6, Sonnet 4.5, and Haiku 4.5), open-source connectors for three nonprofit tools—Benevity, Blackbaud, and Candid—and a free course, AI Fluency for Nonprofits. It cites partner examples, such as the Epilepsy Foundation using Claude to provide 24/7 support for 3.4 million Americans with epilepsy, and IDinsight reporting up to 16x faster work when collaborating with Claude.
 
 ## Practical use
 
-Nonprofits can use this to learn about discount eligibility, connectable nonprofit tools (donations, CRM, grant data), and how to access the free training course; the course and step-by-step guides can help staff with grant writing, program evaluation, and donor communications.
+Nonprofits can learn how to apply for discounted Team plans (for small organizations sharing projects) or Enterprise plans (for larger ones needing security and admin controls), connect to donation and grants data platforms, and take a free, no-technical-background course on applying AI to grant writing, program evaluation, and donor communications; the course and step-by-step guides are available via official links.
 
 ## Evidence and limitations
 
-IDinsight's reported 'up to 16x speed improvement' is company-reported efficiency data; the Epilepsy Foundation and IRC examples are self-reported by the organizations in the blog post, with no independent verification. Discount levels, connector features, and pilot results are all officially published information, and actual eligibility conditions should be checked on the official page.
+Efficiency figures such as the 16x speedup are self-reported by the partner organizations; discount caps, plan details, and connectors are as described in the announcement at the time and may change; case results reflect each organization's own use case and are not generalizable.
 
 [Source](https://www.anthropic.com/news/claude-for-nonprofits)

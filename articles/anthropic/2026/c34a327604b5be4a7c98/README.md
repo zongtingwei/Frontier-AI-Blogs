@@ -1,17 +1,17 @@
-# Claude Opus 5 发布：性能、成本与安全评测详情
+# Claude Opus 5 发布：以半价接近 Fable 5 智能水平的日常模型
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-24
 
-博客介绍 Claude Opus 5 发布，定价与 Opus 4.8 相同（每百万输入/输出 token 为 $5/$25），官方称其性能接近 Claude Fable 5 但价格减半。在 Frontier-Bench v0.1 上超过所有模型，性能超过 Opus 4.8 两倍以上；在 ARC-AGI 3 上得分为次优模型的三倍。安全方面，官方报告称其在漏洞发现上接近 Mythos 5，但漏洞利用能力仍明显落后，且未在双用途风险能力上推进前沿。
+博客介绍 Claude Opus 5 发布，定位为价格为其前代 Opus 4.8 水平（每百万输入 token 5 美元、输出 25 美元）且接近 Claude Fable 5 智能前沿一半价格的模型。官方评测显示其在 Frontier-Bench、CursorBench、ARC-AGI 3、Zapier AutomationBench、OSWorld 2.0 等软件工程与知识任务上领先，在有机化学与蛋白质任务上比 Opus 4.8 分别高 10.2 和 7.7 个百分点；但在网络安全漏洞利用方面仍显著落后于 Mythos 5，生物与攻击性网络能力未推进前沿。模型在验证自身工作、自主构建测试工具等方面有多个案例报告，安全方面行为审计称其为迄今最对齐、欺骗率最低的模型，并说明网络分类器预计比 Fable 5 少干预约 85%、被拦截请求默认回退到 Opus 4.8，企业可通过 Cyber Verification Program 获得更少限制版本。
 
 ### 用途
 
-可作为选用模型的参考：了解 Opus 5 在编程、计算机使用、科研类评测上的具体成绩与价格、Fast mode（约2.5倍速度、双倍价格）等信息，以及新的 mid-conversation tool changes 和 automatic fallbacks 两项 beta 功能的适用场景。
+帮助开发者和企业了解 Opus 5 的定价、各基准表现、effort 设置对成本与性能的影响、Fast mode（约 2.5 倍速、双倍价格）及 API 自动回退等新 beta 功能，便于选择模型和配置安全回退策略。
 
 ### 证据与限制
 
-各项成绩均来自 Anthropic 自报的评测与早期用户报告，属厂商发布信息；安全与对齐结论基于其部署前测试，与 Mythos 5、Fable 5 的对比依赖其私有评测方法，无法独立验证。
+各项性能与对齐结论均为厂商自报评测和早期客户反馈，未含第三方独立验证；安全分类器干预减少约 85% 为基于测试的预期值；生命科学评测限于结构生物学、有机化学和生物信息学范围，长时自主研究任务仍有明确局限。
 
 [原文](https://www.anthropic.com/news/claude-opus-5)

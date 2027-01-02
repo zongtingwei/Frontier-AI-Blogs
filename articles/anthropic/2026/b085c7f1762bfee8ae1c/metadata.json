@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "5c9edd83c9fcf4932e1a03e88b9f5a03f2e291e9b4fdb4435804d8d315c55ab6",
   "word_count": 1087,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
   "last_checked_at": "2027-01-02T03:36:12+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "22527dfe7908b94913861cdc626e6d5b506857aec67a94a49f49ca5be9235412"
 }

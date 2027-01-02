@@ -1,30 +1,29 @@
 ---
 article_id: e11fcea9cd94bb207930
-source_content_hash: aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2
-source_summary_hash: 11f15261e0ed5446ec152eb58d7050811db8759663151b3d6f7466a45a6a81b5
-generated_at: '2026-12-03T01:54:40+00:00'
+source_content_hash: 4b2707fbb6e585e944b41cfa0b83802358dc9536f69158bd0801093a968e3ab3
+source_summary_hash: 0624515c9925189824cc292d0055716dc1bcb1532359c847830747751cc30e20
+generated_at: '2027-01-02T14:28:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: For a small group of cyberdefenders and infrastructure providers, we’re
-  also launching
+source_anchor: We will require 30-day retention for all traffic on Mythos-class models
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:43+00:00'
-  input_hash: c7f670f3cdc19b5c57cde75b40c9196cca97f11416c25049106c2888e13a4bc3
+  checked_at: '2027-01-02T14:29:36+00:00'
+  input_hash: 662ce52420135bc9c4b15e2f3406a95b30a065a93a5577b9aad242839ca9ea12
 ---
 
 # Claude Fable 5 and Claude Mythos 5
 
-Anthropic released Claude Fable 5, a Mythos-class model for general users, and Claude Mythos 5, built on the same base but aimed at cyberdefenders in Project Glasswing with some cyber protections removed. Fable 5 includes safety classifiers that route requests touching cybersecurity, biochemistry, and model distillation to Claude Opus 4.8, with the vendor stating over ~95% of sessions avoid fallback. Benchmark claims cover software engineering, knowledge work, vision, and long context, plus company-reported cases: Stripe's migration of a 50-million-line Ruby codebase, ~10x faster internal protein design, and Mythos 5 independently completing a single-cell genomics study across 138 species. Pricing is $10 per million input tokens and $50 per million output tokens.
+Anthropic released Claude Fable 5 for general users, with safety classifiers covering cybersecurity, biology and chemistry, and distillation topics; requests that trigger a classifier automatically fall back to Claude Opus 4.8, which the company says happens in under 5% of sessions on average. Mythos 5 is the same underlying model with some safety restrictions lifted, initially available only through Project Glasswing to cyber defenders and infrastructure providers, with a trusted-access program for biology planned. The blog claims leading benchmark performance in software engineering, knowledge work, vision, memory and life sciences, pricing of $10 per million input tokens and $50 per million output tokens, and 30-day retention of Mythos-class model traffic for safety purposes; a banner at the top of the page announces that access to both models has been suspended.
 
 ## Practical use
 
-Useful for understanding the release scope, the safety classifier's coverage areas (cyberattacks, biochemistry, distillation), the 30-day data retention policy, and phased subscription availability; relevant for assessing Mythos-class model safeguards and false-positive tradeoffs.
+Readers can learn the two models' capability boundaries at publication time, the three topics covered by safety classifiers, who qualifies for trusted-access programs, and pricing and subscription availability details around June 22.
 
 ## Evidence and limitations
 
-Performance figures are mostly company self-reported (Stripe, IMC, Hebbia) or vendor internal evaluations. Protein design candidates and molecular biology hypotheses are early-stage with only one hypothesis independently corroborated and no clinical outcomes; the genomics results are planned for publication but not yet published; classifier evaluations did not include attempts to evade protections, and the UK AISI made progress on generic jailbreaks during a brief test.
+The official banner states that access to both models has been suspended with no restoration timeline. Results from Stripe and IMC are company-reported, the roughly 10x drug design speedup is an internal figure, the genomics results are planned for publication but unpublished, and the E. coli hypothesis rests on a single independent study, all without full peer review or clinical validation.
 
 [Source](https://www.anthropic.com/news/claude-fable-5-mythos-5)

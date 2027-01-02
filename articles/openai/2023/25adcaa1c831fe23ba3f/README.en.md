@@ -4,14 +4,14 @@
 
 Published: 2023-12-14
 
-This whitepaper summary describes agentic AI as systems that pursue complex goals with limited direct supervision, and proposes clarifying fundamental responsibilities and safety practices for participants across the agent lifecycle. The authors offer an initial set of practices for keeping agents' operations safe and accountable, discuss open questions in implementation, and consider the indirect effects of widespread agent adoption. The page also notes a related research grant program of $10,000–$100,000 that is now closed.
+This OpenAI white paper defines agentic AI systems and identifies the parties involved across the system lifecycle, proposing baseline responsibilities and safety best practices for each. Its core contribution is an initial set of practices for keeping agents' operations safe and accountable, with open questions and uncertainties listed for each before institutionalization. The paper also outlines categories of indirect effects from large-scale adoption that may require additional governance frameworks, and announces a $10,000–$100,000 grant program for research on agentic AI impacts and safety practices (now closed).
 
 ## Practical use
 
-Provides a conceptual entry point for thinking through responsibility allocation in agent development, deployment, and operation, and for identifying governance research questions.
+Useful for quickly grasping OpenAI's framework-level governance recommendations, its approach to dividing responsibility among parties, and the open questions for future governance research; serves as a starting point for drafting agent safety and accountability norms.
 
 ## Evidence and limitations
 
-The available text is only a summary; the specific practices and their validation results are not listed. The recommendations are a basis for governance discussion, not an established consensus standard.
+The page contains only a summary and grant description, without the specific content of the practices list. The practices are initial author proposals with unresolved implementation uncertainties, not established industry standards, and the grant program is closed.
 
 [Source](https://openai.com/index/practices-for-governing-agentic-ai-systems)

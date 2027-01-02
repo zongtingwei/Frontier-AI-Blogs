@@ -1,30 +1,30 @@
 ---
 article_id: b085c7f1762bfee8ae1c
-source_content_hash: bb4f90c8c877afdf43cb8cea8142d9e51e242f7cfbba4cc12ae92806c9862a45
-source_summary_hash: 8b3d8287d16aa5c4f0d8ffe3b72481d0bb2cd66cf1470a5a6fe87f6f502dd37f
-generated_at: '2026-12-03T01:54:33+00:00'
+source_content_hash: 5c9edd83c9fcf4932e1a03e88b9f5a03f2e291e9b4fdb4435804d8d315c55ab6
+source_summary_hash: 9170afb7eb51b2ce81f5cee35207c68dc9cd42bce1ca606a8ebfedab683887f5
+generated_at: '2027-01-02T14:28:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: storing data in cloud infrastructure controlled by the customer, not
-  Anthropic
+source_anchor: a solution that combines the privacy of zero data retention (ZDR) with
+  state-of-the-art safeguards for detecting misuse
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:45+00:00'
-  input_hash: ff83f89a4906b9652a8cfaf84b46027f3caef35734720e8fd1e1a435547a984d
+  checked_at: '2027-01-02T14:29:38+00:00'
+  input_hash: 1e692bcf850648afce00bdd814bf366bbe4bde167522a95448ae9fd6e902c81a
 ---
 
 # Developing Enterprise Frontier Safeguards with our customers
 
-Anthropic announced Enterprise Frontier Safeguards (EFS), combining zero data retention (ZDR) with abuse-detection monitoring. Data used for monitoring is stored in cloud infrastructure controlled by the customer (e.g., Amazon S3, Azure Blob Storage, Google Cloud Storage) with customer-managed encryption keys and access policies; an automated system detects severe abuse signals across sessions and accounts and sends them directly to customers without Anthropic human review. The offering was designed with input from over 100 industry customers, is planned for phased rollout starting that fall, and carries no extra charge from Anthropic.
+Anthropic introduces Enterprise Frontier Safeguards (EFS), combining zero data retention (ZDR) with automated safety monitoring for misuse detection. Monitoring activity data can be stored in the customer's own cloud accounts (e.g., Amazon S3, Azure Blob Storage, or Google Cloud Storage) using customer-managed encryption keys, access policies, and audit logs, with detected anomaly signals sent directly to the customer without Anthropic human review. EFS was co-developed with over 100 customers across finance, healthcare, manufacturing, telecom, legal, retail, and the public sector, plus AWS, Google Cloud, and Microsoft Azure; it supports Claude Code, Claude Enterprise, Claude Platform, Amazon Bedrock, Google's Agent Platform, and Microsoft Foundry, with a phased rollout planned for that fall and no fee charged by Anthropic.
 
 ## Practical use
 
-Helps readers understand how regulated enterprises can balance data privacy with cross-time, cross-account abuse detection, and illustrates a typical enterprise AI safety monitoring design: customer-managed storage, automated review, and monitoring signals handed to the customer for action.
+Helps enterprises in regulated industries gain cross-session, cross-account misuse detection while preserving zero-data-retention privacy. Security, compliance, and procurement teams can use it to assess whether vendor audit, data storage, and human-review processes meet internal regulatory requirements, and learn that each control is optional, does not affect model behavior, API pricing, or rate limits.
 
 ## Evidence and limitations
 
-The content is an official Anthropic product announcement describing a planned phased rollout; actual availability, supported platforms, and pricing details depend on subsequent official statements. Abuse detection is limited to the company's self-described automated signal identification, with no quantitative effectiveness data such as detection rates.
+This is a product announcement; EFS is not fully available at publication, with only a phased rollout planned for that fall and access via a form. No concrete detection results, false-positive rates, or deployment data are provided, and the blog's stated misuse-detection capabilities (e.g., detecting signs of offensive cyber or biological capabilities, credential leakage signals) are official descriptions that are independently unverified; data storage costs are billed normally by the customer's cloud provider.
 
 [Source](https://www.anthropic.com/news/enterprise-frontier-safeguards)

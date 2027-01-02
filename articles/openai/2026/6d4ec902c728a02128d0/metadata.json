@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "674d65ddc20e01a22a047f43d2594f181e1a387eb47f5dfb9fcb08e8a9a6daeb",
   "word_count": 848,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "helping teens understand how AI works, direct it, question it, and create with it"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/partnering-with-codeai",
   "last_checked_at": "2027-01-02T03:36:12+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-08-18",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "558df0c236f0c21b46db2fb64b73910bdbe68284b246d4ad6fea99c4296e9f06"
 }

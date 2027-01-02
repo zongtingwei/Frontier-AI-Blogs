@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "63ead31c5a08593d645165b7cc72ecc4dd93794feb128bac2441cff918810f8e",
   "word_count": 1554,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.5 is state-of-the-art on the SWE-bench Verified evaluation, which measures real-world software coding abilities."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
   "last_checked_at": "2027-01-02T03:36:22+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dc107f4b122fe9b49da451f7722aacfd412428e8df62da05a4aa85535e85fd87"
 }

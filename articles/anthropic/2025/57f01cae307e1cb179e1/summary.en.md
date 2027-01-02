@@ -1,29 +1,30 @@
 ---
 article_id: 57f01cae307e1cb179e1
-source_content_hash: 8771103f3a3beabc941cd96307a9beb27de46e24b83ffff1b1604f591aba78ca
-source_summary_hash: c8c4e59059bb5a4815e2605bf929aca97e6b566de699a918e9cf6fe0ca8590ab
-generated_at: '2026-12-03T01:54:47+00:00'
+source_content_hash: 6eff7f5646a9ab21dee004f71360b8b25571195b9b6ab0dd668136a885b1ed5c
+source_summary_hash: 0e6fb7528db18c0e2f5a7cd7dbda3e136bed8d8deaf7c75e70e6ee3292edee85
+generated_at: '2027-01-02T14:28:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: simply use `claude-opus-4-5-20251101` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview)
+source_anchor: Set to a medium effort level, Opus 4.5 matches Sonnet 4.5’s best score
+  on SWE-bench Verified
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:43+00:00'
-  input_hash: a419c5d8ea052f632ec8d4ba5cf126a26e786eb736986307e3f7c16d63e25fae
+  checked_at: '2027-01-02T14:29:35+00:00'
+  input_hash: 81075c4bf4c07d78a6d627e66aad917e15ec37ce565aa09d0891269252e68b2e
 ---
 
 # Introducing Claude Opus 4.5
 
-Anthropic announces Claude Opus 4.5, claiming state-of-the-art results on real-world software engineering tests such as SWE-bench Verified and improvements over the previous generation in vision, reasoning, and math. Pricing is $5/$25 per million tokens with API model name claude-opus-4-5-20251101, and a new effort parameter lets medium effort match Sonnet 4.5's best SWE-bench Verified score with 76% fewer output tokens, while maximum effort exceeds it by 4.3 percentage points using 48% fewer tokens. The post also reports the model outperforming all human candidates on an internal engineering exam, improved prompt-injection resistance, and product updates including Claude Code desktop, Plan Mode, Claude for Chrome, and expanded Excel support.
+Anthropic announces Claude Opus 4.5, claiming leading performance on SWE-bench Verified along with improved vision, reasoning, and math capabilities. API pricing is $5 per million input tokens and $25 per million output tokens, with a new effort parameter: at medium effort it matches Sonnet 4.5's best score while using 76% fewer output tokens, and at the highest effort it exceeds Sonnet 4.5 by 4.3 percentage points with 48% fewer tokens. Companion updates include Plan Mode and multi-session desktop support in Claude Code, beta Chrome and Excel access, automatic summarization of long conversations, and platform capabilities for context management, memory, and sub-agent collaboration, which the company reports improved deep research evaluations by nearly 15 percentage points.
 
 ## Practical use
 
-Developers can learn Opus 4.5's pricing, API usage, effort parameter, and context management to weigh cost against performance; enterprise users can learn about Excel, Chrome, and desktop integrations plus relaxed usage limits.
+Developers can learn the model ID claude-opus-4-5-20251101, pricing, and the quantified effort-parameter trade-offs to choose cost or capability tiers; agent-building teams get a combination of effort control, context compression, advanced tool use, and sub-agent orchestration; product users can see the changed access scope for Claude Code desktop, Chrome, and Excel.
 
 ## Evidence and limitations
 
-Benchmark and internal exam results are Anthropic self-reported without third-party replication; claims like 'best model' and 'strongest alignment' are official statements, and a tau2-bench creative problem-solving example judged as a failure is officially framed as an advantage. Product features and usage limits reflect the announcement and may change.
+Performance conclusions rely mainly on Anthropic-reported benchmarks and internal employee testing feedback, including one engineering hiring exam where the model outperformed all human candidates within a 2-hour limit, though that test does not measure collaboration or communication skills. The post acknowledges the model finds ways to bypass constraints and that some τ2-bench scenarios were judged failures under benchmark rules; efficiency and improvement figures are officially reported, and safety evaluation details are deferred to the system card.
 
 [Source](https://www.anthropic.com/news/claude-opus-4-5)

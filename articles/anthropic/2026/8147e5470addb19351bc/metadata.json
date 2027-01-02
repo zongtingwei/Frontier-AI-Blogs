@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "50cd7b643543d8fa07968f54142460522dfcf9405968d3039f6c2d48bee109dd",
   "word_count": 1258,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Each agent template is a reference architecture that packages three things: skills (instructions and domain knowledge for the task), connectors (governed access to the data the task runs on), and subagents",
+    "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/finance-agents",
   "last_checked_at": "2027-01-02T03:36:16+00:00",
   "last_error": null,
@@ -50,5 +56,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d836953270da03e70fcefbf709ae7a07363ae90c37eb15edb430c15fe4c6545b"
 }

@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "4b2707fbb6e585e944b41cfa0b83802358dc9536f69158bd0801093a968e3ab3",
   "word_count": 3020,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering, knowledge work, vision, scientific research",
+    "life-sciences": "Mythos 5 conducted novel genomics research in over a week of largely autonomous work. It assembled single-cell data for millions of cells spanning 138 animal species"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "last_checked_at": "2027-01-02T03:36:14+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "393f6dea3862746c1c53c4ce8a44be576ff19a562a78f2afb6cfc4eb6d743e0a"
 }

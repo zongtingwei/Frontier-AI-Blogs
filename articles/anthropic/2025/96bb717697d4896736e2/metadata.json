@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "5290412dcb500c48bfd5c688db2d42402dd3c961f371b29a315f3b787cdee9d0",
   "word_count": 872,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sonnet 4.5’s state of the art performance on financial tasks, topping the Finance Agent benchmark from Vals AI at 55.3% accuracy",
+    "productivity": "building discounted cash flow models and initiating coverage reports"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
   "last_checked_at": "2027-01-02T03:36:20+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "91077f04592499259ace89280c6ac6e5a0d2dec86564ad240e2bebf2a58070f9"
 }

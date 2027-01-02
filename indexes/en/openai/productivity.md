@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**709 blog posts** · English summaries and archived originals
+**710 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 426 |
+| [2026](#2026) | 427 |
 | [2025](#2025) | 160 |
 | [2024](#2024) | 50 |
 | [2023](#2023) | 20 |
@@ -22,7 +22,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 426 blog posts</summary>
+<summary>View 427 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 39)</strong> · 25 blog posts</summary>
@@ -310,7 +310,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (1–25 / 35)</strong> · 25 blog posts</summary>
+<summary><strong>2026-08 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -333,20 +333,21 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;19 | [Replit expands access to software creation with GPT-5.6 Luna](../../../articles/openai/2026/2f00013902a29bc1e23d/README.en.md) | [↗](https://openai.com/index/replit) | [Chinese](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) |
 | 2026&#8209;08&#8209;18 | [Introducing ChatGPT for Teens: Built for learning, backed by protections](../../../articles/openai/2026/c3b0ed374d41680783fa/README.en.md) | [↗](https://openai.com/index/chatgpt-for-teens) | [Chinese](../../../articles/openai/2026/c3b0ed374d41680783fa/README.md) |
 | 2026&#8209;08&#8209;18 | [How NVIDIA scales expertise with ChatGPT Work](../../../articles/openai/2026/baf07daff59f271b9079/README.en.md) | [↗](https://openai.com/index/nvidia/chatgpt-work) | [Chinese](../../../articles/openai/2026/baf07daff59f271b9079/README.md) |
+| 2026&#8209;08&#8209;18 | [Partnering with CodeAI to prepare the first AI generation](../../../articles/openai/2026/6d4ec902c728a02128d0/README.en.md) | [↗](https://openai.com/index/partnering-with-codeai) | [Chinese](../../../articles/openai/2026/6d4ec902c728a02128d0/README.md) |
 | 2026&#8209;08&#8209;18 | [Asana completed a years-long code migration in 2 weeks with Codex](../../../articles/openai/2026/6023038a8912cd08a228/README.en.md) | [↗](https://openai.com/index/asana) | [Chinese](../../../articles/openai/2026/6023038a8912cd08a228/README.md) |
 | 2026&#8209;08&#8209;17 | [Newegg reaches PC builders with product feed ads](../../../articles/openai/2026/da8d06545b35be556c44/README.en.md) | [↗](https://openai.com/ads/customers/newegg) | [Chinese](../../../articles/openai/2026/da8d06545b35be556c44/README.md) |
 | 2026&#8209;08&#8209;17 | [OpenAI joins PORTS-Pike project](../../../articles/openai/2026/22405ea1e27b33a112e5/README.en.md) | [↗](https://openai.com/index/openai-joins-ports-pike-project) | [Chinese](../../../articles/openai/2026/22405ea1e27b33a112e5/README.md) |
 | 2026&#8209;08&#8209;17 | [The Defender&#x27;s Window](../../../articles/openai/2026/1380f7766171a5a616fa/README.en.md) | [↗](https://openai.com/index/the-defenders-window) | [Chinese](../../../articles/openai/2026/1380f7766171a5a616fa/README.md) |
 | 2026&#8209;08&#8209;13 | [Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed](../../../articles/openai/2026/c0986f6628d189a1ac37/README.en.md) | [↗](https://openai.com/index/previewing-ultrafast) | [Chinese](../../../articles/openai/2026/c0986f6628d189a1ac37/README.md) |
-| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-08 (26–35 / 35)</strong> · 10 blog posts</summary>
+<summary><strong>2026-08 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;08&#8209;13 | [The builder&#x27;s guide to GPT-5.6](../../../articles/openai/2026/6f8368ac763b73731923/README.en.md) | [↗](https://openai.com/index/builders-guide-to-gpt-5-6) | [Chinese](../../../articles/openai/2026/6f8368ac763b73731923/README.md) |
 | 2026&#8209;08&#8209;12 | [From assistance to execution: How enterprises put AI to work](../../../articles/openai/2026/e063daae6225e1569539/README.en.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) | [Chinese](../../../articles/openai/2026/e063daae6225e1569539/README.md) |
 | 2026&#8209;08&#8209;12 | [How RingCentral builds AI-native work from engineering to ops](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.en.md) | [↗](https://openai.com/index/ringcentral) | [Chinese](../../../articles/openai/2026/9bafa93fe08b847d5d92/README.md) |
 | 2026&#8209;08&#8209;10 | [Model ML completes finance work more efficiently with GPT-5.6 Sol](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.en.md) | [↗](https://openai.com/index/model-ml) | [Chinese](../../../articles/openai/2026/95f74aeac90a93bb12ce/README.md) |

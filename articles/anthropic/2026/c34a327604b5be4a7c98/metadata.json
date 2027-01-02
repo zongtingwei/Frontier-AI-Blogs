@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "92b836a4341cc7c0d56ea1f6086ef57d6a1eef8a8f7894079c9f7d961934fbe6",
   "word_count": 1495,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "On coding and knowledge work evaluations like Frontier-Bench and GDPval-AA, Opus 5 is the new state-of-the-art",
+    "life-sciences": "It shows better performance than Opus 4.8 on every one of our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-5",
   "last_checked_at": "2027-01-02T03:36:12+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4138ac23685451bdbc19349a8e07842b783e6f0b776b78b0f42f983d75b817ce"
 }
